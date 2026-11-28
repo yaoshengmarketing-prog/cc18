@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "AMBI-214",
-  "review_sha256": "127f11f7e8632cfa60439d3087d92695018e4e10d605279c5320108fc161c7f7",
-  "selected_thesis": "來源資料可確認本作以「高星渚」作為主要作品線索。",
+  "review_sha256": "1d835adc20d3ce634c0f6b4bdf01e2821789c527371b192e7ae456f324e16791",
+  "selected_thesis": "交友軟體並非故事終點；來源把陌生人造成的傷害與兄妹關係的轉向串在一起。",
   "title_basis": {
     "performer": "高星なぎさ",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "高星なぎさ",
+    "primary_theme": "交友軟體事件後的兄妹依靠",
     "presentation_feature": "高星渚",
-    "editorial_judgment": "來源資料可確認本作以「高星渚」作為主要作品線索。",
+    "editorial_judgment": "交友軟體並非故事終點；來源把陌生人造成的傷害與兄妹關係的轉向串在一起。",
     "source_keywords": [
       "高星なぎさ",
       "高星渚",
@@ -40,57 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：高星なぎさ",
-      "supports": "這項可追溯來源訊號支持文章以「高星なぎさ」作為選片辨識與標題依據。",
+      "signal": "讓宅在家的妹妹試試交友軟體後… 高星渚",
+      "supports": "AMBI-214 以宅居妹妹嘗試交友軟體後遇到傷害、再轉向兄妹依靠為設定，適合想按人物關係挑選劇情作品的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：引きこもりの妹にマッチングアプリをさせてみたら…",
-      "supports": "這項可追溯來源訊號支持文章以「引きこもりの妹にマッチングアプリをさせてみたら…」作為選片辨識與標題依據。",
+      "signal": "妹妹渚經常宅在家中，而且是個重度的兄控。深切擔心她將來的哥哥，為了讓她有機會與他人交流，提議讓她使用交友軟體。渚下定決心約了個男人見面，但運氣不好，對方竟是個最差勁的渣男，她慘遭對",
+      "supports": "交友軟體並非故事終點；來源把陌生人造成的傷害與兄妹關係的轉向串在一起。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：高星渚",
-      "supports": "這項可追溯來源訊號支持文章以「高星渚」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
+      "signal": "美乳 / 中出 / 窈窕 / AV女優片 / 口交 / 騎乘位 / 近親相姦 / 戲劇、連續劇 / 姊妹 / 背後位 / 720p / HD / 騎乗位中出し / 4k",
+      "supports": "姊妹與戲劇標籤呼應親屬劇情，沒有指出交友軟體事件。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 7.875,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-21T16:00:00.000Z"

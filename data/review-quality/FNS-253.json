@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FNS-253",
-  "review_sha256": "617582ff769b5ad3f0c54352f329a95a48ed9a417e8cbc2d749497853b15a651",
-  "selected_thesis": "來源資料可確認本作以「FNS-253」作為主要作品線索。",
+  "review_sha256": "07e7c220c965354a84e839905eb3552497a32b20dc4aa58df768d4888dfc7e4e",
+  "selected_thesis": "來源明寫人物是大學生；舊校舍是避雨地點，並非現在仍在學的證據。",
   "title_basis": {
     "performer": "濱邊彌生",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "濱邊彌生",
+    "primary_theme": "大學生返鄉與舊校舍避雨",
     "presentation_feature": "FNS-253",
-    "editorial_judgment": "來源資料可確認本作以「FNS-253」作為主要作品線索。",
+    "editorial_judgment": "來源明寫人物是大學生；舊校舍是避雨地點，並非現在仍在學的證據。",
     "source_keywords": [
       "濱邊彌生",
       "FNS-253",
@@ -40,39 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：濱邊彌生",
-      "supports": "這項可追溯來源訊號支持文章以「濱邊彌生」作為選片辨識與標題依據。",
+      "signal": "FNS-253 為了逃離突如其來的豪雨,同班男女潛入夜晚的校舍,兩人獨處…在互相溫暖濕透身體的過程中交纏在一起 浜辺やよい",
+      "supports": "FNS-253 以大學生彌生返鄉遇見昔日朋友、豪雨中到母校避雨為設定，適合偏好重逢劇情的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "大學生彌生趁暑假回老家。在那裡與昔日朋友重逢,舉辦了一場章魚燒派對。其中也有她一直喜歡的那個他。派對結束後,彌生和他因為回家方向相同,兩人一起走過懷舊的道路。這時突然下起雨。他們躲",
+      "supports": "來源明寫人物是大學生；舊校舍是避雨地點，並非現在仍在學的證據。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：FNS-253",
-      "supports": "這項可追溯來源訊號支持文章以「FNS-253」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：浜辺やよい",
-      "supports": "這項可追溯來源訊號支持文章以「浜辺やよい」作為選片辨識與標題依據。",
+      "signal": "720p",
+      "supports": "來源只有畫質標籤，無法標出重逢、豪雨或避雨設定。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 7.875,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-06T16:00:00.000Z"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FNS-243",
-  "review_sha256": "df5693e85eca949ad68f38470f4e526a46e0c66835ea1d7dadb3e70994325d1d",
-  "selected_thesis": "來源資料可確認本作以「畢業典禮結束10分鐘後」作為主要作品線索。",
+  "review_sha256": "fd8a1e92a8c8a4dee3e08d419bee9f55c3251d8ab70b1fdac65dad8956a41475",
+  "selected_thesis": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
   "title_basis": {
     "performer": "濱邊彌生",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "濱邊彌生",
+    "primary_theme": "畢業典禮後的師生身分轉換",
     "presentation_feature": "畢業典禮結束10分鐘後",
-    "editorial_judgment": "來源資料可確認本作以「畢業典禮結束10分鐘後」作為主要作品線索。",
+    "editorial_judgment": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
     "source_keywords": [
       "濱邊彌生",
       "畢業典禮結束10分鐘後",
@@ -40,57 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：濱邊彌生",
-      "supports": "這項可追溯來源訊號支持文章以「濱邊彌生」作為選片辨識與標題依據。",
+      "signal": "畢業典禮結束10分鐘後… 與剛才還是學生、現在已是畢業生的前女學生直奔摩鐵，直到性慾枯竭為止瘋狂做愛，我真是個沒救的男人。 濱邊彌生",
+      "supports": "FNS-243 以畢業典禮後的師生身分變化作為劇情前提，適合先核對人物設定的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "畢業典禮結束10分鐘後，我就和剛才還是我學生的女孩在摩鐵裡。她對我說：「既然畢業了，這樣就是合法的了吧？」這真的被允許嗎…回溯到一年前，因為原本的班導師請產假，我突然接手了三年級的",
+      "supports": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：畢業典禮結束10分鐘後",
-      "supports": "這項可追溯來源訊號支持文章以「畢業典禮結束10分鐘後」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：戲劇、連續劇",
-      "supports": "這項可追溯來源訊號支持文章以「戲劇、連續劇」作為選片辨識與標題依據。",
+      "signal": "AV女優片 / 巨乳 / 美少女 / 水手服 / 戲劇、連續劇 / 720p / HD / 4k",
+      "supports": "水手服與戲劇標籤接近場景，未說明畢業後身分與學校層級。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 7.75,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 7,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z"
