@@ -150,6 +150,14 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
 .fact-grid dd { margin: 11px 0 0; font-weight: 700; }
 .fact-grid a { text-decoration: underline; text-decoration-color: var(--aqua); text-underline-offset: 4px; }
 .mono-value { font-family: var(--utility); letter-spacing: .05em; }
+
+.fact-grid dd .fact-note { display: block; margin-top: 6px; color: var(--slate); font-size: 12px; font-weight: 500; }
+.official-sources { padding: 18px 26px; border-bottom: 1px solid var(--line); }
+.official-sources p { margin: 0 0 8px; color: var(--slate); font: 500 10px/1.6 var(--utility); letter-spacing: .08em; }
+.official-sources ul { margin: 0; padding: 0; list-style: none; }
+.official-sources li { margin: 6px 0; font-size: 13px; }
+.official-sources a { text-decoration: underline; text-decoration-color: var(--aqua); text-underline-offset: 4px; }
+.official-sources span { margin-left: 8px; color: var(--slate); font-size: 12px; }
 .identity-lines { padding: 18px 26px; border-bottom: 1px solid var(--line); }
 .identity-lines p { display: grid; grid-template-columns: 130px 1fr; gap: 20px; margin: 8px 0; }
 .identity-lines span { color: var(--slate); font: 500 10px/1.6 var(--utility); }
