@@ -1,97 +1,84 @@
 {
-  "schema_version": 1,
-  "id": "SW-1066",
-  "review_sha256": "1e1b34c8540cb1028639d6345fc5b984d5dd1495db83e469b68a191b6a26f1a5",
-  "selected_thesis": "來源資料可確認本作以「既然你這麼想看」作為主要作品線索。",
-  "title_basis": {
-    "performer": null,
-    "signals": [
-      {
-        "type": "theme",
-        "value": "既然你這麼想看",
-        "source_field": "title"
-      },
-      {
-        "type": "theme",
-        "value": "企劃片",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "企劃片",
-        "source_field": "safe_signals"
-      }
-    ],
-    "primary_theme": "既然你這麼想看",
-    "presentation_feature": "企劃片",
-    "editorial_judgment": "來源資料可確認本作以「既然你這麼想看」作為主要作品線索。",
-    "source_keywords": [
-      "既然你這麼想看",
-      "企劃片",
-      "高畫質",
-      "企劃片"
-    ]
-  },
-  "evidence": [
-    {
-      "basis": "public_source",
-      "signal": "theme：企劃片",
-      "supports": "這項可追溯來源訊號支持文章以「企劃片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：既然你這麼想看",
-      "supports": "這項可追溯來源訊號支持文章以「既然你這麼想看」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：企劃片",
-      "supports": "這項可追溯來源訊號支持文章以「企劃片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：我就讓你看看",
-      "supports": "這項可追溯來源訊號支持文章以「我就讓你看看」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：膝上襪內褲美尻",
-      "supports": "這項可追溯來源訊號支持文章以「膝上襪內褲美尻」作為選片辨識與標題依據。",
-      "observation_refs": []
-    }
-  ],
-  "unsupported_claims_excluded": [
-    "未保留缺少足夠影片引用的觀看觀察。"
-  ],
-  "scores": null,
-  "rewrite_attempts": 0,
-  "approved_for_publish": true,
-  "approved_at": "2026-09-05T16:00:00.000Z"
+    "schema_version":  1,
+    "id":  "SW-1066",
+    "review_sha256":  "f1bd04800eaafe5d0b685201b81cfa78de7dc71ea8321be26d4849c3deabac51",
+    "selected_thesis":  "來源簡介寫鄰居姊姊發現視線後提出邀約",
+    "title_basis":  {
+                        "performer":  null,
+                        "signals":  [
+                                        {
+                                            "type":  "theme",
+                                            "value":  "既然你這麼想看",
+                                            "source_field":  "title"
+                                        },
+                                        {
+                                            "type":  "theme",
+                                            "value":  "企劃片",
+                                            "source_field":  "safe_signals"
+                                        },
+                                        {
+                                            "type":  "presentation",
+                                            "value":  "高畫質",
+                                            "source_field":  "safe_signals"
+                                        },
+                                        {
+                                            "type":  "presentation",
+                                            "value":  "企劃片",
+                                            "source_field":  "safe_signals"
+                                        }
+                                    ],
+                        "primary_theme":  "既然你這麼想看",
+                        "presentation_feature":  "企劃片",
+                        "editorial_judgment":  "來源資料可確認本作以「既然你這麼想看」作為主要作品線索。",
+                        "source_keywords":  [
+                                                "既然你這麼想看",
+                                                "企劃片",
+                                                "高畫質",
+                                                "企劃片"
+                                            ]
+                    },
+    "evidence":  [
+                     {
+                         "basis":  "public_source",
+                         "signal":  "鄰家姊姊",
+                         "supports":  "來源簡介寫鄰居姊姊發現視線後提出邀約",
+                         "observation_refs":  [
+
+                                              ]
+                     },
+                     {
+                         "basis":  "public_source",
+                         "signal":  "膝上襪",
+                         "supports":  "來源標題及簡介都以膝上襪造型作為線索",
+                         "observation_refs":  [
+
+                                              ]
+                     },
+                     {
+                         "basis":  "public_source",
+                         "signal":  "企劃片",
+                         "supports":  "來源標籤只有概括企劃與畫質規格",
+                         "observation_refs":  [
+
+                                              ]
+                     }
+                 ],
+    "unsupported_claims_excluded":  [
+                                        "未保留缺少足夠影片引用的觀看觀察。"
+                                    ],
+    "scores":  {
+                   "overall":  7,
+                   "source_fidelity":  9,
+                   "identity_integrity":  9,
+                   "specificity":  7,
+                   "originality":  8,
+                   "narrative_coherence":  8,
+                   "analysis_depth":  7,
+                   "search_value":  8,
+                   "decision_value":  7,
+                   "low_repetition":  8
+               },
+    "rewrite_attempts":  0,
+    "approved_for_publish":  true,
+    "approved_at":  "2026-09-05T16:00:00.000Z"
 }
