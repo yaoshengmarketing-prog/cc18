@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import {readdir, readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
-import {buildFacts} from '../scripts/editorial/fetch-official-facts.mjs';
+import * as cheerio from 'cheerio';
+import {buildFacts, parseEight} from '../scripts/editorial/fetch-official-facts.mjs';
 
 const base = () => ({
   schema_version: 1,
@@ -69,4 +70,16 @@ test('every committed official-facts file validates and keeps its own ID', async
     const facts = JSON.parse(await readFile(new URL(`../data/official-facts/${file}`, import.meta.url), 'utf8'));
     assert.doesNotThrow(() => validateOfficialFacts(facts, id));
   }
+});
+
+test('parseEight reads a series row whose .item sits beside an empty .td (OPPAI layout)', () => {
+  const html = `<h2 class="p-workPage__title"> 題名 </h2><div class="p-workPage__table">
+    <div class="item"><div class="th">シリーズ</div><div class="item"><a class="c-tag" href="https://example.com/series/1">系列名</a></div><div class="td"></div></div>
+    <div class="item"><div class="th">監督</div><div class="td"></div></div></div>`;
+  const parsed = parseEight(cheerio.load(html));
+  assert.equal(parsed.rows['シリーズ'][0].text, '系列名');
+  const facts = buildFacts({id: 'TEST-001', studioKey: 'OPPAI', url: 'https://example.com/x', parsed, checkedAt: '2026-11-29'});
+  assert.equal(facts.series, '系列名');
+  assert.equal(facts.series_status, 'listed');
+  assert.equal(facts.director_status, 'unlisted');
 });
