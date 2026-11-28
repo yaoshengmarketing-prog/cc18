@@ -28,6 +28,7 @@ jobs:
       - name: Run Evidence notice tests
         run: npm run evidence:test
       - run: npm run localization:test
+      - run: npm run official-facts:test
       - run: npm run catalog-search:test
       - run: npm run media:test
       - run: npm run domain:test
