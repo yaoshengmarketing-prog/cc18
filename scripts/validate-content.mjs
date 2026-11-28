@@ -4,7 +4,8 @@ import {excludedIds} from '../src/lib/exclusions.mjs';
 import {buildSafeTitleSignals} from './editorial/lib/safe-editorial-payload.mjs';
 import {buildPerformerLocalizationMap} from '../src/lib/performer-localization-policy.mjs';
 import {validatePerformerIdentity} from '../src/lib/performer-identity.mjs';
-import {jaccard, selectionIssues, selectionStart, shingles} from './editorial/lib/selection-gate.mjs';
+import {autoExclusionDecision, jaccard, selectionIssues, selectionStart, shingles} from './editorial/lib/selection-gate.mjs';
+import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
 
 const root = new URL('../', import.meta.url);
 const readJson = async (relative) => JSON.parse(await readFile(new URL(relative, root), 'utf8'));
@@ -198,6 +199,16 @@ for (const movie of searchIndex.movies ?? []) {
 }
 const byCode = (items) => Object.fromEntries([...new Set(items.map(({code}) => code))].sort().map((code) =>
   [code, items.filter((item) => item.code === code).length]));
+// Official facts sit beside the review (never inside it) so rewrites cannot overwrite them.
+const publishedIds = new Set(published.map(({id}) => id));
+for (const file of await readdir(new URL('data/official-facts/', root)).catch(() => [])) {
+  if (!file.endsWith('.json')) continue;
+  const id = file.replace(/\.json$/u, '');
+  if (!publishedIds.has(id)) throw new Error(`${id}: official facts exist for a work that is not published`);
+  const facts = validateOfficialFacts(await readJson(`data/official-facts/${file}`), id);
+  if (autoExclusionDecision({title: facts.title_ja ?? ''}).excluded) throw new Error(`${id}: official title states a minor or school-age role; do not publish`);
+}
+
 console.log(`Content ${blockers.length ? 'invalid' : 'valid'}: ${published.length} published review(s), ${reviewFiles.length} total review file(s), ${warnings.length} warning(s), ${blockers.length} blocker(s).`);
 console.log(JSON.stringify({event: 'content_validation_summary', warning_counts: byCode(warnings), blocker_counts: byCode(blockers)}));
 if (warnings.length) console.warn(JSON.stringify({event: 'content_validation_warnings', counts: byCode(warnings)}));

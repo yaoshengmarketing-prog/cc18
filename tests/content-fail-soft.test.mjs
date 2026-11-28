@@ -63,6 +63,7 @@ const buildFixture = async () => {
     'scripts/editorial/lib/selection-gate.mjs',
     'src/lib/performer-localization-policy.mjs',
     'src/lib/performer-identity.mjs',
+    'src/lib/official-facts-policy.mjs',
     'src/lib/performer-url.mjs',
     'src/lib/project-root.mjs',
     'src/lib/exclusions.mjs',

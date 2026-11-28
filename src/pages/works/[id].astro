@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
+import {officialFactsFor} from '../../lib/official-facts';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
 import DecisionGuide from '../../components/DecisionGuide.astro';
 import TopicElements from '../../components/TopicElements.astro';
@@ -75,7 +76,7 @@ const articleLabel = evidence.evidence_level === 'DISTRIBUTED_SAMPLE' ? '影片�
 // Approved Markdown owns the work H1, article H2, lead and body. Source Record
 // keeps the original source name and URL; Movie Master projects card titles.
 const lead = review.data.shortReview;
-const titleJa = review.data.originalTitleJa || review.data.officialTitleJa;
+const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || officialFactsFor(review.data.id)?.title_ja;
 const metaDescription = isSelectionAnalysis ? lead : `${review.data.id}｜${lead}`;
 const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(review.data.sourceTitle)
   && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(review.data.sourceTitle)

@@ -1,0 +1,65 @@
+// Official facts (title_ja, Japanese performer names, per-version dates, runtime,
+// director, official series) are stored per work in data/official-facts/<ID>.json.
+// They never replace source-record dates: the page shows both and labels each.
+export const OFFICIAL_FACTS_SCHEMA_VERSION = 1;
+export const OFFICIAL_DATE_TYPES = ['dvd_release', 'distribution_start', 'official_release'];
+export const OFFICIAL_PENDING_FIELDS = ['title_ja', 'performers_ja', 'dates', 'runtimes', 'director', 'series'];
+
+const isDate = (value) => {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/u.test(value)) return false;
+  const parsed = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
+};
+const nonEmpty = (value) => typeof value === 'string' && value.trim().length > 0;
+
+export function validateOfficialFacts(facts, id) {
+  const fail = (message) => { throw new Error(`${id}: official facts ${message}`); };
+  if (!facts || typeof facts !== 'object') fail('must be an object');
+  if (facts.schema_version !== OFFICIAL_FACTS_SCHEMA_VERSION) fail('schema_version must be 1');
+  if (facts.id !== id) fail(`id mismatch (${facts.id})`);
+  if (!isDate(facts.checked_at)) fail('checked_at must be YYYY-MM-DD');
+  if (!Array.isArray(facts.sources) || facts.sources.length === 0) fail('requires at least one source');
+  for (const source of facts.sources) {
+    if (!nonEmpty(source?.label) || !/^https:\/\//u.test(source?.url ?? '') || !isDate(source?.checked_at)) {
+      fail('every source needs label, https url and checked_at');
+    }
+  }
+  const sourceIndex = (value, where) => {
+    if (!Number.isInteger(value) || value < 0 || value >= facts.sources.length) fail(`${where} has an invalid source index`);
+  };
+  if (facts.title_ja !== null && !nonEmpty(facts.title_ja)) fail('title_ja must be a string or null');
+  if (!Array.isArray(facts.performers_ja) || facts.performers_ja.some((name) => !nonEmpty(name))) fail('performers_ja must be a string array');
+  if (!Array.isArray(facts.dates)) fail('dates must be an array');
+  for (const entry of facts.dates) {
+    if (!OFFICIAL_DATE_TYPES.includes(entry?.type)) fail(`unsupported date type ${entry?.type}`);
+    if (!isDate(entry.value)) fail(`invalid date ${entry.value}`);
+    if (!nonEmpty(entry.label)) fail('date label is required');
+    sourceIndex(entry.source, 'date');
+  }
+  if (!Array.isArray(facts.runtimes)) fail('runtimes must be an array');
+  for (const entry of facts.runtimes) {
+    if (!nonEmpty(entry?.version) || !Number.isInteger(entry.minutes) || entry.minutes <= 0) fail('invalid runtime entry');
+    sourceIndex(entry.source, 'runtime');
+  }
+  const FIELD_STATUS = ['listed', 'unlisted', 'pending'];
+  for (const field of ['director', 'series']) {
+    const status = facts[`${field}_status`];
+    if (!FIELD_STATUS.includes(status)) fail(`${field}_status must be listed, unlisted or pending`);
+    if (status === 'listed' ? !nonEmpty(facts[field]) : facts[field] !== null) fail(`${field} value does not match ${field}_status`);
+  }
+  if (!Array.isArray(facts.catalog_codes)) fail('catalog_codes must be an array');
+  if (!Array.isArray(facts.pending) || facts.pending.some((field) => !OFFICIAL_PENDING_FIELDS.includes(field))) fail('pending has unsupported fields');
+  // A field marked pending must really be empty, and an empty field must be marked pending.
+  const empties = {
+    title_ja: !facts.title_ja,
+    performers_ja: facts.performers_ja.length === 0,
+    dates: facts.dates.length === 0,
+    runtimes: facts.runtimes.length === 0,
+    director: facts.director_status === 'pending',
+    series: facts.series_status === 'pending',
+  };
+  for (const [field, empty] of Object.entries(empties)) {
+    if (empty !== facts.pending.includes(field)) fail(`pending list is inconsistent for ${field}`);
+  }
+  return facts;
+}
