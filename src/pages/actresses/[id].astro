@@ -23,7 +23,18 @@ interface PerformerPageRecord {
   co_performers: CoPerformer[];
   frequent_studios: FrequentStudio[];
   timeline: TimelineWork[];
+  profile: PerformerProfile | null;
   index_decision: 'INDEX_READY' | 'NOINDEX_THIN';
+}
+interface ProfileSource {label: string; url: string; checked_at?: string | null;}
+interface PerformerProfile {
+  name_ja: string | null;
+  name_romaji: string | null;
+  name_source: ProfileSource | null;
+  debut: {year_month: string; studio: string | null; source: ProfileSource} | null;
+  debut_work: {catalog_code: string; title_ja: string | null; release_date: string | null; release_date_type: string; source: ProfileSource; cross_checks: ProfileSource[]} | null;
+  exclusive_studio: {name: string; from: string | null; to: string | null; source: ProfileSource} | null;
+  checked_at: string | null;
 }
 interface PublicWorkCard {
   stable_movie_id: string;
@@ -69,6 +80,28 @@ const personSchema: Record<string, unknown> = {
 if (performer.schema_alternate_names.length > 0) {
   personSchema.alternateName = performer.schema_alternate_names;
 }
+const profile = performer.profile;
+const dateTypeLabel: Record<string, string> = {
+  dvd_release: '日本 DVD 發售日',
+  distribution_start: '配信開始日',
+  official_release: '片商官方發售日',
+};
+const sourceLink = (source: ProfileSource) => source;
+const profileEvents = profile ? [
+  profile.debut && {
+    when: profile.debut.year_month,
+    precision: 'month',
+    text: `由 ${profile.debut.studio ?? '片商'} 出道`,
+    sources: [sourceLink(profile.debut.source)],
+  },
+  profile.debut_work && {
+    when: profile.debut_work.release_date ?? '',
+    precision: 'day',
+    text: `出道作 ${profile.debut_work.catalog_code}${profile.debut_work.title_ja ? `《${profile.debut_work.title_ja}》` : ''}，${dateTypeLabel[profile.debut_work.release_date_type] ?? '發售日'}`,
+    sources: [sourceLink(profile.debut_work.source), ...profile.debut_work.cross_checks.map(sourceLink)],
+  },
+].filter(Boolean) as Array<{when: string; precision: string; text: string; sources: ProfileSource[]}> : [];
+const hasProfile = Boolean(profile && (profile.name_ja || profile.name_romaji || profileEvents.length || profile.exclusive_studio));
 const structuredData = [
   {
     '@context': 'https://schema.org',
@@ -99,7 +132,8 @@ const structuredData = [
       <h1>{performer.primary_display_name}</h1>
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">
-        {performer.name_ja && <div><dt>日文原名</dt><dd lang="ja">{performer.name_ja}</dd></div>}
+        {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja">{performer.name_ja ?? profile?.name_ja}</dd></div>}
+        {profile?.name_romaji && <div><dt>羅馬字</dt><dd>{profile.name_romaji}</dd></div>}
         {performer.display_name_zh_tw && <div><dt>繁中名稱</dt><dd>{performer.display_name_zh_tw}</dd></div>}
         <div><dt>來源名稱</dt><dd>{performer.source_name}</dd></div>
       </dl>
@@ -129,6 +163,28 @@ const structuredData = [
       <h2 id="performer-studios-title">常合作片商</h2>
       <p>依本站已發布作品計算，列出收錄至少兩部的片商：</p>
       <ul>{performer.frequent_studios.map((studio) => <li><a href={studio.href}>{studio.name}</a><span>{studio.count} 部作品</span></li>)}</ul>
+    </section>}
+
+    {hasProfile && profile && <section class="performer-relations performer-profile" aria-labelledby="performer-profile-title">
+      <h2 id="performer-profile-title">人物資料與年表 <small>僅列已核實事實</small></h2>
+      <dl class="performer-profile-facts">
+        {(profile.name_ja || profile.name_romaji) && <div>
+          <dt>日文名／羅馬字</dt>
+          <dd><span lang="ja">{profile.name_ja ?? '待確認'}</span>{profile.name_romaji && <> ／ {profile.name_romaji}</>}{profile.name_source && <> <a href={profile.name_source.url} rel="noopener noreferrer" target="_blank">{profile.name_source.label}</a></>}</dd>
+        </div>}
+        {profile.exclusive_studio && <div>
+          <dt>專屬片商</dt>
+          <dd>{profile.exclusive_studio.name}<span class="profile-pending">　起訖期間{profile.exclusive_studio.from || profile.exclusive_studio.to ? `：${profile.exclusive_studio.from ?? '待確認'} 至 ${profile.exclusive_studio.to ?? '待確認'}` : '待確認'}</span> <a href={profile.exclusive_studio.source.url} rel="noopener noreferrer" target="_blank">{profile.exclusive_studio.source.label}</a></dd>
+        </div>}
+      </dl>
+      {profileEvents.length > 0 && <ol class="performer-profile-timeline">
+        {profileEvents.map((event) => <li>
+          <time datetime={event.when}>{event.precision === 'month' ? event.when.replace(/^(\d{4})-0?(\d{1,2})$/u, '$1 年 $2 月') : event.when}</time>
+          <span>{event.text}</span>
+          <span class="profile-sources">來源：{event.sources.map((source, index) => <>{index > 0 && '；'}<a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a></>)}</span>
+        </li>)}
+      </ol>}
+      <p class="profile-note">年表只列有公開來源可核對的事件，{profile.checked_at ? `核對日期 ${profile.checked_at}（台灣時間）。` : ''}未列出的作品數、移籍或專屬期間，在查到官方來源前不寫。</p>
     </section>}
 
     <section class="performer-relations" aria-labelledby="performer-timeline-title">
@@ -163,8 +219,16 @@ const structuredData = [
   .performer-relations li { padding-left: .25rem; }
   .performer-relations li span { margin-left: 12px; color: #68686f; }
   .performer-relations time { margin-right: 12px; font-variant-numeric: tabular-nums; }
+  .performer-profile-facts { display: grid; gap: 10px; margin: 0 0 16px; }
+  .performer-profile-facts div { display: grid; grid-template-columns: minmax(110px, .35fr) 1fr; gap: 16px; padding-block: 12px; border-top: 1px solid #d7d7dc; }
+  .performer-profile-facts dt { color: #68686f; font-size: .82rem; font-weight: 800; }
+  .performer-profile-facts dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+  .performer-profile-facts a, .performer-profile-timeline a { margin-left: 4px; font-size: .85rem; font-weight: 500; }
+  .performer-profile-timeline .profile-sources, .profile-pending { display: block; color: #68686f; font-size: .85rem; }
+  .profile-pending { display: inline; font-weight: 500; }
+  .profile-note { color: #68686f; font-size: .85rem; }
   .performer-works { display: grid; gap: 20px; }
   @media (max-width: 560px) {
-    .performer-names div, .performer-aliases dl div { grid-template-columns: 1fr; gap: 6px; }
+    .performer-names div, .performer-aliases dl div, .performer-profile-facts div { grid-template-columns: 1fr; gap: 6px; }
   }
 </style>

@@ -8,7 +8,7 @@ import {
   performerRouteSegment,
   performerStableIdFromSourceId,
 } from './performer-url.mjs';
-import {buildPerformerLocalizationMap, resolvePerformerDisplayRecord} from './performer-localization-policy.mjs';
+import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from './performer-localization-policy.mjs';
 import {
   validateCanonicalMovieIdentity,
   validateCanonicalMovieMasterIndexEntries,
@@ -107,7 +107,7 @@ export const validatePublicPerformerIndexEntry = (card, entry, master) => {
   return true;
 };
 
-export function buildPerformerCatalog({cards, masters, localization, searchIndex}) {
+export function buildPerformerCatalog({cards, masters, localization, searchIndex, profiles = {profiles: []}}) {
   if (!Array.isArray(cards) || !Array.isArray(masters)
     || !Array.isArray(localization?.performers) || !Array.isArray(searchIndex?.performers)) {
     throw new Error('Performer catalog inputs are incomplete');
@@ -158,6 +158,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
   }
 
   const localizationById = buildPerformerLocalizationMap(localization);
+  const profileById = buildPerformerProfileMap(profiles);
   const searchById = new Map(searchIndex.performers.map((record) => [record.stable_actor_id, record]));
   const masterById = new Map(publicMasters.map((master) => [master.stable_movie_id, master]));
   const performerWorks = new Map();
@@ -255,6 +256,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       searchable_aliases: searchableAliases,
       source_title_aliases: sourceTitleAliases,
       schema_alternate_names: schemaAlternateNames,
+      profile: profileById.get(id) ?? null,
       public_work_count: publicWorks.length,
       public_works: publicWorks,
       index_decision: index.decision,
@@ -262,6 +264,9 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
     });
   }
 
+  for (const id of profileById.keys()) {
+    if (!performers.some(({stable_performer_id: performerId}) => performerId === id)) throw new Error(`${id}: performer profile has no public performer`);
+  }
   const performersWithMetadata = addPerformerMetadataIdentityLabels(performers);
   performersWithMetadata.sort((left, right) => (
     left.primary_display_name.localeCompare(right.primary_display_name, 'zh-Hant')
@@ -329,13 +334,15 @@ export async function loadPerformerCatalog({
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadLocalization = () => readJson('data/localization/performers-zh-tw.json'),
   loadSearchIndex = () => readJson('data/search-index-v1.json'),
+  loadProfiles = () => readJson('data/localization/performer-profiles.json'),
   loadMaster = readJson,
 } = {}) {
-  const [cardCatalog, index, localization, searchIndex] = await Promise.all([
+  const [cardCatalog, index, localization, searchIndex, profiles] = await Promise.all([
     loadCardCatalog(),
     loadIndex(),
     loadLocalization(),
     loadSearchIndex(),
+    loadProfiles(),
   ]);
   const cards = cardCatalog.cards;
   const allEntries = index.entries ?? [];
@@ -352,5 +359,5 @@ export async function loadPerformerCatalog({
     validatePublicPerformerIndexEntry(card, entry, master);
     return master;
   }));
-  return buildPerformerCatalog({cards, masters, localization, searchIndex});
+  return buildPerformerCatalog({cards, masters, localization, searchIndex, profiles});
 }

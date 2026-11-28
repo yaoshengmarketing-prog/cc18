@@ -152,3 +152,28 @@ test('published Source Records preserve the current typed performer relation set
   assert.equal(recordsWithPerformers, expectedRecordsWithPerformers);
   assert.equal(relationCount, expectedRelationCount);
 });
+
+test('optional performer profiles stay source-attributed and never alter display names', async () => {
+  const {buildPerformerProfileMap, buildPerformerLocalizationMap} = await import('../src/lib/performer-localization-policy.mjs');
+  const [profiles, localization] = await Promise.all([
+    readJson('data/localization/performer-profiles.json'),
+    readJson('data/localization/performers-zh-tw.json'),
+  ]);
+  const map = buildPerformerProfileMap(profiles);
+  const profile = map.get('cc18.tv:actor:26610');
+  assert.equal(profile.name_ja, '楓ふうあ');
+  assert.equal(profile.name_romaji, 'KAEDE FUA');
+  assert.equal(profile.debut.year_month, '2021-08');
+  assert.equal(profile.debut_work.catalog_code, 'SSIS-102');
+  assert.equal(profile.debut_work.release_date, '2021-08-19');
+  assert.equal(profile.exclusive_studio.from, null);
+  assert.equal(buildPerformerLocalizationMap(localization).has('cc18.tv:actor:26610'), false);
+  const src = {label: 'x', url: 'https://example.com'};
+  const build = (profile) => buildPerformerProfileMap({profiles: [{source_actor_id: 'cc18.tv:actor:1', ...profile}]});
+  assert.equal(build({}).get('cc18.tv:actor:1').debut, null);
+  assert.throws(() => build({name_ja: 'テスト'}), /require name_source/u);
+  assert.throws(() => build({debut: {year_month: '2021-08', source: {label: 'x', url: 'http://example.com'}}}), /https/u);
+  assert.throws(() => build({debut: {year_month: '2021-8', source: src}}), /year_month/u);
+  assert.throws(() => build({debut_work: {catalog_code: 'A-1', release_date_type: 'guess', source: src}}), /release_date_type/u);
+  assert.throws(() => buildPerformerProfileMap({profiles: [{source_actor_id: 'cc18.tv:actor:1'}, {source_actor_id: 'cc18.tv:actor:1'}]}), /Duplicate/u);
+});

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "performer-profile-facts-v1",
+  "notes": "每項事實都要有公開來源網址；查不到的欄位留 null 並在頁面標「待確認」。這個檔不改變演員顯示名、別名或搜尋索引。日期類型：dvd_release=日本 DVD 發售日、distribution_start=配信開始日、official_release=片商官方発売日（未分版本）。",
+  "profiles": [
+    {
+      "source_actor_id": "cc18.tv:actor:26610",
+      "name_ja": "楓ふうあ",
+      "name_romaji": "KAEDE FUA",
+      "name_source": {"label": "S1 人物頁", "url": "https://s1s1s1.com/actress/detail/804084", "checked_at": "2026-11-29"},
+      "debut": {
+        "year_month": "2021-08",
+        "studio": "S1 NO.1 STYLE",
+        "source": {"label": "C-more 事務所人物頁", "url": "https://cmore.jp/official/model-kaede.html", "checked_at": "2026-11-29"}
+      },
+      "debut_work": {
+        "catalog_code": "SSIS-102",
+        "title_ja": "新人NO.1STYLE 楓ふうあAVデビュー",
+        "release_date": "2021-08-19",
+        "release_date_type": "official_release",
+        "source": {"label": "S1 作品頁", "url": "https://s1s1s1.com/works/detail/SSIS102", "checked_at": "2026-11-29"},
+        "cross_checks": [
+          {"label": "駿河屋商品頁（発売日同為 2021/08/19）", "url": "https://www.suruga-ya.jp/product/detail/131976492", "checked_at": "2026-11-29"}
+        ]
+      },
+      "exclusive_studio": {
+        "name": "S1 NO.1 STYLE",
+        "from": null,
+        "to": null,
+        "source": {"label": "C-more 事務所人物頁（專屬メーカー特設ページ）", "url": "https://cmore.jp/official/model-kaede.html", "checked_at": "2026-11-29"}
+      },
+      "checked_at": "2026-11-29"
+    }
+  ]
+}
