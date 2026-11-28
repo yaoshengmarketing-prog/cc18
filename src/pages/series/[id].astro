@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MovieCardV1 from '../../components/MovieCardV1.astro';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
+import {officialSeriesFor} from '../../lib/official-series';
 
 interface PublicWorkCard {
   stable_movie_id: string;
@@ -36,6 +37,8 @@ export async function getStaticPaths() {
 
 const {series} = Astro.props as {series: SeriesPageRecord};
 const canonical = new URL(series.href, Astro.site ?? Astro.url.origin).href;
+const official = officialSeriesFor(series.stable_series_id);
+const slashDate = (value: string) => value.replaceAll('-', '/');
 const description = `整理${series.metadata_identity_label}在本站已發布的作品，目前收錄 ${series.public_work_count} 部；卡片依作品發行日新到舊。`;
 const itemList = {
   '@type': 'ItemList',
@@ -87,6 +90,23 @@ const structuredData = [
       <p class="series-stable-id"><span>Stable series ID</span><code>{series.stable_series_id}</code></p>
       <p>依 CC18 來源系列身分整理本站已發布作品，目前收錄 {series.public_work_count} 部；卡片依作品發行日新到舊。本頁不代表來源市場的完整系列或官方集數順序。</p>
     </header>
+    {official && (
+      <section class="official-series" aria-labelledby="official-series-title">
+        <h2 id="official-series-title">官方系列對照</h2>
+        <ul class="official-series-counts">
+          <li><b>本站已發布評析 {series.public_work_count} 部</b>只算本站已寫成評析的作品。</li>
+          <li><b>{official.studio} 官方系列列表 {official.official_entry_count} 個條目</b>{official.entry_count_scope}，{slashDate(official.checked_at)} 查核（共 {official.list_pages.length} 頁：{official.list_pages.join('、')}）。</li>
+        </ul>
+        <p>兩個數字算法不同，本頁不代表完整系列。想看完整目錄請到<a href={official.official_url} target="_blank" rel="noopener noreferrer">片商官方系列頁</a>。整份官方列表依發售日由新到舊排列，品番數字不代表發售先後：</p>
+        {official.examples.length > 0 && (
+          <ul class="official-series-examples">
+            {official.examples.map((item) => (
+              <li><a href={item.url} target="_blank" rel="noopener noreferrer">{item.code}</a>（{slashDate(item.release_date)} 發售）：{item.note}</li>
+            ))}
+          </ul>
+        )}
+      </section>
+    )}
     <section aria-labelledby="series-works-title">
       <div class="section-heading">
         <div><p class="eyebrow">PUBLISHED WORKS</p><h2 id="series-works-title">本站已發布作品</h2></div>
@@ -106,4 +126,8 @@ const structuredData = [
   .series-stable-id span { color: #68686f; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
   .series-source-name b { font-weight: 700; }
   .series-stable-id code { overflow-wrap: anywhere; font-size: .9rem; }
+  .official-series { margin: 22px 0; padding: 16px 18px; border: 1px solid #e3e3e8; border-radius: 12px; }
+  .official-series h2 { margin: 0 0 10px; font-size: 1.05rem; }
+  .official-series-counts, .official-series-examples { margin: 8px 0; padding-left: 1.2em; }
+  .official-series-counts b { display: block; }
 </style>
