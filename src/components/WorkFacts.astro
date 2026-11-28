@@ -52,7 +52,7 @@ const seriesFallback = review.data.officialSeriesUnlisted
 const performerSuffix = [review.data.performerNameJa, review.data.performerRomaji].filter(Boolean).join('／');
 const officialSourceItems = [
   ...(review.data.officialSources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: item.checkedAt})),
-  ...(official?.sources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: new Date(`${item.checked_at}T00:00:00+08:00`)})),
+  ...(official?.sources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: new Date(`${item.checked_at}T12:00:00Z`)})),
 ];
 const pendingLabels: Record<string, string> = {title_ja: '日文原題', performers_ja: '演員日文名', dates: '日期', runtimes: '片長', director: '導演', series: '系列'};
 const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field]).filter(Boolean).join('、');
