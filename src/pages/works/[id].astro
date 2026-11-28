@@ -75,6 +75,7 @@ const articleLabel = evidence.evidence_level === 'DISTRIBUTED_SAMPLE' ? '影片�
 // Approved Markdown owns the work H1, article H2, lead and body. Source Record
 // keeps the original source name and URL; Movie Master projects card titles.
 const lead = review.data.shortReview;
+const titleJa = review.data.originalTitleJa || review.data.officialTitleJa;
 const metaDescription = isSelectionAnalysis ? lead : `${review.data.id}｜${lead}`;
 const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(review.data.sourceTitle)
   && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(review.data.sourceTitle)
@@ -160,7 +161,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <div class="work-hero-copy">
         <p class="work-identity"><span class="mono-value">{review.data.id}</span><span class="work-material-label">{articleLabel}</span></p>
         <h1>{heading}</h1>
-        {review.data.originalTitleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{review.data.originalTitleJa}</b></p>}
+        {titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{review.data.sourceTitle}</b></p>}
         <p class="lead">{lead}</p>
