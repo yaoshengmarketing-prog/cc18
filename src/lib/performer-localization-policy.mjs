@@ -17,6 +17,78 @@ const equivalentName = (left, right) => (
   typeof left === 'string' && typeof right === 'string' && left.normalize('NFKC') === right.normalize('NFKC')
 );
 
+
+const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/u;
+const YEAR_MONTH_PATTERN = /^\d{4}-\d{2}$/u;
+const DATE_TYPES = new Set(['dvd_release', 'distribution_start', 'official_release']);
+const httpsUrl = (value, label) => {
+  const raw = text(value, label);
+  let url;
+  try { url = new URL(raw); } catch { throw new Error(`${label} must be an absolute URL`); }
+  if (url.protocol !== 'https:') throw new Error(`${label} must use https`);
+  return raw;
+};
+const optionalDate = (value, pattern, label) => {
+  if (value === null || value === undefined) return null;
+  if (typeof value !== 'string' || !pattern.test(value)) throw new Error(`${label} must match ${pattern}`);
+  return value;
+};
+const profileSource = (source, label) => ({
+  label: text(source?.label, `${label} label`),
+  url: httpsUrl(source?.url, `${label} url`),
+  ...(source?.checked_at === undefined ? {} : {checked_at: optionalDate(source.checked_at, DATE_PATTERN, `${label} checked_at`)}),
+});
+
+// Optional, source-attributed profile facts, kept in data/localization/performer-profiles.json
+// (keyed by stable actor ID) so they never alter identity, display names or the Search index. Every fact needs its own public source URL;
+// unknown values stay null and are rendered as "pending", never guessed.
+export const validatePerformerProfile = (profile, id) => {
+  if (profile === undefined || profile === null) return null;
+  if (typeof profile !== 'object' || Array.isArray(profile)) throw new Error(`${id}: profile must be an object`);
+  const out = {
+    name_ja: text(profile.name_ja ?? null, `${id} profile.name_ja`, {nullable: true}),
+    name_romaji: text(profile.name_romaji ?? null, `${id} profile.name_romaji`, {nullable: true}),
+    name_source: profile.name_source ? profileSource(profile.name_source, `${id} profile.name_source`) : null,
+    debut: null,
+    debut_work: null,
+    exclusive_studio: null,
+    checked_at: optionalDate(profile.checked_at, DATE_PATTERN, `${id} profile.checked_at`),
+  };
+  if ((out.name_ja || out.name_romaji) && !out.name_source) throw new Error(`${id}: profile names require name_source`);
+  if (profile.debut) {
+    const debut = profile.debut;
+    out.debut = {
+      year_month: optionalDate(debut.year_month, YEAR_MONTH_PATTERN, `${id} profile.debut.year_month`),
+      studio: text(debut.studio ?? null, `${id} profile.debut.studio`, {nullable: true}),
+      source: profileSource(debut.source, `${id} profile.debut.source`),
+    };
+    if (!out.debut.year_month) throw new Error(`${id}: profile.debut requires year_month`);
+  }
+  if (profile.debut_work) {
+    const work = profile.debut_work;
+    const type = text(work.release_date_type, `${id} profile.debut_work.release_date_type`);
+    if (!DATE_TYPES.has(type)) throw new Error(`${id}: unsupported debut_work release_date_type ${type}`);
+    out.debut_work = {
+      catalog_code: text(work.catalog_code, `${id} profile.debut_work.catalog_code`),
+      title_ja: text(work.title_ja ?? null, `${id} profile.debut_work.title_ja`, {nullable: true}),
+      release_date: optionalDate(work.release_date, DATE_PATTERN, `${id} profile.debut_work.release_date`),
+      release_date_type: type,
+      source: profileSource(work.source, `${id} profile.debut_work.source`),
+      cross_checks: (work.cross_checks ?? []).map((item, index) => profileSource(item, `${id} profile.debut_work.cross_checks[${index}]`)),
+    };
+  }
+  if (profile.exclusive_studio) {
+    const studio = profile.exclusive_studio;
+    out.exclusive_studio = {
+      name: text(studio.name, `${id} profile.exclusive_studio.name`),
+      from: optionalDate(studio.from ?? null, YEAR_MONTH_PATTERN, `${id} profile.exclusive_studio.from`),
+      to: optionalDate(studio.to ?? null, YEAR_MONTH_PATTERN, `${id} profile.exclusive_studio.to`),
+      source: profileSource(studio.source, `${id} profile.exclusive_studio.source`),
+    };
+  }
+  return out;
+};
+
 export const validatePerformerLocalizationRecord = (record) => {
   const id = record?.source_actor_id;
   parsePerformerStableId(id);
@@ -130,4 +202,17 @@ export const resolvePerformerDisplayRecord = ({stablePerformerId, sourceName, lo
     primary_display_name: canonicalSourceName,
     schema_alternate_names: [],
   };
+};
+
+export const buildPerformerProfileMap = (profiles) => {
+  if (!Array.isArray(profiles?.profiles)) throw new Error('Performer profiles must contain a profiles array');
+  const result = new Map();
+  for (const raw of profiles.profiles) {
+    const id = raw?.source_actor_id;
+    parsePerformerStableId(id);
+    if (result.has(id)) throw new Error(`Duplicate performer profile: ${id}`);
+    const {source_actor_id: _id, ...body} = raw;
+    result.set(id, validatePerformerProfile(body, id));
+  }
+  return result;
 };
