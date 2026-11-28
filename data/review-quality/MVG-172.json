@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MVG-172",
-  "review_sha256": "edf2981d919ec0782149b790d9088428873a38cc1b3189336244acf43f63bfe4",
-  "selected_thesis": "鳥羽いく的企劃呈現與觀看取向",
+  "review_sha256": "aee478cf5500687b91f62bcfe9f574d58ca363fa002ff1c94e933495ed70cb2c",
+  "selected_thesis": "宅居與公開羞恥",
   "title_basis": {
     "performer": "鳥羽いく",
     "signals": [
@@ -24,7 +24,7 @@
     ],
     "primary_theme": "鳥羽いく",
     "presentation_feature": "鳥羽郁",
-    "editorial_judgment": "鳥羽いく的企劃呈現與觀看取向",
+    "editorial_judgment": "宅居與公開羞恥",
     "source_keywords": [
       "鳥羽いく",
       "鳥羽郁",
@@ -34,69 +34,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：鳥羽いく",
-      "supports": "這項可追溯來源訊號支持文章以「鳥羽いく」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVG-172.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVG-172.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：鳥羽郁",
-      "supports": "這項可追溯來源訊號支持文章以「鳥羽郁」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：独占配信",
-      "supports": "這項可追溯來源訊號支持文章以「独占配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MVG-172.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-07T16:00:00.000Z",

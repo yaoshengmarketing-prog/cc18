@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MVSD-706",
-  "review_sha256": "ac4d491c1655f8d139771f0a47f2da6169a0cf123bc11e6c514d392d67d4f46b",
-  "selected_thesis": "持野蓬的企劃呈現與觀看取向",
+  "review_sha256": "c43d73bb42a1079f39738d77ddfbc89f18eef77d3645bdec6592f46001421adf",
+  "selected_thesis": "居家沙龍與鄰居設局",
   "title_basis": {
     "performer": "持野蓬",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "持野蓬",
     "presentation_feature": "人妻自宅沙龍",
-    "editorial_judgment": "持野蓬的企劃呈現與觀看取向",
+    "editorial_judgment": "居家沙龍與鄰居設局",
     "source_keywords": [
       "持野蓬",
       "人妻自宅沙龍",
@@ -40,69 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：持野蓬",
-      "supports": "這項可追溯來源訊號支持文章以「持野蓬」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVSD-706.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：人妻自宅沙龍",
-      "supports": "這項可追溯來源訊號支持文章以「人妻自宅沙龍」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVSD-706.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：人妻自宅沙龍",
-      "supports": "這項可追溯來源訊號支持文章以「人妻自宅沙龍」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MVSD-706.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.58,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 9,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 9,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-20T16:00:00.000Z"

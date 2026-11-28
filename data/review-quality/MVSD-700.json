@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MVSD-700",
-  "review_sha256": "6a5bb12108af36123e238d2cfdc4c031d1eb7ec43b2de94f08d6f74e27ca48b4",
-  "selected_thesis": "辣妹風格的企劃呈現與觀看取向",
+  "review_sha256": "60ccfe8297c4d6bcb297496db1afa1e2a86369a615b808d9efd1e3129a374231",
+  "selected_thesis": "藥物與辣妹企劃",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -19,7 +19,7 @@
     ],
     "primary_theme": "OD",
     "presentation_feature": "辣妹",
-    "editorial_judgment": "辣妹風格的企劃呈現與觀看取向",
+    "editorial_judgment": "藥物與辣妹企劃",
     "source_keywords": [
       "OD",
       "辣妹"
@@ -28,69 +28,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "presentation：辣妹風格",
-      "supports": "這項可追溯來源訊號支持文章以「辣妹風格」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVSD-700.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MVSD-700.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：OD",
-      "supports": "這項可追溯來源訊號支持文章以「OD」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：辣妹",
-      "supports": "這項可追溯來源訊號支持文章以「辣妹」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：アクメ・オーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「アクメ・オーガズム」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：独占配信",
-      "supports": "這項可追溯來源訊號支持文章以「独占配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MVSD-700.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-18T16:00:00.000Z"

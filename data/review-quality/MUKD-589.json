@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MUKD-589",
-  "review_sha256": "86d1ae6cf10c69f5bc9b4295d0c8b628881877b550cbcdbb133d0c1f94f1a2c9",
-  "selected_thesis": "MUKD-589 的可選性主要來自「w喉奥肉便器」這個強辨識系列概念，配合雙演員名單與鮮明來源標籤，形成一部賣點集中、企劃感先行的展示型作品。",
+  "review_sha256": "b90fca64ff820b42835ee13df728fa02d6f396725b326bc524a4111234e64916",
+  "selected_thesis": "募款指控與雙人設定",
   "title_basis": {
     "performer": "斉藤帆夏、桃瀨日葵",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "斉藤帆夏",
     "presentation_feature": "w喉奥肉便器",
-    "editorial_judgment": "以公開資料可確認的企劃名、雙演員名單與來源標籤為主，判斷這部作品更像是設定先行的系列展示型選片，而不是依賴已驗證劇情細節的故事片。",
+    "editorial_judgment": "募款指控與雙人設定",
     "source_keywords": [
       "斉藤帆夏",
       "w喉奥肉便器",
@@ -39,28 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開資料同時列出兩位演員斉藤帆夏、桃瀨日葵，且系列名與核心概念都指向「w喉奥肉便器」，可支持本作以雙人企劃與系列概念作為主要選片入口。",
       "basis": "public_source",
-      "signal": "w喉奥肉便器"
+      "signal": "data/source-records/MUKD-589.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "topic_elements 提供「美少女」「巨乳」「中出」「淫亂・過激系」等來源標籤，說明公開宣傳重點明確偏向強企劃、強刺激的類型辨識。",
       "basis": "public_source",
-      "signal": "美少女"
+      "signal": "data/source-records/MUKD-589.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "creative_seed_brief 的來源摘錄包含「侵吞捐款的慈善诈骗少女」，可作為角色設定的公開線索，但不足以延伸出完整劇情。",
       "basis": "public_source",
-      "signal": "侵吞捐款的慈善詐騙少女"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開標示含「720p／HD／独占配信」，這些資訊能補充發行與呈現面向，但不足以取代企劃概念本身成為選片核心。",
-      "basis": "public_source",
-      "signal": "高畫質獨家配信"
+      "signal": "data/source-records/MUKD-589.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -69,7 +63,18 @@
     "未推定兩位演員在片中的具體角色分工、主導權轉移或互動模式。",
     "未以 HD、独占配信 等發行資訊取代作品主題判斷。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-01T16:00:00.000Z"

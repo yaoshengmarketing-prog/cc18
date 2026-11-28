@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MUDR-409",
-  "review_sha256": "ebcce1e6576399d7d27801b32530f7f8001188a13b1a480293c27aa698a878dd",
-  "selected_thesis": "這不是靠已知複雜劇情取勝的作品，而是以「要好女孩子4人的故事」為核心，把美少女、巨乳與亂交等標籤整合成一個四人企劃感明確的選片。",
+  "review_sha256": "7aa8cb4e36e7846cdb133454f54390d46fc8382e489f087cee7253bbf5023039",
+  "selected_thesis": "四人留宿與友誼",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "要好女孩子4人的故事",
     "presentation_feature": "美少女",
-    "editorial_judgment": "以片名直接揭示的「要好女孩子4人的故事」為主軸，將本作定位成四人組合企劃先行、角色配置感重於已知劇情細節的選片。",
+    "editorial_judgment": "四人留宿與友誼",
     "source_keywords": [
       "要好女孩子4人的故事",
       "美少女",
@@ -39,34 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "片名直接給出「要好女孩子4人的故事」，可作為本作最核心的企劃辨識點，說明選片時應先從四人組合與整體設定理解作品。",
       "basis": "public_source",
-      "signal": "要好女孩子4人的故事"
+      "signal": "data/source-records/MUDR-409.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤包含「美少女」，可確認作品在角色形象上的主打方向之一是青春感與外型設定。",
       "basis": "public_source",
-      "signal": "美少女"
+      "signal": "data/source-records/MUDR-409.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤包含「巨乳」，可確認這是作品在身體條件上的明確賣點之一。",
       "basis": "public_source",
-      "signal": "巨乳"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開標籤包含「亂交」，可確認成人主題偏向群體互動類型；但公開資料不足以進一步判定具體關係、進程或場面安排。",
-      "basis": "public_source",
-      "signal": "亂交"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開資訊另列「高畫質」「720p」「獨家配信」，可作為平台呈現規格與發行方式的補充，但不足以取代企劃本身成為主評論焦點。",
-      "basis": "public_source",
-      "signal": "高畫質／720p／獨家配信"
+      "signal": "data/source-records/MUDR-409.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -76,7 +64,18 @@
     "演員姓名、真實身分、年齡與私生活資訊",
     "鏡位、剪輯、聲音、配樂、表情、肢體語言與演技評價"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-01T16:00:00.000Z"

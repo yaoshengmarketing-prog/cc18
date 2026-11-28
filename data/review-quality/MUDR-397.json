@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MUDR-397",
-  "review_sha256": "df5d5fe2c47a6c64144e0c3f149a995ac92fce38c7bd54e74249f25bbbc8ed23",
-  "selected_thesis": "高畫質的企劃呈現與觀看取向",
+  "review_sha256": "f10085f8cb4d465a6b87e322a57a4009f286a488c5e3de18b1064cf903ce4a9d",
+  "selected_thesis": "攝影邀約與制服扮演",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -24,7 +24,7 @@
     ],
     "primary_theme": "發現大人的玩具了",
     "presentation_feature": "中出",
-    "editorial_judgment": "高畫質的企劃呈現與觀看取向",
+    "editorial_judgment": "攝影邀約與制服扮演",
     "source_keywords": [
       "發現大人的玩具了",
       "中出",
@@ -34,69 +34,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "把她帶到攝影棚，首先遞給她準備好的制服Cosplay服裝…我忍不住突然與她深情接吻。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/MUDR-397.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "我再也忍不住，在拍攝前就立刻將她壓在身下進行播種。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/MUDR-397.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：發現大人的玩具了",
-      "supports": "這項可追溯來源訊號支持文章以「發現大人的玩具了」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：アクメ・オーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「アクメ・オーガズム」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：独占配信",
-      "supports": "這項可追溯來源訊號支持文章以「独占配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MUDR-397.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-17T16:00:00.000Z"

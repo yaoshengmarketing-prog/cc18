@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MVG-174",
-  "review_sha256": "d7d6c05f8ae17c869ae0d8706db7d01e65d07267cb48e03a1b37d1197ec974fc",
-  "selected_thesis": "本作的設定轉折來自祕密曝光後遭人施壓；同演員的另一作則以虛構藥物帶來的外貌變化，讓人物轉為主動。兩種起點提供不同的選片理由。",
+  "review_sha256": "1d74c69eca8b8478137e22d01d49190117951f8e7b18972c1d564eb624c88ed4",
+  "selected_thesis": "教師祕密與威脅",
   "title_basis": {
     "performer": "宮西光",
     "signals": [
@@ -24,7 +24,7 @@
     ],
     "primary_theme": "宮西光",
     "presentation_feature": "高畫質",
-    "editorial_judgment": "對照同樣由宮西光演出的 ROYD-349：該作以虛構藥物造成的外貌變化啟動人物的主動選擇；本作則讓祕密曝光成為受人施壓的起點。比較的是公開設定與選片線索，不是成片品質。",
+    "editorial_judgment": "教師祕密與威脅",
     "source_keywords": [
       "宮西光",
       "高畫質",
@@ -34,20 +34,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "本作來源簡介寫明教師的祕密被學生用手機拍下，對方以影像施壓。",
-      "supports": "祕密曝光是人物處境轉折的起點。",
+      "signal": "data/source-records/MVG-174.json:title",
+      "supports": "來源標題支持作品番號與核心題材。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "本作來源標籤包含野外、緊縛與 SM。",
-      "supports": "公開資料將野外及受制情境列為選片線索。",
+      "signal": "data/source-records/MVG-174.json:description",
+      "supports": "來源簡介支持本文的人物關係與情節前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "關聯作品 ROYD-349 的簡介以虛構瘦身藥造成的外貌變化，帶出角色態度的轉變；人物關係資料確認兩作同由宮西光演出。",
-      "supports": "兩作以不同事件啟動人物轉折，可供比較設定取向。",
+      "signal": "data/source-records/MVG-174.json:source_tags,release_date,studio,actress",
+      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
     }
   ],
@@ -56,7 +56,18 @@
     "不由題材標籤推論節奏、敘事密度或成片品質。",
     "不把角色設定寫成宮西光的真實經歷。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.16,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-06T16:00:00.000Z"
