@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FTKD-041",
-  "review_sha256": "1ff94d3d28640744f2b12943a7e0e1e56ddd3c7f9ca991323e641e931089c3ed",
-  "selected_thesis": "來源資料可確認本作以「真人化】我,還喜歡著你喔」作為主要作品線索。",
+  "review_sha256": "a233b6ccae2b40950e151e132001d7d979e244d04ea4bd6e6f675e4522c59be1",
+  "selected_thesis": "先前拒絕告白與多年後的再度相遇，構成來源的關係反轉。",
   "title_basis": {
     "performer": "糸井瑠花",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "糸井瑠花",
+    "primary_theme": "舊同學多年後再次相遇",
     "presentation_feature": "真人化】我,還喜歡著你喔",
-    "editorial_judgment": "來源資料可確認本作以「真人化】我,還喜歡著你喔」作為主要作品線索。",
+    "editorial_judgment": "先前拒絕告白與多年後的再度相遇，構成來源的關係反轉。",
     "source_keywords": [
       "糸井瑠花",
       "真人化】我,還喜歡著你喔",
@@ -40,33 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：糸井瑠花",
-      "supports": "這項可追溯來源訊號支持文章以「糸井瑠花」作為選片辨識與標題依據。",
+      "signal": "【真人化】我,還喜歡著你喔。～曾經甩掉的同級生變成清新爆乳寫真偶像,誘惑已有女友的我,逆NTR偷情性交～",
+      "supports": "FTKD-041 以多年後重逢的舊同學與已有伴侶的選擇衝突為主軸，適合偏好舊情再起劇情的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "被叫做「地味澄」而受到嘲笑,不起眼的女生「三澄汐里」向我告白,我卻因為在意周圍的目光拒絕了她。數年後,脫胎換骨變可愛的三澄,靠網路活動和泳裝偶像活躍,成了男生們注目的焦點……。和這",
+      "supports": "先前拒絕告白與多年後的再度相遇，構成來源的關係反轉。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：真人化】我,還喜歡著你喔",
-      "supports": "這項可追溯來源訊號支持文章以「真人化】我,還喜歡著你喔」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
+      "signal": "720p",
+      "supports": "唯一畫質標籤無法描述舊情、伴侶或真人化設定。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FNS-244",
-  "review_sha256": "25b9670364790ade37f9f81525a4976b503b0f65b3e4fe3456a789c19be24ea5",
-  "selected_thesis": "來源資料可確認本作以「樸素OL後輩的屁股太大了」作為主要作品線索。",
+  "review_sha256": "76a7612f3531894e4c8dd2588d446023d86764ee4ee99149bef88505a7dba96f",
+  "selected_thesis": "工作時的寡言形象與借宿家中的轉折，比來源的外觀宣傳詞更能區分作品。",
   "title_basis": {
     "performer": "神喜ミア",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "神喜ミア",
+    "primary_theme": "聚餐後借宿職場後輩家",
     "presentation_feature": "樸素OL後輩的屁股太大了",
-    "editorial_judgment": "來源資料可確認本作以「樸素OL後輩的屁股太大了」作為主要作品線索。",
+    "editorial_judgment": "工作時的寡言形象與借宿家中的轉折，比來源的外觀宣傳詞更能區分作品。",
     "source_keywords": [
       "神喜ミア",
       "樸素OL後輩的屁股太大了",
@@ -40,57 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：神喜ミア",
-      "supports": "這項可追溯來源訊號支持文章以「神喜ミア」作為選片辨識與標題依據。",
+      "signal": "樸素OL後輩的屁股太大了，忍不住從後面猛幹 神喜美亞",
+      "supports": "FNS-244 以職場前後輩在公司聚餐後錯過末班車為轉折，適合偏好日常職場關係劇情的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "樸素寡言但認真工作的後輩OL神喜美亞，她那碩大的屁股讓我總是心癢難耐。在公司裡，她穿著短得毫無防備的緊身裙工作，那副模樣總是讓我看得出神。不知道她是否察覺到了我的目光，總是對我微笑",
+      "supports": "工作時的寡言形象與借宿家中的轉折，比來源的外觀宣傳詞更能區分作品。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：樸素OL後輩的屁股太大了",
-      "supports": "這項可追溯來源訊號支持文章以「樸素OL後輩的屁股太大了」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：OL",
-      "supports": "這項可追溯來源訊號支持文章以「OL」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
+      "signal": "AV女優片 / 騎乘位 / OL / 巨尻 / 720p / HD / めがね",
+      "supports": "OL 與眼鏡標籤支持職場人物形象，沒有涵蓋聚餐後的事件。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.125,
+    "source_fidelity": 9,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z"
