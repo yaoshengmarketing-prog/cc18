@@ -48,12 +48,13 @@ async function getHtml(url) {
   return null;
 }
 
-function parseEight($) {
+export function parseEight($) {
   const out = {title: $('.p-workPage__title').first().text().trim(), rows: {}};
   $('.p-workPage__table > .item').each((_, row) => {
     const label = $(row).children('.th').text().trim();
     const items = [];
-    $(row).children('.td').find('.item').each((__, item) => {
+    // Some studio pages (e.g. OPPAI シリーズ row) put the .item beside an empty .td instead of inside it.
+    $(row).find('.item').each((__, item) => {
       const version = $(item).find('.c-tag02').first().text().trim() || null;
       const text = ($(item).find('a.c-tag').first().text() || $(item).find('p').first().clone().children().remove().end().text()).trim();
       items.push({version, text, href: $(item).find('a').attr('href') ?? null});
