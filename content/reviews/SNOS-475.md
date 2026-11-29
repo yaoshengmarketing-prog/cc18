@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源簡介支持本篇的選片切角：以同演員作品作對照，指出本作的重心是前輩與後輩的互動設定，而非關聯作品所主打的 AI 挑戰企劃。"
   dataCompleteness:
     score: 6
-    reason: "來源列有日期、演員與未列系列；已核實版本片長未見。"
+    reason: "來源有演員與簡介，S1 官方頁列發售日、DVD 150 分鐘及導演。"
   performerDistinctiveness:
     score: 7
     reason: "村上悠華有署名；可與本站相關作品對照公開前提。"
@@ -80,8 +80,8 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據已核對的<a href="https://cc18.tv/player.php?uuid=m0521Ira726&amp;cat=19">本作來源快照</a>與<a href="https://cc18.tv/player.php?uuid=viWpLaXv7L&amp;cat=19">同演員關聯作品來源快照</a>。外部頁面此次無法開啟；比較僅涉及公開簡介中的角色與企劃設定，未使用影片抽樣。
+本文依據<a href="https://cc18.tv/player.php?uuid=m0521Ira726&amp;cat=19">本作來源頁</a>與<a href="https://cc18.tv/player.php?uuid=viWpLaXv7L&amp;cat=19">同演員作品來源頁</a>的公開簡介，比較角色與企劃設定；版本資料另見下方 S1 官方頁。
 
 ## 作品資料與核對
 
-番號 SNOS-475（另可搜尋 SNOS475、snos-475）；來源原題「打工的前輩總是愛開玩笑地對我進行逆性騷擾！雖然很窩囊但還是勃起了，結果被她弄到不斷射精的我。 村上悠華」。來源演員署名：村上悠華；片商：S1 Style；系列欄：來源未列系列；來源檔日期：2026-11-20（官方發售日 2026-11-24）。來源未提供已核實版本的片長。來源原文標籤：AV女優片、口交、騎乘位、癡女、美少女、親吻、720p、独占配信、HD、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=m0521Ira726&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-28669/)與[編輯方法](/method/)。
+番號 SNOS-475；演員村上悠華，片商 S1 Style；官方系列欄未列。來源檔日期 2026-11-20，S1 官方發售日 2026-11-24、DVD 片長 150 分鐘、導演前田文豪。原題與完整標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=m0521Ira726&cat=19)，版本欄位見[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS475)；站內可查[演員收錄頁](/actresses/cc18-tv-actor-28669/)與[編輯方法](/method/)。

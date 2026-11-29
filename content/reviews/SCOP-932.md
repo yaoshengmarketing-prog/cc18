@@ -76,7 +76,7 @@ featured: false
 
 ## 作品資料
 
-番號 SCOP-932，2026 年 11 月 7 日發行；來源系列原名及完整原始標題見作品資料區。「OL」標籤可連回房產工作設定，全部來源標籤亦保留在資料區。[來源作品頁](https://cc18.tv/player.php?uuid=wlwVVR6HwdH&cat=19)可供對照。番號也可查 SCOP932、scop-932、scop932；這些只是機械變體，不是其他平台編號。
+番號 SCOP-932；來源檔日期為 2026 年 11 月 7 日，既有商品資料列官方發售日 2026-11-10、片長 145 分鐘、導演 K太郎。來源系列原名及完整原始標題見作品資料區；「OL」標籤可連回房產工作設定。資料依[來源作品頁](https://cc18.tv/player.php?uuid=wlwVVR6HwdH&cat=19)及[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=scop932/)核對。
 
 ## 本站收錄時間軸與比較
 

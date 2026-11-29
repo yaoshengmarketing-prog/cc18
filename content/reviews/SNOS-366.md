@@ -25,14 +25,14 @@ heroUrl: /media/works/2026/10/SNOS-366/hero-v1.jpg
 videoUrl: /media/works/2026/10/SNOS-366/vertical-v1.mp4
 shortReview: "來源簡介給了這部作品一個具體起點：為下個月的婚禮矯正駝背。值得留意的是，宣傳如何把教練的身體指導寫成關係越界的轉折；成片如何呈現，仍不能由簡介判定。"
 editorialAngle: "以婚禮前的姿態矯正作為選片入口，分析瑜伽教練的專業指導如何在來源宣傳中變成越界理由，並與同人物 ID 作品 SNOS-372 的義姊照顧設定比較。比較對象是兩份文案，並非兩部成片的表演。"
-shortBodyReason: "來源未提供可核實的版本片長與官方系列；同演員可比作品有角色關係差異，但不足以延伸成成片比較。"
+shortBodyReason: "來源簡介足以比較人物關係；正文只討論可核對的設定，沒有成片觀察可供延伸。"
 selectionScores:
   topicClarity:
     score: 9
     reason: "婚禮前矯正駝背與瑜伽教練的指導關係寫得具體。"
   dataCompleteness:
     score: 7
-    reason: "有情節簡介與來源標籤，缺版本片長及日期類型。"
+    reason: "有情節簡介、來源標籤及官方 DVD 片長；來源檔日期的類型仍未核實。"
   performerDistinctiveness:
     score: 7
     reason: "SNOS-372 的義姊照顧設定可與本作教練學員關係區分。"
@@ -82,4 +82,4 @@ SNOS-366 的演員欄列清原美優，片商為 S1 Style。來源簡介讓角�
 
 ## 作品資料與出處
 
-番號 SNOS-366（SNOS366、snos-366、snos366）；演員欄清原美優；片商 S1 Style；來源未列系列。來源檔日期 2026-10-09，官方發售日 2026-10-13；版本片長未列。來源原文標籤及原題見作品資料區，設定依[來源作品頁](https://cc18.tv/player.php?uuid=rs29ifxp43t&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 SNOS-366（SNOS366、snos-366、snos366）；演員欄清原美優；片商 S1 Style；官方系列欄未列。來源檔日期 2026-10-09，S1 官方發售日 2026-10-13，DVD 片長 120 分鐘，導演署名イナバール。來源原文標籤及原題見作品資料區，設定依[來源作品頁](https://cc18.tv/player.php?uuid=rs29ifxp43t&cat=19)，版本資料依[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS366)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
