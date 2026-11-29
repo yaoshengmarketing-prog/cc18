@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源標題與簡介指向那津乃千奈美的美容室設定由免費體驗轉為受制於店主。"
   dataCompleteness:
     score: 8
-    reason: "來源列有演員、列有片商、列有系列；發行日與標籤可核對。"
+    reason: "來源列有演員、列有片商、列有系列；來源紀錄日期與標籤可核對。"
   performerDistinctiveness:
     score: 7
     reason: "可按站內相同演員的公開設定比較；不推測實際表演。"
@@ -78,7 +78,7 @@ featured: false
 
 ## 作品資料
 
-番號 NACT-198，2026 年 10 月 20 日發行；來源系列為「快楽エステルーム」。來源標籤含「窈窕」、「美容院」、「貧乳」；完整原始標題與標籤留在作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=2sPEn_SVu6h&cat=19)可供對照。番號也可查 NACT198、nact-198、nact198；這些只是機械變體，不是其他平台編號。
+番號 NACT-198；演員那津乃ちなみ；片商プラネットプラス。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact198/)列官方發售日 2026 年 10 月 20 日、片長 123 分鐘、導演 NAGARE、系列「快楽エステルーム」。本次尚未讀到片商官方作品頁，日期與片長以標明來源的 FANZA 商品頁為準。來源標籤含「窈窕」、「美容院」、「貧乳」；完整原始標題與標籤留在作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=2sPEn_SVu6h&cat=19)可供對照。番號也可查 NACT198、nact-198、nact198；這些只是機械變體，不是其他平台編號。
 
 ## 本站收錄時間軸與比較
 
