@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IPZZ-941",
-  "review_sha256": "8e6cb4a96f8e29a91a1a0b0b08788bdca4b9feb72a6f0ba4cf4594deba16bd77",
-  "selected_thesis": "來源從三人友誼、住院消息及暗戀對象和友人交往轉向報復；強迫情節是風險核心，不能美化為戀愛競爭。",
+  "review_sha256": "9fb331c77bc41f89ae74d4cdcba847bb692bc4df4fad986ed520f03375dce3f6",
+  "selected_thesis": "病房揭露的三人關係",
   "title_basis": {
     "performer": "花咲澪",
     "signals": [
@@ -12,54 +12,36 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "黑化後的我趁死黨住院期間",
-        "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "病房揭露的三人關係",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "花咲澪",
-    "presentation_feature": "黑化後的我趁死黨住院期間",
-    "editorial_judgment": "來源資料可確認本作以「黑化後的我趁死黨住院期間」作為主要作品線索。",
+    "primary_theme": "病房揭露的三人關係",
+    "presentation_feature": "病房揭露的三人關係",
+    "editorial_judgment": "想看三人關係因秘密交往而失衡的讀者可先看本作；想避開報復與脅迫前提者應排除。",
     "source_keywords": [
       "花咲澪",
-      "黑化後的我趁死黨住院期間",
-      "高畫質",
-      "獨家配信"
+      "病房揭露的三人關係"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "title：我暗戀的打工同事澪小姐竟然背叛我跟死黨交往！黑化後的我趁死黨住院期間，將禁慾到發癢的她徹底強姦，把她調教成沒有我就活不下去的肉便器！ 花咲澪",
-      "supports": "來源題名支持本篇以「友情與嫉妒引發的報復劇情」作為選片主軸。",
+      "signal": "source-records/IPZZ-941.json title：我暗戀的打工同事澪小姐竟然背叛我跟死黨交往！黑化後的我趁死黨住院期間，將禁慾到發癢的她徹底強姦，把她調教成沒有我就活不下去的肉便器！ 花咲澪",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "release_date：2026-09-04",
-      "supports": "來源發行日支持本站時間軸排序。",
+      "signal": "source-records/IPZZ-941.json description：我原以為我們三人的友情會永遠持續下去… 聽說青梅竹馬兼死黨的「拓也」因為機車事故住院，我前往探病，卻在那裡偶然目擊到了令人震驚的一幕——。 在同一家咖啡廳打工、",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "studio：IDEA POCKET",
-      "supports": "來源片商欄支持同片商比較範圍。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "description：我原以為我們三人的友情會永遠持續下去… 聽說青梅竹馬兼死黨的「拓也」因為機車事故住院，我前往探病，卻",
-      "supports": "來源簡介支持對人物或企劃設定的中性摘要。",
+      "signal": "data/official-facts/IPZZ-941.json：https://ideapocket.com/works/detail/IPZZ941",
+      "supports": "支持官方版本資料。",
       "observation_refs": []
     }
   ],

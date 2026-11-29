@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SNOS-330",
-  "review_sha256": "75202e0b2a0586ec4ff5c28cc4e510349a2bbc7fc6fe838fb61dd07487b0e765",
-  "selected_thesis": "白石透羽的企劃呈現與觀看取向",
+  "review_sha256": "11c82aba6e33ba925f20c1d3d6336ca9b5156058e0d8418f0ae590e6e841f3b1",
+  "selected_thesis": "博多偶像候選人的放送事故企劃",
   "title_basis": {
     "performer": "白石透羽",
     "signals": [
@@ -12,84 +12,36 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "要出來了",
-        "source_field": "title"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "博多偶像候選人的放送事故企劃",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "白石透羽",
-    "presentation_feature": "要出來了",
-    "editorial_judgment": "白石透羽的企劃呈現與觀看取向",
+    "primary_theme": "博多偶像候選人的放送事故企劃",
+    "presentation_feature": "博多偶像候選人的放送事故企劃",
+    "editorial_judgment": "若想按鮮明的單一宣傳概念挑片，可先看本作；若期待人物關係逐步改變，公開簡介給出的依據較少。",
     "source_keywords": [
       "白石透羽",
-      "要出來了",
-      "AV女優片"
+      "博多偶像候選人的放送事故企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：白石透羽",
-      "supports": "這項可追溯來源訊號支持文章以「白石透羽」作為選片辨識與標題依據。",
+      "signal": "source-records/SNOS-330.json title：「要出來了…吶，要出來了…小穴裡的潮水止不住啊…（汗）」【放送事故】博多偶像候選生首次羞澀超漏尿超潮吹…明明是偶像。 白石透羽",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "source-records/SNOS-330.json description：傳說中的博多偶像 這次竟然大量漏尿！？ 曾在哪裡聽過的傳聞 「偶像是不會上廁所的，因為是偶像嘛」 當然，漏尿這種事是不可能的。 但這次，我們要讓傳說中的博多偶像",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：要出來了",
-      "supports": "這項可追溯來源訊號支持文章以「要出來了」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/official-facts/SNOS-330.json：https://s1s1s1.com/works/detail/SNOS330",
+      "supports": "支持官方版本資料。",
       "observation_refs": []
     }
   ],
