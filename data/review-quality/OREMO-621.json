@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "OREMO-621",
-  "review_sha256": "ad493ad5b6608b77e1895027d6206f9f1b01ccaa92d89dfc8599d41b0cd79bfb",
-  "selected_thesis": "S桑以「大姐」及帶問號的「前辣妹」作人物介紹",
+  "review_sha256": "d1c7a80ceb3f73d32140b01f1ed9885e1c46a659eac9d52ebc9bc76ead7d19f8",
+  "selected_thesis": "短簡介用「大姐」定位 S 桑，又用「前辣妹？」保留過去身分的疑問；無法由此確認真實經歷。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "獨家",
     "presentation_feature": "素人企劃",
-    "editorial_judgment": "從「大姐」與「前辣妹？」的並置切入，分析來源如何用稱呼和問號建立人物形象，並保留未經證實的部分。",
+    "editorial_judgment": "短簡介用「大姐」定位 S 桑，又用「前辣妹？」保留過去身分的疑問；無法由此確認真實經歷。",
     "source_keywords": [
       "獨家",
       "素人企劃",
@@ -41,19 +41,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/OREMO-621.json:title",
-      "supports": "來源標題支持以 OREMO-621 識別本作與主要題材。",
+      "supports": "標題與簡介都用「大姐」及「前辣妹？」介紹 S 桑。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/OREMO-621.json:description",
-      "supports": "來源簡介支持本文對「S桑以「大姐」及帶問號的「前辣妹」作人物介紹」的判讀。",
+      "supports": "短簡介沒有確認「前辣妹」是否為真實經歷。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/OREMO-621.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/OREMO-621.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源沒有列具名演員或片商，標籤只提供分類。",
       "observation_refs": []
     }
   ],

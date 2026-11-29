@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "PPV-4963928",
-  "review_sha256": "7450f45cb281ee9e037381f2a561ea0f16ae5d37fd0d6c0b6d7a2449b5ac9e86",
-  "selected_thesis": "來源資料可確認本作以「獨家」作為主要作品線索。",
+  "review_sha256": "39f1936a9937c3f2fc45fb3c4e03635bb25e3062b10704041a29d07978c67f1d",
+  "selected_thesis": "來源標題稱人物 25 歲，標籤列自拍與真實素人；簡介只有番號，適合先按形式而非故事選片。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "獨家",
+    "primary_theme": "自拍與匿名素人",
     "presentation_feature": "自拍形式",
-    "editorial_judgment": "來源資料可確認本作以「獨家」作為主要作品線索。",
+    "editorial_judgment": "來源標題稱人物 25 歲，標籤列自拍與真實素人；簡介只有番號，適合先按形式而非故事選片。",
     "source_keywords": [
       "獨家",
       "自拍形式",
@@ -40,50 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "presentation：自拍形式",
-      "supports": "這項可追溯來源訊號支持文章以「自拍形式」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PPV-4963928.json:title",
+      "supports": "來源標題稱匿名人物 25 歲，並使用獨家價格宣傳。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PPV-4963928.json:description",
+      "supports": "來源簡介只有 FC2-PPV 番號，沒有故事脈絡。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：獨家",
-      "supports": "這項可追溯來源訊號支持文章以「獨家」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：自拍",
-      "supports": "這項可追溯來源訊號支持文章以「自拍」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：初回限定特別價格",
-      "supports": "這項可追溯來源訊號支持文章以「初回限定特別價格」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PPV-4963928.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列 switch、自拍與真實素人標籤，未列具名演員。",
       "observation_refs": []
     }
   ],

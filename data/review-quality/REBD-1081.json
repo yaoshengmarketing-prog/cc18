@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "REBD-1081",
-  "review_sha256": "897157b868af108e23466b803a602ce96d263326425589715c5c167fd6a0c637",
-  "selected_thesis": "夏生なつ的寫真作品主打更名後的再次亮相",
+  "review_sha256": "67014f0e5ebac24340e33d85234eaf5694e16461d9f43901800e199630ba9e6f",
+  "selected_thesis": "REBD-1081 以夏生なつ的印象寫真與訪談作人物介紹；SNOS-375 以租借女友角色與約會規則切入。",
   "title_basis": {
     "performer": "夏生なつ",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "夏生なつ",
     "presentation_feature": "美櫻再綻・及川美櫻",
-    "editorial_judgment": "以同演員作品的公開設定作對照，區分角色情境與人物介紹兩種觀看期待。",
+    "editorial_judgment": "REBD-1081 以夏生なつ的印象寫真與訪談作人物介紹；SNOS-375 以租借女友角色與約會規則切入。",
     "source_keywords": [
       "夏生なつ",
       "美櫻再綻・及川美櫻",
@@ -41,19 +41,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/REBD-1081.json:title",
-      "supports": "來源標題支持以 REBD-1081 識別本作與主要題材。",
+      "supports": "標題使用及川美櫻作作品宣傳名稱。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/REBD-1081.json:description",
-      "supports": "來源簡介支持本文對「夏生なつ的寫真作品主打更名後的再次亮相」的判讀。",
+      "supports": "簡介提到更名後登場、興趣與訪談安排。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/REBD-1081.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/REBD-1081.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源演員欄記夏生なつ，系列及印象寫真標籤另有來源欄位。",
       "observation_refs": []
     }
   ],

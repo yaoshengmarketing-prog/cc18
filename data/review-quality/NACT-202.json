@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NACT-202",
-  "review_sha256": "ab200b292968e168f5fe440eae3cf7005fed5a44819df762fcd099d93398f3b4",
-  "selected_thesis": "朝日莉緒的契約婚姻設定以夫妻距離與未說出口的感情為主",
+  "review_sha256": "040cf7ae7c15f2b081cfa887700b8338afe2072c28b247173f6260920af2ae38",
+  "selected_thesis": "假夫妻在父母面前扮演親密、私下約定保持距離；簡介寫到丈夫無視拒絕，須先確認非自願題材界線。",
   "title_basis": {
     "performer": "朝日莉緒",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "朝日莉緒",
     "presentation_feature": "其實",
-    "editorial_judgment": "從角色原本受哪一套規則約束切入，比較假婚姻與職場施壓帶來的不同選片理由。",
+    "editorial_judgment": "假夫妻在父母面前扮演親密、私下約定保持距離；簡介寫到丈夫無視拒絕，須先確認非自願題材界線。",
     "source_keywords": [
       "朝日莉緒",
       "其實",
@@ -41,19 +41,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/NACT-202.json:title",
-      "supports": "來源標題支持以 NACT-202 識別本作與主要題材。",
+      "supports": "標題指出假結婚與冷淡妻子。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/NACT-202.json:description",
-      "supports": "來源簡介支持本文對「朝日莉緒的契約婚姻設定以夫妻距離與未說出口的感情為主」的判讀。",
+      "supports": "簡介交代在父母前扮演夫妻、私下約定及遭違反的拒絕。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NACT-202.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/NACT-202.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列朝日莉緒、プラネットプラス與戲劇標籤。",
       "observation_refs": []
     }
   ],

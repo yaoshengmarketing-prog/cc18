@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NGOD-362",
-  "review_sha256": "f4a23349ff91a0f29dbcb31d5db11cf554f03fb09f001f82a0344783a1009f74",
-  "selected_thesis": "凰華鈴的作品以低價度假公寓與排外鄰里製造壓力",
+  "review_sha256": "5e9ef79b66d0cc309bc148fd961e422bf69102ac37baa870d6f20af97b7e309d",
+  "selected_thesis": "低價度假公寓讓丈夫期待入住，妻子卻不滿，排外管理委員會再加重居住壓力。",
   "title_basis": {
     "performer": "凰華鈴",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "凰華鈴",
     "presentation_feature": "泡沫時代的負面遺產",
-    "editorial_judgment": "從購屋期待與入住處境的落差，分析住宅設定如何組織人物衝突，再以同演員參與的主題精選說明選片需求的差別。",
+    "editorial_judgment": "低價度假公寓讓丈夫期待入住，妻子卻不滿，排外管理委員會再加重居住壓力。",
     "source_keywords": [
       "凰華鈴",
       "泡沫時代的負面遺產",
@@ -41,19 +41,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/NGOD-362.json:title",
-      "supports": "來源標題支持以 NGOD-362 識別本作與主要題材。",
+      "supports": "標題以購入低價度假公寓引出妻子的危機。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/NGOD-362.json:description",
-      "supports": "來源簡介支持本文對「凰華鈴的作品以低價度假公寓與排外鄰里製造壓力」的判讀。",
+      "supports": "簡介交代丈夫的購屋期待、妻子不滿與排外管理委員會。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NGOD-362.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/NGOD-362.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列凰華鈴、jet映像與 NTR 分類。",
       "observation_refs": []
     }
   ],
