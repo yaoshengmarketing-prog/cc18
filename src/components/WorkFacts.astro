@@ -11,6 +11,7 @@ interface PerformerLink {
   stable_performer_id: string;
   primary_display_name: string;
   href: string;
+  pilot_alias_names?: string[];
 }
 interface SeriesLink {
   stable_series_id: string;
@@ -61,10 +62,13 @@ const siteDateDiffers = Boolean(official?.dates.length) && !official!.dates.some
 const displayedPerformerNames = performers.length
   ? performers.map((item) => item.primary_display_name)
   : review.data.actress;
+const pilotNames = new Set(performers.flatMap((item) => item.pilot_alias_names ?? []).map((name) => name.normalize('NFKC')));
+const hasPilotAlias = (name: string) => pilotNames.has(name.normalize('NFKC'));
 const officialPerformerNames = official?.performers_ja ?? [];
+const remainingOfficialNames = officialPerformerNames.filter((name) => !hasPilotAlias(name));
 const performerJaFromOfficial = official && !review.data.performerNameJa && officialPerformerNames.length > 0
   && officialPerformerNames.join('、') !== displayedPerformerNames.join('、')
-  ? officialPerformerNames.join('、')
+  ? remainingOfficialNames.join('、')
   : '';
 const directorText = review.data.directorName
   ?? (official
@@ -81,7 +85,10 @@ const seriesFallback = review.data.officialSeriesUnlisted
   : official
     ? (official.series_status === 'listed' ? official.series : official.series_status === 'unlisted' ? '官方系列欄未列' : officialMissingLabel)
     : officialMissingLabel;
-const performerSuffix = [review.data.performerNameJa, review.data.performerRomaji].filter(Boolean).join('／');
+const performerSuffix = [
+  review.data.performerNameJa && !hasPilotAlias(review.data.performerNameJa) ? review.data.performerNameJa : '',
+  review.data.performerRomaji,
+].filter(Boolean).join('／');
 const officialSourceItems = [
   ...(review.data.officialSources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: item.checkedAt})),
   ...(official?.sources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: new Date(`${item.checked_at}T12:00:00Z`)})),
@@ -105,7 +112,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
     {hasPerformerNames && <div>
       <dt>演員</dt>
       <dd>{performers.length
-        ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a></>)
+        ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a>{performer.pilot_alias_names?.length ? <span class="work-performer-aliases" data-alias-performer-id={performer.stable_performer_id}>（又譯：{performer.pilot_alias_names.join('、')}）</span> : null}</>)
         : review.data.actress.join('、')}{performerSuffix && `（${performerSuffix}）`}</dd>
     </div>}
     {performerJaFromOfficial && <div><dt>演員日文名</dt><dd lang="ja">{performerJaFromOfficial}</dd></div>}

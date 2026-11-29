@@ -27,6 +27,7 @@ interface OrderedPerformerRecord {
   stable_performer_id: string;
   primary_display_name: string;
   href: string;
+  pilot_alias_names?: string[];
 }
 interface OrderedSeriesRecord {
   stable_series_id: string;
@@ -97,12 +98,15 @@ const publicLabel = publicWorkDataLabel(officialFacts, review.data) ?? '官方�
 const sourceName = sourceSiteDisplayName(review.data.sourceSite);
 const officialCast = (officialFacts?.performers_ja ?? []).filter(Boolean);
 const sourceCast = review.data.actress ?? [];
-const unmatchedOfficial = officialCast.filter((name) => !sourceCast.some((item) => namesMatch(name, item)));
-const unmatchedSource = sourceCast.filter((name) => !officialCast.some((item) => namesMatch(name, item)));
+const pilotNames = new Set<string>((performers as OrderedPerformerRecord[])
+  .flatMap((item) => item.pilot_alias_names ?? []).map((name) => name.normalize('NFKC')));
+const hasPilotAlias = (name: string) => pilotNames.has(name.normalize('NFKC'));
+const unmatchedSource = sourceCast.filter((name) => !hasPilotAlias(name) && !officialCast.some((item) => namesMatch(name, item)));
 const officialCastText = officialCast.join('、');
 const sourceCastText = sourceCast.join('、');
 const performerByName = (name: string) => performers.find((item: OrderedPerformerRecord) => namesMatch(item.primary_display_name, name) || namesMatch(name, item.primary_display_name));
-const officialCastItems = officialCast.map((name) => ({name, person: performers.find((item: OrderedPerformerRecord) => namesMatch(item.primary_display_name, name) || namesMatch(name, item.primary_display_name))}));
+const officialCastItems = officialCast.filter((name) => !hasPilotAlias(name))
+  .map((name) => ({name, person: performerByName(name)}));
 const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
 const imageUrl = new URL(review.data.heroUrl ?? review.data.coverUrl, Astro.site ?? Astro.url.origin);
 const actorIds = new Set(performers.map((item: OrderedPerformerRecord) => item.stable_performer_id));
@@ -183,7 +187,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
             {officialCastText
-              ? <>這部的官方演出署名是{officialCastItems.map((item, index) => <>{index > 0 && '、'}{item.person ? <a href={item.person.href} data-performer-id={item.person.stable_performer_id}><span lang="ja">{item.name}</span></a> : <span lang="ja">{item.name}</span>}</>)}。{performers.length > 0 && <>本站常用名：{performers.map((person: OrderedPerformerRecord, index: number) => <>{index > 0 && '、'}<a href={person.href} data-performer-id={person.stable_performer_id}>{person.primary_display_name}</a></>)}。</>}{unmatchedSource.length > 0 && <>來源檔另列{unmatchedSource.join('、')}，尚未確認是否為同一人，不以任一份名單覆蓋另一份。</>}</>
+              ? <>{officialCastItems.length > 0 && <>這部的官方演出署名是{officialCastItems.map((item, index) => <>{index > 0 && '、'}{item.person ? <a href={item.person.href} data-performer-id={item.person.stable_performer_id}><span lang="ja">{item.name}</span></a> : <span lang="ja">{item.name}</span>}</>)}。</>}{performers.length > 0 && <>本站常用名：{performers.map((person: OrderedPerformerRecord, index: number) => <>{index > 0 && '、'}<a href={person.href} data-performer-id={person.stable_performer_id}>{person.primary_display_name}</a></>)}。</>}{unmatchedSource.length > 0 && <>來源檔另列{unmatchedSource.join('、')}，尚未確認是否為同一人，不以任一份名單覆蓋另一份。</>}</>
               : <>這部來源檔列的演員是{performers.length
                   ? performers.map((person: OrderedPerformerRecord, index: number) => <>{index > 0 && '、'}<a href={person.href} data-performer-id={person.stable_performer_id}>{person.primary_display_name}</a></>)
                   : sourceCastText}。官方演出署名尚未核對官方頁。</>}
@@ -245,7 +249,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
-    <details class="work-details">
+    <details class="work-details" open={pilotNames.size > 0}>
       <summary>名稱與完整作品資料</summary>
       <WorkFacts review={review} source={source} search={search} performers={performers} series={series} />
     </details>
