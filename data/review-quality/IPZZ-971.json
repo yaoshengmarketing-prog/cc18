@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IPZZ-971",
-  "review_sha256": "3e2c2bcd29edc598cfc1c06d8e5723294171df2324e3f3ad538997a8ab22cc4e",
-  "selected_thesis": "本作把三澄寧々放在提出留宿邀請的女社長位置，重點是已有女友的下屬如何面對越界機會；相較之下，同演員的《IPZZ-916》以社長秘書遭遇通勤性騷擾為設定，兩作的職場身分與衝突來源不同。",
+  "review_sha256": "3e35edef1fc3a73f9b7c5dd8707821b2eb9cb78e81e87b8a500a014c5a2f8703",
+  "selected_thesis": "三澄寧々演出的女社長邀請替她擋酒、錯過末班車的下屬留宿；下屬已有女友。若偏好社長秘書的通勤受害設定，可對照 IPZZ-916。",
   "title_basis": {
     "performer": "三澄寧々",
     "signals": [
@@ -49,13 +49,28 @@
       "signal": "《IPZZ-916》的來源簡介設定三澄寧々演社長秘書，因公司車故障搭電車通勤，途中遭遇性騷擾。",
       "supports": "同演員作品使用不同職場身分與衝突來源，可供具體比較。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方單品頁另列 DVD 發售日 2026-11-10 與 DVD 版 120 分鐘；來源檔日期為 2026-11-06。",
+      "supports": "兩個日期應分列版本與類型；來源檔日期類型仍待確認。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未將留宿邀請寫成女社長有意誘惑下屬。",
     "未推論兩作的實際表演、鏡位或敘事節奏。"
   ],
-  "scores": null,
+  "scores": {
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 9,
+    "analysis_depth": 9,
+    "search_value": 9,
+    "decision_value": 9,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-10T16:00:00.000Z"

@@ -1,38 +1,39 @@
 {
-  "schema_version": 1,
-  "movie_id": "AARM-366",
-  "generated_at": "2026-09-07T16:55:54.507Z",
-  "source_snapshot_hash": "sha256:bb3268cee5b0589f13d78d61233f95961aa63a68f053cd6a4f1812ab53cbd1cb",
-  "evidence_job_id": null,
-  "duration_seconds": null,
-  "sample_windows": 0,
-  "average_confidence": null,
-  "quick_decision": {
-    "thesis": "波多野結衣的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
-    "pace": "unknown",
-    "presentation": [
-      "波多野結衣",
-      "辻井穗乃果",
-      "乃木絢愛",
-      "瀧結菜"
-    ]
-  },
-  "timeline_summary": [],
-  "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
-    ]
-  },
-  "recommendations": [],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？波多野結衣的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
-  ]
+    "schema_version":  1,
+    "movie_id":  "AARM-366",
+    "generated_at":  "2026-09-07T16:55:54.507Z",
+    "source_snapshot_hash":  "sha256:bb3268cee5b0589f13d78d61233f95961aa63a68f053cd6a4f1812ab53cbd1cb",
+    "evidence_job_id":  null,
+    "duration_seconds":  null,
+    "sample_windows":  0,
+    "average_confidence":  null,
+    "quick_decision":  {
+                           "thesis":  "按五位演員與單一服務主題挑片可看 AARM-366；若要明確人物關係或各人分工，來源簡介未提供。",
+                           "story_density":  "unknown",
+                           "pace":  "unknown",
+                           "presentation":  [
+                                                "來源列五位演員與系列名，簡介集中描述單一主題，未列個別角色。"
+                                            ]
+                       },
+    "timeline_summary":  [
+
+                         ],
+    "audience_fit":  {
+                         "for":  [
+                                     "想先確認五位演員共同參與同一主題企劃的讀者",
+                                     "按來源系列名稱尋找固定題材的讀者"
+                                 ],
+                         "not_for":  [
+                                         "想看五位演員各自的角色故事的讀者",
+                                         "需要可核實前一集關係才決定的讀者"
+                                     ]
+                     },
+    "recommendations":  [
+
+                        ],
+    "questions_answered":  [
+                               "五位演員與系列欄可確認什麼？",
+                               "簡介有沒有提供各人的角色分工？",
+                               "標題末尾的 2 能否證明本站有前一集？"
+                           ]
 }

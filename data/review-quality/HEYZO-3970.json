@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HEYZO-3970",
-  "review_sha256": "c8b327b6f0c98039a9639669dcc42e7c32b78de2fda4801dba408e62a691a272",
-  "selected_thesis": "簡介用打掃中的一次搭話，交代木原あけみ的女僕身分與她和主人的互動起點。對想找有主僕情境的女僕題材的讀者，這比單看標籤更有辨識度。",
+  "review_sha256": "ce4cd98ae25e77a664210271fcb0e727313ca1bf8a82b06a5f0d4cd14a9d3a23",
+  "selected_thesis": "木原あけみ飾演的女僕在打掃時被主人搭話；想找有日常工作起點與主僕關係的設定，可用這段簡介辨認本作。",
   "title_basis": {
     "performer": "木原あけみ",
     "signals": [
@@ -49,6 +49,12 @@
       "signal": "作品頁將木原あけみ列為演出者，並把本作介紹為《美女收藏》第144彈。",
       "supports": "可以用演員、角色和集數辨識這一篇。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源正式系列欄與片商欄未列，原題另有《美女收藏》第144彈。",
+      "supports": "集數可作標題辨識，不能當作已核實的官方系列；本站沒有可核對的同系列比較。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -56,7 +62,16 @@
     "成片的敘事密度、節奏、鏡位、台詞和表演品質。",
     "本作與其他集數的設定差異，以及原始片名或原始發行資訊。"
   ],
-  "scores": null,
+  "scores": {
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z",
