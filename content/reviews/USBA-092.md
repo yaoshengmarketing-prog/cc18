@@ -28,10 +28,10 @@ editorialAngle: "從兩份公開簡介比較人物壓力的來源，協助讀者
 selectionScores:
   topicClarity:
     score: 8
-    reason: "本作的簡介先把真宮しおり飾演的人物寫成看似普通的女孩，再以拘束與責罰帶出她不願示人的一面。關聯作品的詩織篇則從準備考試的處境出發：繼父提供金錢支援，隨後迫使她建立特殊關係。前者把焦"
+    reason: "簡介以人物平日形象與不願示人的傾向形成反差，可與同演員家庭壓力題材區分。"
   dataCompleteness:
     score: 6
-    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+    reason: "來源有簡介；既有商品資料列發售日、126 分鐘片長及導演。"
   performerDistinctiveness:
     score: 6
     reason: "真宮しおり的作品可按公開設定辨識"
@@ -80,4 +80,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-USBA-092，真宮しおり；AVS collector’s。來源檔系列欄：Mの衝撃（AVS collector’s）。來源檔記錄日期：2026-11-07（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)；資料判讀方式見[本站方法](/method/)。
+USBA-092，真宮しおり；來源片商 AVS collector’s，來源與既有商品資料的系列欄均列「Mの衝撃（AVS collector’s）」。來源檔日期 2026-11-07；商品資料列官方發售日 2026-11-10、片長 126 分鐘、導演薄刃紫翠。完整來源標籤見作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)、[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=usba092/)；資料判讀方式見[本站方法](/method/)。

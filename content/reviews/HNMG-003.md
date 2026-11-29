@@ -34,7 +34,7 @@ selectionScores:
     reason: "簡介清楚寫出街頭接近、冒稱創作者及投藥侵害。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商和簡介齊備，來源未列系列及片長。"
+    reason: "演員、片商與簡介齊備，本中官方頁列 74 分鐘片長及導演。"
   performerDistinctiveness:
     score: 5
     reason: "本站來源檔未找到花里アカリ的另一筆作品設定。"
@@ -80,4 +80,4 @@ HNMG-003 由花里アカリ出演，來源片商為本中。公開簡介以街�
 
 ## 作品資料與出處
 
-番號 HNMG-003（HNMG003、hnmg-003、hnmg003）。來源檔日期 2026-11-24，官方發售日 2026-11-24；演員花里アカリ，片商本中，來源未列系列與片長。完整原題和來源標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=BlYi3HCnFeM&cat=19)的公開簡介；選片資料評分依公開資料評估，不代表觀看品質。
+番號 HNMG-003。來源檔日期 2026-11-24，本中官方發售日同為 2026-11-24、片長 74 分鐘、導演 C:TAKERU；演員花里アカリ，官方系列欄未列。完整原題和來源標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=BlYi3HCnFeM&cat=19)，版本欄位見[本中官方作品頁](https://honnaka.jp/works/detail/HNMG003)；選片資料評分依公開資料評估，不代表觀看品質。
