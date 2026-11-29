@@ -22,7 +22,7 @@ heroUrl: /media/works/2026/10/CAWB-069/hero-v1.jpg
 videoUrl: /media/works/2026/10/CAWB-069/vertical-v1.mp4
 shortReview: "來源明寫 kawaii 20 週年紀念、清野咲的芭蕾舞者身分，以及禁慾一個月後接上限時企劃；這些比成人行為標籤更能辨認本作。"
 editorialAngle: "以週年紀念包裝、芭蕾舞者身分與禁慾一個月的前提判讀本片，不把宣傳的八小時當成核實片長。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源有企劃前提但缺少可核實的版本片長與關係故事；不把宣傳中的八小時耐久字樣當作片長。"
 selectionScores:
@@ -77,4 +77,4 @@ kawaii 的 CAWB-069 由清野咲出演。標題直接標示片商 20 週年紀�
 
 ### 作品資料與出處
 
-番號 CAWB-069（CAWB069、cawb-069）、演員清野咲、片商 kawaii；來源檔日期 2026-10-30，日期類型待確認。來源系列欄未列；片長未核實。來源有畫質和配信標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=fGCc6mOPs1y&cat=19)提供本篇設定依據，[本站方法](/method/)說明資料處理；[本站作品索引](/works/)可繼續找其他清野咲作品。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 CAWB-069（CAWB069、cawb-069）、演員清野咲、片商 kawaii；來源檔日期 2026-10-30，尚未核對官方頁。來源系列欄未列；片長未核實。來源有畫質和配信標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=fGCc6mOPs1y&cat=19)提供本篇設定依據，[本站方法](/method/)說明資料處理；[本站作品索引](/works/)可繼續找其他清野咲作品。四項選片資料評分依公開資料評估，不代表觀看品質。

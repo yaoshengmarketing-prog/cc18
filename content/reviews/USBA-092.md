@@ -80,4 +80,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-USBA-092，真宮しおり；AVS collector’s。來源檔系列欄：Mの衝撃（AVS collector’s）。來源檔記錄日期：2026-11-07（日期類型待確認）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)；資料判讀方式見[本站方法](/method/)。
+USBA-092，真宮しおり；AVS collector’s。來源檔系列欄：Mの衝撃（AVS collector’s）。來源檔記錄日期：2026-11-07（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)；資料判讀方式見[本站方法](/method/)。

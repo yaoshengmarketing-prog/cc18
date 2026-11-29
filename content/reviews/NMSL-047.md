@@ -78,4 +78,4 @@ shortBodyReason: "NMSL-047 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-NMSL-047 由MARLOMEDIA收錄，出演者：月野江翠；來源未列系列名稱。來源檔的日期原值為 2026-09-11，日期類型待確認；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=NIaNuPVXa7&cat=19)及[本站方法](/method/)可供核對。
+NMSL-047 由MARLOMEDIA收錄，出演者：月野江翠；來源未列系列名稱。來源檔的日期原值為 2026-09-11，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=NIaNuPVXa7&cat=19)及[本站方法](/method/)可供核對。

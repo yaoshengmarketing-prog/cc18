@@ -14,9 +14,12 @@ export interface OfficialFacts {
   catalog_codes: Array<{version: string; code: string}>;
   sources: OfficialSource[];
   pending: string[];
+  fetch_status?: 'read' | 'unreadable';
+  unreadable_reason?: string;
 }
 
 const modules = import.meta.glob<{default: OfficialFacts}>('/data/official-facts/*.json', {eager: true});
 const records = new Map(Object.values(modules).map(({default: record}) => [record.id, record]));
 
 export const officialFactsFor = (id: string): OfficialFacts | undefined => records.get(id);
+

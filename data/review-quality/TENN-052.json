@@ -1,73 +1,67 @@
 {
-    "schema_version":  1,
-    "id":  "TENN-052",
-    "review_sha256":  "11b30353bbf90162c4990d3f932ab05b9c02fd30930a9d5b35d1c03b2e34fb68",
-    "selected_thesis":  "TENN-052 以七種明列造型供讀者按變裝選片；同演員 NACT-187 則以破壞親友婚約為故事起點。",
-    "title_basis":  {
-                        "performer":  "冬愛琴音",
-                        "signals":  [
-                                        {
-                                            "type":  "performer",
-                                            "value":  "冬愛琴音",
-                                            "source_field":  "actress"
-                                        },
-                                        {
-                                            "type":  "presentation",
-                                            "value":  "美少女設定",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "theme",
-                                            "value":  "角色扮演",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "presentation",
-                                            "value":  "高畫質",
-                                            "source_field":  "safe_signals"
-                                        }
-                                    ],
-                        "primary_theme":  "冬愛琴音",
-                        "presentation_feature":  "美少女設定",
-                        "editorial_judgment":  "來源資料可確認本作以「冬愛琴音」作為主要作品線索。",
-                        "source_keywords":  [
-                                                "冬愛琴音",
-                                                "美少女設定",
-                                                "角色扮演",
-                                                "高畫質"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "本作標題標示七種，簡介列巫女、體育褲、泳裝、泰迪熊、啦啦隊、豹紋、兔女郎。",
-                         "supports":  "七種造型是可核對的企劃主軸，但未證明各段順序。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "TENN-052 來源標籤有角色扮演、720p、HD。",
-                         "supports":  "標籤可輔助辨識變裝與畫質，但不如簡介的造型清單具體。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "NACT-187 來源簡介寫冬愛琴音計畫破壞親友婚約，來源檔日期為 2026-09-20。",
-                         "supports":  "同演員作品可按造型展示或人物計畫的前提選擇。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "未保留缺少足夠影片引用的觀看觀察。"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-17T16:00:00.000Z"
+  "schema_version": 1,
+  "id": "TENN-052",
+  "review_sha256": "30befc426a796c5048443b34d701bfa661904009d152f5cdea904945eafd4330",
+  "selected_thesis": "TENN-052 以七種明列造型供讀者按變裝選片；同演員 NACT-187 則以破壞親友婚約為故事起點。",
+  "title_basis": {
+    "performer": "冬愛琴音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "冬愛琴音",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "冬愛琴音",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "來源資料可確認本作以「冬愛琴音」作為主要作品線索。",
+    "source_keywords": [
+      "冬愛琴音",
+      "美少女設定",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作標題標示七種，簡介列巫女、體育褲、泳裝、泰迪熊、啦啦隊、豹紋、兔女郎。",
+      "supports": "七種造型是可核對的企劃主軸，但未證明各段順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "TENN-052 來源標籤有角色扮演、720p、HD。",
+      "supports": "標籤可輔助辨識變裝與畫質，但不如簡介的造型清單具體。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-187 來源簡介寫冬愛琴音計畫破壞親友婚約，來源檔日期為 2026-09-20。",
+      "supports": "同演員作品可按造型展示或人物計畫的前提選擇。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未保留缺少足夠影片引用的觀看觀察。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-17T16:00:00.000Z"
 }

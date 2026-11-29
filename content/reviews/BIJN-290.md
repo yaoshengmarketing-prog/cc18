@@ -23,7 +23,7 @@ heroUrl: /media/works/2026/10/BIJN-290/hero-v1.jpg
 videoUrl: /media/works/2026/10/BIJN-290/vertical-v1.mp4
 shortReview: "簡介從那賀崎雪音進入攝影棚、遇見初次見面的男性寫起；「紀錄片」是系列包裝，不能當成拍攝手法的證據。"
 editorialAngle: "以攝影棚與陌生人作本片辨識點，對照同演員 NGOD-355 的家庭婚約衝突。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源詳述宣傳場面，卻未交代男角背景或可核實的拍攝方式；同演員比較限於兩份簡介的設定。"
 selectionScores:
@@ -81,4 +81,4 @@ featured: false
 
 ### 作品資料與出處
 
-番號 BIJN-290（BIJN290、bijn-290）、演員那賀崎雪音、片商 美人魔女/エマニエル；來源檔日期 2026-10-31，日期類型待確認。系列原值為「THE ドキュメント 本能丸出しでする絶頂SEX」；片長未核實。來源設定類標籤為人妻・主婦，另有畫質標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=iBUAWPNt5f&cat=19)與[本站方法](/method/)提供資料出處。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 BIJN-290（BIJN290、bijn-290）、演員那賀崎雪音、片商 美人魔女/エマニエル；來源檔日期 2026-10-31，尚未核對官方頁。系列原值為「THE ドキュメント 本能丸出しでする絶頂SEX」；片長未核實。來源設定類標籤為人妻・主婦，另有畫質標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=iBUAWPNt5f&cat=19)與[本站方法](/method/)提供資料出處。四項選片資料評分依公開資料評估，不代表觀看品質。

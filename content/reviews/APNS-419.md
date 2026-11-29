@@ -7,7 +7,6 @@ socialTitle: "APNS-419｜糸井瑠花把露出慾望附身的女生演成有階�
 titleSignals:
   - "露出慾望附身的女生"
   - "露出願望に憑りつかれた○○"
-  - "學生設定"
 titleVersion: 1
 actress:
   - 糸井瑠花

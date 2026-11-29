@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HUNTC-540",
-  "review_sha256": "994cc300ac2bcd5dd89ab35a8761ddf63c1d006676564afa116186a2b0aa46ba",
+  "review_sha256": "ec1d8bd6548b7aa076c082cf3110b9f628fdf710a44113d462c41d1df8a8404b",
   "selected_thesis": "健全按摩店的禁觸規則與顧客越界構成選片衝突。",
   "title_basis": {
     "performer": null,
@@ -32,9 +32,24 @@
     ]
   },
   "evidence": [
-    {"basis": "public_source", "signal": "來源簡介：健全的店，原本只是想單純按摩", "supports": "支持健全按摩店的場景前提。", "observation_refs": []},
-    {"basis": "public_source", "signal": "來源標題：明明禁止觸摸卻無法強硬拒絕的新人按摩妹", "supports": "支持禁觸規則與新人難以拒絕的衝突。", "observation_refs": []},
-    {"basis": "public_source", "signal": "來源人物欄空白；系列欄為イキ潮スプラッシュ", "supports": "支持不建立同演員時間軸，並保留來源系列原名。", "observation_refs": []},
+    {
+      "basis": "public_source",
+      "signal": "來源簡介：健全的店，原本只是想單純按摩",
+      "supports": "支持健全按摩店的場景前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題：明明禁止觸摸卻無法強硬拒絕的新人按摩妹",
+      "supports": "支持禁觸規則與新人難以拒絕的衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物欄空白；系列欄為イキ潮スプラッシュ",
+      "supports": "支持不建立同演員時間軸，並保留來源系列原名。",
+      "observation_refs": []
+    },
     {
       "basis": "public_source",
       "signal": "series：イキ潮スプラッシュ",
@@ -99,7 +114,18 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": {"overall": 7, "source_fidelity": 8, "identity_integrity": 8, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 7, "search_value": 7, "decision_value": 8, "low_repetition": 8},
+  "scores": {
+    "overall": 7,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 7,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-07T16:00:00.000Z",

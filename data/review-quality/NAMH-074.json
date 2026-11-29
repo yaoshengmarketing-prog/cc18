@@ -1,17 +1,78 @@
 {
   "schema_version": 1,
   "id": "NAMH-074",
-  "review_sha256": "e7da12e7f0a4ef5a7067efae7741a5fb5b9efbfb6d6d851f9e6350b2c4fe716b",
+  "review_sha256": "a95099a3b7fbb2dffb7b137b4243a2a3c90cbc676471d1b91e853f778e9afd14",
   "selected_thesis": "來源以19發與角度宣傳，簡介分組數字需保留計數口徑疑問。",
-  "title_basis": {"performer":"美咲音","signals":[{"type":"performer","value":"美咲音","source_field":"actress"},{"type":"series","value":"至高の膣内射精","source_field":"series"},{"type":"theme","value":"19發與角度","source_field":"title"}],"primary_theme":"角度與數字企劃","presentation_feature":"主觀視角與慢動作宣傳","editorial_judgment":"數字視為來源宣傳，不推算實際片段或節奏。","source_keywords":["美咲音","至高の膣内射精","19發"]},
+  "title_basis": {
+    "performer": "美咲音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美咲音",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "至高の膣内射精",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "19發與角度",
+        "source_field": "title"
+      }
+    ],
+    "primary_theme": "角度與數字企劃",
+    "presentation_feature": "主觀視角與慢動作宣傳",
+    "editorial_judgment": "數字視為來源宣傳，不推算實際片段或節奏。",
+    "source_keywords": [
+      "美咲音",
+      "至高の膣内射精",
+      "19發"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"title：至高陰道內射角度19發 潮吹短髮美少女 美咲音","supports":"支持標題的19發與角度宣傳。","observation_refs":[]},
-    {"basis":"public_source","signal":"description：共8發；計6發；可視5發","supports":"支持簡介分組數字，未核其是否互斥。","observation_refs":[]},
-    {"basis":"public_source","signal":"description：【Sills POV・含慢動作】","supports":"支持來源宣稱的主觀視角及慢動作。","observation_refs":[]},
-    {"basis":"public_source","signal":"source_tags：學生妹；series：至高の膣内射精","supports":"保留標籤及來源系列，不由標籤推定年齡。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "title：至高陰道內射角度19發 潮吹短髮美少女 美咲音",
+      "supports": "支持標題的19發與角度宣傳。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "description：共8發；計6發；可視5發",
+      "supports": "支持簡介分組數字，未核其是否互斥。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "description：【Sills POV・含慢動作】",
+      "supports": "支持來源宣稱的主觀視角及慢動作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source_tags：學生妹；series：至高の膣内射精",
+      "supports": "保留標籤及來源系列，不由標籤推定年齡。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["舊稿的眼神、表演轉折及鏡頭效果無來源支持。", "學生妹標籤未明示高中以下或未成年，年齡與校園故事不推論。"],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "舊稿的眼神、表演轉折及鏡頭效果無來源支持。",
+    "學生妹標籤未明示高中以下或未成年，年齡與校園故事不推論。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-08-26T16:00:00.000Z"

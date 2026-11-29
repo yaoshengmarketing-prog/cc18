@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 桃園怜奈
 releaseDate: 2026-10-09
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-13"
 publishedAt: 2026-11-09
 modifiedAt: 2026-11-29
 studio: "ダスッ！"
@@ -80,4 +80,4 @@ DSOD-109 是ダスッ！收錄桃園怜奈的作品。來源簡介讓她扮演�
 
 ## 作品資料與出處
 
-番號 DSOD-109（DSOD109、dsod-109、dsod109）；來源檔日期 2026-10-09，日期類型待確認。[ダスッ！官方頁](https://dasdas.jp/works/detail/dsod109)列 DVD 發售日 2026-10-13、DVD 120 分鐘及導演三島六三郎。演員桃園怜奈、片商ダスッ！；完整來源系列名、標題與標籤見作品資料區。[來源頁](https://cc18.tv/player.php?uuid=dQAXgbKNf96&cat=19)與[選片方法](/method/)供核對。選片資料評分依公開資料評估，不代表觀看品質。
+番號 DSOD-109（DSOD109、dsod-109、dsod109）；來源檔日期 2026-10-09，官方發售日 2026-10-13。[ダスッ！官方頁](https://dasdas.jp/works/detail/dsod109)列 DVD 發售日 2026-10-13、DVD 120 分鐘及導演三島六三郎。演員桃園怜奈、片商ダスッ！；完整來源系列名、標題與標籤見作品資料區。[來源頁](https://cc18.tv/player.php?uuid=dQAXgbKNf96&cat=19)與[選片方法](/method/)供核對。選片資料評分依公開資料評估，不代表觀看品質。

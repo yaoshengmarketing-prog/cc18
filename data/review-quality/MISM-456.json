@@ -1,16 +1,68 @@
 {
   "schema_version": 1,
   "id": "MISM-456",
-  "review_sha256": "9aec9bb14098cac88b8707f094d18485fef4e493eb6d24e4b48f6b11fd5cfe14",
+  "review_sha256": "66e722730710a5ac89e0c6adabbbc7f48d571e40e0a399eb9b2dddd07d62bc72",
   "selected_thesis": "十週年紀念第二彈由三位演員共同出演，適合依陣容與紀念定位挑片。",
-  "title_basis": {"performer":"青井藍、花衣つばき、ゆうきすず","signals":[{"type":"performer","value":"青井藍、花衣つばき、ゆうきすず","source_field":"actress"},{"type":"theme","value":"10週年紀念第二彈","source_field":"description"}],"primary_theme":"十週年三人企劃","presentation_feature":"共同出演","editorial_judgment":"區分三人紀念企劃與單一人物設定。","source_keywords":["青井藍","花衣つばき","ゆうきすず","10週年"]},
+  "title_basis": {
+    "performer": "青井藍、花衣つばき、ゆうきすず",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "青井藍、花衣つばき、ゆうきすず",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "10週年紀念第二彈",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "十週年三人企劃",
+    "presentation_feature": "共同出演",
+    "editorial_judgment": "區分三人紀念企劃與單一人物設定。",
+    "source_keywords": [
+      "青井藍",
+      "花衣つばき",
+      "ゆうきすず",
+      "10週年"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"【M娘Lab 10週年紀念第二彈！！】","supports":"支持十週年第二彈的來源宣傳定位。","observation_refs":[]},
-    {"basis":"public_source","signal":"actress：青井藍、花衣つばき、ゆうきすず","supports":"支持三人共同署名，不推定各自分工。","observation_refs":[]},
-    {"basis":"public_source","signal":"studio：えむっ娘ラボ；series：null","supports":"支持片商名稱，來源未列系列。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "【M娘Lab 10週年紀念第二彈！！】",
+      "supports": "支持十週年第二彈的來源宣傳定位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "actress：青井藍、花衣つばき、ゆうきすず",
+      "supports": "支持三人共同署名，不推定各自分工。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "studio：えむっ娘ラボ；series：null",
+      "supports": "支持片商名稱，來源未列系列。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["不推定三人的角色分工或表演結果。", "不把同片商同日作品認作官方系列。"],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":7,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "不推定三人的角色分工或表演結果。",
+    "不把同片商同日作品認作官方系列。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-09-22T16:00:00.000Z"

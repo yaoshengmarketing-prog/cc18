@@ -25,9 +25,18 @@ const official = officialFactsFor(review.data.id);
 const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || official?.title_ja;
 const hasOfficialFacts = Boolean(official || review.data.officialDvdReleaseDate || review.data.officialDvdDurationMinutes || review.data.directorName || review.data.officialSeriesUnlisted || review.data.officialSources?.length);
 const slashDate = (value: string) => value.replaceAll('-', '/');
+const fetchStatus = official?.fetch_status ?? (official ? 'read' : null);
+const officialUnread = !official || fetchStatus === 'unreadable';
+const officialMissingLabel = official ? '未能讀取官方頁' : '尚未核對官方頁';
 const officialDates = review.data.officialDvdReleaseDate
   ? [{label: '日本 DVD 發售日', value: formatDate(review.data.officialDvdReleaseDate)}]
   : (official?.dates ?? []).map((item) => ({label: item.label, value: slashDate(item.value)}));
+const officialDateFallback = officialUnread
+  ? [{label: '官方發售日', value: officialMissingLabel}]
+  : official && !official.dates.length
+    ? [{label: '官方發售日', value: '官方頁未列'}]
+    : [];
+const displayedOfficialDates = officialDates.length ? officialDates : officialDateFallback;
 const siteDateDiffers = Boolean(official?.dates.length) && !official!.dates.some((item) => item.value === review.data.releaseDate.toISOString().slice(0, 10));
 const displayedPerformerNames = performers.length
   ? performers.map((item) => item.primary_display_name)
@@ -38,17 +47,20 @@ const performerJaFromOfficial = official && !review.data.performerNameJa && offi
   ? officialPerformerNames.join('、')
   : '';
 const directorText = review.data.directorName
-  ?? (official ? (official.director_status === 'listed' ? official.director : official.director_status === 'unlisted' ? '官方頁未列' : '待確認') : '');
+  ?? (official
+    ? (official.director_status === 'listed' ? official.director : official.director_status === 'unlisted' ? '官方頁未列' : officialMissingLabel)
+    : officialMissingLabel);
 const officialRuntime = official?.runtimes.length
   ? official.runtimes.map((item) => `${item.version === '官方頁' ? '' : `${item.version} `}${item.minutes}分`).join('、')
   : '';
 const officialDurationLabel = review.data.officialDvdDurationMinutes ? `DVD ${review.data.officialDvdDurationMinutes}分` : officialRuntime;
-const durationText = officialDurationLabel || durationLabel(search?.duration_seconds);
+const durationText = officialDurationLabel
+  || (official && fetchStatus === 'read' && !official.runtimes.length ? '官方頁未列' : officialMissingLabel);
 const seriesFallback = review.data.officialSeriesUnlisted
   ? '官方系列欄未列'
   : official
-    ? (official.series_status === 'listed' ? official.series : official.series_status === 'unlisted' ? '官方系列欄未列' : '待確認')
-    : '非系列／來源未列出';
+    ? (official.series_status === 'listed' ? official.series : official.series_status === 'unlisted' ? '官方系列欄未列' : officialMissingLabel)
+    : officialMissingLabel;
 const performerSuffix = [review.data.performerNameJa, review.data.performerRomaji].filter(Boolean).join('／');
 const officialSourceItems = [
   ...(review.data.officialSources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: item.checkedAt})),
@@ -69,7 +81,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
   <dl class="fact-grid">
     <div><dt>番號</dt><dd class="mono-value">{review.data.id}</dd></div>
     <div><dt>上片日期</dt><dd>{formatDate(review.data.releaseDate)}{review.data.sourceReleaseDateNote && <small class="fact-note">{review.data.sourceReleaseDateNote}</small>}{!review.data.sourceReleaseDateNote && siteDateDiffers && <small class="fact-note">CC18 來源檔日期，與片商官方日期分列保存</small>}</dd></div>
-    {officialDates.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
+    {displayedOfficialDates.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
     {hasPerformerNames && <div>
       <dt>演員</dt>
       <dd>{performers.length
@@ -77,7 +89,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
         : review.data.actress.join('、')}{performerSuffix && `（${performerSuffix}）`}</dd>
     </div>}
     {performerJaFromOfficial && <div><dt>演員日文名</dt><dd lang="ja">{performerJaFromOfficial}</dd></div>}
-    <div><dt>片商</dt><dd>{review.data.studio || '來源未列出'}</dd></div>
+    <div><dt>片商</dt><dd>{review.data.studio || '來源檔未列片商'}</dd></div>
     <div><dt>系列</dt><dd>{series.length
       ? series.map((item, index) => <>{index > 0 && '、'}<a href={item.href} data-series-id={item.stable_series_id}>{item.display_name}</a></>)
       : seriesFallback}</dd></div>

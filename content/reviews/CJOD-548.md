@@ -12,7 +12,7 @@ titleVersion: 1
 actress:
   - 釈アリス
 releaseDate: 2026-09-18
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-09-22
 modifiedAt: 2026-11-29
 studio: "痴女ヘブン"
@@ -86,4 +86,4 @@ CJOD-548 由釈アリス演出，片商痴女ヘブン；來源列系列「回�
 
 ## 作品資料與出處
 
-番號 CJOD-548（CJOD548、cjod-548、cjod548）；演員釈アリス；片商痴女ヘブン；來源系列「回春アジアンメンズエステ」。來源檔日期 2026-09-18，日期類型待確認；官方版本片長未核實。本文據[來源作品頁](https://cc18.tv/player.php?uuid=38NDfI2gu6c&cat=19)簡介判讀，查核方法見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 CJOD-548（CJOD548、cjod-548、cjod548）；演員釈アリス；片商痴女ヘブン；來源系列「回春アジアンメンズエステ」。來源檔日期 2026-09-18，尚未核對官方頁；官方版本片長未核實。本文據[來源作品頁](https://cc18.tv/player.php?uuid=38NDfI2gu6c&cat=19)簡介判讀，查核方法見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

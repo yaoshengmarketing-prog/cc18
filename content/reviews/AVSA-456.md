@@ -23,7 +23,7 @@ heroUrl: /media/works/2026/09/AVSA-456/hero-v1.jpg
 videoUrl: /media/works/2026/09/AVSA-456/vertical-v1.mp4
 shortReview: "簡介明寫北野未奈在一間公寓房內掌控多名男性，連基本活動都受命令限制；選片重點是封閉空間中的權力關係。"
 editorialAngle: "由公寓單一房間、多人受控與日常活動受管理，說明本作的封閉空間控制設定。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源給出封閉房間與控制範圍，未交代每名男性的身分、段落次序或可核實片長。"
 selectionScores:
@@ -77,4 +77,4 @@ AVS collector’s 的 AVSA-456 由北野未奈出演。來源簡介把她放在�
 
 ### 作品資料與出處
 
-番號 AVSA-456（AVSA456、avsa-456）、演員北野未奈、片商 AVS collector’s；來源檔日期 2026-09-05，日期類型待確認。來源設定類標籤有癡女、監禁、M男，完整來源標籤見作品資料區；片長和官方系列未核實。[原始作品頁](https://cc18.tv/player.php?uuid=y2Q67JmY114&cat=19)提供情節依據，資料方法見[本站說明](/method/)；[本站作品索引](/works/)可供進一步挑選。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 AVSA-456（AVSA456、avsa-456）、演員北野未奈、片商 AVS collector’s；來源檔日期 2026-09-05，尚未核對官方頁。來源設定類標籤有癡女、監禁、M男，完整來源標籤見作品資料區；片長和官方系列未核實。[原始作品頁](https://cc18.tv/player.php?uuid=y2Q67JmY114&cat=19)提供情節依據，資料方法見[本站說明](/method/)；[本站作品索引](/works/)可供進一步挑選。四項選片資料評分依公開資料評估，不代表觀看品質。

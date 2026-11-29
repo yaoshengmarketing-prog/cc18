@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 桃尻うらら
 releaseDate: 2026-10-31
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-10
 modifiedAt: 2026-11-29
 studio: "MAX-A"
@@ -82,4 +82,4 @@ XVSR-909 的演員欄列桃尻うらら，片商為 MAX-A，來源系列是「�
 
 ## 作品資料與出處
 
-番號 XVSR-909（XVSR909、xvsr-909、xvsr909）；演員桃尻うらら；片商 MAX-A；來源系列「インストラクター」。來源檔日期 2026-10-31，日期類型待確認；版本片長未列。來源原題與完整原文標籤見作品資料區。課程設定據[來源作品頁](https://cc18.tv/player.php?uuid=rPkLC1VRGfE&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 XVSR-909（XVSR909、xvsr-909、xvsr909）；演員桃尻うらら；片商 MAX-A；來源系列「インストラクター」。來源檔日期 2026-10-31，尚未核對官方頁；版本片長未列。來源原題與完整原文標籤見作品資料區。課程設定據[來源作品頁](https://cc18.tv/player.php?uuid=rPkLC1VRGfE&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

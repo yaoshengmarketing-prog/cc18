@@ -16,7 +16,7 @@ actress:
   - 廣瀨里緒菜
   - 北岡果林
 releaseDate: 2026-10-02
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-06"
 publishedAt: 2026-11-07
 modifiedAt: 2026-11-29
 studio: "ATTACKERS"
@@ -84,4 +84,4 @@ ATID-666 由廣瀨里緒菜、北岡果林參演，片商為 ATTACKERS。來源�
 
 ## 作品資料與出處
 
-番號 ATID-666（可搜尋 ATID666、atid-666、atid666）；演員廣瀨里緒菜、北岡果林；片商 ATTACKERS；來源系列「あなた、許して…。」。來源檔日期 2026-10-02，日期類型待確認；片長未列。設定依[來源作品頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)簡介，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 ATID-666（可搜尋 ATID666、atid-666、atid666）；演員廣瀨里緒菜、北岡果林；片商 ATTACKERS；來源系列「あなた、許して…。」。來源檔日期 2026-10-02，官方發售日 2026-10-06；片長未列。設定依[來源作品頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)簡介，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

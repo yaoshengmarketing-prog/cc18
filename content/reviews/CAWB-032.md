@@ -13,7 +13,7 @@ titleVersion: 1
 actress:
   - 白花にあ
 releaseDate: 2026-10-30
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-03
 modifiedAt: 2026-11-29
 studio: "kawaii"
@@ -80,4 +80,4 @@ CAWB-032 由白花にあ演出，片商為 kawaii。來源標題和簡介都把�
 
 ## 作品資料與出處
 
-番號 CAWB-032（CAWB032、cawb-032、cawb032）；演員白花にあ；片商 kawaii；來源系列未列。來源檔日期 2026-10-30，日期類型待確認；片長未列。角色判斷依[來源作品頁](https://cc18.tv/player.php?uuid=zzPKPugh6fC&cat=19)的標題與簡介。選片資料評分依公開資料評估，不代表觀看品質。
+番號 CAWB-032（CAWB032、cawb-032、cawb032）；演員白花にあ；片商 kawaii；來源系列未列。來源檔日期 2026-10-30，尚未核對官方頁；片長未列。角色判斷依[來源作品頁](https://cc18.tv/player.php?uuid=zzPKPugh6fC&cat=19)的標題與簡介。選片資料評分依公開資料評估，不代表觀看品質。

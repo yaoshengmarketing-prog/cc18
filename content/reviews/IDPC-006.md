@@ -85,4 +85,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-IDPC-006，花咲澪；IDEA POCKET。來源檔未列系列。來源檔記錄日期：2026-11-06（日期類型待確認）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=vUTl3zGIEcN&cat=19)；資料判讀方式見[本站方法](/method/)。
+IDPC-006，花咲澪；IDEA POCKET。來源檔未列系列。來源檔記錄日期：2026-11-06（官方發售日 2026-11-10）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=vUTl3zGIEcN&cat=19)；資料判讀方式見[本站方法](/method/)。

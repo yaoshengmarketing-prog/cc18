@@ -1,17 +1,73 @@
 {
   "schema_version": 1,
   "id": "ORECZ-666",
-  "review_sha256": "11e8c012f64b2cd1cebcfa16403275dbe4ad7e485f369d694dee2bb957b6eef3",
+  "review_sha256": "9cf67a0c3eadf77447f5007286c4a925f9e288992d430f78aae30582889ab4be",
   "selected_thesis": "杏醬是來源標題稱呼；大四經營學部是簡介宣傳人設，正式演員與片商未列。",
-  "title_basis": {"performer":null,"signals":[{"type":"theme","value":"杏醬","source_field":"title"},{"type":"setting","value":"大學4年級、經營學部","source_field":"description"}],"primary_theme":"女大生素人企劃","presentation_feature":"獨家限定","editorial_judgment":"保留標題稱呼與正式演員署名的差別。","source_keywords":["杏醬","女大學生","經營學部"]},
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "杏醬",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "大學4年級、經營學部",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "女大生素人企劃",
+    "presentation_feature": "獨家限定",
+    "editorial_judgment": "保留標題稱呼與正式演員署名的差別。",
+    "source_keywords": [
+      "杏醬",
+      "女大學生",
+      "經營學部"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"title：獨家 杏醬","supports":"支持杏醬作為來源標題稱呼。","observation_refs":[]},
-    {"basis":"public_source","signal":"description：22歲。大學4年級。。經營學部。","supports":"支持作品宣傳人設，不作真實年齡查證。","observation_refs":[]},
-    {"basis":"public_source","signal":"actress：[]；studio：null","supports":"支持正式演員與片商欄未列。","observation_refs":[]},
-    {"basis":"public_source","signal":"source_tags：素人、女大學生、搭訕、獨家限定","supports":"支持選片標籤與來源包裝。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "title：獨家 杏醬",
+      "supports": "支持杏醬作為來源標題稱呼。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "description：22歲。大學4年級。。經營學部。",
+      "supports": "支持作品宣傳人設，不作真實年齡查證。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "actress：[]；studio：null",
+      "supports": "支持正式演員與片商欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source_tags：素人、女大學生、搭訕、獨家限定",
+      "supports": "支持選片標籤與來源包裝。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["不把杏醬升成正式演員名或推定真實年齡。", "不由搭訕標籤補造場景。"],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "不把杏醬升成正式演員名或推定真實年齡。",
+    "不由搭訕標籤補造場景。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-09-08T16:00:00.000Z",

@@ -25,7 +25,7 @@ heroUrl: /media/works/2026/10/SNOS-416/hero-v1.jpg
 videoUrl: /media/works/2026/10/SNOS-416/vertical-v1.mp4
 shortReview: "片商簡介以家庭教師身分、父母離家與三天獨處建立本作的吸引力。比起渚愛理前作的打工同事設定，這次更強調原有關係如何被改變；實際敘事與節奏仍無法由文案確認。"
 editorialAngle: "用同演員前作對照本作的關係起點，幫讀者分辨兩部作品各自訴求的情境。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-27"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源只提供三天獨處的前提與兩人的既有關係，未列可核實的逐日發展；比較限於已核對的同演員作品文案。"
 selectionScores:
@@ -80,4 +80,4 @@ S1 Style 的 SNOS-416 由渚愛理出演。片商簡介先交代家庭教師與�
 
 ### 資料來源與材料範圍
 
-番號 SNOS-416（SNOS416、snos-416），演員渚愛理，片商 S1 Style；來源檔日期 2026-10-23，日期類型待確認。來源標籤「家教」對應人物身分，完整來源標籤見作品資料區；可核實片長與官方系列未列。本文依據 S1 的<a href="https://s1s1s1.com/works/detail/SNOS416">本作作品頁</a>、<a href="https://s1s1s1.com/works/detail/SNOS402">SNOS-402 作品頁</a>與<a href="https://s1s1s1.com/actress/detail/840696">人物頁</a>；資料方法見[本站說明](/method/)。四項資料評分依公開資料評估，不代表觀看品質。
+番號 SNOS-416（SNOS416、snos-416），演員渚愛理，片商 S1 Style；來源檔日期 2026-10-23，官方發售日 2026-10-27。來源標籤「家教」對應人物身分，完整來源標籤見作品資料區；可核實片長與官方系列未列。本文依據 S1 的<a href="https://s1s1s1.com/works/detail/SNOS416">本作作品頁</a>、<a href="https://s1s1s1.com/works/detail/SNOS402">SNOS-402 作品頁</a>與<a href="https://s1s1s1.com/actress/detail/840696">人物頁</a>；資料方法見[本站說明](/method/)。四項資料評分依公開資料評估，不代表觀看品質。

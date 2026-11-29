@@ -19,7 +19,7 @@ actress:
   - 二羽紗愛
   - 笹倉彩
 releaseDate: 2026-11-10
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，未能讀取官方頁，日期類型尚未核實"
 publishedAt: 2026-11-29
 modifiedAt: 2026-11-29
 studio: "SOD"

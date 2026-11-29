@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 三澄寧々
 releaseDate: 2026-11-06
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-10"
 publishedAt: 2026-11-11
 studio: "IDEA POCKET"
 series: ""
@@ -80,4 +80,4 @@ IPZZ-971 是 IDEA POCKET 的三澄寧々作品。女社長邀請替她擋酒、�
 
 ### 作品資料與出處
 
-番號 IPZZ-971，演員三澄寧々，片商 IDEA POCKET；來源檔日期 2026-11-06，日期類型待確認，系列欄未列。既有[官方作品資料](https://ideapocket.com/works/detail/IPZZ971)另列 DVD 發售日 2026-11-10、DVD 版 120 分鐘，兩種日期不互相覆蓋。完整原題與標籤見作品資料區；IPZZ971、ipzz-971、ipzz971 為番號機械變體。[本作來源頁](https://cc18.tv/player.php?uuid=p8Y43Y8he3w&cat=19)與[IPZZ-916 來源頁](https://cc18.tv/player.php?uuid=1CzqDeSIPbv&cat=19)支持上述設定對照。四項分數依公開資料評估，不代表觀看品質；方法見[選片方法](/method/)。
+番號 IPZZ-971，演員三澄寧々，片商 IDEA POCKET；來源檔日期 2026-11-06，官方發售日 2026-11-10，系列欄未列。既有[官方作品資料](https://ideapocket.com/works/detail/IPZZ971)另列 DVD 發售日 2026-11-10、DVD 版 120 分鐘，兩種日期不互相覆蓋。完整原題與標籤見作品資料區；IPZZ971、ipzz-971、ipzz971 為番號機械變體。[本作來源頁](https://cc18.tv/player.php?uuid=p8Y43Y8he3w&cat=19)與[IPZZ-916 來源頁](https://cc18.tv/player.php?uuid=1CzqDeSIPbv&cat=19)支持上述設定對照。四項分數依公開資料評估，不代表觀看品質；方法見[選片方法](/method/)。

@@ -5,7 +5,7 @@ workTitle: "北岡果林的緝毒臥底任務"
 displayShortTitle: "緝毒臥底遭背叛"
 title: "後輩背叛後，臥底任務變成脫身難題"
 seoTitle: "IESP-764 北岡果林選片評析｜臥底遭背叛"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 socialTitle: "北岡果林的臥底角色，如何從查案走到求脫身？"
 titleSignals:
@@ -53,7 +53,7 @@ selectionScores:
     reason: "潛入、後輩背叛、被捕及嘗試逃脫構成明確衝突。"
   dataCompleteness:
     score: 8
-    reason: "演員、片商、來源系列與簡介具備，片長及日期類型待確認。"
+    reason: "演員、片商、來源系列與簡介具備，片長及尚未核對官方頁。"
   performerDistinctiveness:
     score: 8
     reason: "ATID-666 以新婚關係受外人介入為起點，角色處境不同。"
@@ -82,4 +82,4 @@ IESP-764 是 I.ENERGY 收錄北岡果林、列於來源系列「麻薬捜査官�
 
 ### 作品資料與出處
 
-番號 IESP-764；演員北岡果林；片商 I.ENERGY；來源系列「麻薬捜査官」；來源檔日期 2026-11-04，類型待確認；片長未提供。原題與完整標籤見作品資料區，[來源作品頁](https://cc18.tv/player.php?uuid=xl5YihkyvaU&cat=19)可核對簡介。機械別寫為 IESP-764、IESP764、iesp-764、iesp764。本文依來源快照及本站作品比較，見[資料說明](/method/)；四項分數依公開資料評估，不代表觀看品質。
+番號 IESP-764；演員北岡果林；片商 I.ENERGY；來源系列「麻薬捜査官」；來源檔日期 2026-11-04，尚未核對官方頁；片長未提供。原題與完整標籤見作品資料區，[來源作品頁](https://cc18.tv/player.php?uuid=xl5YihkyvaU&cat=19)可核對簡介。機械別寫為 IESP-764、IESP764、iesp-764、iesp764。本文依來源快照及本站作品比較，見[資料說明](/method/)；四項分數依公開資料評估，不代表觀看品質。

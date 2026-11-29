@@ -24,7 +24,7 @@ videoUrl: /media/works/2026/10/FPRE-246/vertical-v1.mp4
 shortReview: "菊乃蘭在鄉間古宅整理遺物時與敘述者相遇；來源用第一人稱寫七日夏末，適合想按相遇情境與視角挑片的人。敘述者年齡未交代。"
 editorialAngle: "遺物整理、黃昏獨處與七日夏末構成第一人稱相遇設定，與同演員的固定攝影監禁企劃有明確差別。"
 editorialFormat: selection-analysis-v1
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-20"
 selectionScores:
   topicClarity:
     score: 8
@@ -84,4 +84,4 @@ FPRE-246 是 Fitch 的菊乃蘭作品。來源簡介從夏末鄉村古宅整理�
 
 ## 作品資料與出處
 
-番號 FPRE-246（亦寫 FPRE246、fpre-246、fpre246）；演員菊乃蘭；片商 Fitch；來源未列系列。來源檔日期 2026 年 10 月 16 日，日期類型待確認；片長來源未列。設定標籤含「第一人稱視點」「姐姐系」，另列 720p、HD；完整來源標籤及原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料取自[來源作品頁](https://cc18.tv/player.php?uuid=2sWx303N0eK&cat=19)及本站收錄紀錄；方法見[編輯方法](/method/)。
+番號 FPRE-246（亦寫 FPRE246、fpre-246、fpre246）；演員菊乃蘭；片商 Fitch；來源未列系列。來源檔日期 2026 年 10 月 16 日，官方發售日 2026-10-20；片長來源未列。設定標籤含「第一人稱視點」「姐姐系」，另列 720p、HD；完整來源標籤及原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料取自[來源作品頁](https://cc18.tv/player.php?uuid=2sWx303N0eK&cat=19)及本站收錄紀錄；方法見[編輯方法](/method/)。

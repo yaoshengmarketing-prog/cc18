@@ -67,7 +67,7 @@ NHDTC-247 的選片重點：市民泳池與曬痕是表層題材，簡介還明�
 
 ## 作品資料與出處
 
-番號 NHDTC-247，亦可寫成 NHDTC247、nhdtc-247、nhdtc247。演員：來源未列演員；片商：Natural High；來源日期：2026-09-03（日期類型待確認）；系列原文見作品資料區。來源未列可核實的版本片長。完整原題與來源標籤見作品資料區；[來源頁](https://cc18.tv/player.php?uuid=vEluCBedw9B&cat=19)可核對。延伸可查[相關題材](/tags/swimsuit/)，資料判斷見[編輯方法](/method/)。
+番號 NHDTC-247，亦可寫成 NHDTC247、nhdtc-247、nhdtc247。演員：來源未列演員；片商：Natural High；來源日期：2026-09-03（尚未核對官方頁）；系列原文見作品資料區。來源未列可核實的版本片長。完整原題與來源標籤見作品資料區；[來源頁](https://cc18.tv/player.php?uuid=vEluCBedw9B&cat=19)可核對。延伸可查[相關題材](/tags/swimsuit/)，資料判斷見[編輯方法](/method/)。
 
 ## 適合與不適合
 

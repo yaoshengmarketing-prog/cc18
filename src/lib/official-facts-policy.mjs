@@ -61,5 +61,16 @@ export function validateOfficialFacts(facts, id) {
   for (const [field, empty] of Object.entries(empties)) {
     if (empty !== facts.pending.includes(field)) fail(`pending list is inconsistent for ${field}`);
   }
+  if (facts.fetch_status !== undefined && !['read', 'unreadable'].includes(facts.fetch_status)) {
+    fail('fetch_status must be read, unreadable, or omitted');
+  }
+  if (facts.unreadable_reason !== undefined && typeof facts.unreadable_reason !== 'string') {
+    fail('unreadable_reason must be a string if present');
+  }
+  if (facts.fetch_status === 'unreadable' && !(typeof facts.unreadable_reason === 'string' && facts.unreadable_reason.trim())) {
+    fail('unreadable facts need unreadable_reason');
+  }
+
   return facts;
 }
+

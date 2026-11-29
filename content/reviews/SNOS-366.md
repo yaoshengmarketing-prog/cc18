@@ -13,7 +13,7 @@ titleVersion: 2
 actress:
   - 清原美優
 releaseDate: 2026-10-09
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-13"
 publishedAt: 2026-11-06
 modifiedAt: 2026-11-29
 studio: "S1 Style"
@@ -82,4 +82,4 @@ SNOS-366 的演員欄列清原美優，片商為 S1 Style。來源簡介讓角�
 
 ## 作品資料與出處
 
-番號 SNOS-366（SNOS366、snos-366、snos366）；演員欄清原美優；片商 S1 Style；來源未列系列。來源檔日期 2026-10-09，日期類型待確認；版本片長未列。來源原文標籤及原題見作品資料區，設定依[來源作品頁](https://cc18.tv/player.php?uuid=rs29ifxp43t&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 SNOS-366（SNOS366、snos-366、snos366）；演員欄清原美優；片商 S1 Style；來源未列系列。來源檔日期 2026-10-09，官方發售日 2026-10-13；版本片長未列。來源原文標籤及原題見作品資料區，設定依[來源作品頁](https://cc18.tv/player.php?uuid=rs29ifxp43t&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

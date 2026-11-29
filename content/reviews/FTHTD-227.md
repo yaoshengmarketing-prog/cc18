@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 夕季千歲
 releaseDate: 2026-09-27
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-07
 modifiedAt: 2026-11-29
 studio: "FALENO TUBE"
@@ -67,4 +67,4 @@ FTHTD-227 由夕季千歲出演，來源片商 FALENO TUBE。簡介安排女上�
 
 ## 作品資料與出處
 
-番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期 2026-09-27，日期類型待確認；演員夕季千歲，片商 FALENO TUBE，來源系列與片長未列。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期 2026-09-27，尚未核對官方頁；演員夕季千歲，片商 FALENO TUBE，來源系列與片長未列。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。

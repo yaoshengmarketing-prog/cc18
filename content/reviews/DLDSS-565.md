@@ -13,7 +13,7 @@ titleVersion: 1
 actress:
   - 角奈保
 releaseDate: 2026-11-01
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-05"
 publishedAt: 2026-11-02
 modifiedAt: 2026-11-29
 studio: "dahlia"
@@ -83,4 +83,4 @@ DLDSS-565 由角奈保演出，片商 dahlia。來源簡介寫奈保與丈夫原
 
 ## 作品資料與出處
 
-番號 DLDSS-565（DLDSS565、dldss-565、dldss565）；演員角奈保；片商 dahlia；來源系列未列。來源檔日期 2026-11-01，日期類型待確認。另據[DAHLIA 官方作品頁](https://dahlia-av.jp/works/dldss565/)既有查核紀錄：官方配信開始日 2026-10-22、官方發售日 2026-11-05、官方頁所列片長 145 分鐘；兩種日期不互相覆寫。簡介依[來源作品頁](https://cc18.tv/player.php?uuid=2ZC6zUeE_83&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 DLDSS-565（DLDSS565、dldss-565、dldss565）；演員角奈保；片商 dahlia；來源系列未列。來源檔日期 2026-11-01，官方發售日 2026-11-05。另據[DAHLIA 官方作品頁](https://dahlia-av.jp/works/dldss565/)既有查核紀錄：官方配信開始日 2026-10-22、官方發售日 2026-11-05、官方頁所列片長 145 分鐘；兩種日期不互相覆寫。簡介依[來源作品頁](https://cc18.tv/player.php?uuid=2ZC6zUeE_83&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

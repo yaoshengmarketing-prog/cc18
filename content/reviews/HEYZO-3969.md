@@ -24,7 +24,7 @@ videoUrl: /media/works/2026/10/HEYZO-3969/vertical-v1.mp4
 shortReview: "星島麻帆在萬聖節搭訕設定中以小惡魔、豹紋及耳朵尾巴造型出現；若按節慶扮裝挑片，簡介比單一「搭訕」標籤更有用。"
 editorialAngle: "萬聖節搭訕與小惡魔裝扮並列，選片重點是節慶造型而非空泛的展示型分類。"
 editorialFormat: selection-analysis-v1
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 selectionScores:
   topicClarity:
     score: 8
@@ -83,4 +83,4 @@ HEYZO-3969 的演員是星島麻帆；來源沒有提供片商欄位。標題與
 
 ## 作品資料與出處
 
-番號 HEYZO-3969（亦寫 HEYZO3969、heyzo-3969、heyzo3969）；演員星島麻帆；來源未列片商及系列。來源檔日期 2026 年 10 月 25 日，日期類型待確認；片長來源未列。設定標籤有「搭訕」，另列「無碼片」「720p」；完整來源標籤及原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=oCFsyY2693L&cat=19)與本站收錄紀錄，方法見[編輯方法](/method/)。
+番號 HEYZO-3969（亦寫 HEYZO3969、heyzo-3969、heyzo3969）；演員星島麻帆；來源未列片商及系列。來源檔日期 2026 年 10 月 25 日，尚未核對官方頁；片長來源未列。設定標籤有「搭訕」，另列「無碼片」「720p」；完整來源標籤及原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=oCFsyY2693L&cat=19)與本站收錄紀錄，方法見[編輯方法](/method/)。

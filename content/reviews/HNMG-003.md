@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 花里アカリ
 releaseDate: 2026-11-24
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-24"
 publishedAt: 2026-11-28
 modifiedAt: 2026-11-29
 studio: "本中"
@@ -80,4 +80,4 @@ HNMG-003 由花里アカリ出演，來源片商為本中。公開簡介以街�
 
 ## 作品資料與出處
 
-番號 HNMG-003（HNMG003、hnmg-003、hnmg003）。來源檔日期 2026-11-24，日期類型待確認；演員花里アカリ，片商本中，來源未列系列與片長。完整原題和來源標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=BlYi3HCnFeM&cat=19)的公開簡介；選片資料評分依公開資料評估，不代表觀看品質。
+番號 HNMG-003（HNMG003、hnmg-003、hnmg003）。來源檔日期 2026-11-24，官方發售日 2026-11-24；演員花里アカリ，片商本中，來源未列系列與片長。完整原題和來源標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=BlYi3HCnFeM&cat=19)的公開簡介；選片資料評分依公開資料評估，不代表觀看品質。

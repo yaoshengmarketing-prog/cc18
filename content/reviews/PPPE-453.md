@@ -12,7 +12,7 @@ titleVersion: 1
 actress:
   - 桃園怜奈
 releaseDate: 2026-10-16
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，已另列官方發售日 2026-10-20"
 publishedAt: 2026-11-02
 modifiedAt: 2026-11-29
 studio: "OPPAI"

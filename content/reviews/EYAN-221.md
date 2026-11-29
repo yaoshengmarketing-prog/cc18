@@ -24,7 +24,7 @@ videoUrl: /media/works/2026/09/EYAN-221/vertical-v1.mp4
 shortReview: "夏花まろん飾演首次隨丈夫回鄉探親的妻子，來源簡介明寫她遭丈夫父親騷擾且不同意；想避開家庭關係中的脅迫題材可直接排除。"
 editorialAngle: "首次到丈夫老家與丈夫不知情，讓返鄉探親成為家庭脅迫設定的關鍵，而非一般人妻標籤。"
 editorialFormat: selection-analysis-v1
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-09-15"
 selectionScores:
   topicClarity:
     score: 9
@@ -87,4 +87,4 @@ EYAN-221 由 E-BODY 推出，演員顯示名依本站人物資料為夏花まろ
 
 ## 作品資料與出處
 
-番號 EYAN-221（亦寫 EYAN221、eyan-221、eyan221）；演員夏花まろん；片商 E-BODY；來源未列系列。來源檔日期 2026 年 9 月 11 日，類型待確認；片長來源未列。設定類標籤有「人妻・主婦」「姐姐系」，來源亦列 720p、HD、4k；完整來源標籤與原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=4mAakypWy81&cat=19)，判讀原則見[編輯方法](/method/)。
+番號 EYAN-221（亦寫 EYAN221、eyan-221、eyan221）；演員夏花まろん；片商 E-BODY；來源未列系列。來源檔日期 2026 年 9 月 11 日，官方發售日 2026-09-15；片長來源未列。設定類標籤有「人妻・主婦」「姐姐系」，來源亦列 720p、HD、4k；完整來源標籤與原題見作品資料區。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=4mAakypWy81&cat=19)，判讀原則見[編輯方法](/method/)。
