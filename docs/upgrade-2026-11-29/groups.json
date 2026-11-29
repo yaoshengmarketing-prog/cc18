@@ -1,0 +1,5272 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-29T15:00:00+08:00",
+  "timezone_label": "台灣時間（UTC+8）",
+  "gsc_baseline": "data/gsc-baselines/jav-com-tw-2026-11-29.json",
+  "counts": {
+    "review_files": 657,
+    "published": 655,
+    "v1_published": 199,
+    "legacy_published": 456,
+    "trial_rewritten": 3,
+    "priority": 8,
+    "control": 30,
+    "remaining_full_upgrade": 392,
+    "remaining_light_cleanup": 193,
+    "excluded_files": 29,
+    "excluded_and_published": 29,
+    "impressed_work_pages_28d_or_90d": 15
+  },
+  "method": {
+    "priority": "有 28 或 90 天作品頁曝光，且存在錯誤矛盾、禁用內部用語、簡介被低估，或決策卡仍是套用句／story_density 與簡介不符。已在本批試改完成的 DVMM-457 不列入待改優先清單。有曝光但正文乾淨的頁今天仍改，排在其餘組最前，不進對照組。",
+    "control": "從無曝光、非 v1、非排除、非試改、非優先改、且正文沒有禁用內部用語或簡介矛盾的舊稿中，依正文漢字數分成四個四分位，各取 7／8／7／8 篇，共 30 篇，取樣固定（四分位內均勻取點）。有曝光或已知嚴重矛盾的頁一律不進對照組。對照組 4 週與 8 週後再用同一套 GSC 指標比較。",
+    "remaining": "其餘已發布頁今天也改：舊稿做完整升級，已是 selection-analysis-v1 的做對齊與決策卡檢查。排除清單中的作品不改寫、也不下架。",
+    "do_not_start_codex_until_confirmed": true
+  },
+  "trial_rewritten": [
+    {
+      "id": "DVMM-457",
+      "url": "https://jav.com.tw/works/dvmm-457/",
+      "role": "矛盾全文重寫（舊識重逢報復、官方發售日／125 分／監督、釋愛麗絲＝釈アリス）",
+      "gsc": {
+        "id": "DVMM-457",
+        "url": "https://jav.com.tw/works/dvmm-457/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 5.0,
+          "ctr": 0.0,
+          "position": 4.0
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 5.0,
+          "ctr": 0.0,
+          "position": 4.0
+        }
+      }
+    },
+    {
+      "id": "PPPE-453",
+      "url": "https://jav.com.tw/works/pppe-453/",
+      "role": "精簡對齊（修正「明確場景」矛盾、拿掉正文重複評分段、決策卡改對 PPPE-442 與 DSOD-136）"
+    },
+    {
+      "id": "SDDE-773",
+      "url": "https://jav.com.tw/works/sdde-773/",
+      "role": "薄稿回修（去掉「依題供」、H1／導讀補番號、來源系列「部屋結界」標為待官方核實、決策卡對齊 NSODN-028 與 PKPD-434）"
+    }
+  ],
+  "ci_only_touch": [
+    {
+      "id": "HUNTC-659",
+      "url": "https://jav.com.tw/works/huntc-659/",
+      "role": "既有 v1 稿補上「適合／不適合」取捨句，讓新 QA 門檻能通過；不是試改代表作。"
+    }
+  ],
+  "priority": [
+    {
+      "id": "HUBLK-081",
+      "format": "legacy",
+      "han_chars": 1112,
+      "has_impressions": true,
+      "gsc": {
+        "id": "HUBLK-081",
+        "url": "https://jav.com.tw/works/hublk-081/",
+        "last_28d": {
+          "clicks": 1.0,
+          "impressions": 2.0,
+          "ctr": 0.5,
+          "position": 9.5
+        },
+        "last_90d": {
+          "clicks": 1.0,
+          "impressions": 2.0,
+          "ctr": 0.5,
+          "position": 9.5
+        }
+      },
+      "reason": "28／90 天有曝光與點擊；正文洩漏 core_source_concept、creative_seed_brief、safe_title_signals、topic_elements，且把辨識點寫成「不是完整劇情」，但來源簡介其實有很長的校園階層與心理操控前提。"
+    },
+    {
+      "id": "DOKS-690",
+      "format": "selection-analysis-v1",
+      "han_chars": 858,
+      "has_impressions": true,
+      "gsc": {
+        "id": "DOKS-690",
+        "url": "https://jav.com.tw/works/doks-690/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 5.0
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 5.0
+        }
+      },
+      "reason": "28／90 天有曝光；正文已較清楚寫合輯限制，但決策卡 thesis 仍出現禁用內部用語「目前沒有足夠的分散影片引用」。"
+    },
+    {
+      "id": "DSOD-114",
+      "format": "legacy",
+      "han_chars": 928,
+      "has_impressions": true,
+      "gsc": {
+        "id": "DSOD-114",
+        "url": "https://jav.com.tw/works/dsod-114/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 8.0
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 8.0
+        }
+      },
+      "reason": "28／90 天有曝光；決策卡 thesis 是套用句「企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷」，沒有反映本片簡介。"
+    },
+    {
+      "id": "FNS-233",
+      "format": "legacy",
+      "han_chars": 824,
+      "has_impressions": true,
+      "gsc": {
+        "id": "FNS-233",
+        "url": "https://jav.com.tw/works/fns-233/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 5.0
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 5.0
+        }
+      },
+      "reason": "28／90 天有曝光；決策卡 thesis 同樣是站內套用句，沒有寫出本片可核對的設定。"
+    },
+    {
+      "id": "MUDR-406",
+      "format": "selection-analysis-v1",
+      "han_chars": 741,
+      "has_impressions": true,
+      "gsc": {
+        "id": "MUDR-406",
+        "url": "https://jav.com.tw/works/mudr-406/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 1.0
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 1.0,
+          "ctr": 0.0,
+          "position": 1.0
+        }
+      },
+      "reason": "28／90 天有曝光；雖已是 v1 正文，決策卡 thesis 仍是套用句，需對齊本片簡介。"
+    },
+    {
+      "id": "MVSH-006",
+      "format": "selection-analysis-v1",
+      "han_chars": 708,
+      "has_impressions": true,
+      "gsc": {
+        "id": "MVSH-006",
+        "url": "https://jav.com.tw/works/mvsh-006/",
+        "last_28d": {
+          "clicks": 0.0,
+          "impressions": 3.0,
+          "ctr": 0.0,
+          "position": 8.3333
+        },
+        "last_90d": {
+          "clicks": 0.0,
+          "impressions": 3.0,
+          "ctr": 0.0,
+          "position": 8.3333
+        }
+      },
+      "reason": "28／90 天有曝光；正文本身已可用，但決策卡 thesis 仍是套用句。同演員時間軸會隨 DVMM-457 的 editorialAngle 更新，仍需檢查決策卡。"
+    },
+    {
+      "id": "MMPB-144",
+      "format": "selection-analysis-v1",
+      "han_chars": 876,
+      "has_impressions": true,
+      "gsc": {
+        "id": "MMPB-144",
+        "url": "https://jav.com.tw/works/mmpb-144/",
+        "last_28d": {
+          "clicks": 1.0,
+          "impressions": 1.0,
+          "ctr": 1.0,
+          "position": 1.0
+        },
+        "last_90d": {
+          "clicks": 1.0,
+          "impressions": 1.0,
+          "ctr": 1.0,
+          "position": 1.0
+        }
+      },
+      "reason": "28／90 天有曝光與點擊；正文已寫概念咖啡廳與指名競爭，但 search-content 的 story_density 仍標「低」，和已有簡介不符。"
+    },
+    {
+      "id": "MNGS-079",
+      "format": "selection-analysis-v1",
+      "han_chars": 733,
+      "has_impressions": true,
+      "gsc": {
+        "id": "MNGS-079",
+        "url": "https://jav.com.tw/works/mngs-079/",
+        "last_28d": {
+          "clicks": 1.0,
+          "impressions": 1.0,
+          "ctr": 1.0,
+          "position": 1.0
+        },
+        "last_90d": {
+          "clicks": 1.0,
+          "impressions": 1.0,
+          "ctr": 1.0,
+          "position": 1.0
+        }
+      },
+      "reason": "28／90 天有曝光與點擊；正文已依簡介寫攝影棚代班與婚姻隱瞞，但 search-content 的 story_density 仍標「低」。"
+    }
+  ],
+  "control": [
+    {
+      "id": "YST-360",
+      "han_chars": 251,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 251 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/yst-360/"
+    },
+    {
+      "id": "EBWH-384",
+      "han_chars": 284,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 284 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/ebwh-384/"
+    },
+    {
+      "id": "HMN-913",
+      "han_chars": 302,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 302 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/hmn-913/"
+    },
+    {
+      "id": "SNOS-455",
+      "han_chars": 308,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 308 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/snos-455/"
+    },
+    {
+      "id": "SNOS-386",
+      "han_chars": 318,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 318 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/snos-386/"
+    },
+    {
+      "id": "START-666",
+      "han_chars": 325,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 325 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/start-666/"
+    },
+    {
+      "id": "BBAN-613",
+      "han_chars": 339,
+      "quartile": 1,
+      "reason": "無 28／90 天曝光的舊稿，正文 339 字，落在候選池第 1 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/bban-613/"
+    },
+    {
+      "id": "UMAN-017",
+      "han_chars": 349,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 349 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/uman-017/"
+    },
+    {
+      "id": "BBAN-614",
+      "han_chars": 373,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 373 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/bban-614/"
+    },
+    {
+      "id": "IPZZ-970",
+      "han_chars": 409,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 409 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/ipzz-970/"
+    },
+    {
+      "id": "WAAA-694",
+      "han_chars": 492,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 492 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/waaa-694/"
+    },
+    {
+      "id": "WAAA-701",
+      "han_chars": 531,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 531 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/waaa-701/"
+    },
+    {
+      "id": "HSODA-132",
+      "han_chars": 599,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 599 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/hsoda-132/"
+    },
+    {
+      "id": "NHDTC-245",
+      "han_chars": 676,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 676 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/nhdtc-245/"
+    },
+    {
+      "id": "HNHU-217",
+      "han_chars": 715,
+      "quartile": 2,
+      "reason": "無 28／90 天曝光的舊稿，正文 715 字，落在候選池第 2 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/hnhu-217/"
+    },
+    {
+      "id": "PYM-577",
+      "han_chars": 752,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 752 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/pym-577/"
+    },
+    {
+      "id": "MIDA-776",
+      "han_chars": 787,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 787 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/mida-776/"
+    },
+    {
+      "id": "WAAA-706",
+      "han_chars": 819,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 819 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/waaa-706/"
+    },
+    {
+      "id": "JERA-050",
+      "han_chars": 843,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 843 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/jera-050/"
+    },
+    {
+      "id": "DDK-241",
+      "han_chars": 874,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 874 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/ddk-241/"
+    },
+    {
+      "id": "JIMMY-009",
+      "han_chars": 898,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 898 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/jimmy-009/"
+    },
+    {
+      "id": "PPV-4977601",
+      "han_chars": 918,
+      "quartile": 3,
+      "reason": "無 28／90 天曝光的舊稿，正文 918 字，落在候選池第 3 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/ppv-4977601/"
+    },
+    {
+      "id": "PRWF-016",
+      "han_chars": 940,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 940 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/prwf-016/"
+    },
+    {
+      "id": "MIDA-744",
+      "han_chars": 969,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 969 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/mida-744/"
+    },
+    {
+      "id": "START-633",
+      "han_chars": 1006,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1006 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/start-633/"
+    },
+    {
+      "id": "OAE-315",
+      "han_chars": 1038,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1038 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/oae-315/"
+    },
+    {
+      "id": "T-3800071",
+      "han_chars": 1061,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1061 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/t-3800071/"
+    },
+    {
+      "id": "FNS-254",
+      "han_chars": 1106,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1106 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/fns-254/"
+    },
+    {
+      "id": "MIMK-291",
+      "han_chars": 1227,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1227 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/mimk-291/"
+    },
+    {
+      "id": "TPNS-037",
+      "han_chars": 1768,
+      "quartile": 4,
+      "reason": "無 28／90 天曝光的舊稿，正文 1768 字，落在候選池第 4 四分位；未列入已知嚴重用語或簡介矛盾，暫不改以供 4／8 週對照。",
+      "url": "https://jav.com.tw/works/tpns-037/"
+    }
+  ],
+  "impressed_but_clean_upgrade_today": [
+    {
+      "id": "DAM-067",
+      "format": "legacy",
+      "han_chars": 532,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dam-067/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "FNS-271",
+      "format": "legacy",
+      "han_chars": 858,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-271/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "MVG-171",
+      "format": "selection-analysis-v1",
+      "han_chars": 719,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvg-171/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "ORECZ-724",
+      "format": "legacy",
+      "han_chars": 779,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-724/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "RKI-750",
+      "format": "selection-analysis-v1",
+      "han_chars": 770,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rki-750/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "XVSR-906",
+      "format": "legacy",
+      "han_chars": 744,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/xvsr-906/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    }
+  ],
+  "remaining_full_upgrade": [
+    {
+      "id": "DAM-067",
+      "format": "legacy",
+      "han_chars": 532,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dam-067/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "FNS-271",
+      "format": "legacy",
+      "han_chars": 858,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-271/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "ORECZ-724",
+      "format": "legacy",
+      "han_chars": 779,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-724/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "XVSR-906",
+      "format": "legacy",
+      "han_chars": 744,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/xvsr-906/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "ABF-389",
+      "format": "legacy",
+      "han_chars": 333,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/abf-389/"
+    },
+    {
+      "id": "ABF-395",
+      "format": "legacy",
+      "han_chars": 248,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/abf-395/"
+    },
+    {
+      "id": "ABF-398",
+      "format": "legacy",
+      "han_chars": 280,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/abf-398/"
+    },
+    {
+      "id": "ABF-403",
+      "format": "legacy",
+      "han_chars": 321,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/abf-403/"
+    },
+    {
+      "id": "ADN-813",
+      "format": "legacy",
+      "han_chars": 370,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/adn-813/"
+    },
+    {
+      "id": "AVK-018",
+      "format": "legacy",
+      "han_chars": 328,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/avk-018/"
+    },
+    {
+      "id": "AVSA-462",
+      "format": "legacy",
+      "han_chars": 320,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/avsa-462/"
+    },
+    {
+      "id": "BBAN-612",
+      "format": "legacy",
+      "han_chars": 337,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/bban-612/"
+    },
+    {
+      "id": "BOKD-322",
+      "format": "legacy",
+      "han_chars": 280,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/bokd-322/"
+    },
+    {
+      "id": "CEMD-899",
+      "format": "legacy",
+      "han_chars": 348,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/cemd-899/"
+    },
+    {
+      "id": "CMV-212",
+      "format": "legacy",
+      "han_chars": 292,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/cmv-212/"
+    },
+    {
+      "id": "DLDSS-537",
+      "format": "legacy",
+      "han_chars": 330,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dldss-537/"
+    },
+    {
+      "id": "DLDSS-538",
+      "format": "legacy",
+      "han_chars": 375,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dldss-538/"
+    },
+    {
+      "id": "DLDSS-562",
+      "format": "legacy",
+      "han_chars": 368,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dldss-562/"
+    },
+    {
+      "id": "DLDSS-564",
+      "format": "legacy",
+      "han_chars": 385,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dldss-564/"
+    },
+    {
+      "id": "DOJN-033",
+      "format": "legacy",
+      "han_chars": 305,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dojn-033/"
+    },
+    {
+      "id": "DOKS-693",
+      "format": "legacy",
+      "han_chars": 325,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/doks-693/"
+    },
+    {
+      "id": "DSOD-061",
+      "format": "legacy",
+      "han_chars": 166,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-061/"
+    },
+    {
+      "id": "DSOD-096",
+      "format": "legacy",
+      "han_chars": 345,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-096/"
+    },
+    {
+      "id": "DSOD-097",
+      "format": "legacy",
+      "han_chars": 282,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-097/"
+    },
+    {
+      "id": "DSOD-105",
+      "format": "legacy",
+      "han_chars": 313,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-105/"
+    },
+    {
+      "id": "DSOD-109",
+      "format": "legacy",
+      "han_chars": 353,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-109/"
+    },
+    {
+      "id": "DSOD-112",
+      "format": "legacy",
+      "han_chars": 315,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-112/"
+    },
+    {
+      "id": "DSOD-117",
+      "format": "legacy",
+      "han_chars": 386,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-117/"
+    },
+    {
+      "id": "DSOD-118",
+      "format": "legacy",
+      "han_chars": 299,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-118/"
+    },
+    {
+      "id": "DSOD-125",
+      "format": "legacy",
+      "han_chars": 309,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-125/"
+    },
+    {
+      "id": "DSOD-136",
+      "format": "legacy",
+      "han_chars": 348,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/dsod-136/"
+    },
+    {
+      "id": "EKDV-830",
+      "format": "legacy",
+      "han_chars": 358,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ekdv-830/"
+    },
+    {
+      "id": "EKDV-831",
+      "format": "legacy",
+      "han_chars": 375,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ekdv-831/"
+    },
+    {
+      "id": "EKDV-834",
+      "format": "legacy",
+      "han_chars": 337,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ekdv-834/"
+    },
+    {
+      "id": "EROFV-400",
+      "format": "legacy",
+      "han_chars": 265,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/erofv-400/"
+    },
+    {
+      "id": "EWDX-622",
+      "format": "legacy",
+      "han_chars": 289,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ewdx-622/"
+    },
+    {
+      "id": "FNS-265",
+      "format": "legacy",
+      "han_chars": 322,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fns-265/"
+    },
+    {
+      "id": "FNS-267",
+      "format": "legacy",
+      "han_chars": 266,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fns-267/"
+    },
+    {
+      "id": "FNS-268",
+      "format": "legacy",
+      "han_chars": 321,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fns-268/"
+    },
+    {
+      "id": "FNS-269",
+      "format": "legacy",
+      "han_chars": 318,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fns-269/"
+    },
+    {
+      "id": "FSBK-030",
+      "format": "legacy",
+      "han_chars": 308,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fsbk-030/"
+    },
+    {
+      "id": "FTHTD-227",
+      "format": "legacy",
+      "han_chars": 295,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/fthtd-227/"
+    },
+    {
+      "id": "GVG-362",
+      "format": "legacy",
+      "han_chars": 310,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/gvg-362/"
+    },
+    {
+      "id": "GVH-885",
+      "format": "legacy",
+      "han_chars": 345,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/gvh-885/"
+    },
+    {
+      "id": "GVH-895",
+      "format": "legacy",
+      "han_chars": 347,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/gvh-895/"
+    },
+    {
+      "id": "HEYZO-3970",
+      "format": "legacy",
+      "han_chars": 263,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/heyzo-3970/"
+    },
+    {
+      "id": "HEZ-933",
+      "format": "legacy",
+      "han_chars": 348,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hez-933/"
+    },
+    {
+      "id": "HMN-905",
+      "format": "legacy",
+      "han_chars": 305,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hmn-905/"
+    },
+    {
+      "id": "HNHU-221",
+      "format": "legacy",
+      "han_chars": 263,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hnhu-221/"
+    },
+    {
+      "id": "HNMG-003",
+      "format": "legacy",
+      "han_chars": 307,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hnmg-003/"
+    },
+    {
+      "id": "HODV-22112",
+      "format": "legacy",
+      "han_chars": 229,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hodv-22112/"
+    },
+    {
+      "id": "HODV-22120",
+      "format": "legacy",
+      "han_chars": 281,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/hodv-22120/"
+    },
+    {
+      "id": "HUNTC-592",
+      "format": "legacy",
+      "han_chars": 224,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/huntc-592/"
+    },
+    {
+      "id": "HUNTC-642",
+      "format": "legacy",
+      "han_chars": 314,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/huntc-642/"
+    },
+    {
+      "id": "HUNTC-650",
+      "format": "legacy",
+      "han_chars": 321,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/huntc-650/"
+    },
+    {
+      "id": "IDPC-006",
+      "format": "legacy",
+      "han_chars": 304,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/idpc-006/"
+    },
+    {
+      "id": "IDPC-008",
+      "format": "legacy",
+      "han_chars": 322,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/idpc-008/"
+    },
+    {
+      "id": "IENF-459",
+      "format": "legacy",
+      "han_chars": 234,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ienf-459/"
+    },
+    {
+      "id": "IESP-764",
+      "format": "legacy",
+      "han_chars": 332,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/iesp-764/"
+    },
+    {
+      "id": "IPZZ-965",
+      "format": "legacy",
+      "han_chars": 293,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ipzz-965/"
+    },
+    {
+      "id": "IPZZ-968",
+      "format": "legacy",
+      "han_chars": 263,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ipzz-968/"
+    },
+    {
+      "id": "IPZZ-971",
+      "format": "legacy",
+      "han_chars": 357,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ipzz-971/"
+    },
+    {
+      "id": "IPZZ-984",
+      "format": "legacy",
+      "han_chars": 293,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ipzz-984/"
+    },
+    {
+      "id": "JUR-890",
+      "format": "legacy",
+      "han_chars": 309,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/jur-890/"
+    },
+    {
+      "id": "JUR-897",
+      "format": "legacy",
+      "han_chars": 309,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/jur-897/"
+    },
+    {
+      "id": "KUSE-045",
+      "format": "legacy",
+      "han_chars": 307,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/kuse-045/"
+    },
+    {
+      "id": "MADV-643",
+      "format": "legacy",
+      "han_chars": 320,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/madv-643/"
+    },
+    {
+      "id": "MADV-646",
+      "format": "legacy",
+      "han_chars": 305,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/madv-646/"
+    },
+    {
+      "id": "MARN-007",
+      "format": "legacy",
+      "han_chars": 346,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/marn-007/"
+    },
+    {
+      "id": "MARR-014",
+      "format": "legacy",
+      "han_chars": 325,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/marr-014/"
+    },
+    {
+      "id": "MBMH-097",
+      "format": "legacy",
+      "han_chars": 384,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mbmh-097/"
+    },
+    {
+      "id": "MGOLD-064",
+      "format": "legacy",
+      "han_chars": 311,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mgold-064/"
+    },
+    {
+      "id": "MIDA-837",
+      "format": "legacy",
+      "han_chars": 381,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mida-837/"
+    },
+    {
+      "id": "MIDA-866",
+      "format": "legacy",
+      "han_chars": 338,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mida-866/"
+    },
+    {
+      "id": "MKMP-763",
+      "format": "legacy",
+      "han_chars": 314,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mkmp-763/"
+    },
+    {
+      "id": "MKMP-770",
+      "format": "legacy",
+      "han_chars": 275,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/mkmp-770/"
+    },
+    {
+      "id": "NACT-208",
+      "format": "legacy",
+      "han_chars": 309,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/nact-208/"
+    },
+    {
+      "id": "NHDTC-261",
+      "format": "legacy",
+      "han_chars": 384,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/nhdtc-261/"
+    },
+    {
+      "id": "NVH-091",
+      "format": "legacy",
+      "han_chars": 329,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/nvh-091/"
+    },
+    {
+      "id": "ORECS-704",
+      "format": "legacy",
+      "han_chars": 399,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/orecs-704/"
+    },
+    {
+      "id": "ORECZ-691",
+      "format": "legacy",
+      "han_chars": 377,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/orecz-691/"
+    },
+    {
+      "id": "OTIM-707",
+      "format": "legacy",
+      "han_chars": 288,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/otim-707/"
+    },
+    {
+      "id": "RGAV-005",
+      "format": "legacy",
+      "han_chars": 162,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/rgav-005/"
+    },
+    {
+      "id": "ROYD-353",
+      "format": "legacy",
+      "han_chars": 334,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/royd-353/"
+    },
+    {
+      "id": "SDAM-186",
+      "format": "legacy",
+      "han_chars": 301,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/sdam-186/"
+    },
+    {
+      "id": "SDDE-771",
+      "format": "legacy",
+      "han_chars": 357,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/sdde-771/"
+    },
+    {
+      "id": "SKEJ-100",
+      "format": "legacy",
+      "han_chars": 251,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/skej-100/"
+    },
+    {
+      "id": "SKTH-010",
+      "format": "legacy",
+      "han_chars": 333,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/skth-010/"
+    },
+    {
+      "id": "SNOS-347",
+      "format": "legacy",
+      "han_chars": 361,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-347/"
+    },
+    {
+      "id": "SNOS-366",
+      "format": "legacy",
+      "han_chars": 363,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-366/"
+    },
+    {
+      "id": "SNOS-407",
+      "format": "legacy",
+      "han_chars": 302,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-407/"
+    },
+    {
+      "id": "SNOS-410",
+      "format": "legacy",
+      "han_chars": 327,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-410/"
+    },
+    {
+      "id": "SNOS-415",
+      "format": "legacy",
+      "han_chars": 302,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-415/"
+    },
+    {
+      "id": "SNOS-416",
+      "format": "legacy",
+      "han_chars": 344,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-416/"
+    },
+    {
+      "id": "SNOS-420",
+      "format": "legacy",
+      "han_chars": 340,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-420/"
+    },
+    {
+      "id": "SNOS-425",
+      "format": "legacy",
+      "han_chars": 301,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-425/"
+    },
+    {
+      "id": "SNOS-431",
+      "format": "legacy",
+      "han_chars": 329,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-431/"
+    },
+    {
+      "id": "SNOS-434",
+      "format": "legacy",
+      "han_chars": 299,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-434/"
+    },
+    {
+      "id": "SNOS-452",
+      "format": "legacy",
+      "han_chars": 313,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-452/"
+    },
+    {
+      "id": "SNOS-470",
+      "format": "legacy",
+      "han_chars": 348,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-470/"
+    },
+    {
+      "id": "SNOS-475",
+      "format": "legacy",
+      "han_chars": 302,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-475/"
+    },
+    {
+      "id": "SNOS-483",
+      "format": "legacy",
+      "han_chars": 323,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-483/"
+    },
+    {
+      "id": "SNOS-484",
+      "format": "legacy",
+      "han_chars": 260,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/snos-484/"
+    },
+    {
+      "id": "SODAH-012",
+      "format": "legacy",
+      "han_chars": 383,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/sodah-012/"
+    },
+    {
+      "id": "SPONE-001",
+      "format": "legacy",
+      "han_chars": 300,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/spone-001/"
+    },
+    {
+      "id": "START-632",
+      "format": "legacy",
+      "han_chars": 351,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/start-632/"
+    },
+    {
+      "id": "STCV-610",
+      "format": "legacy",
+      "han_chars": 272,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/stcv-610/"
+    },
+    {
+      "id": "STSK-251",
+      "format": "legacy",
+      "han_chars": 292,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/stsk-251/"
+    },
+    {
+      "id": "T-3800073",
+      "format": "legacy",
+      "han_chars": 352,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/t-3800073/"
+    },
+    {
+      "id": "TENN-052",
+      "format": "legacy",
+      "han_chars": 66,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/tenn-052/"
+    },
+    {
+      "id": "TPIN-103",
+      "format": "legacy",
+      "han_chars": 320,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/tpin-103/"
+    },
+    {
+      "id": "USBA-092",
+      "format": "legacy",
+      "han_chars": 306,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/usba-092/"
+    },
+    {
+      "id": "WAAA-696",
+      "format": "legacy",
+      "han_chars": 343,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/waaa-696/"
+    },
+    {
+      "id": "XVSR-909",
+      "format": "legacy",
+      "han_chars": 306,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/xvsr-909/"
+    },
+    {
+      "id": "YMTK-146",
+      "format": "legacy",
+      "han_chars": 241,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/ymtk-146/"
+    },
+    {
+      "id": "YUJ-074",
+      "format": "legacy",
+      "han_chars": 377,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/yuj-074/"
+    },
+    {
+      "id": "ZRK-005",
+      "format": "legacy",
+      "han_chars": 324,
+      "has_impressions": false,
+      "thin": true,
+      "url": "https://jav.com.tw/works/zrk-005/"
+    },
+    {
+      "id": "AARM-366",
+      "format": "legacy",
+      "han_chars": 648,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/aarm-366/"
+    },
+    {
+      "id": "ABF-383",
+      "format": "legacy",
+      "han_chars": 886,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-383/"
+    },
+    {
+      "id": "ABF-385",
+      "format": "legacy",
+      "han_chars": 906,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-385/"
+    },
+    {
+      "id": "ABF-386",
+      "format": "legacy",
+      "han_chars": 893,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-386/"
+    },
+    {
+      "id": "ABF-394",
+      "format": "legacy",
+      "han_chars": 576,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-394/"
+    },
+    {
+      "id": "ACHJ-089",
+      "format": "legacy",
+      "han_chars": 1000,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/achj-089/"
+    },
+    {
+      "id": "ACZD-250",
+      "format": "legacy",
+      "han_chars": 897,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/aczd-250/"
+    },
+    {
+      "id": "ADN-814",
+      "format": "legacy",
+      "han_chars": 571,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/adn-814/"
+    },
+    {
+      "id": "AGAV-184",
+      "format": "legacy",
+      "han_chars": 868,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/agav-184/"
+    },
+    {
+      "id": "ALOG-032",
+      "format": "legacy",
+      "han_chars": 822,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/alog-032/"
+    },
+    {
+      "id": "APAK-337",
+      "format": "legacy",
+      "han_chars": 918,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/apak-337/"
+    },
+    {
+      "id": "APNS-419",
+      "format": "legacy",
+      "han_chars": 1641,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/apns-419/"
+    },
+    {
+      "id": "ATID-666",
+      "format": "legacy",
+      "han_chars": 496,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/atid-666/"
+    },
+    {
+      "id": "ATID-690",
+      "format": "legacy",
+      "han_chars": 546,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/atid-690/"
+    },
+    {
+      "id": "ATID-710",
+      "format": "legacy",
+      "han_chars": 900,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/atid-710/"
+    },
+    {
+      "id": "AVSA-455",
+      "format": "legacy",
+      "han_chars": 984,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/avsa-455/"
+    },
+    {
+      "id": "AVSA-456",
+      "format": "legacy",
+      "han_chars": 771,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/avsa-456/"
+    },
+    {
+      "id": "AWAW-029",
+      "format": "legacy",
+      "han_chars": 937,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/awaw-029/"
+    },
+    {
+      "id": "AWAW-031",
+      "format": "legacy",
+      "han_chars": 592,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/awaw-031/"
+    },
+    {
+      "id": "BACJ-190",
+      "format": "legacy",
+      "han_chars": 1234,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bacj-190/"
+    },
+    {
+      "id": "BAGR-092",
+      "format": "legacy",
+      "han_chars": 791,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bagr-092/"
+    },
+    {
+      "id": "BAGR-093",
+      "format": "legacy",
+      "han_chars": 697,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bagr-093/"
+    },
+    {
+      "id": "BBAN-604",
+      "format": "legacy",
+      "han_chars": 904,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bban-604/"
+    },
+    {
+      "id": "BBTU-119",
+      "format": "legacy",
+      "han_chars": 1041,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bbtu-119/"
+    },
+    {
+      "id": "BIJN-290",
+      "format": "legacy",
+      "han_chars": 708,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bijn-290/"
+    },
+    {
+      "id": "BONY-207",
+      "format": "legacy",
+      "han_chars": 911,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bony-207/"
+    },
+    {
+      "id": "C-2989",
+      "format": "legacy",
+      "han_chars": 838,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/c-2989/"
+    },
+    {
+      "id": "CAWB-019",
+      "format": "legacy",
+      "han_chars": 577,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-019/"
+    },
+    {
+      "id": "CAWB-032",
+      "format": "legacy",
+      "han_chars": 912,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-032/"
+    },
+    {
+      "id": "CAWB-040",
+      "format": "legacy",
+      "han_chars": 485,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-040/"
+    },
+    {
+      "id": "CAWB-044",
+      "format": "legacy",
+      "han_chars": 505,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-044/"
+    },
+    {
+      "id": "CAWB-060",
+      "format": "legacy",
+      "han_chars": 733,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-060/"
+    },
+    {
+      "id": "CAWB-069",
+      "format": "legacy",
+      "han_chars": 813,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-069/"
+    },
+    {
+      "id": "CAWB-078",
+      "format": "legacy",
+      "han_chars": 620,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cawb-078/"
+    },
+    {
+      "id": "CEMD-885",
+      "format": "legacy",
+      "han_chars": 833,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cemd-885/"
+    },
+    {
+      "id": "CJOD-547",
+      "format": "legacy",
+      "han_chars": 416,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cjod-547/"
+    },
+    {
+      "id": "CJOD-548",
+      "format": "legacy",
+      "han_chars": 940,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cjod-548/"
+    },
+    {
+      "id": "CMN-265",
+      "format": "legacy",
+      "han_chars": 1116,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cmn-265/"
+    },
+    {
+      "id": "CNSTV-044",
+      "format": "legacy",
+      "han_chars": 498,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cnstv-044/"
+    },
+    {
+      "id": "CPZ69-015",
+      "format": "legacy",
+      "han_chars": 680,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cpz69-015/"
+    },
+    {
+      "id": "DFE-118",
+      "format": "legacy",
+      "han_chars": 459,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dfe-118/"
+    },
+    {
+      "id": "DLDSS-529",
+      "format": "legacy",
+      "han_chars": 1149,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-529/"
+    },
+    {
+      "id": "DLDSS-534",
+      "format": "legacy",
+      "han_chars": 1120,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-534/"
+    },
+    {
+      "id": "DLDSS-546",
+      "format": "legacy",
+      "han_chars": 897,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-546/"
+    },
+    {
+      "id": "DLDSS-565",
+      "format": "legacy",
+      "han_chars": 994,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-565/"
+    },
+    {
+      "id": "DOKS-688",
+      "format": "legacy",
+      "han_chars": 836,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/doks-688/"
+    },
+    {
+      "id": "DRPT-124",
+      "format": "legacy",
+      "han_chars": 502,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/drpt-124/"
+    },
+    {
+      "id": "DSJH-020",
+      "format": "legacy",
+      "han_chars": 815,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsjh-020/"
+    },
+    {
+      "id": "DSJH-021",
+      "format": "legacy",
+      "han_chars": 893,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsjh-021/"
+    },
+    {
+      "id": "DSOD-006",
+      "format": "legacy",
+      "han_chars": 1821,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-006/"
+    },
+    {
+      "id": "DSOD-010",
+      "format": "legacy",
+      "han_chars": 808,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-010/"
+    },
+    {
+      "id": "DSOD-060",
+      "format": "legacy",
+      "han_chars": 865,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-060/"
+    },
+    {
+      "id": "DSOD-072",
+      "format": "legacy",
+      "han_chars": 1008,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-072/"
+    },
+    {
+      "id": "DSOD-078",
+      "format": "legacy",
+      "han_chars": 981,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-078/"
+    },
+    {
+      "id": "DSOD-080",
+      "format": "legacy",
+      "han_chars": 1063,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-080/"
+    },
+    {
+      "id": "DSOD-081",
+      "format": "legacy",
+      "han_chars": 780,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-081/"
+    },
+    {
+      "id": "DSOD-108",
+      "format": "legacy",
+      "han_chars": 449,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-108/"
+    },
+    {
+      "id": "DSOD-119",
+      "format": "legacy",
+      "han_chars": 514,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-119/"
+    },
+    {
+      "id": "DVAJ-756",
+      "format": "legacy",
+      "han_chars": 990,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvaj-756/"
+    },
+    {
+      "id": "DVAJ-757",
+      "format": "legacy",
+      "han_chars": 887,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvaj-757/"
+    },
+    {
+      "id": "DVMM-442",
+      "format": "legacy",
+      "han_chars": 755,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvmm-442/"
+    },
+    {
+      "id": "DVMM-443",
+      "format": "legacy",
+      "han_chars": 855,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvmm-443/"
+    },
+    {
+      "id": "DVMM-444",
+      "format": "legacy",
+      "han_chars": 1035,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvmm-444/"
+    },
+    {
+      "id": "DVMM-445",
+      "format": "legacy",
+      "han_chars": 966,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dvmm-445/"
+    },
+    {
+      "id": "EBWH-360",
+      "format": "legacy",
+      "han_chars": 935,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ebwh-360/"
+    },
+    {
+      "id": "EBWH-366",
+      "format": "legacy",
+      "han_chars": 1020,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ebwh-366/"
+    },
+    {
+      "id": "EBWH-373",
+      "format": "legacy",
+      "han_chars": 758,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ebwh-373/"
+    },
+    {
+      "id": "EKDV-828",
+      "format": "legacy",
+      "han_chars": 1058,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ekdv-828/"
+    },
+    {
+      "id": "ENDS-322",
+      "format": "legacy",
+      "han_chars": 1503,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ends-322/"
+    },
+    {
+      "id": "EYAN-221",
+      "format": "legacy",
+      "han_chars": 951,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/eyan-221/"
+    },
+    {
+      "id": "FEM-040",
+      "format": "legacy",
+      "han_chars": 900,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fem-040/"
+    },
+    {
+      "id": "FJIN-169",
+      "format": "legacy",
+      "han_chars": 695,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fjin-169/"
+    },
+    {
+      "id": "FJIN-171",
+      "format": "legacy",
+      "han_chars": 725,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fjin-171/"
+    },
+    {
+      "id": "FNEW-025",
+      "format": "legacy",
+      "han_chars": 667,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fnew-025/"
+    },
+    {
+      "id": "FNS-257",
+      "format": "legacy",
+      "han_chars": 970,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-257/"
+    },
+    {
+      "id": "FNS-261",
+      "format": "legacy",
+      "han_chars": 1022,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-261/"
+    },
+    {
+      "id": "FNS-272",
+      "format": "legacy",
+      "han_chars": 668,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-272/"
+    },
+    {
+      "id": "FPRE-246",
+      "format": "legacy",
+      "han_chars": 749,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fpre-246/"
+    },
+    {
+      "id": "FSFST-007",
+      "format": "legacy",
+      "han_chars": 722,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fsfst-007/"
+    },
+    {
+      "id": "GAREA-627",
+      "format": "legacy",
+      "han_chars": 1664,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/garea-627/"
+    },
+    {
+      "id": "GS-2148",
+      "format": "legacy",
+      "han_chars": 1013,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/gs-2148/"
+    },
+    {
+      "id": "GVH-879",
+      "format": "legacy",
+      "han_chars": 829,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/gvh-879/"
+    },
+    {
+      "id": "HAWA-386",
+      "format": "legacy",
+      "han_chars": 709,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hawa-386/"
+    },
+    {
+      "id": "HEYZO-3959",
+      "format": "legacy",
+      "han_chars": 494,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3959/"
+    },
+    {
+      "id": "HEYZO-3964",
+      "format": "legacy",
+      "han_chars": 860,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3964/"
+    },
+    {
+      "id": "HEYZO-3969",
+      "format": "legacy",
+      "han_chars": 787,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3969/"
+    },
+    {
+      "id": "HEYZO-3994",
+      "format": "legacy",
+      "han_chars": 605,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3994/"
+    },
+    {
+      "id": "HEZ-919",
+      "format": "legacy",
+      "han_chars": 1081,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hez-919/"
+    },
+    {
+      "id": "HJMO-739",
+      "format": "legacy",
+      "han_chars": 862,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hjmo-739/"
+    },
+    {
+      "id": "HMN-911",
+      "format": "legacy",
+      "han_chars": 1087,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hmn-911/"
+    },
+    {
+      "id": "HMN-918",
+      "format": "legacy",
+      "han_chars": 1053,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hmn-918/"
+    },
+    {
+      "id": "HONB-499",
+      "format": "legacy",
+      "han_chars": 783,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/honb-499/"
+    },
+    {
+      "id": "HRSM-159",
+      "format": "legacy",
+      "han_chars": 927,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hrsm-159/"
+    },
+    {
+      "id": "HUNTC-540",
+      "format": "legacy",
+      "han_chars": 869,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-540/"
+    },
+    {
+      "id": "HUNTC-550",
+      "format": "legacy",
+      "han_chars": 970,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-550/"
+    },
+    {
+      "id": "HUNTC-568",
+      "format": "legacy",
+      "han_chars": 1399,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-568/"
+    },
+    {
+      "id": "HUNTC-638",
+      "format": "legacy",
+      "han_chars": 870,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-638/"
+    },
+    {
+      "id": "HUNTC-656",
+      "format": "legacy",
+      "han_chars": 722,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-656/"
+    },
+    {
+      "id": "IDPC-001",
+      "format": "legacy",
+      "han_chars": 711,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/idpc-001/"
+    },
+    {
+      "id": "INSTV-737",
+      "format": "legacy",
+      "han_chars": 793,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/instv-737/"
+    },
+    {
+      "id": "IPZZ-911",
+      "format": "legacy",
+      "han_chars": 966,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-911/"
+    },
+    {
+      "id": "IPZZ-927",
+      "format": "legacy",
+      "han_chars": 915,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-927/"
+    },
+    {
+      "id": "IPZZ-944",
+      "format": "legacy",
+      "han_chars": 927,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-944/"
+    },
+    {
+      "id": "IPZZ-960",
+      "format": "legacy",
+      "han_chars": 814,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-960/"
+    },
+    {
+      "id": "IPZZ-983",
+      "format": "legacy",
+      "han_chars": 463,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-983/"
+    },
+    {
+      "id": "IPZZ-985",
+      "format": "legacy",
+      "han_chars": 484,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-985/"
+    },
+    {
+      "id": "JJDA-083",
+      "format": "legacy",
+      "han_chars": 697,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/jjda-083/"
+    },
+    {
+      "id": "JUNY-160",
+      "format": "legacy",
+      "han_chars": 756,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/juny-160/"
+    },
+    {
+      "id": "JUR-865",
+      "format": "legacy",
+      "han_chars": 960,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/jur-865/"
+    },
+    {
+      "id": "JUR-866",
+      "format": "legacy",
+      "han_chars": 1000,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/jur-866/"
+    },
+    {
+      "id": "KIBD-355",
+      "format": "legacy",
+      "han_chars": 902,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/kibd-355/"
+    },
+    {
+      "id": "KSBJ-445",
+      "format": "legacy",
+      "han_chars": 912,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ksbj-445/"
+    },
+    {
+      "id": "MADM-223",
+      "format": "legacy",
+      "han_chars": 1140,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/madm-223/"
+    },
+    {
+      "id": "MANX-034",
+      "format": "legacy",
+      "han_chars": 990,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/manx-034/"
+    },
+    {
+      "id": "MARR-015",
+      "format": "legacy",
+      "han_chars": 499,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/marr-015/"
+    },
+    {
+      "id": "MCSR-639",
+      "format": "legacy",
+      "han_chars": 1912,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mcsr-639/"
+    },
+    {
+      "id": "MDBK-429",
+      "format": "legacy",
+      "han_chars": 921,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mdbk-429/"
+    },
+    {
+      "id": "MFCI-001",
+      "format": "legacy",
+      "han_chars": 694,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mfci-001/"
+    },
+    {
+      "id": "MFCL-035",
+      "format": "legacy",
+      "han_chars": 720,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mfcl-035/"
+    },
+    {
+      "id": "MFCS-228",
+      "format": "legacy",
+      "han_chars": 636,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mfcs-228/"
+    },
+    {
+      "id": "MFYD-220",
+      "format": "legacy",
+      "han_chars": 784,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mfyd-220/"
+    },
+    {
+      "id": "MIAB-677",
+      "format": "legacy",
+      "han_chars": 812,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/miab-677/"
+    },
+    {
+      "id": "MIAB-681",
+      "format": "legacy",
+      "han_chars": 422,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/miab-681/"
+    },
+    {
+      "id": "MIAB-682",
+      "format": "legacy",
+      "han_chars": 724,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/miab-682/"
+    },
+    {
+      "id": "MIDA-783",
+      "format": "legacy",
+      "han_chars": 939,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-783/"
+    },
+    {
+      "id": "MIDA-786",
+      "format": "legacy",
+      "han_chars": 1048,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-786/"
+    },
+    {
+      "id": "MIDA-788",
+      "format": "legacy",
+      "han_chars": 986,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-788/"
+    },
+    {
+      "id": "MIDA-791",
+      "format": "legacy",
+      "han_chars": 752,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-791/"
+    },
+    {
+      "id": "MIDA-804",
+      "format": "legacy",
+      "han_chars": 485,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-804/"
+    },
+    {
+      "id": "MIDA-819",
+      "format": "legacy",
+      "han_chars": 820,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-819/"
+    },
+    {
+      "id": "MIDA-824",
+      "format": "legacy",
+      "han_chars": 716,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-824/"
+    },
+    {
+      "id": "MIDA-829",
+      "format": "legacy",
+      "han_chars": 624,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-829/"
+    },
+    {
+      "id": "MIDA-850",
+      "format": "legacy",
+      "han_chars": 850,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-850/"
+    },
+    {
+      "id": "MIDA-851",
+      "format": "legacy",
+      "han_chars": 736,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-851/"
+    },
+    {
+      "id": "MIDA-853",
+      "format": "legacy",
+      "han_chars": 678,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-853/"
+    },
+    {
+      "id": "MIFD-735",
+      "format": "legacy",
+      "han_chars": 1104,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mifd-735/"
+    },
+    {
+      "id": "MIKR-121",
+      "format": "legacy",
+      "han_chars": 735,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mikr-121/"
+    },
+    {
+      "id": "MIKR-123",
+      "format": "legacy",
+      "han_chars": 1044,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mikr-123/"
+    },
+    {
+      "id": "MIKR-129",
+      "format": "legacy",
+      "han_chars": 874,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mikr-129/"
+    },
+    {
+      "id": "MIKR-130",
+      "format": "legacy",
+      "han_chars": 780,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mikr-130/"
+    },
+    {
+      "id": "MILK-308",
+      "format": "legacy",
+      "han_chars": 672,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/milk-308/"
+    },
+    {
+      "id": "MISM-456",
+      "format": "legacy",
+      "han_chars": 761,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mism-456/"
+    },
+    {
+      "id": "MKMP-751",
+      "format": "legacy",
+      "han_chars": 902,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mkmp-751/"
+    },
+    {
+      "id": "MKMP-756",
+      "format": "legacy",
+      "han_chars": 900,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mkmp-756/"
+    },
+    {
+      "id": "MKMP-758",
+      "format": "legacy",
+      "han_chars": 967,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mkmp-758/"
+    },
+    {
+      "id": "MKON-148",
+      "format": "legacy",
+      "han_chars": 1115,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mkon-148/"
+    },
+    {
+      "id": "MKON-149",
+      "format": "legacy",
+      "han_chars": 768,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mkon-149/"
+    },
+    {
+      "id": "NACT-176",
+      "format": "legacy",
+      "han_chars": 892,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-176/"
+    },
+    {
+      "id": "NACT-185",
+      "format": "legacy",
+      "han_chars": 878,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-185/"
+    },
+    {
+      "id": "NAMH-074",
+      "format": "legacy",
+      "han_chars": 1528,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/namh-074/"
+    },
+    {
+      "id": "NGOD-358",
+      "format": "legacy",
+      "han_chars": 1134,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-358/"
+    },
+    {
+      "id": "NHDTC-234",
+      "format": "legacy",
+      "han_chars": 742,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-234/"
+    },
+    {
+      "id": "NHDTC-247",
+      "format": "legacy",
+      "han_chars": 931,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-247/"
+    },
+    {
+      "id": "NHDTC-252",
+      "format": "legacy",
+      "han_chars": 876,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-252/"
+    },
+    {
+      "id": "NMSL-047",
+      "format": "legacy",
+      "han_chars": 1047,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nmsl-047/"
+    },
+    {
+      "id": "NNOD-002",
+      "format": "legacy",
+      "han_chars": 768,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nnod-002/"
+    },
+    {
+      "id": "NPJS-285",
+      "format": "legacy",
+      "han_chars": 499,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/npjs-285/"
+    },
+    {
+      "id": "NSFS-513",
+      "format": "legacy",
+      "han_chars": 936,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nsfs-513/"
+    },
+    {
+      "id": "NSODN-023",
+      "format": "legacy",
+      "han_chars": 1042,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nsodn-023/"
+    },
+    {
+      "id": "NVH-090",
+      "format": "legacy",
+      "han_chars": 837,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nvh-090/"
+    },
+    {
+      "id": "OFTR-015",
+      "format": "legacy",
+      "han_chars": 859,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oftr-015/"
+    },
+    {
+      "id": "OFTR-016",
+      "format": "legacy",
+      "han_chars": 1119,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oftr-016/"
+    },
+    {
+      "id": "ORECS-678",
+      "format": "legacy",
+      "han_chars": 820,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecs-678/"
+    },
+    {
+      "id": "ORECS-711",
+      "format": "legacy",
+      "han_chars": 729,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecs-711/"
+    },
+    {
+      "id": "ORECS-725",
+      "format": "legacy",
+      "han_chars": 621,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecs-725/"
+    },
+    {
+      "id": "ORECZ-666",
+      "format": "legacy",
+      "han_chars": 889,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-666/"
+    },
+    {
+      "id": "ORECZ-670",
+      "format": "legacy",
+      "han_chars": 739,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-670/"
+    },
+    {
+      "id": "ORECZ-722",
+      "format": "legacy",
+      "han_chars": 545,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-722/"
+    },
+    {
+      "id": "OREMO-607",
+      "format": "legacy",
+      "han_chars": 1027,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oremo-607/"
+    },
+    {
+      "id": "PAKO-108",
+      "format": "legacy",
+      "han_chars": 1259,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pako-108/"
+    },
+    {
+      "id": "PAKO-110",
+      "format": "legacy",
+      "han_chars": 809,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pako-110/"
+    },
+    {
+      "id": "PKPD-434",
+      "format": "legacy",
+      "han_chars": 962,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pkpd-434/"
+    },
+    {
+      "id": "PPPE-440",
+      "format": "legacy",
+      "han_chars": 949,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-440/"
+    },
+    {
+      "id": "PPPE-442",
+      "format": "legacy",
+      "han_chars": 1058,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-442/"
+    },
+    {
+      "id": "PPV-4975046",
+      "format": "legacy",
+      "han_chars": 718,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ppv-4975046/"
+    },
+    {
+      "id": "PPV-4976260",
+      "format": "legacy",
+      "han_chars": 895,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ppv-4976260/"
+    },
+    {
+      "id": "PPV-4977177",
+      "format": "legacy",
+      "han_chars": 805,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ppv-4977177/"
+    },
+    {
+      "id": "PPV-4992189",
+      "format": "legacy",
+      "han_chars": 568,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ppv-4992189/"
+    },
+    {
+      "id": "PRED-890",
+      "format": "legacy",
+      "han_chars": 857,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-890/"
+    },
+    {
+      "id": "PRED-894",
+      "format": "legacy",
+      "han_chars": 1070,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-894/"
+    },
+    {
+      "id": "PRED-900",
+      "format": "legacy",
+      "han_chars": 712,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-900/"
+    },
+    {
+      "id": "PRED-902",
+      "format": "legacy",
+      "han_chars": 770,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-902/"
+    },
+    {
+      "id": "PRIAN-054",
+      "format": "legacy",
+      "han_chars": 2094,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/prian-054/"
+    },
+    {
+      "id": "PS-134",
+      "format": "legacy",
+      "han_chars": 654,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ps-134/"
+    },
+    {
+      "id": "PTS-555",
+      "format": "legacy",
+      "han_chars": 921,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pts-555/"
+    },
+    {
+      "id": "REBD-1062",
+      "format": "legacy",
+      "han_chars": 1218,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1062/"
+    },
+    {
+      "id": "REBD-1063",
+      "format": "legacy",
+      "han_chars": 1047,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1063/"
+    },
+    {
+      "id": "REBD-1065",
+      "format": "legacy",
+      "han_chars": 958,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1065/"
+    },
+    {
+      "id": "REBD-1077",
+      "format": "legacy",
+      "han_chars": 784,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1077/"
+    },
+    {
+      "id": "ROYD-349",
+      "format": "legacy",
+      "han_chars": 904,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-349/"
+    },
+    {
+      "id": "ROYD-350",
+      "format": "legacy",
+      "han_chars": 1111,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-350/"
+    },
+    {
+      "id": "ROYD-357",
+      "format": "legacy",
+      "han_chars": 897,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-357/"
+    },
+    {
+      "id": "RT-039",
+      "format": "legacy",
+      "han_chars": 523,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rt-039/"
+    },
+    {
+      "id": "RT-042",
+      "format": "legacy",
+      "han_chars": 525,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rt-042/"
+    },
+    {
+      "id": "SCMF-004",
+      "format": "legacy",
+      "han_chars": 956,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/scmf-004/"
+    },
+    {
+      "id": "SCOH-270",
+      "format": "legacy",
+      "han_chars": 503,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/scoh-270/"
+    },
+    {
+      "id": "SDAB-358",
+      "format": "legacy",
+      "han_chars": 1111,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdab-358/"
+    },
+    {
+      "id": "SDAB-359",
+      "format": "legacy",
+      "han_chars": 929,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdab-359/"
+    },
+    {
+      "id": "SDAM-181",
+      "format": "legacy",
+      "han_chars": 973,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdam-181/"
+    },
+    {
+      "id": "SDAM-183",
+      "format": "legacy",
+      "han_chars": 532,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdam-183/"
+    },
+    {
+      "id": "SDJS-386",
+      "format": "legacy",
+      "han_chars": 761,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdjs-386/"
+    },
+    {
+      "id": "SDJS-390",
+      "format": "legacy",
+      "han_chars": 438,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdjs-390/"
+    },
+    {
+      "id": "SDMF-054",
+      "format": "legacy",
+      "han_chars": 600,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdmf-054/"
+    },
+    {
+      "id": "SDMM-242",
+      "format": "legacy",
+      "han_chars": 649,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdmm-242/"
+    },
+    {
+      "id": "SIMH-010",
+      "format": "legacy",
+      "han_chars": 792,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/simh-010/"
+    },
+    {
+      "id": "SIRO-5722",
+      "format": "legacy",
+      "han_chars": 1360,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/siro-5722/"
+    },
+    {
+      "id": "SIRO-5734",
+      "format": "legacy",
+      "han_chars": 653,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/siro-5734/"
+    },
+    {
+      "id": "SIRO-5749",
+      "format": "legacy",
+      "han_chars": 566,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/siro-5749/"
+    },
+    {
+      "id": "SIRO-5780",
+      "format": "legacy",
+      "han_chars": 772,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/siro-5780/"
+    },
+    {
+      "id": "SKMJ-786",
+      "format": "legacy",
+      "han_chars": 806,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/skmj-786/"
+    },
+    {
+      "id": "SKMJ-788",
+      "format": "legacy",
+      "han_chars": 828,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/skmj-788/"
+    },
+    {
+      "id": "SMOK-048",
+      "format": "legacy",
+      "han_chars": 488,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/smok-048/"
+    },
+    {
+      "id": "SNOS-313",
+      "format": "legacy",
+      "han_chars": 1032,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-313/"
+    },
+    {
+      "id": "SNOS-330",
+      "format": "legacy",
+      "han_chars": 1049,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-330/"
+    },
+    {
+      "id": "SNOS-336",
+      "format": "legacy",
+      "han_chars": 805,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-336/"
+    },
+    {
+      "id": "SNOS-337",
+      "format": "legacy",
+      "han_chars": 644,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-337/"
+    },
+    {
+      "id": "SNOS-339",
+      "format": "legacy",
+      "han_chars": 923,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-339/"
+    },
+    {
+      "id": "SNOS-342",
+      "format": "legacy",
+      "han_chars": 964,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-342/"
+    },
+    {
+      "id": "SNOS-345",
+      "format": "legacy",
+      "han_chars": 2167,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-345/"
+    },
+    {
+      "id": "SNOS-360",
+      "format": "legacy",
+      "han_chars": 890,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-360/"
+    },
+    {
+      "id": "SNOS-367",
+      "format": "legacy",
+      "han_chars": 888,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-367/"
+    },
+    {
+      "id": "SNOS-369",
+      "format": "legacy",
+      "han_chars": 1617,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-369/"
+    },
+    {
+      "id": "SNOS-371",
+      "format": "legacy",
+      "han_chars": 1501,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-371/"
+    },
+    {
+      "id": "SNOS-375",
+      "format": "legacy",
+      "han_chars": 997,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-375/"
+    },
+    {
+      "id": "SNOS-377",
+      "format": "legacy",
+      "han_chars": 1066,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-377/"
+    },
+    {
+      "id": "SNOS-380",
+      "format": "legacy",
+      "han_chars": 493,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-380/"
+    },
+    {
+      "id": "SNOS-387",
+      "format": "legacy",
+      "han_chars": 998,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-387/"
+    },
+    {
+      "id": "SNOS-393",
+      "format": "legacy",
+      "han_chars": 1138,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-393/"
+    },
+    {
+      "id": "SNOS-396",
+      "format": "legacy",
+      "han_chars": 841,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-396/"
+    },
+    {
+      "id": "SNOS-397",
+      "format": "legacy",
+      "han_chars": 857,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-397/"
+    },
+    {
+      "id": "SNOS-398",
+      "format": "legacy",
+      "han_chars": 1071,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-398/"
+    },
+    {
+      "id": "SNOS-399",
+      "format": "legacy",
+      "han_chars": 848,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-399/"
+    },
+    {
+      "id": "SNOS-404",
+      "format": "legacy",
+      "han_chars": 503,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-404/"
+    },
+    {
+      "id": "SNOS-409",
+      "format": "legacy",
+      "han_chars": 1829,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-409/"
+    },
+    {
+      "id": "SNOS-411",
+      "format": "legacy",
+      "han_chars": 425,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-411/"
+    },
+    {
+      "id": "SNOS-444",
+      "format": "legacy",
+      "han_chars": 931,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-444/"
+    },
+    {
+      "id": "SORA-654",
+      "format": "legacy",
+      "han_chars": 824,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sora-654/"
+    },
+    {
+      "id": "SORA-657",
+      "format": "legacy",
+      "han_chars": 859,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sora-657/"
+    },
+    {
+      "id": "SPSF-63",
+      "format": "legacy",
+      "han_chars": 1105,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/spsf-63/"
+    },
+    {
+      "id": "SQTE-716",
+      "format": "legacy",
+      "han_chars": 1063,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sqte-716/"
+    },
+    {
+      "id": "SQTE-717",
+      "format": "legacy",
+      "han_chars": 867,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sqte-717/"
+    },
+    {
+      "id": "SQTE-718",
+      "format": "legacy",
+      "han_chars": 977,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sqte-718/"
+    },
+    {
+      "id": "SQTE-719",
+      "format": "legacy",
+      "han_chars": 878,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sqte-719/"
+    },
+    {
+      "id": "START-602",
+      "format": "legacy",
+      "han_chars": 1071,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-602/"
+    },
+    {
+      "id": "START-617",
+      "format": "legacy",
+      "han_chars": 671,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-617/"
+    },
+    {
+      "id": "START-625",
+      "format": "legacy",
+      "han_chars": 902,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-625/"
+    },
+    {
+      "id": "START-649",
+      "format": "legacy",
+      "han_chars": 836,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-649/"
+    },
+    {
+      "id": "START-650",
+      "format": "legacy",
+      "han_chars": 730,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-650/"
+    },
+    {
+      "id": "START-656",
+      "format": "legacy",
+      "han_chars": 667,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-656/"
+    },
+    {
+      "id": "START-657",
+      "format": "legacy",
+      "han_chars": 611,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-657/"
+    },
+    {
+      "id": "START-658",
+      "format": "legacy",
+      "han_chars": 619,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-658/"
+    },
+    {
+      "id": "START-660",
+      "format": "legacy",
+      "han_chars": 596,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-660/"
+    },
+    {
+      "id": "STVF-115",
+      "format": "legacy",
+      "han_chars": 560,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/stvf-115/"
+    },
+    {
+      "id": "SUJI-318",
+      "format": "legacy",
+      "han_chars": 821,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/suji-318/"
+    },
+    {
+      "id": "SUJI-319",
+      "format": "legacy",
+      "han_chars": 855,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/suji-319/"
+    },
+    {
+      "id": "SVVRT-087",
+      "format": "legacy",
+      "han_chars": 709,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/svvrt-087/"
+    },
+    {
+      "id": "SY-228",
+      "format": "legacy",
+      "han_chars": 816,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sy-228/"
+    },
+    {
+      "id": "TEND-040",
+      "format": "legacy",
+      "han_chars": 591,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tend-040/"
+    },
+    {
+      "id": "TGBS-003",
+      "format": "legacy",
+      "han_chars": 733,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tgbs-003/"
+    },
+    {
+      "id": "THPA-16",
+      "format": "legacy",
+      "han_chars": 909,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/thpa-16/"
+    },
+    {
+      "id": "TIKB-226",
+      "format": "legacy",
+      "han_chars": 1030,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tikb-226/"
+    },
+    {
+      "id": "TNOZ-050",
+      "format": "legacy",
+      "han_chars": 907,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tnoz-050/"
+    },
+    {
+      "id": "UMAN-012",
+      "format": "legacy",
+      "han_chars": 1019,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/uman-012/"
+    },
+    {
+      "id": "UMAN-013",
+      "format": "legacy",
+      "han_chars": 836,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/uman-013/"
+    },
+    {
+      "id": "UMD-1017",
+      "format": "legacy",
+      "han_chars": 985,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/umd-1017/"
+    },
+    {
+      "id": "UMD-1019",
+      "format": "legacy",
+      "han_chars": 905,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/umd-1019/"
+    },
+    {
+      "id": "URKK-124",
+      "format": "legacy",
+      "han_chars": 1017,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/urkk-124/"
+    },
+    {
+      "id": "USAG-100",
+      "format": "legacy",
+      "han_chars": 653,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/usag-100/"
+    },
+    {
+      "id": "WA-593",
+      "format": "legacy",
+      "han_chars": 940,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/wa-593/"
+    },
+    {
+      "id": "WA-597",
+      "format": "legacy",
+      "han_chars": 678,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/wa-597/"
+    },
+    {
+      "id": "WAAA-699",
+      "format": "legacy",
+      "han_chars": 754,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/waaa-699/"
+    },
+    {
+      "id": "WAAA-705",
+      "format": "legacy",
+      "han_chars": 597,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/waaa-705/"
+    },
+    {
+      "id": "YJNS-001",
+      "format": "legacy",
+      "han_chars": 922,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/yjns-001/"
+    },
+    {
+      "id": "YMTK-148",
+      "format": "legacy",
+      "han_chars": 757,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ymtk-148/"
+    },
+    {
+      "id": "ZOOO-311",
+      "format": "legacy",
+      "han_chars": 451,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/zooo-311/"
+    }
+  ],
+  "remaining_light_cleanup": [
+    {
+      "id": "MVG-171",
+      "format": "selection-analysis-v1",
+      "han_chars": 719,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvg-171/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "RKI-750",
+      "format": "selection-analysis-v1",
+      "han_chars": 770,
+      "has_impressions": true,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rki-750/",
+      "reason": "有曝光但正文未發現與簡介對衝或禁用內部用語；今天仍改，排在優先改之後。"
+    },
+    {
+      "id": "ABF-382",
+      "format": "selection-analysis-v1",
+      "han_chars": 749,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-382/"
+    },
+    {
+      "id": "ABF-393",
+      "format": "selection-analysis-v1",
+      "han_chars": 715,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/abf-393/"
+    },
+    {
+      "id": "AGAV-182",
+      "format": "selection-analysis-v1",
+      "han_chars": 687,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/agav-182/"
+    },
+    {
+      "id": "AMBI-214",
+      "format": "selection-analysis-v1",
+      "han_chars": 829,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ambi-214/"
+    },
+    {
+      "id": "ATID-707",
+      "format": "selection-analysis-v1",
+      "han_chars": 656,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/atid-707/"
+    },
+    {
+      "id": "BANK-248",
+      "format": "selection-analysis-v1",
+      "han_chars": 693,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bank-248/"
+    },
+    {
+      "id": "BBAN-601",
+      "format": "selection-analysis-v1",
+      "han_chars": 666,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bban-601/"
+    },
+    {
+      "id": "BBAN-609",
+      "format": "selection-analysis-v1",
+      "han_chars": 668,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/bban-609/"
+    },
+    {
+      "id": "BLOR-309",
+      "format": "selection-analysis-v1",
+      "han_chars": 673,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/blor-309/"
+    },
+    {
+      "id": "CEAD-763",
+      "format": "selection-analysis-v1",
+      "han_chars": 824,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cead-763/"
+    },
+    {
+      "id": "CEMD-880",
+      "format": "selection-analysis-v1",
+      "han_chars": 650,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cemd-880/"
+    },
+    {
+      "id": "CEMD-889",
+      "format": "selection-analysis-v1",
+      "han_chars": 657,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/cemd-889/"
+    },
+    {
+      "id": "CLOT-043",
+      "format": "selection-analysis-v1",
+      "han_chars": 651,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/clot-043/"
+    },
+    {
+      "id": "CLOT-044",
+      "format": "selection-analysis-v1",
+      "han_chars": 649,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/clot-044/"
+    },
+    {
+      "id": "DANDYA-050",
+      "format": "selection-analysis-v1",
+      "han_chars": 656,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dandya-050/"
+    },
+    {
+      "id": "DFDM-078",
+      "format": "selection-analysis-v1",
+      "han_chars": 656,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dfdm-078/"
+    },
+    {
+      "id": "DLDSS-521",
+      "format": "selection-analysis-v1",
+      "han_chars": 785,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-521/"
+    },
+    {
+      "id": "DLDSS-528",
+      "format": "selection-analysis-v1",
+      "han_chars": 680,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-528/"
+    },
+    {
+      "id": "DLDSS-530",
+      "format": "selection-analysis-v1",
+      "han_chars": 944,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-530/"
+    },
+    {
+      "id": "DLDSS-531",
+      "format": "selection-analysis-v1",
+      "han_chars": 660,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-531/"
+    },
+    {
+      "id": "DLDSS-539",
+      "format": "selection-analysis-v1",
+      "han_chars": 762,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-539/"
+    },
+    {
+      "id": "DLDSS-540",
+      "format": "selection-analysis-v1",
+      "han_chars": 913,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-540/"
+    },
+    {
+      "id": "DLDSS-541",
+      "format": "selection-analysis-v1",
+      "han_chars": 785,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-541/"
+    },
+    {
+      "id": "DLDSS-545",
+      "format": "selection-analysis-v1",
+      "han_chars": 849,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-545/"
+    },
+    {
+      "id": "DLDSS-549",
+      "format": "selection-analysis-v1",
+      "han_chars": 878,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-549/"
+    },
+    {
+      "id": "DLDSS-551",
+      "format": "selection-analysis-v1",
+      "han_chars": 839,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-551/"
+    },
+    {
+      "id": "DLDSS-552",
+      "format": "selection-analysis-v1",
+      "han_chars": 822,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dldss-552/"
+    },
+    {
+      "id": "DOKS-689",
+      "format": "selection-analysis-v1",
+      "han_chars": 825,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/doks-689/"
+    },
+    {
+      "id": "DOKS-692",
+      "format": "selection-analysis-v1",
+      "han_chars": 811,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/doks-692/"
+    },
+    {
+      "id": "DSOD-031",
+      "format": "selection-analysis-v1",
+      "han_chars": 811,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-031/"
+    },
+    {
+      "id": "DSOD-038",
+      "format": "selection-analysis-v1",
+      "han_chars": 837,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-038/"
+    },
+    {
+      "id": "DSOD-054",
+      "format": "selection-analysis-v1",
+      "han_chars": 798,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-054/"
+    },
+    {
+      "id": "DSOD-067",
+      "format": "selection-analysis-v1",
+      "han_chars": 802,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-067/"
+    },
+    {
+      "id": "DSOD-069",
+      "format": "selection-analysis-v1",
+      "han_chars": 811,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-069/"
+    },
+    {
+      "id": "DSOD-074",
+      "format": "selection-analysis-v1",
+      "han_chars": 827,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/dsod-074/"
+    },
+    {
+      "id": "EKDV-826",
+      "format": "selection-analysis-v1",
+      "han_chars": 807,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ekdv-826/"
+    },
+    {
+      "id": "EMBM-055",
+      "format": "selection-analysis-v1",
+      "han_chars": 859,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/embm-055/"
+    },
+    {
+      "id": "FCDSS-117",
+      "format": "selection-analysis-v1",
+      "han_chars": 839,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fcdss-117/"
+    },
+    {
+      "id": "FERA-213",
+      "format": "selection-analysis-v1",
+      "han_chars": 827,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fera-213/"
+    },
+    {
+      "id": "FJIN-170",
+      "format": "selection-analysis-v1",
+      "han_chars": 819,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fjin-170/"
+    },
+    {
+      "id": "FJIN-173",
+      "format": "selection-analysis-v1",
+      "han_chars": 817,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fjin-173/"
+    },
+    {
+      "id": "FLAV-428",
+      "format": "selection-analysis-v1",
+      "han_chars": 966,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/flav-428/"
+    },
+    {
+      "id": "FNS-243",
+      "format": "selection-analysis-v1",
+      "han_chars": 956,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-243/"
+    },
+    {
+      "id": "FNS-244",
+      "format": "selection-analysis-v1",
+      "han_chars": 912,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-244/"
+    },
+    {
+      "id": "FNS-253",
+      "format": "selection-analysis-v1",
+      "han_chars": 986,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fns-253/"
+    },
+    {
+      "id": "FTKD-041",
+      "format": "selection-analysis-v1",
+      "han_chars": 962,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ftkd-041/"
+    },
+    {
+      "id": "FWAY-103",
+      "format": "selection-analysis-v1",
+      "han_chars": 758,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fway-103/"
+    },
+    {
+      "id": "FWAY-106",
+      "format": "selection-analysis-v1",
+      "han_chars": 712,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/fway-106/"
+    },
+    {
+      "id": "GOJI-110",
+      "format": "selection-analysis-v1",
+      "han_chars": 838,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/goji-110/"
+    },
+    {
+      "id": "GOJI-111",
+      "format": "selection-analysis-v1",
+      "han_chars": 767,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/goji-111/"
+    },
+    {
+      "id": "GVH-878",
+      "format": "selection-analysis-v1",
+      "han_chars": 751,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/gvh-878/"
+    },
+    {
+      "id": "GVH-891",
+      "format": "selection-analysis-v1",
+      "han_chars": 686,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/gvh-891/"
+    },
+    {
+      "id": "HAWA-385",
+      "format": "selection-analysis-v1",
+      "han_chars": 749,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hawa-385/"
+    },
+    {
+      "id": "HEYZO-3917",
+      "format": "selection-analysis-v1",
+      "han_chars": 649,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3917/"
+    },
+    {
+      "id": "HEYZO-3939",
+      "format": "selection-analysis-v1",
+      "han_chars": 750,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/heyzo-3939/"
+    },
+    {
+      "id": "HHF-111",
+      "format": "selection-analysis-v1",
+      "han_chars": 686,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hhf-111/"
+    },
+    {
+      "id": "HMN-894",
+      "format": "selection-analysis-v1",
+      "han_chars": 621,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hmn-894/"
+    },
+    {
+      "id": "HOKS-235",
+      "format": "selection-analysis-v1",
+      "han_chars": 700,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hoks-235/"
+    },
+    {
+      "id": "HSM-090",
+      "format": "selection-analysis-v1",
+      "han_chars": 747,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hsm-090/"
+    },
+    {
+      "id": "HUBLK-079",
+      "format": "selection-analysis-v1",
+      "han_chars": 748,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/hublk-079/"
+    },
+    {
+      "id": "HUNTC-572",
+      "format": "selection-analysis-v1",
+      "han_chars": 662,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-572/"
+    },
+    {
+      "id": "HUNTC-626",
+      "format": "selection-analysis-v1",
+      "han_chars": 711,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-626/"
+    },
+    {
+      "id": "HUNTC-658",
+      "format": "selection-analysis-v1",
+      "han_chars": 776,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-658/"
+    },
+    {
+      "id": "HUNTC-659",
+      "format": "selection-analysis-v1",
+      "han_chars": 804,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/huntc-659/"
+    },
+    {
+      "id": "IESP-765",
+      "format": "selection-analysis-v1",
+      "han_chars": 666,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/iesp-765/"
+    },
+    {
+      "id": "IPZZ-916",
+      "format": "selection-analysis-v1",
+      "han_chars": 616,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-916/"
+    },
+    {
+      "id": "IPZZ-941",
+      "format": "selection-analysis-v1",
+      "han_chars": 663,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-941/"
+    },
+    {
+      "id": "IPZZ-943",
+      "format": "selection-analysis-v1",
+      "han_chars": 660,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-943/"
+    },
+    {
+      "id": "IPZZ-978",
+      "format": "selection-analysis-v1",
+      "han_chars": 691,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-978/"
+    },
+    {
+      "id": "IPZZ-986",
+      "format": "selection-analysis-v1",
+      "han_chars": 723,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-986/"
+    },
+    {
+      "id": "IPZZ-988",
+      "format": "selection-analysis-v1",
+      "han_chars": 693,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ipzz-988/"
+    },
+    {
+      "id": "JUR-850",
+      "format": "selection-analysis-v1",
+      "han_chars": 706,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/jur-850/"
+    },
+    {
+      "id": "JUR-862",
+      "format": "selection-analysis-v1",
+      "han_chars": 740,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/jur-862/"
+    },
+    {
+      "id": "KNMB-131",
+      "format": "selection-analysis-v1",
+      "han_chars": 726,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/knmb-131/"
+    },
+    {
+      "id": "MAAN-1192",
+      "format": "selection-analysis-v1",
+      "han_chars": 696,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/maan-1192/"
+    },
+    {
+      "id": "MIDA-785",
+      "format": "selection-analysis-v1",
+      "han_chars": 746,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-785/"
+    },
+    {
+      "id": "MIDA-843",
+      "format": "selection-analysis-v1",
+      "han_chars": 746,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-843/"
+    },
+    {
+      "id": "MIDA-844",
+      "format": "selection-analysis-v1",
+      "han_chars": 730,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-844/"
+    },
+    {
+      "id": "MIDA-846",
+      "format": "selection-analysis-v1",
+      "han_chars": 728,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mida-846/"
+    },
+    {
+      "id": "MILK-306",
+      "format": "selection-analysis-v1",
+      "han_chars": 723,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/milk-306/"
+    },
+    {
+      "id": "MISM-463",
+      "format": "selection-analysis-v1",
+      "han_chars": 714,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mism-463/"
+    },
+    {
+      "id": "MMPV-005",
+      "format": "selection-analysis-v1",
+      "han_chars": 742,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mmpv-005/"
+    },
+    {
+      "id": "MNGS-070",
+      "format": "selection-analysis-v1",
+      "han_chars": 838,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mngs-070/"
+    },
+    {
+      "id": "MNGS-077",
+      "format": "selection-analysis-v1",
+      "han_chars": 713,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mngs-077/"
+    },
+    {
+      "id": "MNGS-082",
+      "format": "selection-analysis-v1",
+      "han_chars": 731,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mngs-082/"
+    },
+    {
+      "id": "MOPP-128",
+      "format": "selection-analysis-v1",
+      "han_chars": 734,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mopp-128/"
+    },
+    {
+      "id": "MRSS-192",
+      "format": "selection-analysis-v1",
+      "han_chars": 773,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mrss-192/"
+    },
+    {
+      "id": "MUDR-397",
+      "format": "selection-analysis-v1",
+      "han_chars": 718,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mudr-397/"
+    },
+    {
+      "id": "MUDR-409",
+      "format": "selection-analysis-v1",
+      "han_chars": 731,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mudr-409/"
+    },
+    {
+      "id": "MUKC-132",
+      "format": "selection-analysis-v1",
+      "han_chars": 734,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mukc-132/"
+    },
+    {
+      "id": "MUKD-589",
+      "format": "selection-analysis-v1",
+      "han_chars": 712,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mukd-589/"
+    },
+    {
+      "id": "MUKD-590",
+      "format": "selection-analysis-v1",
+      "han_chars": 699,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mukd-590/"
+    },
+    {
+      "id": "MVG-172",
+      "format": "selection-analysis-v1",
+      "han_chars": 714,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvg-172/"
+    },
+    {
+      "id": "MVG-174",
+      "format": "selection-analysis-v1",
+      "han_chars": 704,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvg-174/"
+    },
+    {
+      "id": "MVSD-700",
+      "format": "selection-analysis-v1",
+      "han_chars": 714,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvsd-700/"
+    },
+    {
+      "id": "MVSD-706",
+      "format": "selection-analysis-v1",
+      "han_chars": 709,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvsd-706/"
+    },
+    {
+      "id": "MVSD-708",
+      "format": "selection-analysis-v1",
+      "han_chars": 710,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvsd-708/"
+    },
+    {
+      "id": "MVSD-709",
+      "format": "selection-analysis-v1",
+      "han_chars": 760,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mvsd-709/"
+    },
+    {
+      "id": "MXGS-1445",
+      "format": "selection-analysis-v1",
+      "han_chars": 712,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1445/"
+    },
+    {
+      "id": "MXGS-1446",
+      "format": "selection-analysis-v1",
+      "han_chars": 708,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1446/"
+    },
+    {
+      "id": "MXGS-1447",
+      "format": "selection-analysis-v1",
+      "han_chars": 716,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1447/"
+    },
+    {
+      "id": "MXGS-1449",
+      "format": "selection-analysis-v1",
+      "han_chars": 826,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1449/"
+    },
+    {
+      "id": "MXGS-1451",
+      "format": "selection-analysis-v1",
+      "han_chars": 801,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1451/"
+    },
+    {
+      "id": "MXGS-1452",
+      "format": "selection-analysis-v1",
+      "han_chars": 699,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/mxgs-1452/"
+    },
+    {
+      "id": "NACT-182",
+      "format": "selection-analysis-v1",
+      "han_chars": 746,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-182/"
+    },
+    {
+      "id": "NACT-184",
+      "format": "selection-analysis-v1",
+      "han_chars": 719,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-184/"
+    },
+    {
+      "id": "NACT-186",
+      "format": "selection-analysis-v1",
+      "han_chars": 727,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-186/"
+    },
+    {
+      "id": "NACT-187",
+      "format": "selection-analysis-v1",
+      "han_chars": 735,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-187/"
+    },
+    {
+      "id": "NACT-198",
+      "format": "selection-analysis-v1",
+      "han_chars": 719,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-198/"
+    },
+    {
+      "id": "NACT-200",
+      "format": "selection-analysis-v1",
+      "han_chars": 760,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-200/"
+    },
+    {
+      "id": "NACT-202",
+      "format": "selection-analysis-v1",
+      "han_chars": 774,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-202/"
+    },
+    {
+      "id": "NACT-205",
+      "format": "selection-analysis-v1",
+      "han_chars": 758,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nact-205/"
+    },
+    {
+      "id": "NEO-856",
+      "format": "selection-analysis-v1",
+      "han_chars": 815,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/neo-856/"
+    },
+    {
+      "id": "NEO-953",
+      "format": "selection-analysis-v1",
+      "han_chars": 808,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/neo-953/"
+    },
+    {
+      "id": "NEO-954",
+      "format": "selection-analysis-v1",
+      "han_chars": 828,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/neo-954/"
+    },
+    {
+      "id": "NGOD-355",
+      "format": "selection-analysis-v1",
+      "han_chars": 866,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-355/"
+    },
+    {
+      "id": "NGOD-359",
+      "format": "selection-analysis-v1",
+      "han_chars": 902,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-359/"
+    },
+    {
+      "id": "NGOD-361",
+      "format": "selection-analysis-v1",
+      "han_chars": 804,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-361/"
+    },
+    {
+      "id": "NGOD-362",
+      "format": "selection-analysis-v1",
+      "han_chars": 873,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-362/"
+    },
+    {
+      "id": "NGOD-370",
+      "format": "selection-analysis-v1",
+      "han_chars": 803,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ngod-370/"
+    },
+    {
+      "id": "NHDTC-249",
+      "format": "selection-analysis-v1",
+      "han_chars": 884,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-249/"
+    },
+    {
+      "id": "NHDTC-253",
+      "format": "selection-analysis-v1",
+      "han_chars": 859,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-253/"
+    },
+    {
+      "id": "NHDTC-269",
+      "format": "selection-analysis-v1",
+      "han_chars": 728,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nhdtc-269/"
+    },
+    {
+      "id": "NINE-125",
+      "format": "selection-analysis-v1",
+      "han_chars": 681,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nine-125/"
+    },
+    {
+      "id": "NINE-127",
+      "format": "selection-analysis-v1",
+      "han_chars": 960,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nine-127/"
+    },
+    {
+      "id": "NLD-034",
+      "format": "selection-analysis-v1",
+      "han_chars": 800,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nld-034/"
+    },
+    {
+      "id": "NOSKN-104",
+      "format": "selection-analysis-v1",
+      "han_chars": 777,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/noskn-104/"
+    },
+    {
+      "id": "NSFS-514",
+      "format": "selection-analysis-v1",
+      "han_chars": 771,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nsfs-514/"
+    },
+    {
+      "id": "NSODN-025",
+      "format": "selection-analysis-v1",
+      "han_chars": 784,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nsodn-025/"
+    },
+    {
+      "id": "NSODN-028",
+      "format": "selection-analysis-v1",
+      "han_chars": 727,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/nsodn-028/"
+    },
+    {
+      "id": "OFTR-019",
+      "format": "selection-analysis-v1",
+      "han_chars": 747,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oftr-019/"
+    },
+    {
+      "id": "ORECZ-741",
+      "format": "selection-analysis-v1",
+      "han_chars": 710,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/orecz-741/"
+    },
+    {
+      "id": "OREMO-606",
+      "format": "selection-analysis-v1",
+      "han_chars": 643,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oremo-606/"
+    },
+    {
+      "id": "OREMO-618",
+      "format": "selection-analysis-v1",
+      "han_chars": 671,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oremo-618/"
+    },
+    {
+      "id": "OREMO-621",
+      "format": "selection-analysis-v1",
+      "han_chars": 647,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/oremo-621/"
+    },
+    {
+      "id": "PDVIJ-002",
+      "format": "selection-analysis-v1",
+      "han_chars": 691,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pdvij-002/"
+    },
+    {
+      "id": "PETS-072",
+      "format": "selection-analysis-v1",
+      "han_chars": 895,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pets-072/"
+    },
+    {
+      "id": "PIYO-238",
+      "format": "selection-analysis-v1",
+      "han_chars": 863,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/piyo-238/"
+    },
+    {
+      "id": "PPPE-449",
+      "format": "selection-analysis-v1",
+      "han_chars": 777,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-449/"
+    },
+    {
+      "id": "PPPE-451",
+      "format": "selection-analysis-v1",
+      "han_chars": 697,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-451/"
+    },
+    {
+      "id": "PPPE-454",
+      "format": "selection-analysis-v1",
+      "han_chars": 691,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-454/"
+    },
+    {
+      "id": "PPPE-455",
+      "format": "selection-analysis-v1",
+      "han_chars": 827,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pppe-455/"
+    },
+    {
+      "id": "PPV-4963928",
+      "format": "selection-analysis-v1",
+      "han_chars": 696,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/ppv-4963928/"
+    },
+    {
+      "id": "PRED-898",
+      "format": "selection-analysis-v1",
+      "han_chars": 780,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-898/"
+    },
+    {
+      "id": "PRED-899",
+      "format": "selection-analysis-v1",
+      "han_chars": 684,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pred-899/"
+    },
+    {
+      "id": "PRIAN-055",
+      "format": "selection-analysis-v1",
+      "han_chars": 759,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/prian-055/"
+    },
+    {
+      "id": "PRIAN-058",
+      "format": "selection-analysis-v1",
+      "han_chars": 723,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/prian-058/"
+    },
+    {
+      "id": "PWIFE-1185",
+      "format": "selection-analysis-v1",
+      "han_chars": 721,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/pwife-1185/"
+    },
+    {
+      "id": "QRDA-216",
+      "format": "selection-analysis-v1",
+      "han_chars": 720,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/qrda-216/"
+    },
+    {
+      "id": "REBD-1076",
+      "format": "selection-analysis-v1",
+      "han_chars": 942,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1076/"
+    },
+    {
+      "id": "REBD-1081",
+      "format": "selection-analysis-v1",
+      "han_chars": 726,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1081/"
+    },
+    {
+      "id": "REBD-1085",
+      "format": "selection-analysis-v1",
+      "han_chars": 714,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rebd-1085/"
+    },
+    {
+      "id": "RKI-770",
+      "format": "selection-analysis-v1",
+      "han_chars": 821,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rki-770/"
+    },
+    {
+      "id": "RLMP-013",
+      "format": "selection-analysis-v1",
+      "han_chars": 838,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rlmp-013/"
+    },
+    {
+      "id": "RLMP-028",
+      "format": "selection-analysis-v1",
+      "han_chars": 773,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rlmp-028/"
+    },
+    {
+      "id": "RLMP-030",
+      "format": "selection-analysis-v1",
+      "han_chars": 732,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/rlmp-030/"
+    },
+    {
+      "id": "ROE-522",
+      "format": "selection-analysis-v1",
+      "han_chars": 721,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/roe-522/"
+    },
+    {
+      "id": "ROE-541",
+      "format": "selection-analysis-v1",
+      "han_chars": 780,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/roe-541/"
+    },
+    {
+      "id": "ROYD-348",
+      "format": "selection-analysis-v1",
+      "han_chars": 723,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-348/"
+    },
+    {
+      "id": "ROYD-361",
+      "format": "selection-analysis-v1",
+      "han_chars": 803,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-361/"
+    },
+    {
+      "id": "ROYD-362",
+      "format": "selection-analysis-v1",
+      "han_chars": 723,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-362/"
+    },
+    {
+      "id": "ROYD-363",
+      "format": "selection-analysis-v1",
+      "han_chars": 886,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-363/"
+    },
+    {
+      "id": "ROYD-368",
+      "format": "selection-analysis-v1",
+      "han_chars": 844,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/royd-368/"
+    },
+    {
+      "id": "SAME-230",
+      "format": "selection-analysis-v1",
+      "han_chars": 779,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/same-230/"
+    },
+    {
+      "id": "SAME-244",
+      "format": "selection-analysis-v1",
+      "han_chars": 806,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/same-244/"
+    },
+    {
+      "id": "SCOP-932",
+      "format": "selection-analysis-v1",
+      "han_chars": 675,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/scop-932/"
+    },
+    {
+      "id": "SDAM-179",
+      "format": "selection-analysis-v1",
+      "han_chars": 759,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdam-179/"
+    },
+    {
+      "id": "SDJS-382",
+      "format": "selection-analysis-v1",
+      "han_chars": 762,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdjs-382/"
+    },
+    {
+      "id": "SDMM-238",
+      "format": "selection-analysis-v1",
+      "han_chars": 745,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdmm-238/"
+    },
+    {
+      "id": "SDNM-560",
+      "format": "selection-analysis-v1",
+      "han_chars": 769,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sdnm-560/"
+    },
+    {
+      "id": "SNOS-290",
+      "format": "selection-analysis-v1",
+      "han_chars": 888,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-290/"
+    },
+    {
+      "id": "SNOS-333",
+      "format": "selection-analysis-v1",
+      "han_chars": 791,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-333/"
+    },
+    {
+      "id": "SNOS-344",
+      "format": "selection-analysis-v1",
+      "han_chars": 765,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-344/"
+    },
+    {
+      "id": "SNOS-358",
+      "format": "selection-analysis-v1",
+      "han_chars": 755,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-358/"
+    },
+    {
+      "id": "SNOS-363",
+      "format": "selection-analysis-v1",
+      "han_chars": 736,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-363/"
+    },
+    {
+      "id": "SNOS-364",
+      "format": "selection-analysis-v1",
+      "han_chars": 844,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-364/"
+    },
+    {
+      "id": "SNOS-374",
+      "format": "selection-analysis-v1",
+      "han_chars": 763,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-374/"
+    },
+    {
+      "id": "SNOS-400",
+      "format": "selection-analysis-v1",
+      "han_chars": 812,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-400/"
+    },
+    {
+      "id": "SNOS-401",
+      "format": "selection-analysis-v1",
+      "han_chars": 1018,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-401/"
+    },
+    {
+      "id": "SNOS-405",
+      "format": "selection-analysis-v1",
+      "han_chars": 797,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-405/"
+    },
+    {
+      "id": "SNOS-447",
+      "format": "selection-analysis-v1",
+      "han_chars": 786,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/snos-447/"
+    },
+    {
+      "id": "SPSF-55",
+      "format": "selection-analysis-v1",
+      "han_chars": 823,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/spsf-55/"
+    },
+    {
+      "id": "START-601",
+      "format": "selection-analysis-v1",
+      "han_chars": 815,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-601/"
+    },
+    {
+      "id": "START-621",
+      "format": "selection-analysis-v1",
+      "han_chars": 792,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/start-621/"
+    },
+    {
+      "id": "SW-1065",
+      "format": "selection-analysis-v1",
+      "han_chars": 772,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sw-1065/"
+    },
+    {
+      "id": "SW-1066",
+      "format": "selection-analysis-v1",
+      "han_chars": 831,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/sw-1066/"
+    },
+    {
+      "id": "TKG-003",
+      "format": "selection-analysis-v1",
+      "han_chars": 903,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tkg-003/"
+    },
+    {
+      "id": "TKG-004",
+      "format": "selection-analysis-v1",
+      "han_chars": 920,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tkg-004/"
+    },
+    {
+      "id": "TKG-005",
+      "format": "selection-analysis-v1",
+      "han_chars": 940,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tkg-005/"
+    },
+    {
+      "id": "TLDC-064",
+      "format": "selection-analysis-v1",
+      "han_chars": 910,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tldc-064/"
+    },
+    {
+      "id": "TPIN-102",
+      "format": "selection-analysis-v1",
+      "han_chars": 994,
+      "has_impressions": false,
+      "thin": false,
+      "url": "https://jav.com.tw/works/tpin-102/"
+    }
+  ],
+  "excluded": [
+    "DANDYA-045",
+    "DSOD-093",
+    "DSOD-094",
+    "DVMM-453",
+    "FNEW-024",
+    "FSBK-028",
+    "FTKD-045",
+    "GVH-884",
+    "HALT-093",
+    "HHF-113",
+    "IDPC-004",
+    "IENF-458",
+    "IENF-470",
+    "IPZZ-924",
+    "MIDA-781",
+    "MIDA-840",
+    "MUKD-585",
+    "MUKD-595",
+    "MURIKURI-015",
+    "NACT-188",
+    "NHDTC-254",
+    "NHDTC-258",
+    "PIYO-240",
+    "SDMM-239",
+    "SNOS-372",
+    "SNOS-388",
+    "SNOS-403",
+    "TEND-039",
+    "YAKO-099"
+  ],
+  "excluded_and_published": [
+    "DANDYA-045",
+    "DSOD-093",
+    "DSOD-094",
+    "DVMM-453",
+    "FNEW-024",
+    "FSBK-028",
+    "FTKD-045",
+    "GVH-884",
+    "HALT-093",
+    "HHF-113",
+    "IDPC-004",
+    "IENF-458",
+    "IENF-470",
+    "IPZZ-924",
+    "MIDA-781",
+    "MIDA-840",
+    "MUKD-585",
+    "MUKD-595",
+    "MURIKURI-015",
+    "NACT-188",
+    "NHDTC-254",
+    "NHDTC-258",
+    "PIYO-240",
+    "SDMM-239",
+    "SNOS-372",
+    "SNOS-388",
+    "SNOS-403",
+    "TEND-039",
+    "YAKO-099"
+  ]
+}

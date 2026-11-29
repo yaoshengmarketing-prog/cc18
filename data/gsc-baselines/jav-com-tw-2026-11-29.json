@@ -1,0 +1,967 @@
+{
+  "schema_version": 1,
+  "property": "sc-domain:jav.com.tw",
+  "site": "jav.com.tw",
+  "queried_at": "2026-11-29T15:00:00+08:00",
+  "timezone_label": "台灣時間（UTC+8）",
+  "source": {
+    "connector": "Windsor.ai searchconsole",
+    "account": "sc-domain:jav.com.tw",
+    "note": "GSC 有資料延遲；本次日資料最後一天是 2026-11-27。last_90d 只回傳 67 個有列的日期（2026-09-22 至 2026-11-27），更早日期多半沒有資料。last_28d 對應 2026-10-31 至 2026-11-27。",
+    "aggregation_note": "同一查詢若用 page 維度加總，與用 date 維度加總，曝光數可能不同（Search Console 常見的隱私門檻與加總差異）。站點總量以 date 列為準：last_28d 曝光 50、點擊 4；last_90d 曝光 59、點擊 4。逐頁比較與對照組實驗一律用本檔的 page 列，不要混用兩種加總。90 天首頁曝光 31、28 天 23；90 天另有 https://www.jav.com.tw/ 曝光 1。"
+  },
+  "last_28d": {
+    "preset": "last_28d",
+    "date_start": "2026-10-31",
+    "date_end": "2026-11-27",
+    "site_totals_from_pages": {
+      "clicks": 4,
+      "impressions": 59,
+      "ctr": 0.06779661016949153,
+      "page_rows": 26
+    },
+    "site_totals_from_daily": {
+      "clicks": 4,
+      "impressions": 50,
+      "ctr": 0.08,
+      "days": 28
+    },
+    "pages": [
+      {
+        "page": "https://jav.com.tw/",
+        "pagepath": "",
+        "clicks": 1.0,
+        "impressions": 23.0,
+        "ctr": 0.0435,
+        "position": 28.6957
+      },
+      {
+        "page": "https://jav.com.tw/works/hublk-081/",
+        "pagepath": "/works/hublk-081",
+        "clicks": 1.0,
+        "impressions": 2.0,
+        "ctr": 0.5,
+        "position": 9.5
+      },
+      {
+        "page": "https://jav.com.tw/works/mmpb-144/",
+        "pagepath": "/works/mmpb-144",
+        "clicks": 1.0,
+        "impressions": 1.0,
+        "ctr": 1.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mngs-079/",
+        "pagepath": "/works/mngs-079",
+        "clicks": 1.0,
+        "impressions": 1.0,
+        "ctr": 1.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/",
+        "pagepath": "/latest",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 2.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/14/",
+        "pagepath": "/latest/14",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/20/",
+        "pagepath": "/latest/20",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 3.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/21/",
+        "pagepath": "/latest/21",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 7.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/cosplay/",
+        "pagepath": "/tags/cosplay",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 6.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/exclusive-release/",
+        "pagepath": "/tags/exclusive-release",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/fhd/",
+        "pagepath": "/tags/fhd",
+        "clicks": 0.0,
+        "impressions": 2.0,
+        "ctr": 0.0,
+        "position": 5.5
+      },
+      {
+        "page": "https://jav.com.tw/tags/kissing/",
+        "pagepath": "/tags/kissing",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/orgasm/",
+        "pagepath": "/tags/orgasm",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 9.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/story/",
+        "pagepath": "/tags/story",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dam-067/",
+        "pagepath": "/works/dam-067",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/doks-690/",
+        "pagepath": "/works/doks-690",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dsod-114/",
+        "pagepath": "/works/dsod-114",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 8.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dvmm-457/",
+        "pagepath": "/works/dvmm-457",
+        "clicks": 0.0,
+        "impressions": 5.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/works/fns-233/",
+        "pagepath": "/works/fns-233",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/fns-271/",
+        "pagepath": "/works/fns-271",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 2.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mudr-406/",
+        "pagepath": "/works/mudr-406",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mvg-171/",
+        "pagepath": "/works/mvg-171",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mvsh-006/",
+        "pagepath": "/works/mvsh-006",
+        "clicks": 0.0,
+        "impressions": 3.0,
+        "ctr": 0.0,
+        "position": 8.3333
+      },
+      {
+        "page": "https://jav.com.tw/works/orecz-724/",
+        "pagepath": "/works/orecz-724",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/rki-750/",
+        "pagepath": "/works/rki-750",
+        "clicks": 0.0,
+        "impressions": 4.0,
+        "ctr": 0.0,
+        "position": 6.0
+      },
+      {
+        "page": "https://jav.com.tw/works/xvsr-906/",
+        "pagepath": "/works/xvsr-906",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-10-31",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1.0,
+        "impressions": 25.0
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 1.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0.0,
+        "impressions": 3.0
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 1.0,
+        "impressions": 3.0
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0.0,
+        "impressions": 5.0
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 1.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0.0,
+        "impressions": 1.0
+      }
+    ],
+    "preferred_site_totals": {
+      "clicks": 4,
+      "impressions": 50,
+      "ctr": 0.08,
+      "days": 28
+    }
+  },
+  "last_90d": {
+    "preset": "last_90d",
+    "date_start": "2026-09-22",
+    "date_end": "2026-11-27",
+    "days_returned": 67,
+    "site_totals_from_pages": {
+      "clicks": 4,
+      "impressions": 68,
+      "ctr": 0.058823529411764705,
+      "page_rows": 27
+    },
+    "site_totals_from_daily": {
+      "clicks": 4,
+      "impressions": 59,
+      "ctr": 0.06779661016949153,
+      "days": 67
+    },
+    "pages": [
+      {
+        "page": "https://jav.com.tw/",
+        "pagepath": "",
+        "clicks": 1.0,
+        "impressions": 31.0,
+        "ctr": 0.0323,
+        "position": 23.7742
+      },
+      {
+        "page": "https://jav.com.tw/works/hublk-081/",
+        "pagepath": "/works/hublk-081",
+        "clicks": 1.0,
+        "impressions": 2.0,
+        "ctr": 0.5,
+        "position": 9.5
+      },
+      {
+        "page": "https://jav.com.tw/works/mmpb-144/",
+        "pagepath": "/works/mmpb-144",
+        "clicks": 1.0,
+        "impressions": 1.0,
+        "ctr": 1.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mngs-079/",
+        "pagepath": "/works/mngs-079",
+        "clicks": 1.0,
+        "impressions": 1.0,
+        "ctr": 1.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/",
+        "pagepath": "/latest",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 2.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/14/",
+        "pagepath": "/latest/14",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/20/",
+        "pagepath": "/latest/20",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 3.0
+      },
+      {
+        "page": "https://jav.com.tw/latest/21/",
+        "pagepath": "/latest/21",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 7.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/cosplay/",
+        "pagepath": "/tags/cosplay",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 6.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/exclusive-release/",
+        "pagepath": "/tags/exclusive-release",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/fhd/",
+        "pagepath": "/tags/fhd",
+        "clicks": 0.0,
+        "impressions": 2.0,
+        "ctr": 0.0,
+        "position": 5.5
+      },
+      {
+        "page": "https://jav.com.tw/tags/kissing/",
+        "pagepath": "/tags/kissing",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/orgasm/",
+        "pagepath": "/tags/orgasm",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 9.0
+      },
+      {
+        "page": "https://jav.com.tw/tags/story/",
+        "pagepath": "/tags/story",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dam-067/",
+        "pagepath": "/works/dam-067",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/doks-690/",
+        "pagepath": "/works/doks-690",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dsod-114/",
+        "pagepath": "/works/dsod-114",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 8.0
+      },
+      {
+        "page": "https://jav.com.tw/works/dvmm-457/",
+        "pagepath": "/works/dvmm-457",
+        "clicks": 0.0,
+        "impressions": 5.0,
+        "ctr": 0.0,
+        "position": 4.0
+      },
+      {
+        "page": "https://jav.com.tw/works/fns-233/",
+        "pagepath": "/works/fns-233",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/fns-271/",
+        "pagepath": "/works/fns-271",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 2.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mudr-406/",
+        "pagepath": "/works/mudr-406",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mvg-171/",
+        "pagepath": "/works/mvg-171",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 5.0
+      },
+      {
+        "page": "https://jav.com.tw/works/mvsh-006/",
+        "pagepath": "/works/mvsh-006",
+        "clicks": 0.0,
+        "impressions": 3.0,
+        "ctr": 0.0,
+        "position": 8.3333
+      },
+      {
+        "page": "https://jav.com.tw/works/orecz-724/",
+        "pagepath": "/works/orecz-724",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://jav.com.tw/works/rki-750/",
+        "pagepath": "/works/rki-750",
+        "clicks": 0.0,
+        "impressions": 4.0,
+        "ctr": 0.0,
+        "position": 6.0
+      },
+      {
+        "page": "https://jav.com.tw/works/xvsr-906/",
+        "pagepath": "/works/xvsr-906",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 1.0
+      },
+      {
+        "page": "https://www.jav.com.tw/",
+        "pagepath": "",
+        "clicks": 0.0,
+        "impressions": 1.0,
+        "ctr": 0.0,
+        "position": 3.0
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-09-22",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-09-23",
+        "clicks": 0.0,
+        "impressions": 3.0
+      },
+      {
+        "date": "2026-09-24",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-09-25",
+        "clicks": 0.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-09-26",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-09-27",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-09-28",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-09-29",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-09-30",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-10-01",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-02",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-03",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-04",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-05",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-06",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-07",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-08",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-09",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-10",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-11",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-12",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-13",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-14",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-15",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-16",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-17",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-18",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-19",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-20",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-21",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-22",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-23",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-24",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-25",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-26",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-27",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-28",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-29",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-30",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-10-31",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-01",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-02",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-03",
+        "clicks": 0.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-04",
+        "clicks": 1.0,
+        "impressions": 25.0
+      },
+      {
+        "date": "2026-11-05",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-06",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-07",
+        "clicks": 1.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-08",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-09",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-10",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-11",
+        "clicks": 0.0,
+        "impressions": 3.0
+      },
+      {
+        "date": "2026-11-12",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-13",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-14",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-15",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-16",
+        "clicks": 1.0,
+        "impressions": 3.0
+      },
+      {
+        "date": "2026-11-17",
+        "clicks": 0.0,
+        "impressions": 5.0
+      },
+      {
+        "date": "2026-11-18",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-19",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-20",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-21",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-22",
+        "clicks": 1.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-23",
+        "clicks": 0.0,
+        "impressions": 2.0
+      },
+      {
+        "date": "2026-11-24",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-25",
+        "clicks": 0.0,
+        "impressions": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 0.0,
+        "impressions": 1.0
+      },
+      {
+        "date": "2026-11-27",
+        "clicks": 0.0,
+        "impressions": 1.0
+      }
+    ],
+    "preferred_site_totals": {
+      "clicks": 4,
+      "impressions": 59,
+      "ctr": 0.06779661016949153,
+      "days": 67
+    }
+  }
+}

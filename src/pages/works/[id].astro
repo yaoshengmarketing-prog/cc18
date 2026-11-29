@@ -190,11 +190,6 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <h2>演員作品時間軸 <small>本站收錄範圍</small></h2>
         <ol>{actorWorks.map((item) => <li><time datetime={item.data.releaseDate.toISOString().slice(0, 10)}>{formatDate(item.data.releaseDate)}</time>　<a href={reviewHref(item)}>{item.data.id}</a>：{item.data.editorialAngle}</li>)}</ol>
       </div>}
-      {scoreFields.length > 0 && <div class="selection-panel">
-        <h2>選片評分：{totalScore.toFixed(1)} / 10</h2>
-        <p>依公開資料評估，不代表觀看品質。<a href="/method/">查看評分公式</a></p>
-        <dl>{scoreFields.map(([label, weight, item]) => <div><dt>{label}（{Math.round(weight * 100)}%）</dt><dd><strong>{item.score} / 10</strong>　{item.reason}</dd></div>)}</dl>
-      </div>}
       {(coPerformers.length > 0 || frequentStudios.length > 0) && <div class="selection-panel">
         <h2>共演與常合作片商</h2>
         {coPerformers.length > 0 && <p>共演：{coPerformers.map((item: OrderedPerformerRecord) => <a href={item.href}>{item.primary_display_name}</a>)}</p>}
@@ -240,6 +235,14 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     </section>}
     <TopicElements sourceTags={review.data.sourceTags} sourceTagRelations={source?.source_relations?.tags} />
     {search && <DecisionGuide content={search} related={related} timeline={evidence.timeline} />}
+    {scoreFields.length > 0 && <section class="selection-analysis work-score-supplement" aria-label="選片資料評分">
+      <div class="selection-panel">
+        <p class="eyebrow">SUPPLEMENT</p>
+        <h2>選片資料評分：{totalScore.toFixed(1)} / 10</h2>
+        <p>這是依公開資料做的選片資訊評分，不代表觀看品質，也不用來排列作品好不好看。<a href="/method/">查看評分公式</a></p>
+        <dl>{scoreFields.map(([label, weight, item]) => <div><dt>{label}（{Math.round(weight * 100)}%）</dt><dd><strong>{item.score} / 10</strong>　{item.reason}</dd></div>)}</dl>
+      </div>
+    </section>}
   </article>
 </BaseLayout>
 
