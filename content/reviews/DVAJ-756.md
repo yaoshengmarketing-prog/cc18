@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/D_aSKu2kB6G-800.jpg?v=1788813463
 heroUrl: /media/works/2026/09/DVAJ-756/hero-v1.jpg
 videoUrl: /media/works/2026/09/DVAJ-756/vertical-v1.mp4
-shortReview: "本作以「抱起來最舒服」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "桜ゆの的企劃呈現與觀看取向"
+shortReview: "桜ゆの這部以隨叫隨到的固定關係為前提；想看便利與對等之間的落差可選，期待建立信任的故事則不合。"
+editorialAngle: "隨叫隨到的固定關係，選片重點在便利與對等承諾的落差"
 
 selectionScores:
   topicClarity:

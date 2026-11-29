@@ -21,8 +21,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/1htEt6U7oc-800.jpg?v=1788770329
 heroUrl: /media/works/2026/09/CEMD-885/hero-v1.jpg
 videoUrl: /media/works/2026/09/CEMD-885/vertical-v1.mp4
-shortReview: "本作以「アナルファック・シリーズ」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "泉莉音的企劃呈現與觀看取向"
+shortReview: "來源以拍攝中臨時協商成人企劃要求製造懸念；在意協商壓力是否被當成賣點的讀者，可據此取捨。"
+editorialAngle: "拍攝中改提成人企劃要求的協商式設定，適合在意這項前提的讀者"
 selectionScores:
   topicClarity:
     score: 8

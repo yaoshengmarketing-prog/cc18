@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/NIaNuPVXa7-800.jpg?v=1789389619
 heroUrl: /media/works/2026/09/NMSL-047/hero-v1.jpg
 videoUrl: /media/works/2026/09/NMSL-047/vertical-v1.mp4
-shortReview: "本作以「月野江翠」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "月野江翠的企劃呈現與觀看取向"
+shortReview: "月野江翠飾演涉入金錢往來與詐騙的女大生，故事轉向報復與脅迫；避開非自願情節的讀者應略過。"
+editorialAngle: "詐騙後的報復與脅迫是故事核心；避開非自願情節的讀者應略過"
 
 selectionScores:
   topicClarity:

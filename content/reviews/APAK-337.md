@@ -19,8 +19,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/by3fpQVWG8P-800.jpg?v=1788813471
 heroUrl: /media/works/2026/09/APAK-337/hero-v1.jpg
 videoUrl: /media/works/2026/09/APAK-337/vertical-v1.mp4
-shortReview: "本作以「淫亂絶頂學生指導」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "浅海なみ的企劃呈現與觀看取向"
+shortReview: "角色向教師求助身體困擾，帶出求助者與指導者的關係；可先看自己是否接受師生權力差設定。"
+editorialAngle: "從向教師求助切入師生權力關係，適合能接受指導設定的讀者"
 selectionScores:
   topicClarity:
     score: 8

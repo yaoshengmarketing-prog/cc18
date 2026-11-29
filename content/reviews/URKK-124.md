@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/1LQR6dfCYeD-800.jpg?v=1789418338
 heroUrl: /media/works/2026/09/URKK-124/hero-v1.jpg
 videoUrl: /media/works/2026/09/URKK-124/vertical-v1.mp4
-shortReview: "本作以「後宮」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "倉木詩織的企劃呈現與觀看取向"
+shortReview: "四名出演者明知對方裝病，仍到家中探訪並以看病為由互動；適合偏好多角色居家主觀設定的讀者。"
+editorialAngle: "四名出演者明知對方裝病仍一起上門探訪；主打帶玩笑感的居家主觀設定，而非寫實醫療情節"
 
 selectionScores:
   topicClarity:

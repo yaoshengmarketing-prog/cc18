@@ -19,8 +19,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/5moJ5Kcrpcq-800.jpg?v=1789418331
 heroUrl: /media/works/2026/09/SQTE-716/hero-v1.jpg
 videoUrl: /media/works/2026/09/SQTE-716/vertical-v1.mp4
-shortReview: "本作以「放課後はお泊りSEX」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "花守夏步的企劃呈現與觀看取向"
+shortReview: "SQTE-716 以花守夏步的過夜主題串起四段內容，適合想挑多段企劃的讀者；公開簡介不足以確認四段各自的完整情節。"
+editorialAngle: "四段過夜主題適合偏好多段企劃的讀者；想找單一完整劇情線，公開簡介不足以確認。"
 sourceTags:
   - 中出
   - AV女優片
