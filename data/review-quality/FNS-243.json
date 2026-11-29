@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FNS-243",
-  "review_sha256": "fd8a1e92a8c8a4dee3e08d419bee9f55c3251d8ab70b1fdac65dad8956a41475",
-  "selected_thesis": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
+  "review_sha256": "4241c226e5dcfece6a5de381ee1dc948d308e01a87a0acf347552d54bfeb9505",
+  "selected_thesis": "畢業典禮後的關係越界",
   "title_basis": {
     "performer": "濱邊彌生",
     "signals": [
@@ -12,48 +12,36 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "畢業典禮結束10分鐘後",
-        "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "畢業典禮後的關係越界",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "畢業典禮後的師生身分轉換",
-    "presentation_feature": "畢業典禮結束10分鐘後",
-    "editorial_judgment": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
+    "primary_theme": "畢業典禮後的關係越界",
+    "presentation_feature": "畢業典禮後的關係越界",
+    "editorial_judgment": "想看由長期相處轉成關係越界的虛構故事者可據此判斷；若不接受師生權力差異，應先避開。",
     "source_keywords": [
       "濱邊彌生",
-      "畢業典禮結束10分鐘後",
-      "美少女設定",
-      "高畫質"
+      "畢業典禮後的關係越界"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "畢業典禮結束10分鐘後… 與剛才還是學生、現在已是畢業生的前女學生直奔摩鐵，直到性慾枯竭為止瘋狂做愛，我真是個沒救的男人。 濱邊彌生",
-      "supports": "FNS-243 以畢業典禮後的師生身分變化作為劇情前提，適合先核對人物設定的讀者。",
+      "signal": "source-records/FNS-243.json title：畢業典禮結束10分鐘後… 與剛才還是學生、現在已是畢業生的前女學生直奔摩鐵，直到性慾枯竭為止瘋狂做愛，我真是個沒救的男人。 濱邊彌生",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "畢業典禮結束10分鐘後，我就和剛才還是我學生的女孩在摩鐵裡。她對我說：「既然畢業了，這樣就是合法的了吧？」這真的被允許嗎…回溯到一年前，因為原本的班導師請產假，我突然接手了三年級的",
-      "supports": "來源用典禮前後的身分界線建立衝突，但沒有提供足以確認角色年齡的資訊。",
+      "signal": "source-records/FNS-243.json description：畢業典禮結束10分鐘後，我就和剛才還是我學生的女孩在摩鐵裡。她對我說：「既然畢業了，這樣就是合法的了吧？」這真的被允許嗎…回溯到一年前，因為原本的班導師請產假，",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "AV女優片 / 巨乳 / 美少女 / 水手服 / 戲劇、連續劇 / 720p / HD / 4k",
-      "supports": "水手服與戲劇標籤接近場景，未說明畢業後身分與學校層級。",
+      "signal": "source-records/FNS-243.json release_date：2026-09-03",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HSM-090",
-  "review_sha256": "dc1726ab414ff3144fe13776b67fb0c0317c236a394651dade1e82142f45f8fe",
-  "selected_thesis": "來源以出道、女裝及多種造型定位作品，未列片長。",
+  "review_sha256": "bf6e15fab4445a506bb71a181ac322ee84062080b97ca1de9e5b827672a375fd",
+  "selected_thesis": "十八歲新人出道企劃",
   "title_basis": {
     "performer": "友江めい",
     "signals": [
@@ -12,91 +12,54 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "處女畢業",
-        "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "自拍形式",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "十八歲新人出道企劃",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "友江めい",
-    "presentation_feature": "處女畢業",
-    "editorial_judgment": "來源以出道、女裝及多種造型定位作品，未列片長。",
+    "primary_theme": "十八歲新人出道企劃",
+    "presentation_feature": "十八歲新人出道企劃",
+    "editorial_judgment": "想按新人出道與女裝造型挑選的人可參考；若需可核對的官方版本時長或導演，現有資料不足。",
     "source_keywords": [
       "友江めい",
-      "處女畢業",
-      "自拍形式",
-      "高畫質"
+      "十八歲新人出道企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "迷你蘿莉系美處女偽娘 友江芽衣 18歲 AV出道！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "source-records/HSM-090.json title：處女畢業 迷你蘿莉系美處女偽娘 友江芽衣 18歲 AV出道",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：友江めい",
-      "supports": "這項可追溯來源訊號支持文章以「友江めい」作為選片辨識與標題依據。",
+      "signal": "source-records/HSM-090.json description：158cm的稚嫩身軀，卻擁有與身材不相稱的16cm陰蒂肉棒！ 迷你蘿莉系美處女偽娘 友江芽衣 18歲 AV出道！ 幾乎沒有性經驗的芽衣醬，在她的第一部AV中體驗",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：自拍形式",
-      "supports": "這項可追溯來源訊號支持文章以「自拍形式」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：處女畢業",
-      "supports": "這項可追溯來源訊號支持文章以「處女畢業」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：變性人",
-      "supports": "這項可追溯來源訊號支持文章以「變性人」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：自拍",
-      "supports": "這項可追溯來源訊號支持文章以「自拍」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
+      "signal": "source-records/HSM-090.json release_date：2026-09-10",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-16T16:00:00.000Z"

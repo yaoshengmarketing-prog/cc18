@@ -1,59 +1,47 @@
 {
   "schema_version": 1,
   "id": "DLDSS-530",
-  "review_sha256": "9bd68249d2e618c4113ec3ba3d993c0a5c33b7d6b89c9376998ece00d1c6d424",
-  "selected_thesis": "母親原本期待溫柔的來客，雪音進門後卻以強勢言行改變家庭秩序。",
+  "review_sha256": "3cf1c7c8e9bd9d6cfd445563d3b7bd8ce6710615e2eb33b205afcd8293a93a1b",
+  "selected_thesis": "女友初次登門打破母親預期",
   "title_basis": {
     "performer": "谷原希美、那賀崎雪音",
     "signals": [
       {
         "type": "performer",
-        "value": "谷原希美",
+        "value": "谷原希美、那賀崎雪音",
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "大嬸",
-        "source_field": "title"
-      },
-      {
-        "type": "performer",
-        "value": "那賀崎雪音",
-        "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "女友初次登門打破母親預期",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "兒子帶女友回家後的家庭衝突",
-    "presentation_feature": "大嬸",
-    "editorial_judgment": "母親原本期待溫柔的來客，雪音進門後卻以強勢言行改變家庭秩序。",
+    "primary_theme": "女友初次登門打破母親預期",
+    "presentation_feature": "女友初次登門打破母親預期",
+    "editorial_judgment": "想看初次見家長引發家庭權力變化的人可考慮；若想找平穩的家人接納故事，片商簡介明示了相反方向。",
     "source_keywords": [
-      "谷原希美",
-      "大嬸",
-      "那賀崎雪音",
-      "高畫質"
+      "谷原希美、那賀崎雪音",
+      "女友初次登門打破母親預期"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "「大嬸，妳對兒子做什麼教育啊？」被兒子的不良女友「性支配」的家庭。 谷原希美/那賀崎雪音",
-      "supports": "DLDSS-530 從兒子帶女友回家、母親的期待落空展開家庭權力衝突，適合想比較雙演員人物關係的讀者。",
+      "signal": "source-records/DLDSS-530.json title：「大嬸，妳對兒子做什麼教育啊？」被兒子的不良女友「性支配」的家庭。 谷原希美/那賀崎雪音",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "初（Hajime）作為富裕家庭的獨生子，在過度保護下長大。母親希美一直擔心兒子有些不可靠，但有一天，兒子說要帶女朋友回家。「既然是這孩子選的，一定是很溫柔的孩子吧。」希美抱著這樣的",
-      "supports": "母親原本期待溫柔的來客，雪音進門後卻以強勢言行改變家庭秩序。",
+      "signal": "source-records/DLDSS-530.json description：初（Hajime）作為富裕家庭的獨生子，在過度保護下長大。母親希美一直擔心兒子有些不可靠，但有一天，兒子說要帶女朋友回家。「既然是這孩子選的，一定是很溫柔的孩子",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "癡女 / 羞恥 / 熟女 / 3p・4p / 720p / HD / 人妻・主婦 / 4k",
-      "supports": "熟女與人妻標籤指向母親人物，未揭示女友登門的事件。",
+      "signal": "data/official-facts/DLDSS-530.json：https://dahlia-av.jp/works/dldss530/",
+      "supports": "支持官方版本資料。",
       "observation_refs": []
     }
   ],

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "GVH-878",
-  "review_sha256": "09f59f20aef8de7fdff12351113a628f2464984b68c39679d888947dedf0b5d0",
-  "selected_thesis": "來源簡介以家教權力、偷拍與雨後騷擾建立故事風險。",
+  "review_sha256": "18df261d529cec4ea75a2539df3bca5f491f343219e7ab8be6932ce1c4599495",
+  "selected_thesis": "家教與侄女的界線失守",
   "title_basis": {
     "performer": "羽月乃蒼",
     "signals": [
@@ -12,85 +12,54 @@
         "source_field": "actress"
       },
       {
-        "type": "setting",
-        "value": "學生設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "家教與侄女的界線失守",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "羽月乃蒼",
-    "presentation_feature": "學生設定",
-    "editorial_judgment": "來源簡介以家教權力、偷拍與雨後騷擾建立故事風險。",
+    "primary_theme": "家教與侄女的界線失守",
+    "presentation_feature": "家教與侄女的界線失守",
+    "editorial_judgment": "能接受偷拍與親屬脅迫題材者才考慮；若想看平等、相互尊重的家教故事，這部設定不合適。",
     "source_keywords": [
       "羽月乃蒼",
-      "學生設定",
-      "高畫質",
-      "獨家配信"
+      "家教與侄女的界線失守"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：羽月乃蒼",
-      "supports": "這項可追溯來源訊號支持文章以「羽月乃蒼」作為選片辨識與標題依據。",
+      "signal": "source-records/GVH-878.json title：「反正你也說不出什麼,所以就算乳頭騷擾也沒關係吧」對沉默寡言,樸素眼鏡巨乳的侄女,在驟雨中濕透的胸部未經許可就不斷進行乳頭騷擾並內射了 羽月",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "setting：學生設定",
-      "supports": "這項可追溯來源訊號支持文章以「學生設定」作為選片辨識與標題依據。",
+      "signal": "source-records/GVH-878.json description：巨乳、沉默寡言、地味且怕生的考生乃蒼醬，一直由一名大叔指導功課。大叔在擔任家教的同時，偷偷對她進行盜攝，耐心地等待機會。某天，突然降下豪雨，全身濕透回家後的乃蒼",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：羽月乃蒼",
-      "supports": "這項可追溯來源訊號支持文章以「羽月乃蒼」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：學生妹",
-      "supports": "這項可追溯來源訊號支持文章以「學生妹」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
+      "signal": "source-records/GVH-878.json release_date：2026-09-05",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-06T16:00:00.000Z"

@@ -1,65 +1,47 @@
 {
   "schema_version": 1,
   "id": "MAAN-1192",
-  "review_sha256": "1f1c13d472c7d5a2482941e31bde1ab5fa20bce71627a7fa4b2e4c29eba10e7b",
-  "selected_thesis": "來源交代橘いおり與谷村凪咲是結伴旅行的成年社會人，並以泳池與海邊認識新人的情境作為企劃起點。",
+  "review_sha256": "247cffa97457d6dda18f01be575f5fbbd3e7edb3f22659ea04d5833c8b4d7f63",
+  "selected_thesis": "雙人旅行遇上泳池搭訕",
   "title_basis": {
     "performer": "橘いおり、谷村凪咲",
     "signals": [
       {
         "type": "performer",
-        "value": "橘いおり",
+        "value": "橘いおり、谷村凪咲",
         "source_field": "actress"
       },
       {
-        "type": "series",
-        "value": "プールナンパ",
-        "source_field": "series"
-      },
-      {
-        "type": "performer",
-        "value": "谷村凪咲",
-        "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "辣妹風格",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "雙人旅行遇上泳池搭訕",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "橘いおり",
-    "presentation_feature": "プールナンパ",
-    "editorial_judgment": "來源資料可確認本作以「プールナンパ」作為主要作品線索。",
+    "primary_theme": "雙人旅行遇上泳池搭訕",
+    "presentation_feature": "雙人旅行遇上泳池搭訕",
+    "editorial_judgment": "想看兩位旅伴同時參與的泳池企劃可考慮；若偏好單一演員主導，這部的賣點可能不合。",
     "source_keywords": [
-      "橘いおり",
-      "プールナンパ",
-      "谷村凪咲",
-      "辣妹風格"
+      "橘いおり、谷村凪咲",
+      "雙人旅行遇上泳池搭訕"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "title：獨家 泳池搭訕 伊織 凪咲",
-      "supports": "來源題名支持本篇以「兩位好友的泳池搭訕企劃」作為選片主軸。",
+      "signal": "source-records/MAAN-1192.json title：獨家 泳池搭訕 伊織 凪咲",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "release_date：2026-08-30",
-      "supports": "來源發行日支持本站時間軸排序。",
+      "signal": "source-records/MAAN-1192.json description：在海邊或游泳池裡認識性感的比基尼美女，享受心靈和身體都開放的性愛計劃。這次我們找到了正在享受雙人旅行的好朋友社會人凪咲&伊織！被這兩個活潑的女孩帶動，工作人員也",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "studio：未提供",
-      "supports": "來源片商欄支持同片商比較範圍。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "description：在海邊或游泳池裡認識性感的比基尼美女，享受心靈和身體都開放的性愛計劃。這次我們找到了正在享受雙人旅行",
-      "supports": "來源簡介支持對人物或企劃設定的中性摘要。",
+      "signal": "source-records/MAAN-1192.json release_date：2026-08-30",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
