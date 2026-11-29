@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MovieCardV1 from '../../components/MovieCardV1.astro';
+import WorkFactComparison from '../../components/WorkFactComparison.astro';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 
 interface SearchableAlias {name: string; type: string;}
@@ -189,13 +190,16 @@ const structuredData = [
 
     <section class="performer-relations" aria-labelledby="performer-timeline-title">
       <h2 id="performer-timeline-title">作品時間軸 <small>本站收錄範圍</small></h2>
-      <ol>{performer.timeline.map((work) => <li><time datetime={work.release_date ?? undefined}>{work.release_date ?? '發行日未提供'}</time><a href={work.href}>{work.catalog_code}</a></li>)}</ol>
+      <p>依 CC18 來源檔日期排序；已核對的官方版本日期另見下方對照。</p>
+      <ol>{performer.timeline.map((work) => <li><time datetime={work.release_date ?? undefined}>{work.release_date ?? '來源日期未提供'}</time><a href={work.href}>{work.catalog_code}</a></li>)}</ol>
     </section>
+
+    <WorkFactComparison works={performer.public_works} heading="本站作品的官方資料對照" />
 
     <section class="performer-works" aria-labelledby="performer-works-title">
       <div class="section-heading">
         <div><p class="eyebrow">PUBLISHED WORKS</p><h2 id="performer-works-title">已發布作品</h2></div>
-        <p>依作品發行日新到舊整理，共 {performer.public_work_count} 部。</p>
+        <p>依 CC18 來源檔日期新到舊整理，共 {performer.public_work_count} 部。</p>
       </div>
       <div class="card-grid movie-card-grid">
         {performer.public_works.map((card: PublicWorkCard) => <MovieCardV1 card={card} />)}
