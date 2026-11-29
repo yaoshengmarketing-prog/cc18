@@ -5,6 +5,7 @@ import type {SearchContent} from '../lib/search-content';
 import {durationLabel} from '../lib/search-content';
 import type {SourceRecord} from '../lib/source-records';
 import {officialFactsFor} from '../lib/official-facts';
+import {isControlWork} from '../lib/control-group.mjs';
 
 interface PerformerLink {
   stable_performer_id: string;
@@ -22,6 +23,25 @@ const verifiedAt = source?.fetched_at ? new Date(source.fetched_at) : review.dat
 const quality = source?.source_tags?.find((tag) => /^(?:4k|hd|720p)$/i.test(tag));
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const official = officialFactsFor(review.data.id);
+const showPilotBlocks = !isControlWork(review.data.id);
+const officialStudioLabel = (official?.sources ?? []).map((item) => item.label).find((label) => /官方作品頁/u.test(label));
+const officialStudioName = officialStudioLabel ? officialStudioLabel.replace(/\s*官方作品頁/u, '').trim() : '';
+const catalogRows = [];
+for (const entry of official?.catalog_codes ?? []) {
+  const code = String(entry.code ?? '').trim();
+  if (!code) continue;
+  const version = entry.version ?? '官方頁';
+  catalogRows.push({label: version === '官方頁' ? '官方品番' : `${version} 品番`, value: code});
+}
+for (const officialSource of official?.sources ?? []) {
+  const cid = String(officialSource.url ?? '').match(/[?&/]cid=([^/&]+)/iu);
+  if (cid && /dmm\.co\.jp|fanza/iu.test(officialSource.url)) {
+    const value = cid[1];
+    if (!catalogRows.some((row) => row.value === value && row.label === 'FANZA cid')) {
+      catalogRows.push({label: 'FANZA cid', value});
+    }
+  }
+}
 const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || official?.title_ja;
 const hasOfficialFacts = Boolean(official || review.data.officialDvdReleaseDate || review.data.officialDvdDurationMinutes || review.data.directorName || review.data.officialSeriesUnlisted || review.data.officialSources?.length);
 const slashDate = (value: string) => value.replaceAll('-', '/');
@@ -89,7 +109,8 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
         : review.data.actress.join('、')}{performerSuffix && `（${performerSuffix}）`}</dd>
     </div>}
     {performerJaFromOfficial && <div><dt>演員日文名</dt><dd lang="ja">{performerJaFromOfficial}</dd></div>}
-    <div><dt>片商</dt><dd>{review.data.studio || '來源檔未列片商'}</dd></div>
+    <div><dt>來源檔片商</dt><dd>{review.data.studio || '來源檔未列片商'}</dd></div>
+    {officialStudioName && <div><dt>官方發行</dt><dd>{officialStudioName}</dd></div>}
     <div><dt>系列</dt><dd>{series.length
       ? series.map((item, index) => <>{index > 0 && '、'}<a href={item.href} data-series-id={item.stable_series_id}>{item.display_name}</a></>)
       : seriesFallback}</dd></div>
@@ -97,6 +118,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
     <div><dt>片長</dt><dd>{durationText}</dd></div>
     <div><dt>影像規格</dt><dd>{quality?.toUpperCase() ?? '來源未標示'}</dd></div>
     <div><dt>資料驗證</dt><dd>{formatDate(verifiedAt)}</dd></div>
+    {showPilotBlocks && catalogRows.map((row) => <div><dt>{row.label}</dt><dd class="mono-value">{row.value}</dd></div>)}
   </dl>
   {(titleJa || review.data.translatedTitleZhTw) && (
     <div class="identity-lines">
