@@ -8,7 +8,7 @@ import {isPerformerAliasSeoPilot} from '../../lib/performer-localization-policy.
 interface SearchableAlias {name: string; type: string; alias_seo_trial?: boolean;}
 interface CoPerformer {stable_performer_id: string; name: string; href: string; count: number;}
 interface FrequentStudio {source_id: string; name: string; href: string; count: number;}
-interface TimelineWork {catalog_code: string; release_date: string | null; href: string; title: string;}
+interface TimelineWork {catalog_code: string; release_date: string | null; date_source?: string; href: string; title: string;}
 interface PerformerPageRecord {
   stable_performer_id: string;
   route_segment: string;
@@ -256,8 +256,8 @@ const structuredData = [
 
     <section class="performer-relations" aria-labelledby="performer-timeline-title">
       <h2 id="performer-timeline-title">作品時間軸 <small>本站收錄範圍</small></h2>
-      <p>依 CC18 來源檔日期排序；已核對的官方版本日期另見下方對照。</p>
-      <ol>{performer.timeline.map((work) => <li><time datetime={work.release_date ?? undefined}>{work.release_date ?? '來源日期未提供'}</time><a href={work.href}>{work.catalog_code}</a></li>)}</ol>
+      <p>依作品日期排序；優先採已核實官方發售日，其餘為來源檔收錄日。已核對的官方版本日期另見下方對照。</p>
+      <ol>{performer.timeline.map((work) => <li><time datetime={work.release_date ?? undefined}>{work.release_date ? `${work.date_source === 'official_release' ? '官方發售日' : '來源檔收錄'} ${work.release_date}` : '來源日期未提供'}</time><a href={work.href}>{work.catalog_code}</a></li>)}</ol>
     </section>
 
     <WorkFactComparison works={performer.public_works} heading="本站作品的官方資料對照" />

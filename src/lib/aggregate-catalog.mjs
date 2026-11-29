@@ -14,20 +14,26 @@ const add = (map, key, label, card) => {
 };
 const finish = (map, type) => [...map.values()].map((group) => {
   const works = group.public_works.sort((a, b) => b.release_date.localeCompare(a.release_date) || a.catalog_code.localeCompare(b.catalog_code));
+  const allOfficial = works.every((card) => card.date_source === 'official_release');
+  const allSource = works.every((card) => card.date_source !== 'official_release');
+  const label = type === 'months'
+    ? `${group.key} ${allOfficial ? '發行月份' : allSource ? '來源檔收錄' : '官方發售／來源檔收錄'}`
+    : group.label;
   const first = works.at(-1).release_date;
   const last = works[0].release_date;
   const names = new Map();
   for (const card of works) for (const name of card.performers) names.set(name, (names.get(name) ?? 0) + 1);
   const frequentNames = [...names].filter(([, count]) => count >= 2).sort((a, b) => b[1] - a[1]).slice(0, 3);
   const dateSpan = first === last ? first : `${first} 至 ${last}`;
-  const detail = frequentNames.length ? `其中 ${frequentNames.map(([name, count]) => `${name} ${count} 部`).join('、')}。` : `作品發行日期涵蓋 ${dateSpan}。`;
+  const detail = frequentNames.length ? `其中 ${frequentNames.map(([name, count]) => `${name} ${count} 部`).join('、')}。` : `作品日期涵蓋 ${dateSpan}。`;
   return {
     ...group,
+    label,
     type,
     href: `/${type}/${safeSegment(group.key)}/`,
     public_work_count: works.length,
     index_decision: works.length >= 3 ? 'INDEX_READY' : 'NOINDEX_THIN',
-    summary: `本站已發布的${group.label}作品共 ${works.length} 部，發行日期為 ${dateSpan}。${detail}`,
+    summary: `本站已發布的${label}作品共 ${works.length} 部，作品日期為 ${dateSpan}（優先採已核實官方發售日，其餘為來源檔收錄日）。${detail}`,
   };
 }).sort((a, b) => b.public_work_count - a.public_work_count || a.key.localeCompare(b.key));
 
@@ -46,9 +52,10 @@ export function buildAggregateCatalog({cards, masters}) {
     const month = /^\d{4}-\d{2}/u.exec(card.release_date ?? '')?.[0];
     add(prefixes, prefix, `${prefix} 番號前綴`, card);
     add(studios, studio?.source_id, studio?.source_name, card);
-    add(months, month, `${month} 發行月份`, card);
+    add(months, month, `${month} 作品日期`, card);
     ordered_by_work.push({
       stable_movie_id: card.stable_movie_id,
+      date_source: card.date_source,
       links: [
         prefix && {type: 'prefixes', key: prefix},
         studio && {type: 'studios', key: studio.source_id},
@@ -68,7 +75,7 @@ export function buildAggregateCatalog({cards, masters}) {
       stable_movie_id: entry.stable_movie_id,
       links: entry.links.map(({type, key}) => {
         const group = lookup.get(`${type}:${key}`);
-        return {type, label: group.label, href: group.href};
+        return {type, label: type === 'months' ? `${key} ${entry.date_source === 'official_release' ? '發行月份' : '來源檔收錄'}` : group.label, href: group.href};
       }),
     })),
   };

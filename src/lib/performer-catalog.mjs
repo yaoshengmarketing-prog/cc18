@@ -303,7 +303,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'ja'));
     performer.timeline = [...performer.public_works].sort((a, b) =>
       (b.release_date ?? '').localeCompare(a.release_date ?? '') || a.catalog_code.localeCompare(b.catalog_code, 'en'))
-      .map((card) => ({catalog_code: card.catalog_code, release_date: card.release_date, href: card.href, title: card.title}));
+      .map((card) => ({catalog_code: card.catalog_code, release_date: card.release_date, date_source: card.date_source, href: card.href, title: card.title}));
   }
   const orderedPerformersByWork = publicMasters.map((master) => ({
     stable_movie_id: master.stable_movie_id,
