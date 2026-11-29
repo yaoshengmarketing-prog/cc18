@@ -19,8 +19,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/4AZlBtF74g-800.jpg?v=1789159316
 heroUrl: /media/works/2026/09/PRED-890/hero-v1.jpg
 videoUrl: /media/works/2026/09/PRED-890/vertical-v1.mp4
-shortReview: "本作以「楪可憐」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "楪可憐的企劃呈現與觀看取向"
+shortReview: "楪可憐這部以特寫長鏡頭與六個展示單元為宣傳重點；想看明確人物關係與故事衝突者，簡介提供的線索較少。"
+editorialAngle: "適合按特寫長鏡頭與展示單元選片；想看角色關係與故事衝突者可避開"
 
 selectionScores:
   topicClarity:
