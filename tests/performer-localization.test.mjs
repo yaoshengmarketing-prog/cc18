@@ -10,12 +10,13 @@ const approvedDisplays = new Map([
   ['cc18.tv:actor:25064', '鷲尾芽衣'],
   ['cc18.tv:actor:28722', '淺野心'],
   ['cc18.tv:actor:25389', '七森莉莉'],
+  ['cc18.tv:actor:44414', '花宮京子'],
 ]);
 const pilotAliases = new Map([
   ['cc18.tv:actor:46711', ['美咲園香', ['美咲そのか', '美咲園花']]],
   ['cc18.tv:actor:44598', ['櫻由乃', ['桜ゆの', '櫻夕乃']]],
   ['cc18.tv:actor:30283', ['虹村由美', ['虹村ゆみ', '虹村優美']]],
-  ['cc18.tv:actor:44414', ['花宮京子', ['花宮きょうこ', '花宫京子']]],
+  ['cc18.tv:actor:30287', ['木下日葵', ['木下ひまり', '花沢ひまり', '花澤日葵']]],
   ['cc18.tv:actor:28382', ['小日向美優', ['小日向みゆう', '清原みゆう', '清原美優']]],
 ]);
 const sourceTitleAliases = new Map([
@@ -74,7 +75,7 @@ test('published performer relations accept optional localization without weakeni
   assert.notEqual('cc18.tv:actor:3', 'cc18.tv:tag:3');
 });
 
-test('only legacy approvals and the five trial displays project Traditional Chinese names', async () => {
+test('only legacy approvals, retained 花宮京子, and the five trial displays project Traditional Chinese names', async () => {
   const localization = await readJson('data/localization/performers-zh-tw.json');
   const actual = new Map(localization.performers
     .filter(({display_name_zh_tw: displayName}) => displayName !== null)

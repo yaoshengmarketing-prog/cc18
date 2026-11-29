@@ -4,7 +4,7 @@ const ALIAS_SEO_PILOT_IDS = new Set([
   'cc18.tv:actor:46711',
   'cc18.tv:actor:44598',
   'cc18.tv:actor:30283',
-  'cc18.tv:actor:44414',
+  'cc18.tv:actor:30287',
   'cc18.tv:actor:28382',
 ]);
 export const isPerformerAliasSeoPilot = (id) => ALIAS_SEO_PILOT_IDS.has(id);
