@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "id": "MKON-148",
-  "review_sha256": "d3fb685ff0a3f541b1b98dae03141c7818311ee226838ae301da6668861e219e",
-  "selected_thesis": "皆瀨明里的企劃呈現與觀看取向",
+  "review_sha256": "51a2f3fd0fd8671ac8eeba46f3f87ae6d97a0cecc42d7ba3b32f8cf2e40719a7",
+  "selected_thesis": "來源先寫妹妹平日嫌棄哥哥，又把他限制在房間，接著讓朋友加入逐步升級的懲罰遊戲。皆瀨明里、日向由奈、花守夏步列在演出者欄，但簡介沒有逐一指派角色，不能把其中一人指定為妹妹；也不能從「妹妹」推論年齡。",
   "title_basis": {
     "performer": "皆瀨明里、日向由奈、花守夏步",
     "signals": [
       {
+        "type": "theme",
+        "value": "妹妹與朋友把哥哥當作懲罰對象",
+        "source_field": "title"
+      },
+      {
         "type": "performer",
         "value": "皆瀨明里",
         "source_field": "actress"
-      },
-      {
-        "type": "theme",
-        "value": "陰沉的我",
-        "source_field": "title"
       },
       {
         "type": "performer",
@@ -27,12 +27,12 @@
         "source_field": "actress"
       }
     ],
-    "primary_theme": "皆瀨明里",
+    "primary_theme": "妹妹與朋友把哥哥當作懲罰對象",
     "presentation_feature": "陰沉的我",
-    "editorial_judgment": "皆瀨明里的企劃呈現與觀看取向",
+    "editorial_judgment": "來源先寫妹妹平日嫌棄哥哥，又把他限制在房間，接著讓朋友加入逐步升級的懲罰遊戲。皆瀨明里、日向由奈、花守夏步列在演出者欄，但簡介沒有逐一指派角色，不能把其中一人指定為妹妹；也不能從「妹妹」推論年齡。",
     "source_keywords": [
+      "妹妹與朋友把哥哥當作懲罰對象",
       "皆瀨明里",
-      "陰沉的我",
       "日向由奈",
       "花守夏步"
     ]
@@ -40,67 +40,26 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：皆瀨明里",
-      "supports": "這項可追溯來源訊號支持文章以「皆瀨明里」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MKON-148.json title：陰沉的我，竟然被妹妹們拿來當作懲罰遊戲的道具，結果竟然跟她們來了一場中出後宮SEX！！",
+      "supports": "來源標題支持以「妹妹與朋友把哥哥當作懲罰對象」辨識作品前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：日向由奈",
-      "supports": "這項可追溯來源訊號支持文章以「日向由奈」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MKON-148.json description：妹妹以前很可愛，但最近只要一開口就是「哥哥好噁心」、「不要跟我的衣服洗在一起」之類的話。直到有一天，妹妹帶著朋友來家裡，對我說：「不准走出房間一步！」我只好乖乖待在房間裡。接著，我聽到有人吵吵鬧鬧地走上二樓的腳步聲。下一秒，房門被猛地推開，妹妹突然對我展示她的",
+      "supports": "簡介是本文角色、場景與企劃設定的依據；MKON-148 的判斷限於文字提供的內容。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：花守夏步",
-      "supports": "這項可追溯來源訊號支持文章以「花守夏步」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "setting：學生設定",
-      "supports": "這項可追溯來源訊號支持文章以「學生設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：陰沉的我",
-      "supports": "這項可追溯來源訊號支持文章以「陰沉的我」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：學生妹",
-      "supports": "這項可追溯來源訊號支持文章以「學生妹」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MKON-148.json 演員：皆瀨明里、日向由奈、花守夏步；片商：かぐや姫pt/妄想族；系列：未列；日期：2026-09-12",
+      "supports": "作品資料區保留 MKON-148 的來源身分與日期，未擅自指定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,

@@ -1,80 +1,47 @@
 {
   "schema_version": 1,
   "id": "PPV-4992189",
-  "review_sha256": "85c507f0e98fb86a1ccef2d364eac5aedfbe0cebb3df8322d060f55829da0b27",
-  "selected_thesis": "這部作品的選片邏輯很明確：若你是衝著「獨家」包裝、NTR 題材與素人自拍感而來，它的方向很集中；但若你期待可被證實的完整劇情、演員辨識度或更具體的演出細節，公開資料並不足以支撐那些判斷。",
+  "review_sha256": "343f22c7c219e1289654481c9d8f4d927ef9f71cbfbb0ea900574dad543948a4",
+  "selected_thesis": "來源標題把女主角寫成公司職員，並以她和男友的避孕習慣遭背叛作為 NTR 前提；描述欄卻只有 FC2 番號，沒有情節細節。標題能支持題材方向，不能支持人物心理、事件發展或實際自拍形式。",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "獨家",
+        "value": "公司職員與男友約定被打破的題材",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "素人企劃",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "自拍形式",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "素人",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "獨家",
+    "primary_theme": "公司職員與男友約定被打破的題材",
     "presentation_feature": "素人企劃",
-    "editorial_judgment": "以公開可追溯資訊判斷，本作的選片重點不在已知演員或完整劇情，而在「獨家」標示、NTR 題材線索，以及 FC2 式素人自拍企劃所形成的直接型刺激。",
+    "editorial_judgment": "來源標題把女主角寫成公司職員，並以她和男友的避孕習慣遭背叛作為 NTR 前提；描述欄卻只有 FC2 番號，沒有情節細節。標題能支持題材方向，不能支持人物心理、事件發展或實際自拍形式。",
     "source_keywords": [
-      "獨家",
-      "素人企劃",
-      "自拍形式",
-      "素人"
+      "公司職員與男友約定被打破的題材"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "「獨家」同時出現在核心概念與來源摘錄中，足以作為標題與評論主軸。",
       "basis": "public_source",
-      "signal": "獨家"
+      "signal": "data/source-records/PPV-4992189.json title：獨家 天真的公司職員被NTR。和男朋友只戴套的她,在讓她高潮到失神的時候,背叛的無套性交活塞播種內射。 FC2-",
+      "supports": "來源標題支持以「公司職員與男友約定被打破的題材」辨識作品前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "安全訊號與 topic_elements 都指向素人企劃、自拍形式，顯示本作更偏向展示型與紀錄感包裝。",
       "basis": "public_source",
-      "signal": "素人企劃／自拍"
+      "signal": "data/source-records/PPV-4992189.json description：FC2-PPV-4992189",
+      "supports": "描述欄僅列番號，本文沒有據此推測完整劇情。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "來源摘錄明列「天真的公司職員被NTR」與「NTR」，說明本作的主要刺激點帶有關係介入與被奪走題材。",
       "basis": "public_source",
-      "signal": "NTR"
-    },
-    {
-      "observation_refs": [],
-      "supports": "topic_elements 與安全訊號列有「口交」「中出」，可作為內容偏好的直接選片依據。",
-      "basis": "public_source",
-      "signal": "口交／中出"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開資訊另有 720p 與高畫質標示，但這類技術資訊不足以取代題材判斷，只能視為輔助選片條件。",
-      "basis": "public_source",
-      "signal": "720p／高畫質"
+      "signal": "data/source-records/PPV-4992189.json 演員：未列；片商：未列；系列：未列；日期：2026-10-13",
+      "supports": "作品資料區保留 PPV-4992189 的來源身分與日期，未擅自指定日期類型。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "未推定公司職員的性別、年齡、公司環境或職務細節",
-    "未聲稱存在特定辦公室場景、第三者角色配置或情節順序",
-    "未評論鏡位、收音、剪輯、表情、演技或實際互動節奏",
-    "未把 720p／高畫質解讀為已驗證的拍攝品質表現",
-    "未發明演員姓名、私生活資訊或真實身份"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,

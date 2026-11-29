@@ -1,100 +1,53 @@
 {
   "schema_version": 1,
   "id": "GVH-879",
-  "review_sha256": "d32f61e91ca8b2f3f44168e6ea49c6795138f7458ca1a0ac34f5d3dc904854b8",
-  "selected_thesis": "持野蓬的企劃呈現與觀看取向",
+  "review_sha256": "09eb7f50f6c64e7313c1573fe23105826a627ddb83652d3e8be7fd99c8805ef3",
+  "selected_thesis": "持野蓬飾演被失聯兒子帶到父親家中的女孩，起初被交付的是照顧年長父親的任務。簡介隨後描述父親越過照護界線；因此核心是受託照顧者與被照顧者之間的權力變化，不只是看護職業標籤。",
   "title_basis": {
     "performer": "持野蓬",
     "signals": [
       {
+        "type": "theme",
+        "value": "兒子託付陌生女孩的照護關係",
+        "source_field": "title"
+      },
+      {
         "type": "performer",
         "value": "持野蓬",
         "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "禁断介護",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "持野蓬",
+    "primary_theme": "兒子託付陌生女孩的照護關係",
     "presentation_feature": "禁断介護",
-    "editorial_judgment": "持野蓬的企劃呈現與觀看取向",
+    "editorial_judgment": "持野蓬飾演被失聯兒子帶到父親家中的女孩，起初被交付的是照顧年長父親的任務。簡介隨後描述父親越過照護界線；因此核心是受託照顧者與被照顧者之間的權力變化，不只是看護職業標籤。",
     "source_keywords": [
-      "持野蓬",
-      "禁断介護",
-      "美少女設定"
+      "兒子託付陌生女孩的照護關係",
+      "持野蓬"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：持野蓬",
-      "supports": "這項可追溯來源訊號支持文章以「持野蓬」作為選片辨識與標題依據。",
+      "signal": "data/source-records/GVH-879.json title：禁斷看護 持野蓬",
+      "supports": "來源標題支持以「兒子託付陌生女孩的照護關係」辨識作品前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：禁断介護",
-      "supports": "這項可追溯來源訊號支持文章以「禁断介護」作為選片辨識與標題依據。",
+      "signal": "data/source-records/GVH-879.json description：「老爸，能幫我照顧這個女孩嗎？」失聯已久的兒子突然造訪家中，強行塞給年邁父親的是一名神祕的美少女——蓬（Yomogi）。她沉默寡言且鮮少露出笑容，卻是個會體貼老人身體並細心照顧他的溫柔女孩。然而，老人的色心漸漸湧現，最終對蓬進行了性騷擾。「沒關係，可以喔…」沒",
+      "supports": "簡介是本文角色、場景與企劃設定的依據；GVH-879 的判斷限於文字提供的內容。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：禁断介護",
-      "supports": "這項可追溯來源訊號支持文章以「禁断介護」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/GVH-879.json 演員：持野蓬；片商：gloryquest；系列：禁断介護；日期：2026-09-12",
+      "supports": "作品資料區保留 GVH-879 的來源身分與日期，未擅自指定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,
