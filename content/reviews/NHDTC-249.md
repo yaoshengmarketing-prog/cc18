@@ -89,4 +89,4 @@ Natural High 的[NHDTC-253](/works/nhdtc-253/)發生於女性專用公寓，以�
 
 ## 官方資料與出處
 
-NHDTC-249 的本站來源檔記錄 2026-09-03，日期性質尚未核實。NHDTC-249 的官方發售日、導演與版本片長尚未核對官方頁。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=swgchtDs56i&cat=19)可核對人物關係或企劃前提。 評分方式見[編輯方法](/method/)。
+NHDTC-249 的官方發售日、導演與版本片長尚未核對官方頁。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=swgchtDs56i&cat=19)可核對人物關係或企劃前提。評分方式見[編輯方法](/method/)。

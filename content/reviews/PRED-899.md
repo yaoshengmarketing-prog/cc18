@@ -90,4 +90,4 @@ PRED-900 同屬 PREMIUM 且同演員，但其來源危機是丈夫債務，不�
 
 ## 官方資料與出處
 
-PRED-899 的本站來源檔記錄 2026-09-11，日期性質尚未核實。[片商官方作品頁](https://premium-beauty.com/works/detail/PRED899)列官方發售日 2026-09-15、DVD 版片長 120 分鐘及導演 モルツくん。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=dPqxhfsBp8n&cat=19)可核對人物關係或企劃前提。 評分方式見[編輯方法](/method/)。
+本站來源檔日期為 2026-09-11，未標明發行類型；與官方發售日分別列示。[片商官方作品頁](https://premium-beauty.com/works/detail/PRED899)列官方發售日 2026-09-15、DVD 版片長 120 分鐘及導演 モルツくん。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=dPqxhfsBp8n&cat=19)可核對人物關係或企劃前提。評分方式見[編輯方法](/method/)。
