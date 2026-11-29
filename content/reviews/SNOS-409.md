@@ -21,7 +21,7 @@ coverUrl: https://cc18.tv/preview/80/b/awsq946Wq1V-800.jpg?v=1787344855
 heroUrl: /media/works/2026/08/SNOS-409/hero-v2.jpg
 videoUrl: /media/works/2026/08/SNOS-409/vertical-v1.mp4
 shortReview: "星空ねる的第二次拍攝被包裝為新人研修，重點是職業新人敘事。"
-editorialAngle: "簡介有新人研修框架與課目，卻沒有可核對的角色關係、成片過程及片長；本文只作來源支持的企劃取捨。"
+editorialAngle: "簡介有新人研修框架與課目，卻沒有可核對的角色關係、成片過程；本文只作來源支持的企劃取捨。"
 sourceTags:
   - AV女優片
   - 顏射
@@ -50,14 +50,14 @@ status: published
 videoStatus: rendered
 imageStatus: rendered
 featured: false
-shortBodyReason: "簡介有新人研修框架與課目，卻沒有可核對的角色關係、成片過程及片長；本文只作來源支持的企劃取捨。"
+shortBodyReason: "簡介有新人研修框架與課目，卻沒有可核對的角色關係、成片過程；本文只作來源支持的企劃取捨。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "第二次拍攝與新人研修的宣傳框架明確。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、日期有記錄，系列及片長未列。"
+    reason: "演員、片商、日期有記錄，官方系列欄未列；DVD 片長 140 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "此稿未用來源支持的同演員條目作比較。"
@@ -76,4 +76,6 @@ SNOS-409 由 S1 Style 收錄星空ねる。來源稱她大學畢業後進入成�
 
 ## 作品資料與出處
 
-來源檔記錄日期為 2026-08-21，日期類型待確認；片商 S1 Style，系列及片長未列。SNOS409、snos-409、snos409 是番號別寫法。來源原題和完整標籤留在資料區，[來源頁](https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+來源檔記錄日期為 2026-08-21（來源檔未標示日期類型）；片商 S1 Style，官方系列欄未列。SNOS409、snos-409、snos409 是番號別寫法。來源原題和完整標籤留在資料區，[來源頁](https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+
+片商[官方作品頁](https://s1s1s1.com/works/detail/SNOS409)列發售日 2026-08-25、DVD 片長 140 分鐘、導演TAKE-D。

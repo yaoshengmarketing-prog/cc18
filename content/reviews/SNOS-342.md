@@ -54,7 +54,7 @@ selectionScores:
     reason: "M 覺醒與角色受制是來源反覆使用的主軸。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、日期可核對，系列與片長未列。"
+    reason: "演員、片商、日期可核對，官方系列欄未列；DVD 片長 150 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "此稿未建立可核對的同演員作品對照。"
@@ -73,4 +73,6 @@ SNOS-342 由 S1 Style 收錄金松季歩。來源把「不需要劇本」和「M
 
 ## 作品資料與出處
 
-來源檔記錄日期為 2026-09-04，日期類型待確認；演員金松季歩，片商 S1 Style，系列與片長未列。SNOS342、snos-342、snos342 是同一番號的寫法。原題及完整標籤見資料區，[來源頁](https://cc18.tv/player.php?uuid=VZAeEMX553&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+來源檔記錄日期為 2026-09-04（來源檔未標示日期類型）；演員金松季歩，片商 S1 Style，官方系列欄未列。SNOS342、snos-342、snos342 是同一番號的寫法。原題及完整標籤見資料區，[來源頁](https://cc18.tv/player.php?uuid=VZAeEMX553&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+
+片商[官方作品頁](https://s1s1s1.com/works/detail/SNOS342)列發售日 2026-09-08、DVD 片長 150 分鐘、導演苺原。
