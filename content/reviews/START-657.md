@@ -52,7 +52,7 @@ selectionScores:
     reason: "2040 年、仿生男優和町工廠形成具體科幻前提。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商和日期可核，系列片長缺漏。"
+    reason: "演員、片商、官方出品日、官方頁片長及導演可核，系列尚待核對。"
   performerDistinctiveness:
     score: 5
     reason: "尚未建立新川空其他作品的來源對照。"
@@ -71,4 +71,4 @@ START-657 由 SOD 收錄新川空。來源把故事放在 2040 年，虛構法�
 
 ## 作品資料與出處
 
-來源檔記錄日期 2026-10-27（來源檔未標示日期類型）；正式演員新川空，片商 SOD，系列和片長未列。START657、start-657、start657 與 START-657 指同一作品。原題與完整標籤見作品資料區，[來源頁](https://cc18.tv/player.php?uuid=3_DCVLaOi6v&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+本站來源檔記錄日期為 2026 年 10 月 27 日，未標示日期類型；[SOD 官方作品頁](https://sod-select.com/video/30843)另列官方出品日為 2026 年 10 月 27 日、片長 147 分鐘、導演太宰珍歩，官方系列尚待核對。演員為新川空，片商 SOD；原題與完整標籤見作品資料區，[本站來源頁](https://cc18.tv/player.php?uuid=3_DCVLaOi6v&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。

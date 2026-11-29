@@ -13,6 +13,7 @@ actress:
   - 月野江翠
 releaseDate: 2026-09-12
 publishedAt: 2026-09-14
+modifiedAt: 2026-11-29
 studio: "S-Cute"
 series: "いつでも使えるオナホ後輩"
 sourceUrl: https://cc18.tv/player.php?uuid=oNwcmeB4adB&cat=19
@@ -56,7 +57,7 @@ selectionScores:
     reason: "後輩角色及物化稱呼在系列與簡介均可辨。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、系列有列，片長缺漏。"
+    reason: "演員、片商、系列與官方頁片長可核對；導演尚未核對官方頁。"
   performerDistinctiveness:
     score: 5
     reason: "尚未核對同演員其他條目的具體設定。"
@@ -75,4 +76,4 @@ SQTE-718 由 S-Cute 收錄月野江翠。來源系列名把「後輩」與物化
 
 ## 作品資料與出處
 
-來源檔記錄日期為 2026-09-12（來源檔未標示日期類型）；演員月野江翠，片商 S-Cute，片長未列。系列原名見資料區。SQTE718、sqte-718、sqte718 指同一作品。[來源頁](https://cc18.tv/player.php?uuid=oNwcmeB4adB&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+來源檔記錄日期為 2026 年 9 月 12 日，未標示日期用途；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sqte718/)列官方發售日為 2026 年 9 月 15 日、該商品頁收錄時間為 103 分鐘，查核日為 2026 年 11 月 29 日。導演尚未核對官方頁。演員月野江翠，片商 S-Cute；系列原名見資料區。SQTE718、sqte-718、sqte718 指同一作品。[來源頁](https://cc18.tv/player.php?uuid=oNwcmeB4adB&cat=19)可核對。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
