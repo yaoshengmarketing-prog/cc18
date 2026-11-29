@@ -1,73 +1,67 @@
 {
-    "schema_version":  1,
-    "id":  "HUNTC-638",
-    "review_sha256":  "1c5fd309c74c943f889eba61169e7d225f46e4c5db18e91d8fa02e18fba9d745",
-    "selected_thesis":  "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。選片取捨：想看唯一男生與社團規則；只想看一般校園生活。",
-    "title_basis":  {
-                        "performer":  null,
-                        "signals":  [
-                                        {
-                                            "type":  "theme",
-                                            "value":  "ボクも今日からSEX部",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "series",
-                                            "value":  "ボクも今日からSEX部！",
-                                            "source_field":  "series"
-                                        },
-                                        {
-                                            "type":  "setting",
-                                            "value":  "學生設定",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "identity",
-                                            "value":  "學生妹",
-                                            "source_field":  "safe_signals"
-                                        }
-                                    ],
-                        "primary_theme":  "ボクも今日からSEX部",
-                        "presentation_feature":  "ボクも今日からSEX部！",
-                        "editorial_judgment":  "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。選片取捨：想看唯一男生與社團規則；只想看一般校園生活。",
-                        "source_keywords":  [
-                                                "ボクも今日からSEX部",
-                                                "ボクも今日からSEX部！",
-                                                "學生設定",
-                                                "學生妹"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。",
-                         "supports":  "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "簡介從不熟悉新環境寫到社團展示活動，最後讓轉學生加入練習。",
-                         "supports":  "簡介從不熟悉新環境寫到社團展示活動，最後讓轉學生加入練習。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "演員、片商、日期及來源標籤依來源紀錄。",
-                         "supports":  "演員、片商、日期及來源標籤依來源紀錄。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-22T16:00:00.000Z"
+  "schema_version": 1,
+  "id": "HUNTC-638",
+  "review_sha256": "62cf76dd4a90a5788658fe66d5f80576f59a0899f5c813f502a90ab35e9d811c",
+  "selected_thesis": "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。選片取捨：想看唯一男生與社團規則；只想看一般校園生活。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "ボクも今日からSEX部",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "ボクも今日からSEX部！",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "學生妹",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ボクも今日からSEX部",
+    "presentation_feature": "ボクも今日からSEX部！",
+    "editorial_judgment": "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。選片取捨：想看唯一男生與社團規則；只想看一般校園生活。",
+    "source_keywords": [
+      "ボクも今日からSEX部",
+      "ボクも今日からSEX部！",
+      "學生設定",
+      "學生妹"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。",
+      "supports": "轉學生進入去年仍是女校的學校，成為班上唯一男生，第一天就收到特殊社團邀請。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "簡介從不熟悉新環境寫到社團展示活動，最後讓轉學生加入練習。",
+      "supports": "簡介從不熟悉新環境寫到社團展示活動，最後讓轉學生加入練習。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "演員、片商、日期及來源標籤依來源紀錄。",
+      "supports": "演員、片商、日期及來源標籤依來源紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-22T16:00:00.000Z"
 }

@@ -1,17 +1,77 @@
 {
   "schema_version": 1,
   "id": "FPRE-246",
-  "review_sha256": "b2b64d5a1c2ec72616647bc0ec0d4f494f6f7fed66e02cd6329b226951d32ef3",
+  "review_sha256": "cd2e8bd3e0fc138e02623a51da5bba6b2b76c48262389c50566c636682acb700",
   "selected_thesis": "菊乃蘭在鄉村古宅整理遺物時與第一人稱敘述者偶遇，七日夏末與相遇過程比成人標籤更能辨識本片。",
-  "title_basis": {"performer":"菊乃蘭","signals":[{"type":"performer","value":"菊乃蘭","source_field":"actress"},{"type":"setting","value":"鄉村古宅整理遺物","source_field":"description"},{"type":"presentation","value":"第一人稱視點","source_field":"source_tags"}],"primary_theme":"古宅相遇","presentation_feature":"第一人稱","editorial_judgment":"共同整理遺物建立相遇，年齡未交代不可補定。","source_keywords":["菊乃蘭","古宅","第一人稱"]},
+  "title_basis": {
+    "performer": "菊乃蘭",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "菊乃蘭",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "鄉村古宅整理遺物",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "第一人稱視點",
+        "source_field": "source_tags"
+      }
+    ],
+    "primary_theme": "古宅相遇",
+    "presentation_feature": "第一人稱",
+    "editorial_judgment": "共同整理遺物建立相遇，年齡未交代不可補定。",
+    "source_keywords": [
+      "菊乃蘭",
+      "古宅",
+      "第一人稱"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"source-records/FPRE-246.json description：鄉村古宅整理遺物","supports":"支持相遇的地點與起因。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/FPRE-246.json description：黃昏兩人獨處、七日間","supports":"支持夏末相遇的時間框架。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/FPRE-246.json source_tags：第一人稱視點","supports":"支持敘述視角，不支持推定每個鏡位。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/MANX-034.json description：固定攝影與監禁","supports":"支持同 stable ID、同片商作品的差異。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "source-records/FPRE-246.json description：鄉村古宅整理遺物",
+      "supports": "支持相遇的地點與起因。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/FPRE-246.json description：黃昏兩人獨處、七日間",
+      "supports": "支持夏末相遇的時間框架。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/FPRE-246.json source_tags：第一人稱視點",
+      "supports": "支持敘述視角，不支持推定每個鏡位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/MANX-034.json description：固定攝影與監禁",
+      "supports": "支持同 stable ID、同片商作品的差異。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["敘述者年齡來源未列；不依姊姊或童貞稱呼推定未成年。"],
-  "scores": {"overall":8.1,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "敘述者年齡來源未列；不依姊姊或童貞稱呼推定未成年。"
+  ],
+  "scores": {
+    "overall": 8.1,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-01T16:00:00.000Z",

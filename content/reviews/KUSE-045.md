@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 香椎もか
 releaseDate: 2026-10-27
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-10
 modifiedAt: 2026-11-29
 studio: "SOD"
@@ -76,4 +76,4 @@ KUSE-045 由香椎もか出演，來源片商 SOD。公開簡介先以超市正�
 
 ## 作品資料與出處
 
-番號 KUSE-045（KUSE045、kuse-045、kuse045）。來源檔日期 2026-10-27，日期類型待確認；演員香椎もか，片商 SOD，系列與片長未列。完整原題和來源標籤見作品資料區；職業與出道設定依[來源作品頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 KUSE-045（KUSE045、kuse-045、kuse045）。來源檔日期 2026-10-27，尚未核對官方頁；演員香椎もか，片商 SOD，系列與片長未列。完整原題和來源標籤見作品資料區；職業與出道設定依[來源作品頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。

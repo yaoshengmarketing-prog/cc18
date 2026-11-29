@@ -7,7 +7,6 @@ socialTitle: "HUNTC-638 ｜轉學生與特殊社團的邀請"
 titleSignals:
   - "ボクも今日からSEX部"
   - "ボクも今日からSEX部！"
-  - "學生設定"
   - "學生妹"
 titleVersion: 1
 actress:

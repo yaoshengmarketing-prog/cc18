@@ -80,4 +80,4 @@ shortBodyReason: "IDPC-001 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-IDPC-001 由IDEA POCKET收錄，出演者：大原伶菜；來源系列欄記為「First Impression」。來源檔的日期原值為 2026-10-30，日期類型待確認；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=AcYoIVpyU6B&cat=19)及[本站方法](/method/)可供核對。
+IDPC-001 由IDEA POCKET收錄，出演者：大原伶菜；來源系列欄記為「First Impression」。來源檔的日期原值為 2026-10-30，官方發售日 2026-11-03；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=AcYoIVpyU6B&cat=19)及[本站方法](/method/)可供核對。

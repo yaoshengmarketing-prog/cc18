@@ -23,7 +23,7 @@ videoUrl: /media/works/2026/09/DVMM-443/vertical-v1.mp4
 shortReview: "DEEPS 的 DVMM-443 以三名交情好的女大生接受協力忍耐挑戰為前提，獎金與失敗罰則同時構成選片取捨；來源未列具名演員。"
 editorialAngle: "三人協力與百萬日圓獎金是企劃核心，和同片商的告白企劃按參與關係比較。"
 editorialFormat: selection-analysis-v1
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-09-15"
 selectionScores:
   topicClarity:
     score: 9
@@ -86,4 +86,4 @@ DVMM-443 是 DEEPS 收錄於來源系列「一般男女モニタリングAV」�
 
 ## 作品資料與出處
 
-番號 DVMM-443（亦可寫 DVMM443、dvmm-443、dvmm443）；片商 DEEPS；來源系列「一般男女モニタリングAV」；來源檔日期 2026 年 9 月 11 日，日期類型待確認。來源標籤含「素人」「女大學生」「720p」「HD」，其餘完整標籤與原題見作品資料區；片長來源未列。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=9Hi_8bhKZ&cat=19)及本站收錄紀錄，方法見[編輯方法](/method/)。
+番號 DVMM-443（亦可寫 DVMM443、dvmm-443、dvmm443）；片商 DEEPS；來源系列「一般男女モニタリングAV」；來源檔日期 2026 年 9 月 11 日，官方發售日 2026-09-15。來源標籤含「素人」「女大學生」「720p」「HD」，其餘完整標籤與原題見作品資料區；片長來源未列。四項選片資料評分依公開資料評估，不代表觀看品質。資料據[來源作品頁](https://cc18.tv/player.php?uuid=9Hi_8bhKZ&cat=19)及本站收錄紀錄，方法見[編輯方法](/method/)。

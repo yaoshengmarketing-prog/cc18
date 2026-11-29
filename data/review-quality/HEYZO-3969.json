@@ -1,17 +1,77 @@
 {
   "schema_version": 1,
   "id": "HEYZO-3969",
-  "review_sha256": "4e5fba69529d37d67c5a46bff7e726583b0b53a99bb9333a9cf5054a244ed042",
+  "review_sha256": "4c81f5f3e90480d6d43f9988193af0be2e20916e9f6cb34c40f48331318ba8fd",
   "selected_thesis": "萬聖節搭訕與小惡魔造型是星島麻帆本作最具體的辨識點。",
-  "title_basis": {"performer":"星島麻帆","signals":[{"type":"performer","value":"星島麻帆","source_field":"actress"},{"type":"setting","value":"萬聖節","source_field":"description"},{"type":"costume","value":"小惡魔裝扮","source_field":"description"}],"primary_theme":"萬聖節搭訕","presentation_feature":"小惡魔造型","editorial_judgment":"節慶服裝比單一搭訕標籤更有辨識度。","source_keywords":["星島麻帆","萬聖節","小惡魔"]},
+  "title_basis": {
+    "performer": "星島麻帆",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "星島麻帆",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "萬聖節",
+        "source_field": "description"
+      },
+      {
+        "type": "costume",
+        "value": "小惡魔裝扮",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "萬聖節搭訕",
+    "presentation_feature": "小惡魔造型",
+    "editorial_judgment": "節慶服裝比單一搭訕標籤更有辨識度。",
+    "source_keywords": [
+      "星島麻帆",
+      "萬聖節",
+      "小惡魔"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"source-records/HEYZO-3969.json title：萬聖節與星島麻帆","supports":"支持節慶主軸與演員身分。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/HEYZO-3969.json description：搭訕到手的小惡魔","supports":"支持搭訕與扮裝結合的宣傳入口。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/HEYZO-3969.json description：豹紋裝扮嗎、耳朵與尾巴","supports":"支持服裝線索，同時保留豹紋的疑問語氣。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/HEYZO-3970.json description：木原あけみ女僕服務角色","supports":"支持相近番號的題材對照，不主張同系列。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "source-records/HEYZO-3969.json title：萬聖節與星島麻帆",
+      "supports": "支持節慶主軸與演員身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/HEYZO-3969.json description：搭訕到手的小惡魔",
+      "supports": "支持搭訕與扮裝結合的宣傳入口。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/HEYZO-3969.json description：豹紋裝扮嗎、耳朵與尾巴",
+      "supports": "支持服裝線索，同時保留豹紋的疑問語氣。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/HEYZO-3970.json description：木原あけみ女僕服務角色",
+      "supports": "支持相近番號的題材對照，不主張同系列。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["來源未列片商、系列及片長；未以相近番號推定官方關係。"],
-  "scores": {"overall":8.0,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "來源未列片商、系列及片長；未以相近番號推定官方關係。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z",

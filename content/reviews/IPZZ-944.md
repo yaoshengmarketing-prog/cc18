@@ -78,4 +78,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號亦可寫作 IPZZ944。來源檔日期 2026-09-04，日期類型待確認；演員：白石るな；片商：IDEA POCKET；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=BWV3egnLk1H&cat=19)，查核方法見[本站說明](/method/)。
+番號亦可寫作 IPZZ944。來源檔日期 2026-09-04，官方發售日 2026-09-08；演員：白石るな；片商：IDEA POCKET；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=BWV3egnLk1H&cat=19)，查核方法見[本站說明](/method/)。

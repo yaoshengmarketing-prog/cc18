@@ -1,17 +1,77 @@
 {
   "schema_version": 1,
   "id": "EYAN-221",
-  "review_sha256": "914cece1c99e3d67404453b5f7f2a76539c0149449bd6490ce80acf9d67ead15",
+  "review_sha256": "12fa91703440dcf3e0120f26a0ee9037ef33b4ace7928a9d5a388dd14cbffb9f",
   "selected_thesis": "首次隨丈夫回夫家、丈夫不知情與公公騷擾構成不同意的家庭脅迫情境。",
-  "title_basis": {"performer":"夏花まろん","signals":[{"type":"performer","value":"夏花まろん","source_field":"actress"},{"type":"setting","value":"首次回夫家","source_field":"description"},{"type":"relationship","value":"公公與兒媳","source_field":"description"}],"primary_theme":"家庭脅迫","presentation_feature":"返鄉探親","editorial_judgment":"簡介明示不同意，應列為選片取捨。","source_keywords":["夏花まろん","夫家","丈夫不知情"]},
+  "title_basis": {
+    "performer": "夏花まろん",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "夏花まろん",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "首次回夫家",
+        "source_field": "description"
+      },
+      {
+        "type": "relationship",
+        "value": "公公與兒媳",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "家庭脅迫",
+    "presentation_feature": "返鄉探親",
+    "editorial_judgment": "簡介明示不同意，應列為選片取捨。",
+    "source_keywords": [
+      "夏花まろん",
+      "夫家",
+      "丈夫不知情"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"source-records/EYAN-221.json description：第一次回到丈夫老家","supports":"支持返鄉探親的場景前提。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/EYAN-221.json description：丈夫不知情、公公騷擾","supports":"支持家庭權力與資訊不對等。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/EYAN-221.json description：這是不同意性交","supports":"支持不同意題材提醒，不能改寫為合意。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/EBWH-366.json description：表姐秘密被撞見","supports":"支持同片商親戚家設定比較。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "source-records/EYAN-221.json description：第一次回到丈夫老家",
+      "supports": "支持返鄉探親的場景前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/EYAN-221.json description：丈夫不知情、公公騷擾",
+      "supports": "支持家庭權力與資訊不對等。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/EYAN-221.json description：這是不同意性交",
+      "supports": "支持不同意題材提醒，不能改寫為合意。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/EBWH-366.json description：表姐秘密被撞見",
+      "supports": "支持同片商親戚家設定比較。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["未把來源中文原題的名字覆寫到演員 stable ID。"],
-  "scores": {"overall":8.2,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":9,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "未把來源中文原題的名字覆寫到演員 stable ID。"
+  ],
+  "scores": {
+    "overall": 8.2,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 9,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-12T16:00:00.000Z",

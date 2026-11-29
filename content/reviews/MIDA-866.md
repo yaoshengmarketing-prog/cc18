@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 渡部ほの
 releaseDate: 2026-11-13
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-17"
 publishedAt: 2026-11-18
 modifiedAt: 2026-11-29
 studio: "MOODYZ"
@@ -80,4 +80,4 @@ MIDA-866 由渡部ほの出演，來源片商 MOODYZ。簡介以「禁慾一個�
 
 ## 作品資料與出處
 
-番號 MIDA-866（MIDA866、mida-866、mida866）。來源檔日期 2026-11-13，日期類型待確認；MOODYZ [官方作品頁](https://moodyz.com/works/detail/MIDA866)列 DVD 發售日 2026-11-17、DVD 片長 160 分鐘及導演赤井彗星。演員渡部ほの，來源系列名稱與完整原題、標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=4hEzkMQNWcH&cat=19)；選片資料評分依公開資料評估，不代表觀看品質。
+番號 MIDA-866（MIDA866、mida-866、mida866）。來源檔日期 2026-11-13，官方發售日 2026-11-17；MOODYZ [官方作品頁](https://moodyz.com/works/detail/MIDA866)列 DVD 發售日 2026-11-17、DVD 片長 160 分鐘及導演赤井彗星。演員渡部ほの，來源系列名稱與完整原題、標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=4hEzkMQNWcH&cat=19)；選片資料評分依公開資料評估，不代表觀看品質。

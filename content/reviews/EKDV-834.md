@@ -9,13 +9,12 @@ socialTitle: "佐佐倉日和這次為何是「認真委員長」？"
 titleSignals:
   - "佐々倉ひより"
   - "校則違反マ〇コ"
-  - "學生設定"
   - "高畫質"
 titleVersion: 2
 actress:
   - 佐々倉ひより
 releaseDate: 2026-11-07
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-28
 modifiedAt: 2026-11-29
 studio: "水晶映像"
@@ -87,4 +86,4 @@ EKDV-834 由佐々倉ひより出演、來源片商為水晶映像。簡介先�
 
 ## 作品資料與出處
 
-番號 EKDV-834（EKDV834、ekdv-834、ekdv834）。來源檔日期 2026-11-07，日期類型待確認；演員佐々倉ひより，片商水晶映像。來源系列原名、原題與完整標籤見作品資料區；版本日期與片長未核實。人物設定依[來源作品頁](https://cc18.tv/player.php?uuid=avPBaZkf414&cat=19)，評估方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 EKDV-834（EKDV834、ekdv-834、ekdv834）。來源檔日期 2026-11-07，尚未核對官方頁；演員佐々倉ひより，片商水晶映像。來源系列原名、原題與完整標籤見作品資料區；版本日期與片長未核實。人物設定依[來源作品頁](https://cc18.tv/player.php?uuid=avPBaZkf414&cat=19)，評估方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

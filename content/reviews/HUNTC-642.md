@@ -9,13 +9,12 @@ socialTitle: "從課堂設定看作品簡介能回答什麼"
 titleSignals:
   - "趁著悠哉的老爺爺老師上課"
   - "超エッチな小悪魔ヤリマン女子たち"
-  - "學生設定"
   - "高畫質"
 titleVersion: 2
 actress:
   []
 releaseDate: 2026-10-09
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-09
 studio: "Hunter"
 series: "超エッチな小悪魔ヤリマン女子たち"
@@ -76,4 +75,4 @@ HUNTC-642 由來源檔列為 Hunter 作品。簡介描述班級利用老師背�
 
 ## 作品資料與出處
 
-來源檔列番號 HUNTC-642、片商 Hunter、系列「超エッチな小悪魔ヤリマン女子たち」、日期 2026-10-09（類型待確認），未列演員與片長。完整原題及標籤見作品資料區；HUNTC642、huntc-642、huntc642 是同一番號的機械寫法。[來源作品頁](https://cc18.tv/player.php?uuid=WsuuH5LGal&cat=19)支持本文的競賽前提。本站暫無可核對的同系列作品；可從[作品索引](/works/)另找候選，並參考[選片方法](/method/)。四項分數依公開資料評估，不代表觀看品質。
+來源檔列番號 HUNTC-642、片商 Hunter、系列「超エッチな小悪魔ヤリマン女子たち」、日期 2026-10-09（尚未核對官方頁），未列演員與片長。完整原題及標籤見作品資料區；HUNTC642、huntc-642、huntc642 是同一番號的機械寫法。[來源作品頁](https://cc18.tv/player.php?uuid=WsuuH5LGal&cat=19)支持本文的競賽前提。本站暫無可核對的同系列作品；可從[作品索引](/works/)另找候選，並參考[選片方法](/method/)。四項分數依公開資料評估，不代表觀看品質。

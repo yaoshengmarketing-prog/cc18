@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   []
 releaseDate: 2026-09-30
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-11-07
 modifiedAt: 2026-11-29
 studio: "I.ENERGY"
@@ -78,4 +78,4 @@ IENF-459 的來源片商為 I.ENERGY，演員欄未列。它收在來源所列�
 
 ## 作品資料與出處
 
-番號 IENF-459（IENF459、ienf-459、ienf459）。來源檔日期 2026-09-30，日期類型待確認；片商 I.ENERGY，來源系列「私のオッパイはお兄ちゃんのもの」，演員與片長未列。完整原題與標籤見作品資料區；人物關係依[來源作品頁](https://cc18.tv/player.php?uuid=5mXUS6jZy7L&cat=19)的公開簡介。選片資料評分依公開資料評估，不代表觀看品質。
+番號 IENF-459（IENF459、ienf-459、ienf459）。來源檔日期 2026-09-30，尚未核對官方頁；片商 I.ENERGY，來源系列「私のオッパイはお兄ちゃんのもの」，演員與片長未列。完整原題與標籤見作品資料區；人物關係依[來源作品頁](https://cc18.tv/player.php?uuid=5mXUS6jZy7L&cat=19)的公開簡介。選片資料評分依公開資料評估，不代表觀看品質。

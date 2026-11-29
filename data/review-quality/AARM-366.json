@@ -1,69 +1,63 @@
 {
-    "schema_version":  1,
-    "id":  "AARM-366",
-    "review_sha256":  "3c18ab5bcb4180b0f2a84767a8f77fb5977d5667ff679a186ce04f3f37808bbd",
-    "selected_thesis":  "AARM-366 以五位演員共同參與的單一主題企劃供讀者選擇；簡介沒有各人分工或人物關係可供細分。",
-    "title_basis":  {
-                        "performer":  "波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香",
-                        "signals":  [
-                                        {
-                                            "type":  "performer",
-                                            "value":  "波多野結衣",
-                                            "source_field":  "actress"
-                                        },
-                                        {
-                                            "type":  "theme",
-                                            "value":  "最強ご褒美チクビ性感",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "series",
-                                            "value":  "最強ご褒美チクビ性感！",
-                                            "source_field":  "series"
-                                        }
-                                    ],
-                        "primary_theme":  "波多野結衣",
-                        "presentation_feature":  "最強ご褒美チクビ性感",
-                        "editorial_judgment":  "AARM-366 以五位演員共同參與的單一主題企劃供讀者選擇；簡介沒有各人分工或人物關係可供細分。",
-                        "source_keywords":  [
-                                                "波多野結衣",
-                                                "最強ご褒美チクビ性感",
-                                                "最強ご褒美チクビ性感！"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源列波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香五位演員。",
-                         "supports":  "多人卡司可核對，但未交代各人分工。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源系列欄為「最強ご褒美チクビ性感！」，來源標題末尾有「2」。",
-                         "supports":  "可辨識系列原值，不能單憑數字建立前一集關係。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源簡介以大姊姊統稱服務者，沒有五位角色姓名或人物間情節。",
-                         "supports":  "選片依據應落在卡司與主題，不推造劇情。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-06T16:00:00.000Z",
-    "pre_approval_rewrite_attempts_observed":  0,
-    "approval_path":  "completed_d1_rehydration_without_rewrite"
+  "schema_version": 1,
+  "id": "AARM-366",
+  "review_sha256": "6bdfa783ae5afcdf2b8e4d321dff79c6f0e0fbc7a02ca08a5884c10eb1938982",
+  "selected_thesis": "AARM-366 以五位演員共同參與的單一主題企劃供讀者選擇；簡介沒有各人分工或人物關係可供細分。",
+  "title_basis": {
+    "performer": "波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "波多野結衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最強ご褒美チクビ性感",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "最強ご褒美チクビ性感！",
+        "source_field": "series"
+      }
+    ],
+    "primary_theme": "波多野結衣",
+    "presentation_feature": "最強ご褒美チクビ性感",
+    "editorial_judgment": "AARM-366 以五位演員共同參與的單一主題企劃供讀者選擇；簡介沒有各人分工或人物關係可供細分。",
+    "source_keywords": [
+      "波多野結衣",
+      "最強ご褒美チクビ性感",
+      "最強ご褒美チクビ性感！"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源列波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香五位演員。",
+      "supports": "多人卡司可核對，但未交代各人分工。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源系列欄為「最強ご褒美チクビ性感！」，來源標題末尾有「2」。",
+      "supports": "可辨識系列原值，不能單憑數字建立前一集關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以大姊姊統稱服務者，沒有五位角色姓名或人物間情節。",
+      "supports": "選片依據應落在卡司與主題，不推造劇情。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-06T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
 }

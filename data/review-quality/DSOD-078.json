@@ -1,17 +1,77 @@
 {
   "schema_version": 1,
   "id": "DSOD-078",
-  "review_sha256": "36abe26102b1507c9c362bd5b978de6ac4db6e6994b68275702503bf25001868",
+  "review_sha256": "e1d5fecb0ef0fe828ed4ea8b2157d6a45cf7f30570c05ccf169629d206151650",
   "selected_thesis": "服飾公司工作糾紛轉成利用 VR 遊戲影響現實人格的復仇。",
-  "title_basis": {"performer":"桃園怜奈","signals":[{"type":"performer","value":"桃園怜奈","source_field":"actress"},{"type":"setting","value":"服飾公司","source_field":"description"},{"type":"premise","value":"VR 遊戲復仇","source_field":"description"}],"primary_theme":"服飾公司復仇","presentation_feature":"VR 遊戲","editorial_judgment":"工作衝突與奇幻道具是選片主軸。","source_keywords":["桃園怜奈","服飾公司","VR 遊戲"]},
+  "title_basis": {
+    "performer": "桃園怜奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桃園怜奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "服飾公司",
+        "source_field": "description"
+      },
+      {
+        "type": "premise",
+        "value": "VR 遊戲復仇",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "服飾公司復仇",
+    "presentation_feature": "VR 遊戲",
+    "editorial_judgment": "工作衝突與奇幻道具是選片主軸。",
+    "source_keywords": [
+      "桃園怜奈",
+      "服飾公司",
+      "VR 遊戲"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"source-records/DSOD-078.json description：怜奈在一家服飾公司工作","supports":"支持職場背景與人物身分。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/DSOD-078.json description：VR遊戲影響現實人物深層心理並改變人格","supports":"支持奇幻道具與復仇前提。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/DSOD-054.json description：便利店打工與 VR 遊戲","supports":"支持同系列的場景差異。","observation_refs":[]},
-    {"basis":"public_source","signal":"data/official-facts/DSOD-078.json：官方 DVD 發售日 2026-09-08、140 分鐘","supports":"支持版本日期與片長；查核日 2026-11-29，官方來源 https://dasdas.jp/works/detail/dsod078。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "source-records/DSOD-078.json description：怜奈在一家服飾公司工作",
+      "supports": "支持職場背景與人物身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/DSOD-078.json description：VR遊戲影響現實人物深層心理並改變人格",
+      "supports": "支持奇幻道具與復仇前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/DSOD-054.json description：便利店打工與 VR 遊戲",
+      "supports": "支持同系列的場景差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/DSOD-078.json：官方 DVD 發售日 2026-09-08、140 分鐘",
+      "supports": "支持版本日期與片長；查核日 2026-11-29，官方來源 https://dasdas.jp/works/detail/dsod078。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["未推論實際觀看節奏或演員反應。"],
-  "scores": {"overall":8.3,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":9,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "未推論實際觀看節奏或演員反應。"
+  ],
+  "scores": {
+    "overall": 8.3,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 9,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-09T16:00:00.000Z",

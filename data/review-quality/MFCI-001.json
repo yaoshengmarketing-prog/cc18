@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MFCI-001",
-  "review_sha256": "a44c795760a9a7ad4aaaae3ca33887092bcd6514ba01fa7b22b61f46379e4fe5",
+  "review_sha256": "a2775470526c1b1e92f758f6a7229f5c837313b8501d568c75fa11a6ea613479",
   "selected_thesis": "萬聖節變裝與酒友聚會是來源前提，文案名字不能當正式演員身分。",
   "title_basis": {
     "performer": null,
@@ -38,9 +38,24 @@
     ]
   },
   "evidence": [
-    {"basis": "public_source", "signal": "來源簡介：在萬聖節的街頭和酒友約好變裝碰面", "supports": "支持節日街頭變裝的起點。", "observation_refs": []},
-    {"basis": "public_source", "signal": "來源簡介：就這樣衝進飯店；朋友莉亞醬在旁", "supports": "支持飯店聚會與文案中兩個人的存在。", "observation_refs": []},
-    {"basis": "public_source", "signal": "來源標題為柚乃&莉亞；簡介寫由乃；演員欄空白", "supports": "支持名稱字形歧異及不建立正式演員身分。", "observation_refs": []},
+    {
+      "basis": "public_source",
+      "signal": "來源簡介：在萬聖節的街頭和酒友約好變裝碰面",
+      "supports": "支持節日街頭變裝的起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介：就這樣衝進飯店；朋友莉亞醬在旁",
+      "supports": "支持飯店聚會與文案中兩個人的存在。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題為柚乃&莉亞；簡介寫由乃；演員欄空白",
+      "supports": "支持名稱字形歧異及不建立正式演員身分。",
+      "observation_refs": []
+    },
     {
       "observation_refs": [],
       "supports": "作品的第一辨識點是獨家配信包裝，而不是已公開的完整劇情前提。",
@@ -85,7 +100,18 @@
     "未推定「柚乃&莉亞」的真實身份、職業、年齡或固定關係",
     "未把規格標示直接寫成已驗證的觀影品質結論"
   ],
-  "scores": {"overall": 7, "source_fidelity": 8, "identity_integrity": 8, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 7, "search_value": 7, "decision_value": 8, "low_repetition": 8},
+  "scores": {
+    "overall": 7,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 7,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z"

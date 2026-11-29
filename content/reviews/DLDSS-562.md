@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 叶愛
 releaseDate: 2026-11-01
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-05"
 publishedAt: 2026-11-05
 modifiedAt: 2026-11-29
 studio: "dahlia"
@@ -81,4 +81,4 @@ DLDSS-562 由叶愛出演、來源片商為 dahlia。簡介設定虛構病毒使
 
 ## 作品資料與出處
 
-番號 DLDSS-562（DLDSS562、dldss-562、dldss562）。來源檔日期 2026-11-01，日期類型待確認；片商 dahlia，演員叶愛，來源系列未列，片長未列。完整來源標題與標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=fUZD2bpd58&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 DLDSS-562（DLDSS562、dldss-562、dldss562）。來源檔日期 2026-11-01，官方發售日 2026-11-05；片商 dahlia，演員叶愛，來源系列未列，片長未列。完整來源標題與標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=fUZD2bpd58&cat=19)，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

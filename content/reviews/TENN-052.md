@@ -23,7 +23,7 @@ heroUrl: /media/works/2026/09/TENN-052/hero-v1.jpg
 videoUrl: /media/works/2026/09/TENN-052/vertical-v1.mp4
 shortReview: "簡介依次列出巫女、體育褲、泳裝、泰迪熊、啦啦隊、豹紋與兔女郎七種造型；這是以變裝種類挑片的線索，並非七段劇情或出場順序的證明。"
 editorialAngle: "用七種明列造型辨認變裝展示企劃，對照同演員 NACT-187 以破壞親友婚約為動機的故事設定。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 shortBodyReason: "簡介列出七種造型，卻沒有角色關係、各造型段落或順序的可核實資料；同演員比較只能落在公開設定。"
 selectionScores:
@@ -77,4 +77,4 @@ First Star 的 TENN-052 由冬愛琴音出演。來源簡介直接列出巫女�
 
 ### 作品資料與出處
 
-番號 TENN-052（TENN052、tenn-052）、演員冬愛琴音、片商 First Star；來源檔日期 2026-09-12，日期類型待確認。來源設定類標籤為「角色扮演」，另有畫質標籤；完整來源標籤見作品資料區。片長和官方系列未核實。[本作來源頁](https://cc18.tv/player.php?uuid=EbxsKdwUMeE&cat=19)與[本站方法](/method/)說明資料基礎。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 TENN-052（TENN052、tenn-052）、演員冬愛琴音、片商 First Star；來源檔日期 2026-09-12，尚未核對官方頁。來源設定類標籤為「角色扮演」，另有畫質標籤；完整來源標籤見作品資料區。片長和官方系列未核實。[本作來源頁](https://cc18.tv/player.php?uuid=EbxsKdwUMeE&cat=19)與[本站方法](/method/)說明資料基礎。四項選片資料評分依公開資料評估，不代表觀看品質。

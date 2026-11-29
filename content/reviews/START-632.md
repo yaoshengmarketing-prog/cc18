@@ -5,7 +5,7 @@ workTitle: "渚戀生的假紀錄片失禁惡作劇"
 displayShortTitle: "假紀錄片惡作劇"
 title: "先告訴你有局：這場假採訪怎麼安排懸念？"
 seoTitle: "START-632 渚戀生｜假紀錄片選片評析"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 socialTitle: "渚戀生這次的宣傳，為何先說破惡作劇？"
 titleSignals:
   - "渚戀生"
@@ -79,4 +79,4 @@ START-632 的演員是渚戀生，來源片商列 SOD。簡介把工作中的密
 
 ## 作品資料與出處
 
-番號 START-632（START632、start-632、start632）；演員渚戀生；來源片商 SOD；來源未列系列。來源檔日期 2026-09-29，日期類型待確認；版本片長未列。來源原題及完整原文標籤見作品資料區。情節依[來源作品頁](https://cc18.tv/player.php?uuid=kJRMGNBvr9I&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 START-632（START632、start-632、start632）；演員渚戀生；來源片商 SOD；來源未列系列。來源檔日期 2026-09-29，尚未核對官方頁；版本片長未列。來源原題及完整原文標籤見作品資料區。情節依[來源作品頁](https://cc18.tv/player.php?uuid=kJRMGNBvr9I&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

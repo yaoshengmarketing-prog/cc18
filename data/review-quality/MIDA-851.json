@@ -1,16 +1,67 @@
 {
   "schema_version": 1,
   "id": "MIDA-851",
-  "review_sha256": "f67ec1e84608a9e14867b433a0e5a585a73de80dce3cefbf8bb05b1eb25b1565",
+  "review_sha256": "e1f4a9716538b6687482dd050bfbf18c60e1d7c18bac14d362a02a307997bf64",
   "selected_thesis": "來源稱風見渚月第二部專屬作品，以高強度身體開發企劃為主軸。",
-  "title_basis": {"performer":"風見渚月","signals":[{"type":"performer","value":"風見渚月","source_field":"actress"},{"type":"theme","value":"第二部作品","source_field":"description"}],"primary_theme":"第二部專屬企劃","presentation_feature":"高強度主題","editorial_judgment":"以來源宣傳定位及企劃主題選片。","source_keywords":["風見渚月","第二部作品","美少女"]},
+  "title_basis": {
+    "performer": "風見渚月",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "風見渚月",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "第二部作品",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "第二部專屬企劃",
+    "presentation_feature": "高強度主題",
+    "editorial_judgment": "以來源宣傳定位及企劃主題選片。",
+    "source_keywords": [
+      "風見渚月",
+      "第二部作品",
+      "美少女"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"【專屬女優・風見渚月的第二部作品！】","supports":"來源直接稱第二部作品；僅作宣傳定位。","observation_refs":[]},
-    {"basis":"public_source","signal":"studio：MOODYZ；actress：風見渚月","supports":"支持片商及演員身分欄。","observation_refs":[]},
-    {"basis":"public_source","signal":"source_tags：美少女、720p、HD、4k","supports":"支持形象及畫質標籤描述，不推定實際版本規格。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "【專屬女優・風見渚月的第二部作品！】",
+      "supports": "來源直接稱第二部作品；僅作宣傳定位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "studio：MOODYZ；actress：風見渚月",
+      "supports": "支持片商及演員身分欄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source_tags：美少女、720p、HD、4k",
+      "supports": "支持形象及畫質標籤描述，不推定實際版本規格。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["不把宣傳反應當作觀看實感。", "不由第二部宣傳推定完整發行順序。"],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":7,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "不把宣傳反應當作觀看實感。",
+    "不由第二部宣傳推定完整發行順序。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-10-29T16:00:00.000Z"

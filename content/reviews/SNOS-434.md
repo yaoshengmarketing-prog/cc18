@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 初美なのか
 releaseDate: 2026-10-23
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-10-27"
 publishedAt: 2026-11-06
 modifiedAt: 2026-11-29
 studio: "S1 Style"
@@ -86,4 +86,4 @@ SNOS-434 由初美なのか出演、S1 Style 發行。來源簡介設定她是�
 
 ## 作品資料與出處
 
-番號 SNOS-434（SNOS434、snos-434、snos434）；演員初美なのか；片商 S1 Style；來源未列系列。來源檔日期 2026-10-23，日期類型待確認；版本片長未列。來源原題及完整原文標籤見作品資料區；情節依[來源作品頁](https://cc18.tv/player.php?uuid=jb2CqJJSsfw&cat=19)，資料判讀見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 SNOS-434（SNOS434、snos-434、snos434）；演員初美なのか；片商 S1 Style；來源未列系列。來源檔日期 2026-10-23，官方發售日 2026-10-27；版本片長未列。來源原題及完整原文標籤見作品資料區；情節依[來源作品頁](https://cc18.tv/player.php?uuid=jb2CqJJSsfw&cat=19)，資料判讀見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

@@ -1,17 +1,74 @@
 {
   "schema_version": 1,
   "id": "NSFS-513",
-  "review_sha256": "ac9817e63f79128ebb4f539efaad186984634843e8e221807bcb3489026b9226",
+  "review_sha256": "2ed2ee409c9ed650ca4d1bd83399a156d5d9e728af4785a458254ffc766e264e",
   "selected_thesis": "丈夫住院期間，社長夫人與被逐出的前部下重逢，舊事內容仍未揭露。",
-  "title_basis": {"performer":"Nia（伊東愛瑠）","signals":[{"type":"performer","value":"Nia（伊東愛瑠）","source_field":"actress"},{"type":"setting","value":"社長夫人與前部下重逢","source_field":"description"}],"primary_theme":"前部下重逢","presentation_feature":"丈夫住院與舊事","editorial_judgment":"以已知人物前提挑片，不補秘密內容。","source_keywords":["Nia（伊東愛瑠）","薰","神","前部下"]},
+  "title_basis": {
+    "performer": "Nia（伊東愛瑠）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "Nia（伊東愛瑠）",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "社長夫人與前部下重逢",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "前部下重逢",
+    "presentation_feature": "丈夫住院與舊事",
+    "editorial_judgment": "以已知人物前提挑片，不補秘密內容。",
+    "source_keywords": [
+      "Nia（伊東愛瑠）",
+      "薰",
+      "神",
+      "前部下"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"經營著一家小公司的大吉與薰夫婦。","supports":"支持夫妻及小公司前提。","observation_refs":[]},
-    {"basis":"public_source","signal":"丈夫住院期間與曾經的部下、如今是快遞員的神重逢。","supports":"支持住院期間重逢及神的身分變化。","observation_refs":[]},
-    {"basis":"public_source","signal":"過去因為得知薰的秘密而被趕出公司的神","supports":"支持被逐出的舊事，但不揭露秘密內容。","observation_refs":[]},
-    {"basis":"public_source","signal":"source_tags：戲劇、連續劇；人妻・主婦","supports":"支持劇情與人妻分類。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "經營著一家小公司的大吉與薰夫婦。",
+      "supports": "支持夫妻及小公司前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "丈夫住院期間與曾經的部下、如今是快遞員的神重逢。",
+      "supports": "支持住院期間重逢及神的身分變化。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "過去因為得知薰的秘密而被趕出公司的神",
+      "supports": "支持被逐出的舊事，但不揭露秘密內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source_tags：戲劇、連續劇；人妻・主婦",
+      "supports": "支持劇情與人妻分類。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["不推定薰的秘密內容或結局。", "不把同片商同日作品推成官方系列。"],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "不推定薰的秘密內容或結局。",
+    "不把同片商同日作品推成官方系列。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-09-20T16:00:00.000Z"

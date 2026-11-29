@@ -12,7 +12,7 @@ titleVersion: 1
 actress:
   - 糸井瑠花
 releaseDate: 2026-09-05
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 publishedAt: 2026-09-10
 modifiedAt: 2026-11-29
 studio: "BALTAN＜バルタン＞"
@@ -86,4 +86,4 @@ BAGR-092 由糸井瑠花演出，片商為 BALTAN＜バルタン＞。來源簡�
 
 ## 作品資料與出處
 
-番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期 2026-09-05，日期類型待確認；片長未列。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期 2026-09-05，尚未核對官方頁；片長未列。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

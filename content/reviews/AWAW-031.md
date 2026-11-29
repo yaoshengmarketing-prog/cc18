@@ -1,13 +1,12 @@
 ---
 id: AWAW-031
 sourceTitle: "壞大人們直到早晨瘋狂幹爆離家出走的等神美少女！（AWAW-031）"
-title: "AWAW-031 學生設定與 3p・4p｜系列公式感鮮明的展示型選片"
-seoTitle: "AWAW-031 影評｜學生設定題材的 3p・4p 企劃，系列公式感明確"
-socialTitle: "AWAW-031：學生設定＋3p・4p，走系列公式的多人企劃"
+title: "AWAW-031｜離家求助與多人企劃的系列公式選片"
+seoTitle: "AWAW-031 影評｜離家求助題材的 3p・4p 企劃，系列公式感明確"
+socialTitle: "AWAW-031：離家求助＋3p・4p，走系列公式的多人企劃"
 titleSignals:
   - "AWAW-031"
   - "家出中の神待ち美少女を悪い大人たちが朝までハメまくり！"
-  - "學生設定"
   - "3p・4p"
 titleVersion: 1
 actress:
@@ -21,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/DW8puOVKXdq-800.jpg?v=1791837553
 heroUrl: /media/works/2026/10/AWAW-031/hero-v1.jpg
 videoUrl: /media/works/2026/10/AWAW-031/vertical-v1.mp4
-shortReview: "AWAW-031 的公開賣點很集中：學生設定、學生妹類型與 3p・4p 的多人標籤，讓它一眼就屬於系列公式鮮明的展示型企劃。若你偏好依題材快速選片，它的辨識度夠高；若你在找人物關係或劇情層次，現階段公開資訊就沒有把那部分放在前面。"
-editorialAngle: "從公開標籤與系列命名切入，判斷 AWAW-031 的選片價值更偏向學生設定搭配多人玩法的系列企劃辨識，而不是人物或情節導向。"
+shortReview: "AWAW-031 的公開賣點很集中：來源標籤「學生妹」與 3p・4p 的多人標籤，讓它一眼就屬於系列公式鮮明的展示型企劃。若你偏好依題材快速選片，它的辨識度夠高；若你在找人物關係或劇情層次，現階段公開資訊就沒有把那部分放在前面。"
+editorialAngle: "從公開標籤與系列命名切入，判斷 AWAW-031 的選片價值更偏向離家求助搭配多人玩法的系列企劃辨識，而不是人物或情節導向。"
 selectionScores:
   topicClarity:
     score: 8
@@ -75,4 +74,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-AWAW-031，來源未列出演者；ワー。來源檔系列欄：家出中の神待ち美少女を悪い大人たちが朝までハメまくり！。來源檔記錄日期：2026-10-12（日期類型待確認）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=DW8puOVKXdq&cat=19)；資料判讀方式見[本站方法](/method/)。
+AWAW-031，來源未列出演者；ワー。來源檔系列欄：家出中の神待ち美少女を悪い大人たちが朝までハメまくり！。來源檔記錄日期：2026-10-12（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=DW8puOVKXdq&cat=19)；資料判讀方式見[本站方法](/method/)。

@@ -14,7 +14,7 @@ titleVersion: 2
 actress:
   - 白峰美羽
 releaseDate: 2026-11-20
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，官方發售日 2026-11-24"
 publishedAt: 2026-11-28
 modifiedAt: 2026-11-29
 studio: "ダスッ！"
@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源標題與簡介均明寫病房、行動不便的患者和護士照護關係。"
   dataCompleteness:
     score: 8
-    reason: "來源設定完整，另有已查核官方 DVD 日期與 130 分鐘片長；來源檔日期類型待確認。"
+    reason: "來源設定完整，另有已查核官方 DVD 日期與 130 分鐘片長；來源檔官方發售日 2026-11-24。"
   performerDistinctiveness:
     score: 8
     reason: "本站白峰美羽的採訪突變與調查員作品，人物位置都不同於本作護士。"
@@ -77,4 +77,4 @@ DSOD-125 是ダスッ！收錄白峰美羽的作品。來源簡介先讓一名�
 
 若偏好明確的病房照護關係，可先看 DSOD-125；若更想讀「原以為接受採訪」的突然變調，DSOD-096 的前提更貼近。病房中患者行動不便，也是本作特有的權力差，對此設定不感興趣的讀者可避開。來源標籤中的「護士」「看護婦」「姐姐系」可協助辨識角色，其他完整標籤見作品資料區。
 
-來源檔日期 2026 年 11 月 20 日的類型待確認；[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod125)另列日本 DVD 發售日為 11 月 24 日、DVD 收錄時間 130 分鐘及導演大崎広浩治，兩種日期分開保存。來源原題與標籤見[作品來源頁](https://cc18.tv/player.php?uuid=2hFfwHUf7B&cat=19)。番號可寫 DSOD125、dsod-125、dsod125。下方選片資料評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+來源檔日期 2026 年 11 月 20 日的官方發售日 2026-11-24；[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod125)另列日本 DVD 發售日為 11 月 24 日、DVD 收錄時間 130 分鐘及導演大崎広浩治，兩種日期分開保存。來源原題與標籤見[作品來源頁](https://cc18.tv/player.php?uuid=2hFfwHUf7B&cat=19)。番號可寫 DSOD125、dsod-125、dsod125。下方選片資料評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。

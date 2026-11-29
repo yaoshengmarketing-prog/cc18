@@ -26,7 +26,7 @@ heroUrl: /media/works/2026/09/AARM-366/hero-v1.jpg
 videoUrl: /media/works/2026/09/AARM-366/vertical-v1.mp4
 shortReview: "AARM-366 列有五位演員，簡介把服務型互動集中在同一身體主題；它適合按演員組合與固定企劃選片，不適合期待明確人物關係故事的讀者。"
 editorialAngle: "五位演員共同承接單一主題，簡介沒有分配角色或故事線；以卡司與系列標示作選片依據。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源簡介集中描述單一服務主題，沒有五人分工、人物關係或可比較的本站同系列作品；不替它補造劇情。"
 selectionScores:
@@ -75,4 +75,4 @@ featured: false
 
 ### 作品資料與出處
 
-番號 AARM-366（AARM366、aarm-366）；演員波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香；片商 アロマ企画。來源檔日期 2026-09-03，日期類型待確認；系列原值為「最強ご褒美チクビ性感！」，可核實片長未列。完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=BvNA8RwvFcB&cat=19)是本篇依據，資料方法見[本站說明](/method/)；想沿演員找作品，可看[波多野結衣本站收錄範圍](/actresses/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 AARM-366（AARM366、aarm-366）；演員波多野結衣、辻井穗乃果、乃木絢愛、瀧結菜、小野坂唯香；片商 アロマ企画。來源檔日期 2026-09-03，尚未核對官方頁；系列原值為「最強ご褒美チクビ性感！」，可核實片長未列。完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=BvNA8RwvFcB&cat=19)是本篇依據，資料方法見[本站說明](/method/)；想沿演員找作品，可看[波多野結衣本站收錄範圍](/actresses/)。四項選片資料評分依公開資料評估，不代表觀看品質。

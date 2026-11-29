@@ -1,17 +1,77 @@
 {
   "schema_version": 1,
   "id": "DVMM-443",
-  "review_sha256": "5709640a46146a2841c570c5458cf97116ee358b051d287c2f6df8e2fa359b7e",
+  "review_sha256": "77c9cdd3f7950eaa8c45888dd35a07a82878e10c9982fbb533b61429e22015ea",
   "selected_thesis": "三名交情好的女大生以友誼為基礎接受協力挑戰，獎金與失敗罰則同時決定取捨。",
-  "title_basis": {"performer":null,"signals":[{"type":"series","value":"一般男女モニタリングAV","source_field":"series"},{"type":"participants","value":"女大生三人組","source_field":"description"},{"type":"premise","value":"協力挑戰","source_field":"description"}],"primary_theme":"三人協力挑戰","presentation_feature":"百萬日圓獎金","editorial_judgment":"朋友關係與競賽規則共同構成企劃。","source_keywords":["女大學生","三人組","獎金"]},
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "一般男女モニタリングAV",
+        "source_field": "series"
+      },
+      {
+        "type": "participants",
+        "value": "女大生三人組",
+        "source_field": "description"
+      },
+      {
+        "type": "premise",
+        "value": "協力挑戰",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "三人協力挑戰",
+    "presentation_feature": "百萬日圓獎金",
+    "editorial_judgment": "朋友關係與競賽規則共同構成企劃。",
+    "source_keywords": [
+      "女大學生",
+      "三人組",
+      "獎金"
+    ]
+  },
   "evidence": [
-    {"basis":"public_source","signal":"source-records/DVMM-443.json description：感情好的女大生三人組","supports":"支持參與者原有友誼。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/DVMM-443.json title：協力忍耐成功可得100萬日圓","supports":"支持共同挑戰與獎金規則。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/DVMM-443.json description：以採訪為名帶到特設攝影棚","supports":"支持拍攝企劃入口，不把宣傳當真實紀錄。","observation_refs":[]},
-    {"basis":"public_source","signal":"source-records/DVMM-442.json description：青梅竹馬、單戀與現任男友","supports":"支持同片商告白企劃的比較。","observation_refs":[]}
+    {
+      "basis": "public_source",
+      "signal": "source-records/DVMM-443.json description：感情好的女大生三人組",
+      "supports": "支持參與者原有友誼。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/DVMM-443.json title：協力忍耐成功可得100萬日圓",
+      "supports": "支持共同挑戰與獎金規則。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/DVMM-443.json description：以採訪為名帶到特設攝影棚",
+      "supports": "支持拍攝企劃入口，不把宣傳當真實紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/DVMM-442.json description：青梅竹馬、單戀與現任男友",
+      "supports": "支持同片商告白企劃的比較。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["未補造具名演員或觀看結果。"],
-  "scores": {"overall":8.0,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "unsupported_claims_excluded": [
+    "未補造具名演員或觀看結果。"
+  ],
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-15T16:00:00.000Z",
