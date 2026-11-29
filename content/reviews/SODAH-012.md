@@ -25,6 +25,19 @@ heroUrl: /media/works/2026/11/SODAH-012/hero-v1.jpg
 videoUrl: /media/works/2026/11/SODAH-012/vertical-v1.mp4
 shortReview: "彩月七緒這部作品把共同音樂興趣、錯過末班車與情人旅館串成一條關係線。想找同學間逐漸靠近的設定，可從這部看起；主觀視角與 ASMR 的實際效果仍需看成片。"
 editorialAngle: "以兩人為何獨處作比較，說明本作的戀愛設定與同演員祕密關係題材的選片差異。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "彩月七緒這部作品的公開簡介，先讓兩位同班同學因喜歡相同音樂而一起去野外音樂祭，再安排他們聊到錯過末班車，進入情人旅館。值得留意的是這個順序：獨處有了共同興趣與返程意外作鋪墊，選片時"
+  dataCompleteness:
+    score: 6
+    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+  performerDistinctiveness:
+    score: 6
+    reason: "彩月七緒的作品可按公開設定辨識"
+  tagConsistency:
+    score: 6
+    reason: "來源標籤中的AV女優片、720p只補充分類，仍以本片簡介判斷設定"
 sourceTags:
   - 中出
   - AV女優片
@@ -61,6 +74,11 @@ featured: false
 
 對照 MNGS-070，差別更清楚：那部的簡介從男用按摩店重逢女友的姊姊開始，並以對女友保密建立關係張力；本作則讓同學透過共同音樂興趣走到錯過末班車的一晚。若你想看祕密關係如何推動設定，前者的入口更直接；若你想看原本熟識的兩人如何被一次同行拉近，本作更貼近這個期待。這是對兩份公開簡介的比較，並非對成片表現的評分。
 
-### 資料來源與材料範圍
 
-本文依據題供已核對的 [SODAH-012 作品資料](https://cc18.tv/player.php?uuid=ytNZEnO9sD&cat=19)與 [MNGS-070 作品資料](https://cc18.tv/player.php?uuid=eCtAI24Tg3J&cat=19)撰寫。兩個外部頁面在本次環境中無法開啟；上述判斷限於提供的來源快照，未使用影片抽樣。
+### 選片取捨
+
+想看共同愛好讓兩人從同學變得親近，可留意本作。 若只憑 ASMR 字樣判斷音效品質，公開文案不足以證實實際聲音效果。
+
+### 作品資料與出處
+
+SODAH-012，彩月七緒；青春リクリエイター。來源檔系列欄：ASMRラブストーリー。來源檔記錄日期：2026-11-06（日期類型待確認）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=ytNZEnO9sD&cat=19)；資料判讀方式見[本站方法](/method/)。

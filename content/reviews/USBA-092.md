@@ -25,6 +25,19 @@ heroUrl: /media/works/2026/11/USBA-092/hero-v1.jpg
 videoUrl: /media/works/2026/11/USBA-092/vertical-v1.mp4
 shortReview: "本作的公開簡介以普通女孩逐漸顯露隱藏傾向為主軸。與真宮しおり另一部以繼父金錢支援為轉折的作品相比，選片差別在人物壓力的來源。"
 editorialAngle: "從兩份公開簡介比較人物壓力的來源，協助讀者辨認本作的題材設定。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "本作的簡介先把真宮しおり飾演的人物寫成看似普通的女孩，再以拘束與責罰帶出她不願示人的一面。關聯作品的詩織篇則從準備考試的處境出發：繼父提供金錢支援，隨後迫使她建立特殊關係。前者把焦"
+  dataCompleteness:
+    score: 6
+    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+  performerDistinctiveness:
+    score: 6
+    reason: "真宮しおり的作品可按公開設定辨識"
+  tagConsistency:
+    score: 6
+    reason: "來源標籤中的AV女優片、720p只補充分類，仍以本片簡介判斷設定"
 sourceTags:
   - "AV女優片"
   - "美少女"
@@ -47,6 +60,7 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠說明選片取捨，但缺少可支持更長篇比較的獨立資料。"
 ---
 
 ## 同樣由真宮しおり演出，這次的壓力從何而來？
@@ -59,6 +73,11 @@ featured: false
 
 若你想找以清純形象與隱藏傾向形成反差的題材，本作的介紹較貼近這個方向；若你在意人物如何被家庭關係與金錢支援困住，關聯作品的設定更明確。這是兩份公開簡介提供的選片線索，並非對表演或成片品質的評價。
 
-### 資料來源與材料範圍
 
-本文依據已核對的本作來源快照（https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19）與同演員關聯作品來源快照（https://cc18.tv/player.php?uuid=pDhyp7w5I4f&cat=19）。外部作品頁未能開啟；比較限於快照中的作品資料與公開簡介，未使用影片抽樣。
+### 選片取捨
+
+在意角色公開形象與私下偏好的反差，可留意本作。 想要完整家庭或職場背景的人，簡介並未提供這些設定。
+
+### 作品資料與出處
+
+USBA-092，真宮しおり；AVS collector’s。來源檔系列欄：Mの衝撃（AVS collector’s）。來源檔記錄日期：2026-11-07（日期類型待確認）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)；資料判讀方式見[本站方法](/method/)。
