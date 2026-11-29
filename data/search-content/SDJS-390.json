@@ -27,9 +27,11 @@
   "recommendations": [
     {
       "movie_id": "SDJS-382",
-      "relation_type": "editorial_comparison",
-      "reason": "SDJS-382 的來源以人事部員工、公司說明會與求職者為前提；本作把壓力放在拍攝中斷後的現場協助。",
-      "shared_signals": [],
+      "relation_type": "same_series",
+      "reason": "同列本站 SOD女子社員系列；SDJS-382 的來源以人事部員工、公司說明會與求職者為前提，本作把壓力放在拍攝中斷後的現場協助。",
+      "shared_signals": [
+        "SOD女子社員"
+      ],
       "contrast_signals": [
         "拍攝中斷後的員工協助提問"
       ]

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SDJS-390",
-  "review_sha256": "81b348a4df315d8c6970d2fdd848ab06ad75d0ea150d1aa6139b6e9d9c02588b",
+  "review_sha256": "5c0244808e37a2d069389e1d4340bb7e49d4d85fd9f02f1e0e226dd3e56aed9c",
   "selected_thesis": "SOD 簡介先設定女演員因疼痛無法繼續，再問三名首次到拍攝現場的女性員工是否願意協助。已列的四位演出者與簡介中的三名員工不能逐一對號；判斷焦點是突發狀況與公司要求之間的壓力。",
   "title_basis": {
     "performer": "岩沢香代、沢城美優、國元優華、竹谷瑠花",
@@ -61,11 +61,19 @@
       "signal": "data/source-records/SDJS-390.json 演員：岩沢香代、沢城美優、國元優華、竹谷瑠花；片商：SOD；系列：SOD女子社員；日期：2026-11-10",
       "supports": "作品資料區保留 SDJS-390 的來源身分與日期，未擅自指定日期類型。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_site",
+      "signal": "FANZA 商品頁 2026-11-29 核對：官方發售日 2026-12-03、收錄時間 130 分鐘、監督小松セブンティーン、系列 SOD女子社員。",
+      "supports": "官方欄位與來源檔日期分列，並保留來源檔日期類型未核實的狀態。",
+      "observation_refs": [
+        "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1sdjs390/"
+      ]
     }
   ],
   "unsupported_claims_excluded": [
     "未將來源宣傳內容寫成已觀察到的影片細節。",
-    "未補造片長、日期類型或簡介未提供的結局。"
+    "未推定來源檔日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,
