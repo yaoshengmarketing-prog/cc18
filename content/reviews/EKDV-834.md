@@ -14,7 +14,7 @@ titleVersion: 2
 actress:
   - 佐々倉ひより
 releaseDate: 2026-11-07
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；商品頁列官方發售日 2026-11-10"
 publishedAt: 2026-11-28
 modifiedAt: 2026-11-29
 studio: "水晶映像"
@@ -26,14 +26,14 @@ heroUrl: /media/works/2026/11/EKDV-834/hero-v1.jpg
 videoUrl: /media/works/2026/11/EKDV-834/vertical-v1.mp4
 shortReview: "本作以成績優秀、黑髮戴眼鏡的委員長形象，帶出校內與私下的反差。若是循同演員作品找片，它與另一部從逃課受罰展開的設定，提供了不同的選擇方向。"
 editorialAngle: "以兩份公開簡介比較「違規」在人物設定中的位置，說明本作偏重模範形象的反差，而關聯作品以逃課及懲罰推動情節；這是選片判斷，並非成片品質評價。"
-shortBodyReason: "已完成委員長反差、同演員取捨與出處；來源沒有可核實的角色年齡或官方版本資料，不以推論補篇幅。"
+shortBodyReason: "已完成委員長反差、同演員取捨與出處；來源沒有可核實的角色年齡，不以推論補篇幅。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "簡介明確寫出成績優秀的委員長與私下反差。"
   dataCompleteness:
     score: 6
-    reason: "來源有系列、片商與簡介；既有商品資料列發售日、140 分鐘片長與導演。"
+    reason: "來源有系列、片商與簡介；商品頁列官方發售日、140 分鐘片長與導演。"
   performerDistinctiveness:
     score: 8
     reason: "同演員 FSBK-030 從逃課事件起筆，本片先建立模範形象。"
@@ -86,4 +86,4 @@ EKDV-834 由佐々倉ひより出演、來源片商為水晶映像。簡介先�
 
 ## 作品資料與出處
 
-番號 EKDV-834。來源檔日期 2026-11-07；既有商品資料列官方發售日 2026-11-10、片長 140 分鐘、導演パールライス坂上。演員佐々倉ひより，來源片商水晶映像；來源系列原名、原題與完整標籤見作品資料區。人物設定依[來源作品頁](https://cc18.tv/player.php?uuid=avPBaZkf414&cat=19)，版本欄位依[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv834/)；評估方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 EKDV-834。來源檔日期 2026-11-07；商品頁列官方發售日 2026-11-10、官方頁版本片長 140 分鐘、導演パールライス坂上。演員佐々倉ひより，來源片商水晶映像；來源系列原名、原題與完整標籤見作品資料區。人物設定依[來源作品頁](https://cc18.tv/player.php?uuid=avPBaZkf414&cat=19)，版本欄位依[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv834/)；評估方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

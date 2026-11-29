@@ -31,7 +31,7 @@ selectionScores:
     reason: "彩月七緒這部作品的公開簡介，先讓兩位同班同學因喜歡相同音樂而一起去野外音樂祭，再安排他們聊到錯過末班車，進入情人旅館。值得留意的是這個順序：獨處有了共同興趣與返程意外作鋪墊，選片時"
   dataCompleteness:
     score: 6
-    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+    reason: "來源有情節簡介；商品頁另列官方發售日、170 分鐘片長與導演。"
   performerDistinctiveness:
     score: 6
     reason: "彩月七緒的作品可按公開設定辨識"
@@ -81,4 +81,4 @@ featured: false
 
 ### 作品資料與出處
 
-SODAH-012，彩月七緒；青春リクリエイター。來源檔系列欄：ASMRラブストーリー。來源檔記錄日期：2026-11-06（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=ytNZEnO9sD&cat=19)；資料判讀方式見[本站方法](/method/)。
+SODAH-012，彩月七緒；青春リクリエイター。來源檔系列欄：ASMRラブストーリー。來源檔記錄日期 2026-11-06，日期類型未核實；[商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sodah012/)列官方發售日 2026-11-10、官方頁版本片長 170 分鐘、導演川尻。完整來源標籤見作品資料區。情節依[作品來源](https://cc18.tv/player.php?uuid=ytNZEnO9sD&cat=19)；資料判讀方式見[本站方法](/method/)。
