@@ -207,6 +207,11 @@ try {
     if (existing && existing.review_status !== 'draft') throw new Error(`${movieId}: already published on main`);
     await writeFile(resolve(isolated.workspaceRoot, `data/source-records/${movieId}.json`), `${JSON.stringify(source, null, 2)}\n`);
     await runNode(isolated.workspaceRoot, 'scripts/publish/source-preflight.mjs', [movieId]);
+    try {
+      await runNode(isolated.workspaceRoot, 'scripts/editorial/fetch-official-facts.mjs', [movieId, '--write']);
+    } catch (error) {
+      console.log(JSON.stringify({event: 'local_codex_official_facts_fetch_failed', movie_id: movieId, message: error.message}));
+    }
     const related = await relatedResearch({workspaceRoot: isolated.workspaceRoot, source, registry});
     const knowledge = await loadEditorialKnowledge(isolated.workspaceRoot);
     const exampleIds = approvedExampleIds(knowledge);

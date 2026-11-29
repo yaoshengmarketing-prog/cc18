@@ -86,6 +86,7 @@ export const checkpointArtifactPaths = (movieId) => {
     `data/review-quality/${id}.json`,
     `data/search-content/${id}.json`,
     `data/source-records/${id}.json`,
+    `data/official-facts/${id}.json`,
     `video/examples/${slug}.json`,
     'data/movie-registry.json',
     'data/tag-candidates.json',

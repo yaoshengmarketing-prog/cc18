@@ -3,7 +3,7 @@ import {readdir, readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
 import * as cheerio from 'cheerio';
-import {buildFacts, parseEight, parseDeeps, unreadableFacts, resolveStudioKey} from '../scripts/editorial/fetch-official-facts.mjs';
+import {buildFacts, parseEight, parseDeeps, parseFaleno, parseSod, mergeFanzaFacts, unreadableFacts, resolveStudioKey, STUDIOS, compact, parseMinutes, isPrefixOnlyGuess} from '../scripts/editorial/fetch-official-facts.mjs';
 
 const base = () => ({
   schema_version: 1,
@@ -110,4 +110,119 @@ test('parseDeeps reads table cells', () => {
   assert.equal(parsed.rows['発売日'][0].text, '2026年10月20日');
   assert.equal(parsed.rows['収録時間'][0].text, '125分');
   assert.equal(parsed.rows['監督'][0].text, '赤井彗星');
+});
+
+test('faleno and other official URLs use compact slugs and reject hyphenated faleno paths', () => {
+  assert.equal(STUDIOS.faleno.url('FNS-233'), 'https://faleno.jp/top/works/fns233/');
+  assert.equal(STUDIOS.faleno.url('FCDSS-117'), 'https://faleno.jp/top/works/fcdss117/');
+  assert.equal(compact('FNS-233'), 'FNS233');
+  assert.equal(compact('FCDSS-117'), 'FCDSS117');
+  assert.equal(STUDIOS.Hunter.url('HUNTC-650'), 'https://hhh-av.com/works/detail/HUNTC650');
+  assert.equal(STUDIOS.kawaii.url('CAWB-078'), 'https://kawaiikawaii.jp/works/detail/CAWB078');
+  assert.equal(STUDIOS['ビビアン'].url('BBAN-609'), 'https://bibian-av.com/works/detail/BBAN609');
+  assert.equal(STUDIOS.SOD.url('START-649'), 'https://sod-select.com/item/start-649');
+  assert.equal(STUDIOS.prestige.url('ABF-383').includes('searchText=ABF-383'), true);
+  assert.equal(STUDIOS.prestige.url('ABF-383').includes('/program/abf00383'), false);
+});
+
+test('resolveStudioKey covers new studios and rejects Hunter/HEYZO mismatch', () => {
+  assert.equal(resolveStudioKey('HUNTC-650', 'Hunter'), 'Hunter');
+  assert.equal(resolveStudioKey('HEYZO-3917', 'Hunter'), null);
+  assert.equal(resolveStudioKey('CAWB-078', ''), 'kawaii');
+  assert.equal(resolveStudioKey('BBAN-609', 'ビビアン'), 'ビビアン');
+  assert.equal(resolveStudioKey('START-649', 'SOD'), 'SOD');
+  assert.equal(resolveStudioKey('FCDSS-117', 'faleno'), 'faleno');
+  assert.equal(resolveStudioKey('ABF-383', ''), 'prestige');
+  assert.equal(isPrefixOnlyGuess('ABF-383', ''), true);
+  assert.equal(isPrefixOnlyGuess('ABF-382', 'prestige'), false);
+  assert.equal(isPrefixOnlyGuess('HUNTC-650', 'Hunter'), false);
+});
+
+test('parseMinutes accepts Japanese minutes and SOD clock time', () => {
+  assert.equal(parseMinutes('120分'), 120);
+  assert.equal(parseMinutes('2:00:35'), 121);
+  assert.equal(parseMinutes('2:46:49'), 167);
+});
+
+test('parseFaleno reads official field list and compact-page titles', () => {
+  const html = `<title>グラドルが初出勤！全力ご奉仕 美咲そのか | FALENO（ファレノ）</title>
+    <ul><li class="clearfix"><span>出演女優</span><p><a>美咲そのか</a></p></li>
+    <li class="clearfix"><span>収録時間</span><p>120分</p></li>
+    <li class="clearfix"><span>配信日</span><p>2026/9/20</p></li>
+    <li class="clearfix"><span>発売日</span><p>2026/10/08</p></li></ul>`;
+  const parsed = parseFaleno(cheerio.load(html));
+  assert.equal(parsed.rows['発売日'][0].text.includes('2026/10/08'), true);
+  assert.equal(parsed.rows['収録時間'][0].text, '120分');
+  const facts = buildFacts({id: 'FNS-233', studioKey: 'faleno', url: 'https://faleno.jp/top/works/fns233/', parsed, checkedAt: '2026-11-29'});
+  assert.equal(facts.dates.find((d) => d.type === 'official_release').value, '2026-10-08');
+  assert.equal(facts.dates.find((d) => d.type === 'distribution_start').value, '2026-09-20');
+  assert.equal(facts.runtimes[0].minutes, 120);
+  assert.equal(facts.director_status, 'pending');
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'FNS-233'));
+});
+
+test('parseSod and buildFacts map 出品日 and HH:MM:SS runtime', () => {
+  const html = `<title>ソープ嬢探偵風祭時姫の推理ノート主演神木麗 - SOD select</title>
+    <table>
+      <tr><th>メーカー</th><td>SODクリエイト</td></tr>
+      <tr><th>出品日</th><td>2026年10月13日</td></tr>
+      <tr><th>収録時間</th><td>2:00:35</td></tr>
+      <tr><th>監督</th><td>ながしめ</td></tr>
+      <tr><th>出演者</th><td>神木麗</td></tr>
+      <tr><th>品番</th><td>START-649</td></tr>
+    </table>`;
+  const parsed = parseSod(cheerio.load(html));
+  const facts = buildFacts({id: 'START-649', studioKey: 'SOD', url: 'https://sod-select.com/item/start-649', parsed, checkedAt: '2026-11-29'});
+  assert.equal(facts.dates[0].type, 'official_release');
+  assert.equal(facts.dates[0].label, '官方出品日');
+  assert.equal(facts.dates[0].value, '2026-10-13');
+  assert.equal(facts.runtimes[0].minutes, 121);
+  assert.equal(facts.director, 'ながしめ');
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'START-649'));
+});
+
+test('mergeFanzaFacts lists conflicting dates separately and fills a missing official director', () => {
+  const official = buildFacts({
+    id: 'FNS-233',
+    studioKey: 'faleno',
+    url: 'https://faleno.jp/top/works/fns233/',
+    parsed: {
+      title: '官方標題',
+      rows: {
+        '発売日': [{version: null, text: '2026/10/08', href: null}],
+        '収録時間': [{version: null, text: '120分', href: null}],
+      },
+    },
+    checkedAt: '2026-11-29',
+  });
+  const merged = mergeFanzaFacts(official, {
+    parsed: {
+      title: '官方標題',
+      rows: {
+        '発売日': [{version: null, text: '2026/10/08', href: null}],
+        '収録時間': [{version: null, text: '120分', href: null}],
+        '監督': [{version: null, text: 'ブーマー44', href: null}],
+      },
+    },
+    url: 'https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fns233/',
+    checkedAt: '2026-11-29',
+  });
+  assert.equal(merged.director, 'ブーマー44');
+  assert.equal(merged.sources[1].label, 'FANZA 商品頁');
+  assert.equal(merged.dates.length, 1);
+  const conflicted = mergeFanzaFacts(buildFacts({
+    id: 'FNS-233',
+    studioKey: 'faleno',
+    url: 'https://faleno.jp/top/works/fns233/',
+    parsed: {title: '題', rows: {'発売日': [{version: null, text: '2026/10/08', href: null}]}},
+    checkedAt: '2026-11-29',
+  }), {
+    parsed: {title: '題', rows: {'発売日': [{version: null, text: '2026/10/09', href: null}]}},
+    url: 'https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fns233/',
+    checkedAt: '2026-11-29',
+  });
+  assert.equal(conflicted.dates.length, 2);
+  assert.deepEqual(conflicted.dates.map((d) => `${d.value}@${d.source}`).sort(), ['2026-10-08@0', '2026-10-09@1']);
+  assert.doesNotThrow(() => validateOfficialFacts(merged, 'FNS-233'));
+  assert.doesNotThrow(() => validateOfficialFacts(conflicted, 'FNS-233'));
 });
