@@ -6,6 +6,9 @@ import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
 import {officialFactsFor} from '../../lib/official-facts';
+import {isControlWork} from '../../lib/control-group.mjs';
+import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../../lib/public-outbound.mjs';
+import {namesMatch} from '../../lib/official-facts-match.mjs';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
 import DecisionGuide from '../../components/DecisionGuide.astro';
 import TopicElements from '../../components/TopicElements.astro';
@@ -87,7 +90,19 @@ const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
 const showSourceName = review.data.sourceTitle !== heading;
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
-const sourceLinkLabel = `CC18：${review.data.id}《${review.data.sourceTitle}》`;
+const officialFacts = officialFactsFor(review.data.id);
+const showPilotBlocks = !isControlWork(review.data.id);
+const publicHref = publicWorkDataHref(officialFacts, review.data);
+const publicLabel = publicWorkDataLabel(officialFacts, review.data) ?? '官方或商品資料頁';
+const sourceName = sourceSiteDisplayName(review.data.sourceSite);
+const officialCast = (officialFacts?.performers_ja ?? []).filter(Boolean);
+const sourceCast = review.data.actress ?? [];
+const unmatchedOfficial = officialCast.filter((name) => !sourceCast.some((item) => namesMatch(name, item)));
+const unmatchedSource = sourceCast.filter((name) => !officialCast.some((item) => namesMatch(name, item)));
+const officialCastText = officialCast.join('、');
+const sourceCastText = sourceCast.join('、');
+const performerByName = (name: string) => performers.find((item: OrderedPerformerRecord) => namesMatch(item.primary_display_name, name) || namesMatch(name, item.primary_display_name));
+const officialCastItems = officialCast.map((name) => ({name, person: performers.find((item: OrderedPerformerRecord) => namesMatch(item.primary_display_name, name) || namesMatch(name, item.primary_display_name))}));
 const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
 const imageUrl = new URL(review.data.heroUrl ?? review.data.coverUrl, Astro.site ?? Astro.url.origin);
 const actorIds = new Set(performers.map((item: OrderedPerformerRecord) => item.stable_performer_id));
@@ -165,15 +180,26 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         {titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{review.data.sourceTitle}</b></p>}
+        {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
+          <p class="work-cast-line">
+            {officialCastText
+              ? <>這部的官方演出署名是{officialCastItems.map((item, index) => <>{index > 0 && '、'}{item.person ? <a href={item.person.href} data-performer-id={item.person.stable_performer_id}><span lang="ja">{item.name}</span></a> : <span lang="ja">{item.name}</span>}</>)}。{performers.length > 0 && <>本站常用名：{performers.map((person: OrderedPerformerRecord, index: number) => <>{index > 0 && '、'}<a href={person.href} data-performer-id={person.stable_performer_id}>{person.primary_display_name}</a></>)}。</>}{unmatchedSource.length > 0 && <>來源檔另列{unmatchedSource.join('、')}，尚未確認是否為同一人，不以任一份名單覆蓋另一份。</>}</>
+              : <>這部來源檔列的演員是{performers.length
+                  ? performers.map((person: OrderedPerformerRecord, index: number) => <>{index > 0 && '、'}<a href={person.href} data-performer-id={person.stable_performer_id}>{person.primary_display_name}</a></>)
+                  : sourceCastText}。官方演出署名尚未核對官方頁。</>}
+          </p>
+        )}
         <p class="lead">{lead}</p>
         {(hasPerformerNames || series.length > 0 || aggregates.length > 0) && <div class="work-identity-links">
-          {hasPerformerNames && <div>演員 {performers.length
+          {hasPerformerNames && !showPilotBlocks && <div>演員 {performers.length
             ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a></>)
             : review.data.actress.join('、')}</div>}
           {series.length > 0 && <div>系列 {series.map((item: OrderedSeriesRecord, index: number) => <>{index > 0 && '、'}<a href={item.href}>{item.display_name}</a></>)}</div>}
           {aggregates.map((item: {type: string; label: string; href: string}) => <div><a href={item.href}>{item.label}作品</a></div>)}
         </div>}
-        <a class="button work-source-link" href={review.data.sourceUrl} target="_blank" rel="sponsored noopener noreferrer">{sourceLinkLabel} ↗</a>
+        {publicHref
+          ? <a class="button work-source-link" href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel} ↗</a>
+          : <p class="source-name">來源：{sourceName}</p>}
       </div>
       <figure class="work-hero-cover">
         <img src={review.data.coverUrl} alt={`${review.data.id} 來源作品封面`} loading="eager" />
@@ -203,7 +229,9 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <Content />
       </div>
       <div class="work-after-article">
-        <p>{isSelectionAnalysis ? '資料來源：' : '本作來源　'}<a href={review.data.sourceUrl} target="_blank" rel="sponsored noopener noreferrer">{sourceLinkLabel} ↗</a>{isSelectionAnalysis && <>；詳見 <a href="/method/">編輯方法</a>。</>}</p>
+        <p>{isSelectionAnalysis ? '資料來源：' : '本作來源　'}{publicHref
+          ? <a href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel}</a>
+          : <>{sourceName}（內部溯源網址不公開）</>}{isSelectionAnalysis && <>；詳見 <a href="/method/">編輯方法</a>。</>}</p>
         {(performers.length > 0 || series.length > 0) && <nav aria-label="延伸閱讀">
           <strong>延伸閱讀</strong>
           {performers.map((performer: OrderedPerformerRecord) => <a href={performer.href}>看{performer.primary_display_name}的站內作品</a>)}
@@ -214,7 +242,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
 
     {hasPublishedVideo && <section class="work-video" aria-labelledby="work-video-title">
       <div><p class="eyebrow">SHORT VIDEO</p><h2 id="work-video-title">本站製作的 9 秒短片</h2></div>
-      <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} sourceUrl={review.data.sourceUrl} title={review.data.id} />
+      <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
     <details class="work-details">

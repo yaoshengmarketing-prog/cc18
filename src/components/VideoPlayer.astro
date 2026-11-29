@@ -1,6 +1,6 @@
 ---
-interface Props {src?: string; poster: string; sourceUrl: string; title: string;}
-const {src, poster, sourceUrl, title} = Astro.props;
+interface Props {src?: string; poster: string; publicHref?: string | null; publicLabel?: string; title: string;}
+const {src, poster, publicHref, publicLabel, title} = Astro.props;
 ---
 <section class="video-shell" aria-label={`${title} 短影音`}>
   {src ? (
@@ -13,7 +13,7 @@ const {src, poster, sourceUrl, title} = Astro.props;
       <span>VIDEO PREVIEW</span>
       <strong>短影音製作中</strong>
       <p>作品資料與影評已可閱讀，短影音完成後會在這裡更新。</p>
-      <a href={sourceUrl} target="_blank" rel="sponsored noopener">先到 CC18 查看作品 ↗</a>
+      {publicHref && <a href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel ?? '官方或商品資料頁'} ↗</a>}
     </div>
   )}
 </section>

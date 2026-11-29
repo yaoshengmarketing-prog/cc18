@@ -400,7 +400,9 @@ test('stable performer routes and public surfaces use the shared performer autho
   assert.match(workRoute, /ordered_performers_by_work/u);
   assert.match(workRoute, /stable_movie_id:\s*stableMovieId/u);
   assert.match(workRoute, /<WorkFacts[^>]*performers=\{performers\}/u);
-  assert.match(workRoute, /hasPerformerNames && <div>/u);
+  assert.match(workRoute, /hasPerformerNames && !showPilotBlocks && <div>/u);
+  assert.match(workRoute, /work-cast-line/u);
+  assert.match(workRoute, /person\.href/u);
   assert.match(facts, /href=\{performer\.href\}/u);
   assert.match(facts, /data-performer-id=\{performer\.stable_performer_id\}/u);
   assert.match(facts, /hasPerformerNames && <div>/u);
@@ -599,7 +601,8 @@ test('homepage Hero uses the latest published catalog work and shares latest_add
   assert.match(homePage, /<section class="hero catalog-feature">/);
   assert.match(homePage, /featured\.data\.title/);
   assert.match(homePage, /featured\.data\.shortReview/);
-  assert.match(homePage, /featured\.data\.sourceUrl/);
+  assert.match(homePage, /publicWorkDataHref\(officialFactsFor\(featured\.data\.id\), featured\.data\)/);
+  assert.doesNotMatch(homePage, /featured\.data\.sourceUrl/);
   assert.match(homePage, /loadLatestAddedMovieCardCatalog\(\)/);
   assert.match(homePage, /firstPage\.cards\.map\(\(card\) =>/);
   assert.match(homePage, /<MovieCardV1 card=\{card\} \/>/);

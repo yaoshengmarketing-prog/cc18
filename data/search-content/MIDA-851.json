@@ -24,13 +24,35 @@
       "依高強度企劃主題挑片的人"
     ],
     "not_for": [
-      "要先知道人物關係與故事起點的人",
-      "要核對版本片長及實際畫質的人"
+      "要先知道人物關係與故事起點的人"
     ]
   },
   "recommendations": [
-    {"movie_id":"MIDA-785","relation_type":"same_studio","reason":"同樣以身體開發作簡介主軸；本作強調風見渚月第二部專屬，MIDA-785 以石原希望的出道年資定位。","shared_signals":["MOODYZ","身體開發企劃"],"contrast_signals":["第二部專屬宣傳","出道年資定位"]},
-    {"movie_id":"MIAB-682","relation_type":"same_studio","reason":"想看明確人物衝突可選前搜查官與舊仇重逢設定；本作重在單一高強度企劃。","shared_signals":["MOODYZ"],"contrast_signals":["單一企劃","人物衝突"]}
+    {
+      "movie_id": "MIDA-785",
+      "relation_type": "same_studio",
+      "reason": "同樣以身體開發作簡介主軸；本作強調風見渚月第二部專屬，MIDA-785 以石原希望的出道年資定位。",
+      "shared_signals": [
+        "MOODYZ",
+        "身體開發企劃"
+      ],
+      "contrast_signals": [
+        "第二部專屬宣傳",
+        "出道年資定位"
+      ]
+    },
+    {
+      "movie_id": "MIAB-682",
+      "relation_type": "same_studio",
+      "reason": "想看明確人物衝突可選前搜查官與舊仇重逢設定；本作重在單一高強度企劃。",
+      "shared_signals": [
+        "MOODYZ"
+      ],
+      "contrast_signals": [
+        "單一企劃",
+        "人物衝突"
+      ]
+    }
   ],
   "questions_answered": [
     "來源如何定位風見渚月的這部作品？",

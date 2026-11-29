@@ -8,6 +8,8 @@ import CatalogPagination from '../components/CatalogPagination.astro';
 import {catalogPages} from '../lib/catalog-pagination.mjs';
 import PromoVideoCard from '../components/PromoVideoCard.astro';
 import TagList from '../components/TagList.astro';
+import {officialFactsFor} from '../lib/official-facts';
+import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../lib/public-outbound.mjs';
 import {reviewHref, visibleTags} from '../lib/reviews';
 import {loadLatestAddedMovieCardCatalog, loadLatestAddedPromoCatalog} from '../lib/movie-master.mjs';
 import {loadPublishedTopicCatalog} from '../lib/topic-catalog.mjs';
@@ -67,7 +69,9 @@ const structuredData = {
         <TagList tags={visibleTags(featured).slice(0, 4)} />
         <div class="hero-actions">
           <a class="button primary" href={reviewHref(featured)}>閱讀作品文章</a>
-          <a class="button secondary" href={featured.data.sourceUrl} target="_blank" rel="sponsored noopener">前往 CC18 作品頁 ↗</a>
+          {publicWorkDataHref(officialFactsFor(featured.data.id), featured.data)
+            ? <a class="button secondary" href={publicWorkDataHref(officialFactsFor(featured.data.id), featured.data)} target="_blank" rel="noopener noreferrer">{publicWorkDataLabel(officialFactsFor(featured.data.id), featured.data) ?? '官方或商品資料頁'} ↗</a>
+            : <span class="source-name">來源：{sourceSiteDisplayName(featured.data.sourceSite)}</span>}
         </div>
         <p class="source-note">番號、日期、演員與題材一次看懂</p>
       </div>
