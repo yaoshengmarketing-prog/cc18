@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDJS-390",
+  "review_sha256": "39e1e1ae73c46a35e0737b505558c662fa7544b358728cc35f10802f5beb6273",
+  "selected_thesis": "本作的辨識點是以拍攝中斷引出對三名女性員工的臨時協助提問；相較之下，SDJS-382 把工作任務放在對外的公司說明會。兩部可按想看的職場情境區分。",
+  "title_basis": {
+    "performer": "岩沢香代、沢城美優、國元優華、竹谷瑠花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "岩沢香代",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "SOD女子社員",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "沢城美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "國元優華",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "岩沢香代",
+    "presentation_feature": "SOD女子社員",
+    "editorial_judgment": "比較同系列兩部作品的工作場合與任務起點，幫助讀者按設定選片。",
+    "source_keywords": [
+      "岩沢香代",
+      "SOD女子社員",
+      "沢城美優",
+      "國元優華"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作標題與簡介提出拍攝因演員疼痛而中斷，並詢問三名第一次到拍攝現場的女性員工是否願意協助。",
+      "supports": "本作以拍攝現場的突發提問作為企劃起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源列出「SOD女子社員」系列關係及「企劃片」「OL」等標籤。",
+      "supports": "可從女子社員職場企劃的角度選片；標籤本身不足以說明提問的具體情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDJS-382 的來源簡介設定人事部員工在求職者到訪的公司說明會上完成工作。",
+      "supports": "同系列對照作品的場合是公司說明會，與本作的拍攝現場不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳中的員工身分與工作表現當作已獨立核實的人物經歷。",
+    "不推定三名企劃參與者分別對應來源列出的哪幾位演出者。",
+    "不推論實際拍攝結果、人物反應或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-28T16:00:00.000Z"
+}
