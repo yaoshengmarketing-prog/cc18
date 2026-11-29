@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDDE-773",
+  "review_sha256": "208d9d599db307dca947d3dd17e5dee54eb90c25159d8fdd530d0ae361e6655e",
+  "selected_thesis": "本作的選片線索是惡靈結界、認知改寫與多名公寓住戶組成的群像；「房間」在這裡是支配設定的一部分，不能只憑場景名稱與同演員的房間企劃歸為同類。",
+  "title_basis": {
+    "performer": "翔すずめ、蘆名穗花、小那海綾(佐佐波綾)、二羽紗愛、笹倉彩",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "翔すずめ",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "部屋結界",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "蘆名穗花",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "小那海綾(佐佐波綾)",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "翔すずめ",
+    "presentation_feature": "部屋結界",
+    "editorial_judgment": "以公寓結界的作用和住戶群像為主軸，對照同演員作品中一對一指導與房間紀錄企劃的不同人物關係。",
+    "source_keywords": [
+      "翔すずめ",
+      "部屋結界",
+      "蘆名穗花",
+      "小那海綾(佐佐波綾)"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明主角借助惡靈力量張開結界，改寫公寓住戶的認知；演員欄列五人。",
+      "supports": "奇幻支配與多名住戶是本作可核對的主要設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NSODN-028 的來源簡介以婚活顧問指導一名男性為起點，並與本作共享演員笹倉彩。",
+      "supports": "同演員作品可按一對一指導或公寓群像的關係設定區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PKPD-434 的來源簡介以邀請蘆名穗花到房間喝酒為企劃前提，並與本作共享該演員。",
+      "supports": "兩作雖都提到房間，前者以受邀互動為起點，本作則以結界改寫住戶認知為起點。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳中的服從與力量增長寫成已確認的成片情節進展。",
+    "未推論五位演員各自飾演哪一名住戶、出場比重或表演效果。",
+    "未將來源系列名「部屋結界」當作已核實的日文作品原題或片商官方系列欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-28T16:00:00.000Z"
+}
