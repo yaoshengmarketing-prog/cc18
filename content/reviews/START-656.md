@@ -45,14 +45,14 @@ imageStatus: rendered
 videoStatus: rendered
 featured: false
 modifiedAt: 2026-11-29
-sourceReleaseDateNote: 來源檔原值；尚未核對官方頁
+sourceReleaseDateNote: 來源檔原值；與官方出品日分列
 selectionScores:
   topicClarity:
     score: 8
     reason: 簡介交代「本莊鈴收到前男友的舊照片」的主要前提。
   dataCompleteness:
     score: 5
-    reason: 尚未核對官方頁；仍可查來源題名與簡介。
+    reason: 官方頁列出出品日、片長與導演；仍可查來源題名與簡介。
   performerDistinctiveness:
     score: 5
     reason: 本站缺少能據來源直接比較的同演員或同系列作品。
@@ -76,4 +76,4 @@ START-656 由本莊鈴演出，來源片商為SOD。本莊鈴飾演的妻子在�
 
 ### 作品資料與出處
 
-本站來源檔記錄日期（性質未核實）為 2026-10-27；片長、導演：尚未核對官方頁。 [來源作品頁](https://cc18.tv/player.php?uuid=rHBKy4VGq5Q&cat=19)可核對原題與公開欄位；完整來源標籤見作品資料區。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。
+本站來源檔記錄日期（性質未核實）為 2026-10-27；[SOD 官方作品頁](https://sod-select.com/video/30841)列官方出品日 2026-10-27、官方頁片長 140 分鐘；導演犬神涼。[來源作品頁](https://cc18.tv/player.php?uuid=rHBKy4VGq5Q&cat=19)可核對原題與公開欄位；完整來源標籤見作品資料區。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。

@@ -30,7 +30,7 @@ selectionScores:
     reason: "來源簡介支持本篇的選片切角：來源以三木環奈的自然感與成熟韻味並置，讓《阿紐》這次印象寫真的人物形象對照成為選片重點；這是宣傳建立的期待，不是成片觀察。"
   dataCompleteness:
     score: 7
-    reason: "來源列有日期、演員與系列；已核實版本片長未見。"
+    reason: "來源列有日期、演員與系列；官方頁另列版本片長。"
   performerDistinctiveness:
     score: 7
     reason: "三木環奈有署名；可與本站相關作品對照公開前提。"
@@ -73,4 +73,4 @@ featured: false
 
 ## 作品資料與核對
 
-番號 MARN-007（另可搜尋 MARN007、marn-007）；來源原題「阿紐 三木環奈」。來源演員署名：三木環奈；片商：マーレーインターナショナル；系列欄：アニュー；來源檔日期：2026-10-29（尚未核對官方頁）。來源未提供已核實版本的片長。來源原文標籤：AV女優片、印象寫真、720p、HD、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yGxJ918sYcJ&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-41927/)與[編輯方法](/method/)。
+番號 MARN-007（另可搜尋 MARN007、marn-007）；來源原題「阿紐 三木環奈」。來源演員署名：三木環奈；片商：マーレーインターナショナル；系列欄：アニュー；來源檔日期：2026-10-29；與官方發售日同日但仍分列。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marn007tk/)列官方發售日 2026-10-29、官方頁片長 80 分鐘；導演 BAB。來源原文標籤：AV女優片、印象寫真、720p、HD、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yGxJ918sYcJ&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-41927/)與[編輯方法](/method/)。

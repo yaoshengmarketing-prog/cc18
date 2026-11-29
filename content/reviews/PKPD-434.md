@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源簡介提供蘆名穗花等可辨認線索。"
   dataCompleteness:
     score: 8
-    reason: "蘆名穗花及居家喝酒企劃已列，系列原名有欄位，版本片長缺。"
+    reason: "蘆名穗花及居家喝酒企劃已列，系列原名有欄位，官方頁另列片長，導演仍待核實。"
   performerDistinctiveness:
     score: 6
     reason: "蘆名穗花具名，但目前未找到同系列且可按來源逐項對照的單作。"
@@ -81,4 +81,4 @@ PKPD-434 的簡介以「想邀女優來我家」提出企劃，再點名蘆名�
 
 ## 作品資料與出處
 
-PKPD-434 的來源檔記錄日期 2026-09-12，其日期性質尚未核實。官方發售日、導演與版本片長尚未核對官方頁。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ljUsGmJ0u9F&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
+PKPD-434 的來源檔記錄日期 2026-09-12，其日期性質尚未核實。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pkpd434/)列官方發售日 2026-09-15、官方頁片長 130 分鐘；導演尚待核實。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ljUsGmJ0u9F&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

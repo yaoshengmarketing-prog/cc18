@@ -77,4 +77,4 @@ NHDTC-269 由Natural High推出。Natural High 的來源把卡店打工時損壞
 
 ## 作品資料與出處
 
-番號 NHDTC-269；演員來源未列演員；片商Natural High；本站來源檔原值 2026-11-05。尚未核對官方頁；來源檔日期不逕稱為發售日，片長及導演也不自行補寫。來源資料：[原始作品頁](https://cc18.tv/player.php?uuid=CzqmnVvxS2o&cat=19)；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 NHDTC-269；演員來源未列演員；片商Natural High；本站來源檔原值 2026-11-05。來源檔日期與官方發售日同為 2026-11-05，日期類型仍分列。[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-269/)列官方發售日 2026-11-05、官方頁片長 150 分鐘；導演 わたるくん。來源資料：[原始作品頁](https://cc18.tv/player.php?uuid=CzqmnVvxS2o&cat=19)；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

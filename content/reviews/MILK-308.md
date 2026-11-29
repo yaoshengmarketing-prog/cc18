@@ -28,7 +28,7 @@ selectionScores:
     reason: "來源標題與簡介指向新村晶十週年精選。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "已保存來源標題與簡介；商品頁另列發售日與片長，導演仍待核實。"
   performerDistinctiveness:
     score: 7
     reason: "來源列出新村晶，本文只分析本片的設定。"
@@ -73,4 +73,4 @@ milk收錄新村晶的 MILK-308 以新村晶十週年精選作為公開資料中
 
 ## 作品資料與出處
 
-番號 MILK-308；出演者 新村晶；來源片商 milk；來源檔日期 2026-09-17（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=w9Y4D4MDF1w&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 MILK-308；出演者 新村晶；來源片商 milk；來源檔日期 2026-09-17（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=w9Y4D4MDF1w&cat=19)保存原始標題與完整標籤。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1240milk308/)列官方發售日 2026-09-17、官方頁片長 300 分鐘；導演尚待核實。資料判讀方法見[本站說明](/method/)。
