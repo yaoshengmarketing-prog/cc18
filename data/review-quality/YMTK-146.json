@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "YMTK-146",
-  "review_sha256": "7e04f89a7547a40e262c168b9f4791643db4d4ff60223d0e9c27fc26f9baf1ea",
+  "review_sha256": "e6d50852c29b6329d2a359a2de547e806e2b38d4f5a3bb6b7140c2837bd4d216",
   "selected_thesis": "比起「角色扮演」這個大類，簡介交代的制服與母子角色關係，更能幫讀者判斷題材是否合適。",
   "title_basis": {
     "performer": null,
@@ -49,6 +49,12 @@
       "signal": "簡介交代成人穿制服扮演，並提到五十歲的母親與在場的兒子。",
       "supports": "五十歲指角色設定，母子關係是讀者可用來篩選題材的資訊。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YMTK-148 的來源題名為獨家 穗乃果 02，簡介有成人制服扮演與極道之妻設定。",
+      "supports": "兩作的共同服裝分類和不同家庭角色前提可供讀者選擇；02 不證明同系列。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -57,7 +63,7 @@
     "由「02」推定有已核實的前作、正式系列或連續劇情。",
     "推測成片的情節走向、節奏、鏡位、聲音、台詞或表演。"
   ],
-  "scores": null,
+  "scores": {"overall": 7.9, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 7, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z"

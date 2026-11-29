@@ -8,31 +8,35 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "椿莉香的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
+    "thesis": "片方主打長時間單鏡頭、側面與主觀視角；五名演員的分段及實際剪接未核。",
+    "story_density": "low",
     "pace": "unknown",
     "presentation": [
-      "椿莉香",
-      "有加里野乃香",
-      "一色沙羅",
-      "藍瀬ミナ"
+      "長時間單鏡頭的宣傳主張",
+      "側面及主觀視角"
     ]
   },
   "timeline_summary": [],
   "audience_fit": {
     "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+      "會按拍攝視角與剪接方式挑片的讀者"
     ],
     "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+      "需要已核實分段或明確故事前提的讀者"
     ]
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "movie_id": "DSJH-021",
+      "relation_type": "same_performer",
+      "reason": "同片商且來源列相同五名演員；本作宣傳長鏡頭與視角，DSJH-021 以被抓住把柄的 OL 處境為主。",
+      "shared_signals": ["OFFICE K’S", "五名演員名單"],
+      "contrast_signals": ["長鏡頭與視角", "職場脅迫設定"]
+    }
+  ],
   "questions_answered": [
-    "這部作品的主要企劃切角是什麼？椿莉香的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    "片方宣傳了哪兩種視角？",
+    "長時間單鏡頭是否已由影片核實？",
+    "五名演員的分段是否已知？"
   ]
 }

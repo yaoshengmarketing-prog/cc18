@@ -18,19 +18,19 @@
   "timeline_summary": [],
   "audience_fit": {
     "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+      "想看臥底因後輩背叛而失去支援的讀者",
+      "會按任務與脫困目標挑選劇情作品的讀者"
     ],
     "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+      "想避開藥物與被捕脅迫設定的讀者",
+      "偏好新婚家庭關係題材的讀者"
     ]
   },
   "recommendations": [
     {
       "movie_id": "MIMK-291",
       "relation_type": "same_performer",
-      "reason": "同樣由北岡果林出演，可比較不同題材下的人物定位與呈現方式。",
+      "reason": "以存檔讀檔能力包裝人物互動，本作則以臥底背叛推動衝突。",
       "shared_signals": [
         "北岡果林"
       ],
@@ -42,7 +42,7 @@
     {
       "movie_id": "BBAN-604",
       "relation_type": "same_performer",
-      "reason": "同樣由北岡果林出演，可比較不同題材下的人物定位與呈現方式。",
+      "reason": "好友擔心形象秘密曝光，與本作政府搜查官被同伴出賣的關係不同。",
       "shared_signals": [
         "北岡果林"
       ],
@@ -54,14 +54,21 @@
     {
       "movie_id": "ATID-666",
       "relation_type": "same_performer",
-      "reason": "同樣由北岡果林出演，可比較不同題材下的人物定位與呈現方式。",
+      "reason": "丈夫前女友介入新婚生活，本作則由後輩背叛翻轉臥底任務。",
       "shared_signals": [
         "北岡果林"
       ],
       "contrast_signals": [
         "廣瀨里緒菜",
-        "あなた、許して"
+        "新婚關係與舊情介入"
       ]
+    },
+    {
+      "movie_id": "IESP-765",
+      "relation_type": "editorial_comparison",
+      "reason": "同片商以妻子與第一人稱視點作家庭題材，與本作的臥底任務不同。",
+      "shared_signals": ["I.ENERGY"],
+      "contrast_signals": ["臥底背叛", "家庭角色"]
     }
   ],
   "questions_answered": [

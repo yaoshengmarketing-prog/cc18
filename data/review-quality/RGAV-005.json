@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "RGAV-005",
-  "review_sha256": "5b524511909f0b4da53df46bbd015e1c56081d7bbc14819ebaf978297a3eb2d2",
-  "selected_thesis": "來源資料可確認本作以「是個老頭」作為主要作品線索。",
+  "review_sha256": "8fff5e25d90525bf2616fe640ec5b9e268459fd7ba3d09ee684e4f4ea6fa56d3",
+  "selected_thesis": "兩段人物介紹都涉及年長男性與女性的權力不對等，簡介明寫拒絕被忽略，應作為讀者的選片界線。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -38,6 +38,24 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介第一段寫女方厭惡年長男性，男方仍無視拒絕。",
+      "supports": "正文把同意界線遭破壞列為選片風險。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介第二段先寫女性友善，後寫她的拒絕被忽略。",
+      "supports": "兩段的人物態度不同，但都不能被寫成同意。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源使用「10代」及「心智應該還像個小孩子」，沒有直接寫不滿 18 歲。",
+      "supports": "依明示未成年判準標記邊界並交人工複核，不推定演員年齡。",
+      "observation_refs": []
+    },
     {
       "basis": "public_source",
       "signal": "series：還暦ガチ老人ハメ撮り大全豪華2本SP",
@@ -90,7 +108,7 @@
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": null,
+  "scores": {"overall": 7.9, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 7, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z",

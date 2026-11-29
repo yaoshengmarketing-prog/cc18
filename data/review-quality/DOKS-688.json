@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DOKS-688",
-  "review_sha256": "79298dab8b913828e6a98aae8f1aa01c62afa5eaa914ead9374c5524bd2836df",
-  "selected_thesis": "椿莉香的企劃呈現與觀看取向",
+  "review_sha256": "c1dfee8b3346dd541bdaef74196c91f2f6d3530f763d4ebcda1b9a72e03c3066",
+  "selected_thesis": "以宣傳所述長鏡頭、側面與主觀視角辨識多人系列企劃，標出實際影像未核的界線。",
   "title_basis": {
     "performer": "椿莉香、有加里野乃香、一色沙羅、藍瀬ミナ、さくまつな",
     "signals": [
@@ -22,9 +22,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "椿莉香",
-    "presentation_feature": "神テクフェラチオ",
-    "editorial_judgment": "椿莉香的企劃呈現與觀看取向",
+    "primary_theme": "長時間單鏡頭",
+    "presentation_feature": "側面與主觀視角",
+    "editorial_judgment": "拍法只見於片方簡介，五名演員的分段與實際剪接未核。",
     "source_keywords": [
       "椿莉香",
       "神テクフェラチオ",
@@ -32,6 +32,12 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "簡介稱採長時間單鏡頭，並提側面與主觀視角；來源列五名演員。",
+      "supports": "支持拍法宣傳與多人名單的選片判讀，不代表影片實看。",
+      "observation_refs": []
+    },
     {
       "basis": "public_source",
       "signal": "performer：椿莉香",
@@ -96,7 +102,7 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-06T16:00:00.000Z",
