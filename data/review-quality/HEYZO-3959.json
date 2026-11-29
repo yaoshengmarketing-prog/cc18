@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HEYZO-3959",
-  "review_sha256": "7f5c5cb8cdf7b1bf6718b2985bcb95a116ae62413acd3cc14a36a726b7051469",
-  "selected_thesis": "以『慢慢享受了宇野香奈美』為唯一鮮明概念，這部片最適合用演員導向、慢熱展示型企劃來理解，而不該被包裝成已有明確劇情結構的作品。",
+  "review_sha256": "c317385fa82064aa577faee6cacda216a199c5fa318198ecf7946c41bbd73e5a",
+  "selected_thesis": "片名只點出演員及「慢慢享受」，無法由此判定影片節奏或故事。",
   "title_basis": {
     "performer": "宇野香奈美",
     "signals": [
@@ -33,22 +33,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "片名直接給出『慢慢享受了宇野香奈美』，重點首先落在演員本身與觀看節奏，而不是人物關係或事件設定。",
       "basis": "public_source",
-      "signal": "慢慢享受了宇野香奈美"
+      "signal": "title：慢慢享受了宇野香奈美",
+      "supports": "HEYZO-3959 的來源簡介與片名相同，只寫宇野香奈美及「慢慢享受」。它沒有交代角色、相遇原因或場景；目前最可靠的選片訊息是演員署名，而不是任何可被證實的敘事。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開資料唯一明確指向的演出者是宇野香奈美，因此選片判斷可合理以她的個人魅力與企劃呈現為中心。",
       "basis": "public_source",
-      "signal": "宇野香奈美"
+      "signal": "description：與片名相同",
+      "supports": "「慢慢」是標題語氣，不能換算成剪接速度、拍攝時長或實際觀看感受。來源標籤另列形式和成人分類，卻無法說明人物關係。若讀者依故事前提挑片，這份資料還答不了問題。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開訊號含有『高畫質』與『720p』，可作為補充性的呈現資訊，但不足以取代片名核心概念成為主要賣點。",
       "basis": "public_source",
-      "signal": "高畫質／720p"
+      "signal": "actress：宇野香奈美",
+      "supports": "本作可供先按演員檢索的讀者參考；需要場景、角色動機或版本片長才能決定的人，應暫緩依這篇作判斷。站內目前沒有兩份足以逐項比較的同演員來源紀錄，因此不設推薦作品。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -58,7 +58,18 @@
     "未推定人物關係、角色身分或系列公式",
     "未補寫公開資料中不存在的衝突、轉折或互動結果"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-02T16:00:00.000Z",

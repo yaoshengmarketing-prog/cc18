@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DVAJ-757",
-  "review_sha256": "bc09a0058243893179ca8b4d2c962639459661460fe8e394e988ba8a9730c18a",
-  "selected_thesis": "宍戸里帆的企劃呈現與觀看取向",
+  "review_sha256": "d48bf98ec1291ac2dd25841f10bc68b571cc072a57149452c54b049f9f439c21",
+  "selected_thesis": "大學友人的頻繁留宿，改變敘事者原本把里帆當朋友的看法。",
   "title_basis": {
     "performer": "宍戸里帆",
     "signals": [
@@ -34,69 +34,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：宍戸里帆",
-      "supports": "這項可追溯來源訊號支持文章以「宍戸里帆」作為選片辨識與標題依據。",
+      "signal": "description：里帆是大學友人",
+      "supports": "DVAJ-757 的簡介從大學友人里帆常到單人公寓過夜談起。敘事者一直以輕鬆的朋友方式與她相處；一次飲酒後，他開始用不同眼光看待這段熟悉關係。這比從成人標籤猜故事更能辨認本作。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "description：一起喝酒後敘事者改變看法",
+      "supports": "狹小住處與反覆留宿讓兩人沒有重新介紹身分的空間，變化發生在敘事者的認知，而非突然出現陌生角色。這是來源所寫的主觀轉折；里帆如何回應及關係最後走向，不能從標題推定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：讓我完全將她視為異性",
-      "supports": "這項可追溯來源訊號支持文章以「讓我完全將她視為異性」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "title：連日來單人公寓過夜",
+      "supports": "偏好雙方一開始就明確交往的讀者，未必適合這種單方意識改變的前提。DSOD-067 同由宍戸里帆出演，但來源把起點放在熱瑜伽教室遭人下藥，既非舊友留宿，也沒有同樣的朋友視角。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-07T16:00:00.000Z",

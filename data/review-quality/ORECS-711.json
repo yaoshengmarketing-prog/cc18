@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "ORECS-711",
-  "review_sha256": "822804918ac526f1c95ec89d40daaab7f8428fded40e5df63d4335ed7fe92aba",
-  "selected_thesis": "如果你是看標題與標籤挑片的觀眾，ORECS-711 的價值在於「獨家」框架下的素人人妻企劃；公開資訊給出的重點是身份設定與題材直給，而不是已被證明的完整劇情。",
+  "review_sha256": "a87d2c36093bda182c3d27c8d5f2a7dbf3c4d6cfc596657938a21348356cbd23",
+  "selected_thesis": "美容沙龍施術者瞄準備孕困擾的年輕妻子，兩個人名在來源中明示是假名。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -33,34 +33,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "作品的核心辨識點應由「獨家」出發，而不是被一般熱門標籤取代。",
       "basis": "public_source",
-      "signal": "獨家"
+      "signal": "description：因不孕而煩惱的年輕妻子",
+      "supports": "ORECS-711 的簡介比標籤具體：美容沙龍施術者接近因不孕而煩惱的年輕妻子，並特別說明海小姐與小野小姐是化名。作品的辨識點在對備孕焦慮的利用，而不是「獨家」配信條件。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤直接指向素人企劃，適合用展示型企劃的角度判斷選片價值。",
       "basis": "public_source",
-      "signal": "素人企劃"
+      "signal": "description：備孕美容沙龍施術者",
+      "supports": "來源沒有說明療程如何安排或兩人的個別經歷，不能把美容場景擴寫成完整治療故事。化名提醒讀者：標題中的姓名不是可用來核實真實身分的資料，選片應回到已公開的關係與場景。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "人妻設定是最明確的人物框架，也是本作可辨識的成人題材重點之一。",
       "basis": "public_source",
-      "signal": "人妻設定"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開資訊列出中出，表示題材取向直接，不需要額外虛構劇情來補強賣點。",
-      "basis": "public_source",
-      "signal": "中出"
-    },
-    {
-      "observation_refs": [],
-      "supports": "720p、全高清、獨家限定、配信專用等資訊更像呈現形式與流通方式的補充，而非故事內容本身。",
-      "basis": "public_source",
-      "signal": "全高清 (FHD)／獨家限定／配信専用"
+      "signal": "description：兩名女性的名字是假名",
+      "supports": "MCSR-639 同樣有美容服務與已婚女性，但那部明列系列第四作及六人群像；本作聚焦兩名化名者的備孕問題。若選片需要群像規模，查前者；若想看較窄的備孕前提，查本作。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -70,7 +58,18 @@
     "未把「懷孕護理」延伸成已確認的事件內容",
     "未把「海小姐和小野小姐」寫成已證實的雙主角結構或關係轉折"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-03T16:00:00.000Z"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MIAB-682",
-  "review_sha256": "cc4dbf1da029da6d594eae6ccf446c9b2b670a977ce30a57b285f2c548c5574c",
-  "selected_thesis": "MIAB-682 最值得注意的不是把動作標籤堆高，而是有岡美羽在《捜査官を辞めて妻になったのに…》這個系列框架下，被「人妻・主婦」身分放大的反差企劃感。",
+  "review_sha256": "9e0a61d1e78b8567d01e7ff401d3589f674219438689b1b2fb3e7d7693f5f50f",
+  "selected_thesis": "丈夫帶回家的上司是妻子曾送入獄的舊敵，退役後的婚姻因此受威脅。",
   "title_basis": {
     "performer": "有岡美羽",
     "signals": [
@@ -33,34 +33,28 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "本作的第一選片依據應放在演員辨識度，因公開資訊已明確給出有岡美羽。",
       "basis": "public_source",
-      "signal": "有岡美羽"
+      "signal": "description：美羽曾是特殊搜查官",
+      "supports": "MIAB-682 的簡介寫有岡美羽飾演的前特殊搜查官退役後結婚。丈夫某夜帶回上司，對方竟是她過去送入監獄的人。故事的選片入口在舊案重返家庭，而非只有「人妻」標籤。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "系列名《捜査官を辞めて妻になったのに…》本身就提供了前職與婚後身分並置的企劃框架，足以支撐『反差設定』這個判斷。",
       "basis": "public_source",
-      "signal": "捜査官を辞めて妻になったのに…"
+      "signal": "description：丈夫上司是她送入監獄的宿敵",
+      "supports": "同一人兼具丈夫上司與妻子宿敵兩種關係，使她難以將工作過去與婚姻現在分開。這是宣傳故事的權力配置；不能由簡介推測片中抵抗過程、影像強度或最終命運。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "在公開成人題材中，「人妻・主婦」最適合被當成標題與選片主軸，因為它比其他標籤更完整地描述角色定位。",
       "basis": "public_source",
-      "signal": "人妻・主婦"
+      "signal": "description：對方以告知丈夫作威脅",
+      "supports": "MIKR-130 同屬 MOODYZ 來源紀錄，也寫妻子因丈夫而遭人脅迫；那部由丈夫欠款引出債主，本作由妻子昔日案件引出復仇。想看過去職業回返，選本作；想看債務談判，查 MIKR-130。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "「巨乳」「中出」「淫亂・過激系」可作為補充賣點，但只能說明宣傳方向，不能直接證明劇情比例或場面安排。",
       "basis": "public_source",
-      "signal": "巨乳／中出／淫亂・過激系"
-    },
-    {
-      "observation_refs": [],
-      "supports": "「独占配信」「HD／720p」屬發行與呈現規格資訊，能補充作品定位，但不應取代題材本身成為核心判斷。",
-      "basis": "public_source",
-      "signal": "独占配信／HD／720p"
+      "signal": "片商官方頁：https://moodyz.com/works/detail/MIAB682；查核日 2026-11-29；發售日 2026-11-03；DVD 130 分鐘；監督 赤井彗星",
+      "supports": "MIAB-682 的官方發售日、DVD 版片長及導演資料。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -70,7 +64,18 @@
     "未將高畫質或獨家配信寫成內容品質保證",
     "未評論演員私生活、真實身分或年齡"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z"

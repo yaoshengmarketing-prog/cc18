@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HONB-499",
-  "review_sha256": "ac9f0ae5cf58b37159283ccc057e686925a8d085049e0459f1729e76293efd06",
-  "selected_thesis": "昭和ならセーフ的企劃呈現與觀看取向",
+  "review_sha256": "79c7dc3ee5e84a875c8c5800ea9ac2cea88fe78cb694904c3f92faf99fd0b883",
+  "selected_thesis": "系列第十作以房間搜出的影片資料建立企劃前提，沒有具名演員資料。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -35,68 +35,37 @@
     {
       "basis": "public_source",
       "signal": "series：昭和ならセーフ",
-      "supports": "這項可追溯來源訊號支持文章以「昭和ならセーフ」作為選片辨識與標題依據。",
+      "supports": "HONB-499 標為《昭和ならセーフ》系列第十作。來源簡介提到一名男子聲稱自己只是在確認他人是否中暑，而他的房間被搜出大量影片資料；這是能辨認本作的情境，比泛稱「昭和感」具體。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：自拍形式",
-      "supports": "這項可追溯來源訊號支持文章以「自拍形式」作為選片辨識與標題依據。",
+      "signal": "description：房間搜出大量影片資料",
+      "supports": "系列名稱不能證明作品真的發生於昭和年代；目前也沒有可核實的演員名單或影片內的完整事件次序。來源對被拍攝者只給宣傳性外形描述，不能把人物身分、年齡或意願補寫出來。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：昭和ならセーフ",
-      "supports": "這項可追溯來源訊號支持文章以「昭和ならセーフ」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：自拍",
-      "supports": "這項可追溯來源訊號支持文章以「自拍」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "description：男子聲稱確認是否中暑",
+      "supports": "對系列命名與「搜出資料」這個前提有興趣，可以先讀來源頁；要找清楚人物關係和處理結果的讀者，現有簡介不足以作決定。沒有符合雙方來源對照條件的同系列站內候選，暫不推薦。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-17T16:00:00.000Z"
