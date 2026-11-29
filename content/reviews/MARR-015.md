@@ -32,7 +32,7 @@ selectionScores:
     reason: "新妻優香以 YUUKA 署名出現在群馬秘湯主題企劃，來源以溫泉、湯煙與景色介紹作品。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "來源檔日期類型仍未核實；已核對官方發售日及官方頁版本片長。"
   performerDistinctiveness:
     score: 6
     reason: "新妻優香為來源列名的出演者；本篇只比較其公開設定"
@@ -74,4 +74,4 @@ shortBodyReason: "MARR-015 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-MARR-015 由マーレーインターナショナル收錄，出演者：新妻優香；來源系列欄記為「ゆらら夢」。來源檔的日期原值為 2026-10-29，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=h6qodG49mcw&cat=19)及[本站方法](/method/)可供核對。
+MARR-015 由マーレーインターナショナル收錄，出演者：新妻優香；來源系列欄記為「ゆらら夢」。來源檔日期：2026-10-29（日期類型未核實）；官方發售日：2026-10-29；官方頁版本片長：80 分鐘；導演：BAB（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr015tk/)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=h6qodG49mcw&cat=19)及[本站方法](/method/)可供核對。

@@ -54,7 +54,7 @@ selectionScores:
     reason: "來源標題與簡介均圍繞黑心企業下的女性互助，主軸可以辨識。"
   dataCompleteness:
     score: 7
-    reason: "番號、發行日、來源標籤及來源連結可核對；部分演員、片商或片長欄位缺漏。"
+    reason: "官方發售日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 7
     reason: "依本站收錄範圍，黑心企業下的女性互助是比對同演員作品的具體切入點。"
@@ -78,4 +78,4 @@ shortBodyReason: "BBAN-609 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-BBAN-609 由ビビアン收錄，出演者：小野寺舞、和栗ゆゆ；來源未列系列名稱。來源檔的日期原值為 2026-09-04，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=DFohJtYht5A&cat=19)及[本站方法](/method/)可供核對。
+BBAN-609 由ビビアン收錄，出演者：小野寺舞、和栗ゆゆ；來源未列系列名稱。來源檔日期原值 2026-09-04（日期類型未核實）；官方發售日 2026-09-08；DVD片長 160 分鐘；導演 三島六三郎。[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN609)列有上述官方資料。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=DFohJtYht5A&cat=19)及[本站方法](/method/)可供核對。

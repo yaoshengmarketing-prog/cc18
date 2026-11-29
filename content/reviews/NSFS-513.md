@@ -28,7 +28,7 @@ selectionScores:
     reason: "簡介交代夫妻、前部下、住院與重逢起點。"
   dataCompleteness:
     score: 8
-    reason: "演員、片商、日期、標籤及人物簡介齊全，片長未列。"
+    reason: "官方發售日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 8
     reason: "本站同演員 MKMP-758 是多人精選合輯，本作有單一人物劇情前提。"
@@ -87,4 +87,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號：NSFS-513（可搜尋 NSFS513、nsfs-513、nsfs513）；演員：Nia（伊東愛瑠）；片商：ながえスタイル；來源日期：2026-09-19（尚未核對官方頁）；來源系列：未列。來源原文標籤：美乳、AV女優片、不倫、戲劇、連續劇、寢取・被寢取、720p、独占配信、HD、NTR、人妻・主婦、寝取り・寝取られ・ntr、4k。資料依[來源作品頁](https://cc18.tv/player.php?uuid=8lkUVDKU14d&cat=19)及本站收錄作品整理，核對方式見[資料方法](/method/)；四項選片資料評分依公開資料評估，不代表觀看品質。
+番號：NSFS-513（可搜尋 NSFS513、nsfs-513、nsfs513）；演員：Nia（伊東愛瑠）；片商：ながえスタイル；來源檔日期原值 2026-09-19（日期類型未核實）；官方發售日 2026-09-22；官方頁片長 109 分鐘；導演 ながえ。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsfs513/)列有上述官方資料。來源原文標籤：美乳、AV女優片、不倫、戲劇、連續劇、寢取・被寢取、720p、独占配信、HD、NTR、人妻・主婦、寝取り・寝取られ・ntr、4k。資料依[來源作品頁](https://cc18.tv/player.php?uuid=8lkUVDKU14d&cat=19)及本站收錄作品整理，核對方式見[資料方法](/method/)；四項選片資料評分依公開資料評估，不代表觀看品質。

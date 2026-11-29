@@ -30,7 +30,7 @@ selectionScores:
     reason: "兩名未列姓名的夏日遊客在江之島參加賞金挑戰，來源說明報酬與完成次數連動。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定，來源檔日期類型未明；官方頁另列發售日與片長"
   performerDistinctiveness:
     score: 3
     reason: "來源未列穩定出演者識別，不能按演員建立可靠比較"
@@ -85,4 +85,4 @@ shortBodyReason: "SKMJ-788 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-SKMJ-788 由赤面女子收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「絶倫デカチン連続射精チャレンジ対決ww」。來源檔的日期原值為 2026-09-11，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=lh6cHkGtE5L&cat=19)及[本站方法](/method/)可供核對。
+SKMJ-788 由赤面女子收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「絶倫デカチン連続射精チャレンジ対決ww」。來源檔日期原值為 2026-09-11；與官方發售日分列。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1324tkskmj788/)列官方發售日 2026-09-11、官方頁片長 126 分鐘；導演 アズマックス。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=lh6cHkGtE5L&cat=19)及[本站方法](/method/)可供核對。

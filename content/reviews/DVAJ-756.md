@@ -29,7 +29,7 @@ selectionScores:
     reason: "桜ゆの這部以隨叫隨到的固定伴侶為前提，來源把兩人的關係寫成方便卻沒有責任的往來。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "來源檔日期類型仍未核實；已核對官方發售日及官方頁版本片長。"
   performerDistinctiveness:
     score: 6
     reason: "桜ゆの為來源列名的出演者；本篇只比較其公開設定"
@@ -81,4 +81,4 @@ shortBodyReason: "DVAJ-756 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-DVAJ-756 由ALICE JAPAN收錄，出演者：桜ゆの；來源未列系列名稱。來源檔的日期原值為 2026-09-05，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=D_aSKu2kB6G&cat=19)及[本站方法](/method/)可供核對。
+DVAJ-756 由ALICE JAPAN收錄，出演者：桜ゆの；來源未列系列名稱。來源檔日期：2026-09-05（日期類型未核實）；官方發售日：2026-09-08；官方頁版本片長：145 分鐘；導演：トレンディ山口（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dvaj756/)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=D_aSKu2kB6G&cat=19)及[本站方法](/method/)可供核對。

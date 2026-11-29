@@ -31,7 +31,7 @@ selectionScores:
     reason: "班導師、私下困擾與保密關係的因果清楚。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期具備，系列及片長未列。"
+    reason: "演員、片商、日期具備，系列與導演尚未核實。"
   performerDistinctiveness:
     score: 8
     reason: "和天羽梨梨花的個人紀錄企劃有明顯差異。"
@@ -76,4 +76,6 @@ shortBodyReason: "MILK-306 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-MILK-306 由milk收錄，出演者：天羽梨梨花；來源未列系列名稱。來源檔的日期原值為 2026-09-03，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=z07G8oLtx3s&cat=19)及[本站方法](/method/)可供核對。
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1240milk306tk/)列官方發售日 2026-09-03、官方頁片長 136 分鐘；導演尚未核實。
+
+MILK-306 由milk收錄，出演者：天羽梨梨花；來源未列系列名稱。來源檔日期原值為 2026-09-03。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=z07G8oLtx3s&cat=19)及[本站方法](/method/)可供核對。

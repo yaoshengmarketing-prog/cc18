@@ -29,7 +29,7 @@ selectionScores:
     reason: "簡介明寫健全按摩店、禁觸規則與顧客越界。"
   dataCompleteness:
     score: 5
-    reason: "有片商、系列、日期及簡介，但演員與片長未列。"
+    reason: "來源檔日期類型仍未核實；已核對官方發售日及DVD版本片長。"
   performerDistinctiveness:
     score: 5
     reason: "來源未列演員，無法建立同演員差異。"
@@ -82,4 +82,4 @@ HUNTC-540 是 Hunter 的「イキ潮スプラッシュ」系列作品，來源�
 
 ## 作品資料與出處
 
-番號 HUNTC-540，也可寫 HUNTC540、huntc-540、huntc540。片商 Hunter；來源系列為「イキ潮スプラッシュ」；來源檔日期 2026-09-04，尚未核對官方頁；演員與片長未列。來源原題及完整標籤保留在作品資料區。本文根據 [CC18 來源頁](https://cc18.tv/player.php?uuid=7PpusNG0P5Z&cat=19)的標題、簡介與欄位；選片資料評分見頁面下方，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+番號 HUNTC-540，也可寫 HUNTC540、huntc-540、huntc540。片商 Hunter；來源系列為「イキ潮スプラッシュ」；來源檔日期：2026-09-04（日期類型未核實）；官方發售日：2026-09-08；DVD版本片長：170 分鐘；導演：ロブスター（[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC540)，2026-11-29 核對）。來源原題及完整標籤保留在作品資料區。本文根據 [CC18 來源頁](https://cc18.tv/player.php?uuid=7PpusNG0P5Z&cat=19)的標題、簡介與欄位；選片資料評分見頁面下方，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

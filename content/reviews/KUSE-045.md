@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 香椎もか
 releaseDate: 2026-10-27
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；日期類型未核實"
 publishedAt: 2026-11-10
 modifiedAt: 2026-11-29
 studio: "SOD"
@@ -34,7 +34,7 @@ selectionScores:
     reason: "出道定位與主打題材在標題、簡介中均明示。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、職業設定齊備，無系列與已核實片長。"
+    reason: "演員、片商、職業設定齊備，來源系列未列；官方頁標示片長 160 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "本站來源檔目前只有香椎もか這筆作品。"
@@ -76,4 +76,4 @@ KUSE-045 由香椎もか出演，來源片商 SOD。公開簡介先以超市正�
 
 ## 作品資料與出處
 
-番號 KUSE-045（KUSE045、kuse-045、kuse045）。來源檔日期 2026-10-27，尚未核對官方頁；演員香椎もか，片商 SOD，系列與片長未列。完整原題和來源標籤見作品資料區；職業與出道設定依[來源作品頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+KUSE-045 的本站來源檔日期為 2026-10-27（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1kuse045/)列出官方發售日 2026-11-19、官方頁標示片長 160 分鐘；導演 苺原。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

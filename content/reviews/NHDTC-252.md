@@ -28,7 +28,7 @@ selectionScores:
     reason: "來源標題與簡介共同指出「滿員巴士上的距離壓力」這個選片前提。"
   dataCompleteness:
     score: 7
-    reason: "來源列有片商或來源欄、日期及簡介；片長與日期類型未核實。"
+    reason: "來源列有片商或來源欄、日期及簡介；來源日期類型未核實；官方頁標示片長 185 分鐘。"
   performerDistinctiveness:
     score: 3
     reason: "來源未列具名演員，無從做同演員作品差異比較。"
@@ -61,7 +61,7 @@ shortBodyReason: "簡介沒有提供人物姓名或可辨的演員名單，無�
 
 ## 滿員巴士上的距離壓力
 
-NHDTC-252 是Natural High收錄的作品。來源檔日期為 2026-09-17，尚未核對官方頁；從「滿員巴士上的距離壓力」可以先辨認本作設定。
+NHDTC-252 是Natural High收錄的作品。來源檔日期為 2026-09-17，日期類型尚未核實；從「滿員巴士上的距離壓力」可以先辨認本作設定。
 
 ### 本片專屬解讀
 
@@ -73,4 +73,4 @@ Natural High 的來源以滿員路線巴士為核心，人物因擁擠而彼此�
 
 ### 作品資料與出處
 
-番號：NHDTC-252（別寫 NHDTC252）；演員：來源未列；片商：Natural High；系列：來源未列；來源檔日期：2026-09-17（尚未核對官方頁）。來源原文標籤：口交、顏射、親吻、巨尻、720p、HD、人妻・主婦。原題與來源欄位見[作品來源頁](https://cc18.tv/player.php?uuid=szaYRf2qF2Y&cat=19)，也可查看[本站作品頁](/works/nhdtc-252/)與[選片方法](/method/)。依公開資料評估，不代表觀看品質。
+NHDTC-252 的本站來源檔日期為 2026-09-17（日期類型未核實）。[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-252/)列出官方發售日 2026-09-17、官方頁標示片長 185 分鐘；導演 KANSUKE。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=szaYRf2qF2Y&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

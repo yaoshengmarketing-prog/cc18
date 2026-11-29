@@ -13,7 +13,7 @@ titleVersion: 2
 actress:
   - 玉城夏帆
 releaseDate: 2026-10-10
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；官方日期另列於作品資料與出處"
 publishedAt: 2026-11-06
 modifiedAt: 2026-11-29
 studio: "セレブの友"
@@ -31,7 +31,7 @@ selectionScores:
     reason: "標題與簡介都把拍攝中提出協商放在宣傳中心。"
   dataCompleteness:
     score: 7
-    reason: "有演員、片商、系列與詳細簡介；來源日期類型與片長未確認。"
+    reason: "有演員、片商、系列與詳細簡介；來源檔日期與官方發售日不同。"
   performerDistinctiveness:
     score: 5
     reason: "本站未收錄玉城夏帆其他作品，能比較的是同系列不同演員的文案。"
@@ -79,4 +79,6 @@ CEMD-899 是セレブの友收錄玉城夏帆的作品。來源標題以「僅�
 
 ### 作品資料與出處
 
-本站來源檔日期為 2026 年 10 月 10 日，尚未核對官方頁；來源系列原文是「アナルファック・シリーズ」，片長未列。來源標籤有「巨乳」「AV女優片」「720p」「HD」「4k」與成人內容標籤，完整來源標籤見作品資料區。[本作來源頁](https://cc18.tv/player.php?uuid=a2NmyrzWcdE&cat=19)保存原始標題；同系列關係依兩部來源檔的系列 ID 核對。CEMD899、cemd-899、cemd899 也是番號寫法。下方評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cemd899/)列官方發售日 2026-10-13、官方頁片長 137 分鐘；導演：アングラ仁（JIN）。
+
+本站來源檔日期為 2026 年 10 月 10 日；來源系列原文是「アナルファック・シリーズ」，來源檔未列片長。來源標籤有「巨乳」「AV女優片」「720p」「HD」「4k」與成人內容標籤，完整來源標籤見作品資料區。[本作來源頁](https://cc18.tv/player.php?uuid=a2NmyrzWcdE&cat=19)保存原始標題；同系列關係依兩部來源檔的系列 ID 核對。CEMD899、cemd-899、cemd899 也是番號寫法。下方評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。

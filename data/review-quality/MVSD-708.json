@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MVSD-708",
-  "review_sha256": "79147390fb95bdf0b81475eb129a75f3f3e639588f6dd873ee0011a5fc746eba",
+  "review_sha256": "84edd965afc453045ce145b6373703f2d72da124783b66bf2e07f3930352c395",
   "selected_thesis": "債務與員工報復",
   "title_basis": {
     "performer": "深雪しおり",
@@ -54,6 +54,13 @@
       "basis": "public_source",
       "signal": "data/source-records/MVSD-708.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁（2026-11-29）列官方發售日 2026-10-20、官方頁片長 120 分鐘；導演尚待核實。",
+      "supports": "作品資料區的官方日期、版本片長及導演署名；來源檔日期另行保留。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mvsd708/",
       "observation_refs": []
     }
   ],

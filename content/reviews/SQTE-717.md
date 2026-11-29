@@ -50,14 +50,14 @@ imageStatus: rendered
 videoStatus: rendered
 featured: false
 modifiedAt: 2026-11-29
-sourceReleaseDateNote: 來源檔原值；尚未核對官方頁
+sourceReleaseDateNote: "來源檔原值；日期類型未核實，官方日期另列"
 selectionScores:
   topicClarity:
     score: 8
     reason: 簡介交代「善場麻美的溫泉旅館假日」的主要前提。
   dataCompleteness:
     score: 5
-    reason: 尚未核對官方頁；仍可查來源題名與簡介。
+    reason: "官方發售日與版本片長已核對，導演仍待核；來源檔日期性質未明。"
   performerDistinctiveness:
     score: 5
     reason: 本站缺少能據來源直接比較的同演員或同系列作品。
@@ -81,4 +81,4 @@ SQTE-717 由善場麻美(茉城麻美)演出，來源片商為S-Cute。SQTE-717 
 
 ### 作品資料與出處
 
-本站來源檔記錄日期（性質未核實）為 2026-09-12；片長、導演：尚未核對官方頁；來源系列：假日與女友。。 [來源作品頁](https://cc18.tv/player.php?uuid=i_7nsRhz3b2&cat=19)可核對原題與公開欄位；完整來源標籤見作品資料區。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。
+來源檔日期原值 2026-09-12（日期類型未核實）；官方發售日 2026-09-15；官方頁片長 104 分鐘；導演仍待官方頁核對。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sqte717/)列有發售日與片長。 [來源作品頁](https://cc18.tv/player.php?uuid=i_7nsRhz3b2&cat=19)可核對原題與公開欄位；完整來源標籤見作品資料區。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。

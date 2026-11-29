@@ -30,7 +30,7 @@ selectionScores:
     reason: "簡介與印象寫真標籤共同指向避暑地形象展示。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期及標籤齊全；系列與片長未提供。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長、導演。"
   performerDistinctiveness:
     score: 8
     reason: "站內同演員另有酒店人物衝突題材，本作是寫真形象導向。"
@@ -67,4 +67,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 PRIAN-055；出演者 清宮仁愛；來源片商 アースダイバー；來源檔日期 2026-08-25（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=vCBMkSmC23v&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 PRIAN-055；出演者 清宮仁愛；來源片商 アースダイバー；來源檔日期 2026-08-25（日期類型未核實）；官方發售日 2026-06-25；官方頁片長 132 分鐘；導演 リッキーヤノ（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1544prian055btk/)）。[來源作品頁](https://cc18.tv/player.php?uuid=vCBMkSmC23v&cat=19)保存原始標題與完整標籤。目前採已核實的 FANZA 商品頁資料；片商單品頁未另行核實。資料判讀方法見[本站說明](/method/)。

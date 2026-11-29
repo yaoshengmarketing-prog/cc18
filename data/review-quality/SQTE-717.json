@@ -1,57 +1,59 @@
 {
-    "schema_version":  1,
-    "id":  "SQTE-717",
-    "review_sha256":  "4809b4c6f3d13a5c60933f9ad8219b6b8c1d19e31b26e2d85cba5f0c7d91c21c",
-    "selected_thesis":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
-    "title_basis":  {
-                        "performer":  "善場麻美(茉城麻美)",
-                        "signals":  [
-                                        {
-                                            "type":  "theme",
-                                            "value":  "善場麻美的溫泉旅館假日",
-                                            "source_field":  "description"
-                                        }
-                                    ],
-                        "primary_theme":  "善場麻美的溫泉旅館假日",
-                        "presentation_feature":  null,
-                        "editorial_judgment":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
-                        "source_keywords":  [
-                                                "善場麻美的溫泉旅館假日"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源題名與簡介",
-                         "supports":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源簡介的情境與人物關係",
-                         "supports":  "簡介把抵達旅館、室內相處及溫泉作為假日情境，重點是同一對伴侶離開日常環境。來源並沒有提供這段假日以外的人物背景，因此不能把系列名稱擴寫成長篇戀愛故事。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "https://cc18.tv/player.php?uuid=i_7nsRhz3b2\u0026cat=19",
-                         "supports":  "核對來源作品資料及官方頁讀取狀態。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-15T16:00:00.000Z",
-    "pre_approval_rewrite_attempts_observed":  0,
-    "approval_path":  "completed_d1_rehydration_without_rewrite"
+  "schema_version": 1,
+  "id": "SQTE-717",
+  "review_sha256": "40df0b2fe9bacff626cb0d3d92934bf496480c8b1f980bdc8a8358b2d9ad97f7",
+  "selected_thesis": "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+  "title_basis": {
+    "performer": "善場麻美(茉城麻美)",
+    "signals": [
+      {
+        "type": "theme",
+        "value": "善場麻美的溫泉旅館假日",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "善場麻美的溫泉旅館假日",
+    "presentation_feature": null,
+    "editorial_judgment": "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+    "source_keywords": [
+      "善場麻美的溫泉旅館假日"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源題名與簡介",
+      "supports": "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介的情境與人物關係",
+      "supports": "簡介把抵達旅館、室內相處及溫泉作為假日情境，重點是同一對伴侶離開日常環境。來源並沒有提供這段假日以外的人物背景，因此不能把系列名稱擴寫成長篇戀愛故事。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "https://cc18.tv/player.php?uuid=i_7nsRhz3b2&cat=19",
+      "supports": "核對來源作品資料及官方頁讀取狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁列官方發售日 2026-09-15、官方頁片長 104 分鐘；導演仍待官方頁核對。",
+      "supports": "正文將來源檔日期與官方日期分列，並依官方來源標明版本片長及導演狀態。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sqte717/",
+      "checked_at": "2026-11-29",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-15T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
 }

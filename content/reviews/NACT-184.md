@@ -30,7 +30,7 @@ selectionScores:
     reason: "姐弟身分、練習提議及位置改變都有來源支持。"
   dataCompleteness:
     score: 7
-    reason: "演員與日期明確，片長、系列和弟弟年齡未列。"
+    reason: "演員與日期明確，來源系列及弟弟年齡未列；官方頁已有版本片長。"
   performerDistinctiveness:
     score: 5
     reason: "本站無第二部かたよせ萩花條目可核對。"
@@ -77,4 +77,6 @@ featured: false
 
 ## 作品資料與出處
 
-番號 NACT-184；出演者 かたよせ萩花；來源片商 プラネットプラス；來源檔日期 2026-09-20（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=2I0JqMyaFcA&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact184/)（查核日 2026-11-29）列官方發售日 2026-09-20、官方頁片長 108 分鐘；導演：レコバ。
+
+番號 NACT-184；出演者 かたよせ萩花；來源片商 プラネットプラス；來源檔日期 2026-09-20（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=2I0JqMyaFcA&cat=19)保存原始標題與完整標籤。資料判讀方法見[本站說明](/method/)。

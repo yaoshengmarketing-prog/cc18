@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "CEAD-763",
-  "review_sha256": "864c300bb3b707f95dc63c2e2f03cd8b97ff5ff38bed5958fc696b31339557ca",
+  "review_sha256": "7baf6500e5d449316898759c8469901daa1c996b07fd74e1f79071459f31dcac",
   "selected_thesis": "七組女性的雙人企劃合輯",
   "title_basis": {
     "performer": "安野由美、葵百合香、竹内夏希、赤城穂波、藤田梢、辻櫻、藤井麗羅、上坂めい、白河花清、桐香優里、葉山小百合、小坂日葵、祈山愛、廣瀨美結",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/CEAD-763.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "官方發售日 2026-08-25；官方頁片長 140 分鐘；導演：官方資料尚待核實",
+      "supports": "正文作品資料中的官方日期、版本片長與導演欄",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cead763/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

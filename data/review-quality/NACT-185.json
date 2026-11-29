@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NACT-185",
-  "review_sha256": "fa4a60b7faa26ba489935c2439a0a5865e6c341c4da705586fb2b94e6178a30f",
+  "review_sha256": "1d9a51dbda95b13b08ac24e91e489b8e4cda2541be82c963ebfb1ef496f74e5c",
   "selected_thesis": "人妻赴約的角色前提",
   "title_basis": {
     "performer": "有村希",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/NACT-185.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 商品頁：官方發售日 2026-09-20；官方頁所列版本片長 119 分鐘；導演 薄刃紫翠。",
+      "supports": "作品資料段中的官方欄位與來源檔日期分列。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact185/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

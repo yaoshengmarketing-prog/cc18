@@ -30,7 +30,7 @@ selectionScores:
     reason: "波多野結衣飾演故鄉的大嫂，迎接一名在城市演員夢想失敗而返鄉的青年。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定，來源檔日期類型未核實；官方頁已有版本片長"
   performerDistinctiveness:
     score: 6
     reason: "波多野結衣為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,6 @@ shortBodyReason: "JJDA-083 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-JJDA-083 由熟女大学/熟女卍收錄，出演者：波多野結衣；來源未列系列名稱。來源檔的日期原值為 2026-10-30，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=lRTfLVkKk3B&cat=19)及[本站方法](/method/)可供核對。
+JJDA-083 由熟女大学/熟女卍收錄，出演者：波多野結衣；來源未列系列名稱。來源檔的日期原值為 2026-10-30，來源檔日期類型未核實；來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=lRTfLVkKk3B&cat=19)及[本站方法](/method/)可供核對。
+
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tkjjda083/)（查核日 2026-11-29）列官方發售日 2026-11-04、官方頁片長 120 分鐘；導演：官方資料尚待核實。

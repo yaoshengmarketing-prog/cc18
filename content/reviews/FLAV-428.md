@@ -29,7 +29,7 @@ selectionScores:
     reason: "標籤與簡介反覆指向賽車女郎造型，但缺少連續人物劇情。"
   dataCompleteness:
     score: 6
-    reason: "片商、系列、日期與標籤齊全，演員與片長未列。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長、導演。"
   performerDistinctiveness:
     score: 5
     reason: "來源沒有演員署名，無法建立同演員作品時間軸。"
@@ -70,4 +70,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 FLAV-428；來源片商 デジタルアーク；來源檔日期 2026-09-19（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=8ljXsPZ1m9L&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 FLAV-428；來源片商 デジタルアーク；來源檔日期 2026-09-19（日期類型未核實）；官方發售日 2026-09-22；官方頁片長 145 分鐘；導演 カシマ（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=flav428/)）。[來源作品頁](https://cc18.tv/player.php?uuid=8ljXsPZ1m9L&cat=19)保存原始標題與完整標籤。目前採已核實的 FANZA 商品頁資料；片商單品頁未另行核實。資料判讀方法見[本站說明](/method/)。
