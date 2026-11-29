@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MCSR-639",
-  "review_sha256": "9472da10365b9937ba85a6e0a03a43db090de2d7bc1a36e19a77818df8993c33",
-  "selected_thesis": "以系列企劃為閱讀入口，強調這不是單純堆疊刺激場面的作品，而是把「人妻按摩／引導式互動」包裝成一段由陌生、試探到自我掌握的感官覺醒過程。評論重點放在節奏變化、角色主導權移轉，以及同一室內空間如何被拍出前後段差異。",
+  "review_sha256": "9441aad2d972ff3b890ad20e05a0866c0ba7314dee39e3fceb386aab956f278f",
+  "selected_thesis": "系列第四作以美容沙龍和六名人妻構成群像，不能推演每人的心境。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -29,38 +29,37 @@
     {
       "basis": "public_source",
       "signal": "series：性感覚醒！人妻エステ",
-      "supports": "這項可追溯來源訊號支持文章以「性感覚醒！人妻エステ」作為選片辨識與標題依據。",
+      "supports": "MCSR-639 的來源把它列為《性感覚醒！人妻エステ》第四作，場所是人妻美容沙龍，並明說有六名女性。能先判斷的是系列、場景及群像規模；簡介並未分別交代六人的經歷。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "description：第四彈",
+      "supports": "來源沒有分別交代六人的心境，更沒有可核實的鏡位、收音或前後段安排。較可靠的解讀是：本作以同一服務場域包住多人題材，讀者需決定自己想看群像還是較集中的個案前提。",
       "observation_refs": []
     },
     {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：性快感",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：自我探索",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：情感滿足",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "basis": "public_source",
+      "signal": "description：六位人妻",
+      "supports": "ORECS-711 同樣使用美容服務情境，但簡介聚焦備孕困擾與兩名匿名女性；本作明列六人妻及系列第四作。想先掌握單一問題可查前者；想依群像規模選片則看本作。兩者不是同一官方系列。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-08-26T16:00:00.000Z"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NNOD-002",
-  "review_sha256": "d132215f04c827c9fbd4efed51576dc81e7eca46fe0be301fe3cbf770c06abeb",
-  "selected_thesis": "以「挽留想離職的部下」為核心賣點的角色企劃，主打女上司與部下之間帶有壓迫感的勸誘關係，選片重點不在複雜背景，而在一句命題就能成立的情境張力。",
+  "review_sha256": "9cf5112715232c2a8720f285eae2631097d5afd909a19c81c2dd75d858519bb3",
+  "selected_thesis": "過勞員工交辭職信，直屬女上司把他帶到會議室談挽留。",
   "title_basis": {
     "performer": "波多野結衣",
     "signals": [
@@ -40,69 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：波多野結衣",
-      "supports": "這項可追溯來源訊號支持文章以「波多野結衣」作為選片辨識與標題依據。",
+      "signal": "description：柏木每天錯過末班車",
+      "supports": "NNOD-002 的柏木因工作繁重、常錯過末班車而決定離職。他把辭職信交給波多野部長，來源隨後將談話移到會議室死角。職場上下級的挽留方式，才是這部作品的具體情境。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "description：柏木提交辭職信",
+      "supports": "辭職信讓部下先提出離開，女上司則利用職位與單獨談話空間試圖改變結果。來源的強烈措辭應視為宣傳設定，不能被編輯轉寫成已核實的表演感受；讀者可先判斷是否接受職場權力施壓。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：別說要辭職了",
-      "supports": "這項可追溯來源訊號支持文章以「別說要辭職了」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：独占配信",
-      "supports": "這項可追溯來源訊號支持文章以「独占配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "description：波多野部長帶他到會議室",
+      "supports": "同演員 RLMP-028 也寫討厭的女上司與部下，但由部下發現上司弱點後逆轉關係。本作仍以女上司挽留辭職者為起點；偏好不同主導方，可依這項差異選擇。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-10T16:00:00.000Z",

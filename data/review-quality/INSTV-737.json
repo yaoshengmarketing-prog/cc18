@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "INSTV-737",
-  "review_sha256": "7cdedd9a741b01cdd248bcbfad8137480fc35990977f8022590bb7fbbed130f2",
-  "selected_thesis": "INSTV-737 的吸引力，主要來自「獨家」企劃、自拍呈現與旅館日常感三者疊合出的近距離設定，而不是目前已知的劇情複雜度。",
+  "review_sha256": "90757e5ec8bf1ff2aaff8005fded499bd4728c370d9aa2ab80f16a2f809eff2d",
+  "selected_thesis": "來源把里真的單親母親身分和便宜旅館的反覆相處並列。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -39,34 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "來源核心概念直接給出「獨家」，安全訊號也有「獨家配信」，可確認本作的第一層辨識就是獨家企劃包裝。",
       "basis": "public_source",
-      "signal": "獨家"
+      "signal": "description：りまちゃん25歲",
+      "supports": "INSTV-737 的簡介稱里真 25 歲、帶著孩子，並把相處場所寫成便宜旅館。片名使用較刺激的關係稱呼，但資料能確認的，是一位單親母親與旅館場景，不應讓「獨家」兩字取代這些具體設定。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "安全訊號與主題元素同時出現「自拍形式／自拍」、「720p」、「高畫質」、「全高清 (FHD)」，表示呈現方式是公開宣傳的重要部分。",
       "basis": "public_source",
-      "signal": "自拍與畫質包裝"
+      "signal": "description：帶著孩子的單親媽媽",
+      "supports": "「今天也在」暗示文案中的往來不是一次性的偶遇，卻不能證明影片採自拍鏡頭或呈現某種實際親密距離。母乳與舌環是來源列出的外觀及身體題材，不能由此推斷她的真實經歷。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤明確列出「中出」與「親吻」，可作為選片時的主要行為提示。",
       "basis": "public_source",
-      "signal": "中出與親吻"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源摘錄「今天也在便宜的旅館裡悠閒地做愛。」把作品氣質指向固定往來、旅館空間與較日常化的親密設定。",
-      "basis": "public_source",
-      "signal": "旅館日常感"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源概念包含「身體相性最佳」「我的炮友媽媽」「里真25歲」「母乳」，顯示本作的吸引點集中在關係稱呼與身體題材的高辨識設定。",
-      "basis": "public_source",
-      "signal": "設定型命名"
+      "signal": "description：便宜的旅館",
+      "supports": "若偏好可辨認的成人身分與固定場所，這篇有足夠前提可先查；若需要她與對方如何相識或關係是否穩定，來源沒有交代。本站暫無同樣能核對人物、場所和關係的接近候選。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -76,7 +64,18 @@
     "未推定演員真實姓名、真實年齡或私生活背景",
     "未把旅館文字摘錄擴寫為完整場景流程"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-03T16:00:00.000Z"

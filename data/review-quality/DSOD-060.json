@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DSOD-060",
-  "review_sha256": "1faf9b4dabc205c6b4fe1afacf63cba3cb1ebeab3f66e439d59e4e9e9abf1064",
-  "selected_thesis": "彩月七緒的企劃呈現與觀看取向",
+  "review_sha256": "a4c405e538f1d3ba1d7ca4cfc996f1823156c902ecd15d34cae236a0fa69eae6",
+  "selected_thesis": "同居生活遭男友前輩介入，選片重點是原有關係如何受威脅。",
   "title_basis": {
     "performer": "彩月七緒",
     "signals": [
@@ -28,69 +28,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：彩月七緒",
-      "supports": "這項可追溯來源訊號支持文章以「彩月七緒」作為選片辨識與標題依據。",
+      "signal": "description：大學生情侶七緒和信之同居",
+      "supports": "來源簡介先讓大學生情侶七緒與信之同居，再讓信之的前輩柳澤進入兩人的生活。柳澤趁信之不在闖入住處，這個已建立的伴侶關係才是 DSOD-060 的故事起點；系列名稱只是輔助辨識。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：寝取られ種付けプレス",
-      "supports": "這項可追溯來源訊號支持文章以「寝取られ種付けプレス」作為選片辨識與標題依據。",
+      "signal": "description：柳澤是信之的前輩",
+      "supports": "讀這部的關鍵，是第三者並非陌生路人，而是早已與信之有欺凌關係的前輩。來源把權力落差、私人住處與伴侶不在場連在一起；可以據此判斷是否接受帶脅迫性的關係題材，不能據此推測實際鏡頭或演出。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：寝取られ種付けプレス",
-      "supports": "這項可追溯來源訊號支持文章以「寝取られ種付けプレス」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "description：柳澤趁信之不在闖入住處",
+      "supports": "若想找平等協商的三角關係，本片的來源前提並不符合。想比較同一演員在另一種婚外關係中的定位，可看 NSODN-025：該作的丈夫暗中安排前男友接近妻子，本作的男友則在前輩闖入時不在家。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-09T16:00:00.000Z",

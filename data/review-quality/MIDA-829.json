@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MIDA-829",
-  "review_sha256": "8fc9097fe64c13d7f13a1ae4dc236a8df897fddae0b289e89f8a924ee93fe368",
-  "selected_thesis": "MIDA-829 不是靠複雜設定取勝，而是以 UNPAI、系列公式與「直擊腦門主觀ASMR＋淫語」這組公開訊號，建立一部展示型企劃片的清楚吸引力。",
+  "review_sha256": "c2ee0cfcb23b14de9e197d081eaf5bb68181478e80ed6a70bae4d5543715cef2",
+  "selected_thesis": "來源宣傳五種情境及雙耳主觀規格，焦點在事先可辨認的形式承諾。",
   "title_basis": {
     "performer": "UNPAI",
     "signals": [
@@ -39,28 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "標題與論點必須由核心概念主導，因為公開來源已直接給出最鮮明的企劃辨識詞。",
       "basis": "public_source",
-      "signal": "直擊腦門主觀ASMR"
+      "signal": "actress：UNPAI",
+      "supports": "MIDA-829 以 UNPAI 為具名演員，來源簡介宣傳五種情境和雙耳主觀 ASMR。這些是選片前能確認的企劃用語：想按聲音與視點形式找作品的人，比找人物關係劇情的人有更明確的入口。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "系列名稱本身就指出作品更接近固定企劃的展示型路線，可作為選片時的重要預期管理。",
       "basis": "public_source",
-      "signal": "イクイク見せつけオナニーサポート！"
+      "signal": "description：甜蜜情話五種情境",
+      "supports": "來源確實把耳語與主觀形式放在前面，但文案中的感官效果仍屬宣傳，不能改寫成編輯已親耳驗證的聲音表現。系列名提示題材方向，並不證明每部作品使用相同場景或節奏。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "成人主題的主要切入點可追溯到公開標籤，適合放在標題與選片判斷核心。",
       "basis": "public_source",
-      "signal": "淫語"
-    },
-    {
-      "observation_refs": [],
-      "supports": "演員資訊明確，因此觀眾若以出演者為第一優先，這部片有清楚的進入理由。",
-      "basis": "public_source",
-      "signal": "UNPAI"
+      "signal": "description：雙耳主觀 ASMR 規格",
+      "supports": "若需要知道五種情境各自的角色與場所，簡介未逐一列明；可依形式承諾先收藏，不能把它當完整故事摘要。站內沒有同演員且來源也明示相同形式的作品可作可靠對照。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -70,7 +64,18 @@
     "未宣稱存在特定服裝、地點、表情、肢體互動或高潮演出細節。",
     "未把公開宣傳詞延伸為已經證實的觀看結果。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-01T16:00:00.000Z"

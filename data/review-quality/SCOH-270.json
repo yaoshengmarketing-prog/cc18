@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SCOH-270",
-  "review_sha256": "670ef1c2e4bbe6322e686590a9dc77ae3597a1853c26a6dd855e8af71658bea3",
-  "selected_thesis": "SCOH-270 以「獨家」為核心包裝，透過角色扮演、巨乳與中出三個明確標記完成口味定位，較適合把它視為展示型題材選片，而非劇情導向作品。",
+  "review_sha256": "77ff5e8320ae7b9bcdb6655acd910e279c84dea579f13e768410ec2f56074697",
+  "selected_thesis": "來源明列角色扮演與外形標籤，但沒有可信的故事或具名演員。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -39,22 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "本作的選片核心不是已知劇情，而是以公開題材標記直接建立偏好入口。",
       "basis": "public_source",
-      "signal": "獨家／角色扮演／巨乳／中出"
+      "signal": "source_tags：角色扮演",
+      "supports": "SCOH-270 的標題與標籤都指向角色扮演；簡介主要使用誇飾的身體宣傳語，沒有交代人物姓名、扮演角色的關係或事件。可確認的選片入口只是角色扮演類型，不能替它補寫情節。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開資料未提供可追溯的人物關係、故事前提與場景設定，因此更適合歸為展示型企劃取向。",
       "basis": "public_source",
-      "signal": "premise、relationship、setting 皆未確認；series 為 null"
+      "signal": "source_tags：巨乳",
+      "supports": "來源標題含刻意遮字的角色名稱，這不等於官方授權的特定角色身分。若讀者要挑的是具體作品角色與服裝，現有資料答不了；巨乳和畫質標籤也不能替代角色資料。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "配信與規格資訊是補充賣點，但不能取代題材本身作為主要判斷依據。",
       "basis": "public_source",
-      "signal": "高畫質／720p／全高清（FHD）／獨家限定／配信専用"
+      "signal": "source_tags：配信専用",
+      "supports": "適合先按角色扮演類別找候選的人，仍應回來源頁核對；需要知道被扮演者、人物互動或版本片長者，這篇無法給答案。本站暫無雙方來源都支持同一角色對照的推薦作品。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -64,7 +64,18 @@
     "未將「摩●納」推定為具體角色名稱或世界觀來源",
     "未補充未知演員身分、年齡或私生活資訊"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-29T16:00:00.000Z"

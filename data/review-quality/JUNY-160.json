@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "JUNY-160",
-  "review_sha256": "36f638f82a6951405053e8ed3e040bff96def7c054d3156b6b1ef3aac85c7bc7",
-  "selected_thesis": "前游泳教練的一次限定出道，是 JUNY-160 最有力的選片理由；真正吸引人的不是目前無法確認的情節，而是設定本身建立出的反差與企劃辨識度。",
+  "review_sha256": "b64004595f6dd1685c1dafaf580e1e593193d7136fe772de63d5143207c80193",
+  "selected_thesis": "婚姻疑慮與丈夫缺席，構成理緒應徵一次限定拍攝的動機。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -33,28 +33,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開來源可追溯的核心概念是「前游泳教練」，另有「進行一次限定的AV出道」這一企劃設定，足以構成本作最明確的選片理由。",
       "basis": "public_source",
-      "signal": "前游泳教練"
+      "signal": "description：結婚第二年且懷疑丈夫出軌",
+      "supports": "JUNY-160 的來源介紹理緒結婚第二年，因懷疑丈夫出軌及親密關係不足，趁丈夫不在家應徵拍攝。前游泳教練是作品宣傳給出的身分；這些條件共同解釋她為何在自家接待攝製人員。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "在可用標籤中，最具實際口味辨識度的是「3p・4p」，比單純畫質或配信資訊更適合作為主題線索。",
       "basis": "public_source",
-      "signal": "3p・4p"
+      "signal": "description：丈夫不在家時導演造訪",
+      "supports": "本片不只是「職業反差」標籤：婚姻問題、一次限定與家中拍攝已串成明確前提。簡介另註明因出演者希望不直接露臉而使用相似臉部處理；這是選片前必須知道的呈現限制，不能將片中面容當成未處理影像。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "「巨乳」屬於補充性的身體標籤，能幫助縮小受眾，但不足以取代作品的核心企劃概念。",
       "basis": "public_source",
-      "signal": "巨乳"
-    },
-    {
-      "observation_refs": [],
-      "supports": "現有資料未提供演員姓名、系列資訊、明確人物關係與場景簡介，因此較合理的編輯判斷是把它視為設定先行的展示型企劃，而非已知高劇情密度作品。",
-      "basis": "public_source",
-      "signal": "展示型企劃"
+      "signal": "description：臉部使用相似的 Deepfake 處理",
+      "supports": "想看夫妻疑慮推動的一次拍攝，可先核對本作；若需要未處理臉部或查證宣傳身分屬實，來源資料不能滿足。站內缺少同樣可核對婚姻動機與臉部處理的比較對象。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -64,7 +58,18 @@
     "實際互動節奏、主導權變化與情感轉折",
     "鏡位、剪輯、聲音、表情、演技與身體語言表現"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MIKR-130",
-  "review_sha256": "5b817a64b203152284e471c6e0d42fa25c3f7644d585c57da750efadb0790659",
-  "selected_thesis": "以佐佐木明希為核心，結合人妻主婦身份與戲劇形式的展示型企劃，是 MIKR-130 最穩健的選片判讀。",
+  "review_sha256": "004a8ab3062e983e9b54035dc71eeef10cb68d63363cd2171a560b3897fddda8",
+  "selected_thesis": "丈夫負債兩千萬日圓，妻子以到債主家工作換取減債。",
   "title_basis": {
     "performer": "佐佐木明希",
     "signals": [
@@ -33,28 +33,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開資料將作品辨識核心集中在佐佐木明希，本片可優先視為演員主導的選片。",
       "basis": "public_source",
-      "signal": "佐佐木明希"
+      "signal": "description：丈夫背負2000萬日圓債務",
+      "supports": "MIKR-130 的來源簡介已給出完整衝突起點：明希的丈夫背負 2,000 萬日圓債務，她到高利貸佐川家當家政婦，對方以減債為條件施壓。這是家庭財務與權力不對等的故事，並非單靠演員或人妻標籤成立。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "來源標籤明示「人妻・主婦」，足以作為主要成人題材與角色包裝判斷。",
       "basis": "public_source",
-      "signal": "人妻・主婦"
+      "signal": "description：明希成為佐川家的家政婦",
+      "supports": "「家政婦」在這裡不是一般職業展示，而是債務談判把人物帶入佐川家的理由。簡介對她的後續變化使用強烈宣傳措辭；可描述其宣傳方向，不能宣稱已看見每一階段如何發生。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "來源標籤包含「戲劇、連續劇」，可支持本片帶有戲劇化呈現，但不足以證明具體劇情密度。",
       "basis": "public_source",
-      "signal": "戲劇、連續劇"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源標籤包含「アクメ・オーガズム」，可作為題材方向參考，但不延伸推定具體段落安排。",
-      "basis": "public_source",
-      "signal": "アクメ・オーガズム"
+      "signal": "description：以免除債務為條件",
+      "supports": "可比同片商的 MIAB-682：兩者都寫妻子受丈夫相關困境牽連，前者因欠款走入債主家，後者因舊案仇人變成丈夫上司。想看金錢交換的壓力選本作；想看過去案件回返則查 MIAB-682。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -64,7 +58,18 @@
     "未推定高潮次數、段落配置、節奏快慢或表情肢體表現",
     "未把「戲劇、連續劇」直接寫成高劇情密度事實"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z"

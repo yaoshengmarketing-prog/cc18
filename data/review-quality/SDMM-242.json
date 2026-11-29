@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SDMM-242",
-  "review_sha256": "243de5a8bf0ce27bbb9e74038465938080460a8ba99318aa2edc1ac90d709162",
-  "selected_thesis": "SDMM-242 的已知吸引力，來自魔鏡號系列框架結合時尚西裝 OL 四人組的展示型企劃，而不是可被確認的角色故事或單一演員魅力。",
+  "review_sha256": "62aae6d721a331ac57f3d212f7a0295913e6e37a414f5564e3dbcf9df992e839",
+  "selected_thesis": "在辦公區邀請四名西裝 OL，以按摩作為群體企劃的入口。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -39,28 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "作品的核心辨識度首先來自系列名，而非已知演員資訊。",
       "basis": "public_source",
-      "signal": "マジックミラー号"
+      "signal": "series：マジックミラー号",
+      "supports": "SDMM-242 屬於來源所列的魔鏡號系列。簡介說這次在辦公區找到四名穿時尚西裝的 OL，接著以按摩作為企劃情境。四人與職場服裝是本片可辨的條件，演員個別姓名則未列。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開線索明確指出本作涉及 OL 身分，是最直接可用的主題入口。",
       "basis": "public_source",
-      "signal": "OL"
+      "signal": "description：辦公區四名西裝 OL",
+      "supports": "「辦公區找到」是宣傳框架，不能由此推定四人實際職業或未經安排的拍攝性質。資料也沒有逐人交代性格或每段如何分配；讀者可根據群體與按摩前提選片，不能預先評價群像表現。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開簡介提到「在辦公區找到的時尚西裝OL四人組」，支撐本片偏向群體企劃展示的判斷。",
       "basis": "public_source",
-      "signal": "四人組"
-    },
-    {
-      "observation_refs": [],
-      "supports": "由於未提供可驗證的個別人物設定與情節摘要，選片時更適合從系列公式與企劃包裝來理解。",
-      "basis": "public_source",
-      "signal": "企劃展示感"
+      "signal": "description：按摩油按摩",
+      "supports": "同系列 SDMM-238 面向年輕人妻，以接吻問卷切入；本作改成辦公區 OL 四人及按摩。想看問卷關係題可查前者，偏好職場服裝與多人規模則查本作。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -70,7 +64,18 @@
     "未發明演員姓名、年齡、職業細節或真實背景。",
     "未將 720p、HD、4k 等技術標示包裝成內容主題。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-03T16:00:00.000Z"

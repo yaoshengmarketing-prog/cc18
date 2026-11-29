@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NACT-176",
-  "review_sha256": "4a2fd1a75d4944f2add2567fa0cc09c91a80721354c31e54e31b07a3a349bd5b",
-  "selected_thesis": "紺野光的企劃呈現與觀看取向",
+  "review_sha256": "855d8bffb5a1948f6c518d9468015c57830e2f147a47612c7252dddc6ac5792d",
+  "selected_thesis": "對丈夫不滿的妻子在客廳被需照護的義父撞見，家庭關係轉為脅迫前提。",
   "title_basis": {
     "performer": "紺野光",
     "signals": [
@@ -34,69 +34,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：紺野光",
-      "supports": "這項可追溯來源訊號支持文章以「紺野光」作為選片辨識與標題依據。",
+      "signal": "description：丈夫對她冷淡",
+      "supports": "NACT-176 的來源從丈夫冷淡與義父需要照護兩件家務開始。紺野光飾演的妻子在客廳被義父撞見私密行為，對方藉此要求她配合。這條家庭權力線比成人動作標籤更能說明本作。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "description：義父需要最高等級照護",
+      "supports": "義父原被設定為需要最高等級照護的人，卻藉掌握秘密取得主導權；選片差異在照護與脅迫的倒置。來源不支持對其真實身體能力、影像節奏或人物同意作進一步推論。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：紺野光",
-      "supports": "這項可追溯來源訊號支持文章以「紺野光」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "description：義父在客廳撞見她",
+      "supports": "同演員 NACT-205 是 AI 娃娃逐漸學習成為伴侶的幻想關係，與本作既有家庭成員間的秘密與壓力完全不同。想看科技寓言可查前者；要看家庭照護身分如何失衡則查本作。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 8,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-08T16:00:00.000Z",
