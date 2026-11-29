@@ -24,7 +24,7 @@ heroUrl: /media/works/2026/10/AGAV-184/hero-v1.jpg
 videoUrl: /media/works/2026/10/AGAV-184/vertical-v1.mp4
 shortReview: "來源簡介寫國家以生育法案剝奪女性權利、父母為保護女兒將她關在家中；女兒仍想看外面的世界。選片重點是保護與控制如何衝突。"
 editorialAngle: "以法案、禁錮與女兒持續想像外界的因果鏈辨識這部作品；不把家庭標籤當作完整劇情。"
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；日期類型未核實，官方日期另列"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源雖有完整的家庭衝突前提，卻未指明兩位演員分別扮演哪個角色，也沒有本站可核實的同系列作品可比較。"
 selectionScores:
@@ -33,7 +33,7 @@ selectionScores:
     reason: "簡介交代法案、父母禁錮女兒及女兒想看外界的衝突。"
   dataCompleteness:
     score: 7
-    reason: "人物動機比標籤完整，但演員角色對應、日期類型與片長未核實。"
+    reason: "官方發售日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 6
     reason: "兩位演員可辨識，來源沒分配母親或女兒角色。"
@@ -82,4 +82,4 @@ SEX Agent/妄想族的 AGAV-184 列吉井美希（伊澤涼子、吉井美希）
 
 ### 作品資料與出處
 
-番號 AGAV-184（AGAV184、agav-184）；演員來源原值為吉井美希（伊澤涼子、吉井美希）、桐谷鈴音；片商 SEX Agent/妄想族。來源檔日期 2026-10-24，尚未核對官方頁；片長和官方系列未核實。設定類來源標籤含「戲劇、連續劇」，另有畫質標籤；完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=CPgSakRyB3D&cat=19)與[本站方法](/method/)提供出處，亦可循[本站作品索引](/works/)再找其他情節設定。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 AGAV-184（AGAV184、agav-184）；演員來源原值為吉井美希（伊澤涼子、吉井美希）、桐谷鈴音；片商 SEX Agent/妄想族。來源檔日期原值 2026-10-24（日期類型未核實）；官方發售日 2026-10-28；官方頁片長 126 分鐘；導演 肉壁じゅんや。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tkagav184/)列有上述官方資料。設定類來源標籤含「戲劇、連續劇」，另有畫質標籤；完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=CPgSakRyB3D&cat=19)與[本站方法](/method/)提供出處，亦可循[本站作品索引](/works/)再找其他情節設定。四項選片資料評分依公開資料評估，不代表觀看品質。

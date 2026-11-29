@@ -30,7 +30,7 @@ selectionScores:
     reason: "簡介明確指出深夜便利商店與再次來訪的客人的前提。"
   dataCompleteness:
     score: 6
-    reason: "來源有日期、標題與簡介，但沒有可核實的版本片長。"
+    reason: "官方發售日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 5
     reason: "站內缺少足以核對的同演員對照。"
@@ -71,7 +71,7 @@ NHDTC-234 收錄來源未列正式演員名，片商為Natural High。Natural Hi
 
 ## 資料與出處
 
-番號 NHDTC-234（另可寫 NHDTC234、nhdtc-234、nhdtc234）；演員：來源未列正式演員名；片商：Natural High。來源檔日期原值 2026-09-03，尚未核對官方頁。 尚未核對官方頁，片長暫不列出。原題與完整來源標籤留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=BSmrFldahbE&cat=19)核對。
+番號 NHDTC-234（另可寫 NHDTC234、nhdtc-234、nhdtc234）；演員：來源未列正式演員名；片商：Natural High。來源檔日期原值 2026-09-03（日期類型未核實）；官方發售日 2026-09-03；官方頁片長 145 分鐘；導演 プールサイド。[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-234/)列有上述官方資料。原題與完整來源標籤留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=BSmrFldahbE&cat=19)核對。
 
 ## 適合與取捨
 
@@ -82,4 +82,4 @@ NHDTC-234 收錄來源未列正式演員名，片商為Natural High。Natural Hi
 
 ## 選片資料評分
 
-題材明確度 8 分：深夜便利商店與再次來訪的客人有來源描述；資料完整度 6 分：片長與尚未核對官方頁；同演員差異度 5 分：缺乏足夠同演員對照；標籤一致度 7 分：標籤無法替代簡介。依公開資料評估，不代表觀看品質。詳見[編輯方法](/method/)。
+題材明確度 8 分：深夜便利商店與再次來訪的客人有來源描述；資料完整度 6 分：官方頁片長已核對，來源檔日期類型仍未明；同演員差異度 5 分：缺乏足夠同演員對照；標籤一致度 7 分：標籤無法替代簡介。依公開資料評估，不代表觀看品質。詳見[編輯方法](/method/)。

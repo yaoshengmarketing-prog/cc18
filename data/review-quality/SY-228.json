@@ -1,59 +1,61 @@
 {
-    "schema_version":  1,
-    "id":  "SY-228",
-    "review_sha256":  "5f26180c666a94dcf6579730055e33d1eaec6bbfcdc6237893333ac1d7b36b28",
-    "selected_thesis":  "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
-    "title_basis":  {
-                        "performer":  "夏芽咲",
-                        "signals":  [
-                                        {
-                                            "type":  "theme",
-                                            "value":  "夏芽咲與四疊半公寓的秘密",
-                                            "source_field":  "description"
-                                        }
-                                    ],
-                        "primary_theme":  "夏芽咲與四疊半公寓的秘密",
-                        "presentation_feature":  null,
-                        "editorial_judgment":  "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
-                        "source_keywords":  [
-                                                "夏芽咲與四疊半公寓的秘密"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源題名與簡介",
-                         "supports":  "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源簡介的情境與人物關係",
-                         "supports":  "四疊半不是單純的面積標籤：狹小住處與被掌握秘密的壓力，共同構成宣傳中的封閉情境。標題的「太太」與簡介中的「學生的母親」指向成人角色；不能把教師職業或家庭關係推成其他年齡設定。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "https://cc18.tv/player.php?uuid=17TOXVuH6w\u0026cat=19",
-                         "supports":  "核對來源作品資料及官方頁讀取狀態。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "未寫成已發生的具體房間場景、家具配置或動線",
-                                        "未推定沙希小姐與其他人物的確定關係",
-                                        "未聲稱存在已觀察到的表情、演技、鏡位、聲音或剪輯節奏",
-                                        "未把「角色變化」「互動節奏」當成已驗證的劇情事實",
-                                        "未虛構年齡、職業背景、婚姻細節或私生活設定"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-11-02T16:00:00.000Z"
+  "schema_version": 1,
+  "id": "SY-228",
+  "review_sha256": "876c962ad61c9fe5f0c84946b0b6cd539e61464390beaf2ffff01d4ed17c7409",
+  "selected_thesis": "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
+  "title_basis": {
+    "performer": "夏芽咲",
+    "signals": [
+      {
+        "type": "theme",
+        "value": "夏芽咲與四疊半公寓的秘密",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "夏芽咲與四疊半公寓的秘密",
+    "presentation_feature": null,
+    "editorial_judgment": "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
+    "source_keywords": [
+      "夏芽咲與四疊半公寓的秘密"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源題名與簡介",
+      "supports": "SY-228 由夏芽咲演出，系列名稱把場景限定在四疊半公寓。來源簡介另寫教師掌握一位母親的秘密，這才是本集的人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介的情境與人物關係",
+      "supports": "四疊半不是單純的面積標籤：狹小住處與被掌握秘密的壓力，共同構成宣傳中的封閉情境。標題的「太太」與簡介中的「學生的母親」指向成人角色；不能把教師職業或家庭關係推成其他年齡設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "https://cc18.tv/player.php?uuid=17TOXVuH6w&cat=19",
+      "supports": "核對來源作品資料及官方頁讀取狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁列官方發售日 2026-11-05、官方頁片長 100 分鐘；導演 神田川ブルース。",
+      "supports": "正文將來源檔日期與官方日期分列，並依官方來源標明版本片長及導演狀態。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_113sy228/",
+      "checked_at": "2026-11-29",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未寫成已發生的具體房間場景、家具配置或動線",
+    "未推定沙希小姐與其他人物的確定關係",
+    "未聲稱存在已觀察到的表情、演技、鏡位、聲音或剪輯節奏",
+    "未把「角色變化」「互動節奏」當成已驗證的劇情事實",
+    "未虛構年齡、職業背景、婚姻細節或私生活設定"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-02T16:00:00.000Z"
 }

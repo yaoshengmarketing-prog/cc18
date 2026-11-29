@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   - 夕季千歲
 releaseDate: 2026-09-27
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；日期類型未核實，官方日期另列"
 publishedAt: 2026-11-07
 modifiedAt: 2026-11-29
 studio: "FALENO TUBE"
@@ -27,14 +27,14 @@ heroUrl: /media/works/2026/09/FTHTD-227/hero-v1.jpg
 videoUrl: /media/works/2026/09/FTHTD-227/vertical-v1.mp4
 shortReview: "夕季千歲演出的女上司，因私下的聲音困擾而在出差同房時向同事傾訴。公開簡介把關係反轉繫於對方的一句肯定；若你想找有明確情境轉折的上司題材，這是本作最具體的選片理由。"
 editorialAngle: "從職場強勢到私下傾訴，分析公開簡介如何用一句肯定串起人物關係的轉折。"
-shortBodyReason: "來源只列單部簡介與 720p 標籤，缺可核對的同演員作品和官方版本資料；以人物關係取捨收束。"
+shortBodyReason: "來源只列單部簡介與 720p 標籤，缺可核對的同演員作品；以人物關係取捨收束。"
 selectionScores:
   topicClarity:
     score: 9
     reason: "出差同房、未婚夫困境與同事肯定構成完整前提。"
   dataCompleteness:
     score: 6
-    reason: "有演員、片商及簡介，缺系列與已核實版本日期、片長。"
+    reason: "官方發售日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 5
     reason: "本站來源檔未找到同演員的另一筆可比較設定。"
@@ -67,4 +67,4 @@ FTHTD-227 由夕季千歲出演，來源片商 FALENO TUBE。簡介安排女上�
 
 ## 作品資料與出處
 
-番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期 2026-09-27，尚未核對官方頁；演員夕季千歲，片商 FALENO TUBE，來源系列與片長未列。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期原值 2026-09-27（日期類型未核實）；官方發售日 2026-10-22；官方頁片長 149 分鐘；導演 矢澤レシーブ。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fthtd227/)列有上述官方資料。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。

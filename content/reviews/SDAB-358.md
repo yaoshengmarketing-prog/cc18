@@ -30,7 +30,7 @@ selectionScores:
     reason: "來源標題與簡介指向要結愛的課程式企劃。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "官方出品日、版本片長與導演已有資料；來源檔日期性質仍未明。"
   performerDistinctiveness:
     score: 7
     reason: "來源列出相沢澪、要結愛，本文只分析本片的設定。"
@@ -65,4 +65,4 @@ SOD 收錄相沢澪、要結愛的 SDAB-358 以要結愛的課程式企劃作為
 
 ## 作品資料與出處
 
-番號 SDAB-358；出演者 相沢澪、要結愛；來源片商 SOD；來源檔日期 2026-08-25（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=hqJ6wEI306J&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 SDAB-358；出演者 相沢澪、要結愛；來源片商 SOD；來源檔日期 2026-08-25（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=hqJ6wEI306J&cat=19)保存原始標題與完整標籤。官方出品日 2026-08-25；官方頁片長 135 分鐘；導演 CTAKERU。[SOD 官方作品頁](https://sod-select.com/video/30398)列有上述資料。資料判讀方法見[本站說明](/method/)。
