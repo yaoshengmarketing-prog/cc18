@@ -53,7 +53,11 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
     {data.about.notes.map((note) => <p>{note.text}{sourceRefs(note.source_ids).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</p>)}
     {data.about.hobbies?.values?.length > 0 && <p>興趣：{data.about.hobbies.values.join('、')}{sourceRefs([data.about.hobbies.source_id]).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</p>}
     {data.about.social?.length > 0 && <div><h3>官方社群</h3><ul>{data.about.social.map((social) => <li><a href={social.url} rel="sponsored noopener noreferrer" target="_blank">{social.platform}：{social.handle}</a></li>)}</ul></div>}
-    {data.about.profile && <p class="fine">官方標示：身高 {data.about.profile.height_cm} cm · 三圍 B{data.about.profile.bust}／W{data.about.profile.waist}／H{data.about.profile.hip} · {data.about.profile.cup} 罩杯。{data.about.profile.note}</p>}
+    {data.about.profile && <p class="fine">官方標示：{[
+      data.about.profile.height_cm != null ? `身高 ${data.about.profile.height_cm} cm` : null,
+      [data.about.profile.bust, data.about.profile.waist, data.about.profile.hip].every((value) => value != null) ? `三圍 B${data.about.profile.bust}／W${data.about.profile.waist}／H${data.about.profile.hip}` : null,
+      data.about.profile.cup ? `${data.about.profile.cup} 罩杯` : null,
+    ].filter(Boolean).join(' · ')}{sourceById.has(data.about.profile.source_id) && <>（資料取自<a href={`#source-${data.about.profile.source_id}`}>{sourceById.get(data.about.profile.source_id).publisher}</a>）</>}。{data.about.profile.note}</p>}
     <h3>路線統計</h3><p>統計範圍：{data.routes.basis}；類型統計基數 {data.routes.genre_basis_count} 部。</p>
     <p>主要片商：{data.routes.top_makers.map((maker) => `${maker.name} ${maker.count} 部（${percent(maker.share)}）`).join('、')}</p>
     <p>主要類型：{data.routes.top_genres.map((genre) => `${genre.name_zh} ${percent(genre.share)}`).join('、')}。VR：{percent(data.routes.vr.share)}。</p>
