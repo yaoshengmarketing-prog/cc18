@@ -1,38 +1,15 @@
 {
   "schema_version": 1,
   "movie_id": "PPPE-442",
-  "generated_at": "2026-09-17T18:30:34.541Z",
+  "generated_at": "2026-11-29T00:00:00.000Z",
   "source_snapshot_hash": "sha256:af03688ada33332253738b8bda31de45d294cd6704115b4d5559089fc427767c",
   "evidence_job_id": null,
   "duration_seconds": null,
   "sample_windows": 0,
   "average_confidence": null,
-  "quick_decision": {
-    "thesis": "杏津杏的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
-    "pace": "unknown",
-    "presentation": [
-      "杏津杏",
-      "スペンス乳腺開発クリニック",
-      "高畫質",
-      "獨家配信"
-    ]
-  },
+  "quick_decision": {"thesis": "杏津杏加入 Spence 乳腺診所特別篇，身形對照是本集明確線索。", "story_density": "unknown", "pace": "unknown", "presentation": ["杏津杏", "Spence 乳腺診所", "巨乳"]},
   "timeline_summary": [],
-  "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
-    ]
-  },
-  "recommendations": [],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？杏津杏的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
-  ]
+  "audience_fit": {"for": ["偏好診所系列與杏津杏的讀者"], "not_for": ["優先尋找人物關係與劇情轉折的讀者"]},
+  "recommendations": [{"movie_id": "PPPE-453", "relation_type": "same_series", "reason": "兩片同屬乳腺診所特別篇；本片由杏津杏出演並強調身形對照，另一片由桃園怜奈出演，可依演員選擇。", "shared_signals": ["乳腺診所特別篇"], "contrast_signals": ["杏津杏與桃園怜奈"]}],
+  "questions_answered": ["本片特色是什麼？杏津杏以嬌小身形與 I 罩杯的對照加入診所系列。", "日期與片長怎麼看？本站來源日期與官方發售日分列，120 分鐘屬 DVD 版。"]
 }

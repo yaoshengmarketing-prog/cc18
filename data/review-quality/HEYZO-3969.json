@@ -1,70 +1,17 @@
 {
   "schema_version": 1,
   "id": "HEYZO-3969",
-  "review_sha256": "3130e598ef8313fbb7b8a1f64d3a541dcf596cd39a9c40d6dc62949a43821ec7",
-  "selected_thesis": "本作最穩的選片理由是星島麻帆，其次才是搭訕企劃；在公開資訊有限的前提下，應把它理解成動作標籤清楚的展示型作品。",
-  "title_basis": {
-    "performer": "星島麻帆",
-    "signals": [
-      {
-        "type": "performer",
-        "value": "星島麻帆",
-        "source_field": "actress"
-      },
-      {
-        "type": "theme",
-        "value": "搭訕",
-        "source_field": "description"
-      },
-      {
-        "type": "act_or_position",
-        "value": "中出",
-        "source_field": "safe_signals"
-      }
-    ],
-    "primary_theme": "星島麻帆",
-    "presentation_feature": "搭訕",
-    "editorial_judgment": "以星島麻帆為核心辨識點，將本作定位成「搭訕」企劃包裝下、以動作標籤帶動選片判斷的展示型作品，而非主打完整情節的故事片。",
-    "source_keywords": [
-      "星島麻帆",
-      "搭訕",
-      "中出"
-    ]
-  },
+  "review_sha256": "4e5fba69529d37d67c5a46bff7e726583b0b53a99bb9333a9cf5054a244ed042",
+  "selected_thesis": "萬聖節搭訕與小惡魔造型是星島麻帆本作最具體的辨識點。",
+  "title_basis": {"performer":"星島麻帆","signals":[{"type":"performer","value":"星島麻帆","source_field":"actress"},{"type":"setting","value":"萬聖節","source_field":"description"},{"type":"costume","value":"小惡魔裝扮","source_field":"description"}],"primary_theme":"萬聖節搭訕","presentation_feature":"小惡魔造型","editorial_judgment":"節慶服裝比單一搭訕標籤更有辨識度。","source_keywords":["星島麻帆","萬聖節","小惡魔"]},
   "evidence": [
-    {
-      "observation_refs": [],
-      "supports": "本作最穩定的辨識點是星島麻帆；公開來源同時在演出者欄位與核心概念中指向她，適合把選片重心放在演員本身。",
-      "basis": "public_source",
-      "signal": "星島麻帆"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開簡介可追溯的企劃線索是「搭訕」，因此本作的包裝重點更像互動前提或切入概念，而不是已被充分公開的劇情細節。",
-      "basis": "public_source",
-      "signal": "搭訕"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源標籤集中在中出、騎乘位、摳穴，表示成人內容的可見資訊主要來自動作面，而非人物關係、場景設定或情節推進。",
-      "basis": "public_source",
-      "signal": "中出／騎乘位／摳穴"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開資料未提供系列、明確人物關係、場景與完整前提，故選片上較適合視為展示型企劃，故事密度不宜預期過高。",
-      "basis": "public_source",
-      "signal": "故事資訊有限"
-    }
+    {"basis":"public_source","signal":"source-records/HEYZO-3969.json title：萬聖節與星島麻帆","supports":"支持節慶主軸與演員身分。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/HEYZO-3969.json description：搭訕到手的小惡魔","supports":"支持搭訕與扮裝結合的宣傳入口。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/HEYZO-3969.json description：豹紋裝扮嗎、耳朵與尾巴","supports":"支持服裝線索，同時保留豹紋的疑問語氣。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/HEYZO-3970.json description：木原あけみ女僕服務角色","supports":"支持相近番號的題材對照，不主張同系列。","observation_refs":[]}
   ],
-  "unsupported_claims_excluded": [
-    "未描述任何具體搭訕過程、對話內容或發生地點。",
-    "未推定人物之間的身份、關係或情感走向。",
-    "未宣稱已觀察到鏡位、剪輯、聲音、表情、演技或身體語言。",
-    "未虛構系列背景、支線情節或角色設定。",
-    "未以720p或高畫質標示推導作品品質表現。"
-  ],
-  "scores": null,
+  "unsupported_claims_excluded": ["來源未列片商、系列及片長；未以相近番號推定官方關係。"],
+  "scores": {"overall":8.0,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z",

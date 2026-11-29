@@ -8,31 +8,19 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "桃園怜奈的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
+    "thesis": "服飾公司的工作衝突引出利用 VR 遊戲影響現實人格的復仇，是 DSOD-078 的核心設定。",
+    "story_density": "medium",
     "pace": "unknown",
-    "presentation": [
-      "桃園怜奈",
-      "【ハイレグ無様特化】おほ声肉便器",
-      "角色扮演",
-      "高畫質"
-    ]
+    "presentation": ["桃園怜奈", "服飾公司", "VR 遊戲復仇"]
   },
   "timeline_summary": [],
   "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
-    ]
+    "for": ["偏好職場衝突與奇幻道具交疊的讀者", "想比較同系列便利店與服飾公司入口的讀者"],
+    "not_for": ["想避開脅迫或人格控制前提的讀者", "只想看一般上司部屬互動的讀者"]
   },
-  "recommendations": [],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？桃園怜奈的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
-  ]
+  "recommendations": [
+    {"movie_id":"DSOD-054","relation_type":"same_series","reason":"同系列同樣使用影響現實的 VR 遊戲，人物改為便利店員。","shared_signals":["VR 遊戲","ダスッ！"],"contrast_signals":["服飾公司","便利店"]},
+    {"movie_id":"DSOD-136","relation_type":"same_performer","reason":"同演員以時間停止道具介入上司家庭，與本作的職場報復不同。","shared_signals":["桃園怜奈","奇幻道具"],"contrast_signals":["VR 復仇","時間停止"]}
+  ],
+  "questions_answered": ["核心設定是什麼？服飾公司工作衝突與 VR 遊戲復仇。", "怎麼選同系列？DSOD-054 是便利店入口，本作是服飾公司。", "誰該避開？不接受脅迫與人格控制題材的讀者。"]
 }

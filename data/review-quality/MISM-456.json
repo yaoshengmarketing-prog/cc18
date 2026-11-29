@@ -1,109 +1,17 @@
 {
   "schema_version": 1,
   "id": "MISM-456",
-  "review_sha256": "432b075c9c16c8c335aa2e0ce3d2f755489bfb4514b88fc966e96f579f912c47",
-  "selected_thesis": "青井藍的企劃呈現與觀看取向",
-  "title_basis": {
-    "performer": "青井藍、花衣つばき、ゆうきすず",
-    "signals": [
-      {
-        "type": "performer",
-        "value": "青井藍",
-        "source_field": "actress"
-      },
-      {
-        "type": "theme",
-        "value": "華麗深喉嚨",
-        "source_field": "title"
-      },
-      {
-        "type": "performer",
-        "value": "花衣つばき",
-        "source_field": "actress"
-      },
-      {
-        "type": "performer",
-        "value": "ゆうきすず",
-        "source_field": "actress"
-      }
-    ],
-    "primary_theme": "青井藍",
-    "presentation_feature": "華麗深喉嚨",
-    "editorial_judgment": "青井藍的企劃呈現與觀看取向",
-    "source_keywords": [
-      "青井藍",
-      "華麗深喉嚨",
-      "花衣つばき",
-      "ゆうきすず"
-    ]
-  },
+  "review_sha256": "9aec9bb14098cac88b8707f094d18485fef4e493eb6d24e4b48f6b11fd5cfe14",
+  "selected_thesis": "十週年紀念第二彈由三位演員共同出演，適合依陣容與紀念定位挑片。",
+  "title_basis": {"performer":"青井藍、花衣つばき、ゆうきすず","signals":[{"type":"performer","value":"青井藍、花衣つばき、ゆうきすず","source_field":"actress"},{"type":"theme","value":"10週年紀念第二彈","source_field":"description"}],"primary_theme":"十週年三人企劃","presentation_feature":"共同出演","editorial_judgment":"區分三人紀念企劃與單一人物設定。","source_keywords":["青井藍","花衣つばき","ゆうきすず","10週年"]},
   "evidence": [
-    {
-      "basis": "public_source",
-      "signal": "performer：青井藍",
-      "supports": "這項可追溯來源訊號支持文章以「青井藍」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：花衣つばき",
-      "supports": "這項可追溯來源訊號支持文章以「花衣つばき」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：ゆうきすず",
-      "supports": "這項可追溯來源訊號支持文章以「ゆうきすず」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：華麗深喉嚨",
-      "supports": "這項可追溯來源訊號支持文章以「華麗深喉嚨」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    }
+    {"basis":"public_source","signal":"【M娘Lab 10週年紀念第二彈！！】","supports":"支持十週年第二彈的來源宣傳定位。","observation_refs":[]},
+    {"basis":"public_source","signal":"actress：青井藍、花衣つばき、ゆうきすず","supports":"支持三人共同署名，不推定各自分工。","observation_refs":[]},
+    {"basis":"public_source","signal":"studio：えむっ娘ラボ；series：null","supports":"支持片商名稱，來源未列系列。","observation_refs":[]}
   ],
-  "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-  ],
-  "scores": null,
-  "rewrite_attempts": 0,
+  "unsupported_claims_excluded": ["不推定三人的角色分工或表演結果。", "不把同片商同日作品認作官方系列。"],
+  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":7,"search_value":8,"decision_value":8,"low_repetition":8},
+  "rewrite_attempts": 1,
   "approved_for_publish": true,
   "approved_at": "2026-09-22T16:00:00.000Z"
 }

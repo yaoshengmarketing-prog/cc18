@@ -8,31 +8,19 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "夏花まろん的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
+    "thesis": "夏花まろん飾演首次回夫家的妻子，丈夫不知情的公公騷擾與不同意情境是核心取捨。",
+    "story_density": "medium",
     "pace": "unknown",
-    "presentation": [
-      "夏花まろん",
-      "高畫質",
-      "獨家配信",
-      "不要碰我"
-    ]
+    "presentation": ["首次返夫家", "丈夫不知情", "家庭脅迫"]
   },
   "timeline_summary": [],
   "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
-    ]
+    "for": ["按婚姻與夫家關係挑劇情的讀者", "想比較家庭內外脅迫設定的讀者"],
+    "not_for": ["想避開不同意或家庭騷擾題材的讀者", "需要同演員系列時間軸的讀者"]
   },
-  "recommendations": [],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？夏花まろん的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
-  ]
+  "recommendations": [
+    {"movie_id":"EBWH-366","relation_type":"editorial_comparison","reason":"同片商同從探親起步，對方是表姐秘密被抓住，本作是妻子受公公騷擾。","shared_signals":["E-BODY","親戚家"],"contrast_signals":["夫家脅迫","表姐秘密"]},
+    {"movie_id":"EBWH-373","relation_type":"editorial_comparison","reason":"同片商也涉及弱點被掌握，但對方是夜店女郎與客人關係。","shared_signals":["E-BODY","脅迫"],"contrast_signals":["夫家","夜店客人"]}
+  ],
+  "questions_answered": ["情境是什麼？首次隨丈夫回夫家。", "重要取捨是什麼？簡介明寫不同意與家庭騷擾。", "同片商比較？EBWH-366 的壓力來自表姐秘密被抓住。"]
 }

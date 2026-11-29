@@ -1,51 +1,15 @@
 {
   "schema_version": 1,
   "movie_id": "SDAB-359",
-  "generated_at": "2026-09-19T14:46:43.516Z",
+  "generated_at": "2026-11-29T00:00:00.000Z",
   "source_snapshot_hash": "sha256:73b5be11678457b110220ceb5fd9d51d3c918b247a32bc02e7098c2fd240850b",
   "evidence_job_id": null,
   "duration_seconds": null,
   "sample_windows": 0,
   "average_confidence": null,
-  "quick_decision": {
-    "thesis": "從企劃設定是否足以構成選片理由出發，評估本作如何以單一核心概念整合人物形象與多人配置。",
-    "story_density": "unknown",
-    "pace": "unknown",
-    "presentation": [
-      "要結愛",
-      "美少女設定",
-      "高畫質",
-      "18歲性感開發"
-    ]
-  },
+  "quick_decision": {"thesis": "要結愛的弓道形象與精油按摩、道具設定是主要選片線索。", "story_density": "unknown", "pace": "unknown", "presentation": ["要結愛", "精油按摩", "玩具"]},
   "timeline_summary": [],
-  "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
-    ]
-  },
-  "recommendations": [
-    {
-      "movie_id": "SDAB-358",
-      "relation_type": "same_performer",
-      "reason": "同樣由要結愛出演，可比較不同題材下的人物定位與呈現方式。",
-      "shared_signals": [
-        "要結愛"
-      ],
-      "contrast_signals": [
-        "相沢澪",
-        "高畫質"
-      ]
-    }
-  ],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？從企劃設定是否足以構成選片理由出發，評估本作如何以單一核心概念整合人物形象與多人配置。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
-  ]
+  "audience_fit": {"for": ["偏好按摩與道具企劃的讀者"], "not_for": ["需要明確多人角色配置的讀者"]},
+  "recommendations": [{"movie_id": "SDAB-358", "relation_type": "same_performer", "reason": "兩片都由要結愛出演並使用弓道形象；本片以精油按摩與道具為主，SDAB-358 以講師指導的一日課程為主，可依企劃前提挑選。", "shared_signals": ["要結愛", "弓道形象"], "contrast_signals": ["精油按摩與一日課程"]}],
+  "questions_answered": ["年齡如何判讀？來源明寫 18 歲，童顏少女稱呼仍有歧義，不延伸未成年推論。", "多人標籤能說明什麼？僅標示分類，簡介沒有交代參與者關係。"]
 }

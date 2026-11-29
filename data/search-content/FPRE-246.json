@@ -8,34 +8,19 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "FPRE-246 的核心不是複雜故事，而是把「完全主觀」做成最醒目的企劃入口，再由菊乃蘭與中出等公開標籤把受眾鎖定得更直接。",
-    "story_density": "unknown",
+    "thesis": "菊乃蘭與敘述者在鄉村古宅整理遺物時相遇，第一人稱的七日夏末是本作辨識點。",
+    "story_density": "medium",
     "pace": "unknown",
-    "presentation": [
-      "先看「完全主觀」是否正中你的企劃偏好。",
-      "若你本來就會因菊乃蘭而點開，這片的演員辨識度很夠。",
-      "成人主題以「中出」作為首要入口，「口交」與「巨乳」屬補充訊號。",
-      "高畫質與獨家配信可視為加分資訊，但不是這次選片的主判準。"
-    ]
+    "presentation": ["鄉村古宅", "遺物整理", "第一人稱敘述"]
   },
   "timeline_summary": [],
   "audience_fit": {
-    "for": [
-      "會因「完全主觀」這種企劃概念而有興趣的觀眾",
-      "本來就會追菊乃蘭作品的人",
-      "偏好中出為主要成人主題，並接受展示型包裝的觀眾"
-    ],
-    "not_for": [
-      "期待明確人物關係與情節鋪陳的觀眾",
-      "會先看場景設定、角色背景或系列世界觀的人",
-      "想從公開資訊就確認大量劇情線索的觀眾"
-    ]
+    "for": ["偏好共同整理遺物後偶遇發展的讀者", "想按第一人稱敘述挑片的讀者"],
+    "not_for": ["想避開敘述者年齡未交代設定的讀者", "想找固定攝影監禁設定的讀者"]
   },
-  "recommendations": [],
-  "questions_answered": [
-    "這片最明確的賣點是什麼？",
-    "它更像劇情片還是企劃展示片？",
-    "現有資料下，應該因哪些元素選它？",
-    "哪些觀眾可能會更對味，哪些觀眾應該保留？"
-  ]
+  "recommendations": [
+    {"movie_id":"MANX-034","relation_type":"same_performer","reason":"同 stable ID 且同片商，對方是固定攝影監禁設定，本作是古宅相遇。","shared_signals":["菊乃蘭","Fitch"],"contrast_signals":["古宅相遇","固定攝影監禁"]},
+    {"movie_id":"JUNY-160","relation_type":"editorial_comparison","reason":"同片商但從婚姻困境與應徵拍攝起步，和本作偶遇前提不同。","shared_signals":["Fitch"],"contrast_signals":["古宅偶遇","婚姻困境"]}
+  ],
+  "questions_answered": ["相遇在哪裡？鄉村古宅整理遺物時。", "完全主觀能確認什麼？標題、標籤與簡介支持第一人稱敘述。", "年齡有交代嗎？敘述者年齡來源未列。"]
 }

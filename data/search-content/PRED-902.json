@@ -1,39 +1,15 @@
 {
   "schema_version": 1,
   "movie_id": "PRED-902",
-  "generated_at": "2026-09-16T00:42:08.410Z",
+  "generated_at": "2026-11-29T00:00:00.000Z",
   "source_snapshot_hash": "sha256:1e2cc508c04db853a0dfc319807cb7963a73121347c132ab434189a84f54d249",
   "evidence_job_id": null,
   "duration_seconds": null,
   "sample_windows": 0,
   "average_confidence": null,
-  "quick_decision": {
-    "thesis": "三好佑香的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "story_density": "unknown",
-    "pace": "unknown",
-    "presentation": [
-      "三好佑香",
-      "高畫質",
-      "獨家配信",
-      "女友不在家"
-    ]
-  },
+  "quick_decision": {"thesis": "女友外出三天，三好佑香以多年親友身分前來照顧生病男主角。", "story_density": "unknown", "pace": "unknown", "presentation": ["女友外出", "親友照顧", "三天"]},
   "timeline_summary": [],
-  "audience_fit": {
-    "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
-    ],
-    "not_for": [
-      "未提供可驗證劇情簡介，不能延伸描述人物身分、偷情、出軌或特定關係。",
-      "未提供 video_analysis，不能聲稱節奏、演技、鏡位、剪輯、聲音或實際場景內容。",
-      "動作標籤僅能作為公開元素，不能推論發生順序與篇幅比重。"
-    ]
-  },
-  "recommendations": [],
-  "questions_answered": [
-    "這部作品的主要企劃切角是什麼？三好佑香的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？未提供可驗證劇情簡介，不能延伸描述人物身分、偷情、出軌或特定關係。"
-  ]
+  "audience_fit": {"for": ["偏好熟人關係與越界題材的讀者"], "not_for": ["需要完整逐日事件梗概的讀者"]},
+  "recommendations": [{"movie_id": "PRED-899", "relation_type": "same_studio", "reason": "同為 PREMIUM 且都有伴侶不在場時的越界；本片由多年親友照顧病人展開三天，PRED-899 是妻子同窗會重遇前男友的一夜，可依關係與時間前提選擇。", "shared_signals": ["PREMIUM", "伴侶不在場時的越界"], "contrast_signals": ["親友照顧三天與前男友同窗會一夜"]}],
+  "questions_answered": ["故事前提是什麼？女友外出期間，親友因男主角生病而前來照顧。", "國中是故事時間嗎？來源只說三人自國中起認識。"]
 }
