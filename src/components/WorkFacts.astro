@@ -76,11 +76,11 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
       <p class="eyebrow">WORK INFO</p>
       <h2 id="fact-sheet-title">完整作品資料</h2>
     </div>
-    <p>{hasOfficialFacts ? '資料整理自 CC18 作品頁，並以片商官方頁交叉核對；來源檔與官方欄位若有日期歧異，分列保存。' : '資料整理自 CC18 作品頁；若原始資料異動，以來源頁為準。'}</p>
+    <p>{hasOfficialFacts ? '資料整理自 CC18 作品頁與下列官方或商品資料來源；不同來源的日期分列保存。' : '資料整理自 CC18 作品頁；若原始資料異動，以來源頁為準。'}</p>
   </div>
   <dl class="fact-grid">
     <div><dt>番號</dt><dd class="mono-value">{review.data.id}</dd></div>
-    <div><dt>上片日期</dt><dd>{formatDate(review.data.releaseDate)}{review.data.sourceReleaseDateNote && <small class="fact-note">{review.data.sourceReleaseDateNote}</small>}{!review.data.sourceReleaseDateNote && siteDateDiffers && <small class="fact-note">CC18 來源檔日期，與片商官方日期分列保存</small>}</dd></div>
+    <div><dt>CC18 來源檔日期</dt><dd>{formatDate(review.data.releaseDate)}{review.data.sourceReleaseDateNote && <small class="fact-note">{review.data.sourceReleaseDateNote}</small>}{!review.data.sourceReleaseDateNote && siteDateDiffers && <small class="fact-note">與官方日期分列保存</small>}</dd></div>
     {displayedOfficialDates.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
     {hasPerformerNames && <div>
       <dt>演員</dt>
@@ -106,7 +106,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
   )}
   {officialSourceItems.length > 0 && (
     <div class="official-sources">
-      <p>官方欄位來源</p>
+      <p>官方或商品資料來源</p>
       <ul>
         {officialSourceItems.map((item) => (
           <li>

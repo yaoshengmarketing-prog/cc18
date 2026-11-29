@@ -1,0 +1,38 @@
+---
+import {officialFactsFor} from '../lib/official-facts';
+
+interface Work {catalog_code: string; release_date: string | null; href: string;}
+const {works, heading} = Astro.props as {works: Work[]; heading: string};
+const rows = works.map((work) => ({work, facts: officialFactsFor(work.catalog_code)}))
+  .filter(({facts}) => facts?.fetch_status === 'read' && facts.sources.length > 0);
+const formatDate = (value: string) => value.replaceAll('-', '/');
+---
+
+{rows.length > 0 && <section class="verified-work-comparison" aria-label={heading}>
+  <h2>{heading}</h2>
+  <p>只列本站已發布、且有已核對官方資料的作品。CC18 來源檔日期與官方版本日期分列；空白欄位不推測。</p>
+  <div class="comparison-scroll">
+    <table>
+      <thead><tr><th scope="col">本站評析</th><th scope="col">CC18 來源檔日期</th><th scope="col">官方日期</th><th scope="col">官方片長</th><th scope="col">導演</th><th scope="col">官方系列</th><th scope="col">核對來源</th></tr></thead>
+      <tbody>{rows.map(({work, facts}) => <tr>
+        <th scope="row"><a href={work.href}>{work.catalog_code}</a></th>
+        <td>{work.release_date ? formatDate(work.release_date) : '來源未列'}</td>
+        <td>{facts!.dates.map((date) => `${date.label} ${formatDate(date.value)}`).join('；') || (facts!.pending.includes('dates') ? '待核對' : '官方頁未列')}</td>
+        <td>{facts!.runtimes.map((runtime) => `${runtime.version} ${runtime.minutes} 分`).join('；') || (facts!.pending.includes('runtimes') ? '待核對' : '官方頁未列')}</td>
+        <td>{facts!.director_status === 'listed' ? facts!.director : facts!.director_status === 'unlisted' ? '官方頁未列' : '待核對'}</td>
+        <td>{facts!.series_status === 'listed' ? facts!.series : facts!.series_status === 'unlisted' ? '官方頁未列' : '待核對'}</td>
+        <td><a href={facts!.sources[0].url} target="_blank" rel="noopener noreferrer">{facts!.sources[0].label}</a><small>{formatDate(facts!.sources[0].checked_at)} 查核</small></td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+</section>}
+
+<style>
+  .verified-work-comparison { margin-block: 24px; }
+  .verified-work-comparison p { color: #68686f; }
+  .comparison-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; }
+  th, td { border-bottom: 1px solid #d7d7dc; padding: 10px; vertical-align: top; }
+  th { font-weight: 700; }
+  td small { display: block; color: #68686f; }
+</style>
