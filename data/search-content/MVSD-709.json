@@ -24,7 +24,15 @@
       "要求有可追溯的人物關係劇"
     ]
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "movie_id": "MVSD-708",
+      "relation_type": "same_performer",
+      "reason": "同演員、同片商；MVSD-708 從家庭與公司關係切入，本作集中在人物自述與單一主題。",
+      "shared_signals": ["深雪しおり", "M's Video"],
+      "contrast_signals": ["人物自述", "家庭與公司關係"]
+    }
+  ],
   "questions_answered": [
     "MVSD-709 的設定是什麼？深雪詩織的本人自述企劃",
     "適合誰？偏好單人主演與自述式宣傳",

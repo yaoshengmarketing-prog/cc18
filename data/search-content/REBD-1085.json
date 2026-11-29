@@ -24,7 +24,15 @@
       "若只要完全同一地點的外景，這份簡介提示有追加拍攝。"
     ]
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "movie_id": "START-650",
+      "relation_type": "same_performer",
+      "reason": "同為天神羽衣作品；本作按石垣島與東京兩地場景辨認，START-650 以女僕造型和主題展示辨認。",
+      "shared_signals": ["天神羽衣"],
+      "contrast_signals": ["兩地形象拍攝", "女僕造型與主題展示"]
+    }
+  ],
   "questions_answered": [
     "「REBD-1085｜石垣島之外，這次還有一個攝影棚」的公開設定從哪裡開始？",
     "對 REBD-1085 而言，哪項來源資訊會影響選擇或避開？"
