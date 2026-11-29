@@ -1,13 +1,23 @@
 import {parsePerformerStableId} from './performer-url.mjs';
 
+const ALIAS_SEO_PILOT_IDS = new Set([
+  'cc18.tv:actor:46711',
+  'cc18.tv:actor:44598',
+  'cc18.tv:actor:30283',
+  'cc18.tv:actor:44414',
+  'cc18.tv:actor:28382',
+]);
+export const isPerformerAliasSeoPilot = (id) => ALIAS_SEO_PILOT_IDS.has(id);
+
 const RECORD_STATUSES = new Set([
   'VERIFIED_TW_MARKET', 'VERIFIED_ORTHOGRAPHIC', 'SOURCE_NAME_UNCHANGED',
-  'SOURCE_TITLE_ALIAS_ONLY', 'SOURCE_ATTESTED', 'UNVERIFIED',
+  'SOURCE_TITLE_ALIAS_ONLY', 'SOURCE_ATTESTED', 'UNVERIFIED', 'SOURCE_NAME_FALLBACK',
 ]);
 const ALIAS_TYPES = new Set([
   'SOURCE_TITLE_ALIAS', 'OFFICIAL_JA_NAME', 'VERIFIED_TW_MARKET_NAME',
-  'VERIFIED_FORMER_STAGE_NAME',
+  'VERIFIED_FORMER_STAGE_NAME', 'ATTESTED_VARIANT',
 ]);
+const PILOT_ALIAS_TYPES = new Set(['OFFICIAL_JA_NAME', 'VERIFIED_FORMER_STAGE_NAME', 'ATTESTED_VARIANT']);
 const text = (value, label, {nullable = false} = {}) => {
   if (nullable && value === null) return null;
   if (typeof value !== 'string' || value.trim() === '') throw new Error(`${label} must be a non-empty string${nullable ? ' or null' : ''}`);
@@ -121,6 +131,18 @@ export const validatePerformerProfile = (profile, id) => {
   out.hip_cm = sourcedInt(profile.hip_cm, `${id} profile.hip_cm`);
   out.cup = sourcedText(profile.cup, `${id} profile.cup`);
   out.hobbies = sourcedList(profile.hobbies, `${id} profile.hobbies`);
+  if (profile.name_change) {
+    const change = profile.name_change;
+    const when = optionalDate(change.date, DATE_PATTERN, `${id} profile.name_change date`);
+    if (!when) throw new Error(`${id}: profile.name_change requires a date`);
+    out.name_change = {
+      date: when,
+      from: text(change.from, `${id} profile.name_change from`),
+      to: text(change.to, `${id} profile.name_change to`),
+      sources: change.sources.map((source, index) => profileSource(source, `${id} profile.name_change sources[${index}]`)),
+    };
+    if (!out.name_change.sources.length) throw new Error(`${id}: profile.name_change requires sources`);
+  }
   if (out.age && !profile.age?.source) throw new Error(`${id}: profile.age requires a source`);
   return out;
 };
@@ -132,6 +154,9 @@ export const validatePerformerLocalizationRecord = (record) => {
   const nameJa = text(record.name_ja, `${id} name_ja`, {nullable: true});
   const displayNameZhTw = text(record.display_name_zh_tw, `${id} display_name_zh_tw`, {nullable: true});
   if (!RECORD_STATUSES.has(record.verification_status)) throw new Error(`${id}: unsupported verification status`);
+  if (record.verification_status === 'SOURCE_NAME_FALLBACK' && nameJa !== null) {
+    throw new Error(`${id}: SOURCE_NAME_FALLBACK requires an unset name_ja`);
+  }
   if (displayNameZhTw !== null && !['VERIFIED_TW_MARKET', 'VERIFIED_ORTHOGRAPHIC'].includes(record.verification_status)) {
     throw new Error(`${id}: display_name_zh_tw is not backed by an approved verification status`);
   }
@@ -139,6 +164,14 @@ export const validatePerformerLocalizationRecord = (record) => {
     throw new Error(`${id}: source_references must be a non-empty array`);
   }
   if (!Array.isArray(record.aliases)) throw new Error(`${id}: aliases must be an array`);
+  if (record.source_name_variants !== undefined && !Array.isArray(record.source_name_variants)) {
+    throw new Error(`${id}: source_name_variants must be an array`);
+  }
+  const sourceNameVariants = (record.source_name_variants ?? []).map((name) => text(name, `${id} source name variant`));
+  if (sourceNameVariants.includes(sourceName) || new Set(sourceNameVariants).size !== sourceNameVariants.length) {
+    throw new Error(`${id}: source_name_variants must be distinct from the canonical source name and each other`);
+  }
+  const isPilot = isPerformerAliasSeoPilot(id);
   const aliasNames = new Map();
   const baseNames = [
     ['source_name', sourceName],
@@ -156,18 +189,26 @@ export const validatePerformerLocalizationRecord = (record) => {
     const displayAsPrimary = alias.display_as_primary ?? false;
     if (typeof displayAsPrimary !== 'boolean') throw new Error(`${id}: alias ${name} has invalid display_as_primary`);
     if (displayAsPrimary === true) throw new Error(`${id}: alias ${name} cannot be a primary display name`);
+    const trialAlias = alias.alias_seo_trial === true;
+    const hasProvenance = Array.isArray(alias.source_references) && alias.source_references.length > 0
+      && alias.source_references.every((ref) => typeof ref === 'string' && ref.trim() !== '');
+    if (trialAlias && (!PILOT_ALIAS_TYPES.has(type) || alias.searchable !== true || !hasProvenance)) {
+      throw new Error(`${id}: trial alias ${name} requires a supported type and searchable provenance`);
+    }
     const allowedBaseMirror = (type === 'OFFICIAL_JA_NAME' && equivalentName(name, nameJa))
       || (type === 'VERIFIED_TW_MARKET_NAME' && equivalentName(name, displayNameZhTw));
+    const allowedSourceMirror = trialAlias && ['OFFICIAL_JA_NAME', 'VERIFIED_FORMER_STAGE_NAME'].includes(type);
     for (const [field, baseName] of baseNames) {
       if (!equivalentName(name, baseName)) continue;
-      if (!allowedBaseMirror) throw new Error(`${id}: alias ${name} conflicts with ${field}`);
+      // A documented spelling can also be the source's exact credit, including an old name.
+      if (!allowedBaseMirror && !(field === 'source_name' && allowedSourceMirror)) {
+        throw new Error(`${id}: alias ${name} conflicts with ${field}`);
+      }
     }
     let schemaEligible = false;
     if (type === 'SOURCE_TITLE_ALIAS') {
       if (alias.verification_status !== 'SOURCE_ATTESTED' || alias.searchable !== true
-        || !Array.isArray(alias.source_references)
-        || alias.source_references.length === 0
-        || alias.source_references.some((ref) => typeof ref !== 'string' || ref.trim() === '')) {
+        || !hasProvenance) {
         throw new Error(`${id}: source-title alias requires attested, searchable, non-primary provenance`);
       }
     } else if (type === 'OFFICIAL_JA_NAME') {
@@ -184,7 +225,12 @@ export const validatePerformerLocalizationRecord = (record) => {
       if (alias.verification_status !== 'VERIFIED_TW_MARKET' || alias.searchable !== true) {
         throw new Error(`${id}: former stage name must remain searchable and non-primary`);
       }
+    } else if (type === 'ATTESTED_VARIANT') {
+      if (alias.verification_status !== 'SOURCE_ATTESTED' || alias.searchable !== true || !hasProvenance) {
+        throw new Error(`${id}: attested variant requires searchable, non-primary provenance`);
+      }
     }
+    if (isPilot || trialAlias) schemaEligible = isPilot && trialAlias;
     return {...alias, name, type, display_as_primary: displayAsPrimary, schema_eligible: schemaEligible};
   });
   const primaryDisplayName = displayNameZhTw ?? nameJa ?? sourceName;
@@ -192,8 +238,10 @@ export const validatePerformerLocalizationRecord = (record) => {
   const addSchemaName = (name) => {
     if (name && name !== primaryDisplayName && !schemaNames.includes(name)) schemaNames.push(name);
   };
-  addSchemaName(nameJa);
-  addSchemaName(sourceName);
+  if (!isPilot) {
+    addSchemaName(nameJa);
+    addSchemaName(sourceName);
+  }
   for (const alias of aliases) if (alias.schema_eligible) addSchemaName(alias.name);
   return {
     ...record,
@@ -201,6 +249,7 @@ export const validatePerformerLocalizationRecord = (record) => {
     name_ja: nameJa,
     display_name_zh_tw: displayNameZhTw,
     aliases,
+    source_name_variants: sourceNameVariants,
     primary_display_name: primaryDisplayName,
     schema_alternate_names: schemaNames,
   };
@@ -222,10 +271,15 @@ export const resolvePerformerDisplayRecord = ({stablePerformerId, sourceName, lo
   const canonicalSourceName = text(sourceName, `${stablePerformerId} source_name`);
   const localized = localizations.get(stablePerformerId);
   if (localized) {
-    if (localized.source_name !== canonicalSourceName) {
-      throw new Error(`${stablePerformerId}: localization source_name differs from the source relation`);
+    if (localized.source_name === canonicalSourceName) return localized;
+    if (localized.source_name_variants?.includes(canonicalSourceName)) {
+      return {
+        ...localized,
+        source_name: canonicalSourceName,
+        primary_display_name: localized.display_name_zh_tw ?? localized.name_ja ?? canonicalSourceName,
+      };
     }
-    return localized;
+    throw new Error(`${stablePerformerId}: localization source_name differs from the source relation`);
   }
   return {
     source_actor_id: stablePerformerId,

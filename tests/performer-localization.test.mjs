@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {buildPerformerLocalizationMap, resolvePerformerDisplayRecord, validatePerformerLocalizationRecord} from '../src/lib/performer-localization-policy.mjs';
+import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 
 const readJson = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), 'utf8'));
 const approvedDisplays = new Map([
@@ -8,6 +10,13 @@ const approvedDisplays = new Map([
   ['cc18.tv:actor:25064', '鷲尾芽衣'],
   ['cc18.tv:actor:28722', '淺野心'],
   ['cc18.tv:actor:25389', '七森莉莉'],
+]);
+const pilotAliases = new Map([
+  ['cc18.tv:actor:46711', ['美咲園香', ['美咲そのか', '美咲園花']]],
+  ['cc18.tv:actor:44598', ['櫻由乃', ['桜ゆの', '櫻夕乃']]],
+  ['cc18.tv:actor:30283', ['虹村由美', ['虹村ゆみ', '虹村優美']]],
+  ['cc18.tv:actor:44414', ['花宮京子', ['花宮きょうこ', '花宫京子']]],
+  ['cc18.tv:actor:28382', ['小日向美優', ['小日向みゆう', '清原みゆう', '清原美優']]],
 ]);
 const sourceTitleAliases = new Map([
   ['一之瀨蘭', {actorId: 'cc18.tv:actor:27185', sourceRef: 'data/source-records/DSOD-006.json'}],
@@ -44,23 +53,65 @@ test('published performer relations accept optional localization without weakeni
   const publishedMasters = await Promise.all(index.entries
     .filter(({is_published: isPublished, is_demo: isDemo}) => isPublished && !isDemo)
     .map(({master_path: path}) => readJson(path)));
-  const relationIds = publishedMasters.flatMap((master) => (
-    master.source.performer_relations.map(({stable_source_id: id}) => id)
-  ));
-  const expectedIds = [...new Set(relationIds)].sort();
+  const namesById = new Map();
+  for (const master of publishedMasters) {
+    for (const {stable_source_id: id, source_name: name} of master.source.performer_relations) {
+      const names = namesById.get(id) ?? new Set();
+      names.add(name);
+      namesById.set(id, names);
+    }
+  }
+  const expectedIds = [...namesById.keys()].sort();
   const ids = localization.performers.map(({source_actor_id: id}) => id);
   assert.equal(new Set(ids).size, ids.length);
   assert.deepEqual(ids.filter((id) => !expectedIds.includes(id)), []);
+  for (const record of localization.performers) {
+    const names = namesById.get(record.source_actor_id);
+    assert.ok(names.has(record.source_name), record.source_actor_id);
+    assert.deepEqual(new Set([record.source_name, ...(record.source_name_variants ?? [])]), names);
+  }
   for (const id of expectedIds) assert.match(id, /^cc18\.tv:actor:[1-9][0-9]*$/);
   assert.notEqual('cc18.tv:actor:3', 'cc18.tv:tag:3');
 });
 
-test('only the four approved Traditional Chinese display names are projected', async () => {
+test('only legacy approvals and the five trial displays project Traditional Chinese names', async () => {
   const localization = await readJson('data/localization/performers-zh-tw.json');
   const actual = new Map(localization.performers
     .filter(({display_name_zh_tw: displayName}) => displayName !== null)
     .map(({source_actor_id: id, display_name_zh_tw: displayName}) => [id, displayName]));
-  assert.deepEqual(actual, approvedDisplays);
+  assert.deepEqual(actual, new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]));
+});
+
+test('only the five pilot performers project the approved trial aliases to their pages and works', async () => {
+  const catalog = await loadPerformerCatalog();
+  const localizations = buildPerformerLocalizationMap(await readJson('data/localization/performers-zh-tw.json'));
+  for (const [id, [name, aliases]] of pilotAliases) {
+    const performer = catalog.performers.find(({stable_performer_id: stableId}) => id === stableId);
+    assert.equal(performer.primary_display_name, name);
+    assert.deepEqual(performer.schema_alternate_names, aliases);
+    assert.deepEqual(localizations.get(id).aliases.filter((alias) => alias.schema_eligible).map((alias) => alias.name), aliases);
+  }
+  for (const {performers} of catalog.ordered_performers_by_work) {
+    for (const performer of performers) {
+      assert.deepEqual(performer.pilot_alias_names, pilotAliases.get(performer.stable_performer_id)?.[1]);
+    }
+  }
+  const nameChange = catalog.performers.find(({stable_performer_id: id}) => id === 'cc18.tv:actor:28382').profile.name_change;
+  assert.equal(nameChange.date, '2024-10-08');
+  assert.equal(nameChange.from, '清原みゆう／清原美優');
+  assert.equal(nameChange.to, '小日向みゆう／小日向美優');
+  assert.equal(nameChange.sources.length, 2);
+
+  const nonPilot = localizations.get('cc18.tv:actor:13845');
+  assert.ok(nonPilot.aliases.some((alias) => alias.name === '新村晶' && alias.searchable));
+  assert.deepEqual(nonPilot.schema_alternate_names, []);
+  const resolveSource = (sourceName) => resolvePerformerDisplayRecord({stablePerformerId: nonPilot.source_actor_id, sourceName, localizations});
+  assert.equal(resolveSource('新村晶').primary_display_name, '新村晶');
+  assert.throws(() => resolveSource('新村あかり'), /differs from the source relation/u);
+  assert.throws(() => validatePerformerLocalizationRecord({
+    ...nonPilot,
+    aliases: [{...nonPilot.aliases.find((alias) => alias.name === '新村晶'), source_references: []}],
+  }), /requires a supported type and searchable provenance/u);
 });
 
 test('source-attested title aliases are searchable but never formal display names', async () => {
