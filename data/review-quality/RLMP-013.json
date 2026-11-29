@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "RLMP-013",
-  "review_sha256": "cad156e2fdf0558e967313e37b09992f2e5c9f94288b5d89d602704e072f41c8",
+  "review_sha256": "d3090c87b9a60db9298f70b962822cd4ddb52eb950c13537f051627833745861",
   "selected_thesis": "媽媽排球隊的兩天一夜集訓",
   "title_basis": {
     "performer": "推川悠里、九井珠奈緒、雨宮響",
@@ -36,6 +36,12 @@
       "basis": "public_source",
       "signal": "data/source-records/RLMP-013.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁（https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=rlmp013/，2026-11-29 核對）：官方發售日 2026-09-08；官方頁版本片長 115 分鐘；導演 ジェミニ",
+      "supports": "作品資料中的官方發售日、版本片長及導演狀態",
       "observation_refs": []
     }
   ],
