@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HUNTC-659",
-  "review_sha256": "4f4fa34216f7670c55c76d202687c8208b6f1437a32b7cb925572645e5976e1c",
-  "selected_thesis": "來源將溫泉搓背活動、服裝變化與服務升級連成企劃。",
+  "review_sha256": "60bc9ea21a76826b025f0adc95eb5eee4fe99cdbd4ccf9410d6f854230ee7b64",
+  "selected_thesis": "只在能接受學生稱謂與旅館服務題材時考慮；若需要清楚年齡與具名演員資料，來源未提供。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -40,69 +40,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "在地區志工活動中，雖然只有一天限定，但據說會有女學生在溫泉旅館幫您搓背。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "HUNTC-659 的來源標題與演員、片商欄",
+      "supports": "來源以溫泉旅館的地區志工搓背隊為設定，服務內容從搓背逐漸延伸。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "只好換上制服，接著甚至只圍著一條浴巾幫您搓背，甚至陪您一起泡溫泉、幫您斟酒，服務內容逐漸升級！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "在地區志工活動中，雖然只有一天限定，但據說會有女學生在溫泉旅館幫您搓背。起初她們穿著體育服，但被潑水後變得全身濕透！只好換上制服，接著甚至只圍著一條浴巾幫您搓背，甚至陪您一起泡溫泉、幫您斟酒，服務內容逐漸升級！泡完溫泉後，竟然還會幫您做淋巴",
+      "supports": "文案只稱參與者為女學生，沒有明定學制或年齡，不能由制服與體育服推斷身分。旅館場景與服務逐步加碼，是能由來源辨認的企劃安排。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "泡完溫泉後，竟然還會幫您做淋巴按摩，真是令人驚訝！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "series：あなたのお背中を流します",
-      "supports": "這項可追溯來源訊號支持文章以「あなたのお背中を流します」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "setting：學生設定",
-      "supports": "這項可追溯來源訊號支持文章以「學生設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "setting：溫泉場景",
-      "supports": "這項可追溯來源訊號支持文章以「溫泉場景」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：あなたのお背中を流します",
-      "supports": "這項可追溯來源訊號支持文章以「あなたのお背中を流します」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：學生妹",
-      "supports": "這項可追溯來源訊號支持文章以「學生妹」作為選片辨識與標題依據。",
+      "signal": "來源檔日期 2026-09-18；系列 あなたのお背中を流します",
+      "supports": "作品資料；日期類型待核實",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-19T16:00:00.000Z"
