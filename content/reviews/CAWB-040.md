@@ -31,7 +31,7 @@ selectionScores:
     reason: "住戶失序、房東登門與暴力前提交代清楚。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期與簡介有紀錄，片長與影像未核。"
+    reason: "演員、片商、日期與簡介有紀錄，官方 DVD 版片長已核實，影像未核。"
   performerDistinctiveness:
     score: 8
     reason: "同演員 DSOD-060 的熟人入侵與本作房東權力不同。"
@@ -79,4 +79,6 @@ featured: false
 
 ### 資料來源與材料範圍
 
-來源紀錄列出番號 CAWB-040、彩月七緒、片商 kawaii，日期欄為 2026 年 10 月 2 日；日期類型與片長未核。本文依據 [CAWB-040 來源頁](https://cc18.tv/player.php?uuid=tRXjslASCe4&cat=19)與 [DSOD-060 來源頁](https://cc18.tv/player.php?uuid=tCZj6MhUBcq&cat=19)的本站快照，比較兩份簡介及已核對的同演員關係，未使用影片抽樣。文案如何分配責任是編輯判讀，無法據此判定成片是否認同、反省或改寫這套敘事；四項分數的評法見[編輯方法](/method/)。
+來源紀錄列出番號 CAWB-040、彩月七緒、片商 kawaii，日期欄為 2026 年 10 月 2 日；來源檔日期類型未核；官方 DVD 版片長已核。本文依據 [CAWB-040 來源頁](https://cc18.tv/player.php?uuid=tRXjslASCe4&cat=19)與 [DSOD-060 來源頁](https://cc18.tv/player.php?uuid=tCZj6MhUBcq&cat=19)的本站快照，比較兩份簡介及已核對的同演員關係，未使用影片抽樣。文案如何分配責任是編輯判讀，無法據此判定成片是否認同、反省或改寫這套敘事；四項分數的評法見[編輯方法](/method/)。
+
+官方資料核對：[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB040)（查核日 2026-11-29）列出官方發售日 2026-10-06、DVD版 120 分鐘；導演：ラムチョップ。

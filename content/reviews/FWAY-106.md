@@ -32,7 +32,7 @@ selectionScores:
     reason: "題名及簡介支持「木村愛心的形象展示企劃」，主題可辨。"
   dataCompleteness:
     score: 7
-    reason: "身分、發行日與標籤可核對；系列及片長未提供。"
+    reason: "來源身分與標籤可核對；FANZA 商品頁列官方發售日與官方頁片長，導演及系列仍待核。"
   performerDistinctiveness:
     score: 5
     reason: "本站尚無其他可確認的同演員條目。"
@@ -80,4 +80,4 @@ shortBodyReason: "FWAY-106 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-FWAY-106 由fair＆way收錄，出演者：木村愛心；來源未列系列名稱。來源檔的日期原值為 2026-09-04，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=3XVggCHTzbP&cat=19)及[本站方法](/method/)可供核對。
+FWAY-106 由fair＆way收錄，出演者：木村愛心；來源未列系列名稱。來源檔日期原值為 2026-09-04（類型未標明）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=fway106/)列官方發售日 2026-09-08、官方頁片長 110 分鐘；導演與官方系列欄仍待核。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=3XVggCHTzbP&cat=19)及[本站方法](/method/)可供核對。

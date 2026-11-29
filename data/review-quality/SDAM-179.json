@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SDAM-179",
-  "review_sha256": "f662b8229fd6044e9be6584e03157fd35b2cb6438238f810a6e57ae91b58b42f",
+  "review_sha256": "bc2b1accb7ad9796ccb6ed3168d89648bb46c76bf0a16921f479c306e1b90b92",
   "selected_thesis": "山田さち的來源宣傳用 24 歲、負債與搬遷目標串起出道動機；財務經歷尚無獨立核實。",
   "title_basis": {
     "performer": "山田さち",
@@ -54,6 +54,12 @@
       "basis": "public_source",
       "signal": "data/source-records/SDAM-179.json:actress,studio,series,source_tags,release_date",
       "supports": "來源演員欄記山田さち，標題另有山田幸寫法，片商為 SOD。",
+      "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "SOD 官方作品頁：官方出品日 2026-08-25；官方頁版本片長 154 分鐘；導演：うめごりら",
+      "supports": "官方欄位與本站來源檔日期分列；核對日期 2026-11-29；https://sod-select.com/video/30403",
       "observation_refs": []
     }
   ],

@@ -44,14 +44,14 @@ editorialTagIds:
   - relationship-shift
   - showcase-format
 modifiedAt: 2026-11-29
-shortBodyReason: "家教與畢業期限有來源前提，但缺乏可核對的同演員比較與版本欄位，故正文保持精簡。"
+shortBodyReason: "家教與畢業期限有來源前提，但缺乏可核對的同演員比較，故正文保持精簡。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "白石るな飾演前藝人家庭教師流菜，可由原題或簡介確認。"
   dataCompleteness:
     score: 6
-    reason: "IPZZ-944有來源日期與身分資料，版本資料仍待核。"
+    reason: "IPZZ-944 有來源日期與身分資料，DVD 版片長與官方發售日已核。"
   performerDistinctiveness:
     score: 6
     reason: "家教與畢業期限尚無充分同演員對照。"
@@ -79,3 +79,7 @@ featured: false
 ## 作品資料與出處
 
 番號亦可寫作 IPZZ944。來源檔日期 2026-09-04，官方發售日 2026-09-08；演員：白石るな；片商：IDEA POCKET；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=BWV3egnLk1H&cat=19)，查核方法見[本站說明](/method/)。
+
+## 官方資料核對
+
+本站來源檔日期 2026-09-04 與官方發售日 2026-09-08 分別記錄；DVD 版片長 150 分鐘；官方頁未列導演。資料依[官方作品頁](https://ideapocket.com/works/detail/IPZZ944)核對。

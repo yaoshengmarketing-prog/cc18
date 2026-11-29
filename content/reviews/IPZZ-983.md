@@ -53,7 +53,7 @@ selectionScores:
     reason: "豪客聲稱花了大筆錢，因遭拒絕交往並被封鎖而威脅酒廊小姐。"
   dataCompleteness:
     score: 7
-    reason: "來源有簡介和基本資料；片長未列。"
+    reason: "來源有簡介和基本資料；官方頁已列 DVD 片長。"
   performerDistinctiveness:
     score: 5
     reason: "站內缺少可核實的同演員近例。"
@@ -73,7 +73,7 @@ IPZZ-983 是 IDEA POCKET 收錄瀬緒凛的作品。豪客聲稱花了大筆錢�
 
 ## 作品資料與出處
 
-番號 IPZZ-983（IPZZ983、ipzz-983）；演員：瀬緒凛；片商：IDEA POCKET。來源未列系列。本站來源檔日期 2026-10-02，日期類型未核實；片長未列。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=AGOkv9pG1fv&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。 其他瀬緒凛的站內作品可由[演員索引](/actresses/)查找。
+番號 IPZZ-983（IPZZ983、ipzz-983）；演員：瀬緒凛；片商：IDEA POCKET。來源未列系列。本站來源檔日期 2026-10-02，日期類型未核實；來源檔未列片長。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=AGOkv9pG1fv&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。 其他瀬緒凛的站內作品可由[演員索引](/actresses/)查找。
 
 ## 適合與不適合
 
@@ -83,3 +83,7 @@ IPZZ-983 是 IDEA POCKET 收錄瀬緒凛的作品。豪客聲稱花了大筆錢�
 ## 選片資料評分
 
 四項分數依公開資料評估，不代表觀看品質。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-10-02（日期類型未核實）；官方發售日 2026-10-06；DVD 片長 120 分鐘；導演 トレンディ山口。以上依[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ983)（2026-11-29 核對）。

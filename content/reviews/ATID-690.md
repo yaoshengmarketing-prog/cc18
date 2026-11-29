@@ -29,7 +29,7 @@ selectionScores:
     reason: "電話、指控與妻子的反應形成清楚前提。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商與日期有紀錄，和解條件及片長未提供。"
+    reason: "演員、片商與日期有紀錄，和解條件未提供；官方 DVD 片長已核實。"
   performerDistinctiveness:
     score: 7
     reason: "妃光莉單人列名，角色起點清楚，未作同演員比較。"
@@ -82,4 +82,6 @@ ATID-690 的來源簡介先寫妻子接到電話，得知丈夫大城大輔被�
 
 ## 作品資料與出處
 
-來源紀錄列番號 ATID-690、演員妃光莉、片商 ATTACKERS；日期欄是 2026 年 10 月 30 日，本站未核實它是發售日或配信日，片長也未提供。本文依據[本作來源頁](https://cc18.tv/player.php?uuid=boYlqUY5s86&cat=19)及[ATID-666 來源頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)的本站快照分析宣傳前提，未使用影片抽樣。四項分數的用途見[編輯方法](/method/)。
+來源檔日期 2026-10-30（日期類型未核實）；官方發售日 2026-11-03；DVD片長 130 分鐘；官方導演／監督 大谷卓生。[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ATID690)與來源檔日期分列，兩者不合併。
+
+來源紀錄列番號 ATID-690、演員妃光莉、片商 ATTACKERS；日期欄是 2026 年 10 月 30 日，本站未核實它是發售日或配信日，來源檔未列片長。本文依據[本作來源頁](https://cc18.tv/player.php?uuid=boYlqUY5s86&cat=19)及[ATID-666 來源頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)的本站快照分析宣傳前提，未使用影片抽樣。四項分數的用途見[編輯方法](/method/)。
