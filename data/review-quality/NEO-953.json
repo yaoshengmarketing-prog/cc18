@@ -1,83 +1,41 @@
 {
   "schema_version": 1,
   "id": "NEO-953",
-  "review_sha256": "4d70a957d3327555777e43cfd74520c89c6065caf8b75134bc68d01de44452eb",
-  "selected_thesis": "簡介列出美容師、看護和女僕裝扮，角色變化比故事脈絡更明確。",
+  "review_sha256": "e3b804bd17dbab8c280def026d82018dcf148f8369b704daf24bde1d139c626b",
+  "selected_thesis": "涼花胡桃的多職業扮裝",
   "title_basis": {
     "performer": "涼花胡桃",
     "signals": [
       {
-        "type": "performer",
-        "value": "涼花胡桃",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "唾とオシッコで溺死したい",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "涼花胡桃的多職業扮裝",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "涼花胡桃",
-    "presentation_feature": "唾とオシッコで溺死したい",
-    "editorial_judgment": "簡介列出美容師、看護和女僕裝扮，角色變化比故事脈絡更明確。",
+    "primary_theme": "涼花胡桃的多職業扮裝",
+    "presentation_feature": "涼花胡桃的多職業扮裝",
+    "editorial_judgment": "來源簡介列出美容師、看護與眼鏡女僕等造型，讓涼花胡桃在同一部中以不同職業形象出現。",
     "source_keywords": [
-      "涼花胡桃",
-      "唾とオシッコで溺死したい",
-      "高畫質"
+      "涼花胡桃的多職業扮裝"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：涼花胡桃",
-      "supports": "這項可追溯來源訊號支持文章以「涼花胡桃」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NEO-953.json:title",
+      "supports": "來源標題支持辨認 NEO-953 與涼花胡桃的多職業扮裝。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：唾とオシッコで溺死したい",
-      "supports": "這項可追溯來源訊號支持文章以「唾とオシッコで溺死したい」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NEO-953.json:description",
+      "supports": "來源簡介支持本文對涼花胡桃的多職業扮裝的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：唾とオシッコで溺死したい",
-      "supports": "這項可追溯來源訊號支持文章以「唾とオシッコで溺死したい」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：淫語",
-      "supports": "這項可追溯來源訊號支持文章以「淫語」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NEO-953.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

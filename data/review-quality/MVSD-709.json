@@ -1,59 +1,41 @@
 {
   "schema_version": 1,
   "id": "MVSD-709",
-  "review_sha256": "46ee686aff0d1474e3cf68a6166471a2e93474aa268fa51fa84b85a8860e9b76",
-  "selected_thesis": "深雪しおり的人妻角色由自己提出期待作為題材入口",
+  "review_sha256": "bd40b1f1c9f7af681cc9f8146c18772b022b9111f6757d5986b7af495d948406",
+  "selected_thesis": "深雪詩織的本人自述企劃",
   "title_basis": {
     "performer": "深雪しおり",
     "signals": [
       {
-        "type": "performer",
-        "value": "深雪しおり",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "這位貴婦人__肛門狂熱",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "value": "深雪詩織的本人自述企劃",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "深雪しおり",
-    "presentation_feature": "這位貴婦人__肛門狂熱",
-    "editorial_judgment": "比較同演員兩作的情節起點，說明角色的期待與外來報復如何形成不同的選片線索；不將宣傳設定當成成片評價。",
+    "primary_theme": "深雪詩織的本人自述企劃",
+    "presentation_feature": "深雪詩織的本人自述企劃",
+    "editorial_judgment": "來源文案讓深雪詩織以第一人稱說明參演動機，並把貴婦形象與單一身體主題放在一起。",
     "source_keywords": [
-      "深雪しおり",
-      "這位貴婦人__肛門狂熱",
-      "高畫質",
-      "獨家配信"
+      "深雪詩織的本人自述企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
       "signal": "data/source-records/MVSD-709.json:title",
-      "supports": "來源標題支持以 MVSD-709 識別本作與主要題材。",
+      "supports": "來源標題支持辨認 MVSD-709 與深雪詩織的本人自述企劃。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/MVSD-709.json:description",
-      "supports": "來源簡介支持本文對「深雪しおり的人妻角色由自己提出期待作為題材入口」的判讀。",
+      "supports": "來源簡介支持本文對深雪詩織的本人自述企劃的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MVSD-709.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/MVSD-709.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

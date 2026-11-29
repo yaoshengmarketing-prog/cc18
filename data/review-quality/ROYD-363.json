@@ -1,59 +1,41 @@
 {
   "schema_version": 1,
   "id": "ROYD-363",
-  "review_sha256": "f81e587c625395dc102bff5ff4f4a159b0d4222bb2a48252bfb06235179e500f",
-  "selected_thesis": "百永さりな的會計女職員與金髮來客是同一角色的雙重身分",
+  "review_sha256": "1f039db5856d74167a0f5c15573a5c5c58ff38e1bf1d371b9e44d1a1d9554d58",
+  "selected_thesis": "金髮外送員的會計職員身分",
   "title_basis": {
     "performer": "百永さりな",
     "signals": [
       {
-        "type": "performer",
-        "value": "百永さりな",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "デリヘルを呼ぶと",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "series",
-        "value": "デリヘルを呼ぶと…",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "辣妹風格",
-        "source_field": "safe_signals"
+        "value": "金髮外送員的會計職員身分",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "百永さりな",
-    "presentation_feature": "デリヘルを呼ぶと",
-    "editorial_judgment": "比較兩份公開簡介如何安排職場角色、資訊落差與被肯定的理由，據此區分選片期待。",
+    "primary_theme": "金髮外送員的會計職員身分",
+    "presentation_feature": "金髮外送員的會計職員身分",
+    "editorial_judgment": "來源故事先寫男主角在公司受挫，夜晚遇到一位似乎了解他處境的金髮外送員，之後才發現她其實是公司會計同事。",
     "source_keywords": [
-      "百永さりな",
-      "デリヘルを呼ぶと",
-      "デリヘルを呼ぶと…",
-      "辣妹風格"
+      "金髮外送員的會計職員身分"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
       "signal": "data/source-records/ROYD-363.json:title",
-      "supports": "來源標題支持以 ROYD-363 識別本作與主要題材。",
+      "supports": "來源標題支持辨認 ROYD-363 與金髮外送員的會計職員身分。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/ROYD-363.json:description",
-      "supports": "來源簡介支持本文對「百永さりな的會計女職員與金髮來客是同一角色的雙重身分」的判讀。",
+      "supports": "來源簡介支持本文對金髮外送員的會計職員身分的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/ROYD-363.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/ROYD-363.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

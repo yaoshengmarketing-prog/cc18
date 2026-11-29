@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "PRIAN-055",
-  "review_sha256": "147d92346ca716e2fcdd93bb4a0c0f132ed4f12128574c3e56d89ed9ffb27eb8",
-  "selected_thesis": "從印象寫真與避暑地設定辨識作品，對照同演員較強調人物衝突的企劃。",
+  "review_sha256": "60fad68c573232a9a32adeed3c592ad4af1b64a4029f1c9d5a1a6fdf6901a95e",
+  "selected_thesis": "清宮仁愛的避暑地寫真",
   "title_basis": {
     "performer": "清宮仁愛",
     "signals": [
       {
-        "type": "performer",
-        "value": "清宮仁愛",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "清宮仁愛/Unveil",
+        "value": "清宮仁愛的避暑地寫真",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "清宮仁愛",
-    "presentation_feature": "清宮仁愛/Unveil",
-    "editorial_judgment": "來源資料可確認本作以「清宮仁愛/Unveil」作為主要作品線索。",
+    "primary_theme": "清宮仁愛的避暑地寫真",
+    "presentation_feature": "清宮仁愛的避暑地寫真",
+    "editorial_judgment": "來源將清宮仁愛的身形資料與初夏避暑地拍攝並列，主題更接近人體藝術寫真而非虛構故事。",
     "source_keywords": [
-      "清宮仁愛",
-      "清宮仁愛/Unveil",
-      "高畫質",
-      "AV女優片"
+      "清宮仁愛的避暑地寫真"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：清宮仁愛",
-      "supports": "這項可追溯來源訊號支持文章以「清宮仁愛」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PRIAN-055.json:title",
+      "supports": "來源標題支持辨認 PRIAN-055 與清宮仁愛的避暑地寫真。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PRIAN-055.json:description",
+      "supports": "來源簡介支持本文對清宮仁愛的避暑地寫真的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：清宮仁愛/Unveil",
-      "supports": "這項可追溯來源訊號支持文章以「清宮仁愛/Unveil」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：印象寫真",
-      "supports": "這項可追溯來源訊號支持文章以「印象寫真」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PRIAN-055.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

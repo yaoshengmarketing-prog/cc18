@@ -1,83 +1,41 @@
 {
   "schema_version": 1,
   "id": "NHDTC-253",
-  "review_sha256": "abf91c97389877450175627e90f289e40d45ee94f038d4c74e51f76b5da96891",
-  "selected_thesis": "公寓的門禁預期與業者男子進入公共區域形成來源故事的核心反差。",
+  "review_sha256": "ebe0d86a35785e24f5109b66e99890ab7f4541bc5806b737114a6081d71ca2e0",
+  "selected_thesis": "女性公寓的保全破口",
   "title_basis": {
     "performer": null,
     "signals": [
       {
-        "type": "series",
-        "value": "女性専用マンション羞恥",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "act_or_position",
-        "value": "騎乘位",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "女性公寓的保全破口",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "女性専用マンション羞恥",
-    "presentation_feature": "高畫質",
-    "editorial_judgment": "公寓的門禁預期與業者男子進入公共區域形成來源故事的核心反差。",
+    "primary_theme": "女性公寓的保全破口",
+    "presentation_feature": "女性公寓的保全破口",
+    "editorial_judgment": "來源簡介將一名戴眼鏡的住戶放在女性專用公寓，入侵者則利用業者身分與自動門禁進入。",
     "source_keywords": [
-      "女性専用マンション羞恥",
-      "高畫質",
-      "騎乘位"
+      "女性公寓的保全破口"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "series：女性専用マンション羞恥",
-      "supports": "這項可追溯來源訊號支持文章以「女性専用マンション羞恥」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NHDTC-253.json:title",
+      "supports": "來源標題支持辨認 NHDTC-253 與女性公寓的保全破口。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NHDTC-253.json:description",
+      "supports": "來源簡介支持本文對女性公寓的保全破口的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：女性専用マンション羞恥",
-      "supports": "這項可追溯來源訊號支持文章以「女性専用マンション羞恥」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：女性專用公寓羞恥2",
-      "supports": "這項可追溯來源訊號支持文章以「女性專用公寓羞恥2」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：爽到翻掉的樸素女孩",
-      "supports": "這項可追溯來源訊號支持文章以「爽到翻掉的樸素女孩」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NHDTC-253.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

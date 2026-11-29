@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "RLMP-013",
-  "review_sha256": "034fd33b6252c8d95f10145d3f0cdcb37db0781a879a8040522c7573d4d65a11",
-  "selected_thesis": "來源資料可確認本作以「完成」作為主要作品線索。",
+  "review_sha256": "cad156e2fdf0558e967313e37b09992f2e5c9f94288b5d89d602704e072f41c8",
+  "selected_thesis": "媽媽排球隊的兩天一夜集訓",
   "title_basis": {
     "performer": "推川悠里、九井珠奈緒、雨宮響",
     "signals": [
       {
-        "type": "performer",
-        "value": "推川悠里",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "完成",
+        "value": "媽媽排球隊的兩天一夜集訓",
         "source_field": "title"
-      },
-      {
-        "type": "performer",
-        "value": "九井珠奈緒",
-        "source_field": "actress"
-      },
-      {
-        "type": "performer",
-        "value": "雨宮響",
-        "source_field": "actress"
       }
     ],
-    "primary_theme": "推川悠里",
-    "presentation_feature": "完成",
-    "editorial_judgment": "來源資料可確認本作以「完成」作為主要作品線索。",
+    "primary_theme": "媽媽排球隊的兩天一夜集訓",
+    "presentation_feature": "媽媽排球隊的兩天一夜集訓",
+    "editorial_judgment": "來源把巨乳媽媽排球隊安排在體育館的兩天一夜集訓，教練離開後發生群體脅迫事件。",
     "source_keywords": [
-      "推川悠里",
-      "完成",
-      "九井珠奈緒",
-      "雨宮響"
+      "媽媽排球隊的兩天一夜集訓"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：推川悠里",
-      "supports": "這項可追溯來源訊號支持文章以「推川悠里」作為選片辨識與標題依據。",
+      "signal": "data/source-records/RLMP-013.json:title",
+      "supports": "來源標題支持辨認 RLMP-013 與媽媽排球隊的兩天一夜集訓。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：九井珠奈緒",
-      "supports": "這項可追溯來源訊號支持文章以「九井珠奈緒」作為選片辨識與標題依據。",
+      "signal": "data/source-records/RLMP-013.json:description",
+      "supports": "來源簡介支持本文對媽媽排球隊的兩天一夜集訓的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：雨宮響",
-      "supports": "這項可追溯來源訊號支持文章以「雨宮響」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：完成",
-      "supports": "這項可追溯來源訊號支持文章以「完成」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
+      "signal": "data/source-records/RLMP-013.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
