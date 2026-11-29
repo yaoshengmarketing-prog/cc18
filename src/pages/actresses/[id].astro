@@ -116,9 +116,6 @@ const profileEvents = profile ? [
 ].filter(Boolean) as Array<{when: string; precision: string; text: string; sources: ProfileSource[]}> : [];
 const hasOfficialBio = Boolean(profile && (profile.birth_date || profile.age || profile.birthplace || profile.height_cm || profile.bust_cm || profile.waist_cm || profile.hip_cm || profile.cup || profile.hobbies));
 const hasProfile = Boolean(profile && (profile.name_ja || profile.name_romaji || profileEvents.length || profile.exclusive_studio || hasOfficialBio));
-const credit = (source: ProfileSource) => (
-  <>資料取自{source.label}（<a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a>）</>
-);
 const formatBirthDate = (value: string) => value.replace(/^(\d{4})-0?(\d{1,2})-0?(\d{1,2})$/u, '$1年$2月$3日');
 
 const structuredData = [
@@ -189,23 +186,23 @@ const structuredData = [
       <dl class="performer-profile-facts">
         {(profile.name_ja || profile.name_romaji) && <div>
           <dt>日文名／羅馬字</dt>
-          <dd><span lang="ja">{profile.name_ja ?? '待確認'}</span>{profile.name_romaji && <> ／ {profile.name_romaji}</>}{profile.name_source && <> {credit(profile.name_source)}</>}</dd>
+          <dd><span lang="ja">{profile.name_ja ?? '待確認'}</span>{profile.name_romaji && <> ／ {profile.name_romaji}</>}{profile.name_source && <span class="profile-credit"> 資料取自{profile.name_source.label}（<a href={profile.name_source.url} rel="noopener noreferrer" target="_blank">{profile.name_source.label}</a>）</span>}</dd>
         </div>}
         {profile.birth_date && <div>
           <dt>生日</dt>
-          <dd>{formatBirthDate(profile.birth_date.value)} {credit(profile.birth_date.source)}</dd>
+          <dd>{formatBirthDate(profile.birth_date.value)} <span class="profile-credit">資料取自{profile.birth_date.source.label}（<a href={profile.birth_date.source.url} rel="noopener noreferrer" target="_blank">{profile.birth_date.source.label}</a>）</span></dd>
         </div>}
         {profile.age && <div>
           <dt>年齡</dt>
-          <dd>{profile.age.value} 歲 {credit(profile.age.source)}</dd>
+          <dd>{profile.age.value} 歲 <span class="profile-credit">資料取自{profile.age.source.label}（<a href={profile.age.source.url} rel="noopener noreferrer" target="_blank">{profile.age.source.label}</a>）</span></dd>
         </div>}
         {profile.birthplace && <div>
           <dt>出身地</dt>
-          <dd>{profile.birthplace.value} {credit(profile.birthplace.source)}</dd>
+          <dd>{profile.birthplace.value} <span class="profile-credit">資料取自{profile.birthplace.source.label}（<a href={profile.birthplace.source.url} rel="noopener noreferrer" target="_blank">{profile.birthplace.source.label}</a>）</span></dd>
         </div>}
         {profile.height_cm && <div>
           <dt>身高</dt>
-          <dd>{profile.height_cm.value} cm {credit(profile.height_cm.source)}</dd>
+          <dd>{profile.height_cm.value} cm <span class="profile-credit">資料取自{profile.height_cm.source.label}（<a href={profile.height_cm.source.url} rel="noopener noreferrer" target="_blank">{profile.height_cm.source.label}</a>）</span></dd>
         </div>}
         {(profile.bust_cm || profile.waist_cm || profile.hip_cm) && <div>
           <dt>三圍</dt>
@@ -213,20 +210,20 @@ const structuredData = [
             {profile.bust_cm && <>B{profile.bust_cm.value} cm</>}
             {profile.waist_cm && <>{profile.bust_cm ? '／' : ''}W{profile.waist_cm.value} cm</>}
             {profile.hip_cm && <>{(profile.bust_cm || profile.waist_cm) ? '／' : ''}H{profile.hip_cm.value} cm</>}
-            {' '}{credit((profile.bust_cm ?? profile.waist_cm ?? profile.hip_cm)!.source)}
+            <span class="profile-credit"> 資料取自{(profile.bust_cm ?? profile.waist_cm ?? profile.hip_cm)!.source.label}（<a href={(profile.bust_cm ?? profile.waist_cm ?? profile.hip_cm)!.source.url} rel="noopener noreferrer" target="_blank">{(profile.bust_cm ?? profile.waist_cm ?? profile.hip_cm)!.source.label}</a>）</span>
           </dd>
         </div>}
         {profile.cup && <div>
           <dt>罩杯</dt>
-          <dd>{profile.cup.value} {credit(profile.cup.source)}</dd>
+          <dd>{profile.cup.value} <span class="profile-credit">資料取自{profile.cup.source.label}（<a href={profile.cup.source.url} rel="noopener noreferrer" target="_blank">{profile.cup.source.label}</a>）</span></dd>
         </div>}
         {profile.hobbies && <div>
           <dt>興趣</dt>
-          <dd>{profile.hobbies.values.join('、')} {credit(profile.hobbies.source)}</dd>
+          <dd>{profile.hobbies.values.join('、')} <span class="profile-credit">資料取自{profile.hobbies.source.label}（<a href={profile.hobbies.source.url} rel="noopener noreferrer" target="_blank">{profile.hobbies.source.label}</a>）</span></dd>
         </div>}
         {profile.exclusive_studio && <div>
           <dt>專屬片商</dt>
-          <dd>{profile.exclusive_studio.name}<span class="profile-pending">　起訖期間{profile.exclusive_studio.from || profile.exclusive_studio.to ? `：${profile.exclusive_studio.from ?? '待確認'} 至 ${profile.exclusive_studio.to ?? '待確認'}` : '待確認'}</span> {credit(profile.exclusive_studio.source)}</dd>
+          <dd>{profile.exclusive_studio.name}<span class="profile-pending">　起訖期間{profile.exclusive_studio.from || profile.exclusive_studio.to ? `：${profile.exclusive_studio.from ?? '待確認'} 至 ${profile.exclusive_studio.to ?? '待確認'}` : '待確認'}</span> <span class="profile-credit">資料取自{profile.exclusive_studio.source.label}（<a href={profile.exclusive_studio.source.url} rel="noopener noreferrer" target="_blank">{profile.exclusive_studio.source.label}</a>）</span></dd>
         </div>}
       </dl>
       {profileEvents.length > 0 && <ol class="performer-profile-timeline">
