@@ -28,7 +28,7 @@ selectionScores:
     reason: "來源標題與簡介指向社長夫人與公司用務員。"
   dataCompleteness:
     score: 8
-    reason: "已核對片商單品頁；來源檔日期類型仍未核實。"
+    reason: "已核對片商單品頁；來源檔日期與官方日期分列。"
   performerDistinctiveness:
     score: 7
     reason: "來源列出桜坂ふうか，本文只分析本片的設定。"
@@ -72,4 +72,6 @@ dahlia收錄桜坂ふうか的 DLDSS-551 以社長夫人與公司用務員作為
 
 ## 作品資料與出處
 
-番號 DLDSS-551；出演者 桜坂ふうか；來源片商 dahlia；來源檔日期 2026-09-03（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=6bULmN4PBe_&cat=19)保存原始標題與完整標籤。[DAHLIA 官方作品頁](https://dahlia-av.jp/works/dldss551/)列出官方發售日 2026-09-03、官方頁列出片長 145 分鐘；導演：尚未核對官方頁，官方系列：尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+[DAHLIA 官方作品頁](https://dahlia-av.jp/works/dldss551/)列官方發售日 2026-09-03、官方配信開始日 2026-08-28、官方頁片長 145 分鐘；導演尚未核實。
+
+番號 DLDSS-551；出演者 桜坂ふうか；來源片商 dahlia；來源檔日期 2026-09-03。[來源作品頁](https://cc18.tv/player.php?uuid=6bULmN4PBe_&cat=19)保存原始標題與完整標籤。官方系列尚未核實。資料判讀方法見[本站說明](/method/)。
