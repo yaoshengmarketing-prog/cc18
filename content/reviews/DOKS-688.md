@@ -33,7 +33,7 @@ selectionScores:
     reason: "簡介明說長鏡頭及兩種視角的選片方向。"
   dataCompleteness:
     score: 7
-    reason: "五名演員、片商、系列與日期有紀錄，片長和分段未知。"
+    reason: "五名演員、片商、系列與日期有紀錄，來源檔未列片長與分段，官方版本片長已核實。"
   performerDistinctiveness:
     score: 8
     reason: "多人名單清楚，但不能推測各人出場比例。"
@@ -88,4 +88,8 @@ DOKS-688 的標題末尾標示「2」，來源系列為「神テクフェラチ�
 
 ## 作品資料與出處
 
-本站來源紀錄列 DOKS-688、上述五名演員、片商 OFFICE K’S、系列原名「神テクフェラチオ」，日期欄為 2026 年 9 月 1 日，日期類型與片長未核。本文依據[本作來源頁](https://cc18.tv/player.php?uuid=hzXuyonaj32&cat=19)及[DSJH-021 來源頁](https://cc18.tv/player.php?uuid=s0pgZRwzd9a&cat=19)的本站快照，未使用影片抽樣。四項分數只評估資料，見[編輯方法](/method/)。
+本站來源紀錄列 DOKS-688、上述五名演員、片商 OFFICE K’S、系列原名「神テクフェラチオ」，日期欄為 2026 年 9 月 1 日，來源檔日期類型未標示，官方版本片長已核實。本文依據[本作來源頁](https://cc18.tv/player.php?uuid=hzXuyonaj32&cat=19)及[DSJH-021 來源頁](https://cc18.tv/player.php?uuid=s0pgZRwzd9a&cat=19)的本站快照，未使用影片抽樣。四項分數只評估資料，見[編輯方法](/method/)。
+
+## 官方資料核對
+
+本站來源檔日期為 2026-09-01，日期類型未標示；官方發售日 2026-09-01；官方頁版本片長 176 分鐘；導演：助平オムツ。以上官方欄位依[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_139doks688/)核對（2026-11-29）；來源檔日期與官方日期分列。
