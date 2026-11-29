@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MXGS-1445",
-  "review_sha256": "b34f2d07f9949e81ca36020cbe4e96e83b06991b9892ac9a27431d9f2911bb25",
-  "selected_thesis": "皮拉提斯與教練越界",
+  "review_sha256": "6f30a3b6bb4355be578b9c018759072623b11ea96814fa5a10b788cf05a3caab",
+  "selected_thesis": "皮拉提斯報名遇上越界教練",
   "title_basis": {
     "performer": "千葉優花",
     "signals": [
@@ -12,48 +12,36 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "皮拉提斯體驗",
-        "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "皮拉提斯報名遇上越界教練",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "千葉優花",
-    "presentation_feature": "皮拉提斯體驗",
-    "editorial_judgment": "皮拉提斯與教練越界",
+    "primary_theme": "皮拉提斯報名遇上越界教練",
+    "presentation_feature": "皮拉提斯報名遇上越界教練",
+    "editorial_judgment": "想看從一般報名轉為權力失衡的虛構故事可考慮；若希望看真正的運動課程或平等互動，應先避開。",
     "source_keywords": [
       "千葉優花",
-      "皮拉提斯體驗",
-      "高畫質",
-      "AV女優片"
+      "皮拉提斯報名遇上越界教練"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/MXGS-1445.json:title",
-      "supports": "來源標題支持作品番號與核心題材。",
+      "signal": "source-records/MXGS-1445.json title：皮拉提斯體驗！變態教練的特別指導 千葉優花",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MXGS-1445.json:description",
-      "supports": "來源簡介支持本文的人物關係與情節前提。",
+      "signal": "source-records/MXGS-1445.json description：進入社會後就很少運動，最近身體感覺有些僵硬。在滑手機時，突然看到一個廣告。皮拉提斯？比健身房簡單，比瑜伽更流行且輕鬆…雖然不太明白，但容易受影響的我立刻就報名了",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MXGS-1445.json:source_tags,release_date,studio,actress",
-      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "signal": "source-records/MXGS-1445.json release_date：2026-09-16",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],

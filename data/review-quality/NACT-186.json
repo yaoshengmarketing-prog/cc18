@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NACT-186",
-  "review_sha256": "7735950f8db7ae34178d00ea0cc53e2ebc895e9886aa38b10f8865746c3a4e4d",
-  "selected_thesis": "同為精油主題，本作比 NACT-182 多了明確的服務者角色。",
+  "review_sha256": "55bdb0ec044839716a6e0840eb9ba3d5ad3167f7ee9d4f1943f7c4fa41548310",
+  "selected_thesis": "到府精油按摩的服務企劃",
   "title_basis": {
     "performer": "綾瀬ことね",
     "signals": [
@@ -12,85 +12,54 @@
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "出張精油按摩",
-        "source_field": "title"
-      },
-      {
-        "type": "series",
-        "value": "玉が空っぽになるまで精液を搾りとる！出張オイルマッサージ",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "到府精油按摩的服務企劃",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "綾瀬ことね",
-    "presentation_feature": "出張精油按摩",
-    "editorial_judgment": "同為精油主題，本作比 NACT-182 多了明確的服務者角色。",
+    "primary_theme": "到府精油按摩的服務企劃",
+    "presentation_feature": "到府精油按摩的服務企劃",
+    "editorial_judgment": "若按到府服務與精油主題挑片，作品方向明確；若期待有理由充分的人物關係變化，公開資料不足。",
     "source_keywords": [
       "綾瀬ことね",
-      "出張精油按摩",
-      "玉が空っぽになるまで精液を搾りとる！出張オイルマッサージ",
-      "高畫質"
+      "到府精油按摩的服務企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：綾瀬ことね",
-      "supports": "這項可追溯來源訊號支持文章以「綾瀬ことね」作為選片辨識與標題依據。",
+      "signal": "source-records/NACT-186.json title：直到蛋蛋空空為止將精液榨乾！出張精油按摩 綾瀨琴音",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：玉が空っぽになるまで精液を搾りとる！出張オイルマッサージ",
-      "supports": "這項可追溯來源訊號支持文章以「玉が空っぽになるまで精液を搾りとる！出張オイルマッサージ」作為選片辨識與標題依據。",
+      "signal": "source-records/NACT-186.json description：從出張按摩店而來的琴音小姐，散發著成熟大人的色香。問候剛結束，瞬間就陷入琴音小姐舌技的「快感地獄」。從接吻開始的猛烈舔舐，乳頭、全身、肛門都被細膩地掌控緩急地攻",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：出張精油按摩",
-      "supports": "這項可追溯來源訊號支持文章以「出張精油按摩」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
+      "signal": "source-records/NACT-186.json release_date：2026-09-20",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-22T16:00:00.000Z"

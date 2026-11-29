@@ -1,86 +1,68 @@
 {
-    "schema_version":  1,
-    "id":  "TKG-003",
-    "review_sha256":  "0a6f0ba6da1ec7cd72a1c890457754210755040e7d024d7aa4157eed29700ea0",
-    "selected_thesis":  "來源標題標示第一篇",
-    "title_basis":  {
-                        "performer":  null,
-                        "signals":  [
-                                        {
-                                            "type":  "theme",
-                                            "value":  "獨家",
-                                            "source_field":  "title"
-                                        },
-                                        {
-                                            "type":  "presentation",
-                                            "value":  "素人企劃",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "presentation",
-                                            "value":  "美少女設定",
-                                            "source_field":  "safe_signals"
-                                        },
-                                        {
-                                            "type":  "presentation",
-                                            "value":  "自拍形式",
-                                            "source_field":  "safe_signals"
-                                        }
-                                    ],
-                        "primary_theme":  "獨家",
-                        "presentation_feature":  "素人企劃",
-                        "editorial_judgment":  "來源資料可確認本作以「獨家」作為主要作品線索。",
-                        "source_keywords":  [
-                                                "獨家",
-                                                "素人企劃",
-                                                "美少女設定",
-                                                "自拍形式"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "vol.1",
-                         "supports":  "來源標題標示第一篇",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "五位女生",
-                         "supports":  "來源簡介明寫社群相識後約見五人",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "自拍",
-                         "supports":  "來源標籤列自拍",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "未保留缺少足夠影片引用的觀看觀察。"
-                                    ],
-    "scores":  {
-                   "overall":  7,
-                   "source_fidelity":  9,
-                   "identity_integrity":  9,
-                   "specificity":  7,
-                   "originality":  8,
-                   "narrative_coherence":  8,
-                   "analysis_depth":  7,
-                   "search_value":  8,
-                   "decision_value":  7,
-                   "low_repetition":  8
-               },
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-17T16:00:00.000Z",
-    "pre_approval_rewrite_attempts_observed":  0,
-    "approval_path":  "completed_d1_rehydration_without_rewrite"
+  "schema_version": 1,
+  "id": "TKG-003",
+  "review_sha256": "0aacfb09ba250cbb52aeb7633ea246556c33b7ce8effc2106b44aee18a5f3cda",
+  "selected_thesis": "社群相識後的五人見面企劃",
+  "title_basis": {
+    "performer": "來源未列演員",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "來源未列演員",
+        "source_field": "actress"
+      },
+      {
+        "type": "premise",
+        "value": "社群相識後的五人見面企劃",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "社群相識後的五人見面企劃",
+    "presentation_feature": "社群相識後的五人見面企劃",
+    "editorial_judgment": "想按社群相識與多人自拍框架挑片者可參考；想追特定演員或逐人劇情的人，來源資訊不夠。",
+    "source_keywords": [
+      "來源未列演員",
+      "社群相識後的五人見面企劃"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "source-records/TKG-003.json title：獨家 與在SNS上認識的太可愛女孩一起度過每天都很刺激的日子。。vol.1",
+      "supports": "支持作品宣傳主題與原題保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/TKG-003.json description：在SNS上互動之後,決定見面的5位女生。見面後發現每個人的臉都太強了,超級大感謝！！！竟然能抽到這種神級緣分,就是這樣才讓人戒不掉SNS。把她們帶進飯店瘋狂拍性",
+      "supports": "支持本片設定與取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-records/TKG-003.json release_date：2026-09-14",
+      "supports": "保留來源檔原值，未推定日期類型。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未保留缺少足夠影片引用的觀看觀察。"
+  ],
+  "scores": {
+    "overall": 7,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 7,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 7,
+    "low_repetition": 8
+  },
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-17T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
 }

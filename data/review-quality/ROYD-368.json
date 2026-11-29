@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "ROYD-368",
-  "review_sha256": "1d0ea5c532b27cadd8ec6f7e2997db923d135043a2238b53cc81776f88943b99",
-  "selected_thesis": "音無鈴的女職員角色離開公司聚餐，轉向獨自加班的前輩",
+  "review_sha256": "34a7fa1c97628f6740651f29fdc3e411b9ac8ce87aa7907ee2c5d3c4188eec69",
+  "selected_thesis": "被排除聚餐後的同事陪伴",
   "title_basis": {
     "performer": "音無鈴",
     "signals": [
@@ -12,48 +12,36 @@
         "source_field": "actress"
       },
       {
-        "type": "series",
-        "value": "抜け出してきちゃいました",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "被排除聚餐後的同事陪伴",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "音無鈴",
-    "presentation_feature": "抜け出してきちゃいました",
-    "editorial_judgment": "以公司聚餐的參與與缺席切入，分析人物如何從群體中的邊緣位置轉為私人關係的中心，再用同演員作品的嫉妒與誤導設定比較選片差異。",
+    "primary_theme": "被排除聚餐後的同事陪伴",
+    "presentation_feature": "被排除聚餐後的同事陪伴",
+    "editorial_judgment": "喜歡從職場失落轉向被理解的關係故事可選；若想看已確立伴侶的日常，本作不是那個起點。",
     "source_keywords": [
       "音無鈴",
-      "抜け出してきちゃいました",
-      "高畫質",
-      "獨家配信"
+      "被排除聚餐後的同事陪伴"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/ROYD-368.json:title",
-      "supports": "來源標題支持以 ROYD-368 識別本作與主要題材。",
+      "signal": "source-records/ROYD-368.json title：翹掉公司聚餐、故意誘惑我的後輩女職員！「我是認真的…」理智線斷掉的大叔我，直到旭日東昇都持續擺動腰肢的微醺純愛性交 音無鈴",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/ROYD-368.json:description",
-      "supports": "來源簡介支持本文對「音無鈴的女職員角色離開公司聚餐，轉向獨自加班的前輩」的判讀。",
+      "signal": "source-records/ROYD-368.json description：一名被年下上司強加工作的中年男職員。在沒被邀請參加公司聚餐而獨自加班時，一名新人女職員突然出現並說：「我偷偷溜出來了。」明明是如此不相稱的兩人，卻深深地被彼此吸",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/ROYD-368.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "source-records/ROYD-368.json release_date：2026-10-09",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
