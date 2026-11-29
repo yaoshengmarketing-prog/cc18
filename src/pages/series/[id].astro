@@ -4,7 +4,6 @@ import MovieCardV1 from '../../components/MovieCardV1.astro';
 import WorkFactComparison from '../../components/WorkFactComparison.astro';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {officialSeriesFor} from '../../lib/official-series';
-import {officialFactsFor} from '../../lib/official-facts';
 
 interface PublicWorkCard {
   stable_movie_id: string;
@@ -41,12 +40,6 @@ const {series} = Astro.props as {series: SeriesPageRecord};
 const canonical = new URL(series.href, Astro.site ?? Astro.url.origin).href;
 const official = officialSeriesFor(series.stable_series_id);
 const slashDate = (value: string) => value.replaceAll('-', '/');
-const verifiedWorks = official ? series.public_works.flatMap((card) => {
-  const facts = officialFactsFor(card.catalog_code);
-  const date = facts?.dates.find((item) => item.type === 'dvd_release' || item.type === 'official_release');
-  if (!facts || facts.series !== official.official_name || !date) return [];
-  return [{card, facts, date, runtime: facts.runtimes.find((item) => item.version === 'DVD') ?? facts.runtimes[0]}];
-}).sort((a, b) => a.date.value.localeCompare(b.date.value)) : [];
 const description = `整理${series.metadata_identity_label}在本站已發布的作品，目前收錄 ${series.public_work_count} 部；卡片依本站來源檔日期新到舊。`;
 const itemList = {
   '@type': 'ItemList',
@@ -116,16 +109,6 @@ const structuredData = [
         )}
       </section>
     )}
-    {verifiedWorks.length >= 2 && <section class="official-series" aria-labelledby="series-compare-title">
-      <h2 id="series-compare-title">本站收錄作品怎麼比較</h2>
-      <p>以下只列本站已發布且單品頁系列欄與官方系列名稱一致的作品；日期採各單品頁的官方發售日，來源檔日期仍見各作品頁。</p>
-      <ul class="official-series-examples">
-        {verifiedWorks.map(({card, facts, date, runtime}) => <li>
-          <a href={card.href}>{card.catalog_code}：閱讀本站評析</a>；本站顯示名 {card.performers.join('、') || '來源演員欄未列'}{facts.performers_ja.length ? `；官方署名 ${facts.performers_ja.join('、')}` : ''}；{slashDate(date.value)} {date.label}{runtime ? `；${runtime.version} ${runtime.minutes} 分鐘` : ''}{facts.director_status === 'listed' ? `；導演 ${facts.director}` : ''}；<a href={facts.sources[date.source]?.url} target="_blank" rel="noopener noreferrer">片商作品資料</a>。
-        </li>)}
-      </ul>
-      <p>先按演員與發售日期選擇，再回各作品評析核對題材設定；品番大小不代表發售先後。</p>
-    </section>}
     <section aria-labelledby="series-works-title">
       <div class="section-heading">
         <div><p class="eyebrow">PUBLISHED WORKS</p><h2 id="series-works-title">本站已發布作品</h2></div>
