@@ -41,6 +41,10 @@ export const STUDIOS = {
   kawaii: {label: 'kawaii 官方作品頁', template: 'eight', url: (c) => `https://kawaiikawaii.jp/works/detail/${compact(c)}`, prefixes: /^CAWB$/u},
   'ビビアン': {label: 'ビビアン 官方作品頁', template: 'eight', url: (c) => `https://bibian-av.com/works/detail/${compact(c)}`, prefixes: /^BBAN$/u},
   SOD: {label: 'SOD 官方作品頁', template: 'sod', url: (c) => `https://sod-select.com/item/${c.toLowerCase()}`, prefixes: /^(START|SDAM|SDJS|SDDE|SDMM|SDAB|SDMF|SDNM|KUSE)$/u},
+  // Product path is /all/{lowercase-id}/. WordPress Age Gate accepts age_gate=18.
+  'Natural High': {label: 'Natural High 官方作品頁', template: 'naturalhigh', url: (c) => `https://www.naturalhigh.co.jp/all/${c.toLowerCase()}/`, cookie: 'age_gate=18', prefixes: /^NHDTC$/u},
+  // HTTPS item.php?id={ID}. Empty stubs use 1970-01-01 / blank 品番 and must not be treated as official facts.
+  gloryquest: {label: 'GloryQuest 官方作品頁', template: 'gloryquest', url: (c) => `https://www.gloryquest.tv/item.php?id=${c}`, prefixes: /^(GVH|MVG|NVH)$/u},
 };
 
 export const STUDIO_ALIASES = {
@@ -65,6 +69,12 @@ export const STUDIO_ALIASES = {
   'SODクリエイト': 'SOD',
   'SOD Create': 'SOD',
   sod: 'SOD',
+  'ナチュラルハイ': 'Natural High',
+  'NATURAL HIGH': 'Natural High',
+  NATURALHIGH: 'Natural High',
+  'Glory Quest': 'gloryquest',
+  GloryQuest: 'gloryquest',
+  'グローリークエスト': 'gloryquest',
 };
 
 export const PREFIX_HINTS = {
@@ -90,6 +100,10 @@ export const PREFIX_HINTS = {
   SDMF: 'SOD',
   SDNM: 'SOD',
   KUSE: 'SOD',
+  NHDTC: 'Natural High',
+  GVH: 'gloryquest',
+  MVG: 'gloryquest',
+  NVH: 'gloryquest',
 };
 
 const DATE_LABELS = {
@@ -163,6 +177,7 @@ const cookieFor = (url, studio) => {
     const host = new URL(url).hostname;
     if (host.endsWith('faleno.jp')) return 'modal=off';
     if (host.endsWith('prestige-av.com')) return '__age_auth__=true';
+    if (host.endsWith('naturalhigh.co.jp')) return 'age_gate=18';
     if (host.endsWith('dmm.co.jp') || host.endsWith('fanza.jp') || host.includes('fanza')) return 'ckcy=1; age_check_done=1';
   } catch { /* ignore */ }
   return 'age_check=1';
@@ -308,6 +323,47 @@ export function parseSod($) {
   const parsed = parseDeeps($);
   parsed.title = pageTitle($, /[-|｜]/u) || parsed.title;
   return parsed;
+}
+
+export function parseNaturalHigh($) {
+  const rows = collectRows($);
+  if (!rows['シリーズ'] && rows['シリーズ作品']) rows['シリーズ'] = rows['シリーズ作品'];
+  return {title: pageTitle($), rows, description: $('meta[name="description"]').attr('content') ?? ''};
+}
+
+const dropEmptyOfficialRow = (rows, label) => {
+  if (!rows[label]) return;
+  rows[label] = rows[label].filter((item) => {
+    const text = String(item.text ?? '').trim();
+    if (blank(text)) return false;
+    if (isoDate(text) === '1970-01-01') return false;
+    if (/^分$/u.test(text)) return false;
+    return true;
+  });
+  if (!rows[label].length) rows[label] = [];
+};
+
+export function parseGloryQuest($) {
+  const rows = collectRows($);
+  $('span.mds').each((_, el) => {
+    const label = $(el).text().replace(/\s+/gu, '').trim();
+    if (label !== '出演') return;
+    const names = [];
+    $(el).parent().find('a').each((__, a) => {
+      const name = $(a).text().replace(/\s+/gu, ' ').trim();
+      if (name && !names.includes(name)) names.push(name);
+    });
+    if (names.length) rows['出演'] = names.map((name) => ({version: null, text: name, href: null}));
+  });
+  for (const label of ['発売日', '収録時間', '品番', '監督', 'シリーズ', '出演', '定価']) {
+    dropEmptyOfficialRow(rows, label);
+  }
+  let title = $('h1').first().text().replace(/\s+/gu, ' ').trim();
+  if (!title || /出演【】/u.test(title)) {
+    const fromTitle = $('title').first().text().replace(/\s+/gu, ' ').trim();
+    title = /出演【】/u.test(fromTitle) ? '' : fromTitle.split(/[|｜]/u)[0].replace(/\s*DVD.*$/u, '').trim();
+  }
+  return {title, rows, description: $('meta[name="description"]').attr('content') ?? ''};
 }
 
 export function parseFanza($) {
@@ -481,6 +537,8 @@ export function parseOfficialPage(studio, html) {
   if (studio?.template === 'eight') return parseEight($);
   if (studio?.template === 'faleno') return parseFaleno($);
   if (studio?.template === 'prestige') return parsePrestige($);
+  if (studio?.template === 'naturalhigh') return parseNaturalHigh($);
+  if (studio?.template === 'gloryquest') return parseGloryQuest($);
   if (studio?.template === 'fanza') return parseFanza($);
   const eight = parseEight($);
   if (Object.keys(eight.rows).length) return eight;
@@ -526,8 +584,34 @@ async function main() {
     const prefixOnly = isPrefixOnlyGuess(id, source.studio);
     const studioKey = resolveStudioKey(id, source.studio);
     const studio = studioKey ? STUDIOS[studioKey] : null;
-    if (!studio) { report.push({id, status: 'skipped', reason: `no reachable official site mapped for studio "${source.studio || ''}"`}); continue; }
     const cache = await loadHtmlCache(cacheDir, id);
+    const fanzaOnlyCache = cache?.fanza?.html ? cache.fanza : null;
+    if (!studio) {
+      if (fanzaOnlyCache) {
+        const parsedFanza = parseOfficialPage({template: 'fanza'}, fanzaOnlyCache.html);
+        if (looksLikeWorkPage(fanzaOnlyCache.html, parsedFanza)) {
+          const empty = unreadableFacts({id, url: fanzaOnlyCache.url, label: 'FANZA 商品頁', checkedAt, reason: 'no official studio page mapped'});
+          empty.sources = [];
+          empty.fetch_status = 'read';
+          delete empty.unreadable_reason;
+          const merged = mergeFanzaFacts(empty, {parsed: parsedFanza, url: fanzaOnlyCache.url, checkedAt: fanzaOnlyCache.fetched_at ?? checkedAt});
+          if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
+            if (!catalogMatches(merged, id)) {
+              report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${merged.catalog_codes.map((c) => c.code).join(',')}`});
+              continue;
+            }
+            const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
+            if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
+            validateOfficialFacts(merged, id);
+            if (write) await writeFile(`data/official-facts/${id}.json`, `${JSON.stringify(merged, null, 2)}\n`);
+            report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja, fetch_status: merged.fetch_status, sources: merged.sources.map((s) => s.label)});
+            continue;
+          }
+        }
+      }
+      report.push({id, status: 'skipped', reason: `no reachable official site mapped for studio "${source.studio || ''}"`});
+      continue;
+    }
     const url = cache?.official?.url || studio.url(id);
     let html = cache?.official?.html ?? null;
     let fetchStatus = html ? 200 : null;

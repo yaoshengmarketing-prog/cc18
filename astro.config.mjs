@@ -5,15 +5,10 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {loadAggregateCatalog} from './src/lib/aggregate-catalog.mjs';
 import {isExcluded} from './src/lib/exclusions.mjs';
+import {buildWorkLastmodMap} from './src/lib/work-lastmod.mjs';
 
 const registry = JSON.parse(readFileSync(resolve('data/movie-registry.json'), 'utf8'));
-const workLastmod = new Map(registry.records.filter(({review_status, id}) => review_status === 'published' && !isExcluded(id)).map(({id}) => {
-  const markdown = readFileSync(resolve('content/reviews', `${id}.md`), 'utf8');
-  const publishedAt = /^publishedAt:\s*(\S+)/m.exec(markdown)?.[1];
-  const updatedAt = /^(?:modifiedAt|updatedAt):\s*(\S+)/m.exec(markdown)?.[1];
-  const date = new Date(updatedAt ?? publishedAt);
-  return [`/works/${id.toLowerCase()}/`, Number.isNaN(date.getTime()) ? undefined : date.toISOString()];
-}));
+const workLastmod = buildWorkLastmodMap({records: registry.records, isExcluded});
 const aggregateCatalog = await loadAggregateCatalog();
 const thinAggregatePaths = new Set(Object.values(aggregateCatalog)
   .filter(Array.isArray)
