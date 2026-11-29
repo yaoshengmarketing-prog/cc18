@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SAME-230",
-  "review_sha256": "1dc46f62d15bce753a1fba8fdcae2430e1f64d6af837f2efbf147062f08864e3",
-  "selected_thesis": "幸村泉希的作品以被迫藏匿逃犯和求救困境開場",
+  "review_sha256": "b07d00c4dc3d79dda2e48d35c02e11a6942c5151232f1b774d5beb5e39e6cb6d",
+  "selected_thesis": "以藏匿逃犯與求救受阻辨認本作，再和同演員的債務危機作品比較脅迫來源。",
   "title_basis": {
     "performer": "幸村泉希",
     "signals": [
@@ -19,13 +19,19 @@
     ],
     "primary_theme": "幸村泉希",
     "presentation_feature": "侵入者",
-    "editorial_judgment": "以兩部《侵入者》的官方簡介比較角色處境：本作強調被迫藏匿與求救受阻，同系列另一部強調共同生活後產生同情。",
+    "editorial_judgment": "以藏匿逃犯與求救受阻辨認本作，再和同演員的債務危機作品比較脅迫來源。",
     "source_keywords": [
       "幸村泉希",
       "侵入者"
     ]
   },
   "evidence": [
+    {
+      "basis": "official_source",
+      "signal": "ATTACKERS 官方頁：2026-10-06 發售、DVD 110 分鐘、導演なぎら健造；查核日 2026-11-29",
+      "supports": "正文依官方欄位區分發售日、DVD 片長及導演。",
+      "observation_refs": ["https://attackers.net/works/detail/SAME230"]
+    },
     {
       "basis": "public_source",
       "signal": "data/source-records/SAME-230.json:title",
