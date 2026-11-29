@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MVG-174",
-  "review_sha256": "1d74c69eca8b8478137e22d01d49190117951f8e7b18972c1d564eb624c88ed4",
+  "review_sha256": "848bc5ba6508279ea8f79100932a0123a413d09caf16698ea95267c32bd42642",
   "selected_thesis": "教師祕密與威脅",
   "title_basis": {
     "performer": "宮西光",
@@ -49,6 +49,14 @@
       "signal": "data/source-records/MVG-174.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：2026-09-22、145 分鐘、監督 薄刃紫翠",
+      "supports": "版本日期、片長及已列的監督以官方資料檔核對；與來源檔不同的欄位分別標明。",
+      "observation_refs": [
+        "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mvg174/"
+      ]
     }
   ],
   "unsupported_claims_excluded": [

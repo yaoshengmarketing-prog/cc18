@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "REBD-1076",
-  "review_sha256": "27a4992d8d9f9fce753d593c7a05f06fc935e65f4ef7c24233ada07812896bb3",
+  "review_sha256": "aac2ecc3ad8a548e3d40720d3017981e5d0c417c9b72c1328d6f40906ec97655",
   "selected_thesis": "莉莉遙香第三部寫真企劃轉到東京都內攝影棚並改短髮造型",
   "title_basis": {
     "performer": "莉莉遙香(稻場流花)",
@@ -55,6 +55,14 @@
       "signal": "data/source-records/REBD-1076.json:source_tags,release_date,studio,actress",
       "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：2026-10-15、81 分鐘、監督 あおのゆうこ",
+      "supports": "版本日期、片長及已列的監督以官方資料檔核對；與來源檔不同的欄位分別標明。",
+      "observation_refs": [
+        "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_346rebd1076/"
+      ]
     }
   ],
   "unsupported_claims_excluded": [

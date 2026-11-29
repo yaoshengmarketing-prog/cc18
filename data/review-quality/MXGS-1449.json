@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MXGS-1449",
-  "review_sha256": "0529bc4377bd338513cfb430da46eb9e61b8d2b7198e05257b0bcda58727e98d",
+  "review_sha256": "c6daa851e60191b1a423e7355e34e860dcdd660f73b66299ac91e3f18acde8fc",
   "selected_thesis": "綾瀬ことね的女職員角色在主動與被動之間留有疑問",
   "title_basis": {
     "performer": "綾瀬ことね",
@@ -49,6 +49,14 @@
       "signal": "data/source-records/MXGS-1449.json:source_tags,release_date,studio,actress",
       "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：2026-10-16、120 分鐘、監督 コスモアタック渡辺",
+      "supports": "版本日期、片長及已列的監督以官方資料檔核對；與來源檔不同的欄位分別標明。",
+      "observation_refs": [
+        "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_068mxgs1449/"
+      ]
     }
   ],
   "unsupported_claims_excluded": [
