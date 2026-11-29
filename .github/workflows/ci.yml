@@ -53,3 +53,7 @@ jobs:
       - run: npm run build
       - name: Validate Evidence notice output
         run: npm run evidence:postbuild
+      - name: Validate Movie Master preview surfaces
+        run: npm run movie-cards:postbuild
+      - name: Validate excluded works stay out of dist
+        run: npm run exclusions:postbuild

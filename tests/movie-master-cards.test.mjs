@@ -21,6 +21,7 @@ import {
   isPublicMovieCardMaster,
   LEGACY_PERFORMER_REDIRECTS,
   LEGACY_SERIES_REDIRECTS,
+  visiblePerformerLinksMatch,
 } from '../scripts/validate-movie-master-preview.mjs';
 import {normalizeWorkSlug, resolveInternalWorkHref, workCanonicalUrl, workPath} from '../src/lib/work-url.mjs';
 import {resolveProjectRoot} from '../src/lib/project-root.mjs';
@@ -702,3 +703,20 @@ test('preview and formal search keep the neutral catalog while home and Latest s
   assert.match(searchBuilder, /loadPublishedMovieCardCatalog\(\)/);
   assert.doesNotMatch(searchBuilder, /loadLatestAddedMovieCardCatalog|loadMovieMasterCardPreview|preview\/movie-master-cards|preview\./);
 });
+
+
+test('work-page performer links may appear more than twice if they stay on the typed set', () => {
+  const remu = {href: '/actresses/cc18-tv-actor-23717/', stable_performer_id: 'cc18.tv:actor:23717'};
+  const twice = [remu, remu].map((performer) => ({href: performer.href, stablePerformerId: performer.stable_performer_id}));
+  const facts = [...twice, {href: remu.href, stablePerformerId: remu.stable_performer_id}];
+  assert.equal(visiblePerformerLinksMatch(facts, [remu]), true);
+  assert.equal(visiblePerformerLinksMatch(twice, [remu]), true);
+  assert.equal(visiblePerformerLinksMatch([], [remu]), false);
+  assert.equal(visiblePerformerLinksMatch([twice[0]], [remu]), false);
+  assert.equal(visiblePerformerLinksMatch([...facts, twice[0]], [remu]), false);
+  assert.equal(visiblePerformerLinksMatch([
+    ...facts,
+    {href: '/actresses/cc18-tv-actor-46711/', stablePerformerId: 'cc18.tv:actor:46711'},
+  ], [remu]), false);
+});
+

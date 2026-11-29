@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
+  isExcludedWorkHref,
   isPlaybackOrInternalSourceUrl,
   isPublicDataUrl,
   publicWorkDataHref,
+  remarkUnlinkExcludedWorks,
   remarkUnlinkPlaybackSources,
   sourceSiteDisplayName,
 } from '../src/lib/public-outbound.mjs';
@@ -52,3 +54,33 @@ test('remark plugin turns playback links into plain text and keeps official link
   assert.equal(para[3].type, 'link');
   assert.equal(para[3].url, 'https://faleno.jp/top/works/fns233/');
 });
+
+
+test('excluded work slugs unlink, public work slugs stay linked', () => {
+  assert.equal(isExcludedWorkHref('/works/ipzz-924/'), true);
+  assert.equal(isExcludedWorkHref('https://jav.com.tw/works/snos-372/'), true);
+  assert.equal(isExcludedWorkHref('/works/fns-233/'), false);
+  assert.equal(isExcludedWorkHref('https://jav.com.tw/works/fns-233/'), false);
+
+  const tree = {
+    type: 'root',
+    children: [
+      {type: 'paragraph', children: [
+        {type: 'link', url: '/works/ipzz-924/', children: [{type: 'text', value: 'IPZZ-924'}]},
+        {type: 'text', value: '與'},
+        {type: 'link', url: '/works/fns-233/', children: [{type: 'text', value: 'FNS-233'}]},
+        {type: 'text', value: '及'},
+        {type: 'link', url: 'https://jav.com.tw/works/snos-372/', children: [{type: 'text', value: 'SNOS-372'}]},
+      ]},
+    ],
+  };
+  remarkUnlinkExcludedWorks()(tree);
+  const para = tree.children[0].children;
+  assert.equal(para[0].type, 'text');
+  assert.equal(para[0].value, 'IPZZ-924');
+  assert.equal(para[2].type, 'link');
+  assert.equal(para[2].url, '/works/fns-233/');
+  assert.equal(para[4].type, 'text');
+  assert.equal(para[4].value, 'SNOS-372');
+});
+

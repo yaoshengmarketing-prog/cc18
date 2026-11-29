@@ -1,9 +1,12 @@
+import {isExcluded} from './exclusions.mjs';
+
 // Public-facing outbound links must not point at playback or source-player
 // pages (including cc18.tv/player.php). Internal source URLs stay in
 // source-records and review frontmatter for editorial tracing, but the
 // frontend only links official or product data pages. If none exist, the
-// page shows the source site name with no href. Work URLs on jav.com.tw
-// are never changed.
+// page shows the source site name with no href. Public work URLs on
+// jav.com.tw stay as links. Editorial links to excluded work slugs are
+// rendered as plain text so those works are not promoted in dist.
 
 const PLAYBACK_HOSTS = new Set([
   'cc18.tv',
@@ -116,6 +119,47 @@ export function remarkUnlinkPlaybackSources() {
       }
       if (node.type === 'link' && isPlaybackOrInternalSourceUrl(node.url) && parent && Array.isArray(parent.children)) {
         const text = (node.children ?? []).map((child) => child.value ?? '').join('') || '來源頁';
+        const index = parent.children.indexOf(node);
+        if (index >= 0) parent.children.splice(index, 1, {type: 'text', value: text});
+        return;
+      }
+      for (const value of Object.values(node)) walk(value, node);
+    };
+    walk(tree, null);
+  };
+}
+
+const WORK_HREF_PATTERN = /^\/works\/([a-z0-9]+(?:-[a-z0-9]+)+)\/?$/iu;
+
+export function excludedWorkIdFromHref(value) {
+  const raw = String(value ?? '').trim();
+  if (!raw) return null;
+  let pathname = raw;
+  if (/^https?:/iu.test(raw)) {
+    const url = parseHttpUrl(raw);
+    if (!url) return null;
+    if (!/^(?:www\.)?jav\.com\.tw$/iu.test(url.hostname)) return null;
+    pathname = url.pathname;
+  }
+  const match = pathname.match(WORK_HREF_PATTERN);
+  return match ? match[1] : null;
+}
+
+export function isExcludedWorkHref(value) {
+  const id = excludedWorkIdFromHref(value);
+  return Boolean(id && isExcluded(id));
+}
+
+export function remarkUnlinkExcludedWorks() {
+  return (tree) => {
+    const walk = (node, parent) => {
+      if (!node || typeof node !== 'object') return;
+      if (Array.isArray(node)) {
+        node.forEach((child) => walk(child, parent));
+        return;
+      }
+      if (node.type === 'link' && isExcludedWorkHref(node.url) && parent && Array.isArray(parent.children)) {
+        const text = (node.children ?? []).map((child) => child.value ?? '').join('') || excludedWorkIdFromHref(node.url);
         const index = parent.children.indexOf(node);
         if (index >= 0) parent.children.splice(index, 1, {type: 'text', value: text});
         return;
