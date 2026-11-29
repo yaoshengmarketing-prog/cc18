@@ -12,6 +12,7 @@ import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import * as cheerio from 'cheerio';
 import {validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
+import {factsAlignWithSiteWork} from '../../src/lib/official-facts-match.mjs';
 import {autoExclusionDecision} from './lib/selection-gate.mjs';
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
@@ -547,13 +548,11 @@ export function parseOfficialPage(studio, html) {
   return {title: pageTitle($), rows: collectRows($), description: $('meta[name="description"]').attr('content') ?? ''};
 }
 
-const catalogMatches = (facts, id) => {
-  if (!facts.catalog_codes.length) return true;
-  const needle = compact(id).toUpperCase();
-  return facts.catalog_codes.some((c) => {
-    const code = String(c.code).replace(/-/g, '').toUpperCase();
-    return code.includes(needle) || needle.includes(code);
-  });
+const rejectUnlessAligned = (report, id, facts, source) => {
+  const aligned = factsAlignWithSiteWork(id, facts, source);
+  if (aligned.ok) return false;
+  report.push({id, status: 'skipped', reason: aligned.reason});
+  return true;
 };
 
 async function loadHtmlCache(cacheDir, id) {
@@ -596,10 +595,7 @@ async function main() {
           delete empty.unreadable_reason;
           const merged = mergeFanzaFacts(empty, {parsed: parsedFanza, url: fanzaOnlyCache.url, checkedAt: fanzaOnlyCache.fetched_at ?? checkedAt});
           if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
-            if (!catalogMatches(merged, id)) {
-              report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${merged.catalog_codes.map((c) => c.code).join(',')}`});
-              continue;
-            }
+            if (rejectUnlessAligned(report, id, merged, source)) continue;
             const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
             if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
             validateOfficialFacts(merged, id);
@@ -645,10 +641,7 @@ async function main() {
         delete empty.unreadable_reason;
         const merged = applyFanza(empty);
         if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
-          if (!catalogMatches(merged, id)) {
-            report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${merged.catalog_codes.map((c) => c.code).join(',')}`});
-            continue;
-          }
+          if (rejectUnlessAligned(report, id, merged, source)) continue;
           const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
           if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
           validateOfficialFacts(merged, id);
@@ -682,6 +675,7 @@ async function main() {
         delete empty.unreadable_reason;
         const merged = applyFanza(empty);
         if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
+          if (rejectUnlessAligned(report, id, merged, source)) continue;
           validateOfficialFacts(merged, id);
           if (write) await writeFile(existingPath, `${JSON.stringify(merged, null, 2)}\n`);
           report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja});
@@ -700,10 +694,7 @@ async function main() {
     }
     let facts = buildFacts({id, studioKey, url: finalUrl, parsed, checkedAt});
     facts = applyFanza(facts);
-    if (!catalogMatches(facts, id)) {
-      report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${facts.catalog_codes.map((c) => c.code).join(',')}`});
-      continue;
-    }
+    if (rejectUnlessAligned(report, id, facts, source)) continue;
     const minor = autoExclusionDecision({title: `${parsed.title}`, description: parsed.description});
     if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
     const srcNames = new Set(source.actress ?? []);
