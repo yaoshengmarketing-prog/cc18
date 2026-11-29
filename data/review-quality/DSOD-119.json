@@ -1,68 +1,59 @@
 {
   "schema_version": 1,
   "id": "DSOD-119",
-  "review_sha256": "cd8d12906778eebb80b7a03f86e0d4f9548876f868c3eb4f867b083692b0a262",
-  "selected_thesis": "本作最具辨識度的設定，是把失戀後的親近放進一年期限：相遇回答了關係如何開始，期滿則提出兩人是否繼續的問題。對照 AVSA-455 的婚姻外秘密關係，兩作提供了不同的選片入口。",
+  "review_sha256": "a11d1929ed8064f75755597358d9f9e99f2624f97c6fcb8c6917e1c05c25720e",
+  "selected_thesis": "有紀遭七年交往對象背叛，前往美容院時遇到晶，兩人在雨中約定只交往一年。失戀是關係起點，期限則把「是否繼續」留到約定屆滿。簡介沒有揭露最後決定。",
   "title_basis": {
     "performer": "新村晶、竹內有紀",
     "signals": [
+      {
+        "type": "theme",
+        "value": "美容院相遇後的一年限定交往",
+        "source_field": "title"
+      },
       {
         "type": "performer",
         "value": "新村晶",
         "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "one",
-        "source_field": "title"
-      },
-      {
         "type": "performer",
         "value": "竹內有紀",
         "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "新村晶",
+    "primary_theme": "美容院相遇後的一年限定交往",
     "presentation_feature": "one",
-    "editorial_judgment": "以交往期限為核心，結合同演員作品的角色設定比較，說明不同關係懸念各自適合哪種選片期待。",
+    "editorial_judgment": "有紀遭七年交往對象背叛，前往美容院時遇到晶，兩人在雨中約定只交往一年。失戀是關係起點，期限則把「是否繼續」留到約定屆滿。簡介沒有揭露最後決定。",
     "source_keywords": [
+      "美容院相遇後的一年限定交往",
       "新村晶",
-      "one",
-      "竹內有紀",
-      "高畫質"
+      "竹內有紀"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "本作簡介交代有紀遭交往七年的男友背叛，之後在美容院遇見晶。",
-      "supports": "失戀是角色相遇前的處境，美容院則是新關係的起點。",
+      "signal": "data/source-records/DSOD-119.json title：one year 「我願意跟你交往一年」失戀而心碎的美容師我。被女孩的溫柔與指尖融化，與傲嬌的她一起在哀愁中沉溺的365天。 竹內有紀 新村晶",
+      "supports": "來源標題支持以「美容院相遇後的一年限定交往」辨識作品前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "本作簡介明確交代一年限定的戀人約定，並追問一年過後的結局。",
-      "supports": "交往期限是來源直接提出的關係懸念，可作為文章主軸。",
+      "signal": "data/source-records/DSOD-119.json description：與交往7年的男友被背叛，正處於傷心中的美容師有紀。為了犒賞自己而造訪的美容院裡，她遇到了沉默寡言的美容師晶。被她溫暖且溫柔的按摩療程在身心上擁抱，有紀開始沉溺於第一次體驗到的女女快感。在雨中的屋頂上，兩人交換了「一年限定」的戀人契約。從大汗淋漓的瑜伽中進行的逆",
+      "supports": "簡介是本文角色、場景與企劃設定的依據；DSOD-119 的判斷限於文字提供的內容。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "AVSA-455 的簡介設定為已婚女性透過交友軟體尋找婚姻之外的對象；兩作均由新村晶演出。",
-      "supports": "兩作可比較限期交往與婚姻外秘密關係的設定差異，但不能據此比較表演或成片品質。",
+      "signal": "data/source-records/DSOD-119.json 演員：新村晶、竹內有紀；片商：ダスッ！；系列：未列；日期：2026-10-09",
+      "supports": "作品資料區保留 DSOD-119 的來源身分與日期，未擅自指定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "未將角色的失戀或交往經驗寫成演員的真實經歷。",
-    "未推定兩部作品屬於同一系列或具有劇情延續關係。",
-    "未補寫期滿後的具體結局、台詞或角色內心。",
-    "未從簡介推斷演技、鏡頭、配樂、敘事密度或節奏。",
-    "未把搜尋摘要當作已閱讀的官方全文，也未據此補定日文原題。"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,

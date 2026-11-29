@@ -1,62 +1,53 @@
 {
   "schema_version": 1,
   "id": "IPZZ-985",
-  "review_sha256": "7e685cdac03d58faa63a01e0636de56e381deb91103a009f6f4dfaac5059d9ab",
-  "selected_thesis": "本作的設定重心是熟客關係跨進私人生活：男方從安排見面的人，變成接受對方改變居家秩序的人；家事失衡則讓這個轉換更明確。",
+  "review_sha256": "26cbdf9dae955cd7c55158dcb3fb71dc50cd09b4a312d42e8a2d9cab9996b1be",
+  "selected_thesis": "美琴千緒的角色原是男主角在關西出差時常見的店員，後來主動聯繫並登門東京住處。她提議以服務抵房租，簡介還寫到家事與同居摩擦。付費見面的關係轉為同住日常，是本作比店內設定多出的選片線索。",
   "title_basis": {
     "performer": "美琴千緒",
     "signals": [
       {
+        "type": "theme",
+        "value": "關西店員搬進東京熟客家",
+        "source_field": "title"
+      },
+      {
         "type": "performer",
         "value": "美琴千緒",
         "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "美琴千緒",
+    "primary_theme": "關西店員搬進東京熟客家",
     "presentation_feature": "高畫質",
-    "editorial_judgment": "以本作簡介中同居前後的空間、主動權與生活責任作對照，分析設定如何建立人物關係。",
+    "editorial_judgment": "美琴千緒的角色原是男主角在關西出差時常見的店員，後來主動聯繫並登門東京住處。她提議以服務抵房租，簡介還寫到家事與同居摩擦。付費見面的關係轉為同住日常，是本作比店內設定多出的選片線索。",
     "source_keywords": [
-      "美琴千緒",
-      "高畫質",
-      "獨家配信"
+      "關西店員搬進東京熟客家",
+      "美琴千緒"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "官方簡介交代男方在關西出差期間經常光顧女方工作的場所，之後由女方聯繫並登門。",
-      "supports": "兩人的相識有既存背景；由誰主動接近對方，在故事起點已發生轉換。",
+      "signal": "data/source-records/IPZZ-985.json title：在關西迷上的M性感推嬢竟然闖進我東京家的這件事 前列腺哭著歡愉的奇妙雌化高潮同居生活 美琴千緒",
+      "supports": "來源標題支持以「關西店員搬進東京熟客家」辨識作品前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "女方住進男方家中，簡介將房租、工作與家事納入相處情境。",
-      "supports": "設定將原先有特定場所的關係，延伸到私人生活與日常安排。",
+      "signal": "data/source-records/IPZZ-985.json description：突然來到家裡的，竟然是我一直推的M性感嬢！？ 在關西出差時經常光顧的M性感俱樂部，我最喜歡的女孩突然聯繫我並登門拜訪…接著被她的關西腔和強勢的抖S性格壓制，回過神來她竟然就住進了我家… 「反正我很閒，要不要我幫你尻來抵房租？（笑）」 看到我早晨勃起的雞巴，突然",
+      "supports": "簡介是本文角色、場景與企劃設定的依據；IPZZ-985 的判斷限於文字提供的內容。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "簡介末段寫到女方弄亂房間、不做家事，男方仍希望她留下。",
-      "supports": "男方的挽留與生活負擔並置，可支持對角色依戀及相處失衡的分析。",
+      "signal": "data/source-records/IPZZ-985.json 演員：美琴千緒；片商：IDEA POCKET；系列：未列；日期：2026-10-09",
+      "supports": "作品資料區保留 IPZZ-985 的來源身分與日期，未擅自指定日期類型。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "未將角色的工作、性格或語言設定視為美琴千緒的真實經歷。",
-    "未判斷實際表演、口音自然度、攝影、剪輯或成片品質。",
-    "未推定兩人最後成為戀人，或故事具有特定結局。",
-    "未將片商標籤名稱視為本作系列。",
-    "未以搜尋摘要建立其他作品的比較。"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,

@@ -1,80 +1,53 @@
 {
   "schema_version": 1,
   "id": "MIDA-819",
-  "review_sha256": "090f6d2e1247afeb7147711de96027ffeb8736cfcc3be90e104e90d03300648c",
-  "selected_thesis": "這不是一部靠公開劇情吊胃口的作品，而是一部把「凄いパイズリ、凄い挟射」直接做成核心商品語言的系列展示作；對已知偏好者來說，清楚本身就是價值。",
+  "review_sha256": "0a013a034eda774cda1157a8ad92884f04a9221a611571f30e070e7de8f3d83f",
+  "selected_thesis": "來源把 himari、兩名偏好同一主題的導演，以及八個情節並列，說明作品以單一身體主題的多種變化作為賣點。「凄いパイズリ、凄い挟射」是來源系列名稱；正文保留其主題式企劃定位，不把露骨原題轉成逐段描寫。",
   "title_basis": {
     "performer": "himari",
     "signals": [
       {
+        "type": "theme",
+        "value": "himari 的雙導演主題企劃",
+        "source_field": "title"
+      },
+      {
         "type": "performer",
         "value": "himari",
         "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "凄いパイズリ、凄い挟射",
-        "source_field": "series"
-      },
-      {
-        "type": "identity",
-        "value": "癡女",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "body_type",
-        "value": "巨乳",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "himari",
+    "primary_theme": "himari 的雙導演主題企劃",
     "presentation_feature": "凄いパイズリ、凄い挟射",
-    "editorial_judgment": "以系列名與公開標籤為核心，將本作定位成主題明確、公式清楚的展示型選片，重點不在延伸未知劇情，而在說明它為何能快速吸引已知偏好的觀眾。",
+    "editorial_judgment": "來源把 himari、兩名偏好同一主題的導演，以及八個情節並列，說明作品以單一身體主題的多種變化作為賣點。「凄いパイズリ、凄い挟射」是來源系列名稱；正文保留其主題式企劃定位，不把露骨原題轉成逐段描寫。",
     "source_keywords": [
-      "himari",
-      "凄いパイズリ、凄い挟射",
-      "癡女",
-      "巨乳"
+      "himari 的雙導演主題企劃",
+      "himari"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開資料已明示演員為 himari，可作為標題與選片辨識的核心資訊。",
       "basis": "public_source",
-      "signal": "himari"
+      "signal": "data/source-records/MIDA-819.json title：超棒的乳交,超棒的挾射 Himari",
+      "supports": "來源標題支持以「himari 的雙導演主題企劃」辨識作品前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "系列名與核心概念同為「凄いパイズリ、凄い挟射」，顯示作品最可追溯的賣點就是這個主題本身。",
       "basis": "public_source",
-      "signal": "凄いパイズリ、凄い挟射"
+      "signal": "data/source-records/MIDA-819.json description：【超級炸彈R杯：Himari用多種多樣的乳交技巧讓你爽到底！】以超大奶罩射精，全片八個乳交中出情節！兩位乳房迷監督競相展示各自魅力，挑戰她小惡魔般的乳技潛力！包括捏弄停止折磨、高速滾動晃動、臉部乳交快感洗禮、無手穿衣深喉口交、進行性愛提升陽具並射精飛溅夾射等豐",
+      "supports": "簡介是本文角色、場景與企劃設定的依據；MIDA-819 的判斷限於文字提供的內容。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤包含「癡女」，說明本作在行銷辨識上偏向主動、直白的成人角色定位。",
       "basis": "public_source",
-      "signal": "癡女"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開標籤包含「巨乳」，代表身體條件是本作選片時可直接參考的來源資訊之一。",
-      "basis": "public_source",
-      "signal": "巨乳"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開呈現資訊含高畫質與獨家配信，能作為附加吸引力，但不取代主題本身的核心賣點。",
-      "basis": "public_source",
-      "signal": "高畫質／獨家配信"
+      "signal": "data/source-records/MIDA-819.json 演員：himari；片商：MOODYZ；系列：凄いパイズリ、凄い挟射；日期：2026-10-16",
+      "supports": "作品資料區保留 MIDA-819 的來源身分與日期，未擅自指定日期類型。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "未描述任何具體劇情發展",
-    "未設定任何人物關係或角色身分細節",
-    "未聲稱看見場景、鏡位、剪輯、聲音或表演表情",
-    "未推定演員私生活、真實身分或年齡",
-    "未把高畫質或獨家配信寫成內容品質保證"
+    "未將來源宣傳內容寫成已觀察到的影片細節。",
+    "未補造片長、日期類型或簡介未提供的結局。"
   ],
   "scores": null,
   "rewrite_attempts": 0,
