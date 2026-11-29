@@ -4,7 +4,7 @@ sourceTitle: "時間停止NTR 堂堂正正地在傲慢後輩上司面前睡走�
 workTitle: "時間停止 NTR：後輩上司的妻子｜桃園怜奈"
 displayShortTitle: "後輩上司之妻的時間停止 NTR"
 title: "職場不滿進了家門，時間停止讓誰掌握權力？"
-seoTitle: "DSOD-136｜桃園怜奈演出後輩上司之妻的時間停止 NTR"
+seoTitle: "DSOD-136｜桃園怜奈演出後輩上司之妻的時間停止 NTR｜選片評析"
 socialTitle: "桃園怜奈這次的設定：職場怨氣、時間停止與上司的妻子"
 titleSignals:
   - "桃園怜奈"
@@ -25,6 +25,19 @@ heroUrl: /media/works/2026/11/DSOD-136/hero-v1.jpg
 videoUrl: /media/works/2026/11/DSOD-136/vertical-v1.mp4
 shortReview: "這部的選片重點是職場怨氣如何藉時間停止延伸到後輩上司的家庭。簡介還留下妻子是否察覺異狀的懸念，但不足以判斷成片如何處理。"
 editorialAngle: "以同演員作品對照超常手段與人物關係，說明本作的設定重心及選片意義。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源交代後輩成為上司、妻子玲奈與手機停止時間的關係。"
+  dataCompleteness:
+    score: 8
+    reason: "來源列有演員、片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+  performerDistinctiveness:
+    score: 7
+    reason: "正文與同演員作品比較具體設定，差異限於公開簡介。"
+  tagConsistency:
+    score: 7
+    reason: "時間停止與 NTR 標籤可找到題材，職場位階仍由簡介補足。"
 sourceTags:
   - AV女優片
   - 巨乳
@@ -64,4 +77,10 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據題供的 [本作來源快照](https://cc18.tv/player.php?uuid=gplw2GRkH4z&cat=19) 與 [《DSOD-078》關聯作品快照](https://cc18.tv/player.php?uuid=uTNF6B4rWef&cat=19) 比較公開設定；外部作品頁未能開啟核對。選片意義是編輯判斷，沒有影片抽樣。
+本文依據 [本作來源快照](https://cc18.tv/player.php?uuid=gplw2GRkH4z&cat=19) 與 [《DSOD-078》關聯作品快照](https://cc18.tv/player.php?uuid=uTNF6B4rWef&cat=19) 比較公開設定；選片意義是編輯判斷，沒有影片抽樣。
+
+## 作品資料與選片取捨
+
+DSOD-136（亦可寫作 DSOD136、dsod-136）的來源演員：桃園怜奈；片商：ダスッ！；來源系列欄未列。來源檔日期：2026-11-06，日期類型待確認。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。延伸比較可讀 [DSOD-078](/works/dsod-078/)；資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=gplw2GRkH4z&cat=19) 核對，編輯判讀方式見[編輯方法](/method/)。
+
+適合：想看職場位階衝突延伸至上司家庭與時間停止者。可能不適合：不接受非自願情境或希望先確認妻子最終選擇者。下方選片資料評分依公開資料評估，不代表觀看品質。
