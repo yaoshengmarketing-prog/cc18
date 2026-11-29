@@ -34,7 +34,7 @@ selectionScores:
     reason: "簡介交代新婚關係及丈夫前女友登門，後續動機未列。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、系列、日期與簡介齊備，片長未列。"
+    reason: "演員、片商、系列、日期與簡介齊備；官方列 DVD 片長 100 分鐘。"
   performerDistinctiveness:
     score: 8
     reason: "北岡果林另有 BBAN-604，兩作的人際關係前提不同。"
@@ -84,4 +84,6 @@ ATID-666 由廣瀨里緒菜、北岡果林參演，片商為 ATTACKERS。來源�
 
 ## 作品資料與出處
 
-番號 ATID-666（可搜尋 ATID666、atid-666、atid666）；演員廣瀨里緒菜、北岡果林；片商 ATTACKERS；來源系列「あなた、許して…。」。來源檔日期 2026-10-02，官方發售日 2026-10-06；片長未列。設定依[來源作品頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)簡介，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 ATID-666（可搜尋 ATID666、atid-666、atid666）；演員廣瀨里緒菜、北岡果林；片商 ATTACKERS；來源系列「あなた、許して…。」。來源檔日期 2026-10-02，官方發售日 2026-10-06；官方 DVD 片長 100 分鐘，導演森川圭。設定依[來源作品頁](https://cc18.tv/player.php?uuid=2gpdyZMIbe_&cat=19)簡介，查核方式見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+
+官方欄位見[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ATID666)（2026-11-29 查核）。

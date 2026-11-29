@@ -23,7 +23,7 @@ editorialAngle: "把瘦身藥造成的外貌變化與原有姐弟關係的翻轉
 shortBodyReason: "來源交代轉變與人物關係，但結尾懸念未揭露，保留其邊界。"
 selectionScores:
   topicClarity: {score: 9, reason: "標題、系列與簡介都指向瘦身藥和姐弟關係。"}
-  dataCompleteness: {score: 7, reason: "演員、片商、系列與來源日期可查，片長缺漏。"}
+  dataCompleteness: {score: 7, reason: "演員、片商、系列與來源日期可查，官方頁列片長 130 分鐘。"}
   performerDistinctiveness: {score: 8, reason: "宮西ひかる在本作承接外貌驟變的姐姐角色。"}
   tagConsistency: {score: 7, reason: "近親相姦標籤呼應人物關係，未說明瘦身藥轉變。"}
 sourceTags: [AV女優片, 口交, 數位薄碼, 近親相姦, 姊妹, 淫亂・過激系, 720p, 独占配信, HD]
@@ -45,4 +45,6 @@ ROYD-349 由宮西ひかる出演，來源將一顆「瘦身藥」設為轉折�
 
 ## 作品資料與出處
 
-番號 ROYD-349，亦可寫作 ROYD349。片商ロイヤル，系列「痩せ薬で…」，本站來源檔日期為 2026 年 9 月 18 日；這不是已核對的官方發售日。片長未取得可靠版本資料。原始標題、演員關係與標籤可由[來源頁](https://cc18.tv/player.php?uuid=9nvzfOg2yD&cat=19)核對。
+番號 ROYD-349，亦可寫作 ROYD349。片商ロイヤル，系列「痩せ薬で…」，本站來源檔日期為 2026 年 9 月 18 日；這是來源檔原值；官方發售日為 2026-09-22，官方頁列片長 130 分鐘及導演コンニャック神野。原始標題、演員關係與標籤可由[來源頁](https://cc18.tv/player.php?uuid=9nvzfOg2yD&cat=19)核對。
+
+官方欄位見[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd349/)（2026-11-29 查核）。
