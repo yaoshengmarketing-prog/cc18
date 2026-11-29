@@ -8,7 +8,7 @@ const onSite = new Set(data.on_site_codes);
 const sourceById = new Map(data.sources.map((source) => [source.id, source]));
 const workHref = (code) => onSite.has(code) ? `/works/${code.toLowerCase()}/` : null;
 const newestFirst = (a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.code.localeCompare(b.code);
-const defaultWorks = data.filmography.filter((work) => work.kind === 'lead' || onSite.has(work.code) || (performer.route_segment === 'cc18-tv-actor-24264' && work.code === 'SVDVD-899')).sort(newestFirst);
+const defaultWorks = data.filmography.filter((work) => work.kind === 'lead' || onSite.has(work.code)).sort(newestFirst);
 const leadYears = [...new Set(defaultWorks.filter((work) => work.date).map((work) => work.date.slice(0, 4)))].sort((a, b) => b.localeCompare(a));
 const formatDate = (date, precision) => precision === 'year' ? date.slice(0, 4) : precision === 'month' ? date.slice(0, 7) : date;
 const percent = (share) => `${(share * 100).toFixed(1).replace(/\.0$/, '')}%`;
