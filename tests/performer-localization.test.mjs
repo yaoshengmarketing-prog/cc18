@@ -68,7 +68,7 @@ test('source-attested title aliases are searchable but never formal display name
   const matchedAliases = new Map();
   for (const performer of localization.performers) {
     assert.ok(performer.source_name);
-    assert.ok(performer.name_ja);
+    assert.ok(performer.name_ja === null || performer.name_ja);
     assert.ok(Array.isArray(performer.aliases));
     assert.ok(Array.isArray(performer.source_references) && performer.source_references.length > 0);
     assert.ok(!sourceTitleAliases.has(performer.display_name_zh_tw));

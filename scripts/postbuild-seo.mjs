@@ -17,6 +17,9 @@ export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
   '鷲尾めい',
   '浅野こころ',
   '七ツ森りり',
+  '小日向みゆう',
+  '涼森れむ',
+  '一色さら',
 ];
 
 export const FORBIDDEN_SCHEMA_ALTERNATE_NAMES = [
