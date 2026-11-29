@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SPSF-63",
-  "review_sha256": "8a59334c7889f237e96d225d6a14c82ea4dc8185f316f895d3e5c609db86e2e0",
-  "selected_thesis": "光的企劃呈現與觀看取向",
+  "review_sha256": "5d0b1a48bed422a264e1d48b348141c3ebe8a3c462dc68c56a1e3f3c9fc7b592",
+  "selected_thesis": "超級女俠先反擊、再遭聯手壓制，來源明示壞結局。",
   "title_basis": {
     "performer": "光",
     "signals": [
@@ -22,9 +22,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "光",
+    "primary_theme": "超級女俠的反擊與敗北結局",
     "presentation_feature": "スーパーレディー",
-    "editorial_judgment": "光的企劃呈現與觀看取向",
+    "editorial_judgment": "超級女俠先反擊、再遭聯手壓制，來源明示壞結局。",
     "source_keywords": [
       "光",
       "スーパーレディー",
@@ -34,69 +34,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：光",
-      "supports": "這項可追溯來源訊號支持文章以「光」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SPSF-63.json:title",
+      "supports": "超級女俠的反擊與敗北結局",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：スーパーレディー",
-      "supports": "這項可追溯來源訊號支持文章以「スーパーレディー」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SPSF-63.json:description",
+      "supports": "光飾演超級女俠，面對舊敵聯手與新怪物；來源明示壞結局。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：スーパーレディー",
-      "supports": "這項可追溯來源訊號支持文章以「スーパーレディー」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：超級女俠",
-      "supports": "這項可追溯來源訊號支持文章以「超級女俠」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：災難",
-      "supports": "這項可追溯來源訊號支持文章以「災難」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/SPSF-63.json:actress,studio,release_date,series,source_tags,source_url",
+      "supports": "支持作品識別、日期、分類及來源連結。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+    "未把來源文案推成鏡位、演出感受或未公開情節。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.25,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-22T16:00:00.000Z"

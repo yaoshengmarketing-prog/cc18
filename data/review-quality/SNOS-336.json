@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SNOS-336",
-  "review_sha256": "8c78c9f3176b0a970eda8cd49b653c95ded574976f5a143d89dac44f03a4b080",
-  "selected_thesis": "田野憂的企劃呈現與觀看取向",
+  "review_sha256": "c5710d694f4ea13ee347ee944c0cc18daae10b25bcf36d102caa27862cda4d84",
+  "selected_thesis": "異世界女僕以五種服務方案切換情境，重點在同一角色的企劃變化。",
   "title_basis": {
     "performer": "田野憂",
     "signals": [
@@ -17,9 +17,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "田野憂",
+    "primary_theme": "異世界女僕的五種服務設定",
     "presentation_feature": "AV女優片",
-    "editorial_judgment": "田野憂的企劃呈現與觀看取向",
+    "editorial_judgment": "異世界女僕以五種服務方案切換情境，重點在同一角色的企劃變化。",
     "source_keywords": [
       "田野憂",
       "AV女優片"
@@ -28,69 +28,38 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：田野憂",
-      "supports": "這項可追溯來源訊號支持文章以「田野憂」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-336.json:title",
+      "supports": "異世界女僕的五種服務設定",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-336.json:description",
+      "supports": "田野憂扮演異世界女僕，來源列出五種服務方案；適合先看角色變化再看外形標籤的讀者。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：田野憂",
-      "supports": "這項可追溯來源訊號支持文章以「田野憂」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：アクメ・オーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「アクメ・オーガズム」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/SNOS-336.json:actress,studio,release_date,series,source_tags,source_url",
+      "supports": "支持作品識別、日期、分類及來源連結。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+    "未把來源文案推成鏡位、演出感受或未公開情節。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.25,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-08T16:00:00.000Z",
