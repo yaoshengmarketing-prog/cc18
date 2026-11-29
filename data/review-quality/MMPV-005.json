@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MMPV-005",
-  "review_sha256": "d3d0ceb672bc86aeaf1fe8bf97c011ad49f30120bb8f6d44a0845890f48960d2",
+  "review_sha256": "922a95e1e6ea24776250460aa2b36a236179655ec55bae12c98f855689adf09d",
   "selected_thesis": "松井日奈子的主觀視角設定",
   "title_basis": {
     "performer": "松井日奈子",
@@ -37,6 +37,14 @@
       "signal": "data/source-records/MMPV-005.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-09-15；官方頁標示片長 123 分鐘；導演 DJジャム",
+      "supports": "作品資料與核對段的官方欄位及版本資訊",
+      "observation_refs": [],
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpv005/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

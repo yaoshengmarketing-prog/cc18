@@ -51,7 +51,7 @@ selectionScores:
     reason: "來源簡介可指出本片獨有的設定。"
   dataCompleteness:
     score: 6
-    reason: "尚缺可核實的官方版本資料。"
+    reason: "官方頁列出日期、片長 259 分鐘與導演。"
   performerDistinctiveness:
     score: 6
     reason: "以本片的人物位置與企劃前提作選片判斷。"
@@ -78,4 +78,4 @@ START-625 由SOD推出。SOD 把七瀬温與一名受邀男性共處二十四小
 
 ## 作品資料與出處
 
-番號 START-625；演員七瀬温；片商SOD；本站來源檔原值 2026-09-01。尚未核對官方頁；來源檔日期不逕稱為發售日，片長及導演也不自行補寫。來源資料：[原始作品頁](https://cc18.tv/player.php?uuid=ioRsGPaPRft&cat=19)；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+START-625 的本站來源檔日期為 2026-09-01（日期類型未核實）。[SOD 官方作品頁](https://sod-select.com/video/30409)列出官方出品日 2026-09-01、官方頁標示片長 259 分鐘；導演 ZAMPA。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ioRsGPaPRft&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

@@ -29,7 +29,7 @@ selectionScores:
     reason: "來源簡介支持本篇的選片切角：以隱瞞丈夫的私人偏好、交友軟體邀約及在家相見，分析公開簡介如何建立良妻形象與秘密行動的反差。"
   dataCompleteness:
     score: 6
-    reason: "來源列有日期、演員與未列系列；已核實版本片長未見。"
+    reason: "來源列有日期、演員與未列系列；官方頁標示片長 121 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "新村朱里有署名；目前沒有足夠的同演員比較資料。"
@@ -82,4 +82,4 @@ shortBodyReason: "秘密邀約與婚姻身份的落差已說明選片理由；�
 
 ## 作品資料與核對
 
-番號 AVSA-455（另可搜尋 AVSA455、avsa-455）；來源原題「耳邊淫語的低喃與深吻之沼：白天是良妻，夜晚是狩獵M男的變態淫女妻！ 新村晶」。來源演員署名：新村朱里；片商：AVS collector’s；系列欄：來源未列系列；來源檔日期：2026-09-05（尚未核對官方頁）。來源未提供已核實版本的片長。來源原文標籤：AV女優片、巨乳、癡女、淫語、親吻、720p、独占配信、HD、人妻・主婦、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=ncZrlWF1m3T&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-13845/)與[編輯方法](/method/)。
+AVSA-455 的本站來源檔日期為 2026-09-05（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=avsa455/)列出官方發售日 2026-09-08、官方頁標示片長 121 分鐘；導演 クリちゃん。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ncZrlWF1m3T&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

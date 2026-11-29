@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NSODN-028",
-  "review_sha256": "8a0fa6b7b0114ae23f0cbcebf4f5f0f20a7c9c40dcb85b3b0002e21a310056d7",
+  "review_sha256": "fc6cda7e7dd42e59fff69beabaf4effd06e99dff3557b06b2f5d38cb5cb4530b",
   "selected_thesis": "婚活顧問的教學與密拍設定",
   "title_basis": {
     "performer": "笹倉彩",
@@ -37,6 +37,14 @@
       "signal": "data/source-records/NSODN-028.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-11-10；官方頁標示片長 120 分鐘；導演欄尚待核對",
+      "supports": "作品資料與核對段的官方欄位及版本資訊",
+      "observation_refs": [],
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsodn028/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

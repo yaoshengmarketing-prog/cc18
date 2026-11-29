@@ -31,7 +31,7 @@ selectionScores:
     reason: "來源簡介先寫女大學生明日香受公寓裡的垃圾屋鄰居困擾，終於去按門鈴投訴。這個起點很具體：她是主動上門處理鄰里問題的人，垃圾屋也不只是背景，而是讓兩人相遇的原因。"
   dataCompleteness:
     score: 4
-    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+    reason: "來源有故事或企劃簡介，但來源日期類型未核實；官方頁標示片長 155 分鐘"
   performerDistinctiveness:
     score: 6
     reason: "澪奈あすみ的作品可按公開設定辨識"
@@ -68,4 +68,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-MGOLD-064，澪奈あすみ；來源未列片商。來源檔未列系列。來源檔記錄日期：2026-09-28（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=qMxLwzyzseQ&cat=19)；資料判讀方式見[本站方法](/method/)。
+MGOLD-064 的本站來源檔日期為 2026-09-28（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1mgold064tk/)列出官方發售日 2026-10-22、官方頁標示片長 155 分鐘；導演 磯井啓。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=qMxLwzyzseQ&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

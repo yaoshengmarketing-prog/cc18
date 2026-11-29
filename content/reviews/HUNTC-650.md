@@ -30,7 +30,7 @@ selectionScores:
     reason: "素描課同時有模特兒輪替與全員遵守的規則。"
   dataCompleteness:
     score: 7
-    reason: "來源列有片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+    reason: "來源列有片商、日期、標籤及簡介；來源日期類型未核實；DVD 版片長 180 分鐘。"
   performerDistinctiveness:
     score: 6
     reason: "目前缺少足夠的同演員公開設定可作具體比較。"
@@ -77,6 +77,6 @@ featured: false
 
 ## 作品資料與選片取捨
 
-HUNTC-650（亦可寫作 HUNTC650、huntc-650）的來源演員：來源演員欄未列；片商：Hunter；來源系列：町内会の○○教室。來源檔日期：2026-11-06，未能讀取官方頁，日期類型尚未核實。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=12DOpmuzFbi&cat=19) 核對，可從[人妻題材](/tags/married-woman/)檢索同題材收錄；編輯判讀方式見[編輯方法](/method/)。
+HUNTC-650 的本站來源檔日期為 2026-11-06（日期類型未核實）。[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC650)列出官方發售日 2026-11-10、DVD 版片長 180 分鐘；導演 こういちダビッドソン。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=12DOpmuzFbi&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
 
 適合：想看素描課以輪替模特兒和全員參與規則構成群像者。可能不適合：需要先知道每位參與者的關係與結局者。下方選片資料評分依公開資料評估，不代表觀看品質。

@@ -30,7 +30,7 @@ selectionScores:
     reason: "南あいり飾演的妹妹原本與哥哥親近，後來交了男友並開始拉開距離；哥哥無法接受這種改變。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定，來源日期類型未核實；官方頁標示片長 145 分鐘"
   performerDistinctiveness:
     score: 6
     reason: "南あいり為來源列名的出演者；本篇只比較其公開設定"
@@ -76,4 +76,4 @@ shortBodyReason: "SDMF-054 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-SDMF-054 由SOD收錄，出演者：南あいり；來源系列欄記為「桃色かぞく」。來源檔的日期原值為 2026-10-27，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=x3bqykUU_5t&cat=19)及[本站方法](/method/)可供核對。
+SDMF-054 的本站來源檔日期為 2026-10-27（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1sdmf054/)列出官方發售日 2026-11-19、官方頁標示片長 145 分鐘；導演 太宰珍歩。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=x3bqykUU_5t&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
