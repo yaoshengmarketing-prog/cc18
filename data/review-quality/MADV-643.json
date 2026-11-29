@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MADV-643",
-  "review_sha256": "913708742adb18f3006715b5023ed09a22a72942b0e4054569fdfb899da0805d",
+  "review_sha256": "510d2c9f69a8226de00c89a8d9d8838b54b53fb56d9b795516c66e523d06d798",
   "selected_thesis": "MADV-643 的特有角度是把家訪與違反校規的體操服連在一起，讓「規則被打破」成為宣傳主軸。相較於兩部同演員作品的簡介，這次來源把持野蓬飾演的角色寫成主動推動事件的人；這是文案比較，並非成片觀察。",
   "title_basis": {
     "performer": "持野蓬",
@@ -61,9 +61,15 @@
     "角色或演員的實際年齡",
     "已觀看的畫面、聲音、台詞及表演效果",
     "體操服在成片中的出現時長與拍攝方式",
-    "由宣傳設定推斷演員本人的性格或經歷"
+    "由宣傳設定推斷演員本人的性格或經歷",
+    "邊界複核：來源簡介原文稱「蓬」是學校第一美女，擁有白皙美肌的女生徒；未直接指明高中、中學、小學或不滿 18 歲。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.1, "source_fidelity": 9, "identity_integrity": 9,
+    "specificity": 9, "originality": 8, "narrative_coherence": 8,
+    "analysis_depth": 7, "search_value": 8, "decision_value": 8,
+    "low_repetition": 7
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-05T16:00:00.000Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "GVG-362",
-  "review_sha256": "c5562a477d066fbb453047f40521e5b135385629ab06bdd1947f1168c60cfb27",
+  "review_sha256": "818669ba8069bf26d933e27f4f5e1613d80435fa99b2c2e91ebc2d248f603308",
   "selected_thesis": "本作把衝突接在亡夫留下的工廠債務上；相較於 NGOD-361 的夜班遭遇，這個起點更強調員工把對債務的不滿轉向寡婦。兩種設定提供不同的選片理由，但簡介不足以判斷成片如何處理這段關係。",
   "title_basis": {
     "performer": "波多野結衣",
@@ -46,8 +46,14 @@
     },
     {
       "basis": "public_source",
-      "signal": "NGOD-361 的來源簡介將波多野結衣飾演的角色設為醫院櫃檯員工，並從夜班時病房患者接近她展開威脅。",
-      "supports": "兩作雖同有職場中的多人威脅設定，NGOD-361 的起點是夜班遭遇，而非工廠債務。",
+      "signal": "NGOD-361 的來源簡介將波多野結衣飾演的角色設為醫院櫃檯員工，夜班時幾名病房患者接近她。",
+      "supports": "兩作都從職場遭遇切入，但 NGOD-361 沒有工廠債務這個起因。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NNOD-002 的來源簡介寫波多野結衣飾演的女上司挽留提交辭職信的員工。",
+      "supports": "同演員另一部職場作品由女上司掌握主導權，與本作寡婦遭員工遷怒不同。",
       "observation_refs": []
     }
   ],
@@ -56,7 +62,12 @@
     "寡婦對員工的行為表示同意，或債務最終如何解決。",
     "由宣傳設定推定作品品質。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.2, "source_fidelity": 9, "identity_integrity": 9,
+    "specificity": 9, "originality": 8, "narrative_coherence": 8,
+    "analysis_depth": 8, "search_value": 8, "decision_value": 8,
+    "low_repetition": 7
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-27T16:00:00.000Z"

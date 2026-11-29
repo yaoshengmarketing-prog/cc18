@@ -19,19 +19,19 @@
   "timeline_summary": [],
   "audience_fit": {
     "for": [
-      "想了解持野蓬不同作品如何被宣傳文案定位的讀者",
-      "會先從角色關係與設定判斷作品方向的讀者"
+      "關心家訪與校規如何接合服裝設定的讀者",
+      "想比較持野蓬在不同作品中角色主動性的讀者"
     ],
     "not_for": [
-      "需要先確認成片敘事、節奏或實際表現的讀者",
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+      "不接受師生設定的讀者",
+      "需要先確認角色確切年齡的讀者"
     ]
   },
   "recommendations": [
     {
       "movie_id": "GVH-879",
       "relation_type": "same_performer",
-      "reason": "同樣由持野蓬出演，可比較不同題材下的人物定位與呈現方式。",
+      "reason": "兒子先把蓬帶到父親家，本作則由角色在家訪時主動提出服裝。",
       "shared_signals": [
         "持野蓬"
       ],
@@ -43,14 +43,21 @@
     {
       "movie_id": "MVSD-706",
       "relation_type": "same_performer",
-      "reason": "同樣由持野蓬出演，可比較不同題材下的人物定位與呈現方式。",
+      "reason": "鄰居介入美容師家庭，本作則由家訪與校規建立衝突。",
       "shared_signals": [
         "持野蓬"
       ],
       "contrast_signals": [
         "人妻自宅沙龍",
-        "人妻・主婦"
+        "家庭被外人介入"
       ]
+    },
+    {
+      "movie_id": "MADV-646",
+      "relation_type": "editorial_comparison",
+      "reason": "同片商以特殊服裝作核心，但該作是辦公室前輩社員，本作是家訪與校規。",
+      "shared_signals": ["水晶映像", "服裝題材"],
+      "contrast_signals": ["家訪體操服", "辦公室緊身衣"]
     }
   ],
   "questions_answered": [

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "BAGR-093",
-  "review_sha256": "146554f72830166f14e6a1e9e3bddf4cded8c13ee45496842d28d8e88fa3fc86",
-  "selected_thesis": "梓まりの的企劃呈現與觀看取向",
+  "review_sha256": "65f2da91bfcaa7507f02f9fa39779e36959e74a3f8f6f3caaddfeb3d06dc715b",
+  "selected_thesis": "從第一人稱孤獨獨白辨識本作，並區分來源演員名與標題中文寫法。",
   "title_basis": {
     "performer": "梓まりの",
     "signals": [
@@ -22,9 +22,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "梓まりの",
-    "presentation_feature": "梓真理乃",
-    "editorial_judgment": "梓まりの的企劃呈現與觀看取向",
+    "primary_theme": "孤獨獨白",
+    "presentation_feature": "艾莉卡之花的比喻",
+    "editorial_judgment": "第一人稱自述親密追求與空虛並存，中文標題寫法不升為正式藝名。",
     "source_keywords": [
       "梓まりの",
       "梓真理乃",
@@ -32,6 +32,12 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "簡介反覆寫空虛與孤獨，標題以艾莉卡之花比喻；演員欄列梓まりの。",
+      "supports": "支持獨白主題及名稱邊界，不代表影片實看。",
+      "observation_refs": []
+    },
     {
       "basis": "public_source",
       "signal": "performer：梓まりの",
@@ -96,7 +102,7 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-07T16:00:00.000Z",

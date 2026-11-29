@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "CMN-265",
-  "review_sha256": "5285de01d2d0ac2aac7a9d5079ff0082f1d7a7835089b4331a1cc0f49225b7b2",
-  "selected_thesis": "阿當真子的企劃呈現與觀看取向",
+  "review_sha256": "bee171ba93544856745212b7d9a1051d2471c36e247b2294ac3acfddfd08b8a3",
+  "selected_thesis": "從情報再次外洩與十五年前創傷的重疊，判讀女潛入搜查官系列的高壓設定。",
   "title_basis": {
     "performer": "阿當真子",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "阿當真子",
-    "presentation_feature": "絶望の女潜入捜査官",
-    "editorial_judgment": "阿當真子的企劃呈現與觀看取向",
+    "primary_theme": "潛入搜查失敗",
+    "presentation_feature": "十五年前創傷",
+    "editorial_judgment": "情報再次外洩與舊創傷並置，前次事件與角色對應未明。",
     "source_keywords": [
       "阿當真子",
       "絶望の女潜入捜査官",
@@ -38,6 +38,12 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "簡介寫合沢警部潛入失敗、情報再次外洩並想起十五年前拷問。",
+      "supports": "支持任務失敗與舊創傷並置的判讀，不代表影片實看。",
+      "observation_refs": []
+    },
     {
       "basis": "public_source",
       "signal": "performer：阿當真子",
@@ -102,7 +108,7 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-10T16:00:00.000Z",

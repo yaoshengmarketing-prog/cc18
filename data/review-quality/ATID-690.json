@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "ATID-690",
-  "review_sha256": "2aa3a9c18c962cd419af37944a8aaf912d6ff22922006e4fda0d4e5a659c8557",
-  "selected_thesis": "ATID-690 的辨識度來自「為了那個人」所串起的條件式困局；在公開資訊範圍內，它最適合被理解為妃光莉主演、人妻框架下的高劇情密度戲劇企劃。",
+  "review_sha256": "cb68adbcad7e60e003f9a08cd65b6b72f4ba9b936899ab3c3a172d7eca1bf34b",
+  "selected_thesis": "區分簡介已交代的指控與片名預告的和解條件，判讀妃光莉主演的夫妻困局。",
   "title_basis": {
     "performer": "妃光莉",
     "signals": [
@@ -27,9 +27,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "妃光莉",
-    "presentation_feature": "為了那個人",
-    "editorial_judgment": "把本片定位為以「為了那個人」為核心動機、由公開標題線索堆出戲劇張力的人妻題材，而不是只靠身材標籤成立的展示型作品。",
+    "primary_theme": "丈夫遭指控",
+    "presentation_feature": "和解條件",
+    "editorial_judgment": "簡介交代指控開場，片名預告和解條件但未揭露內容。",
     "source_keywords": [
       "妃光莉",
       "為了那個人",
@@ -38,6 +38,12 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "簡介寫妻子接到丈夫遭指控的電話；片名另預告和解條件。",
+      "supports": "支持區分已知開場與尚未揭露條件，不代表影片實看。",
+      "observation_refs": []
+    },
     {
       "observation_refs": [],
       "supports": "標題與核心概念都把辨識重心放在「為了那個人」，適合將選片主軸放在動機與抉擇，而非單一外型標籤。",
@@ -70,7 +76,7 @@
     "未描述任何已發生的場景、鏡位、剪輯、聲音或表演細節",
     "未把巨乳、高畫質或獨家配信寫成凌駕核心概念的主論點"
   ],
-  "scores": null,
+  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-03T16:00:00.000Z"

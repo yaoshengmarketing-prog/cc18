@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "IESP-764",
-  "review_sha256": "b38fd9a696ac070cdbe62c47952dabe98d153f65a42d7f087b2dce58cd2704ae",
+  "review_sha256": "d8c27e637b69c88d407911714ee2611bb6580c407a91a2b8362b27ef25fdf2b8",
   "selected_thesis": "兩部作品的選片差異在於衝突從哪段關係開始。IESP-764 由後輩背叛翻轉臥底任務，接著留下如何脫身的懸念。ATID-666 則讓丈夫的前女友走進新婚家庭，把焦點放在原有關係受到的衝擊。",
   "title_basis": {
     "performer": "北岡果林",
@@ -43,6 +43,12 @@
       "signal": "ATID-666 同樣由北岡果林演出，簡介先交代新婚生活，再寫丈夫的前女友突然登門。",
       "supports": "同演員作品提供了不同的選片線索，一部以任務中的背叛引出脫困，另一部以舊情介入引出婚姻衝突。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IESP-765 的來源簡介以妻子與第一人稱視點宣傳，片商同為 I.ENERGY。",
+      "supports": "同片商對照的差別在家庭角色與臥底任務，不能視為同系列。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -51,7 +57,12 @@
     "未經核對的畫面、聲音與台詞",
     "演員的真實經歷與整個系列的固定敘事模式"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8.3, "source_fidelity": 9, "identity_integrity": 9,
+    "specificity": 9, "originality": 8, "narrative_coherence": 8,
+    "analysis_depth": 8, "search_value": 8, "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z"
