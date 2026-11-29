@@ -2,6 +2,7 @@
   "schema_version": "1.0.0",
   "locale": "zh-TW",
   "scope": "published-movie-master-v1",
+  "alias_seo_trial_note": "試驗資料。新增別名保留原查核來源，公開試驗限五個 stable ID。其他人物維持既有顯示名。",
   "performers": [
     {
       "source_actor_id": "cc18.tv:actor:27185",
@@ -180,35 +181,94 @@
       "name_ja": "星空ねる",
       "display_name_zh_tw": null,
       "aliases": [
-        {"name": "星空音琉", "type": "SOURCE_TITLE_ALIAS", "verification_status": "SOURCE_ATTESTED", "searchable": true, "display_as_primary": false, "source_references": ["data/source-records/SNOS-409.json"]}
+        {
+          "name": "星空音琉",
+          "type": "SOURCE_TITLE_ALIAS",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "data/source-records/SNOS-409.json"
+          ]
+        },
+        {
+          "name": "星空ねる",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://udn.com/news/story/120914/9832317",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54454"
+          ],
+          "alias_seo_trial": true
+        }
       ],
       "verification_status": "SOURCE_TITLE_ALIAS_ONLY",
       "source_references": [
-        {"type": "CC18_ACTOR_RELATION", "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54454"},
-        {"type": "SOURCE_TITLE_CANDIDATE", "url": "https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19"}
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54454"
+        },
+        {
+          "type": "SOURCE_TITLE_CANDIDATE",
+          "url": "https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19"
+        }
       ]
     }
     ,
     {
       "source_actor_id": "cc18.tv:actor:28382",
       "source_name": "清原美優",
-      "name_ja": null,
-      "display_name_zh_tw": null,
+      "name_ja": "小日向みゆう",
+      "display_name_zh_tw": "小日向美優",
       "aliases": [
         {
           "name": "小日向みゆう",
           "type": "OFFICIAL_JA_NAME",
           "verification_status": "VERIFIED_ORTHOGRAPHIC",
-          "searchable": true
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://ja.wikipedia.org/wiki/小日向みゆう",
+            "https://www.t-powers.co.jp/talent/小日向みゆう/"
+          ],
+          "alias_seo_trial": true
         },
         {
           "name": "清原みゆう",
           "type": "VERIFIED_FORMER_STAGE_NAME",
           "verification_status": "VERIFIED_TW_MARKET",
-          "searchable": true
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日文維基；2024-10-08 公告",
+            "https://ja.wikipedia.org/wiki/小日向みゆう",
+            "https://x.com/miyu_kohinata/status/1843413990174797978",
+            "本人 X；https://ja.wikipedia.org/wiki/小日向みゆう",
+            "https://www.t-powers.co.jp/talent/小日向みゆう/"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-10-08。"
+        },
+        {
+          "name": "清原美優",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "jkforum SERP 例子見 naming-spec；PTT／台灣報導",
+            "本人 X；https://ja.wikipedia.org/wiki/小日向みゆう",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=28382"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-10-08。"
         }
       ],
-      "verification_status": "SOURCE_NAME_UNCHANGED",
+      "verification_status": "VERIFIED_TW_MARKET",
       "source_references": [
         {
           "type": "CC18_ACTOR_RELATION",
@@ -224,6 +284,11 @@
           "url": "https://ja.wikipedia.org/wiki/小日向みゆう",
           "label": "日文維基百科（舊名：清原みゆう）",
           "checked_at": "2026-11-29"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://www.jakchang.com/2026/05/miyu-kohinata-japanese-av-actress-profile.html",
+          "label": "台灣作者採用「小日向美優」"
         }
       ]
     },
@@ -320,6 +385,1947 @@
           "url": "https://zh.wikipedia.org/wiki/八掛海",
           "label": "中文維基百科（中文名：八掛海）",
           "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:19047",
+      "source_name": "光",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "巴ひかり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official works BBAN-601/SDDE-771/SPSF-63",
+            "PTT 2024-06-17"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "滝冬煇",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://www.pttweb.cc/bbs/japanavgirls/M.1718623865.A.F49"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-06-17。"
+        },
+        {
+          "name": "巴光",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "PTT 同帖推文「巴光」「巴光光」"
+          ],
+          "alias_seo_trial": true,
+          "note": "attested forum shorthand; not a formal stage name"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=19047"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:46839",
+      "source_name": "巴光莉",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "巴ひかり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official works BBAN-601/SDDE-771/SPSF-63",
+            "PTT 2024-06-17"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "滝冬煇",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://www.pttweb.cc/bbs/japanavgirls/M.1718623865.A.F49"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-06-17。"
+        },
+        {
+          "name": "巴光",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "PTT 同帖推文「巴光」「巴光光」"
+          ],
+          "alias_seo_trial": true,
+          "note": "attested forum shorthand; not a formal stage name"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=46839"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30287",
+      "source_name": "木下日葵（花澤日葵）",
+      "name_ja": "木下ひまり",
+      "display_name_zh_tw": "木下日葵",
+      "aliases": [
+        {
+          "name": "木下ひまり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://zh.wikipedia.org/wiki/木下日葵"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "花沢ひまり",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "中文維基；出道作署名",
+            "zh.wikipedia.org/wiki/木下日葵；正式公告未核，約 2020 年轉用現名"
+          ],
+          "alias_seo_trial": true,
+          "note": "改名確切日期未核。"
+        },
+        {
+          "name": "花澤日葵",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "中文維基列出",
+            "zh.wikipedia.org/wiki/木下日葵；正式公告未核，約 2020 年轉用現名"
+          ],
+          "alias_seo_trial": true,
+          "note": "改名確切日期未核。"
+        }
+      ],
+      "verification_status": "VERIFIED_TW_MARKET",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30287"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://zh.wikipedia.org/wiki/木下日葵",
+          "label": "中文維基百科主名「木下日葵」，並列花澤日葵／花沢ひまり",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://udn.com/news/story/123753/7961923",
+          "label": "聯合新聞網採用「木下日葵」",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://news.tvbs.com.tw/entertainment/2593386",
+          "label": "TVBS 採用「木下日葵」",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53324",
+      "source_name": "鳥羽いく",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "鳥羽いく",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "NAX official",
+            "https://www.jakchang.com/2026/02/toba-iku-ikuchang-japan-new-actress-profile-2026.html",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53324"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53324"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:13845",
+      "source_name": "新村朱里",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "新村あかり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://zh.wikipedia.org/wiki/新村朱里"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "新村晶",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT: 介紹站與賣家約 3 例；UpToGo 並列三式",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=13845"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=13845"
+        }
+      ],
+      "source_name_variants": [
+        "新村晶"
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:34578",
+      "source_name": "善場麻美(茉城麻美)",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "善場まみ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://www.mirrordaily.news/story/43755"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "茉城まみ",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "2024-05-13 公告",
+            "本人與 Mine’S 同日公告（GPT / 鏡報）"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-05-13。"
+        },
+        {
+          "name": "茉城麻美",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "鏡報、Dcard",
+            "本人與 Mine’S 同日公告（GPT / 鏡報）"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-05-13。"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=34578"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:44598",
+      "source_name": "桜ゆの",
+      "name_ja": "桜ゆの",
+      "display_name_zh_tw": "櫻由乃",
+      "aliases": [
+        {
+          "name": "桜ゆの",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "Codex 搜尋",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=44598"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "櫻夕乃",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT 次常見寫法",
+            "https://www.aduo.com.tw/talent?slug=%E6%AB%BB%E5%A4%95%E4%B9%83"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "VERIFIED_TW_MARKET",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=44598"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://jkface.net/profile/6040236",
+          "label": "JKFace／TRE 採用「櫻由乃」"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:24852",
+      "source_name": "東條夏",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "東條なつ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "zh wiki"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=24852"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:27054",
+      "source_name": "宮西ひかる",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "宮西ひかる",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "聯合／鏡週刊稿件並列",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=27054"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=27054"
+        }
+      ],
+      "source_name_variants": [
+        "宮西光"
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:27657",
+      "source_name": "八蜜凛",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "八蜜凛",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "事務所、COOL-STYLE、PTT 多用日式「凛」",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=27657"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=27657"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30283",
+      "source_name": "虹村ゆみ",
+      "name_ja": "虹村ゆみ",
+      "display_name_zh_tw": "虹村由美",
+      "aliases": [
+        {
+          "name": "虹村ゆみ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "TRE/PTT 名單亦見日文",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=30283"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "虹村優美",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "PTT TRE2026 名單：虹村ゆみ(虹村優美)",
+            "https://www.pttweb.cc/bbs/japanavgirls/M.1781861782.A.706"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "VERIFIED_TW_MARKET",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30283"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://jkface.net/redexpo/2026/ticket/142/HJC",
+          "label": "JKFace／TRE 採用「虹村由美」"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53384",
+      "source_name": "夏生なつ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "及川美桜",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "本人公告；JUKSY 正文並列"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "夏生なつ",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://www.juksy.com/article/139391",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53384"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2026-04-13。"
+        },
+        {
+          "name": "夏生夏",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JUKSY",
+            "https://www.juksy.com/article/139391"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2026-04-13。"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53384"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54648",
+      "source_name": "清宮ななは",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "清宮ななは",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "LovePop 2026-09-28",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54648"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54648"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:24148",
+      "source_name": "妃光莉",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "妃ひかり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "PTT",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=24148"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "岩佐めい",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT 日文名義紀錄"
+          ],
+          "alias_seo_trial": true,
+          "note": "月份未全核 2019 年已用現名（確切生效日查無）"
+        },
+        {
+          "name": "彩月あかり",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT 日文名義紀錄"
+          ],
+          "alias_seo_trial": true,
+          "note": "月份未全核 2019 年已用現名（確切生效日查無）"
+        },
+        {
+          "name": "仲夏ゆかり",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT 日文名義紀錄"
+          ],
+          "alias_seo_trial": true,
+          "note": "月份未全核 2019 年已用現名（確切生效日查無）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=24148"
+        }
+      ],
+      "source_name_variants": [
+        "妃ひかり"
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28175",
+      "source_name": "菊乃蘭",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "菊乃らん",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=28175"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28175"
+        }
+      ],
+      "source_name_variants": [
+        "菊乃らん"
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28285",
+      "source_name": "朝日莉緒",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "朝妃りお",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "朝日りお",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT",
+            "GPT／Codex 改名資料"
+          ],
+          "alias_seo_trial": true,
+          "note": "約 2025-04（公告待核）"
+        },
+        {
+          "name": "朝日莉緒",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT",
+            "GPT／Codex 改名資料",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=28285"
+          ],
+          "alias_seo_trial": true,
+          "note": "約 2025-04（公告待核）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28285"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28929",
+      "source_name": "百田光希",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "百田光希",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://news.nextapple.com/entertainment/20231107/49B201DD2C7BEB211C7BF7B6338B1744",
+            "PTT 2025-02-04",
+            "本人公告；PTT M.1738664722",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=28929"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2025-02-04。"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28929"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:29300",
+      "source_name": "渚愛理",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "渚あいか",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://www.t-powers.co.jp/talent/nagisaaika/"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "渚あいり",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "T-POWERS「旧:渚あいり」",
+            "https://www.t-powers.co.jp/talent/nagisaaika/"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2026-07-10。"
+        },
+        {
+          "name": "渚愛梨",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "台灣達人秀等；GPT",
+            "https://www.t-powers.co.jp/talent/nagisaaika/"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2026-07-10。"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=29300"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:46711",
+      "source_name": "美咲そのか",
+      "name_ja": "美咲そのか",
+      "display_name_zh_tw": "美咲園香",
+      "aliases": [
+        {
+          "name": "美咲そのか",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://video.udn.com/news/1323702",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=46711"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "美咲園花",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT：AV No.1 同一篇資料欄 1 處用園花，正文用園香",
+            "https://avno1tw.com/archives/37900"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "VERIFIED_TW_MARKET",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=46711"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://video.udn.com/news/1323702",
+          "label": "聯合影音刊載「美咲園香」"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:51709",
+      "source_name": "初美なのか",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "初美なのか",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "TVBS、民視、JUKSY 並列",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=51709"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=51709"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53766",
+      "source_name": "真宮しおり",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "真宮しおり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "S Flirt 事務所",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53766"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53766"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54426",
+      "source_name": "深雪しおり",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "深雪しおり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "HANAYA PROJECT",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54426"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54426"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28474",
+      "source_name": "安堂春乃",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "安堂はるの",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "LINX、本人頁",
+            "露天並列漢字"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28474"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28724",
+      "source_name": "湊羽琉",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "みなみ羽琉",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "みなと羽琉",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "鏡週刊等回顧",
+            "https://www.mirrormedia.mg/story/20250301yweb008"
+          ],
+          "alias_seo_trial": true,
+          "note": "2024 年 7 月底已公開（確切生效日未核）"
+        },
+        {
+          "name": "湊羽琉",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "聯合、鏡週刊",
+            "https://www.mirrormedia.mg/story/20250301yweb008",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=28724"
+          ],
+          "alias_seo_trial": true,
+          "note": "2024 年 7 月底已公開（確切生效日未核）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28724"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30135",
+      "source_name": "皐月ゆら",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "皐月ゆら",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "MOODYZ",
+            "Dcard 1 則",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=30135"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30135"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30293",
+      "source_name": "幾野まち",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "幾野まち",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日文維基 2024-01-24",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=30293"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "幾田まち",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://ja.wikipedia.org/wiki/幾田まち"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-01-24。"
+        },
+        {
+          "name": "幾田真知",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JUKSY",
+            "https://ja.wikipedia.org/wiki/幾田まち"
+          ],
+          "alias_seo_trial": true,
+          "note": "來源記載改名日期 2024-01-24。"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30293"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30385",
+      "source_name": "瀬緒凛",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "瀬緒凛",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "PRESTIGE",
+            "https://kol.juksy.com/article/127595 標題正文",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=30385"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "瀨緒凛",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JUKSY 同篇標籤"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "瀬緒凜",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JUKSY 同篇標籤"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30385"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:30958",
+      "source_name": "花里アカリ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "花里アカリ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "IDEAPOCKET",
+            "https://pinkav.tw/article/hanazato-akari-artist",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=30958"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=30958"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:37386",
+      "source_name": "小日向芽瑠",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "小日向める",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "Krone",
+            "Dcard 並列"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=37386"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:44414",
+      "source_name": "花宮きょうこ",
+      "name_ja": "花宮きょうこ",
+      "display_name_zh_tw": "花宮京子",
+      "aliases": [
+        {
+          "name": "花宮きょうこ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "HANAYA PROJECT",
+            "Dcard",
+            "PinkAV",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=44414"
+          ]
+        },
+        {
+          "name": "花宫京子",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "PinkAV 原文用簡體宫；GPT"
+          ]
+        }
+      ],
+      "verification_status": "VERIFIED_TW_MARKET",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=44414"
+        },
+        {
+          "type": "TW_MARKET_REFERENCE",
+          "url": "https://min.news/zh-hk/entertainment/69d13af53cd5dd66c495f79954a09e95.html",
+          "label": "已核對的一組繁中轉載，原作者所在地未核"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:48021",
+      "source_name": "谷田かりな",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "谷田かりな",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "LINX、本人部落格",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=48021"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=48021"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:48772",
+      "source_name": "守屋よしの",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "守屋よしの",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://www.ftvnews.com.tw/news/detail/2025522W0301",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=48772"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "守屋佳乃",
+          "type": "ATTESTED_VARIANT",
+          "verification_status": "SOURCE_ATTESTED",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT：繁中資料 1 組，台灣主流媒體未見"
+          ],
+          "alias_seo_trial": true,
+          "note": "weak; include as attested variant only"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=48772"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:50236",
+      "source_name": "澪奈あすみ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "澪奈あすみ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=50236"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=50236"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:51066",
+      "source_name": "ひなの花音",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "ひなの花音",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "JKFace TRE",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=51066"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=51066"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:51263",
+      "source_name": "北乃まい",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "北乃まい",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日方名錄",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=51263"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=51263"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53371",
+      "source_name": "石崎れいな",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "石崎れいな",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "片商側日文",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53371"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53371"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53477",
+      "source_name": "井上もも",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "井上もも",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "民視、JUKSY、ALIVE",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53477"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53477"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53555",
+      "source_name": "高星なぎさ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "高星なぎさ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "民視並列",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53555"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53555"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53726",
+      "source_name": "浅海なみ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "浅海なみ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "Mine’S",
+            "露天 1 組沿用日文",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53726"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53726"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53868",
+      "source_name": "三比菜々美",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "三比菜々美",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "Mine’S、本人帳號",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53868"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "みひな",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "GPT",
+            "GPT／Mine’S"
+          ],
+          "alias_seo_trial": true,
+          "note": "2026 年 4 月以新名出道（4 月 12 日已有報導，正式生效日查無）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53868"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:53883",
+      "source_name": "音田絵凛",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "音田絵凛",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "LINX、本人部落格",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=53883"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53883"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54027",
+      "source_name": "白花にあ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "白花にあ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54027"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54027"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54252",
+      "source_name": "桜木なぎさ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "桜木なぎさ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "FALENO",
+            "台灣 1 組並列",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54252"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54252"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54360",
+      "source_name": "南あいり",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "南あいり",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "official",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54360"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54360"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54569",
+      "source_name": "山田さち",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "山田さち",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "HANAYA PROJECT",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54569"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54569"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54636",
+      "source_name": "宇野こはる",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "宇野こはる",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "E-BODY、本人",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54636"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54636"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54643",
+      "source_name": "夏花まろん",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "夏花まろん",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "E-BODY",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54643"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "夏希まろん",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "TVBS",
+            "https://news.tvbs.com.tw/entertainment/3185596"
+          ],
+          "alias_seo_trial": true,
+          "note": "2026-04-23 起台灣媒體已用現名「夏花」（正式生效日查無）"
+        },
+        {
+          "name": "夏希栗",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://news.tvbs.com.tw/entertainment/3185596"
+          ],
+          "alias_seo_trial": true,
+          "note": "2026-04-23 起台灣媒體已用現名「夏花」（正式生效日查無）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54643"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54660",
+      "source_name": "辰巳マリナ",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "辰巳マリナ",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "LINX、本人部落格",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54660"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54660"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54664",
+      "source_name": "かたよせ萩花",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "かたよせ萩花",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "https://actenter.com/talent-list/syuka-katayose/",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54664"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "片寄しゅうか",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "Dcard、活動整理；網址拼音 syuka-katayose",
+            "ACT 現署かたよせ萩花；GPT"
+          ],
+          "alias_seo_trial": true,
+          "note": "約 2026 年 1–2 月（確切公告日未核）"
+        },
+        {
+          "name": "片寄秋華",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JKFace、台灣賣家",
+            "ACT 現署かたよせ萩花；GPT"
+          ],
+          "alias_seo_trial": true,
+          "note": "約 2026 年 1–2 月（確切公告日未核）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54664"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:54819",
+      "source_name": "香椎もか",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "香椎もか",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日方人物資料",
+            "https://cc18.tv/search.php?s_type=actor&s_tid=54819"
+          ],
+          "alias_seo_trial": true
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=54819"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:28871",
+      "source_name": "小那海綾(佐佐波綾)",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "小那海あや",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日文維基",
+            "台灣媒體並列"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "佐々波綾",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日文維基",
+            "https://ja.wikipedia.org/wiki/小那海あや"
+          ],
+          "alias_seo_trial": true,
+          "note": "2021-12-10 已見新名；2023-11 實際復出"
+        },
+        {
+          "name": "佐佐波綾",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "JUKSY、東森等",
+            "https://ja.wikipedia.org/wiki/小那海あや"
+          ],
+          "alias_seo_trial": true,
+          "note": "2021-12-10 已見新名；2023-11 實際復出"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=28871"
+        }
+      ]
+    },
+    {
+      "source_actor_id": "cc18.tv:actor:14356",
+      "source_name": "吉井美希（伊澤涼子、吉井美希）",
+      "name_ja": null,
+      "display_name_zh_tw": null,
+      "aliases": [
+        {
+          "name": "よしい美希",
+          "type": "OFFICIAL_JA_NAME",
+          "verification_status": "VERIFIED_ORTHOGRAPHIC",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "官方現署",
+            "PTT、台灣書店"
+          ],
+          "alias_seo_trial": true
+        },
+        {
+          "name": "伊沢涼子",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "日文維基",
+            "https://ja.wikipedia.org/wiki/吉井美希"
+          ],
+          "alias_seo_trial": true,
+          "note": "1998 見吉井美希；2003 改伊沢涼子；2012 已見よしい美希（各次正式公告日未核）"
+        },
+        {
+          "name": "伊澤涼子",
+          "type": "VERIFIED_FORMER_STAGE_NAME",
+          "verification_status": "VERIFIED_TW_MARKET",
+          "searchable": true,
+          "display_as_primary": false,
+          "source_references": [
+            "繁中資料 1 組",
+            "https://ja.wikipedia.org/wiki/吉井美希"
+          ],
+          "alias_seo_trial": true,
+          "note": "1998 見吉井美希；2003 改伊沢涼子；2012 已見よしい美希（各次正式公告日未核）"
+        }
+      ],
+      "verification_status": "SOURCE_NAME_FALLBACK",
+      "source_references": [
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/search.php?s_type=actor&s_tid=14356"
         }
       ]
     }

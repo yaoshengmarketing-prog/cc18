@@ -8,7 +8,9 @@ import {
   performerRouteSegment,
   performerStableIdFromSourceId,
 } from './performer-url.mjs';
-import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from './performer-localization-policy.mjs';
+import {
+  buildPerformerLocalizationMap, buildPerformerProfileMap, isPerformerAliasSeoPilot, resolvePerformerDisplayRecord,
+} from './performer-localization-policy.mjs';
 import {
   validateCanonicalMovieIdentity,
   validateCanonicalMovieMasterIndexEntries,
@@ -312,6 +314,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
         stable_performer_id: performer.stable_performer_id,
         primary_display_name: performer.primary_display_name,
         href: performer.href,
+        ...(isPerformerAliasSeoPilot(id) ? {pilot_alias_names: performer.schema_alternate_names} : {}),
       };
     }),
   }));

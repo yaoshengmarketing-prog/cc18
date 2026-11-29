@@ -1,7 +1,9 @@
 import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {relative, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
+import {load} from 'cheerio';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
+import {isPerformerAliasSeoPilot} from '../src/lib/performer-localization-policy.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
 import {WORK_ROUTE_PREFIX} from '../src/lib/work-url.mjs';
 import {loadSeriesCatalog} from '../src/lib/series-catalog.mjs';
@@ -17,7 +19,19 @@ export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
   '鷲尾めい',
   '浅野こころ',
   '七ツ森りり',
+  '美咲そのか',
+  '美咲園花',
+  '桜ゆの',
+  '櫻夕乃',
+  '虹村ゆみ',
+  '虹村優美',
+  '花宮きょうこ',
+  '木下ひまり',
+  '花沢ひまり',
+  '花澤日葵',
   '小日向みゆう',
+  '清原みゆう',
+  '清原美優',
   '涼森れむ',
   '一色さら',
   '八掛海',
@@ -152,6 +166,29 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   if (!sameOrderedValues(alternateNames, performer.schema_alternate_names)) {
     throw new Error(`${performer.stable_performer_id}: Person alternateName differs from approved catalog projection`);
   }
+  if (isPerformerAliasSeoPilot(performer.stable_performer_id)) {
+    const $ = load(html);
+    const line = $('.performer-pilot-aliases');
+    if (alternateNames.length === 0 || line.length !== 1
+      || !$('h1').next().is(line) || line.text() !== `又譯／網友常見寫法：${alternateNames.join('、')}`) {
+      throw new Error(`${performer.stable_performer_id}: Person alternateName must match the visible alias line after H1`);
+    }
+    if (records.some((record) => record?.['@type'] === 'ProfilePage')) {
+      throw new Error(`${performer.stable_performer_id}: alias trial must keep Person structured data`);
+    }
+    const change = performer.profile?.name_change;
+    if (change) {
+      const timeline = $('[aria-labelledby="performer-name-timeline-title"]');
+      const sources = timeline.find('a').toArray().map((link) => $(link).attr('href'));
+      if (timeline.find('time').attr('datetime') !== change.date
+        || !timeline.text().includes(`由${change.from}改為${change.to}`)
+        || !sameOrderedValues(sources, change.sources.map(({url}) => url))) {
+        throw new Error(`${performer.stable_performer_id}: visible name timeline must match the dated sources`);
+      }
+    }
+  } else if (html.includes('class="performer-pilot-aliases"')) {
+    throw new Error(`${performer.stable_performer_id}: trial alias line rendered outside the pilot`);
+  }
   const breadcrumb = breadcrumbs[0];
   if (breadcrumb.itemListElement?.at(-1)?.item !== expectedCanonical) {
     throw new Error(`${performer.stable_performer_id}: performer Breadcrumb canonical mismatch`);
@@ -161,6 +198,22 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   }
   return {canonical: expectedCanonical, shouldIndex, alternateNames};
 }
+
+const validateWorkPilotAliases = (html, file, performers) => {
+  const expected = performers.filter((performer) => performer.pilot_alias_names?.length);
+  const hasAliasLine = html.includes('class="work-performer-aliases"');
+  if (expected.length === 0 && !hasAliasLine) return;
+  const $ = load(html);
+  const lines = $('.work-details[open] .fact-sheet .work-performer-aliases').toArray();
+  if (lines.length !== expected.length || $('.work-performer-aliases').length !== lines.length
+    || lines.some((line, index) => {
+      const performer = expected[index];
+      return $(line).attr('data-alias-performer-id') !== performer.stable_performer_id
+        || $(line).text() !== `（又譯：${performer.pilot_alias_names.join('、')}）`;
+    })) {
+    throw new Error(`${file}: trial performer aliases must appear once in the work facts`);
+  }
+};
 
 export function validateSeriesPageHtml({series, html, file = series.href}) {
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
@@ -304,6 +357,9 @@ export async function runPostbuildSeo({
   const expectedWorkSeriesFiles = new Map(seriesCatalog.ordered_series_by_work.map((work) => [
     work.href.replace(/^\//u, '').concat('index.html'), work,
   ]));
+  const performersByWork = new Map(catalog.ordered_performers_by_work.map((work) => [
+    work.stable_movie_id, work.performers,
+  ]));
   const seriesResults = new Map();
   for (const path of htmlFiles) {
     const html = await readFile(path, 'utf8');
@@ -332,6 +388,7 @@ export async function runPostbuildSeo({
       const work = expectedWorkSeriesFiles.get(relative(dist, path).replaceAll('\\', '/'));
       if (!work) throw new Error(`Work page has no series catalog projection: ${canonical}`);
       validateWorkSeriesProjection({work, html, file: relative(dist, path).replaceAll('\\', '/')});
+      validateWorkPilotAliases(html, relativePath, performersByWork.get(work.stable_movie_id) ?? []);
     }
     if (relativePath === 'actresses/index.html') {
       if (/name="robots" content="[^"]*noindex/i.test(html)) throw new Error('Performer index must remain indexable');

@@ -10,6 +10,7 @@ import {
 } from '../src/lib/movie-master-identity.mjs';
 import {workPath} from '../src/lib/work-url.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
+import {resolvePublicWorkDate} from '../src/lib/public-work-date.mjs';
 
 export const LEGACY_PERFORMER_REDIRECTS = [
   ['一ノ瀬ラム', 'cc18-tv-actor-27185'],
@@ -110,12 +111,20 @@ for (const master of expectedPublished) {
 }
 const expectedExcluded = masters.filter((master) => !isPublicMovieCardMaster(master));
 const expectedById = new Map(expectedPublished.map((master) => [master.stable_movie_id, master]));
-const expectedReleaseIds = [...expectedPublished]
+const expectedReleaseRecords = await Promise.all(expectedPublished.map(async (master) => {
+  const code = master.source.catalog_code;
+  const facts = await readJson(`data/official-facts/${code}.json`).catch((error) => {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  });
+  return {master, releaseDate: resolvePublicWorkDate(master.source.release_date, facts, code).release_date};
+}));
+const expectedReleaseIds = expectedReleaseRecords
   .sort((left, right) => (
-    (right.source?.release_date ?? '').localeCompare(left.source?.release_date ?? '')
-    || left.source.catalog_code.localeCompare(right.source.catalog_code, 'en')
+    (right.releaseDate ?? '').localeCompare(left.releaseDate ?? '')
+    || left.master.source.catalog_code.localeCompare(right.master.source.catalog_code, 'en')
   ))
-  .map(({stable_movie_id: stableMovieId}) => stableMovieId);
+  .map(({master}) => master.stable_movie_id);
 const expectedLatestAddedIds = [...expectedPublished]
   .sort((left, right) => (
     right.publishing.published_at.localeCompare(left.publishing.published_at)
@@ -187,7 +196,7 @@ if (new Set(promoCards.map(({stableMovieId}) => stableMovieId)).size !== promoCa
   throw new Error('Homepage promo stable movie IDs are duplicated');
 }
 if (renderedIds.join('\n') !== expectedReleaseIds.join('\n')) {
-  throw new Error('Preview card order differs from release_date DESC + catalog_code ASC');
+  throw new Error('Preview card order differs from resolved public date DESC + catalog_code ASC');
 }
 if (latestIds.join('\n') !== expectedLatestAddedIds.join('\n')) {
   throw new Error('Latest card order differs from published_at DESC + catalog_code ASC');
@@ -292,13 +301,14 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
     }
     const renderedH1 = workHtml.match(/<h1[^>]*>([^<]+)<\/h1>/u)?.[1];
     const renderedH2 = workHtml.match(/<section class="work-story"[\s\S]*?<h2[^>]*>([^<]+)<\/h2>/u)?.[1];
-    if (renderedH1 !== approved.workTitle || renderedH2 !== approved.articleHeading || !workHtml.includes(approved.lead)) {
+    const approvedRenderedHeadings = [approved.articleHeading, `${master.source.catalog_code}｜${approved.articleHeading}`];
+    if (renderedH1 !== approved.workTitle || !approvedRenderedHeadings.includes(renderedH2) || !workHtml.includes(approved.lead)) {
       throw new Error(`${stableMovieId} page heading or lead differs from approved copy`);
     }
     const graphText = workHtml.match(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/u)?.[1];
     const graph = graphText ? JSON.parse(graphText) : [];
     const articleNode = (Array.isArray(graph) ? graph : [graph]).find((node) => node['@type'] === 'Article');
-    if (articleNode?.headline !== approved.articleHeading) {
+    if (!approvedRenderedHeadings.includes(articleNode?.headline)) {
       throw new Error(`${stableMovieId} Article.headline differs from approved article heading`);
     }
   }
@@ -310,11 +320,18 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
   });
   const actualPerformerLinks = [...workHtml.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)]
     .map((match) => ({href: match[1], stablePerformerId: match[2]}));
-  const expectedPerformerLinks = [...expectedPerformers, ...expectedPerformers].map((performer) => ({
-    href: performer.href,
-    stablePerformerId: performer.stable_performer_id,
-  }));
-  if (JSON.stringify(actualPerformerLinks) !== JSON.stringify(expectedPerformerLinks)) {
+  const expectedPerformerLinks = new Map(expectedPerformers.map((performer) => [performer.stable_performer_id, performer.href]));
+  const actualPerformerCounts = new Map();
+  for (const {href, stablePerformerId} of actualPerformerLinks) {
+    if (expectedPerformerLinks.get(stablePerformerId) !== href) {
+      throw new Error(`Visible performer link disagrees with typed relations for ${stableMovieId}: ${stablePerformerId}`);
+    }
+    actualPerformerCounts.set(stablePerformerId, (actualPerformerCounts.get(stablePerformerId) ?? 0) + 1);
+  }
+  if (expectedPerformers.some((performer) => {
+    const count = actualPerformerCounts.get(performer.stable_performer_id) ?? 0;
+    return count < 2 || count > 3;
+  })) {
     throw new Error(`Visible performer links disagree with typed relations for ${stableMovieId}`);
   }
   const canonical = workHtml.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
@@ -427,7 +444,7 @@ if (!latestHtml.includes('data-cover-fallback="/images/movie-cover-fallback.svg"
 if ((latestHtml.match(/\[data-cover-fallback\]/g) ?? []).length !== 1) throw new Error('Latest fallback handler must be emitted exactly once');
 if (latestHtml.includes('待補') || latestHtml.includes('演員資料待補')) throw new Error('Missing-value placeholder leaked into Latest');
 if (latestHtml.includes('/reviews/')) throw new Error('Legacy review URL leaked into Latest');
-if (!latestHtml.includes('依本站收錄時間排序；卡片日期為作品發行日。')) throw new Error('Latest date semantics are unclear');
+if (!latestHtml.includes('依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。')) throw new Error('Latest date semantics are unclear');
 const heroHtml = homeHtml.match(/<section class="hero catalog-feature">([\s\S]*?)<\/section>/)?.[1];
 if (!heroHtml) throw new Error('Homepage latest published Hero is missing');
 if (!heroHtml.includes(`<p class="hero-number">${latestAddedCatalog.cards[0]?.catalog_code}</p>`)) {
@@ -438,7 +455,7 @@ if (!homeHtml.includes('data-cover-fallback="/images/movie-cover-fallback.svg"')
 if ((homeHtml.match(/\[data-cover-fallback\]/g) ?? []).length !== 1) throw new Error('Homepage fallback handler must be emitted exactly once');
 if (homeHtml.includes('待補') || homeHtml.includes('演員資料待補')) throw new Error('Missing-value placeholder leaked into homepage');
 if (homeHtml.includes('/reviews/')) throw new Error('Legacy review URL leaked into homepage');
-if (!homeHtml.includes('依本站收錄時間排序；卡片日期為作品發行日。')) throw new Error('Homepage date semantics are unclear');
+if (!homeHtml.includes('依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。')) throw new Error('Homepage date semantics are unclear');
 if (!homeHtml.includes('9-SECOND PICKS') || !homeHtml.includes('<h2>9秒看重點</h2>')) throw new Error('Homepage promo heading is missing');
 if (!homeHtml.includes('9秒選片短影音為本站原創編輯視覺，不是官方預告、原片摘要或觀看證據。')) throw new Error('Homepage promo disclosure is missing');
 if (promoSection.includes('cc18.tv') || promoSection.includes('Evidence')) throw new Error('Homepage promo leaked source CTA or Evidence text');
