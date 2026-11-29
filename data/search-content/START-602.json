@@ -8,7 +8,7 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "minamo的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
+    "thesis": "以四種變裝和主觀視角的組合，辨識本片的企劃取向。",
     "story_density": "unknown",
     "pace": "unknown",
     "presentation": [
@@ -21,18 +21,27 @@
   "timeline_summary": [],
   "audience_fit": {
     "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+      "來源列出四種變裝情境，視角設定是貫穿這些造型的共同形式。"
     ],
     "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+      "不接受本片設定中的權力差或關係前提的讀者"
     ]
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "movie_id": "START-660",
+      "relation_type": "same_studio",
+      "reason": "START-660 只圍繞空服員形象轉換，本片列四種變裝。",
+      "shared_signals": [
+        "minamo"
+      ],
+      "contrast_signals": [
+        "START-660 只圍繞空服員形象轉換，本片列四種變裝。"
+      ]
+    }
+  ],
   "questions_answered": [
-    "這部作品的主要企劃切角是什麼？minamo的企劃呈現與觀看取向，這是本作最直接且可供比較的選片判斷。",
-    "哪些觀眾較適合？偏好角色互動、演員魅力與企劃推進的觀眾",
-    "有哪些觀看取捨？只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    "設定：空服員、乳牛、女王與賽博格四種造型是來源明列的設定。",
+    "選片：來源列出四種變裝情境，視角設定是貫穿這些造型的共同形式。"
   ]
 }

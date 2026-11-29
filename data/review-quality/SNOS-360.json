@@ -1,27 +1,68 @@
 {
   "schema_version": 1,
   "id": "SNOS-360",
-  "review_sha256": "4b02e2636da86d22ee206f11dee29e82a25a7820a907b757403b87fae765ba74",
-  "selected_thesis": "The public positioning makes ASMR and close perspective serve Asano Kokoro's image contrast instead of treating them as isolated technical labels.",
+  "review_sha256": "d64e3af9677416d0d196f9434efed0292dd2f22df1318ba6fee6caddff83bc01",
+  "selected_thesis": "以公開企劃中的聲音和視角設定，辨識淺野心的形象反差。",
   "title_basis": {
     "performer": "淺野心",
     "signals": [
-      {"type": "performer", "value": "淺野心", "source_field": "actress"},
-      {"type": "presentation", "value": "ASMR", "source_field": "title"},
-      {"type": "presentation", "value": "體感視角", "source_field": "title"},
-      {"type": "transformation", "value": "反差", "source_field": "description"}
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "ASMR",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "近距離視角",
+        "source_field": "title"
+      }
     ],
-    "primary_theme": "口交題材",
-    "presentation_feature": "ASMR近距離體感視角",
-    "editorial_judgment": "這些呈現元素共同放大人物反差",
-    "source_keywords": ["口交", "ASMR", "體感視角"]
+    "primary_theme": "ASMR 與近距離視角的共同企劃",
+    "presentation_feature": "近距離視角",
+    "editorial_judgment": "以公開企劃中的聲音和視角設定，辨識淺野心的形象反差。",
+    "source_keywords": [
+      "淺野心",
+      "ASMR",
+      "近距離視角"
+    ]
   },
   "evidence": [
-    {"source_signal": "The public title and description repeatedly emphasize ASMR, close perspective and sound cues.", "supports": "Sound and camera distance are central positioning elements."},
-    {"source_signal": "The description contrasts an approachable public image with a mature performance setting.", "supports": "The performer-image contrast is the editorial center."},
-    {"source_signal": "The source description concentrates on one performer and a narrow set of presentation devices.", "supports": "The work is positioned around immersion rather than complex plot or relationships."}
+    {
+      "basis": "public_source",
+      "signal": "source-record title：【絕美面孔】【最強口交技巧】【口交體感視角】【直擊大腦ASMR舔舐聲】究極口交與絕對想射出的美顏精液淋浴 淺野心",
+      "supports": "S1 文案以淺野心的親切形象和成熟氣質反差，串起 ASMR 與近距離視角。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-record description：淺野心，超級好尻。 她充滿愛嬌，沒有距離感， 用那種能輕易讓人卸下防備的親切感， 像偶像一樣讓人心跳加速的女孩。 這樣的女孩，唯有在做愛時才會展現出 成熟、色情且變態的一面。 反差",
+      "supports": "片商文案將 ASMR、主觀距離與演員形象反差放在同一企劃。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "source-record studio/date：S1 Style / 2026-08-21",
+      "supports": "作品資料與來源日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁 https://s1s1s1.com/works/detail/SNOS360；2026-11-29 查核；發售日 2026-08-25；DVD 140 分鐘；監督 赤井彗星",
+      "supports": "S1 官方頁列 DVD 發售日、片長與導演；來源檔日期類型未核。",
+      "observation_refs": []
+    }
   ],
-  "unsupported_claims_excluded": ["actual scene order", "editing quality", "sound recording quality", "complete performance assessment"],
+  "unsupported_claims_excluded": [
+    "actual scene order",
+    "editing quality",
+    "sound recording quality",
+    "complete performance assessment"
+  ],
   "scores": {
     "source_fidelity": 9.4,
     "specificity": 8.5,

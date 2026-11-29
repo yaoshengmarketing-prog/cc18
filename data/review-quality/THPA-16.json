@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "THPA-16",
-  "review_sha256": "a09d2004e129bea05f6bdc60c671112cfe005a35df30a380ee4f6a65a9ec6e83",
-  "selected_thesis": "由良佳奈的企劃呈現與觀看取向",
+  "review_sha256": "f06b494f089de09a280fb1a1512176cb8da3e056533ff340d4feff65aef28e9a",
+  "selected_thesis": "從假扮人質的反轉，辨識水手美人魚這集的英雄危機敘事。",
   "title_basis": {
     "performer": "由良佳奈",
     "signals": [
@@ -13,89 +13,41 @@
       },
       {
         "type": "theme",
-        "value": "スーパーヒロイン危機一髪",
-        "source_field": "safe_signals"
+        "value": "水手美人魚",
+        "source_field": "title"
       },
       {
-        "type": "series",
-        "value": "スーパーヒロイン危機一髪！！",
-        "source_field": "series"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "擬態怪人",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "由良佳奈",
-    "presentation_feature": "スーパーヒロイン危機一髪",
-    "editorial_judgment": "由良佳奈的企劃呈現與觀看取向",
+    "primary_theme": "人質被擬態怪人假扮的反轉",
+    "presentation_feature": "擬態怪人",
+    "editorial_judgment": "從假扮人質的反轉，辨識水手美人魚這集的英雄危機敘事。",
     "source_keywords": [
       "由良佳奈",
-      "スーパーヒロイン危機一髪",
-      "スーパーヒロイン危機一髪！！",
-      "AV女優片"
+      "水手美人魚",
+      "擬態怪人"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：由良佳奈",
-      "supports": "這項可追溯來源訊號支持文章以「由良佳奈」作為選片辨識與標題依據。",
+      "signal": "source-record title：超級女英雄危機一髮！！Vol.116 美少女戰士水手美人魚 擬態怪人梅達摩斯的陷阱 由良佳奈",
+      "supports": "救援人質後發現對方是擬態怪人，角色誤認是這集的關鍵轉折。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：スーパーヒロイン危機一髪！！",
-      "supports": "這項可追溯來源訊號支持文章以「スーパーヒロイン危機一髪！！」作為選片辨識與標題依據。",
+      "signal": "source-record description：為了營救被俘虜的阿瑪尼假面，水手美人魚前往妖魔格雷姆賽特的巢穴。格雷姆賽特以人質為盾攻擊水手美人魚，但水手美人魚運用美人魚幻影成功救出了阿瑪尼假面。然而，阿瑪尼假面突然襲擊了水手美",
+      "supports": "來源簡介寫明假面人質其實是擬態怪人梅達摩斯。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：スーパーヒロイン危機一髪",
-      "supports": "這項可追溯來源訊號支持文章以「スーパーヒロイン危機一髪」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：超級女英雄危機一髮",
-      "supports": "這項可追溯來源訊號支持文章以「超級女英雄危機一髮」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：Vol.116",
-      "supports": "這項可追溯來源訊號支持文章以「Vol.116」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "source-record studio/date：GIGA / 2026-09-04",
+      "supports": "作品資料與來源日期。",
       "observation_refs": []
     }
   ],
