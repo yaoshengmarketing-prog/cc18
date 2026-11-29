@@ -29,7 +29,7 @@ selectionScores:
     reason: "千葉優花的作品把外形介紹與強烈的受虐偏好並列，來源沒有建立職業或家庭角色。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；商品頁另列官方發售日與 110 分鐘片長，導演尚待核實。"
   performerDistinctiveness:
     score: 6
     reason: "千葉優花為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,4 @@ shortBodyReason: "SQTE-719 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-SQTE-719 由S-Cute收錄，出演者：千葉優花；來源未列系列名稱。來源檔的日期原值為 2026-09-12，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=6ovds4uSI_&cat=19)及[本站方法](/method/)可供核對。
+SQTE-719 由 S-Cute 收錄，出演者千葉優花；來源未列系列名稱。來源檔日期原值為 2026-09-12，日期類型未核實；[商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sqte719/)列官方發售日 2026-09-15、官方頁版本片長 110 分鐘，導演欄尚待核實。來源標籤完整原文列於作品資料區；設定依[來源頁](https://cc18.tv/player.php?uuid=6ovds4uSI_&cat=19)，資料判讀見[本站方法](/method/)。

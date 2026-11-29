@@ -27,7 +27,7 @@ selectionScores:
     reason: "來源標題與簡介指向Cosplayer 的採訪轉向拍攝會。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "來源有標題、簡介與片商，未列演員、系列與片長。"
   performerDistinctiveness:
     score: 5
     reason: "來源沒有可供穩定比較的演員署名。"
@@ -74,4 +74,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 TIKB-226；來源片商 チキチキカマー/妄想族；來源檔日期 2026-09-12（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=2JQ6jSpbkak&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 TIKB-226；來源片商 チキチキカマー/妄想族。本站來源檔記錄日期為 2026-09-12，未標示日期所屬版本；演員、系列與片長欄未列。原始標題與完整標籤可從[來源作品頁](https://cc18.tv/player.php?uuid=2JQ6jSpbkak&cat=19)核對。資料判讀方法見[本站說明](/method/)。

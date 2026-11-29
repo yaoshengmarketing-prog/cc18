@@ -28,7 +28,7 @@ selectionScores:
     reason: "來源標題與簡介指向混混佔屋與姊姊代為承受的危機。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "來源有標題與簡介；商品頁另列官方發售日、120 分鐘片長與導演。"
   performerDistinctiveness:
     score: 7
     reason: "來源列出一色沙羅，本文只分析本片的設定。"
@@ -72,4 +72,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 SORA-654；出演者 一色沙羅；來源片商 山と空/妄想族；來源檔日期 2026-10-31（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=7XdiP4v0x3T&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 SORA-654；出演者一色沙羅；來源片商山と空/妄想族；來源檔日期 2026-10-31，日期類型未核實。[商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tksora654/)列官方發售日 2026-11-04、官方頁版本片長 120 分鐘、導演ひでモンク。情節依[來源作品頁](https://cc18.tv/player.php?uuid=7XdiP4v0x3T&cat=19)；原始標題與完整標籤見作品資料區。資料判讀方法見[本站說明](/method/)。
