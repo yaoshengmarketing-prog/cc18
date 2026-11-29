@@ -24,8 +24,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/3mJxz_sWr47-800.jpg?v=1789850328
 heroUrl: /media/works/2026/09/DSOD-010/hero-v1.jpg
 videoUrl: /media/works/2026/09/DSOD-010/vertical-v1.mp4
-shortReview: "本作以「女子禁制雞雞夜晚泳池」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "一ノ瀬ラム的企劃呈現與觀看取向"
+shortReview: "四名演員的夜間泳池企劃以搭訕者對身分的預設落差作為簡介轉折；適合想看多人與泳池場景的讀者。"
+editorialAngle: "四人夜間泳池企劃以搭訕者的身分預設落差推動設定，適合想看多人場景的讀者"
 
 selectionScores:
   topicClarity:
