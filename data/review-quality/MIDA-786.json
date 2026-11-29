@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MIDA-786",
-  "review_sha256": "4c1e1ab1289ecda44c444cf610f241a520dc63bd9b10bf5de197d2d95223e6a7",
-  "selected_thesis": "泉ももか的企劃呈現與觀看取向",
+  "review_sha256": "5fe0ceabac48721eafa759f55fae4026d2f0efc4ae27dab697d817f2dc60f31e",
+  "selected_thesis": "夏日家中祕密有來源前提，但角色年齡未明，需要人工複核。",
   "title_basis": {
     "performer": "泉ももか",
     "signals": [
@@ -32,6 +32,9 @@
     ]
   },
   "evidence": [
+    {"basis": "public_source", "signal": "來源簡介：父母不在家；那個夏天", "supports": "支持家中與季節設定。", "observation_refs": []},
+    {"basis": "public_source", "signal": "來源原文：為了快點長大", "supports": "此句涉及年齡歧義，但未明寫未滿十八歲或學籍，交人工複核。", "observation_refs": []},
+    {"basis": "public_source", "signal": "MIDA-824 來源簡介明寫大學生；MIDA-786 未列角色年齡", "supports": "支持兩部在成年身分可確認程度上的差別。", "observation_refs": []},
     {
       "basis": "public_source",
       "signal": "performer：泉ももか",
@@ -96,7 +99,7 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {"overall": 7, "source_fidelity": 8, "identity_integrity": 8, "specificity": 8, "originality": 8, "narrative_coherence": 7, "analysis_depth": 7, "search_value": 7, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-13T16:00:00.000Z",

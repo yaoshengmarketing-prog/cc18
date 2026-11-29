@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "JUR-866",
-  "review_sha256": "c9d8a96bcce5bc11808b2f47e0b2e47d04a9e285b6d5ae0e5545c8179a0bf700",
-  "selected_thesis": "沙月芽衣的企劃呈現與觀看取向",
+  "review_sha256": "1cb7d570488911c89e78a801b0b4d51856019a5a0f8326f78bf33d2da639faa8",
+  "selected_thesis": "義父同居後的失物與偷拍照片讓家庭威脅具體化。",
   "title_basis": {
     "performer": "沙月芽衣",
     "signals": [
@@ -32,6 +32,9 @@
     ]
   },
   "evidence": [
+    {"basis": "public_source", "signal": "來源簡介：半年前義父突然搬來同居", "supports": "支持家庭衝突的時間起點。", "observation_refs": []},
+    {"basis": "public_source", "signal": "來源簡介：內衣接連失蹤，房間裡散落偷拍照片", "supports": "支持從失物到具體威脅的解讀。", "observation_refs": []},
+    {"basis": "public_source", "signal": "RKI-770 來源簡介：後輩女友由沙月芽衣擔綱", "supports": "支持同演員作品的人物關係差異。", "observation_refs": []},
     {
       "basis": "public_source",
       "signal": "與丈夫幸福的結婚生活…卻被義父玉堂徹底摧毀了。",
@@ -96,7 +99,7 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": null,
+  "scores": {"overall": 8, "source_fidelity": 8, "identity_integrity": 8, "specificity": 9, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-20T16:00:00.000Z"

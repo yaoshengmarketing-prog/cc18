@@ -1,19 +1,16 @@
 ---
 id: PRED-902
 sourceTitle: "女友不在家…與女友的親友汗流浹背地瘋狂中出出軌性愛的三天。 三好佑香"
-title: "PRED-902 三好佑香｜女友不在家"
-seoTitle: "PRED-902 影評｜PRED-902 三好佑香｜女友不在家"
-socialTitle: "PRED-902 三好佑香｜女友不在家"
-titleSignals:
-  - "三好佑香"
-  - "女友不在家"
-  - "高畫質"
-  - "獨家配信"
-titleVersion: 1
-actress:
-  - 三好佑香
+title: "PRED-902 三好佑香｜女友外出三天的親友關係"
+workTitle: "三好佑香與女友親友的三天越界設定"
+seoTitle: "PRED-902 三好佑香選片評析｜女友外出的三天"
+socialTitle: "PRED-902｜三好佑香與三天越界設定"
+titleSignals: ["三好佑香", "女友不在家", "親友"]
+titleVersion: 2
+actress: [三好佑香]
 releaseDate: 2026-09-11
 publishedAt: 2026-09-16
+modifiedAt: 2026-11-29
 studio: "PREMIUM"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=iBYoeKq9Gfp&cat=19
@@ -21,46 +18,31 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/iBYoeKq9Gfp-800.jpg?v=1789245601
 heroUrl: /media/works/2026/09/PRED-902/hero-v1.jpg
 videoUrl: /media/works/2026/09/PRED-902/vertical-v1.mp4
-shortReview: "本作以「女友不在家」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "三好佑香的企劃呈現與觀看取向"
-sourceTags:
-  - 中出
-  - AV女優片
-  - 口交
-  - 騎乘位
-  - 姐姐系
-  - 親吻
-  - 720p
-  - 独占配信
-  - HD
-canonicalTagIds:
-  - creampie
-  - adult-performer
-  - oral-sex
-  - cowgirl-position
-  - kissing
-  - hd
-  - exclusive-release
-editorialTagIds:
-  - story
+shortReview: "PRED-902 以女友外出、親友照顧生病男主角的三天為前提；三好佑香的角色與既有三人交情，使越界關係比單一標籤更值得辨識。"
+editorialAngle: "以女友外出期間的照顧與多年交情，辨識三天越界關係的劇情前提。"
+shortBodyReason: "來源已有明確關係與時間前提，短評只解析可核對的設定，不補寫未公開的情節。"
+selectionScores:
+  topicClarity: {score: 9, reason: "標題與簡介都說明女友外出、親友照顧與三天設定。"}
+  dataCompleteness: {score: 7, reason: "演員、片商與來源日期齊備，官方片長未核對。"}
+  performerDistinctiveness: {score: 7, reason: "三好佑香在本片擔任與女友相識多年的親友。"}
+  tagConsistency: {score: 6, reason: "親吻等標籤存在，但未概括照顧與多年交情。"}
+sourceTags: [中出, AV女優片, 口交, 騎乘位, 姐姐系, 親吻, 720p, 独占配信, HD]
+canonicalTagIds: [creampie, adult-performer, oral-sex, cowgirl-position, kissing, hd, exclusive-release]
+editorialTagIds: [story]
 status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
 ---
 
-## 這部片最值得先看的選片理由是什麼？
+## PRED-902 三好佑香｜女友外出三天的親友關係
 
-如果只根據目前可追溯的公開資料來看，這部片最明確的選片理由就是「女友不在家」這個核心概念。它不是單純堆疊動作標籤，而是一個先把情境框架說清楚的企劃入口。對觀眾來說，這種前提通常代表作品會把注意力放在情境成立、想像空間與互動推進上；即使目前沒有更完整的劇情介紹，光是這個概念就足以讓作品與一般純動作導向的條目區隔開來。換句話說，這片的吸引力首先來自設定，而不是我們已知了多少情節。
+PRED-902 由三好佑香出演，來源設定男主角、女友與佑香自國中起便是朋友。女友不在家的三天，佑香因男主角生病而前來照顧，兩人獨處才使原先的交情轉向越界關係。「國中起認識」說的是成年角色的過往交情，來源沒有說故事發生在國中時期；若對時間設定敏感，應把這一點分開看。
 
-## 三好佑香在這部作品中的選片價值在哪裡？
+## 關係設定與選片取捨
 
-公開來源已知演出者是三好佑香，因此選片判斷上可以把她視為作品辨識度的主要支點之一。當一部作品的可用劇情資訊有限時，表演者本身往往會成為觀眾決定是否點進去的重要依據。這裡的關鍵不在於替她附會未提供的人設，而是她的名字與「女友不在家」這個企劃概念形成了清楚的觀看入口：一邊是演出者辨識，一邊是情境型主題。這種組合對熟悉演員選片或偏好企劃感的觀眾都相對友善。
+這部片的辨識點是照顧病人這個接近理由，以及女友親友的身分帶來的顧慮。簡介提供了關係前提和三天範圍，沒有逐日交代情節，因此不能推論每天各有什麼事件。偏好熟人關係與越界題材者可選；只想看已有完整事件梗概者，資料仍不足。同為 PREMIUM 的[PRED-899](/works/pred-899/)也以伴侶不在場時的越界為題，但發生於妻子參加同窗會、重遇前男友的一夜；想看多年親友因照顧而獨處可選本片，偏好舊情人重逢則選 PRED-899。本站的資料評分方式見[選片方法](/method/)。
 
-## 公開標籤會怎麼影響對作品內容的期待？
+## 作品資料與出處
 
-來源列出的公開元素包含中出、口交、騎乘位與親吻，另外也標示為 AV 女優片，並附有高畫質、獨家配信等發行層面的訊息。這些資訊的作用，比較像是在補足作品屬性與基本觀看預期，而不是證明它有複雜劇情。也因此，選片時可以合理理解成：這部片在主題上有明確情境前提，在內容呈現上也保留了常見且辨識度高的動作元素，屬於企劃概念與成人主題都相對直白的類型。至於這些元素實際如何安排、比重如何，現有資料並不足以進一步判定。
-
-## 它比較適合哪一類觀眾？
-
-若你選片時重視的是明確主題、容易進入的情境設定，這部片會比完全沒有前提的條目更有吸引力。尤其「女友不在家」這種概念，本身就帶有日常空缺被放大的企劃感，因此也適合偏好情境想像、想看作品先丟出一個明確開場命題的觀眾。相對地，如果你期待的是已知角色關係、完整故事線，或想先確認作品有沒有強烈轉折與高劇情密度，那目前公開資料還不足以支持這種期待，選片時就應該把它視為設定先行的展示型作品，而不是情節資訊很完整的一部。
+番號 PRED-902，亦可寫作 PRED902；片商 PREMIUM，本站來源檔日期為 2026 年 9 月 11 日，並未核對為官方 DVD 發售日或配信日。片長未有可靠版本資料。原始標題與完整標籤保留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=iBYoeKq9Gfp&cat=19)核對。

@@ -1,108 +1,17 @@
 {
   "schema_version": 1,
   "id": "EYAN-221",
-  "review_sha256": "9052d6c25d22857cdc527479772f1487b0c64c31f1f48730d6e314f24581f874",
-  "selected_thesis": "夏花まろん的企劃呈現與觀看取向",
-  "title_basis": {
-    "performer": "夏花まろん",
-    "signals": [
-      {
-        "type": "performer",
-        "value": "夏花まろん",
-        "source_field": "actress"
-      },
-      {
-        "type": "theme",
-        "value": "不要碰我",
-        "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
-      }
-    ],
-    "primary_theme": "夏花まろん",
-    "presentation_feature": "不要碰我",
-    "editorial_judgment": "夏花まろん的企劃呈現與觀看取向",
-    "source_keywords": [
-      "夏花まろん",
-      "不要碰我",
-      "高畫質",
-      "獨家配信"
-    ]
-  },
+  "review_sha256": "914cece1c99e3d67404453b5f7f2a76539c0149449bd6490ce80acf9d67ead15",
+  "selected_thesis": "首次隨丈夫回夫家、丈夫不知情與公公騷擾構成不同意的家庭脅迫情境。",
+  "title_basis": {"performer":"夏花まろん","signals":[{"type":"performer","value":"夏花まろん","source_field":"actress"},{"type":"setting","value":"首次回夫家","source_field":"description"},{"type":"relationship","value":"公公與兒媳","source_field":"description"}],"primary_theme":"家庭脅迫","presentation_feature":"返鄉探親","editorial_judgment":"簡介明示不同意，應列為選片取捨。","source_keywords":["夏花まろん","夫家","丈夫不知情"]},
   "evidence": [
-    {
-      "basis": "public_source",
-      "signal": "performer：夏花まろん",
-      "supports": "這項可追溯來源訊號支持文章以「夏花まろん」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：不要碰我",
-      "supports": "這項可追溯來源訊號支持文章以「不要碰我」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    }
+    {"basis":"public_source","signal":"source-records/EYAN-221.json description：第一次回到丈夫老家","supports":"支持返鄉探親的場景前提。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/EYAN-221.json description：丈夫不知情、公公騷擾","supports":"支持家庭權力與資訊不對等。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/EYAN-221.json description：這是不同意性交","supports":"支持不同意題材提醒，不能改寫為合意。","observation_refs":[]},
+    {"basis":"public_source","signal":"source-records/EBWH-366.json description：表姐秘密被撞見","supports":"支持同片商親戚家設定比較。","observation_refs":[]}
   ],
-  "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-  ],
-  "scores": null,
+  "unsupported_claims_excluded": ["未把來源中文原題的名字覆寫到演員 stable ID。"],
+  "scores": {"overall":8.2,"source_fidelity":9,"identity_integrity":9,"specificity":9,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":9,"low_repetition":8},
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-12T16:00:00.000Z",
