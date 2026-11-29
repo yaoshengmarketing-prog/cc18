@@ -8,14 +8,15 @@ seoTitle: "SDAM-186｜南えな出道作的燒肉店打工設定"
 socialTitle: "SDAM-186｜南えな出道作，為何先從燒肉店打工說起？"
 titleSignals:
   - "南えな"
-  - "淫水"
-  - "高畫質"
-  - "AV女優片"
+  - "燒肉店打工"
+  - "出道作"
 titleVersion: 2
 actress:
   - 南えな
 releaseDate: 2026-11-10
+sourceReleaseDateNote: "來源檔原值；SOD 官方出品日同為 2026-11-10"
 publishedAt: 2026-11-28
+modifiedAt: 2026-11-29
 studio: "SOD"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=crxV6XzWA6N&cat=19
@@ -32,7 +33,7 @@ selectionScores:
     reason: "來源簡介支持本篇的選片切角：分析作品簡介如何以具體的日常設定引入新人，再轉向出道企劃的體驗訴求。"
   dataCompleteness:
     score: 6
-    reason: "來源列有日期、演員與未列系列；已核實版本片長未見。"
+    reason: "來源列有日期與演員；SOD 官方頁另列 167 分鐘及導演，系列欄仍待核對。"
   performerDistinctiveness:
     score: 5
     reason: "南えな有署名；目前沒有足夠的同演員比較資料。"
@@ -74,8 +75,8 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依題目提供的 CC18 作品頁來源快照撰寫：https://cc18.tv/player.php?uuid=crxV6XzWA6N&cat=19 。外部頁面未能開啟，沒有使用影片抽樣；日常設定與出道訴求之間的選片意義是編輯判讀。
+燒肉店打工與出道訴求取自[來源作品頁](https://cc18.tv/player.php?uuid=crxV6XzWA6N&cat=19)的標題及簡介；這是作品宣傳中的人物設定，不等於演員的實際經歷。SOD 官方頁可核對出品日、片長及導演，兩份資料用途不同。
 
 ## 作品資料與核對
 
-番號 SDAM-186（另可搜尋 SDAM186、sdam-186）；來源原題「在燒肉店每週打工5天的體育系女大生。淫水、口水、潮吹 濡濕水分200％ 南惠奈 22歲AV出道」。來源演員署名：南えな；片商：SOD；系列欄：來源未列系列；來源檔日期：2026-11-10（尚未核對官方頁）。來源未提供已核實版本的片長。來源原文標籤：AV女優片、潮吹、出道作、3p・4p、720p、HD、4P、白目・失神、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=crxV6XzWA6N&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-54871/)與[編輯方法](/method/)。
+番號 SDAM-186；演員南えな；片商 SOD；來源檔未列系列，官方系列欄仍待核對。來源檔日期 2026-11-10；[SOD 官方作品頁](https://sod-select.com/video/30993)列同日出品、片長 167 分鐘、導演小川コロ。原題與完整來源標籤見作品資料區；[來源作品頁](https://cc18.tv/player.php?uuid=crxV6XzWA6N&cat=19)及[選片方法](/method/)可供核對，也可查[南えな收錄頁](/actresses/cc18-tv-actor-54871/)。依公開資料評估，不代表觀看品質。

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SNOS-366",
-  "review_sha256": "78f693e18b2c73d5c0f7a7c48ee22bf96c2f5917f13570ed3551a5c2b91b324c",
+  "review_sha256": "89c8761ef17bba6f26c14cd2d6043ee3a30a71c920067dcc0f40800ca7690243",
   "selected_thesis": "婚前矯正駝背讓角色走進瑜伽課；教練以指導為由越界，是本作的選片線索。",
   "title_basis": {
     "performer": "清原美優",
@@ -49,11 +49,17 @@
       "signal": "本作演員欄為清原美優，原題及簡介另寫小日向美優。",
       "supports": "支持保留名稱歧異。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/SNOS-366.json：S1 官方作品頁列發售日 2026-10-13、DVD 120 分鐘、導演イナバール，系列欄未列。",
+      "supports": "作品資料區的官方版本資訊。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未將宣傳設定寫成實際觀看結果。",
-    "未推定版本片長或來源檔日期類型。"
+    "未推定來源檔日期類型或官方頁未列的系列。"
   ],
   "scores": {
     "overall": 8,
