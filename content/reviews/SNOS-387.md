@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/viWpLaXv7L-800.jpg?v=1789799971
 heroUrl: /media/works/2026/09/SNOS-387/hero-v1.jpg
 videoUrl: /media/works/2026/09/SNOS-387/vertical-v1.mp4
-shortReview: "本作以「村上悠華」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "村上悠華的企劃呈現與觀看取向"
+shortReview: "來源以 AI 讀取村上悠華的社群貼文與過往訪談、據此設計內容作為宣傳設定。想看科技包裝的演員主題企劃可留意；演算法運作與實際表現並無可稽核證據。"
+editorialAngle: "以 AI 讀取村上悠華公開資訊包裝演員主題企劃；實際演算法未經證實"
 
 selectionScores:
   topicClarity:
