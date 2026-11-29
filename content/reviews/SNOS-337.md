@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/noSBkfWDgj-800.jpg?v=1789814362
 heroUrl: /media/works/2026/09/SNOS-337/hero-v1.jpg
 videoUrl: /media/works/2026/09/SNOS-337/vertical-v1.mp4
-shortReview: "本作以「出類拔萃20歲美神肉體」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "蜜このは的企劃呈現與觀看取向"
+shortReview: "SNOS-337 以來源宣傳的蜜このは 20 歲形象及一個月準備期為重點，適合按演員與個人展示企劃挑片的讀者。"
+editorialAngle: "以來源宣傳的 20 歲形象與一個月準備期辨認蜜このは的個人展示企劃。"
 sourceTags:
   - AV女優片
   - 巨乳

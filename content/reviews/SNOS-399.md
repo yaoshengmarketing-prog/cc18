@@ -21,7 +21,7 @@ coverUrl: https://cc18.tv/preview/80/b/vy1eRsWy54G-800.jpg?v=1789785553
 heroUrl: /media/works/2026/09/SNOS-399/hero-v1.jpg
 videoUrl: /media/works/2026/09/SNOS-399/vertical-v1.mp4
 shortReview: "本作以「巨根姦通NTR」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "淺野心的企劃呈現與觀看取向"
+editorialAngle: "大學社團相識的伴侶遭前輩侵害後的關係風險"
 sourceTags:
   - AV女優片
   - 強迫口交
