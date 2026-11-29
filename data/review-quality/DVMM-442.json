@@ -1,101 +1,41 @@
 {
   "schema_version": 1,
   "id": "DVMM-442",
-  "review_sha256": "133ca78fc71c7ce14b4e6de5e5082296d147bf59ee0416a1b6a8757dc405abc1",
-  "selected_thesis": "以一般男女監控AV為核心，主打三人好友關係中的單戀、青梅竹馬與NTR線索，屬於系列公式下仍具情境辨識度的企劃片。",
+  "review_sha256": "46d912f6787488716d2ad8e7cfcd7fa8234940c9daffff918fe7525cd1a0b99d",
+  "selected_thesis": "青梅竹馬與死黨之間的三角選擇",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "一般男女監控AV",
+        "value": "青梅竹馬與死黨之間的三角選擇",
         "source_field": "title"
-      },
-      {
-        "type": "series",
-        "value": "マジックミラーの向こうには○○",
-        "source_field": "series"
-      },
-      {
-        "type": "identity",
-        "value": "素人",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "act_or_position",
-        "value": "中出",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "一般男女監控AV",
-    "presentation_feature": "マジックミラーの向こうには○○",
-    "editorial_judgment": "以一般男女監控AV為核心，主打三人好友關係中的單戀、青梅竹馬與NTR線索，屬於系列公式下仍具情境辨識度的企劃片。",
+    "primary_theme": "青梅竹馬與死黨之間的三角選擇",
+    "presentation_feature": "青梅竹馬與死黨之間的三角選擇",
+    "editorial_judgment": "DEEP’S 的簡介先安排一位一直未告白的大學生、他的青梅竹馬，以及已和她交往的死黨，再以魔鏡號讓三人同場。",
     "source_keywords": [
-      "一般男女監控AV",
-      "マジックミラーの向こうには○○",
-      "素人",
-      "中出"
+      "青梅竹馬與死黨之間的三角選擇"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "這是一個對戀愛消極、無法踏出第一步的處男大學生所提出的企劃！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/DVMM-442.json:title",
+      "supports": "來源標題支持辨認 DVMM-442 與青梅竹馬與死黨之間的三角選擇。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "我們邀請毫不知情的單戀女孩及其男友（男主角的死黨）出演，將這三人好友團邀請至特設攝影棚！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/DVMM-442.json:description",
+      "supports": "來源簡介支持本文對青梅竹馬與死黨之間的三角選擇的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：マジックミラーの向こうには○○",
-      "supports": "這項可追溯來源訊號支持文章以「マジックミラーの向こうには○○」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：素人企劃",
-      "supports": "這項可追溯來源訊號支持文章以「素人企劃」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：一般男女監控AV",
-      "supports": "這項可追溯來源訊號支持文章以「一般男女監控AV」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：素人",
-      "supports": "這項可追溯來源訊號支持文章以「素人」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DVMM-442.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

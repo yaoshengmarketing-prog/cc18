@@ -1,101 +1,41 @@
 {
   "schema_version": 1,
   "id": "NACT-185",
-  "review_sha256": "208b99546c5f43d36d47e0f2325a9d618a86f94f11b5682c0afee71c2eecda63",
-  "selected_thesis": "有村希的企劃呈現與觀看取向",
+  "review_sha256": "fa4a60b7faa26ba489935c2439a0a5865e6c341c4da705586fb2b94e6178a30f",
+  "selected_thesis": "人妻赴約的角色前提",
   "title_basis": {
     "performer": "有村希",
     "signals": [
       {
-        "type": "performer",
-        "value": "有村希",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "マゾ覚醒人妻奴",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "series",
-        "value": "マゾ覚醒人妻奴●",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "value": "人妻赴約的角色前提",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "有村希",
-    "presentation_feature": "マゾ覚醒人妻奴",
-    "editorial_judgment": "有村希的企劃呈現與觀看取向",
+    "primary_theme": "人妻赴約的角色前提",
+    "presentation_feature": "人妻赴約的角色前提",
+    "editorial_judgment": "簡介從有村希飾演的人妻穿著大衣赴約寫起，並把她的期待放在成人調教題材上。",
     "source_keywords": [
-      "有村希",
-      "マゾ覚醒人妻奴",
-      "マゾ覚醒人妻奴●",
-      "高畫質"
+      "人妻赴約的角色前提"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：有村希",
-      "supports": "這項可追溯來源訊號支持文章以「有村希」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NACT-185.json:title",
+      "supports": "來源標題支持辨認 NACT-185 與人妻赴約的角色前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：マゾ覚醒人妻奴●",
-      "supports": "這項可追溯來源訊號支持文章以「マゾ覚醒人妻奴●」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NACT-185.json:description",
+      "supports": "來源簡介支持本文對人妻赴約的角色前提的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：マゾ覚醒人妻奴",
-      "supports": "這項可追溯來源訊號支持文章以「マゾ覚醒人妻奴」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/NACT-185.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

@@ -1,95 +1,41 @@
 {
   "schema_version": 1,
   "id": "MIDA-783",
-  "review_sha256": "f92da4938e7d7c0ea9033d18cde4e0cbbf2f8a7421c6e98803f3b2041b600980",
-  "selected_thesis": "篠真有的企劃呈現與觀看取向",
+  "review_sha256": "cabed0d8fade154ef60d04456647001a45c810fb647a979eca894b78ab85ebd1",
+  "selected_thesis": "泳部顧問與競泳水著的衝突設定",
   "title_basis": {
     "performer": "篠真有",
     "signals": [
       {
-        "type": "performer",
-        "value": "篠真有",
-        "source_field": "actress"
-      },
-      {
-        "type": "act_or_position",
-        "value": "中出",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "泳部顧問與競泳水著的衝突設定",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "篠真有",
-    "presentation_feature": "中出",
-    "editorial_judgment": "篠真有的企劃呈現與觀看取向",
+    "primary_theme": "泳部顧問與競泳水著的衝突設定",
+    "presentation_feature": "泳部顧問與競泳水著的衝突設定",
+    "editorial_judgment": "MOODYZ 的標題與簡介都把篠真有放在水泳部顧問的位置，競泳水著是視覺標記，劇情衝突則來自她與部員的權力關係。",
     "source_keywords": [
-      "篠真有",
-      "中出",
-      "AV女優片"
+      "泳部顧問與競泳水著的衝突設定"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "被一群正值青春、充滿運動細胞的絕倫學生包圍，不斷被中出且被拍攝下過程的真有，漸漸無法拒絕學生的要求。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/MIDA-783.json:title",
+      "supports": "來源標題支持辨認 MIDA-783 與泳部顧問與競泳水著的衝突設定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：篠真有",
-      "supports": "這項可追溯來源訊號支持文章以「篠真有」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MIDA-783.json:description",
+      "supports": "來源簡介支持本文對泳部顧問與競泳水著的衝突設定的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：篠真有",
-      "supports": "這項可追溯來源訊號支持文章以「篠真有」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：顏射",
-      "supports": "這項可追溯來源訊號支持文章以「顏射」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MIDA-783.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

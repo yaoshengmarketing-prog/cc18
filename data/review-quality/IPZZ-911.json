@@ -1,95 +1,41 @@
 {
   "schema_version": 1,
   "id": "IPZZ-911",
-  "review_sha256": "0355caa46cae1fb5903cb1c277459f9b642a035aca0d8c94a47f41cb4e91397b",
-  "selected_thesis": "篠崎沙帆的企劃呈現與觀看取向",
+  "review_sha256": "87df33269cf4560fe580afbe17fc62e45e2d602f8d41e6622b338a0ae17b419d",
+  "selected_thesis": "溫婉職場前輩的形象反差",
   "title_basis": {
     "performer": "篠崎沙帆",
     "signals": [
       {
-        "type": "performer",
-        "value": "篠崎沙帆",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "溫柔療癒的溫婉OL",
+        "value": "溫婉職場前輩的形象反差",
         "source_field": "title"
-      },
-      {
-        "type": "act_or_position",
-        "value": "口交",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "篠崎沙帆",
-    "presentation_feature": "溫柔療癒的溫婉OL",
-    "editorial_judgment": "篠崎沙帆的企劃呈現與觀看取向",
+    "primary_theme": "溫婉職場前輩的形象反差",
+    "presentation_feature": "溫婉職場前輩的形象反差",
+    "editorial_judgment": "IDEA POCKET 把篠崎沙帆寫成工作場合的溫柔前輩，標題又用強烈的企劃語氣衝撞這個形象。",
     "source_keywords": [
-      "篠崎沙帆",
-      "溫柔療癒的溫婉OL",
-      "口交"
+      "溫婉職場前輩的形象反差"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：篠崎沙帆",
-      "supports": "這項可追溯來源訊號支持文章以「篠崎沙帆」作為選片辨識與標題依據。",
+      "signal": "data/source-records/IPZZ-911.json:title",
+      "supports": "來源標題支持辨認 IPZZ-911 與溫婉職場前輩的形象反差。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/IPZZ-911.json:description",
+      "supports": "來源簡介支持本文對溫婉職場前輩的形象反差的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：溫柔療癒的溫婉OL",
-      "supports": "這項可追溯來源訊號支持文章以「溫柔療癒的溫婉OL」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：顏射",
-      "supports": "這項可追溯來源訊號支持文章以「顏射」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：アクメ・オーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「アクメ・オーガズム」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/IPZZ-911.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

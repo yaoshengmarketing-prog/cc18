@@ -1,95 +1,41 @@
 {
   "schema_version": 1,
   "id": "PPPE-440",
-  "review_sha256": "47c5da68551f667266ab007cb580a2aa88d68b34ba9e61cb5197604837ecf805",
-  "selected_thesis": "三木環奈的企劃呈現與觀看取向",
+  "review_sha256": "27cfcb97962220e55de8bba7de2750dbe0197a2572c133566d68332017b6cf2a",
+  "selected_thesis": "繼父與繼女同住的家庭衝突",
   "title_basis": {
     "performer": "三木環奈",
     "signals": [
       {
-        "type": "performer",
-        "value": "三木環奈",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "家庭內深吻痴漢內射強姦",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
+        "value": "繼父與繼女同住的家庭衝突",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "三木環奈",
-    "presentation_feature": "家庭內深吻痴漢內射強姦",
-    "editorial_judgment": "三木環奈的企劃呈現與觀看取向",
+    "primary_theme": "繼父與繼女同住的家庭衝突",
+    "presentation_feature": "繼父與繼女同住的家庭衝突",
+    "editorial_judgment": "OPPAI 文案以母親再婚後同住開場，三木環奈飾演的繼女受到繼父以家庭經濟威脅。",
     "source_keywords": [
-      "三木環奈",
-      "家庭內深吻痴漢內射強姦",
-      "美少女設定"
+      "繼父與繼女同住的家庭衝突"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：三木環奈",
-      "supports": "這項可追溯來源訊號支持文章以「三木環奈」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PPPE-440.json:title",
+      "supports": "來源標題支持辨認 PPPE-440 與繼父與繼女同住的家庭衝突。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "data/source-records/PPPE-440.json:description",
+      "supports": "來源簡介支持本文對繼父與繼女同住的家庭衝突的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：家庭內深吻痴漢內射強姦",
-      "supports": "這項可追溯來源訊號支持文章以「家庭內深吻痴漢內射強姦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/PPPE-440.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
