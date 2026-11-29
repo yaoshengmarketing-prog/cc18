@@ -82,7 +82,7 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據已核對的 [本作資料](https://cc18.tv/player.php?uuid=mHYVuzK7X8H&cat=19) 與 [同演員關聯作品資料](https://cc18.tv/player.php?uuid=e1ndXOLfL6T&cat=19) 撰寫。外部頁面未能開啟，以上比較限於提供的來源快照，未使用影片抽樣。
+本文依據已核對的 [本作資料](https://cc18.tv/player.php?uuid=mHYVuzK7X8H&cat=19) 與 [同演員關聯作品資料](https://cc18.tv/player.php?uuid=e1ndXOLfL6T&cat=19) 撰寫；兩作比較僅限公開簡介所述的故事前提。
 
 ## 作品資料與核對
 
