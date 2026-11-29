@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IDPC-008",
-  "review_sha256": "1469f70aaea83c5014a99f07a85f1d40d17315bdb736c979a236445895ec3461",
-  "selected_thesis": "本作以新鮮人害怕被發現的處境組織職場脅迫情節；同演員的 IPZZ-943 則以特定行為與拍攝角度作為介紹重心，兩者提供不同的選片入口。",
+  "review_sha256": "fdf017ded56403423acf6a6ce028cd58cf5ba6968b586be7bd98fafdd4134df1",
+  "selected_thesis": "角色在來源中明定為二十二歲，害怕失去職場立足之地才不敢求救。若對非自願與職場壓迫題材敏感，這份簡介已足夠作避開決定。",
   "title_basis": {
     "performer": "愛才莉亞",
     "signals": [
@@ -49,6 +49,12 @@
       "signal": "IPZZ-943 的已核對來源簡介集中介紹口交、顏射及不同拍攝角度；人物關係資料確認兩作同樣由愛才莉亞演出。",
       "supports": "兩作公開企劃的差異在於角色處境與特定行為展示，不能據此判斷實際影像效果。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDPC-008 來源簡介：新鮮人的職場脅迫",
+      "supports": "角色在來源中明定為二十二歲，害怕失去職場立足之地才不敢求救。若對非自願與職場壓迫題材敏感，這份簡介已足夠作避開決定。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -56,7 +62,18 @@
     "不推測實際鏡位、節奏、表演或脅迫情節的呈現品質。",
     "不將來源標籤中的家教設定補成已確認的劇情。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-10T16:00:00.000Z",

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "WAAA-696",
-  "review_sha256": "865dea8e0a94fa79456238c40c9ad4b683f36127f415f8b26c6a2d55a2d54d67",
-  "selected_thesis": "本作公開介紹的辨識重點是教師角色遭受控制與集體施暴的設定；只看職業標籤，會漏掉影響內容接受程度的關鍵資訊。",
+  "review_sha256": "cc3068fc0bac13c2562f76a1b477a0c410c7806c547139718ddec1fc810ad181",
+  "selected_thesis": "教師職業標籤不足以說明非自願情節，來源簡介另外明示控制與羞辱。是否接受這類權力逆轉題材，是比單看職業標籤更重要的取捨。",
   "title_basis": {
     "performer": "JULIA",
     "signals": [
@@ -43,6 +43,12 @@
       "signal": "提供的簡介描述課堂騷擾、遠端控制與集體施暴。",
       "supports": "宣傳設定包含脅迫與性暴力，不能只用職業題材概括。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WAAA-696 來源簡介：女教師在課堂遭受控制",
+      "supports": "教師職業標籤不足以說明非自願情節，來源簡介另外明示控制與羞辱。是否接受這類權力逆轉題材，是比單看職業標籤更重要的取捨。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -53,7 +59,18 @@
     "未以宣傳強度推論成片品質。",
     "未加入缺乏材料支持的同演員、同系列或片商作品比較。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-06T16:00:00.000Z"

@@ -4,7 +4,7 @@ sourceTitle: "被惡質粉絲盯上的SNS網紅美女 恐怖的跟蹤性犯罪�
 workTitle: "遭惡質粉絲跟蹤與監禁的社群網紅：伊藤舞雪"
 displayShortTitle: "伊藤舞雪：粉絲越界的跟蹤故事"
 title: "把關注當成占有：粉絲關係如何在簡介裡失去界線"
-seoTitle: "CAWB-019 伊藤舞雪｜從粉絲關注到強制控制的故事設定"
+seoTitle: "CAWB-019 伊藤舞雪選片評析｜粉絲以保護為名越界"
 socialTitle: "當粉絲把公開互動當成私人承諾"
 titleSignals:
   - "伊藤舞雪"
@@ -16,6 +16,7 @@ actress:
   - 伊藤舞雪
 releaseDate: 2026-10-02
 publishedAt: 2026-11-07
+modifiedAt: 2026-11-29
 studio: "kawaii"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=3bSXRlF2nfN&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/3bSXRlF2nfN-800.jpg?v=1791031449
 heroUrl: /media/works/2026/10/CAWB-019/hero-v1.jpg
 videoUrl: /media/works/2026/10/CAWB-019/vertical-v1.mp4
-shortReview: "簡介讓加害者以保護為名解釋監視，再把收藏周邊的欲望推向占有人物。對照同樣由伊藤舞雪演出的職場題材，關鍵差異在關係起點與選擇空間，足以協助讀者辨識本作涉及的強制控制設定。"
+shortReview: "加害者把公開的社群資訊誤當成可以監視與占有的理由，簡介明確呈現跟蹤與強制控制。若要避開這類題材，不能只看「網紅」標籤。"
 editorialAngle: "透過兩部作品簡介比較人物的主動權，分析粉絲互動被扭曲為占有理由的敘事方式。"
 sourceTags:
   - AV女優片
@@ -45,9 +46,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "加害者把公開資訊視為私人占有理由，敘述立場與人物行動相互矛盾。"
+  dataCompleteness:
+    score: 7
+    reason: "來源有長篇獨白、演員與片商；日期類型及可核片長缺失。"
+  performerDistinctiveness:
+    score: 8
+    reason: "CAWB-060 從女方主動建立職場關係開始，本作從陌生粉絲監視開始。"
+  tagConsistency:
+    score: 7
+    reason: "監禁與戲劇標籤對應主題，但無法呈現加害者如何扭曲公開互動。"
 ---
 
 ## 把關注當成占有：粉絲關係如何在簡介裡失去界線
+
+CAWB-019 由伊藤舞雪出演；kawaii 的簡介讓跟蹤者用保護的口吻解釋監視，逐步暴露占有慾。
 
 ### 保護的說法，如何變成控制的理由
 
@@ -61,6 +77,8 @@ featured: false
 
 兩份文字都涉及把女性當成滿足自身需求的工具，但角色的起點不同：比較作交代女方的動機與提議，本作則集中呈現她的意願如何遭到否定。這項差異有直接的選片意義。想辨識職場關係衝突與跟蹤暴力題材的讀者，應先看關係如何成立，不能只憑演員相同或籠統標籤判斷。
 
-### 資料來源與材料範圍
+## 社群設定的核對方式
 
-本文使用本次提供的 [CAWB-019 作品頁快照](https://cc18.tv/player.php?uuid=3bSXRlF2nfN&cat=19)與[同樣由伊藤舞雪演出的 CAWB-060 作品頁快照](https://cc18.tv/player.php?uuid=6K_hGMW5f7c&cat=19)。外部查找未取得可核讀的官方作品全文，直接開啟本作來源頁亦未成功，因此未採用搜尋片段補充背景。上述比較限於兩份簡介的人物關係、敘述立場與故事起點，未使用影片抽樣；無法據此評定成片品質、故事密度或節奏。
+2026-10-02 是 CAWB-019 的來源檔日期，類型未核實；演員伊藤舞雪、片商 kawaii、系列空白。簡介由加害者的自述推進，不能把他的「保護」說法當成客觀事實。對跟蹤和強制控制題材敏感的讀者，可依[來源原文](https://cc18.tv/player.php?uuid=3bSXRlF2nfN&cat=19)避開；想看女方主動提出關係的作品，上文 CAWB-060 更合適。[編輯方法](/method/)用於理解下方資料評分。
+
+這部適合關注社群資訊如何被加害者扭成占有理由的讀者；若不接受跟蹤暴力，CAWB-060 的關係起點更可取。

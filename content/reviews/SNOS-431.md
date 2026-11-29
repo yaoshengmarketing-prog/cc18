@@ -4,7 +4,7 @@ sourceTitle: "巨根活塞！接著是巨型肉棒活塞！多次絕頂之後的
 workTitle: "田野憂的巨根接力企劃"
 displayShortTitle: "田野憂的刺激接力"
 title: "從女僕的五種情境，到反覆加碼的刺激設定"
-seoTitle: "SNOS-431 田野憂｜從女僕情境看這次的巨根接力企劃"
+seoTitle: "SNOS-431 田野憂選片評析｜田野憂的單一主題企劃"
 socialTitle: "田野憂這次換了什麼企劃入口？"
 titleSignals:
   - "田野憂"
@@ -16,6 +16,7 @@ actress:
   - 田野憂
 releaseDate: 2026-11-06
 publishedAt: 2026-11-12
+modifiedAt: 2026-11-29
 studio: "S1 Style"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=nxVN17Ho88d&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/nxVN17Ho88d-800.jpg?v=1793954278
 heroUrl: /media/works/2026/11/SNOS-431/hero-v1.jpg
 videoUrl: /media/works/2026/11/SNOS-431/vertical-v1.mp4
-shortReview: "同樣以田野憂為中心，這次的公開簡介不再列舉角色情境，而是反覆強調尺寸、接連登場與多次高潮。適合依明確成人主題選片的讀者；實際呈現仍需另看作品。"
+shortReview: "片名反覆強調同一成人主題，簡介沒有提供像女僕企劃那樣的人物關係。偏好角色或情節入口的讀者，可先比較兩份宣傳文字。"
 editorialAngle: "以同演員作品的具體設定差異，說明本作的選片理由。"
 sourceTags:
   - AV女優片
@@ -49,9 +50,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "標題以重複和加碼明確呈現單一成人主題。"
+  dataCompleteness:
+    score: 7
+    reason: "演員、片商和宣傳主軸可核；人物背景、日期類型和片長版本不足。"
+  performerDistinctiveness:
+    score: 8
+    reason: "SNOS-336 是異世界女僕的多情境設計，本作集中於同一主題。"
+  tagConsistency:
+    score: 7
+    reason: "身材與畫質標籤呼應外觀及規格，無法替代兩作企劃形式的對照。"
 ---
 
 ## 從女僕的五種情境，到反覆加碼的刺激設定
+
+SNOS-431 同樣由田野憂出演，S1 Style 這次的宣傳集中在單一成人主題，與 SNOS-336 的女僕角色企劃不同。
 
 ### 同一位演員，兩種企劃入口
 
@@ -61,6 +77,8 @@ featured: false
 
 本作片名一再回到「巨根活塞」，每次又增加尺寸或次數的說法。這種重複使企劃重點十分清楚，卻沒有提供足夠的人物關係或故事線索。若你想看田野憂如何被放進不同角色情境，女僕作品的簡介提供了較多設定；若你是按主題挑片，本作的宣傳方向更直接。這是兩份公開文字的比較，並非對成片品質的評分。
 
-### 資料來源與材料範圍
+## 兩種田野憂企劃的資料
 
-本文依據題目提供的本作與 SNOS-336 來源快照。外部作品頁未能開啟，因此未將搜尋片段當作頁面全文，也未使用影片抽樣。
+SNOS-431 於來源檔記 2026-11-06，未說明是何種版本日期；田野憂與 S1 Style 的署名可核，系列欄空白。宣傳文本反覆使用尺寸與次數語彙，卻沒有像 SNOS-336 那樣列出女僕角色與五種場合。要依人物身分挑選，後者提供更多事前資訊；要依單一成人主題篩選，本作的標題較直接。[原始頁](https://cc18.tv/player.php?uuid=nxVN17Ho88d&cat=19)存有全部標籤，[方法頁](/method/)解釋下方資料分數。
+
+本作適合依明確成人主題快速篩選的讀者；希望先看完整人物身分，可選 SNOS-336 的女僕設定。

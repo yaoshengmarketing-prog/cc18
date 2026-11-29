@@ -4,7 +4,7 @@ sourceTitle: "「什麼我都願意為你做…因為我最喜歡你了」願意
 workTitle: "石川澪：全肯定女友的第一人稱企劃"
 displayShortTitle: "石川澪的全肯定女友"
 title: "「全肯定女友」如何替第一人稱視角設定關係？"
-seoTitle: "MIDA-837 石川澪｜全肯定女友與第一人稱視角的企劃設定"
+seoTitle: "MIDA-837 石川澪選片評析｜全肯定女友與主觀視點"
 socialTitle: "石川澪這次的女友設定，如何安排觀眾的位置？"
 titleSignals:
   - "石川澪"
@@ -16,6 +16,7 @@ actress:
   - 石川澪
 releaseDate: 2026-10-02
 publishedAt: 2026-11-08
+modifiedAt: 2026-11-29
 studio: "MOODYZ"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=kAbJtuqz785&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/kAbJtuqz785-800.jpg?v=1790973866
 heroUrl: /media/works/2026/10/MIDA-837/hero-v1.jpg
 videoUrl: /media/works/2026/10/MIDA-837/vertical-v1.mp4
-shortReview: "來源把接納伴侶的女友角色與第一人稱視角並置，使觀眾被安排在關係中的另一方。這提供了明確的企劃辨識度；是否適合自己，仍須連同特定癖好題材一起判斷。"
+shortReview: "來源把第一人稱視角與接納伴侶的女友角色並列，同時明示特定成人癖好；只想找一般戀人日常的讀者，應先確認題材是否符合偏好。"
 editorialAngle: "從公開簡介中的角色關係與視角安排，分析本作提供的選片線索。"
 sourceTags:
   - 白虎
@@ -45,9 +46,25 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "女友的接納態度與第一人稱視點共同安排觀眾所處的位置。"
+  dataCompleteness:
+    score: 7
+    reason: "視點與拍攝器材有明示，來源日期未分版，片長缺漏。"
+  performerDistinctiveness:
+    score: 5
+    reason: "目前沒有經雙方簡介核實的石川澪同類企劃對象可作細部對照。"
+  tagConsistency:
+    score: 7
+    reason: "第一人稱視點標籤準確，單靠標籤仍看不出女友如何被設定。"
+
 ---
 
 ## 「全肯定女友」如何替第一人稱視角設定關係？
+
+MOODYZ 的 MIDA-837 由石川澪出演；來源把接納伴侶的女友角色與第一人稱視角一起寫進企劃。
 
 ### 女友設定，如何與第一人稱視角配合？
 
@@ -57,6 +74,8 @@ featured: false
 
 我的選片判斷是，不能只看到戀人設定就把它理解為一般的甜蜜相處企劃。來源同時明列特定癖好內容，角色的接納態度正是用來串連這些題材。對成年讀者而言，先確認自己是否接受題材，再考慮是否喜歡這種女友角色與觀看方式，比只依演員姓名選片更有依據。
 
-### 資料來源與材料範圍
+## 女友設定不等於一般日常
 
-本文依據使用者提供的 [CC18 作品頁來源快照](https://cc18.tv/player.php?uuid=kAbJtuqz785&cat=19)，使用其中的標題、人物關係、標籤與簡介。官方站搜尋未取得可讀材料，來源作品頁亦未能開啟，因此沒有加入跨作品比較。本文分析企劃設定及其選片意義，未使用影片抽樣；實際表演、聲音、敘事密度與節奏不在判斷範圍內。
+MIDA-837 的來源檔日期為 2026-10-02，日期類型待核；石川澪與 MOODYZ 的身分欄可確認，系列欄空白。來源標示第一人稱視點和 4K 拍攝器材，卻沒有給出可核對的片長版本。[作品來源](https://cc18.tv/player.php?uuid=kAbJtuqz785&cat=19)說明特定癖好如何被女友的接納態度包裝；若只想找普通同居生活，應先讀該段簡介。下方評分只評估這些公開線索，詳見[選片方法](/method/)。
+
+接受特殊成人癖好且偏好伴侶視點的人較適合這部；只想找一般戀人日常，來源已提示題材差距。

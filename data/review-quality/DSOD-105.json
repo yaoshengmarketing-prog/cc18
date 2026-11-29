@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DSOD-105",
-  "review_sha256": "1db8bca9b68d04df2fa5a5349a44031a77747924318d756179aa4f0d4b86ae13",
-  "selected_thesis": "兩部簡介給了大槻響不同的位置。DSOD-105 讓她飾演同樣懷有寂寞的相遇者，WAAA-705 則讓她飾演回應學生請求的女教師。想看女性角色如何因相似的處境而靠近，可以從本作的設定挑起。",
+  "review_sha256": "46416a11cf3d79e8bc9c2db7c8d77908dfb7821c97bec5d4c4b3f6feeadf9dcd",
+  "selected_thesis": "兩人被簡介寫成各有寂寞的成年人，關係起點是都市角落的相遇；如果偏好單方提出請求的師生設定，本站另一部大槻響作品較接近。",
   "title_basis": {
     "performer": "大槻響、夏目玲香",
     "signals": [
@@ -49,6 +49,12 @@
       "signal": "WAAA-705 的簡介從學生向女教師提出請求寫起，隨後安排一場意外。",
       "supports": "這份簡介靠一方提出請求和後續事件推進，與本作從兩人共有的寂寞切入有別。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-105 來源簡介：居酒屋老闆娘與上班族相遇",
+      "supports": "兩人被簡介寫成各有寂寞的成年人，關係起點是都市角落的相遇；如果偏好單方提出請求的師生設定，本站另一部大槻響作品較接近。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -56,7 +62,18 @@
     "標題中的初次經驗是否涉及演員本人的經歷或職涯紀錄。",
     "成片的情節密度、節奏、表演、鏡頭、聲音與實際台詞。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z"

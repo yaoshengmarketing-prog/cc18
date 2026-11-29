@@ -4,7 +4,7 @@ sourceTitle: "【4K】這個雌女…現在正處於發情高峰！？要不要�
 workTitle: "拍攝臨時取消，天川空改去搭訕"
 displayShortTitle: "天川空主動搭訕"
 title: "拍攝取消後，天川空走出同居題材的日常"
-seoTitle: "EKDV-831 天川空｜拍攝取消後主動搭訕，與同系列及同居作有何差別？"
+seoTitle: "EKDV-831 天川空選片評析｜拍攝取消後的主動搭訕"
 socialTitle: "同樣是天川空，你想看街頭偶遇還是戀人同居？"
 titleSignals:
   - "天川空"
@@ -16,6 +16,7 @@ actress:
   - 天川空
 releaseDate: 2026-10-10
 publishedAt: 2026-11-09
+modifiedAt: 2026-11-29
 studio: "水晶映像"
 series: "このメス女…只今発情真っ盛り！？"
 sourceUrl: https://cc18.tv/player.php?uuid=eTN3ji4HJ7z&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/eTN3ji4HJ7z-800.jpg?v=1791837565
 heroUrl: /media/works/2026/10/EKDV-831/hero-v1.jpg
 videoUrl: /media/works/2026/10/EKDV-831/vertical-v1.mp4
-shortReview: "天川空在簡介裡遇上搭檔缺席，臨時改去搭訕路人。同系列 EKDV-828 也用過這個開場，兩作可從外送員與拍攝助理等後續角色區分。若是衝著天川空選片，EKDV-826 的同居設定則提供了另一種關係起點。"
+shortReview: "來源把搭檔缺席寫成改變原定拍攝的理由，再安排天川空向陌生人開口。這是臨時轉向的企劃，與既有戀人同居的日常關係不同。"
 editorialAngle: "以同系列的共同開場確認企劃如何帶出搭訕，再用同一位演員的同居作對照，讓讀者依角色關係與場景設定選片。"
 sourceTags:
   - 中出
@@ -58,9 +59,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "搭檔缺席後改向陌生人搭話，拍攝中斷是明確的企劃轉點。"
+  dataCompleteness:
+    score: 7
+    reason: "簡介雖提 170 分鐘，版本未明；來源檔日期也沒有版本類型。"
+  performerDistinctiveness:
+    score: 8
+    reason: "同演員 EKDV-826 從同居女友出發，本作從行程落空後的陌生相遇出發。"
+  tagConsistency:
+    score: 7
+    reason: "反向搭訕與體操服標籤對應簡介；它們無法區分本作和 EKDV-828 的全部情境。"
 ---
 
 ## 拍攝取消後，天川空走出同居題材的日常
+
+水晶映像的 EKDV-831 把天川空原定拍攝落空的一天，改寫為她主動與陌生人接觸的企劃。
 
 ### 拍攝取消，是兩部作品共用的開場
 
@@ -70,6 +86,8 @@ featured: false
 
 EKDV-826 一開始就把天川空放在同居女友的位置，簡介從早晨醒來寫到廚房和浴室，用家裡的日常情境介紹這段關係。本作則把她放在原定行程落空的一天，讓她自己向陌生人開口。若你是為了天川空選片，先想想想看哪種相處情境：想看她如何主動開啟一次偶遇，可以從本作挑起。想看兩個已經熟悉彼此的人如何相處，EKDV-826 的設定更貼近這個偏好。
 
-### 資料來源與材料範圍
+## 從開場選版本
 
-本文依據提供的 CC18 作品簡介快照，以及已核對的同系列與同演員關係。比較限於公開宣傳設定，未使用影片抽樣。材料為 [本作作品頁](https://cc18.tv/player.php?uuid=eTN3ji4HJ7z&cat=19)、[同系列 EKDV-828 作品頁](https://cc18.tv/player.php?uuid=3TaL1u_T_f8&cat=19) 與 [同演員 EKDV-826 作品頁](https://cc18.tv/player.php?uuid=a8mgLh_GU2c&cat=19)。
+來源檔列 EKDV-831 為 2026-10-10，尚不能稱為 DVD 或配信日期；天川空、水晶映像與「このメス女…只今発情真っ盛り！？」分別是演員、片商及系列原值。簡介提到 170 分鐘，但沒有標明是哪一版本，故不拿來和其他版本比較。[來源資料](https://cc18.tv/player.php?uuid=eTN3ji4HJ7z&cat=19)可查原題。若是為了同系列開場選片，先看 EKDV-828；若要固定伴侶關係，則看上文 EKDV-826。評分如何使用見[方法頁](/method/)。
+
+主動搭訕的變動企劃適合偏好陌生人偶遇的讀者；想看已建立的伴侶關係，可從 EKDV-826 開始。

@@ -4,7 +4,7 @@ sourceTitle: "【蕾絲邊解禁】第一次被女人的手指與舌頭弄瘋的
 workTitle: "居酒屋老闆娘與上班族的都市相遇"
 displayShortTitle: "老闆娘與上班族"
 title: "同樣由大槻響演出，老闆娘與女教師如何走進一段關係？"
-seoTitle: "DSOD-105 選片指南｜大槻響與夏目玲香的都市相遇"
+seoTitle: "DSOD-105 大槻響、夏目玲香選片評析｜居酒屋老闆娘與上班族相遇"
 socialTitle: "大槻響演居酒屋老闆娘，兩個寂寞的人如何走近？"
 titleSignals:
   - "夏目玲香"
@@ -17,6 +17,7 @@ actress:
   - 夏目玲香
 releaseDate: 2026-10-23
 publishedAt: 2026-11-10
+modifiedAt: 2026-11-29
 studio: "ダスッ！"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=gtLuvfrvC86&cat=19
@@ -24,7 +25,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/gtLuvfrvC86-800.jpg?v=1793115114
 heroUrl: /media/works/2026/10/DSOD-105/hero-v1.jpg
 videoUrl: /media/works/2026/10/DSOD-105/vertical-v1.mp4
-shortReview: "大槻響與夏目玲香飾演兩個在都市相遇的人。簡介先交代上班族的感情困境，再點出老闆娘也有相似的寂寞。若你是循著大槻響找片，這份共同處境就是本作與女教師企劃最清楚的區別。"
+shortReview: "兩人被簡介寫成各有寂寞的成年人，關係起點是都市角落的相遇；如果偏好單方提出請求的師生設定，本站另一部大槻響作品較接近。"
 editorialAngle: "以同一位演員的兩個角色為對照，從雙方的共同處境與單方提出請求這兩種起點，說明選片差異。"
 sourceTags:
   - 巨乳
@@ -45,9 +46,25 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "居酒屋老闆娘與感情不順的上班族在都市角落相遇，人物位置清楚。"
+  dataCompleteness:
+    score: 7
+    reason: "雙主演、片商和簡介俱在；日期未分版本，片長亦無可靠欄位。"
+  performerDistinctiveness:
+    score: 8
+    reason: "大槻響在 WAAA-705 是接受請求的教師，本作飾演同樣寂寞的老闆娘。"
+  tagConsistency:
+    score: 7
+    reason: "老闆娘與女同性戀標籤提示角色和關係，卻未概括雙方各自的處境。"
+
 ---
 
 ## 同樣由大槻響演出，老闆娘與女教師如何走進一段關係？
+
+DSOD-105 讓大槻響飾演居酒屋老闆娘、夏目玲香飾演感情失和的上班族；兩人相遇時各有孤獨。
 
 ### 老闆娘也有自己的寂寞
 
@@ -57,6 +74,8 @@ featured: false
 
 同樣由大槻響演出的 WAAA-705，從受欺負的學生向願意聽他傾訴的老師提出請求寫起，接著以一場意外帶出轉折。若你在兩部作品之間挑選，可以先想自己想看哪種關係起點。DSOD-105 的吸引力在於兩個人各有心事，卻在對方身上認出相似的寂寞。WAAA-705 的文案重心則落在學生的請求如何打破原有的師生相處方式。
 
-### 資料來源與材料範圍
+## 兩位女性的資料入口
 
-本文使用兩部 CC18 作品頁的已核對快照與演員關係資料。角色對照與選片判斷以公開簡介為依據，未使用影片抽樣。 [DSOD-105 作品頁](https://cc18.tv/player.php?uuid=gtLuvfrvC86&cat=19)、[WAAA-705 作品頁](https://cc18.tv/player.php?uuid=Ai7yEX00_3y&cat=19)
+2026-10-23 是 DSOD-105 在來源檔的日期，版本性質未核定。演員欄同列大槻響與夏目玲香，片商為ダスッ！，系列欄空白。片長沒有可核實版本；[作品原始頁](https://cc18.tv/player.php?uuid=gtLuvfrvC86&cat=19)保留標籤。若你在意的是兩個成年人各帶著寂寞相遇，這部比上文女教師企劃貼近需求；不接受感情失和的開場，則應先停在簡介層面。[編輯方法](/method/)交代資料與選片評分的界線。
+
+這部適合想看兩位成年女性彼此認出孤獨的讀者；想找師生之間由一方請求開始的關係，可轉看 WAAA-705。

@@ -4,7 +4,7 @@ sourceTitle: "「跟我的話…隨時都可以內射喔」我被她的辣妹朋
 workTitle: "新井里真的辣妹好友誘惑"
 displayShortTitle: "辣妹好友的耳邊誘惑"
 title: "耳邊低語，讓這場偷情設定靠得更近"
-seoTitle: "CJOD-547｜新井里真的辣妹好友誘惑與主觀視點企劃"
+seoTitle: "CJOD-547 新井里真選片評析｜女友好友的秘密接近"
 socialTitle: "新井里真演出女友好友：這次賣的是距離感"
 titleSignals:
   - "新井里真"
@@ -16,6 +16,7 @@ actress:
   - 新井里真
 releaseDate: 2026-11-20
 publishedAt: 2026-11-28
+modifiedAt: 2026-11-29
 studio: "痴女ヘブン"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=yArIafa6Yay&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/yArIafa6Yay-800.jpg?v=1795207074
 heroUrl: /media/works/2026/11/CJOD-547/hero-v1.jpg
 videoUrl: /media/works/2026/11/CJOD-547/vertical-v1.mp4
-shortReview: "公開簡介把女友好友、即將結婚與怕被發現串成一個情境，再以主觀視點和耳邊低語包裝誘惑。若想看新井里真演出有明確人物關係的企劃，這比只看題材標籤更有選片參考價值。"
+shortReview: "即將結婚的主角與女友好友之間原有社交關係，讓秘密與被發現的風險成立；第一人稱與雙耳錄音則是來源列明的呈現規格。"
 editorialAngle: "從公開設定比較單一情境企劃與同演員參與的精選集，聚焦人物關係及呈現方式如何改變選片理由。"
 sourceTags:
   - "中出"
@@ -50,9 +51,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "即將結婚、女友好友與秘密約定，讓關係張力有具體來源。"
+  dataCompleteness:
+    score: 7
+    reason: "主觀視點與錄音規格有明示；片長及日期版本未核。"
+  performerDistinctiveness:
+    score: 8
+    reason: "MKMP-758 是新井里真參與的多人精選集，本作以她的單一角色關係為前提。"
+  tagConsistency:
+    score: 7
+    reason: "辣妹、第一人稱及 NTR 標籤各有對應，婚約細節仍需看簡介。"
 ---
 
 ## 耳邊低語，讓這場偷情設定靠得更近
+
+痴女ヘブン的 CJOD-547 由新井里真出演，先給她女友好友的位置，再用婚約與秘密建立衝突。
 
 ### 女友好友，讓誘惑有了明確位置
 
@@ -62,6 +78,8 @@ featured: false
 
 經人物關係核對的《百發絕頂極樂激射精BEST》也有新井里真演出，但其公開簡介主打「100連發」與「每2.4分鐘」，重點是精選集的數量感。本作則先交代她與主角、女友之間的關係，再用耳邊低語包裝接近過程。若你是為新井里真尋找一個有具體角色關係的企劃，本作的介紹較能回答「她在故事裡是誰」；若想找大量片段組成的精選集，後者的賣點更直接。這是兩份公開介紹的差異，不能據此評定成片品質。
 
-### 資料來源與材料範圍
+## 情境企劃或精選集
 
-本文依使用者提供、已核對的來源快照撰寫：[CJOD-547 作品頁](https://cc18.tv/player.php?uuid=yArIafa6Yay&cat=19)與[《百發絕頂極樂激射精BEST》作品頁](https://cc18.tv/player.php?uuid=Ciqp48pHtd2&cat=19)。執行環境未能開啟外部頁面；比較限於快照中的作品簡介與已核對的人物關係，沒有影片抽樣。
+CJOD-547 來源檔日期 2026-11-20 未定版本；新井里真、痴女ヘブン是演員與片商，未列系列。第一人稱與雙耳錄音為宣傳規格，不表示已核實的聽覺效果。若選片重點是有婚約前提的女友好友，這部比 MKMP-758 的大量片段精選更有清楚角色位置；若只要精選集的數量感，後者反而直接。[來源作品頁](https://cc18.tv/player.php?uuid=yArIafa6Yay&cat=19)與[方法說明](/method/)提供查核入口。
+
+若想要一個有婚約前提的單一角色情境，可選本作；偏好多片段組成的精選集，則查 MKMP-758。
