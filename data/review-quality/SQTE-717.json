@@ -1,111 +1,57 @@
 {
-  "schema_version": 1,
-  "id": "SQTE-717",
-  "review_sha256": "9613f257a2d897323e2b20bec29c2c9103b086fdac790aa8753329404d4b1c13",
-  "selected_thesis": "善場麻美(茉城麻美)的企劃呈現與觀看取向",
-  "title_basis": {
-    "performer": "善場麻美(茉城麻美)",
-    "signals": [
-      {
-        "type": "performer",
-        "value": "善場麻美(茉城麻美)",
-        "source_field": "actress"
-      },
-      {
-        "type": "theme",
-        "value": "假日與女友",
-        "source_field": "title"
-      },
-      {
-        "type": "series",
-        "value": "假日與女友。",
-        "source_field": "series"
-      },
-      {
-        "type": "setting",
-        "value": "溫泉場景",
-        "source_field": "safe_signals"
-      }
-    ],
-    "primary_theme": "善場麻美(茉城麻美)",
-    "presentation_feature": "假日與女友",
-    "editorial_judgment": "善場麻美(茉城麻美)的企劃呈現與觀看取向",
-    "source_keywords": [
-      "善場麻美(茉城麻美)",
-      "假日與女友",
-      "假日與女友。",
-      "溫泉場景"
-    ]
-  },
-  "evidence": [
-    {
-      "basis": "public_source",
-      "signal": "一抵達旅館就開始做愛！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "「比平常更興奮了」在溫泉做愛而興奮不已的女友，那扭動腰肢的騎乘位簡直太猛了！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：善場麻美(茉城麻美)",
-      "supports": "這項可追溯來源訊號支持文章以「善場麻美(茉城麻美)」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "series：假日與女友。",
-      "supports": "這項可追溯來源訊號支持文章以「假日與女友。」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：自拍形式",
-      "supports": "這項可追溯來源訊號支持文章以「自拍形式」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "setting：溫泉場景",
-      "supports": "這項可追溯來源訊號支持文章以「溫泉場景」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：假日與女友",
-      "supports": "這項可追溯來源訊號支持文章以「假日與女友」作為選片辨識與標題依據。",
-      "observation_refs": []
-    }
-  ],
-  "unsupported_claims_excluded": [
-    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-  ],
-  "scores": null,
-  "rewrite_attempts": 0,
-  "approved_for_publish": true,
-  "approved_at": "2026-09-15T16:00:00.000Z",
-  "pre_approval_rewrite_attempts_observed": 0,
-  "approval_path": "completed_d1_rehydration_without_rewrite"
+    "schema_version":  1,
+    "id":  "SQTE-717",
+    "review_sha256":  "4809b4c6f3d13a5c60933f9ad8219b6b8c1d19e31b26e2d85cba5f0c7d91c21c",
+    "selected_thesis":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+    "title_basis":  {
+                        "performer":  "善場麻美(茉城麻美)",
+                        "signals":  [
+                                        {
+                                            "type":  "theme",
+                                            "value":  "善場麻美的溫泉旅館假日",
+                                            "source_field":  "description"
+                                        }
+                                    ],
+                        "primary_theme":  "善場麻美的溫泉旅館假日",
+                        "presentation_feature":  null,
+                        "editorial_judgment":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+                        "source_keywords":  [
+                                                "善場麻美的溫泉旅館假日"
+                                            ]
+                    },
+    "evidence":  [
+                     {
+                         "basis":  "public_source",
+                         "signal":  "來源題名與簡介",
+                         "supports":  "SQTE-717 以善場麻美與女友身分的溫泉旅館約會為主題；「假日與女友。」系列框架加上旅館地點，已足以辨認本集。",
+                         "observation_refs":  [
+
+                                              ]
+                     },
+                     {
+                         "basis":  "public_source",
+                         "signal":  "來源簡介的情境與人物關係",
+                         "supports":  "簡介把抵達旅館、室內相處及溫泉作為假日情境，重點是同一對伴侶離開日常環境。來源並沒有提供這段假日以外的人物背景，因此不能把系列名稱擴寫成長篇戀愛故事。",
+                         "observation_refs":  [
+
+                                              ]
+                     },
+                     {
+                         "basis":  "public_source",
+                         "signal":  "https://cc18.tv/player.php?uuid=i_7nsRhz3b2\u0026cat=19",
+                         "supports":  "核對來源作品資料及官方頁讀取狀態。",
+                         "observation_refs":  [
+
+                                              ]
+                     }
+                 ],
+    "unsupported_claims_excluded":  [
+                                        "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+                                    ],
+    "scores":  null,
+    "rewrite_attempts":  0,
+    "approved_for_publish":  true,
+    "approved_at":  "2026-09-15T16:00:00.000Z",
+    "pre_approval_rewrite_attempts_observed":  0,
+    "approval_path":  "completed_d1_rehydration_without_rewrite"
 }
