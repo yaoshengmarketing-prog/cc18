@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HNMG-003",
-  "review_sha256": "4119c21da7cf2db622685228cc462fdf2af45e0468bb77eb5d731d065e4d6508",
-  "selected_thesis": "「搭訕」與「惡作劇」只概括了接近對方的開端；公開簡介的核心是欺騙、投藥與失去同意能力後的性侵害設定。",
+  "review_sha256": "533e1e5d1c097892d581f626ed48afff96d84c9bac56b50b8c7437334d125d71",
+  "selected_thesis": "本中 HNMG-003 的簡介從街頭接近轉向灌醉與投藥侵害；「搭訕」「惡作劇」標籤不足以揭露主要風險。",
   "title_basis": {
     "performer": "花里アカリ",
     "signals": [
@@ -40,14 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "來源標籤列有「搭訕」與「惡作劇」",
-      "supports": "這兩個標籤能描述接近對方的方式，無法單獨概括後續設定。",
+      "signal": "來源簡介：街頭接近並冒稱網路創作者",
+      "supports": "支持欺騙作為故事開端",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "來源簡介寫到冒稱網路創作者、灌醉與在飲料中摻藥，並將後續行為描述為性侵害",
-      "supports": "公開設定的關鍵是欺騙及對方失去同意能力，而非一般的搭訕互動。",
+      "signal": "來源簡介：灌醉並在飲料中投藥",
+      "supports": "支持藥物造成無法同意的侵害設定",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤：搭訕、惡作劇",
+      "supports": "僅指出開端，未揭露侵害性質",
       "observation_refs": []
     }
   ],
@@ -57,7 +63,18 @@
     "與其他本中作品的風格或品質比較",
     "配信限定的具體發行條件"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 9,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-27T16:00:00.000Z"

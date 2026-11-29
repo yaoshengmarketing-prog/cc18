@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "START-632",
-  "review_sha256": "0b0fbcc3751af0fb3521676a7ee538468b1365457a001948379d545dd9bc95ee",
-  "selected_thesis": "本作的特點是用假紀錄片串起三種工作情境，並把最後揭曉惡作劇寫進宣傳；選片價值在這套安排，而非單一題材標籤。",
+  "review_sha256": "fc4d4cc47ee0cb50f0fda60d49169eafda693bccaa50ff91ad51f1c2faae8fee",
+  "selected_thesis": "假密著採訪先讓讀者知道有局，並以會議室、美容院、健身房與最後揭曉串連情境。",
   "title_basis": {
     "performer": "渚戀生",
     "signals": [
@@ -24,7 +24,7 @@
     ],
     "primary_theme": "渚戀生",
     "presentation_feature": "高畫質",
-    "editorial_judgment": "比較宣傳文字中「先讓讀者知道是設計」與「讓片中人物最後才知道」的資訊安排，說明它如何替失禁題材增加選片理由；不把宣傳情節當成已驗證的現場紀錄。",
+    "editorial_judgment": "假密著採訪先讓讀者知道有局，並以會議室、美容院、健身房與最後揭曉串連情境。",
     "source_keywords": [
       "渚戀生",
       "高畫質",
@@ -34,29 +34,39 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "CC18 作品快照與 SOD 的 2026 年 9 月 29 日作品介紹，都稱企劃以「密著紀錄片」作為假採訪的包裝。",
-      "supports": "假紀錄片是本作宣傳的核心設定。",
+      "signal": "本作簡介列偽裝密著紀錄片的假採訪，角色最後才知道設計。",
+      "supports": "支持讀者與片中角色資訊落差。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "兩份介紹依序列出密室會議室、美容院密著拍攝及健身房訓練，並稱最後才揭曉整體安排。",
-      "supports": "宣傳用多個工作情境串起同一主題，且預告了揭曉時點。",
+      "signal": "本作簡介列密室會議室、美容院與健身房。",
+      "supports": "支持多工作場景的企劃安排。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "SOD 官方作品介紹：https://news.sod.co.jp/adultvideo/whats-new/142983/；CC18 來源作品頁：https://cc18.tv/player.php?uuid=kJRMGNBvr9I&cat=19",
-      "supports": "本文對企劃的描述可追溯至公開宣傳資料；懸念如何成立是編輯判斷。",
+      "signal": "START-601 簡介以選美競爭後的報復企圖為起因。",
+      "supports": "支持兩部同片商設局題材的動機比較。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "未聲稱真實下藥、真實不知情或紀錄片式拍攝經過查證。",
-    "未描述已觀看的畫面、聲音、台詞、剪輯節奏或渚戀生的實際反應。",
-    "沒有以同演員或同系列作品作比較，因提供的 stable ID 關聯作品清單為空。"
+    "未將宣傳設定寫成實際觀看結果。",
+    "未推定版本片長或來源檔日期類型。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 9,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-05T16:00:00.000Z"

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "OTIM-707",
-  "review_sha256": "ad131075e3ab70863abf5154f0998835a7c3ed0ccfbe05db0ae5c637c36b03a9",
-  "selected_thesis": "本作最可核對的特色，是自拍設定與兩段開場並列；公開資料足以說明企劃如何呈現，尚不足以判斷實際鏡位或兩段各由誰演出。",
+  "review_sha256": "b45b5982676a3e0dde2aa994fda51b406720071d900befc2a12024302ed46b0b",
+  "selected_thesis": "OTIM-707 的片名主打成人水手服自拍角色扮演，時間表在 00:00 與 39:36 各列一次開場；可辨認分段，無法確認段落與出演者的對應。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -40,14 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "來源片名以自拍影像及水手服設定介紹作品，簡介註明出演者均為成人。",
-      "supports": "可將成人制服角色扮演與自拍設定作為企劃介紹，不據此描述實際畫面。",
+      "signal": "來源簡介：成人穿制服進行角色扮演",
+      "supports": "支持成人水手服企劃設定",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "公開時間表分別在 00:00 與 39:36 標示開場。",
-      "supports": "作品資料呈現兩段開場的安排，但沒有交代兩段各由哪位出演者負責。",
+      "signal": "來源時間表：00:00 與 39:36 均列開場影像",
+      "supports": "支持至少兩個公開標示的分段起點",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片名寫「鈴」，簡介寫「凜」與「雪乃」，演員關係欄空白",
+      "supports": "支持保留名稱歧異，不自行合併出演者",
       "observation_refs": []
     }
   ],
@@ -56,7 +62,18 @@
     "未推定兩段內容各自對應哪位出演者。",
     "未推定自拍鏡位、成片節奏或表演品質。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-27T16:00:00.000Z"

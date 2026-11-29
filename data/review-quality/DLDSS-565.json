@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DLDSS-565",
-  "review_sha256": "07b13f8811844d6c4203d0635ebeec72bc7103f16ce9723d5f741d5a993e385f",
-  "selected_thesis": "《DLDSS-565》最值得注意的不是單一屬性，而是公開簡介如何把「明知是男湯」放進夫妻旅行失衡後的溫泉情境，讓它成為一部設定辨識度高於一般標籤片的企劃作。",
+  "review_sha256": "73d5dc62309605abfd214438a0c92d9427e9939ab4bbe183ada08cb91d0fb9dd",
+  "selected_thesis": "夫妻原要共度溫泉旅行，奈保發現丈夫出軌後獨自前往浴場；簡介最後寫她明知是男湯仍再度前往，形成前後選擇的差別。",
   "title_basis": {
     "performer": "角奈保",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "角奈保",
     "presentation_feature": "明知是男湯",
-    "editorial_judgment": "以公開簡介可追溯的設定來看，這片的選片重點不在單一標籤，而在「夫妻溫泉旅行失衡後，妻子獨自走入帶有男湯錯位意味的溫泉場域」這個企劃概念。",
+    "editorial_judgment": "比較奈保初次獨自走向浴場與再次前往男湯的兩個來源節點，交代其中含非自願情節。",
     "source_keywords": [
       "角奈保",
       "明知是男湯",
@@ -39,28 +39,28 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開簡介先寫「久違的夫妻二人世界溫泉旅行」，再接著寫丈夫在車內接到電話後，旅行變成「最糟糕的噩夢」，可見作品入口是先建立夫妻旅行，再用突發變化把氣氛扭轉。",
       "basis": "public_source",
-      "signal": "劇情設定"
+      "signal": "來源簡介寫夫妻溫泉旅行途中，奈保發現丈夫出軌。",
+      "supports": "支持婚姻關係變化為故事起點。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "來源概念直接給出「明知是男湯」，而公開摘錄又明示奈保獨自前往溫泉、該時段似乎為混浴，並有中年男子走進來，說明溫泉空間的錯位與不安感是主要辨識點。",
       "basis": "public_source",
-      "signal": "核心企劃"
+      "signal": "來源簡介寫奈保獨自到浴場，遭陌生男子非自願侵害。",
+      "supports": "支持明確告知不適合的情節及避免誤寫為自願。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "安全標籤含「人妻・主婦」「巨乳」「3p・4p」「高畫質」，表示本片除了企劃設定，也同時以人物屬性與成人題材標籤吸引受眾。",
       "basis": "public_source",
-      "signal": "來源標籤結構"
+      "signal": "來源簡介最後寫她明知是男湯仍再次前往。",
+      "supports": "支持前後兩次行動的選片解讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開摘錄最後再寫「奈保再次前往溫泉」，代表簡介至少建立了重返同一場域的推進感，因此本片不只是單點展示，還帶有明確的情境延續。",
       "basis": "public_source",
-      "signal": "敘事推進"
+      "signal": "既有 DAHLIA 官方事實檔列配信開始日 2026-10-22、發售日 2026-11-05、官方頁片長 145 分鐘。",
+      "supports": "支持按日期類型與官方版本分列。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -70,7 +70,18 @@
     "未補寫丈夫電話的內容與後續原因",
     "未替公開簡介之外的人物關係、場景細節或結局做延伸設定"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-01T16:00:00.000Z"

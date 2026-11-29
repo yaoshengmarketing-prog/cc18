@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "KUSE-045",
-  "review_sha256": "35cca870f166b96bf30fb124f89aeb0f332a1a501a738e691b458d62a6de3166",
-  "selected_thesis": "簡介用超市正職員工的日常身分建立人物印象，再以肛交題材拉出反差。對選片而言，職業設定提供的是宣傳切入點，出道定位和題材分類才是較明確的篩選依據。",
+  "review_sha256": "c686b7e0c662b3df715ff78c48edc0b816defc30f295af456fc0436631dc18a1",
+  "selected_thesis": "KUSE-045 以香椎もか的超市正職員工身分開場，主打出道與成人題材；職業是辨識背景，不能據此期待完整職場故事。",
   "title_basis": {
     "performer": "香椎もか",
     "signals": [
@@ -40,14 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "公開簡介開頭以超市正職員工介紹主角，後段轉向肛交題材。",
-      "supports": "職業設定先建立日常印象，題材則構成文案的反差與主要賣點。",
+      "signal": "來源簡介：人物是超市正職員工",
+      "supports": "支持職業背景作為文案開端",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "作品頁標示出道作與肛交，人物關係資料列出演員香椎もか。",
-      "supports": "讀者可以按演員的出道定位或題材分類篩選本作。",
+      "signal": "來源標題與標籤：新人、出道作及特定成人題材",
+      "supports": "支持出道定位與主打題材",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介未列後續超市工作事件；片商欄為 SOD",
+      "supports": "支持不推定完整職場故事，並保留片商身分",
       "observation_refs": []
     }
   ],
@@ -57,7 +63,18 @@
     "與其他 SOD 出道作的異同及本作的系列歸屬",
     "成片的畫面、聲音、台詞、節奏與表演品質"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z"
