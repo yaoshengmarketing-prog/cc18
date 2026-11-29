@@ -1,0 +1,79 @@
+---
+// @ts-nocheck
+import MovieCardV1 from './MovieCardV1.astro';
+
+const {performer, catalogNames} = Astro.props;
+const data = performer.encyclopedia;
+const onSite = new Set(data.on_site_codes);
+const worksByCode = new Map(data.filmography.map((work) => [work.code, work]));
+const sourceById = new Map(data.sources.map((source) => [source.id, source]));
+const workHref = (code) => onSite.has(code) ? `/works/${code.toLowerCase()}/` : null;
+const kindLabel = {lead: '單體主演', costar: '共演', multi: '多人', compilation: '精選集', reissue: '再版', image: '影像作品'};
+const newestFirst = (a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.code.localeCompare(b.code);
+const defaultWorks = data.filmography.filter((work) => work.kind === 'lead' || onSite.has(work.code)).sort(newestFirst);
+const defaultCodes = new Set(defaultWorks.map((work) => work.code));
+const yearly = data.counts.yearly.toSorted((a, b) => String(b.year).localeCompare(String(a.year)));
+const formatDate = (date, precision) => precision === 'year' ? date.slice(0, 4) : precision === 'month' ? date.slice(0, 7) : date;
+const percent = (share) => `${(share * 100).toFixed(1).replace(/\.0$/, '')}%`;
+const sourceRefs = (ids = []) => ids.map((id) => sourceById.has(id) ? {id, number: data.sources.indexOf(sourceById.get(id)) + 1} : null).filter(Boolean);
+const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? person.name;
+---
+
+<article class="encyclopedia performer-page" data-performer-id={performer.stable_performer_id}>
+  <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a><span>／</span><a href="/actresses/">演員</a><span>／</span><b>{data.identity.zh_main}</b></nav>
+  <header class="encyclopedia-hero">
+    <figure><img src={data.headshot.src} alt={data.headshot.alt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>
+    <div>
+      <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.zh_main}</h1>
+      <p><span lang="ja">{data.identity.name_ja}</span> · {data.identity.ruby} · {data.identity.romaji}</p>
+      <p>也寫作：{data.identity.aliases.map((alias, index) => <>{index > 0 && '、'}<span data-alias={alias.name}>{alias.name}</span> <small>（{alias.type}）</small></>)}</p>
+      <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>
+      <p>單體主演 {data.counts.lead_count} 部　·　目錄總數 {data.counts.catalog_total} 部（含精選集與多人作）</p>
+      <p>最新主演作：{data.counts.latest_lead.code}（{data.counts.latest_lead.date}）</p>
+      <p>第一次看她：{data.picks[0].code}　{data.picks[0].why}</p>
+    </div>
+  </header>
+
+  <section><h2>三部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
+
+  <section class="filmography" data-filmography><h2>可搜尋的作品年表</h2>
+    <p class="fine">{data.filmography_note}　列出 {data.counts.listed_total} 筆；另有 {data.counts.excluded_amateur_or_uncredited} 筆以素人或其他名義發行、本人未公開承認的作品不列。統計日期：{data.counts.counted_at}。</p>
+    <label>搜尋番號或日文標題 <input type="search" data-work-search placeholder="輸入番號或日文標題" /></label>
+    <h3>主演與本站收錄</h3><ol data-work-list>{defaultWorks.map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={`w-${work.code}`}><time datetime={work.date}>{work.upcoming ? '預定 ' : ''}{work.date}</time>　{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note}</span>　<small>{work.maker} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small></li>)}</ol>
+    <h3>完整目錄</h3>
+    {yearly.map((year) => <details data-year><summary>{year.year} 年（{year.all} 筆）</summary><ol data-work-list>{data.filmography.filter((work) => (work.date ?? '').startsWith(String(year.year))).sort(newestFirst).map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={defaultCodes.has(work.code) ? undefined : `w-${work.code}`}><time datetime={work.date ?? undefined}>{work.upcoming ? '預定 ' : ''}{work.date ?? '日期未列'}</time>　{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span>　<small>{work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small>{work.originals?.length > 0 && <span class="originals">收錄自：{work.originals.map((code, index) => <>{index > 0 && '、'}{worksByCode.has(code) ? <a href={`#w-${code}`}>{code}</a> : code}{workHref(code) && <>（<a href={workHref(code)}>本站作品</a>）</>}</>)}</span>}</li>)}</ol></details>)}
+    {data.filmography.some((work) => !work.date) && <details data-year><summary>日期未列（{data.filmography.filter((work) => !work.date).length} 筆）</summary><ol data-work-list>{data.filmography.filter((work) => !work.date).map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={defaultCodes.has(work.code) ? undefined : `w-${work.code}`}>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span>　<small>日期未列 · {work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small></li>)}</ol></details>}
+  </section>
+
+  {performer.public_works.length > 0 && <section><h2>本站作品</h2><div class="card-grid movie-card-grid">{performer.public_works.map((card) => <MovieCardV1 card={card} />)}</div></section>}
+
+  <section><h2>名字與經歷時間軸</h2><ol>{data.career.map((event) => <li><time datetime={event.date}>{formatDate(event.date, event.date_precision)}</time>　{event.text}{sourceRefs(event.source_ids).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</li>)}</ol></section>
+  <section><h2>常見問題</h2>{data.faq.map((item) => <div><h3>{item.q}</h3><p>{item.a}</p></div>)}</section>
+  <section><h2>認識她</h2>
+    {data.about.notes.map((note) => <p>{note.text}{sourceRefs(note.source_ids).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</p>)}
+    {data.about.hobbies?.values?.length > 0 && <p>興趣：{data.about.hobbies.values.join('、')}{sourceRefs([data.about.hobbies.source_id]).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</p>}
+    {data.about.social?.length > 0 && <div><h3>官方社群</h3><ul>{data.about.social.map((social) => <li><a href={social.url} rel="sponsored noopener noreferrer" target="_blank">{social.platform}：{social.handle}</a></li>)}</ul></div>}
+    {data.about.profile && <p class="fine">官方標示：身高 {data.about.profile.height_cm} cm · 三圍 B{data.about.profile.bust}／W{data.about.profile.waist}／H{data.about.profile.hip} · {data.about.profile.cup} 罩杯。{data.about.profile.note}</p>}
+    <h3>路線統計</h3><p>統計範圍：{data.routes.basis}；類型統計基數 {data.routes.genre_basis_count} 部。</p>
+    <p>主要片商：{data.routes.top_makers.map((maker) => `${maker.name} ${maker.count} 部（${percent(maker.share)}）`).join('、')}</p>
+    <p>主要類型：{data.routes.top_genres.map((genre) => `${genre.name_zh} ${percent(genre.share)}`).join('、')}。VR：{percent(data.routes.vr.share)}。</p>
+    {data.costars.length > 0 && <div><h3>常合作對象</h3><p class="fine">依非精選集的 2–4 人作品計算。</p><ul>{data.costars.map((person) => <li>{person.stable_performer_id && catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{person.name_zh}</a> : <span lang="ja">{person.name_ja}</span>}：{person.count} 部</li>)}</ul></div>}
+    {data.similar.length > 0 && <div><h3>喜歡她還可以看誰</h3><ul>{data.similar.map((person) => <li>{catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{similarName(person)}</a> : similarName(person)}：{person.reason}</li>)}</ul></div>}
+  </section>
+  <section><h2>資料來源</h2><ol>{data.sources.map((source) => <li id={`source-${source.id}`}><a href={source.url} rel="sponsored noopener noreferrer" target="_blank">{source.label}</a> · {source.publisher}{source.published_at ? ` · 發布 ${source.published_at}` : ''} · 查核 {source.checked_at}</li>)}</ol></section>
+</article>
+
+<script is:inline>
+  document.querySelectorAll('[data-filmography]').forEach((section) => {
+    const input = section.querySelector('[data-work-search]');
+    input?.addEventListener('input', () => {
+      const query = input.value.trim().toLocaleLowerCase();
+      section.querySelectorAll('[data-search]').forEach((item) => { item.hidden = !item.dataset.search.toLocaleLowerCase().includes(query); });
+      section.querySelectorAll('[data-year]').forEach((year) => { if (query) year.open = true; });
+    });
+  });
+</script>
+
+<style>
+  .encyclopedia {display:grid;gap:2rem}.encyclopedia-hero{display:grid;grid-template-columns:240px minmax(0,1fr);gap:2rem;align-items:start}.encyclopedia-hero figure{margin:0}.encyclopedia-hero img{border-radius:16px;max-width:100%;height:auto}.encyclopedia-hero figcaption,.fine,small{font-size:.85rem;color:#666}.encyclopedia section{min-width:0}.encyclopedia li{margin:.45rem 0;overflow-wrap:anywhere}.encyclopedia .recommendations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding-left:1.4rem}.filmography input{display:block;width:min(100%,32rem);padding:.7rem;margin:.5rem 0 1rem}.filmography details{border-top:1px solid #ddd;padding:.6rem 0}.filmography li{font-size:.88rem}.filmography li[hidden]{display:none}.originals{display:block;color:#555;font-size:.8rem}.encyclopedia sup{margin-left:.15rem}@media(max-width:700px){.encyclopedia-hero{grid-template-columns:1fr}.encyclopedia .recommendations{grid-template-columns:1fr}}
+</style>

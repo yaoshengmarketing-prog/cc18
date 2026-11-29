@@ -7,6 +7,7 @@ import {loadAggregateCatalog} from './src/lib/aggregate-catalog.mjs';
 import {isExcluded} from './src/lib/exclusions.mjs';
 import {remarkUnlinkExcludedWorks, remarkUnlinkPlaybackSources} from './src/lib/public-outbound.mjs';
 import {buildWorkLastmodMap} from './src/lib/work-lastmod.mjs';
+import {loadPerformerCatalog} from './src/lib/performer-catalog.mjs';
 
 const registry = JSON.parse(readFileSync(resolve('data/movie-registry.json'), 'utf8'));
 const workLastmod = buildWorkLastmodMap({records: registry.records, isExcluded});
@@ -16,6 +17,10 @@ const thinAggregatePaths = new Set(Object.values(aggregateCatalog)
   .flat()
   .filter((group) => group.index_decision === 'NOINDEX_THIN')
   .map((group) => group.href));
+const performerCatalog = await loadPerformerCatalog();
+const thinPerformerPaths = new Set(performerCatalog.performers
+  .filter((performer) => performer.index_decision !== 'INDEX_READY')
+  .map((performer) => performer.href));
 
 export default defineConfig({
   // Deployment URLs identify releases; public canonical and sitemap URLs stay
@@ -25,7 +30,7 @@ export default defineConfig({
   // Local validation can reuse an existing output directory when the sandbox
   // disallows Astro's recursive cleanup; production builds retain the default.
   vite: process.env.CC18_VALIDATE_REUSE_DIST === '1' ? {build: {emptyOutDir: false}} : {},
-  integrations: [sitemap({filter: (url) => !thinAggregatePaths.has(new URL(url).pathname) && !isExcluded(/^\/works\/([^/]+)/u.exec(new URL(url).pathname)?.[1]), serialize(item) {
+  integrations: [sitemap({filter: (url) => !thinAggregatePaths.has(new URL(url).pathname) && !thinPerformerPaths.has(new URL(url).pathname) && !isExcluded(/^\/works\/([^/]+)/u.exec(new URL(url).pathname)?.[1]), serialize(item) {
     const lastmod = workLastmod.get(new URL(item.url).pathname);
     return lastmod ? {...item, lastmod} : item;
   }})],

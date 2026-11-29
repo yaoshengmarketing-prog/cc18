@@ -134,6 +134,24 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: thin performer must render noindex,follow`);
   }
 
+  if (performer.encyclopedia) {
+    const $ = load(html);
+    const records = recordsFromHtml(html, file);
+    const person = records.find((record) => record?.['@type'] === 'Person');
+    const alternateNames = performer.encyclopedia.identity.aliases.map(({name}) => name);
+    const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
+    if ($('h1').text() !== performer.primary_display_name
+      || $('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
+      || person?.name !== performer.primary_display_name
+      || person?.url !== expectedCanonical
+      || !sameOrderedValues(asNameArray(person.alternateName), alternateNames)
+      || !sameOrderedValues(visibleAliases, alternateNames)
+      || !records.some((record) => record?.['@type'] === 'FAQPage')) {
+      throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
+    }
+    return {canonical: expectedCanonical, shouldIndex, alternateNames: []};
+  }
+
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
   if (h1 !== performer.primary_display_name) throw new Error(`${performer.stable_performer_id}: H1 differs from primary display name`);
   if (!html.includes(`data-performer-id="${performer.stable_performer_id}"`)

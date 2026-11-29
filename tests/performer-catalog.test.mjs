@@ -208,7 +208,7 @@ test('formal performer catalog cross-checks published cards, typed relations, di
   assert.equal(catalog.typed_work_count, expectedTyped.length);
   assert.equal(catalog.raw_only_work_count, expectedRawOnly.length);
   assert.equal(catalog.no_performer_data_work_count, expectedNoData.length);
-  assert.equal(catalog.performers.length, expectedPerformerIds.length);
+  assert.equal(catalog.performers.filter((person) => person.public_work_count > 0).length, expectedPerformerIds.length);
   assert.deepEqual([...catalog.raw_only_work_ids].sort(), expectedRawOnly.map(({stable_movie_id: id}) => id).sort());
   assert.deepEqual([...catalog.no_performer_data_work_ids].sort(), expectedNoData.map(({stable_movie_id: id}) => id).sort());
   assert.equal(new Set(catalog.performers.map(({stable_performer_id: id}) => id)).size, catalog.performers.length);
@@ -219,8 +219,8 @@ test('formal performer catalog cross-checks published cards, typed relations, di
       .some(({stable_source_id: id}) => id === performer.stable_performer_id)).length;
     assert.equal(performer.public_work_count, expectedWorkCount);
     assert.equal(performer.public_works.length, expectedWorkCount);
-    assert.equal(performer.index_decision, expectedWorkCount >= 2 ? 'INDEX_READY' : 'NOINDEX_THIN');
-    assert.equal(performer.index_reason, expectedWorkCount >= 2 ? 'HAS_MULTIPLE_PUBLIC_WORKS' : 'ONLY_ONE_PUBLIC_WORK');
+    assert.equal(performer.index_decision, performer.encyclopedia || expectedWorkCount >= 2 ? 'INDEX_READY' : 'NOINDEX_THIN');
+    assert.equal(performer.index_reason, performer.encyclopedia ? 'HAS_VERIFIED_ENCYCLOPEDIA' : expectedWorkCount >= 2 ? 'HAS_MULTIPLE_PUBLIC_WORKS' : 'ONLY_ONE_PUBLIC_WORK');
     assert.equal(performer.href, `/actresses/${performer.route_segment}/`);
   }
   const expectedOrder = [...catalog.performers].sort((left, right) => (

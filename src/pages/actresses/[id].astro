@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MovieCardV1 from '../../components/MovieCardV1.astro';
 import WorkFactComparison from '../../components/WorkFactComparison.astro';
+import PerformerEncyclopedia from '../../components/PerformerEncyclopedia.astro';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {isPerformerAliasSeoPilot} from '../../lib/performer-localization-policy.mjs';
 
@@ -27,6 +28,7 @@ interface PerformerPageRecord {
   timeline: TimelineWork[];
   profile: PerformerProfile | null;
   index_decision: 'INDEX_READY' | 'NOINDEX_THIN';
+  encyclopedia?: any;
 }
 interface ProfileSource {label: string; url: string; checked_at?: string | null;}
 interface SourcedText {value: string; source: ProfileSource;}
@@ -65,13 +67,14 @@ interface PublicWorkCard {
 
 export async function getStaticPaths() {
   const catalog = await loadPerformerCatalog();
+  const catalogNames = new Map(catalog.performers.map((person: PerformerPageRecord) => [person.stable_performer_id, person.primary_display_name]));
   return (catalog.performers as PerformerPageRecord[]).map((performer) => ({
     params: {id: performer.route_segment},
-    props: {performer},
+    props: {performer, catalogNames},
   }));
 }
 
-const {performer} = Astro.props as {performer: PerformerPageRecord};
+const {performer, catalogNames} = Astro.props as {performer: PerformerPageRecord; catalogNames: Map<string, string>};
 const isAliasPilot = isPerformerAliasSeoPilot(performer.stable_performer_id);
 const canonical = new URL(performer.href, Astro.site ?? Astro.url.origin).href;
 const aliasLabels = new Map([
@@ -85,7 +88,9 @@ const aliasGroups = [...aliasLabels].map(([type, label]) => ({
   label,
   aliases: performer.searchable_aliases.filter((alias) => alias.type === type && !alias.alias_seo_trial),
 })).filter(({aliases}) => aliases.length > 0);
-const description = `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，目前收錄 ${performer.public_work_count} 部。`;
+const description = performer.encyclopedia
+  ? `整理${performer.primary_display_name}的經歷、入門推薦與作品年表。`
+  : `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，目前收錄 ${performer.public_work_count} 部。`;
 const personSchema: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -93,8 +98,9 @@ const personSchema: Record<string, unknown> = {
   url: canonical,
   name: performer.primary_display_name,
 };
-if (performer.schema_alternate_names.length > 0) {
-  personSchema.alternateName = performer.schema_alternate_names;
+const alternateNames = performer.encyclopedia?.identity.aliases.map((alias: {name: string}) => alias.name) ?? performer.schema_alternate_names;
+if (alternateNames.length > 0) {
+  personSchema.alternateName = alternateNames;
 }
 const profile = performer.profile;
 const nameChange = isAliasPilot ? profile?.name_change : undefined;
@@ -133,16 +139,24 @@ const structuredData = [
     ],
   },
   personSchema,
+  ...(performer.encyclopedia ? [{
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: performer.encyclopedia.faq.map((item: {q: string; a: string}) => ({
+      '@type': 'Question', name: item.q, acceptedAnswer: {'@type': 'Answer', text: item.a},
+    })),
+  }] : []),
 ];
 ---
 
 <BaseLayout
-  title={`${performer.metadata_identity_label}作品與人物資料`}
+  title={performer.encyclopedia ? `${performer.primary_display_name}作品年表與人物資料` : `${performer.metadata_identity_label}作品與人物資料`}
   description={description}
   robots={performer.index_decision === 'INDEX_READY' ? undefined : 'noindex,follow'}
   adult={true}
   structuredData={structuredData}
 >
+  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} />}
+  {!performer.encyclopedia && <>
   <article class="performer-page" data-performer-id={performer.stable_performer_id}>
     <nav class="breadcrumbs" aria-label="麵包屑">
       <a href="/">首頁</a><span>／</span><a href="/actresses/">演員</a><span>／</span><b>{performer.primary_display_name}</b>
@@ -272,6 +286,7 @@ const structuredData = [
       </div>
     </section>
   </article>
+  </>}
 </BaseLayout>
 
 <style>
