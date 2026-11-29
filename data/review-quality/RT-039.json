@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "RT-039",
-  "review_sha256": "d1024d82ce656a6385f7520049c53c7b410003452e6d1fb7968afe9037302ade",
-  "selected_thesis": "RT-039 最清楚的選片理由不是故事，而是「獨家」包裝下的素人自拍企劃；它用身份、外型與形式建立吸引力，對重視展示感的觀眾更有說服力。",
+  "review_sha256": "610dd3f7e3a2d7b98db4c3685bfc4e299cc8eb69d23221a9af2c90ac49263e23",
+  "selected_thesis": "五位人物的不同處境構成精選集，飯店自拍僅屬其中一段。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -39,34 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開資訊將「獨家」放在最前面的辨識位置，且同時出現獨家限定、配信專用等線索，足以支撐本作先以發行定位吸引選片。",
       "basis": "public_source",
-      "signal": "獨家配信定位"
+      "signal": "標題列經典集錦",
+      "supports": "五位人物的不同處境構成精選集，飯店自拍僅屬其中一段。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "安全標籤與主題元素同時指向素人、美少女，說明作品的人物賣點主要建築在身份與形象設定，而非已知角色關係。",
       "basis": "public_source",
-      "signal": "素人／美少女身份"
+      "signal": "簡介逐一介紹五位人物",
+      "supports": "來源標題明寫「嚴選經典集錦 vol.1」，簡介依序介紹酒店小姐ゆか、憧憬 AV 男優的あんな、為丈夫治療費奔走的新妻みう、泳池遇搭訕的すみれ與拍攝造型的まり。這是不同人物前提的合集。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開簡介與標籤都提到自拍形式，並帶有企劃片屬性，顯示這部片更接近形式鮮明的展示型內容。",
       "basis": "public_source",
-      "signal": "自拍企劃形式"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源摘錄中出現「嚴選經典集錦」「vol.1」與「第5位」等語句，可合理判讀為帶有集錦或分段展示感的企劃編排。",
-      "basis": "public_source",
-      "signal": "集錦／分段式框架"
-    },
-    {
-      "observation_refs": [],
-      "supports": "公開介紹提到細腰苗條美女まり、過激服裝，主題元素另標出窈窕，這些都讓外型辨識成為本作的重要選片依據。",
-      "basis": "public_source",
-      "signal": "身形與形象訴求"
+      "signal": "自拍只出現在第一段",
+      "supports": "飯店自拍只寫在ゆか段，不能把整部歸成自拍作品；みう段另有醫療費與鄰居關係。若只找某一身分，應先核對單篇素材。來源未列逐段原作與正式演員欄。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

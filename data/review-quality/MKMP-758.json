@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MKMP-758",
-  "review_sha256": "0665d5448e721064ba827fe493a9e9589cf0369bf12c406952d02abd11616530",
-  "selected_thesis": "篠田優的企劃呈現與觀看取向",
+  "review_sha256": "9f31eea4707eb14d5380604cc6dac1e5b7323835466cb19cc489287b557d43f3",
+  "selected_thesis": "million 的多人 BEST 主打百段與四小時，逐段素材對應仍未提供。",
   "title_basis": {
     "performer": "篠田優、濱崎真緒、芹沢かのん、美咲佳奈、高瀨里奈、美園和花、一條美緒、皆月光、黒川すみれ、若宮穗乃、月乃露娜、吉根柚莉愛、奏音花音、彌生美月、松本一香、東條夏、田中寧寧、椿莉香、森日向子、月野かすみ、沙月恵奈、蘭華、有岡美羽、乙愛麗絲、北野未奈、花狩舞、天馬唯、新井里真、胡桃さくら、末広純、逢月日葵、流川莉央、都月琉衣紗、星乃夏月、尾崎惠梨香、結月莉亞、戶川奈美、小那海綾(佐佐波綾)、逢澤美優、秋元幸香、木下日葵（花澤日葵）、Nia（伊東愛瑠）、静河、稻場流花(莉莉遙香)",
     "signals": [
@@ -40,50 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：篠田優",
-      "supports": "這項可追溯來源訊號支持文章以「篠田優」作為選片辨識與標題依據。",
+      "signal": "標題明寫 BEST",
+      "supports": "million 的多人 BEST 主打百段與四小時，逐段素材對應仍未提供。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：濱崎真緒",
-      "supports": "這項可追溯來源訊號支持文章以「濱崎真緒」作為選片辨識與標題依據。",
+      "signal": "簡介宣稱百段與四小時",
+      "supports": "來源標題寫 BEST，簡介以百段和每 2.4 分鐘一次的平均數字宣傳，演員名單包含篠田優、濱崎真緒與多位演出者。這是多人精選的入口，不能看成單一角色的連續故事。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：芹沢かのん",
-      "supports": "這項可追溯來源訊號支持文章以「芹沢かのん」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：美咲佳奈",
-      "supports": "這項可追溯來源訊號支持文章以「美咲佳奈」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：高瀨里奈",
-      "supports": "這項可追溯來源訊號支持文章以「高瀨里奈」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：美園和花",
-      "supports": "這項可追溯來源訊號支持文章以「美園和花」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：一條美緒",
-      "supports": "這項可追溯來源訊號支持文章以「一條美緒」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：皆月光",
-      "supports": "這項可追溯來源訊號支持文章以「皆月光」作為選片辨識與標題依據。",
+      "signal": "來源列多人演員名單",
+      "supports": "「四小時」未附版本類型，也不能換算每位演員的出場長度。已發布的 [FCDSS-117](/works/fcdss-117/)同為多人合輯，主題是運動服裝；本作則以百段密度為賣點。若只追一位演員，先查單篇更能確認素材。",
       "observation_refs": []
     }
   ],
