@@ -29,7 +29,7 @@ selectionScores:
     reason: "簡介有家人不在與夏日設定，角色年齡未明示。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、日期與簡介齊全，系列、片長與年齡資訊缺漏。"
+    reason: "演員、片商、日期與簡介齊全，來源系列與年齡資訊缺漏；官方 DVD 版片長已核實。"
   performerDistinctiveness:
     score: 5
     reason: "本站無可按 stable ID 核對的同演員收錄作品。"
@@ -85,4 +85,6 @@ MIDA-786 是 MOODYZ 收錄泉ももか的作品。來源把一段家庭祕密放
 
 ## 作品資料與出處
 
-番號 MIDA-786，亦寫 MIDA786、mida-786、mida786。演員泉ももか，片商 MOODYZ；來源檔日期 2026-09-11，官方發售日 2026-09-15；系列與片長未列。原題及完整標籤見作品資料區。本文根據 [CC18 來源頁](https://cc18.tv/player.php?uuid=7A0MoAOKebs&cat=19)的公開簡介；頁下資料評分依公開資料評估，不代表觀看品質。編輯方法見[方法頁](/method/)。
+番號 MIDA-786，亦寫 MIDA786、mida-786、mida786。演員泉ももか，片商 MOODYZ；來源檔日期 2026-09-11，官方發售日 2026-09-15；來源系列欄未列；官方 DVD 版片長為 140 分鐘。原題及完整標籤見作品資料區。本文根據 [CC18 來源頁](https://cc18.tv/player.php?uuid=7A0MoAOKebs&cat=19)的公開簡介；頁下資料評分依公開資料評估，不代表觀看品質。編輯方法見[方法頁](/method/)。
+
+官方資料核對：[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA786)（查核日 2026-11-29）列出官方發售日 2026-09-15、DVD版 140 分鐘；導演：加州夏。
