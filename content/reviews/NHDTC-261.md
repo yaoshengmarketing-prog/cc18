@@ -62,4 +62,4 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文使用使用者提供的 CC18 作品頁資料快照：https://cc18.tv/player.php?uuid=Nbpzs7B43M&cat=19 。本次外部頁面未能開啟，沒有讀取官方作品、人物或訪談全文，也沒有影片抽樣。未提供經核對的關聯作品，因此不作跨作品比較。作品標題為編輯整理，並非日文原題的核定翻譯。
+本站來源檔日期為 2026-10-08，與官方發售日同日；官方頁列片長 170 分鐘及導演センターフォレスト。[CC18 來源頁](https://cc18.tv/player.php?uuid=Nbpzs7B43M&cat=19)提供企劃簡介，[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-261/)提供發售資料。選片判讀方法見[本站說明](/method/)。
