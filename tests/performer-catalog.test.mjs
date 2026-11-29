@@ -514,7 +514,7 @@ test('localization policy enforces aliases, schema boundaries and all fallback l
   const localization = await readJson('data/localization/performers-zh-tw.json');
   const map = buildPerformerLocalizationMap(localization);
   const schema = new Set([...map.values()].flatMap(({schema_alternate_names: names}) => names));
-  assert.deepEqual([...schema].sort(), ['七ツ森りり', '浅野こころ', '相沢澪', '鷲尾めい'].sort());
+  assert.deepEqual([...schema].sort(), [...APPROVED_SCHEMA_ALTERNATE_NAMES].sort());
   for (const name of ['一之瀨蘭', '柚木蓮花', '柊紅葉', '星空音琉', '河北彩伽']) assert.ok(!schema.has(name), name);
 
   const base = {source_actor_id: 'cc18.tv:actor:3', source_name: '來源名', name_ja: null, display_name_zh_tw: null, aliases: [], verification_status: 'SOURCE_NAME_UNCHANGED', source_references: [{}]};
