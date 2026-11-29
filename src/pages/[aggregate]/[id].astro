@@ -5,7 +5,7 @@ import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
 
 interface Card {catalog_code: string; href: string; release_date: string; title: string; source_cover: string; performers: string[]; canonical_topics: Array<{id: string; label: string}>; has_remotion_promo: boolean; stable_movie_id: string;}
 interface Group {type: 'prefixes' | 'studios' | 'months'; key: string; href: string; label: string; summary: string; index_decision: string; public_work_count: number; public_works: Card[];}
-const labels = {prefixes: '番號前綴', studios: '片商', months: '發行月份'};
+const labels = {prefixes: '番號前綴', studios: '片商', months: '作品月份'};
 export async function getStaticPaths() {
   const catalog = await loadAggregateCatalog();
   return (['prefixes', 'studios', 'months'] as const).flatMap((type) => catalog[type].map((group: Group) => ({
@@ -41,7 +41,7 @@ const structuredData = [
 <BaseLayout title={`${group.label}作品整理`} description={group.summary} robots={group.index_decision === 'INDEX_READY' ? undefined : 'noindex,follow'} adult={true} structuredData={structuredData}>
   <article class="aggregate-page">
     <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a><span>／</span><a href={`/${group.type}/`}>{label}</a><span>／</span><b>{group.label}</b></nav>
-    <header class="page-intro"><p class="eyebrow">PUBLISHED WORKS</p><h1>{group.label}</h1><p>{group.summary}</p><p>依發行日新到舊排列，範圍僅含本站已發布作品。</p></header>
+    <header class="page-intro"><p class="eyebrow">PUBLISHED WORKS</p><h1>{group.label}</h1><p>{group.summary}</p><p>依作品日期新到舊排列；優先採已核實官方發售日，其餘採來源檔收錄日。範圍僅含本站已發布作品。</p></header>
     <div class="card-grid movie-card-grid">{group.public_works.map((card) => <MovieCardV1 card={card} />)}</div>
   </article>
 </BaseLayout>

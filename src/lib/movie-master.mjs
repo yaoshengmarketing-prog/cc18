@@ -7,6 +7,7 @@ import {
 } from './movie-master-identity.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
 import {isExcluded} from './exclusions.mjs';
+import {resolvePublicWorkDate} from './public-work-date.mjs';
 
 const root = resolveProjectRoot();
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), 'utf8'));
@@ -162,6 +163,10 @@ export const loadPublishedMovieCardRecords = async ({
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadTaxonomy = () => readJson('data/taxonomy.json'),
   loadMaster = readJson,
+  loadOfficialFacts = async (catalogCode) => {
+    try { return await readJson(`data/official-facts/${catalogCode}.json`); }
+    catch (error) { if (error.code === 'ENOENT') return null; throw error; }
+  },
 } = {}) => {
   const [index, taxonomy] = await Promise.all([
     loadIndex(),
@@ -202,6 +207,8 @@ export const loadPublishedMovieCardRecords = async ({
 
     const canonicalTopicTagIds = [...new Set(master.derived?.canonical_topic_tag_ids ?? [])]
       .filter((id) => typeof id === 'string' && tagLabels.has(id));
+    const sourceReleaseDate = clean(master.source.release_date);
+    const publicDate = resolvePublicWorkDate(sourceReleaseDate, await loadOfficialFacts(master.source.catalog_code), master.source.catalog_code);
 
     records.push({
       published_at: master.publishing?.published_at ?? null,
@@ -212,7 +219,8 @@ export const loadPublishedMovieCardRecords = async ({
         source_cover: String(master.source.source_cover),
         title: String(title),
         catalog_code: String(master.source.catalog_code),
-        release_date: clean(master.source.release_date),
+        ...publicDate,
+        source_release_date: sourceReleaseDate,
         performers: (master.display?.performers ?? []).map(({display_name: displayName}) => clean(displayName)).filter(Boolean),
         canonical_topics: canonicalTopicTagIds.slice(0, 2).map((id) => ({id, label: tagLabels.get(id)})),
         has_remotion_promo: Boolean(clean(master.media?.remotion_promo_ref)),

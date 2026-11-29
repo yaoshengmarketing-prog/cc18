@@ -95,6 +95,7 @@ test('one exact untracked work reaches Movie Master, public cards and Search bef
     );
     await cp(join(projectRoot, 'src', 'lib', 'exclusions.mjs'), join(fixture, 'src', 'lib', 'exclusions.mjs'));
     await cp(join(projectRoot, 'src', 'lib', 'movie-master.mjs'), join(fixture, 'src', 'lib', 'movie-master.mjs'));
+    await cp(join(projectRoot, 'src', 'lib', 'public-work-date.mjs'), join(fixture, 'src', 'lib', 'public-work-date.mjs'));
     await cp(join(projectRoot, 'data', 'editorial-exclusions'), join(fixture, 'data', 'editorial-exclusions'), {recursive: true});
     await cp(
       fileURLToPath(new URL('../src/lib/performer-localization-policy.mjs', import.meta.url)),
@@ -320,8 +321,8 @@ test('basic cards expose only qualified Movie Master projections', async () => {
   const masters = await Promise.all(index.entries.map(({master_path}) => readJson(master_path)));
   const mastersById = new Map(masters.map((master) => [master.stable_movie_id, master]));
   const allowedKeys = [
-    'canonical_topics', 'catalog_code', 'has_remotion_promo', 'href', 'performers',
-    'release_date', 'source_cover', 'stable_movie_id', 'title',
+    'canonical_topics', 'catalog_code', 'date_source', 'has_remotion_promo', 'href', 'performers',
+    'release_date', 'source_cover', 'source_release_date', 'stable_movie_id', 'title',
   ];
   for (const card of cards) {
     assert.deepEqual(Object.keys(card).sort(), allowedKeys);
@@ -449,12 +450,12 @@ test('Latest renders latest_added while the neutral catalog retains release-date
     && master.is_demo !== true
     && !isExcluded(master.source?.catalog_code)
   ));
-  const expectedReleaseOrder = [...publishedMasters]
+  const expectedReleaseOrder = [...neutral.cards]
     .sort((left, right) => (
-      (right.source?.release_date ?? '').localeCompare(left.source?.release_date ?? '')
-      || left.source.catalog_code.localeCompare(right.source.catalog_code, 'en')
+      (right.release_date ?? '').localeCompare(left.release_date ?? '')
+      || left.catalog_code.localeCompare(right.catalog_code, 'en')
     ))
-    .map(({source}) => source.catalog_code);
+    .map(({catalog_code: catalogCode}) => catalogCode);
   const expectedLatestAddedOrder = [...publishedMasters]
     .sort((left, right) => (
       right.publishing.published_at.localeCompare(left.publishing.published_at)
@@ -606,8 +607,8 @@ test('homepage Hero uses the latest published catalog work and shares latest_add
   assert.match(homePage, /loadLatestAddedMovieCardCatalog\(\)/);
   assert.match(homePage, /firstPage\.cards\.map\(\(card\) =>/);
   assert.match(homePage, /<MovieCardV1 card=\{card\} \/>/);
-  assert.match(homePage, /依本站收錄時間排序；卡片日期為作品發行日。/);
-  assert.match(latestPage, /依本站收錄時間排序；卡片日期為作品發行日。/);
+  assert.match(homePage, /依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。/);
+  assert.match(latestPage, /依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。/);
   assert.doesNotMatch(homePage, /<ReviewCard|const latest = reviews\.slice|loadPublishedMovieCardCatalog/);
   assert.doesNotMatch(homePage, /<MovieCardV1 card=\{card\} priority=/);
   assert.match(latestPage, /<MovieCardV1 card=\{card\} priority=\{index < 3\}/);

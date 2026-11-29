@@ -99,7 +99,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     const meta = document.createElement('div');
     meta.className = 'movie-search-result__meta';
     meta.append(text('span', 'mono-value', movie.card.catalog_code));
-    if (movie.card.release_date) meta.append(text('time', null, movie.card.release_date));
+    if (movie.card.release_date) meta.append(text('time', null, `${movie.card.date_source === 'official_release' ? '官方發售日' : '來源檔收錄'} ${movie.card.release_date}`));
     const titleLink = document.createElement('a');
     titleLink.href = movie.card.href;
     titleLink.append(text('h3', null, movie.card.title));

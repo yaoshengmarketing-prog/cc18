@@ -6,6 +6,7 @@ interface Card {
   title: string;
   catalog_code: string;
   release_date: string | null;
+  date_source?: string;
   performers: string[];
   canonical_topics: Topic[];
   has_remotion_promo: boolean;
@@ -35,7 +36,7 @@ const formattedDate = card.release_date
   <div class="movie-card-v1__body">
     <div class="movie-card-v1__identity">
       <p>{card.catalog_code}</p>
-      {formattedDate && <time datetime={card.release_date ?? undefined}>{formattedDate}</time>}
+      {formattedDate && <time datetime={card.release_date ?? undefined}>{card.date_source === 'official_release' ? '官方發售日' : '來源檔收錄'} {formattedDate}</time>}
     </div>
     <h2><a href={card.href}>{card.title}</a></h2>
     {card.performers.length > 0 && <p class="movie-card-v1__performers">{card.performers.join('、')}</p>}
