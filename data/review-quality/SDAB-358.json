@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SDAB-358",
-  "review_sha256": "f9e82e6ea17e032955fd1c0e997936bd35f369f2a73b8298b319d68f3b675eb4",
+  "review_sha256": "7deced5c19e2b0a3b57ccb35cce2188984d8aea0a9c19d1fcc0e3cb44d915f45",
   "selected_thesis": "要結愛的課程式企劃",
   "title_basis": {
     "performer": "相沢澪、要結愛",
@@ -36,6 +36,14 @@
       "basis": "public_source",
       "signal": "data/source-records/SDAB-358.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁列官方出品日 2026-08-25、官方頁片長 135 分鐘；導演 CTAKERU。",
+      "supports": "正文將來源檔日期與官方日期分列，並依官方來源標明版本片長及導演狀態。",
+      "source_url": "https://sod-select.com/video/30398",
+      "checked_at": "2026-11-29",
       "observation_refs": []
     }
   ],

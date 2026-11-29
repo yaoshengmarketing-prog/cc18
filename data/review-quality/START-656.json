@@ -1,58 +1,59 @@
 {
-    "schema_version":  1,
-    "id":  "START-656",
-    "review_sha256":  "4c7a83b53a6340c2861af10f06b2dcc139b1c8bd14d4a92271c7ee2c43b51659",
-    "selected_thesis":  "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
-    "title_basis":  {
-                        "performer":  "本莊鈴",
-                        "signals":  [
-                                        {
-                                            "type":  "theme",
-                                            "value":  "本莊鈴收到前男友的舊照片",
-                                            "source_field":  "description"
-                                        }
-                                    ],
-                        "primary_theme":  "本莊鈴收到前男友的舊照片",
-                        "presentation_feature":  null,
-                        "editorial_judgment":  "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
-                        "source_keywords":  [
-                                                "本莊鈴收到前男友的舊照片"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源題名與簡介",
-                         "supports":  "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "來源簡介的情境與人物關係",
-                         "supports":  "簡介把無性生活的困擾、舊照片與再次密會接成一條因果線；「野外露出」只是題名標示的情境，真正能解釋她為何回到前段關係的是郵件與婚姻現況。選片時可先判斷是否接受婚內關係被舊情牽動的題材。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "https://cc18.tv/player.php?uuid=rHBKy4VGq5Q\u0026cat=19",
-                         "supports":  "核對來源作品資料及官方頁讀取狀態。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "未描述電子郵件之後實際發生的關係發展或結局。",
-                                        "未聲稱存在任何已確認的野外實景段落、鏡位、剪輯、聲音或表演細節。",
-                                        "未把『口交』標籤擴寫為具體段落配置、次數或重點場面。",
-                                        "未推定丈夫與前男友的戲份比例、對手戲形式或最終關係變化。"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-10-29T16:00:00.000Z"
+  "schema_version": 1,
+  "id": "START-656",
+  "review_sha256": "7cef2046fb91fa5194b4717c624abbc4f2577fa18c0b71950d71e202790b465e",
+  "selected_thesis": "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
+  "title_basis": {
+    "performer": "本莊鈴",
+    "signals": [
+      {
+        "type": "theme",
+        "value": "本莊鈴收到前男友的舊照片",
+        "source_field": "description"
+      }
+    ],
+    "primary_theme": "本莊鈴收到前男友的舊照片",
+    "presentation_feature": null,
+    "editorial_judgment": "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
+    "source_keywords": [
+      "本莊鈴收到前男友的舊照片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源題名與簡介",
+      "supports": "本莊鈴飾演的妻子在婚姻中收到前男友寄來的舊照片，因而重新聯繫對方。這封郵件是本片關係轉折的明確起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介的情境與人物關係",
+      "supports": "簡介把無性生活的困擾、舊照片與再次密會接成一條因果線；「野外露出」只是題名標示的情境，真正能解釋她為何回到前段關係的是郵件與婚姻現況。選片時可先判斷是否接受婚內關係被舊情牽動的題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "https://cc18.tv/player.php?uuid=rHBKy4VGq5Q&cat=19",
+      "supports": "核對來源作品資料及官方頁讀取狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁（2026-11-29）列官方出品日 2026-10-27、官方頁片長 140 分鐘；導演 犬神涼。",
+      "supports": "作品資料區的官方日期、版本片長及導演署名；來源檔日期另行保留。",
+      "source_url": "https://sod-select.com/video/30841",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未描述電子郵件之後實際發生的關係發展或結局。",
+    "未聲稱存在任何已確認的野外實景段落、鏡位、剪輯、聲音或表演細節。",
+    "未把『口交』標籤擴寫為具體段落配置、次數或重點場面。",
+    "未推定丈夫與前男友的戲份比例、對手戲形式或最終關係變化。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-10-29T16:00:00.000Z"
 }

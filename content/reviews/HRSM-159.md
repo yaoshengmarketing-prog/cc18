@@ -27,7 +27,7 @@ selectionScores:
     reason: "來源標題與簡介指向冰淇淋車看板娘的夏日場景。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "已保存來源標題與簡介；導演與官方系列尚未核實。"
   performerDistinctiveness:
     score: 5
     reason: "來源沒有可供穩定比較的演員署名。"
@@ -68,4 +68,6 @@ HRSM-159 以冰淇淋車看板娘的夏日場景作為公開資料中的選片�
 
 ## 作品資料與出處
 
-番號 HRSM-159；來源檔日期 2026-09-11（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=8V83uO_OBcc&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1745hrsm159/)列官方發售日 2026-09-11、官方頁片長 193 分鐘；導演尚未核實。
+
+番號 HRSM-159；來源檔日期 2026-09-11（來源檔日期另列）。[來源作品頁](https://cc18.tv/player.php?uuid=8V83uO_OBcc&cat=19)保存原始標題與完整標籤。導演與官方系列尚未核實。資料判讀方法見[本站說明](/method/)。

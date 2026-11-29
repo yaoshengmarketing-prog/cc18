@@ -29,7 +29,7 @@ selectionScores:
     reason: "一名已婚女性聽信媽媽友說迪斯可較安全而外出，來源讓她在酒後與陌生人到了飯店。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定，來源檔日期類型未核實，官方頁已列片長"
   performerDistinctiveness:
     score: 3
     reason: "來源未列穩定出演者識別，不能按演員建立可靠比較"
@@ -74,4 +74,4 @@ shortBodyReason: "PAKO-110 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-PAKO-110 由mercury（マーキュリー）收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「ディスコナンパ」。來源檔的日期原值為 2026-10-27，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=yG5zJ_iV6d_&cat=19)及[本站方法](/method/)可供核對。
+番號 PAKO-110；來源檔日期 2026-10-27（日期類型未核實）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1133pako110/)列官方發售日 2026-10-27、官方頁所列版本片長 116 分鐘，導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=yG5zJ_iV6d_&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

@@ -79,4 +79,4 @@ shortBodyReason: "PDVIJ-002 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-PDVIJ-002 由グラフィティジャパン收錄，出演者：愛川由美；來源未列系列名稱。來源檔的日期原值為 2026-09-27，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=qqUvqmlFaw&cat=19)及[本站方法](/method/)可供核對。
+PDVIJ-002 的本站來源檔日期為 2026-09-27（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=48pdvij002a/)列出官方發售日 2026-09-27、官方頁標示片長 120 分鐘；導演 辻甲二。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=qqUvqmlFaw&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

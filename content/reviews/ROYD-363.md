@@ -74,4 +74,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 ROYD-363；出演者 百永さりな；來源片商 ロイヤル；來源檔日期 2026-10-09（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=lrYgEBKkzbr&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+ROYD-363 的本站來源檔日期為 2026-10-09（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd363/)列出官方發售日 2026-10-13、官方頁標示片長 130 分鐘；導演 コンニャック神野。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=lrYgEBKkzbr&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

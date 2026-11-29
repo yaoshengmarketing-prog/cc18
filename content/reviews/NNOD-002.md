@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源簡介提供柏木每天錯過末班車等可辨認線索。"
   dataCompleteness:
     score: 7
-    reason: "過勞、辭職信和會議室均見簡介，系列與版本片長未列。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長，導演署名尚未核實。"
   performerDistinctiveness:
     score: 8
     reason: "波多野結衣在 RLMP-028 的上司關係由部下反制，本作由上司挽留辭職者。"
@@ -74,4 +74,4 @@ NNOD-002 的柏木因工作繁重、常錯過末班車而決定離職。他把�
 
 ## 作品資料與出處
 
-NNOD-002 的來源檔記錄日期 2026-09-04，其日期性質尚未核實。官方發售日、導演與版本片長尚未核對官方頁。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tlBGwJuTpev&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
+來源檔日期 2026-09-04（日期類型未核實）；官方發售日 2026-09-08；官方頁片長 130 分鐘；導演署名尚未核實（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nnod002/)）。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tlBGwJuTpev&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

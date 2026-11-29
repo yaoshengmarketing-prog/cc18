@@ -27,7 +27,7 @@ heroUrl: /media/works/2026/10/SDDE-771/hero-v1.jpg
 videoUrl: /media/works/2026/10/SDDE-771/vertical-v1.mp4
 shortReview: "簡介最鮮明的一筆，是公司抹去角色的記憶、讓她們回到日常，卻把完成同步的道具交給顧客。這道安排把強制控制寫進一套看似例行的服務流程。"
 editorialAngle: "從控制權的來源比較兩份作品簡介，分辨架空公司的強制介入與伴侶關係中的角色轉換。"
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；日期類型未核實"
 modifiedAt: 2026-11-29
 shortBodyReason: "來源簡介只交代接單、綁架、同步與記憶抹除的流程，未交代三名角色各自的經歷；比較限於本站已有簡介能核對的關係設定。"
 selectionScores:
@@ -36,7 +36,7 @@ selectionScores:
     reason: "來源簡介逐步寫出公司接單、控制目標與交貨的架空流程。"
   dataCompleteness:
     score: 6
-    reason: "有三名演員、片商與來源日期，角色分工和片長未列。"
+    reason: "有三名演員、片商與來源日期，角色分工未列；官方頁已有版本片長。"
   performerDistinctiveness:
     score: 7
     reason: "可與巴光莉參演的 BBAN-601 比較控制權由何種關係產生。"
@@ -80,4 +80,6 @@ SOD 的 SDDE-771 由小早川怜子、あやせ舞菜與巴光莉出演。公開
 
 ### 作品資料與出處
 
-番號 SDDE-771（SDDE771、sdde-771）、演員小早川怜子、あやせ舞菜、巴光莉；片商 SOD。來源檔日期 2026-10-27，尚未核對官方頁；來源未列可核實片長與官方系列。設定類來源標籤有角色扮演、後宮、720p、HD、4k；完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=f7s_2gjNO6J&cat=19)提供本篇設定依據，資料處理方式見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 SDDE-771（SDDE771、sdde-771）、演員小早川怜子、あやせ舞菜、巴光莉；片商 SOD。來源檔日期 2026-10-27，來源檔日期類型未核實；來源系列欄未列。設定類來源標籤有角色扮演、後宮、720p、HD、4k；完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=f7s_2gjNO6J&cat=19)提供本篇設定依據，資料處理方式見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1sdde771/)（查核日 2026-11-29）列官方發售日 2026-11-19、官方頁片長 135 分鐘；導演：犬神涼。

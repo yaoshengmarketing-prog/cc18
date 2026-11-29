@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MDBK-429",
-  "review_sha256": "c56e1f1fa5dbd36f73567017d2600c67d80753c5ac6af5b01cec7733be166634",
+  "review_sha256": "d1cd6bfeb6888c45771d769fdac720994163cfcd30a2fcfdd59ab47d578bb57e",
   "selected_thesis": "三位貓咪扮裝者的居家企劃",
   "title_basis": {
     "performer": "天馬唯、南日菜乃、桜ゆの",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/MDBK-429.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 商品頁：官方發售日 2026-09-08；官方頁所列版本片長 150 分鐘；導演 K太郎。",
+      "supports": "作品資料段中的官方欄位與來源檔日期分列。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mdbk429/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

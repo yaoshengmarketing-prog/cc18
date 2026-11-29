@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HOKS-235",
-  "review_sha256": "e5a02b2a585898b84df19350df1f88b8cbb2ad29fb076a2310e4f9a2f07e9e00",
+  "review_sha256": "aa1779e2cc444d2c2157a3c3448b1ad52ddbd0db873282240ef8c87b5b3bd373",
   "selected_thesis": "長年婚姻中的初次越界",
   "title_basis": {
     "performer": "冬木舞",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/HOKS-235.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 商品頁：官方發售日 2026-09-15；官方頁所列版本片長 95 分鐘；導演 オグロック金蔵。",
+      "supports": "作品資料段中的官方欄位與來源檔日期分列。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hoks235/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

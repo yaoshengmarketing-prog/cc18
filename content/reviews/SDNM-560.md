@@ -30,7 +30,7 @@ selectionScores:
     reason: "標題與簡介都指出最終章及森林民宿的場地。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期及標籤可核對，系列與片長未提供。"
+    reason: "演員、片商、日期及標籤可核對，官方系列尚未核實。"
   performerDistinctiveness:
     score: 5
     reason: "本站未找到同演員其他收錄作品，不能比較系列演變。"
@@ -74,4 +74,6 @@ SOD 收錄有澤まゆか的 SDNM-560 以有澤真由香的民宿最終章作為
 
 ## 作品資料與出處
 
-番號 SDNM-560；出演者 有澤まゆか；來源片商 SOD；來源檔日期 2026-08-25（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=8pTmpBYIcft&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+[SOD 官方作品頁](https://sod-select.com/video/30394)列官方出品日 2026-08-25、官方頁片長 142 分鐘；導演：y10432。
+
+番號 SDNM-560；出演者 有澤まゆか；來源片商 SOD；來源檔日期 2026-08-25（來源檔日期另列）。[來源作品頁](https://cc18.tv/player.php?uuid=8pTmpBYIcft&cat=19)保存原始標題與完整標籤。官方頁已核對出品日、導演及片長；官方系列尚未核實。資料判讀方法見[本站說明](/method/)。

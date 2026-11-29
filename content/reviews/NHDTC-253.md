@@ -29,7 +29,7 @@ selectionScores:
     reason: "標題、系列和簡介一致指向女性專用公寓及入侵情境。"
   dataCompleteness:
     score: 6
-    reason: "片商、系列、日期及簡介可查，演員和片長缺失。"
+    reason: "片商、系列、日期及簡介可查，演員姓名仍未核實。"
   performerDistinctiveness:
     score: 5
     reason: "未列演員，不能據此比較同演員作品。"
@@ -65,4 +65,6 @@ Natural High作品 NHDTC-253 以女性公寓的保全破口作為公開資料中
 
 ## 作品資料與出處
 
-番號 NHDTC-253；來源片商 Natural High；來源檔日期 2026-09-17（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=nMe_VXAIEb3&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-253/)列官方發售日 2026-09-17、官方頁片長 165 分鐘；導演：シンメトリー中田。
+
+番號 NHDTC-253；來源片商 Natural High；來源檔日期 2026-09-17（來源檔日期另列）。[來源作品頁](https://cc18.tv/player.php?uuid=nMe_VXAIEb3&cat=19)保存原始標題與完整標籤。演員姓名仍未核實。資料判讀方法見[本站說明](/method/)。

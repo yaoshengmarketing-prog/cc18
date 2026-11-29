@@ -31,7 +31,7 @@ selectionScores:
     reason: "一日志工、溫泉與服務擴張的宣傳方向一致。"
   dataCompleteness:
     score: 7
-    reason: "有系列、片商與發行日，演員和片長未提供。"
+    reason: "有系列、片商與發行日，來源演員欄未列；官方頁另列 DVD 片長。"
   performerDistinctiveness:
     score: 5
     reason: "來源未列演員，不能做可靠時間軸。"
@@ -76,4 +76,4 @@ shortBodyReason: "HUNTC-659 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-HUNTC-659 由Hunter收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「あなたのお背中を流します」。來源檔的日期原值為 2026-09-18，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=wxNLaq4aW1k&cat=19)及[本站方法](/method/)可供核對。
+HUNTC-659 由Hunter收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「あなたのお背中を流します」。來源檔日期原值為 2026-09-18；與官方發售日分列。[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC659)列官方發售日 2026-09-22、DVD片長 120 分鐘；導演 モリキ。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=wxNLaq4aW1k&cat=19)及[本站方法](/method/)可供核對。

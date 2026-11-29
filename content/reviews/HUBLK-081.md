@@ -27,7 +27,7 @@ selectionScores:
     reason: "簡介有霸凌團體、轉學生與權力倒轉，設定脈絡可辨。"
   dataCompleteness:
     score: 6
-    reason: "來源列系列、片商與日期，沒有演員姓名、角色年齡或片長。"
+    reason: "來源檔日期類型未核實；Hunter 官方作品頁已列官方發售日與DVD片長、導演。"
   performerDistinctiveness:
     score: 5
     reason: "站內同系列 HUBLK-079 從家庭交換起題，不能替代同演員比較。"
@@ -77,7 +77,7 @@ HUBLK-081 是 Hunter「ハンターブラック」系列收錄的作品。來源
 
 ## 番號及作品資料
 
-番號 HUBLK-081，來源演員：來源未列演員；片商：Hunter；來源系列欄「ハンターブラック」；來源檔日期 2026-09-18（來源檔日期；未能讀取官方頁）。未能讀取官方頁，片長暫不列出。完整來源標籤為「中出、亂交、學生妹、強迫口交、羞辱、720p、独占配信、HD」，原題保留於作品資料區。可由[來源頁](https://cc18.tv/player.php?uuid=3p9VFrbZt2R&cat=19)核對。
+番號 HUBLK-081，來源演員：來源未列演員；片商：Hunter；來源系列欄「ハンターブラック」；來源檔日期 2026-09-18（日期類型未核實）；官方發售日 2026-09-22；DVD片長 140 分鐘；導演 ジェミニ（[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUBLK081)）。完整來源標籤為「中出、亂交、學生妹、強迫口交、羞辱、720p、独占配信、HD」，原題保留於作品資料區。可由[來源頁](https://cc18.tv/player.php?uuid=3p9VFrbZt2R&cat=19)核對。
 
 ## 選片資料評分
 

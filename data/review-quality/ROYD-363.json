@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ROYD-363",
-  "review_sha256": "1f039db5856d74167a0f5c15573a5c5c58ff38e1bf1d371b9e44d1a1d9554d58",
+  "review_sha256": "6eaf21de7d61a7687c9de1a6066ceb362b5da51fae8aee4b8ada2fde359f8ae6",
   "selected_thesis": "金髮外送員的會計職員身分",
   "title_basis": {
     "performer": "百永さりな",
@@ -37,6 +37,14 @@
       "signal": "data/source-records/ROYD-363.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-10-13；官方頁標示片長 130 分鐘；導演 コンニャック神野",
+      "supports": "作品資料與核對段的官方欄位及版本資訊",
+      "observation_refs": [],
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd363/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

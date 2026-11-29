@@ -15,7 +15,7 @@ titleVersion: 2
 actress:
   []
 releaseDate: 2026-09-30
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: 來源檔原值；官方日期另列於正文
 publishedAt: 2026-11-07
 modifiedAt: 2026-11-29
 studio: "I.ENERGY"
@@ -34,7 +34,7 @@ selectionScores:
     reason: "簡介交代妹妹的身形煩惱與兄妹打鬧意外。"
   dataCompleteness:
     score: 5
-    reason: "有片商和系列，來源未列演員及片長。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長，導演署名尚未核實。"
   performerDistinctiveness:
     score: 4
     reason: "來源沒有演員身分，無法做同演員作品比較。"
@@ -78,4 +78,4 @@ IENF-459 的來源片商為 I.ENERGY，演員欄未列。它收在來源所列�
 
 ## 作品資料與出處
 
-番號 IENF-459（IENF459、ienf-459、ienf459）。來源檔日期 2026-09-30，尚未核對官方頁；片商 I.ENERGY，來源系列「私のオッパイはお兄ちゃんのもの」，演員與片長未列。完整原題與標籤見作品資料區；人物關係依[來源作品頁](https://cc18.tv/player.php?uuid=5mXUS6jZy7L&cat=19)的公開簡介。選片資料評分依公開資料評估，不代表觀看品質。
+番號 IENF-459（IENF459、ienf-459、ienf459）。來源檔日期 2026-09-30（日期類型未核實）；官方發售日 2026-10-08；官方頁片長 124 分鐘；導演署名尚未核實（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1ienf459/)）。片商 I.ENERGY，來源系列「私のオッパイはお兄ちゃんのもの」，演員未列。完整原題與標籤見作品資料區；人物關係依[來源作品頁](https://cc18.tv/player.php?uuid=5mXUS6jZy7L&cat=19)的公開簡介。選片資料評分依公開資料評估，不代表觀看品質。

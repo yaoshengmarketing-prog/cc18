@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NPJS-285",
-  "review_sha256": "35496629ad99792cc8c6caef569e21bf654e98d76deacf6d407d469233f6d767",
+  "review_sha256": "248b4ef135f38a8c5de4621fe1ec495f302af6cacc4c4d604f877082ee1f775e",
   "selected_thesis": "打工場所的年長同事與大學後輩",
   "title_basis": {
     "performer": null,
@@ -36,6 +36,12 @@
       "basis": "public_source",
       "signal": "data/source-records/NPJS-285.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 商品頁（https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=npjs285/，2026-11-29 核對）：官方發售日 2026-11-03；官方頁版本片長 130 分鐘；導演尚無已核實資料",
+      "supports": "作品資料中的官方發售日、版本片長及導演狀態",
       "observation_refs": []
     }
   ],

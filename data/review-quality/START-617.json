@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "START-617",
-  "review_sha256": "d7ae268410afb0524b8acf1071c8b4f3fa48722f561d347e8ffaf4bdca3596eb",
+  "review_sha256": "6a6e4e70b9f6e75826bea376546d6dec0e29ea0c84c50f6428db720a456f96db",
   "selected_thesis": "小笠原菜乃的泡泡浴服務企劃",
   "title_basis": {
     "performer": "小笠原菜乃",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/START-617.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "官方出品日 2026-10-13；官方頁片長 116 分鐘；導演：ザック荒井",
+      "supports": "正文作品資料中的官方日期、版本片長與導演欄",
+      "source_url": "https://sod-select.com/video/30763",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "KNMB-131",
-  "review_sha256": "09bd69f5578ef3de27ecd363782e1b1f4b3e692aa3d108f56916353c681da113",
+  "review_sha256": "8b8294e6cb687b8d2b4901dabaea15f883308d2f67e749a866901831ff10c042",
   "selected_thesis": "天羽梨梨花的紀錄片式包裝",
   "title_basis": {
     "performer": "天羽梨梨花",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/KNMB-131.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 商品頁：官方發售日 2026-08-27；官方頁所列版本片長 120 分鐘；導演欄尚待核對。",
+      "supports": "作品資料段中的官方欄位與來源檔日期分列。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_491knmb131/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

@@ -30,7 +30,7 @@ selectionScores:
     reason: "旅行目的地和服從指令在標題、系列及簡介中一致。"
   dataCompleteness:
     score: 8
-    reason: "演員、片商、系列、日期與標籤齊備，片長缺漏。"
+    reason: "官方資料已列發售日與片長；來源檔日期類型仍未核實。"
   performerDistinctiveness:
     score: 5
     reason: "本站尚無第二部可核對的新川空來源作品。"
@@ -75,4 +75,4 @@ shortBodyReason: "START-621 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-START-621 由SOD收錄，出演者：新川空；來源系列欄記為「いいなり温泉旅行」。來源檔的日期原值為 2026-08-25，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=BccYkreK28O&cat=19)及[本站方法](/method/)可供核對。
+番號 START-621；來源檔日期 2026-08-25（日期類型未核實）；[SOD 官方作品頁](https://sod-select.com/video/30260)列官方出品日 2026-08-25、官方頁所列版本片長 160 分鐘，導演 ダイナナ。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=BccYkreK28O&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

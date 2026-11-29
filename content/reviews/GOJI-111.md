@@ -29,7 +29,7 @@ selectionScores:
     reason: "來源簡介清楚交代同一對人物在學校及家中的兩種身分。"
   dataCompleteness:
     score: 7
-    reason: "片商、發行日、標籤與簡介齊全，演員、系列與片長未列。"
+    reason: "官方資料已列發售日與片長；來源檔日期類型仍未核實。"
   performerDistinctiveness:
     score: 5
     reason: "來源沒有列演員，無法核實同演員作品時間軸。"
@@ -72,4 +72,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號 GOJI-111；來源片商 五次元；來源檔日期 2026-08-31（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=CRZckph4bd1&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+番號 GOJI-111；來源檔日期 2026-08-31（日期類型未核實）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1729goji111/)列官方發售日 2026-08-31、官方頁所列版本片長 230 分鐘，導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=CRZckph4bd1&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

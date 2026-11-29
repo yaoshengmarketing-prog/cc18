@@ -29,7 +29,7 @@ selectionScores:
     reason: "標題與簡介都以數字、角度及主觀視角說明企劃。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、系列及簡介齊全，但片長與數字口徑未核。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長，導演署名尚未核實。"
   performerDistinctiveness:
     score: 6
     reason: "本站收錄範圍沒有另一部美咲音作品可作同演員對照。"
@@ -75,4 +75,4 @@ featured: false
 
 ## 作品資料與出處
 
-番號：NAMH-074（可搜尋 NAMH074、namh-074、namh074）；演員：美咲音；片商：なまなま；來源系列：至高の膣内射精；來源日期：2026-08-24（尚未核對官方頁）。來源原文標籤：中出、AV女優片、癡女、美少女、學生妹、3p・4p、720p、HD、4k。資料依[來源作品頁](https://cc18.tv/player.php?uuid=3L6BvtzuX51&cat=19)及本站收錄作品整理，核對方式見[資料方法](/method/)；四項選片資料評分依公開資料評估，不代表觀看品質。
+番號：NAMH-074（可搜尋 NAMH074、namh-074、namh074）；演員：美咲音；片商：なまなま；來源系列：至高の膣内射精；來源檔日期 2026-08-24（日期類型未核實）；官方發售日 2026-09-17；官方頁片長 145 分鐘；導演署名尚未核實（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1namh074/)）。來源原文標籤：中出、AV女優片、癡女、美少女、學生妹、3p・4p、720p、HD、4k。資料依[來源作品頁](https://cc18.tv/player.php?uuid=3L6BvtzuX51&cat=19)及本站收錄作品整理，核對方式見[資料方法](/method/)；四項選片資料評分依公開資料評估，不代表觀看品質。

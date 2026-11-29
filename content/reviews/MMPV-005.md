@@ -29,7 +29,7 @@ selectionScores:
     reason: "被發現的秘密和其後受制關係有來源簡介支持。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、系列與日期齊全，片長未列。"
+    reason: "演員、片商、系列與日期齊全，官方頁標示片長 123 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "本站暫無第二部同演員作品可供比較。"
@@ -72,4 +72,4 @@ marrion收錄松井日奈子的 MMPV-005 以松井日奈子的主觀視角設定
 
 ## 作品資料與出處
 
-番號 MMPV-005；出演者 松井日奈子；來源片商 marrion；來源檔日期 2026-09-12（日期類型尚未核實）。[來源作品頁](https://cc18.tv/player.php?uuid=1s_Mt1ltf5D&cat=19)保存原始標題與完整標籤。目前沒有可對應且已核實的片商單品頁，官方發售日、導演及版本片長尚未核對官方頁。資料判讀方法見[本站說明](/method/)。
+MMPV-005 的本站來源檔日期為 2026-09-12（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpv005/)列出官方發售日 2026-09-15、官方頁標示片長 123 分鐘；導演 DJジャム。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=1s_Mt1ltf5D&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

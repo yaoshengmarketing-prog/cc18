@@ -31,7 +31,7 @@ selectionScores:
     reason: "來源簡介提供性感覚醒！人妻エステ等可辨認線索。"
   dataCompleteness:
     score: 7
-    reason: "片商、系列第四作及六人規模可核；六人姓名和各版片長均未列。"
+    reason: "片商、系列第四作及六人規模可核；六人姓名仍未列；官方頁已有版本片長。"
   performerDistinctiveness:
     score: 5
     reason: "來源只稱六位人妻，無個別 stable ID；比較只能落在美容企劃的群像規模。"
@@ -72,4 +72,6 @@ ORECS-711 同樣使用美容服務情境，但簡介聚焦備孕困擾與兩名�
 
 ## 作品資料與出處
 
-MCSR-639 的來源檔記錄日期 2026-08-22，其日期性質尚未核實。官方發售日、導演與版本片長尚未核對官方頁。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=yaTV5LjHy7f&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
+[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=57mcsr639/)（查核日 2026-11-29）列官方發售日 2026-08-22、官方頁片長 240 分鐘；導演：官方資料尚待核實。
+
+MCSR-639 的來源檔記錄日期 2026-08-22，其日期性質尚未核實。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=yaTV5LjHy7f&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

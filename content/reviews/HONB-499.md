@@ -31,7 +31,7 @@ selectionScores:
     reason: "來源簡介提供昭和ならセーフ等可辨認線索。"
   dataCompleteness:
     score: 7
-    reason: "有系列第十作與房間搜出資料的短前提，沒有演員名單或版本片長。"
+    reason: "來源有系列與簡介，但未列演員名單；官方商品頁標示片長 56 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "本作未列具名出演者；以「昭和ならセーフ」命名不足以建立同演員對讀。"
@@ -74,4 +74,4 @@ HONB-499 標為《昭和ならセーフ》系列第十作。來源簡介提到�
 
 ## 作品資料與出處
 
-HONB-499 的來源檔記錄日期 2026-09-12，其日期性質尚未核實。官方發售日、導演與版本片長尚未核對官方頁。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=86qAkCktreg&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
+HONB-499 的本站來源檔日期為 2026-09-12（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1133honb499/)列出官方發售日 2026-09-12、官方頁標示片長 56 分鐘；導演欄尚待核對。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=86qAkCktreg&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

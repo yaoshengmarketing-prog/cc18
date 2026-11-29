@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "GOJI-111",
-  "review_sha256": "da2e9edada38cfd9b6843c82b7266dee059107ba1efc47f502646c4b7c3f01ef",
+  "review_sha256": "2cd756da5c3e731411f6c1dcbf359a4c9fede62a5cf7a63e532cd0682f398a61",
   "selected_thesis": "公開身分與家庭身分的落差",
   "title_basis": {
     "performer": null,
@@ -37,6 +37,13 @@
       "signal": "data/source-records/GOJI-111.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 商品頁：官方發售日 2026-08-31；官方頁所列版本片長 230 分鐘；導演欄尚待核對。",
+      "supports": "作品資料段中的官方欄位與來源檔日期分列。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1729goji111/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [
