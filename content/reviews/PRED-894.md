@@ -23,6 +23,7 @@ videoUrl: /media/works/2026/09/PRED-894/vertical-v1.mp4
 shortReview: "母親依賴伴侶，對方轉而要求接近女兒，母親把壓力交給女兒。"
 editorialAngle: "母親依賴伴侶，對方轉而要求接近女兒，母親把壓力交給女兒。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "母親施壓女兒的因果清楚，角色後續處境未由簡介交代。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -77,8 +78,4 @@ PRED-894 的來源先寫母親深信不可靠伴侶的感情，接著寫對方�
 
 ## 作品資料與出處
 
-PRED-894 的來源檔記錄日期 2026-09-11，其日期性質尚未核實。[片商官方作品頁](https://premium-beauty.com/works/detail/PRED894)列官方發售日 2026-09-15、DVD 版片長 120 分鐘、導演 宝瀬博教。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=8ukU5aD5bfM&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供母親深信男人愛她等可辨認線索；資料完整度 7 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 8 分：日向由奈在 NSODN-023 是三姊妹群像之一，本作則以母女施壓為核心；標籤一致度 6 分：來源標籤沒有交代母親向女兒施壓的起因。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+PRED-894 的來源檔記錄日期 2026-09-11，其日期性質尚未核實。[片商官方作品頁](https://premium-beauty.com/works/detail/PRED894)列官方發售日 2026-09-15、DVD 版片長 120 分鐘、導演 宝瀬博教。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=8ukU5aD5bfM&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

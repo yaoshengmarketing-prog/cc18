@@ -23,6 +23,7 @@ videoUrl: /media/works/2026/10/JUNY-160/vertical-v1.mp4
 shortReview: "婚姻疑慮與丈夫缺席，構成理緒應徵一次限定拍攝的動機。"
 editorialAngle: "婚姻疑慮與丈夫缺席，構成理緒應徵一次限定拍攝的動機。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "婚姻疑慮與一次拍攝的動機已明，來源未列具名演員的正式關係。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -76,8 +77,4 @@ JUNY-160 的來源介紹理緒結婚第二年，因懷疑丈夫出軌及親密�
 
 ## 作品資料與出處
 
-JUNY-160 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://fitch-av.com/works/detail/JUNY160)列官方發售日 2026-11-03、DVD 版片長 130 分鐘、導演 ハマ・カズトモ。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=8Ruo3qr_O73&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供結婚第二年且懷疑丈夫出軌等可辨認線索；資料完整度 6 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 5 分：理緒是簡介中的角色稱呼，並非可核實的演員 ID，無從做同演員差異評分；標籤一致度 6 分：出道作與 AI 生成標籤有助辨識，婚姻疑慮仍須看簡介。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+JUNY-160 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://fitch-av.com/works/detail/JUNY160)列官方發售日 2026-11-03、DVD 版片長 130 分鐘、導演 ハマ・カズトモ。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=8Ruo3qr_O73&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

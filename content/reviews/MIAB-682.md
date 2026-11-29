@@ -23,6 +23,7 @@ videoUrl: /media/works/2026/10/MIAB-682/vertical-v1.mp4
 shortReview: "丈夫帶回家的上司是妻子曾送入獄的舊敵，退役後的婚姻因此受威脅。"
 editorialAngle: "丈夫帶回家的上司是妻子曾送入獄的舊敵，退役後的婚姻因此受威脅。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "退役搜查官與舊仇的故事起點明確，來源未提供足夠後續供逐場分析。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -80,8 +81,4 @@ MIKR-130 同屬 MOODYZ 來源紀錄，也寫妻子因丈夫而遭人脅迫；那
 
 ## 作品資料與出處
 
-MIAB-682 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIAB682)列官方發售日 2026-11-03、DVD 版片長 130 分鐘、導演 赤井彗星。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=jzxIIE44h2V&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供美羽曾是特殊搜查官等可辨認線索；資料完整度 8 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 8 分：同片商 MIKR-130 沒有相同演員；本項只能保守評估，主要差別是舊仇與債務；標籤一致度 8 分：女搜查官及人妻標籤呼應身分，舊仇成為丈夫上司則未涵蓋。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+MIAB-682 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIAB682)列官方發售日 2026-11-03、DVD 版片長 130 分鐘、導演 赤井彗星。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=jzxIIE44h2V&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

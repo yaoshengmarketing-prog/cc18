@@ -24,6 +24,7 @@ videoUrl: /media/works/2026/10/MIDA-829/vertical-v1.mp4
 shortReview: "來源宣傳五種情境及雙耳主觀規格，焦點在事先可辨認的形式承諾。"
 editorialAngle: "來源宣傳五種情境及雙耳主觀規格，焦點在事先可辨認的形式承諾。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "五情境與 ASMR 形式可辨，公開資料不能核實各段實際聲音及順序。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -77,8 +78,4 @@ MIDA-829 以 UNPAI 為具名演員，來源簡介宣傳五種情境和雙耳主�
 
 ## 作品資料與出處
 
-MIDA-829 的來源檔記錄日期 2026-10-16，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIDA829)列官方發售日 2026-10-20、DVD 版片長 170 分鐘、導演 五右衛門。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=AmxHbkjcY5w&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供UNPAI等可辨認線索；資料完整度 8 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 6 分：演員具名但站內缺可核對相同形式的 UNPAI 作品，差異評分保守；標籤一致度 6 分：第一人稱視點標籤呼應形式，五種情境仍由簡介提供。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+MIDA-829 的來源檔記錄日期 2026-10-16，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIDA829)列官方發售日 2026-10-20、DVD 版片長 170 分鐘、導演 五右衛門。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=AmxHbkjcY5w&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

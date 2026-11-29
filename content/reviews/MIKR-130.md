@@ -23,6 +23,7 @@ videoUrl: /media/works/2026/10/MIKR-130/vertical-v1.mp4
 shortReview: "丈夫負債兩千萬日圓，妻子以到債主家工作換取減債。"
 editorialAngle: "丈夫負債兩千萬日圓，妻子以到債主家工作換取減債。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "替丈夫還債的動機明確，來源尚不能核對角色最後如何處理債務。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -78,8 +79,4 @@ MIKR-130 的來源簡介已給出完整衝突起點：明希的丈夫背負 2,00
 
 ## 作品資料與出處
 
-MIKR-130 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIKR130)列官方發售日 2026-11-03、DVD 版片長 120 分鐘、導演 トレンディ山口。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=fpIJopLh4d&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供丈夫背負2000萬日圓債務等可辨認線索；資料完整度 7 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 8 分：MIAB-682 的演員不同，兩部只能比較妻子受脅迫的起因，不能稱同演員；標籤一致度 8 分：戲劇與人妻標籤不能代替兩千萬日圓債務前提。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+MIKR-130 的來源檔記錄日期 2026-10-30，其日期性質尚未核實。[片商官方作品頁](https://moodyz.com/works/detail/MIKR130)列官方發售日 2026-11-03、DVD 版片長 120 分鐘、導演 トレンディ山口。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=fpIJopLh4d&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

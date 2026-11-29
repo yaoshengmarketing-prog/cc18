@@ -22,6 +22,7 @@ videoUrl: /media/works/2026/09/DSOD-060/vertical-v1.mp4
 shortReview: "同居生活遭男友前輩介入，選片重點是原有關係如何受威脅。"
 editorialAngle: "同居生活遭男友前輩介入，選片重點是原有關係如何受威脅。"
 editorialFormat: "selection-analysis-v1"
+shortBodyReason: "人物關係與闖入住處的起點可核，但來源沒有提供進一步的角色處置與結局。"
 modifiedAt: "2026-11-29"
 selectionScores:
   topicClarity:
@@ -77,8 +78,4 @@ featured: false
 
 ## 作品資料與出處
 
-DSOD-060 的來源檔記錄日期 2026-09-04，其日期性質尚未核實。[片商官方作品頁](https://dasdas.jp/works/detail/dsod060)列官方發售日 2026-09-08、DVD 版片長 120 分鐘、導演 三島六三郎。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tCZj6MhUBcq&cat=19)可供核對。
-
-## 選片資料評分
-
-題材明確度 9 分：來源簡介提供大學生情侶七緒和信之同居等可辨認線索；資料完整度 8 分：片商官方頁已列發售日、DVD 片長與導演；來源日期性質尚未核實；同演員差異度 8 分：同演員 NSODN-025 也涉及伴侶外第三者，但其丈夫暗中安排，本作由前輩闖入；標籤一致度 6 分：NTR 標籤能提示第三者介入，卻沒說明信之原已受柳澤欺凌。以上依公開資料評估，不代表觀看品質；詳見[編輯方法](/method/)。
+DSOD-060 的來源檔記錄日期 2026-09-04，其日期性質尚未核實。[片商官方作品頁](https://dasdas.jp/works/detail/dsod060)列官方發售日 2026-09-08、DVD 版片長 120 分鐘、導演 三島六三郎。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tCZj6MhUBcq&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
