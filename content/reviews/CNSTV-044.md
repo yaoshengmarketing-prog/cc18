@@ -3,8 +3,8 @@ id: CNSTV-044
 sourceTitle: "獨家 太太被我的粗大陰莖刺激到子宮，呻吟著高潮不斷，即使電話鈴聲響起也毫不理會，一直求著連續內射。我已經確定她是我的專用精液便器www"
 workTitle: "丈夫出差期間的鄰居來訪與來電"
 displayShortTitle: "鄰居來訪，丈夫來電"
-title: "丈夫不在場，為什麼來電仍牽動故事？"
-seoTitle: "CNSTV-044 劇情設定解析：鄰居來訪與丈夫來電的作用"
+title: "CNSTV-044｜丈夫出差與兩次電話的安排選片評析"
+seoTitle: "CNSTV-044 選片評析｜丈夫出差與兩次電話的安排"
 socialTitle: "從忽略鈴聲到接起電話：丈夫如何留在故事裡"
 titleSignals:
   - "獨家"
@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/tLpj8eWBabh-800.jpg?v=1791984956
 heroUrl: /media/works/2026/10/CNSTV-044/hero-v1.jpg
 videoUrl: /media/works/2026/10/CNSTV-044/vertical-v1.mp4
-shortReview: "簡介讓丈夫以出差者與電話另一端的身分持續存在。值得辨認的是，標題強調不理鈴聲，故事介紹卻寫到接聽來電；兩種安排帶出的角色處境不同，不能合併成同一個情節。"
-editorialAngle: "以電話在簡介中的兩次出現為主軸，分析人物關係，並對照來源標題與簡介的設定差異。"
+shortReview: "CNSTV-044 以丈夫出差與兩次電話的安排為焦點，適合想辨認丈夫雖缺席仍影響人物關係的讀者；希望避開強迫邀約與婚外關係題材的讀者可先避開。"
+editorialAngle: "丈夫出差與兩次電話的安排；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - 素人
@@ -50,9 +50,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫丈夫出差與兩次電話的安排。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少同演員且可核實的比較對象。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 丈夫不在場，為什麼來電仍牽動故事？
+## CNSTV-044｜丈夫出差與兩次電話的安排選片評析
+
+CNSTV-044 是來源片商未列收錄的作品。來源以丈夫出差與兩次電話的安排作為選片重心，適合想辨認丈夫雖缺席仍影響人物關係的讀者。
 
 ### 丈夫出差後，電話如何讓他留在故事裡？
 
@@ -66,6 +81,11 @@ featured: false
 
 簡介明寫日奈子拒絕邀約後，今井仍強行邀請，後段也有由今井指示她接電話的安排。因此，將這段關係描述成自然發展的戀情，會刪去來源已交代的權力差異。若讀者在意角色是否能自主決定往來，這項設定應比宣傳標題更早納入判斷。
 
-### 資料來源與材料範圍
+## 適合與避開
 
-本文使用使用者提供的 [CC18 作品頁資料快照](https://cc18.tv/player.php?uuid=tLpj8eWBabh&cat=19)，以來源標題與公開簡介為分析依據。本次外部檢索未取得可用的官方材料，作品頁亦未能開啟全文；沒有可核對的關聯作品或影片抽樣。人物名稱僅指簡介角色，標題與簡介的差異用於分析文字設定，不據此評定成片品質。
+- 適合想辨認丈夫雖缺席仍影響人物關係的讀者。
+- 可能不適合希望避開強迫邀約與婚外關係題材的讀者。
+
+## 作品資料與出處
+
+CNSTV-044（CNSTV044；cnstv-044）由來源片商未列收錄；來源檔日期為 2026-10-07，日期類型尚待確認。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=tLpj8eWBabh&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
