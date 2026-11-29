@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FNS-271",
-  "review_sha256": "4ad380ea97475afbfe4a9bcce216ba899c414a829ed2afa4a0070b5549858d09",
-  "selected_thesis": "這是一部應該用『前提是否對味』來判斷的作品：吉高寧寧加上『好像在按摩店被弄奇怪了』的核心概念，已足以成立選片理由，但現階段不宜把未公開的劇情內容想得過滿。",
+  "review_sha256": "fe83c792c0efa43f61875a4db77c89a53367c1bdc26eb57ea86448aa08614fc9",
+  "selected_thesis": "家人視角下，指壓店後的異常動作",
   "title_basis": {
     "performer": "吉高寧寧",
     "signals": [
@@ -27,22 +27,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開片名與來源摘錄都集中在同一句核心概念，表示本作最明確的辨識點就是『好像在按摩店被弄奇怪了』這個企劃前提。",
       "basis": "public_source",
-      "signal": "好像在按摩店被弄奇怪了"
+      "signal": "description：指壓店後的異常動作",
+      "supports": "來源簡介支持「指壓店後的異常動作」作為本片解讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "已知出演者為吉高寧寧，因此本作的第一層選片門檻可以直接建立在演員偏好上。",
       "basis": "public_source",
-      "signal": "吉高寧寧"
+      "signal": "sourceTitle：好像在按摩店被弄奇怪了，24小時腰部一直抽搐的姊姊 吉高寧寧",
+      "supports": "來源原題保留在作品資料，不用編輯標題覆寫。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開訊號另有高畫質與720p，但它們更像補充規格，不足以取代核心前提成為主要選片理由。",
       "basis": "public_source",
-      "signal": "高畫質／720p"
+      "signal": "sourceTags：720p",
+      "supports": "來源標籤只作題材輔助，故事判斷以簡介為準。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
