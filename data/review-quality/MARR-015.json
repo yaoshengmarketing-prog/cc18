@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MARR-015",
-  "review_sha256": "65b3c2e12fffe756f44a9d637b5a37953b2094f3717944c61215405d865cd2ac",
-  "selected_thesis": "來源以群馬秘湯為新妻優香的印象寫真建立場景期待；和以人物形象對照為主的MARN-007相比，兩部宣傳文案提供不同的選片理由。",
+  "review_sha256": "ce9808197d09963a9e65d04eee95210e08e5e1aa71061f68899900f6879f4d84",
+  "selected_thesis": "想找溫泉場景與單人形象企劃，可選本作；想看明確人物關係或故事轉折，來源未提供。",
   "title_basis": {
     "performer": "新妻優香",
     "signals": [
@@ -39,34 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "可把本作判斷為展示型企劃，而非已知劇情導向作品。",
       "basis": "public_source",
-      "signal": "公開標籤同時出現「AV女優片」與「印象寫真」，且未提供可驗證的 premise、relationship、setting。"
+      "signal": "MARR-015 的來源標題與演員、片商欄",
+      "supports": "新妻優香以 YUUKA 署名出現在群馬秘湯主題企劃，來源以溫泉、湯煙與景色介紹作品。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "選片時應優先看演員辨識度與系列名稱，而不是期待明確故事線。",
       "basis": "public_source",
-      "signal": "演員欄位為「新妻優香」，系列欄位為「ゆらら夢」，creative_seed_brief 的 source_concepts 另出現「搖曳之夢」與「YUUKA」。"
+      "signal": "舞台設定在被濕潤靜謐所包圍的群馬秘湯。 兼具美貌與端正身材的YUUKA將在「搖曳之夢」中登場。 在氤氳湯煙中若隱若現的精緻五官，以及令人著迷的優美身姿。在充滿風情的景色中，那溢出的成熟色香，定能吸引所有人的目光。請盡情享受這段能讓人忘卻日常",
+      "supports": "文案沒有建立另一名角色與具體衝突，選片線索更接近地點和人物形象。所謂放鬆療癒是宣傳承諾，不能據此評論實際觀看感受。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "系列感是本作的重要入口。",
       "basis": "public_source",
-      "signal": "core_source_concept 與 series 都指向「ゆらら夢」，顯示作品包裝重心與系列識別一致。"
-    },
-    {
-      "observation_refs": [],
-      "supports": "不宜把角色變化、互動節奏當成已被證實的情節內容。",
-      "basis": "public_source",
-      "signal": "creative_seed_brief 的 themes 明示只供組織文章，不證明作品情節。"
-    },
-    {
-      "observation_refs": [],
-      "supports": "來源簡介明示群馬秘湯及湯煙，支持文章以場景期待分析本作宣傳。",
-      "basis": "public_source",
-      "signal": "source.description: 群馬秘湯、湯煙"
+      "signal": "來源檔日期 2026-10-29；系列 ゆらら夢",
+      "supports": "作品資料；日期類型待核實",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
