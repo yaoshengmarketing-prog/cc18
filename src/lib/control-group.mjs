@@ -1,5 +1,8 @@
 import {readFileSync} from 'node:fs';
-const groups = JSON.parse(readFileSync(new URL('../../docs/upgrade-2026-11-29/groups.json', import.meta.url), 'utf8'));
+import {resolve} from 'node:path';
+import {resolveProjectRoot} from './project-root.mjs';
+
+const groups = JSON.parse(readFileSync(resolve(resolveProjectRoot(), 'docs/upgrade-2026-11-29/groups.json'), 'utf8'));
 
 const pickIds = (value) => {
   const list = Array.isArray(value) ? value : value?.ids ?? value?.works ?? [];
