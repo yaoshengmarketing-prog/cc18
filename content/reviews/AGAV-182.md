@@ -57,7 +57,7 @@ selectionScores:
     reason: "來源標題與簡介均圍繞被窩與偷襲設定，主軸可以辨識。"
   dataCompleteness:
     score: 7
-    reason: "番號、發行日、來源標籤及來源連結可核對；部分演員、片商或片長欄位缺漏。"
+    reason: "番號、演員、片商及來源標籤可核對；FANZA 商品頁另列發售日、122 分鐘片長及導演。"
   performerDistinctiveness:
     score: 7
     reason: "依本站收錄範圍，被窩與偷襲設定是比對同演員作品的具體切入點。"
@@ -85,4 +85,4 @@ AGAV-182 由SEX Agent/妄想族推出。村流那這部以「人間被窩」這�
 
 ## 作品資料與出處
 
-番號 AGAV-182；演員村流那；片商SEX Agent/妄想族；本站來源檔原值 2026-09-19。尚未核對官方頁；來源檔日期不逕稱為發售日，片長及導演也不自行補寫。來源資料：[原始作品頁](https://cc18.tv/player.php?uuid=eIziwAI47G&cat=19)；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 AGAV-182；演員村流那；片商 SEX Agent/妄想族；本站來源檔日期為 2026-09-19。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=agav182/)（2026-11-29 核對）另列官方發售日 2026-09-22、官方頁片長 122 分鐘及導演おPinkみーちゃん。兩種日期分列，不逕把來源檔日期當作發售日。來源資料：[原始作品頁](https://cc18.tv/player.php?uuid=eIziwAI47G&cat=19)；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
