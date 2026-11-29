@@ -303,6 +303,7 @@ test('performer postbuild file set rejects flat or otherwise unapproved HTML out
   const valid = [
     'actresses/index.html',
     ...catalog.performers.map(({route_segment: segment}) => `actresses/${segment}/index.html`),
+    ...catalog.performers.filter(({encyclopedia}) => encyclopedia).map(({route_segment: segment}) => `actresses/${segment}/works/index.html`),
   ];
   assert.doesNotThrow(() => validatePerformerHtmlFileSet({allHtmlPaths: valid, performers: catalog.performers}));
   assert.throws(

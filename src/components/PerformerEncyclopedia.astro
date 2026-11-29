@@ -5,14 +5,11 @@ import MovieCardV1 from './MovieCardV1.astro';
 const {performer, catalogNames} = Astro.props;
 const data = performer.encyclopedia;
 const onSite = new Set(data.on_site_codes);
-const worksByCode = new Map(data.filmography.map((work) => [work.code, work]));
 const sourceById = new Map(data.sources.map((source) => [source.id, source]));
 const workHref = (code) => onSite.has(code) ? `/works/${code.toLowerCase()}/` : null;
-const kindLabel = {lead: '單體主演', costar: '共演', multi: '多人', compilation: '精選集', reissue: '再版', image: '影像作品'};
 const newestFirst = (a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.code.localeCompare(b.code);
-const defaultWorks = data.filmography.filter((work) => work.kind === 'lead' || onSite.has(work.code)).sort(newestFirst);
-const defaultCodes = new Set(defaultWorks.map((work) => work.code));
-const yearly = data.counts.yearly.toSorted((a, b) => String(b.year).localeCompare(String(a.year)));
+const defaultWorks = data.filmography.filter((work) => work.kind === 'lead' || onSite.has(work.code) || (performer.route_segment === 'cc18-tv-actor-24264' && work.code === 'SVDVD-899')).sort(newestFirst);
+const leadYears = [...new Set(defaultWorks.filter((work) => work.date).map((work) => work.date.slice(0, 4)))].sort((a, b) => b.localeCompare(a));
 const formatDate = (date, precision) => precision === 'year' ? date.slice(0, 4) : precision === 'month' ? date.slice(0, 7) : date;
 const percent = (share) => `${(share * 100).toFixed(1).replace(/\.0$/, '')}%`;
 const sourceRefs = (ids = []) => ids.map((id) => sourceById.has(id) ? {id, number: data.sources.indexOf(sourceById.get(id)) + 1} : null).filter(Boolean);
@@ -37,12 +34,10 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
   <section><h2>三部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
 
   <section class="filmography" data-filmography><h2>可搜尋的作品年表</h2>
-    <p class="fine">{data.filmography_note}　列出 {data.counts.listed_total} 筆；另有 {data.counts.excluded_amateur_or_uncredited} 筆以素人或其他名義發行、本人未公開承認的作品不列。統計日期：{data.counts.counted_at}。</p>
+    <p class="fine">這裡列出單體主演與本站收錄作品。完整目錄（含精選集、共演、多人作、再版、影像作品與日期未列，共 {data.counts.listed_total} 筆）見 <a href={`/actresses/${performer.route_segment}/works/`}>{data.identity.zh_main}完整作品目錄</a>。</p>
     <label>搜尋番號或日文標題 <input type="search" data-work-search placeholder="輸入番號或日文標題" /></label>
-    <h3>主演與本站收錄</h3><ol data-work-list>{defaultWorks.map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={`w-${work.code}`}><time datetime={work.date}>{work.upcoming ? '預定 ' : ''}{work.date}</time>　{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note}</span>　<small>{work.maker} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small></li>)}</ol>
-    <h3>完整目錄</h3>
-    {yearly.map((year) => <details data-year><summary>{year.year} 年（{year.all} 筆）</summary><ol data-work-list>{data.filmography.filter((work) => (work.date ?? '').startsWith(String(year.year))).sort(newestFirst).map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={defaultCodes.has(work.code) ? undefined : `w-${work.code}`}><time datetime={work.date ?? undefined}>{work.upcoming ? '預定 ' : ''}{work.date ?? '日期未列'}</time>　{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span>　<small>{work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small>{work.originals?.length > 0 && <span class="originals">收錄自：{work.originals.map((code, index) => <>{index > 0 && '、'}{worksByCode.has(code) ? <a href={`#w-${code}`}>{code}</a> : code}{workHref(code) && <>（<a href={workHref(code)}>本站作品</a>）</>}</>)}</span>}</li>)}</ol></details>)}
-    {data.filmography.some((work) => !work.date) && <details data-year><summary>日期未列（{data.filmography.filter((work) => !work.date).length} 筆）</summary><ol data-work-list>{data.filmography.filter((work) => !work.date).map((work) => <li data-search={`${work.code} ${work.title_ja ?? ''}`} id={defaultCodes.has(work.code) ? undefined : `w-${work.code}`}>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code}　<span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span>　<small>日期未列 · {work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small></li>)}</ol></details>}
+    {leadYears.map((year) => <details data-year><summary>{year} 年</summary><ol>{defaultWorks.filter((work) => work.date?.startsWith(year)).map((work) => <li>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> <time>{work.upcoming ? '預定 ' : ''}{work.date}</time>{work.vr ? ' VR' : ''}</li>)}</ol></details>)}
+    {defaultWorks.some((work) => !work.date) && <details data-year><summary>日期未列</summary><ol>{defaultWorks.filter((work) => !work.date).map((work) => <li>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> 日期未列{work.vr ? ' VR' : ''}</li>)}</ol></details>}
   </section>
 
   {performer.public_works.length > 0 && <section><h2>本站作品</h2><div class="card-grid movie-card-grid">{performer.public_works.map((card) => <MovieCardV1 card={card} />)}</div></section>}
@@ -72,7 +67,7 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
     const input = section.querySelector('[data-work-search]');
     input?.addEventListener('input', () => {
       const query = input.value.trim().toLocaleLowerCase();
-      section.querySelectorAll('[data-search]').forEach((item) => { item.hidden = !item.dataset.search.toLocaleLowerCase().includes(query); });
+      section.querySelectorAll('li').forEach((item) => { item.hidden = !item.textContent.toLocaleLowerCase().includes(query); });
       section.querySelectorAll('[data-year]').forEach((year) => { if (query) year.open = true; });
     });
   });

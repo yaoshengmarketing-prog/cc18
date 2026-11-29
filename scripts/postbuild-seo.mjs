@@ -88,6 +88,7 @@ export function validatePerformerHtmlFileSet({allHtmlPaths, performers}) {
   const expected = new Set([
     'actresses/index.html',
     ...performers.map(({route_segment: segment}) => `actresses/${segment}/index.html`),
+    ...performers.filter(({encyclopedia}) => encyclopedia).map(({route_segment: segment}) => `actresses/${segment}/works/index.html`),
   ]);
   const actual = allHtmlPaths.filter((path) => path.startsWith('actresses/'));
   const missing = [...expected].filter((path) => !actual.includes(path));
@@ -459,7 +460,7 @@ export async function runPostbuildSeo({
     .filter((url) => url.startsWith(`${siteOrigin}/actresses/`) && url !== `${siteOrigin}/actresses/`);
   const expectedIndexedDetails = catalog.performers
     .filter(({index_decision: decision}) => decision === 'INDEX_READY')
-    .map(performerCanonical)
+    .flatMap((performer) => [performerCanonical(performer), ...(performer.encyclopedia ? [new URL(`${performer.href}works/`, siteOrigin).href] : [])])
     .sort();
   if (!sameOrderedValues([...sitemapPerformerDetails].sort(), expectedIndexedDetails)) {
     throw new Error(`Performer sitemap set mismatch: ${sitemapPerformerDetails.join(',') || 'none'}`);

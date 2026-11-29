@@ -1,0 +1,58 @@
+---
+// @ts-nocheck
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import {loadPerformerCatalog} from '../../../lib/performer-catalog.mjs';
+
+export async function getStaticPaths() {
+  const catalog = await loadPerformerCatalog();
+  return catalog.performers.filter((performer) => performer.encyclopedia).map((performer) => ({
+    params: {id: performer.route_segment}, props: {performer},
+  }));
+}
+
+const {performer} = Astro.props;
+const data = performer.encyclopedia;
+const mainHref = `/actresses/${performer.route_segment}/`;
+const pageHref = `${mainHref}works/`;
+const canonical = new URL(pageHref, Astro.site ?? Astro.url.origin).href;
+const onSite = new Set(data.on_site_codes);
+const codes = new Set(data.filmography.map((work) => work.code));
+const newestFirst = (a, b) => (b.date ?? '').localeCompare(a.date ?? '') || a.code.localeCompare(b.code);
+const years = [...new Set(data.filmography.filter((work) => work.date).map((work) => work.date.slice(0, 4)))].sort((a, b) => b.localeCompare(a));
+const undated = data.filmography.filter((work) => !work.date).sort((a, b) => a.code.localeCompare(b.code));
+const kindLabel = {lead: '單體主演', costar: '共演', multi: '多人', compilation: '精選集', reissue: '再版', image: '影像作品'};
+const workHref = (code) => onSite.has(code) ? `/works/${code.toLowerCase()}/` : null;
+const breadcrumbs = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  {'@type': 'ListItem', position: 1, name: '首頁', item: new URL('/', canonical).href},
+  {'@type': 'ListItem', position: 2, name: '演員', item: new URL('/actresses/', canonical).href},
+  {'@type': 'ListItem', position: 3, name: data.identity.zh_main, item: new URL(mainHref, canonical).href},
+  {'@type': 'ListItem', position: 4, name: '完整作品目錄', item: canonical},
+]};
+---
+
+<BaseLayout title={`${data.identity.zh_main}完整作品目錄（番號・日文原題）`} description={`查詢${data.identity.zh_main}完整作品目錄，依年份瀏覽番號、日文原題與作品資料。`} adult={true} structuredData={breadcrumbs}>
+  <article class="performer-works" data-filmography>
+    <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a>／<a href="/actresses/">演員</a>／<a href={mainHref}>{data.identity.zh_main}</a>／完整作品目錄</nav>
+    <h1>{data.identity.zh_main}完整作品目錄</h1>
+    <p><a href={mainHref}>返回{data.identity.zh_main}主頁</a></p>
+    <p>{data.filmography_note}　列出 {data.counts.listed_total} 筆；另有 {data.counts.excluded_amateur_or_uncredited} 筆以素人或其他名義發行、本人未公開承認的作品不列。統計日期：{data.counts.counted_at}。</p>
+    <label>搜尋番號或日文標題 <input type="search" data-work-search placeholder="輸入番號或日文標題" /></label>
+    {years.map((year) => <details data-year><summary>{year} 年</summary><ol>{data.filmography.filter((work) => work.date?.startsWith(year)).sort(newestFirst).map((work) => <li id={`w-${work.code}`}>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> <time>{work.upcoming ? '預定 ' : ''}{work.date}</time> <small>{work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small>{work.originals?.length > 0 && <span class="originals">收錄自：{work.originals.map((code, index) => <>{index > 0 && '、'}{codes.has(code) ? <a href={`#w-${code}`}>{code}</a> : code}</>)}</span>}</li>)}</ol></details>)}
+    {undated.length > 0 && <details data-year><summary>日期未列（{undated.length} 筆）</summary><ol>{undated.map((work) => <li id={`w-${work.code}`}>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> 日期未列 <small>{work.maker ?? '片商未列'} · {kindLabel[work.kind]}{work.vr ? ' · VR' : ''}</small>{work.originals?.length > 0 && <span class="originals">收錄自：{work.originals.map((code, index) => <>{index > 0 && '、'}{codes.has(code) ? <a href={`#w-${code}`}>{code}</a> : code}</>)}</span>}</li>)}</ol></details>}
+  </article>
+</BaseLayout>
+
+<script is:inline>
+  document.querySelectorAll('[data-filmography]').forEach((section) => {
+    const input = section.querySelector('[data-work-search]');
+    input?.addEventListener('input', () => {
+      const query = input.value.trim().toLocaleLowerCase();
+      section.querySelectorAll('li').forEach((item) => { item.hidden = !item.textContent.toLocaleLowerCase().includes(query); });
+      section.querySelectorAll('[data-year]').forEach((year) => { if (query) year.open = true; });
+    });
+  });
+</script>
+
+<style>
+  .performer-works{max-width:72rem;margin:auto}.performer-works input{display:block;width:min(100%,32rem);padding:.7rem;margin:.5rem 0 1rem}.performer-works details{border-top:1px solid #ddd;padding:.6rem 0}.performer-works li{margin:.45rem 0;overflow-wrap:anywhere;font-size:.88rem}.performer-works li[hidden]{display:none}.performer-works small{color:#666}.originals{display:block;color:#555;font-size:.8rem}
+</style>
