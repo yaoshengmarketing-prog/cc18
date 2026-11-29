@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "RKI-770",
-  "review_sha256": "1a8a1feadfa12faf7c4654b2eef90d65af4fc090e0210e4707015d6d5c7a902b",
+  "review_sha256": "ad568b48e09fa44b0908459107b42f9dde2740ca882ae055f48ef9411f564466",
   "selected_thesis": "沙月芽衣出演漫畫改編的後輩女友企劃，來源強調幸福收尾",
   "title_basis": {
     "performer": "沙月芽衣",
@@ -54,6 +54,12 @@
       "basis": "public_source",
       "signal": "data/source-records/RKI-770.json:source_tags,release_date,studio,actress",
       "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁 https://rookie-av.jp/works/detail/rki770；查核日 2026-11-29；官方發售日 2026-10-13；DVD 110 分鐘；監督 九十九究太",
+      "supports": "RKI-770 的官方發售日、DVD 片長與導演。",
       "observation_refs": []
     }
   ],
