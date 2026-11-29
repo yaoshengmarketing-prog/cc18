@@ -3,8 +3,8 @@ id: IPZZ-965
 sourceTitle: "偷窺到兒媳婦出軌做愛，讓枯竭的絕倫性欲再次甦醒。「死之前讓我幹一次」、「我要告訴你老公」被威脅而不得不允許插入的我，在丈夫不在家期間，每天都被討厭的義父用播種時短活塞幹到高潮好幾次。 櫻空桃"
 workTitle: "公公撞見媳婦出軌後的勒索"
 displayShortTitle: "出軌成了勒索把柄"
-title: "出軌是起點，勒索才是這部作品的關鍵"
-seoTitle: "IPZZ-965 櫻空桃｜從出軌到家庭勒索的題材解析"
+title: "IPZZ-965｜婚外情遭義父利用施壓選片評析"
+seoTitle: "IPZZ-965 櫻空桃選片評析｜婚外情遭義父利用施壓"
 socialTitle: "只看 NTR 標籤，會漏掉這部作品的勒索設定"
 titleSignals:
   - "櫻空桃"
@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/i5JXKBxvJcu-800.jpg?v=1793392590
 heroUrl: /media/works/2026/10/IPZZ-965/hero-v1.jpg
 videoUrl: /media/works/2026/10/IPZZ-965/vertical-v1.mp4
-shortReview: "簡介先交代媳婦出軌，再把重點轉向公公以揭露婚外情來施壓。若你想找的是雙方自願的婚外情故事，這個差異比 NTR 標籤更能幫你做決定。"
-editorialAngle: "把簡介裡先後出現的婚外情與性脅迫分開看，說明為什麼兩段關係不能只用同一個題材標籤帶過。"
+shortReview: "IPZZ-965 以婚外情遭義父利用施壓為焦點，適合願意閱讀帶有威脅與家庭秘密設定的讀者；希望避開性脅迫題材的讀者可先避開。"
+editorialAngle: "婚外情遭義父利用施壓；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - AV女優片
@@ -48,9 +48,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫婚外情遭義父利用施壓。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少同演員且可核實的比較對象。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 出軌是起點，勒索才是這部作品的關鍵
+## IPZZ-965｜婚外情遭義父利用施壓選片評析
+
+IPZZ-965 是IDEA POCKET收錄櫻空桃的作品。來源以婚外情遭義父利用施壓作為選片重心，適合願意閱讀帶有威脅與家庭秘密設定的讀者。
 
 ### 同一個秘密，牽出兩種關係
 
@@ -60,6 +75,13 @@ featured: false
 
 如果你是從 NTR 分類找到這部，值得先確認的是自己想看哪一種關係。想看雙方自願的婚外情如何發展，這份簡介給的方向不同：它把重心放在秘密遭人利用後的性脅迫。對想避開這類內容的讀者，光是這項設定就足以做決定。
 
-### 資料來源與材料範圍
+## 適合與避開
 
-本文依據提供的 [CC18 作品頁快照](https://cc18.tv/player.php?uuid=i5JXKBxvJcu&cat=19)，使用人物資料、標籤、標題與公開簡介。未能核讀片商作品頁，沒有足以比較的關聯作品，也未使用影片抽樣。
+- 適合願意閱讀帶有威脅與家庭秘密設定的讀者。
+- 可能不適合希望避開性脅迫題材的讀者。
+
+## 作品資料與出處
+
+若要接著查找櫻空桃的本站收錄，可從[櫻空桃作品頁](/actresses/cc18-tv-actor-16989/)按來源日期對照；本篇的判斷仍以 IPZZ-965 的簡介為準。
+
+IPZZ-965（IPZZ965；ipzz-965）由IDEA POCKET收錄櫻空桃；來源檔日期為 2026-10-30，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=i5JXKBxvJcu&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

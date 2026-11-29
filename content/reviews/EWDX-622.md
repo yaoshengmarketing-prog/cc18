@@ -3,8 +3,8 @@ id: EWDX-622
 sourceTitle: "獨家 處男限定！巨乳產後媽媽的密切哺乳手交 多次暴發的處男肉棒在愛情中初次內射！佳奈 27歳"
 workTitle: "處男限定：かんな面對第一次的請求"
 displayShortTitle: "かんな面對第一次的請求"
-title: "請求落到かんな身上，這個設定才有了懸念"
-seoTitle: "EWDX-622｜かんな面對第一次的請求"
+title: "EWDX-622｜母親角色面對請求的顧慮選片評析"
+seoTitle: "EWDX-622 選片評析｜母親角色面對請求的顧慮"
 socialTitle: "幫忙解決煩惱之後，かんな還會答應什麼？"
 titleSignals:
   - "獨家"
@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/xJXsfl1Z0fE-800.jpg?v=1794098112
 heroUrl: /media/works/2026/11/EWDX-622/hero-v1.jpg
 videoUrl: /media/works/2026/11/EWDX-622/vertical-v1.mp4
-shortReview: "標題把焦點放在處男們，簡介卻以かんな是否接受最後的請求收尾。她沒有再生育計畫的設定，讓這個問題有了具體的選片理由。"
-editorialAngle: "比較來源標題與簡介的重心：前者強調處男限定，後者交代かんな的家庭設定與顧慮，並把她是否答應留作懸念。"
+shortReview: "EWDX-622 以母親角色面對請求的顧慮為焦點，適合想看角色是否接受請求的懸念設定的讀者；只想看題名所列群體而不想處理角色顧慮的讀者可先避開。"
+editorialAngle: "母親角色面對請求的顧慮；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - 巨乳
@@ -49,9 +49,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫母親角色面對請求的顧慮。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少同演員且可核實的比較對象。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 請求落到かんな身上，這個設定才有了懸念
+## EWDX-622｜母親角色面對請求的顧慮選片評析
+
+EWDX-622 是來源片商未列收錄的作品。來源以母親角色面對請求的顧慮作為選片重心，適合想看角色是否接受請求的懸念設定的讀者。
 
 ### 標題說第一次，簡介留下她的決定
 
@@ -61,6 +76,11 @@ featured: false
 
 若只看標題，選片理由主要是題材；讀過簡介後，值得留意的還有かんな如何面對自己的顧慮。這是宣傳設定提出的問題，不能據此判斷成片是否把兩難拍得充分。想知道實際發展、表演或節奏，仍需另看影片。
 
-### 資料來源與材料範圍
+## 適合與避開
 
-本文依據使用者提供的 EWDX-622 作品來源快照；來源頁面為 https://cc18.tv/player.php?uuid=xJXsfl1Z0fE&cat=19 。外部頁面未能開啟，也沒有可核對的同演員、同系列或片商關聯作品，因此判斷限於本作標題、標籤與公開簡介。
+- 適合想看角色是否接受請求的懸念設定的讀者。
+- 可能不適合只想看題名所列群體而不想處理角色顧慮的讀者。
+
+## 作品資料與出處
+
+EWDX-622（EWDX622；ewdx-622）由來源片商未列收錄；來源檔日期為 2026-11-06，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=xJXsfl1Z0fE&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

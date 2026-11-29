@@ -3,8 +3,8 @@ id: ROYD-353
 sourceTitle: "像男孩子一樣像男性友人的女孩，穿著超出想像的成熟內衣，擁有肉感爆乳的完美身材 七海那美"
 workTitle: "七海那美與像哥兒們的女同學"
 displayShortTitle: "哥兒們女同學的關係變調"
-title: "那一夜之後，熟人的相處方式怎麼變？"
-seoTitle: "ROYD-353｜七海那美與像哥兒們的女同學：關係變調的選片角度"
+title: "ROYD-353｜大學同窗關係轉變選片評析"
+seoTitle: "ROYD-353 七海那美選片評析｜大學同窗關係轉變"
 socialTitle: "七海那美這次的故事，從熟人關係變調開始"
 titleSignals:
   - "七海那美"
@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/sbliiXmWx9Z-800.jpg?v=1790709582
 heroUrl: /media/works/2026/09/ROYD-353/hero-v1.jpg
 videoUrl: /media/works/2026/09/ROYD-353/vertical-v1.mp4
-shortReview: "來源簡介先建立毫不拘束的同窗關係，再用一次意外發現推動兩人往後的相處變化。若你想找有明確關係轉折的企劃，這是可辨認的選片理由；實際演出與節奏仍待看成片。"
-editorialAngle: "比較簡介的開頭與結尾：開頭強調兩人像哥兒們般相處，結尾則強調那一夜之後持續改變的關係。編輯判斷落在這段前後差異，不把宣傳敘述寫成已觀看的畫面。"
+shortReview: "ROYD-353 以大學同窗關係轉變為焦點，適合偏好熟識朋友變成戀人的設定的讀者；只想看陌生人初次相遇題材的讀者可先避開。"
+editorialAngle: "大學同窗關係轉變；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - AV女優片
@@ -49,9 +49,22 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫大學同窗關係轉變。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少同演員且可核實的比較對象。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 那一夜之後，熟人的相處方式怎麼變？
+## ROYD-353｜大學同窗關係轉變選片評析
 
 ### 從不用客氣的同窗開始
 
@@ -64,3 +77,14 @@ featured: false
 ### 選片時能確定什麼
 
 如果你對熟人關係變調的故事設定有興趣，這份簡介給了明確理由。至於轉折拍得是否自然、後續關係有多少篇幅，以及實際演出和節奏如何，來源文字都不足以回答。這篇判斷依據公開簡介，沒有使用影片抽樣；提供的 stable ID 關聯作品清單也沒有可比較的作品。
+
+## 適合與避開
+
+- 適合偏好熟識朋友變成戀人的設定的讀者。
+- 可能不適合只想看陌生人初次相遇題材的讀者。
+
+## 作品資料與出處
+
+若要接著查找七海那美的本站收錄，可從[七海那美作品頁](/actresses/cc18-tv-actor-30106/)按來源日期對照；本篇的判斷仍以 ROYD-353 的簡介為準。
+
+ROYD-353（ROYD353；royd-353）由ロイヤル收錄七海那美；來源檔日期為 2026-09-25，日期類型尚待確認。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=sbliiXmWx9Z&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

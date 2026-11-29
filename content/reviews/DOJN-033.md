@@ -3,8 +3,8 @@ id: DOJN-033
 sourceTitle: "獨家 【同人】素人公車妹→ 同人攝影 34"
 workTitle: "Sさん的個人攝影：運動裝與拘束設定"
 displayShortTitle: "Sさん的運動裝個人攝影"
-title: "從日常穿著到拘束，簡介改變了什麼期待？"
-seoTitle: "DOJN-033｜Sさん的個人攝影：運動裝與拘束設定"
+title: "DOJN-033｜白 T、健身裝與拘束的設定轉換選片評析"
+seoTitle: "DOJN-033 Sさん選片評析｜白 T、健身裝與拘束的設定轉換"
 socialTitle: "Sさん的個人攝影，從運動裝轉向拘束設定"
 titleSignals:
   - "Sさん"
@@ -23,8 +23,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/DW45rjmRGaC-800.jpg?v=1793997343
 heroUrl: /media/works/2026/11/DOJN-033/hero-v1.jpg
 videoUrl: /media/works/2026/11/DOJN-033/vertical-v1.mp4
-shortReview: "公開簡介先以白 T 和健身後碰面建立日常印象，再加入運動裝與拘束設定。對選片而言，這比籠統的「素人」標籤更能說明題材方向；實際呈現仍無法由文案判定。"
-editorialAngle: "以同一份簡介中的設定轉換作比較：日常穿著提供人物入口，運動裝增加明確的服裝題材，拘束則改變互動期待。判斷限於公開宣傳內容。"
+shortReview: "DOJN-033 以白 T、健身裝與拘束的設定轉換為焦點，適合先看運動服裝，再看互動設定是否合意的讀者；只尋找單一職業故事的讀者可先避開。"
+editorialAngle: "白 T、健身裝與拘束的設定轉換；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - 素人
@@ -53,9 +53,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫白 T、健身裝與拘束的設定轉換。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少同演員且可核實的比較對象。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 從日常穿著到拘束，簡介改變了什麼期待？
+## DOJN-033｜白 T、健身裝與拘束的設定轉換選片評析
+
+DOJN-033 是來源片商未列收錄Sさん的作品。來源以白 T、健身裝與拘束的設定轉換作為選片重心，適合先看運動服裝，再看互動設定是否合意的讀者。
 
 ### 日常印象怎麼轉成題材線索？
 
@@ -65,6 +80,13 @@ featured: false
 
 簡介後段轉向拘束，與前面的穿著介紹形成另一層差異：選片重點從人物外觀移到互動設定。這能幫讀者確認題材是否合意，但文案沒有提供足夠材料，讓人判斷這段設定在成片中占多少篇幅、又如何拍攝。
 
-### 資料來源與材料範圍
+## 適合與避開
 
-本文依據 [CC18 的作品資料快照](https://cc18.tv/player.php?uuid=DW45rjmRGaC&cat=19) 中的標題、標籤與公開簡介。來源頁此次無法直接開啟；服裝與互動設定的比較是對該份簡介的編輯判斷，未使用影片抽樣，也沒有可核對的同演員或同系列作品可供延伸比較。
+- 適合先看運動服裝，再看互動設定是否合意的讀者。
+- 可能不適合只尋找單一職業故事的讀者。
+
+## 作品資料與出處
+
+若要接著查找Sさん的本站收錄，可從[Sさん作品頁](/actresses/cc18-tv-actor-47076/)按來源日期對照；本篇的判斷仍以 DOJN-033 的簡介為準。
+
+DOJN-033（DOJN033；dojn-033）由來源片商未列收錄Sさん；來源檔日期為 2026-11-05，日期類型尚待確認。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=DW45rjmRGaC&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

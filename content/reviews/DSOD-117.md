@@ -3,8 +3,8 @@ id: DSOD-117
 sourceTitle: "【軟體裸體NTR】～出張瑜伽巨乳講師～在男友面前被玩弄到發瘋，墮落成肉棒依存雌犬的絕望5日間 姬咲華"
 workTitle: "姬咲華的出張瑜伽講師：開店前夕的營業權危機"
 displayShortTitle: "瑜伽講師的開店危機"
-title: "男友為何在場？這部瑜伽講師 NTR 把事業也押上了"
-seoTitle: "DSOD-117 姬咲華｜瑜伽講師 NTR，從開店危機看男友在場的設定"
+title: "DSOD-117｜瑜伽工作室營業權遭威脅選片評析"
+seoTitle: "DSOD-117 姬咲華選片評析｜瑜伽工作室營業權遭威脅"
 socialTitle: "DSOD-117｜工作室將開，男友卻只能在場看著"
 titleSignals:
   - "姬咲華"
@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/6O9pzltkt4k-800.jpg?v=1793115114
 heroUrl: /media/works/2026/10/DSOD-117/hero-v1.jpg
 videoUrl: /media/works/2026/10/DSOD-117/vertical-v1.mp4
-shortReview: "來源簡介讓「開自己的瑜伽工作室」成為角色的明確目標，再以營業權威脅和男友在場的拍攝設定打斷它。這比單看 NTR 標籤更能說明本作的企劃差異；成片如何呈現，仍需觀看才能判斷。"
-editorialAngle: "從宣傳設定中的營業權威脅切入，分析男友在場及退場如何改變讀者對這段 NTR 故事的預期；並與同一演員的 DSOD-074 比較兩份簡介的重心。"
+shortReview: "DSOD-117 以瑜伽工作室營業權遭威脅為焦點，適合能接受職場脅迫與男友在場題材的讀者；希望避開非自願拍攝設定的讀者可先避開。"
+editorialAngle: "瑜伽工作室營業權遭威脅；依來源簡介說明選片取捨。"
 sourceTags:
   - 中出
   - AV女優片
@@ -47,9 +47,24 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介明寫瑜伽工作室營業權遭威脅。"
+  dataCompleteness:
+    score: 6
+    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+  performerDistinctiveness:
+    score: 7
+    reason: "可與 DSOD-074 的來源設定作對照。"
+  tagConsistency:
+    score: 7
+    reason: "設定需結合來源簡介理解，標籤不足以單獨說明取捨。"
 ---
 
-## 男友為何在場？這部瑜伽講師 NTR 把事業也押上了
+## DSOD-117｜瑜伽工作室營業權遭威脅選片評析
+
+DSOD-117 是ダスッ！收錄姬咲華的作品。來源以瑜伽工作室營業權遭威脅作為選片重心，適合能接受職場脅迫與男友在場題材的讀者。
 
 ### 開店前夕，營業權成了籌碼
 
@@ -62,3 +77,18 @@ featured: false
 ### 同一位演員，兩種宣傳重心
 
 [DSOD-074 的來源簡介](https://cc18.tv/player.php?uuid=l2Mlu4hQJ2D&cat=19)強調酷暑房間與身體極限，將作品包裝為紀錄式體驗；[本作來源頁](https://cc18.tv/player.php?uuid=6O9pzltkt4k&cat=19)則先建立工作室、營業權與男友在場的處境。兩者確有相同的人物來源 ID，但沒有共同系列 ID。若你想依宣傳設定選片，本作較值得留意的是事業籌碼如何牽動關係；這是兩份公開簡介的比較，尚非兩部成片的評分。
+
+### 站內對照
+
+[DSOD-074](/works/dsod-074/)：DSOD-074 的來源把姬咲華放進酷暑房間的體驗企劃；本作則先交代工作室目標與營業權威脅。
+
+## 適合與避開
+
+- 適合能接受職場脅迫與男友在場題材的讀者。
+- 可能不適合希望避開非自願拍攝設定的讀者。
+
+## 作品資料與出處
+
+若要接著查找姬咲華的本站收錄，可從[姬咲華作品頁](/actresses/cc18-tv-actor-25186/)按來源日期對照；本篇的判斷仍以 DSOD-117 的簡介為準。
+
+DSOD-117（DSOD117；dsod-117）由ダスッ！收錄姬咲華；來源檔日期為 2026-10-23，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=6O9pzltkt4k&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
