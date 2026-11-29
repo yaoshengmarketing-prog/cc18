@@ -12,7 +12,7 @@ titleVersion: 1
 actress:
   - 糸井瑠花
 releaseDate: 2026-09-05
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: "來源檔原值；FANZA 商品頁另列官方發售日 2026-09-08"
 publishedAt: 2026-09-10
 modifiedAt: 2026-11-29
 studio: "BALTAN＜バルタン＞"
@@ -31,7 +31,7 @@ selectionScores:
     reason: "簡介清楚寫出偷聽、受傷與報復意圖。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期與簡介齊全，片長及來源系列未列。"
+    reason: "來源有演員、片商與簡介；FANZA 商品頁列官方發售日、官方頁片長及導演，系列仍待核。"
   performerDistinctiveness:
     score: 8
     reason: "與 CEMD-889 的約會情境、BBAN-613 的聯誼情境能分辨。"
@@ -82,8 +82,8 @@ BAGR-092 由糸井瑠花演出，片商為 BALTAN＜バルタン＞。來源簡�
 
 ## 適合誰，何時先跳過？
 
-適合想從女友受傷後的決定切入 NTR 題材、或追糸井瑠花不同人物前提的讀者。若需要先知道報復的做法及結局，簡介仍不足；不喜歡伴侶言語貶低與報復設定者也可避開。第一人稱視點與畫質是來源標籤，不能由此推論實際鏡位或版本片長；完整來源標籤見作品資料區。
+適合想從女友受傷後的決定切入 NTR 題材、或追糸井瑠花不同人物前提的讀者。若需要先知道報復的做法及結局，簡介仍不足；不喜歡伴侶言語貶低與報復設定者也可避開。第一人稱視點與畫質是來源標籤，不能由此推論實際鏡位；完整來源標籤見作品資料區。
 
 ## 作品資料與出處
 
-番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期 2026-09-05，尚未核對官方頁；片長未列。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期原值 2026-09-05（類型未標明）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=bagr092/)列官方發售日 2026-09-08、官方頁片長 126 分鐘、導演リリーホワイト；官方系列欄仍待核。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
