@@ -30,7 +30,7 @@ selectionScores:
     reason: "來源介紹二十五歲的美容師清美，從她談起一次不愉快的聯誼與夜店經驗開始。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；本站來源檔有日期但未標明類型，也未列片長版本"
   performerDistinctiveness:
     score: 3
     reason: "來源未列穩定出演者識別，不能按演員建立可靠比較"
@@ -79,4 +79,4 @@ shortBodyReason: "TGBS-003 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-TGBS-003 由來源未列片商收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「Tokyo Girls Bad Night～トーキョーガールズバッドナイト～」。來源檔的日期原值為 2026-09-11，尚未核對官方頁；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=segSfz9is1H&cat=19)及[本站方法](/method/)可供核對。
+TGBS-003 由來源未列片商收錄，出演者：來源未列可核對的演員姓名；來源系列欄記為「Tokyo Girls Bad Night～トーキョーガールズバッドナイト～」。本站來源檔記錄日期為 2026-09-11，未標明日期類型；未列版本片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=segSfz9is1H&cat=19)及[本站方法](/method/)可供核對。
