@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SAME-230",
-  "review_sha256": "9ae1f98c0e219a7437baf64f74cf291b0d73eb13bcee2fe50f752748a6debbb9",
+  "review_sha256": "b07d00c4dc3d79dda2e48d35c02e11a6942c5151232f1b774d5beb5e39e6cb6d",
   "selected_thesis": "以藏匿逃犯與求救受阻辨認本作，再和同演員的債務危機作品比較脅迫來源。",
   "title_basis": {
     "performer": "幸村泉希",
@@ -26,6 +26,12 @@
     ]
   },
   "evidence": [
+    {
+      "basis": "official_source",
+      "signal": "ATTACKERS 官方頁：2026-10-06 發售、DVD 110 分鐘、導演なぎら健造；查核日 2026-11-29",
+      "supports": "正文依官方欄位區分發售日、DVD 片長及導演。",
+      "observation_refs": ["https://attackers.net/works/detail/SAME230"]
+    },
     {
       "basis": "public_source",
       "signal": "data/source-records/SAME-230.json:title",
