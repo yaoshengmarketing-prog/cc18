@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "XVSR-909",
-  "review_sha256": "ff2fe3028c047333e1d62b0f2123f6c333305cc51216168ab0417ac8790676c1",
-  "selected_thesis": "缺新客交代了健身房為何推出特別課程；簡介接著用教練接受再教育、海外教練加入特訓兩種安排，把選片重點放在課程裡的角色變化。",
+  "review_sha256": "26666d547d2753a186726373c198119902dd6a11b6c722c75d4ef1472fa09b75",
+  "selected_thesis": "私人健身房缺新客引出特別課程；教練再教育與海外教練加入，分別提供職務對調和新角色線索。",
   "title_basis": {
     "performer": "桃尻うらら",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "桃尻うらら",
     "presentation_feature": "インストラクター",
-    "editorial_judgment": "從健身房的經營困境切入，對照兩種課程設定，說明它們各自提供什麼選片理由。",
+    "editorial_judgment": "私人健身房缺新客引出特別課程；教練再教育與海外教練加入，分別提供職務對調和新角色線索。",
     "source_keywords": [
       "桃尻うらら",
       "インストラクター",
@@ -40,24 +40,45 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "作品簡介先交代私人健身房缺新客，再引出特別私人訓練。",
-      "supports": "招攬新客是宣傳設定裡推出特別課程的理由。",
+      "signal": "來源簡介：私人健身房因缺乏新客陷入困境。",
+      "supports": "支持特別課程的宣傳起因。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "簡介分別列出認真教練接受再教育，以及海外教練參與特訓。",
-      "supports": "前者讓原本負責指導的教練成為受訓者，後者則引入新的教練角色；兩者是不同的角色安排。",
+      "signal": "來源簡介：認真教練接受再教育。",
+      "supports": "支持指導者轉成受訓者的角色變化。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介：海外教練參與特訓；來源系列欄為インストラクター。",
+      "supports": "支持新角色加入與來源系列名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源演員欄桃尻うらら，簡介稱角色桃尻麗。",
+      "supports": "支持區分演員與角色名稱。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
-    "健身房最後是否招到新客，或經營困境是否有後續發展",
-    "各項課程在成片中的先後、篇幅與銜接方式",
-    "實際畫面、聲音、台詞及表演品質",
-    "本作與同演員或同系列其他作品的差異"
+    "未將宣傳設定寫成實際觀看結果。",
+    "未推定版本片長或來源檔日期類型。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 7,
+    "search_value": 8,
+    "decision_value": 7,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-09T16:00:00.000Z"

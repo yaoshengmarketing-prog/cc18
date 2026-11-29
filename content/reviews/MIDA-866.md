@@ -3,8 +3,8 @@ id: MIDA-866
 sourceTitle: "蝦反弓形！絕頂687次痙攣8167次高潮噴水5926cc絕頂Special 禁欲高潮絕頂 禁慾一個月後24小時不間斷大雞巴FUCK 渡部穗乃"
 workTitle: "渡部ほの的禁慾高潮特別企劃"
 displayShortTitle: "渡部ほの的禁慾企劃"
-title: "從借宿情境到禁慾設定，渡部ほの這次換了選片入口"
-seoTitle: "MIDA-866｜渡部ほの的禁慾企劃與同演員作品比較"
+title: "MIDA-866｜渡部ほの的禁慾企劃"
+seoTitle: "MIDA-866｜渡部ほの禁慾企劃選片評析"
 socialTitle: "渡部ほの這次的賣點，是禁慾後的密集刺激設定"
 titleSignals:
   - "渡部ほの"
@@ -15,7 +15,9 @@ titleVersion: 2
 actress:
   - 渡部ほの
 releaseDate: 2026-11-13
+sourceReleaseDateNote: "來源檔原值，日期類型待確認"
 publishedAt: 2026-11-18
+modifiedAt: 2026-11-29
 studio: "MOODYZ"
 series: "禁欲アクメオーガズム 1カ月焦らされ24時間ぶっ通しデカチンFUCK"
 sourceUrl: https://cc18.tv/player.php?uuid=4hEzkMQNWcH&cat=19
@@ -25,6 +27,20 @@ heroUrl: /media/works/2026/11/MIDA-866/hero-v1.jpg
 videoUrl: /media/works/2026/11/MIDA-866/vertical-v1.mp4
 shortReview: "本作簡介以禁慾一個月後的密集刺激為主軸；若你偏好先有借宿情境與人物關係，可對照渡部ほの演出的《錯過末班車來借宿的女友妹妹》。"
 editorialAngle: "用同演員作品的具體設定差異，說明本作適合哪一種選片期待。"
+shortBodyReason: "官方版本資料和一部同演員作品可比對，但來源未提供可核實的系列關聯；比較集中在兩部企劃前提。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "簡介明示禁慾一個月的企劃前提。"
+  dataCompleteness:
+    score: 8
+    reason: "來源有演員與片商，官方頁另列 DVD 日期及片長。"
+  performerDistinctiveness:
+    score: 8
+    reason: "SNOS-344 的借宿角色關係與本作企劃前提不同。"
+  tagConsistency:
+    score: 6
+    reason: "強度與外形標籤未說明禁慾一個月的具體前提。"
 sourceTags:
   - AV女優片
   - 巨乳
@@ -50,16 +66,18 @@ videoStatus: rendered
 featured: false
 ---
 
-## 從借宿情境到禁慾設定，渡部ほの這次換了選片入口
+## MIDA-866｜渡部ほの的禁慾企劃
 
-### 同一位演員，兩種選片入口
+MIDA-866 由渡部ほの出演，來源片商 MOODYZ。簡介以「禁慾一個月後」作為企劃前提，強調刺激密度；若按明確企劃條件選她的作品，這比原題中堆疊的次數更有用。
 
-《錯過末班車來借宿的女友妹妹》先給渡部ほの一個明確的角色與處境：錯過末班車、前來借宿，並牽涉女友妹妹的關係。本作則把人物關係退到後面，從「禁慾一個月後」的設定出發，以密集刺激作為主要賣點。兩份簡介提供的期待因此不同：前者讓讀者先辨認情境，後者讓讀者先辨認企劃強度。
+## 與借宿題材的選擇差異
 
-### 標題的數字，不能代替觀看判斷
+本站收錄範圍按來源檔日期排列，較早的 [SNOS-344](/works/snos-344/)（2026-09-18）讓渡部ほの演出錯過末班車、前來借宿的女友妹妹；本作來源檔日期是 2026-11-13，簡介轉為禁慾條件下的企劃。想先辨認人物關係可看前者；偏好由企劃規則決定題材則選本作。兩者同由渡部ほの出演，但片商不同，不能當作同系列。
 
-本作標題堆疊次數與容量，目的在於強化「不斷累積」的印象。選片時更可靠的區別，仍是它公開提出的禁慾設定，而非把那些數字當作已核實的成片紀錄。若你想找有清楚角色關係的題材，關聯作品的借宿設定更直接；若你想看渡部ほの如何被放進強度導向的企劃，本作較切題。
+## 標題數字與系列欄的取捨
 
-### 資料來源與材料範圍
+原題列出大量次數與容量，並非獨立核實的成片統計。來源檔有系列名稱，MOODYZ 官方單作頁的系列欄未列；因此只保留來源系列原值，不把它當成已核實的官方系列關係。若想依[渡部ほの作品](/actresses/cc18-tv-actor-52513/)比較，可先區分上述兩種前提，再參考[選片方法](/method/)核查資訊層級。
 
-本文依據<a href="https://cc18.tv/player.php?uuid=4hEzkMQNWcH&amp;cat=19">本作來源資料</a>及<a href="https://cc18.tv/player.php?uuid=u1u4I3sQ7N&amp;cat=19">同演員關聯作品來源資料</a>中已核對的標題、人物關係與公開簡介。比較的是宣傳設定與選片意義，未使用影片抽樣。
+## 作品資料與出處
+
+番號 MIDA-866（MIDA866、mida-866、mida866）。來源檔日期 2026-11-13，日期類型待確認；MOODYZ [官方作品頁](https://moodyz.com/works/detail/MIDA866)列 DVD 發售日 2026-11-17、DVD 片長 160 分鐘及導演赤井彗星。演員渡部ほの，來源系列名稱與完整原題、標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=4hEzkMQNWcH&cat=19)；選片資料評分依公開資料評估，不代表觀看品質。

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DLDSS-562",
-  "review_sha256": "842521e41f6e4f3805964d153d9a5683b5e646756eae6cd591917fc69cbe82da",
+  "review_sha256": "cfd161c850365bfd5163ff90c6d1236a81a293980c117f71481084efae1ea0ba",
   "selected_thesis": "本作的選片角度是疫苗計畫的反轉：研究者以為掌握了剛感染的愛，來源簡介卻讓她逐漸成為研究所無法控制的變數。",
   "title_basis": {
     "performer": "叶愛",
@@ -55,6 +55,12 @@
       "signal": "經 stable 人物 ID 核對的 DLDSS-546 同由叶愛演出；其來源簡介以市民泳池及同學之間的爭奪為主要衝突。來源：https://cc18.tv/player.php?uuid=tB01UfBI2dk&cat=19",
       "supports": "兩作可以比較宣傳重心，但沒有共同系列的依據。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔列叶愛與 dahlia，系列欄為空，來源日期為 2026-11-01。",
+      "supports": "可識別演員、片商與來源日期，不能推定官方系列或日期類型。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -62,7 +68,18 @@
     "未推測叶愛的真實經歷、演出表現，或研究所場面的畫面、聲音與台詞。",
     "未將同演員的兩部作品說成同一系列或相連故事。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-04T16:00:00.000Z"

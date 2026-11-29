@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DSOD-109",
-  "review_sha256": "1fde7001733d8c74fa3e7370cebdf544741dca71ced68bb7a7cd5ac27dbc5a4a",
+  "review_sha256": "ce23f749cf664038856989a0e7ea8c602c2325c919736554843c174a50f23fa4",
   "selected_thesis": "兩作的具體差異在於人物行動的起因：本作由怜奈主動推進關係，DSOD-078 則由他人的報復計畫介入她的人格與行為。這能區分題材期待，不能據此判斷表演或敘事品質。",
   "title_basis": {
     "performer": "桃園怜奈",
@@ -17,24 +17,24 @@
         "source_field": "title"
       },
       {
-        "type": "series",
-        "value": "人妻ギャルの授業参観日の誘惑。「お前の母ちゃん、エロすぎじゃ",
-        "source_field": "series"
+        "type": "setting",
+        "value": "人妻・主婦",
+        "source_field": "source_tags"
       },
       {
         "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "value": "HD",
+        "source_field": "source_tags"
       }
     ],
     "primary_theme": "桃園怜奈",
-    "presentation_feature": "人妻辣妹的教學參觀日誘惑",
+    "presentation_feature": "家長參觀日",
     "editorial_judgment": "以非露骨的宣傳文本比較，辨識角色行動與故事機關的差異。",
     "source_keywords": [
       "桃園怜奈",
       "人妻辣妹的教學參觀日誘惑",
-      "人妻ギャルの授業参観日の誘惑。「お前の母ちゃん、エロすぎじゃ",
-      "高畫質"
+      "人妻・主婦",
+      "HD"
     ]
   },
   "evidence": [
@@ -55,6 +55,14 @@
       "signal": "提供的關聯資料確認兩作皆由桃園怜奈演出，並非同系列。",
       "supports": "比較建立在同演員的不同角色設定，不能解讀為系列演變。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "ダスッ！官方作品頁列 DVD 発売日 2026-10-13、DVD 120 分鐘及監督三島六三郎。",
+      "supports": "官方版本資訊與來源檔 2026-10-09 分列，來源日期類型待確認。",
+      "observation_refs": [],
+      "source_url": "https://dasdas.jp/works/detail/dsod109",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [
@@ -64,7 +72,18 @@
     "未評定成片節奏、故事密度、表演品質或攝影風格。",
     "未將來源系列名稱當成作品日文原題。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-08T16:00:00.000Z"

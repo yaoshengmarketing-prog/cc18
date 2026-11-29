@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "CAWB-032",
-  "review_sha256": "e615614638c6cffa517376dfc99bdf597993b4800522839f8c779f71cef590bd",
-  "selected_thesis": "CAWB-032 的可追溯優勢在於白花にあ與「白花仁愛」這個來源概念，加上中出等直接題材標籤；在缺乏已驗證劇情資訊的前提下，最合理的選片定位是概念展示型，而非故事驅動型。",
+  "review_sha256": "1b229f01d245e3a5d5bda16da2474b8adb66c9ba3b4a1d58d10567180948f5bd",
+  "selected_thesis": "來源標題與簡介都明確以女僕角色為主，簡介以她對主人的依戀描述人物；白花にあ的顯示名不能由來源標題「白花仁愛」倒推。",
   "title_basis": {
     "performer": "白花にあ",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "白花にあ",
     "presentation_feature": "白花仁愛",
-    "editorial_judgment": "以公開可追溯的資訊來看，CAWB-032 的辨識核心不是已知劇情，而是白花にあ、來源標題中的「白花仁愛」概念，以及中出等明確題材標籤；因此更適合從角色包裝與企劃展示感來判斷選片價值。",
+    "editorial_judgment": "辨清女僕與主人關係、來源標題別名和演員正式顯示名，避免把成人標籤當故事。",
     "source_keywords": [
       "白花にあ",
       "白花仁愛",
@@ -39,34 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "「白花仁愛」是目前最能區分本作的來源概念，應作為標題與評論主軸，而不是被通用熱門標籤取代。",
       "basis": "public_source",
-      "signal": "白花仁愛"
+      "signal": "來源標題明寫女僕，來源簡介反覆以女僕與主人稱呼人物。",
+      "supports": "支持女僕與主人作為核心關係。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "已知演員為白花にあ，這使作品具備明確的演員導向入口，適合以演員辨識度作為選片起點。",
       "basis": "public_source",
-      "signal": "白花にあ"
+      "signal": "來源演員欄為白花にあ，標題末尾另有「白花仁愛」。",
+      "supports": "支持保留核准演員顯示名，不從來源標題倒推姓名。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤含「中出」「顏射」與 topic_elements 的「噴精」，顯示成人題材訴求直接，足以構成主要選片題材。",
       "basis": "public_source",
-      "signal": "中出"
-    },
-    {
-      "observation_refs": [],
-      "supports": "creative_seed_brief 的 source_concepts 另摘出「女僕」且標示來自 title，可作為角色包裝概念使用，但不足以延伸成已驗證的具體場景描述。",
-      "basis": "public_source",
-      "signal": "女僕"
-    },
-    {
-      "observation_refs": [],
-      "supports": "relationship、setting、premise 等欄位皆未提供具體內容，因此比起劇情密度高的作品，這部更合理地被視為概念與標籤先行的展示型企劃。",
-      "basis": "public_source",
-      "signal": "展示型企劃"
+      "signal": "簡介集中描述女僕對主人的依戀，未提供其他人物或情節轉折。",
+      "supports": "支持對故事資訊的有限判斷。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -76,7 +64,18 @@
     "未宣稱任何鏡位、聲音、剪輯、表情、演技或身體語言表現。",
     "未宣稱作品有特定場景地點、對話設計或角色主導權變化。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-02T16:00:00.000Z"

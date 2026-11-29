@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "EKDV-834",
-  "review_sha256": "1114827e121ced39116e10324ce7dc04a99bce09c2789c626c3e4ff61008566f",
+  "review_sha256": "cbf5b05a6e00fcac5f22223ea0768f75c7abbc45091cb0a374fbdd394ca37b61",
   "selected_thesis": "本作的選片線索是「認真委員長」的表裡反差；與同演員另一部從逃課切入的作品相比，兩者雖都談違規，人物設定的起點不同。",
   "title_basis": {
     "performer": "佐々倉ひより",
@@ -49,6 +49,12 @@
       "signal": "關聯作品簡介以逃課被繼父發現，以及隨後的懲罰作為情節起點。",
       "supports": "同演員作品使用校園規範的方式不同：關聯作品從已發生的違規展開。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列眼鏡、傲嬌、學生服，簡介寫班級委員長。",
+      "supports": "人物反差有來源支持；標籤及校園詞不能推定高中身分或年齡。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -56,7 +62,18 @@
     "未推論實際表演、鏡位、節奏或成片品質。",
     "未將系列名稱當作本作原題。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 10,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-27T16:00:00.000Z"
