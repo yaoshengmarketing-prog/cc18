@@ -21,7 +21,7 @@ coverUrl: https://cc18.tv/preview/80/b/feECIDnn9a7-800.jpg?v=1788640714
 heroUrl: /media/works/2026/09/UMAN-013/hero-v1.jpg
 videoUrl: /media/works/2026/09/UMAN-013/vertical-v1.mp4
 shortReview: "本作以「禁斷義父NTR」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "藤沢麗央的企劃呈現與觀看取向"
+editorialAngle: "同住家庭裡的秘密被義父用來要脅"
 sourceTags:
   - 中出
   - AV女優片

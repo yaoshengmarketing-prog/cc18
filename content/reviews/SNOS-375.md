@@ -19,8 +19,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/4UVnAnTSfJ-800.jpg?v=1789785554
 heroUrl: /media/works/2026/09/SNOS-375/hero-v1.jpg
 videoUrl: /media/works/2026/09/SNOS-375/vertical-v1.mp4
-shortReview: "本作以「一見面就拉開拉鍊」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "夏生なつ的企劃呈現與觀看取向"
+shortReview: "夏生なつ飾演的租借女友越過約會約定；來源以樓梯間與餐廳說明這段關係的破界設定。"
+editorialAngle: "租借約會由委託關係轉為越界情境，從服務約定與兩個場域判斷題材。"
 sourceTags:
   - AV女優片
   - 口交
