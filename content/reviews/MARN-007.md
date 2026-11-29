@@ -2,10 +2,10 @@
 id: MARN-007
 sourceTitle: "阿紐 三木環奈"
 workTitle: "三木環奈《阿紐》印象寫真"
-title: "三木環奈的自然感，為什麼要與成熟氣質擺在一起？"
+title: "MARN-007｜三木環奈的自然感，為什麼要與成熟氣質擺在一起？"
 displayShortTitle: "三木環奈《阿紐》"
 seoTitle: "MARN-007 三木環奈《阿紐》印象寫真"
-socialTitle: "MARN-007 三木環奈《阿紐》印象寫真"
+socialTitle: "MARN-007｜MARN-007 三木環奈《阿紐》印象寫真"
 titleSignals:
   - "三木環奈"
   - "アニュー"
@@ -23,6 +23,20 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/yGxJ918sYcJ-800.jpg?v=1793219792
 shortReview: "來源把三木環奈放進《阿紐／アニュー》系列，並以「天真」與「成熟」的形象反差介紹她；這個宣傳切角，比未交代的劇情更值得先看清楚。"
 editorialAngle: "來源以三木環奈的自然感與成熟韻味並置，讓《阿紐》這次印象寫真的人物形象對照成為選片重點；這是宣傳建立的期待，不是成片觀察。"
+shortBodyReason: "印象寫真的公開介紹集中在人物形象對照，沒有可核對的故事或影像細節可再展開。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介支持本篇的選片切角：來源以三木環奈的自然感與成熟韻味並置，讓《阿紐》這次印象寫真的人物形象對照成為選片重點；這是宣傳建立的期待，不是成片觀察。"
+  dataCompleteness:
+    score: 7
+    reason: "來源列有日期、演員與系列；已核實版本片長未見。"
+  performerDistinctiveness:
+    score: 7
+    reason: "三木環奈有署名；可與本站相關作品對照公開前提。"
+  tagConsistency:
+    score: 7
+    reason: "來源有 5 項標籤，情節判斷仍以簡介為準。"
 sourceTags:
   - AV女優片
   - 印象寫真
@@ -41,7 +55,7 @@ videoStatus: pending
 featured: false
 ---
 
-## 三木環奈的自然感，為什麼要與成熟氣質擺在一起？
+## MARN-007｜三木環奈的自然感，為什麼要與成熟氣質擺在一起？
 
 來源介紹三木環奈時，把不設防的自然感與成熟韻味放在同一段話裡。兩種形容詞看似拉扯，卻很適合用來介紹一部以她為中心的印象寫真：讀者先被熟悉的親近感帶進來，接著期待看到不同的一面。
 
@@ -56,3 +70,7 @@ featured: false
 <p>來源名稱、演員、系列、標籤與公開簡介。形象對照的選片意義是本站編輯判斷；沒有影片抽樣。</p>
 </div>
 </details>
+
+## 作品資料與核對
+
+番號 MARN-007（另可搜尋 MARN007、marn-007）；來源原題「阿紐 三木環奈」。來源演員署名：三木環奈；片商：マーレーインターナショナル；系列欄：アニュー；來源檔日期：2026-10-29（日期類型待確認）。來源未提供已核實版本的片長。來源原文標籤：AV女優片、印象寫真、720p、HD、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yGxJ918sYcJ&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-41927/)與[編輯方法](/method/)。

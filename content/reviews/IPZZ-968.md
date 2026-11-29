@@ -3,9 +3,9 @@ id: IPZZ-968
 sourceTitle: "熱愛無套與騎乘位的辣妹，為了陰角絕倫大雞巴今天也賴在隔壁家不走 西宮夢"
 workTitle: "西宮夢與賴在隔壁的辣妹"
 displayShortTitle: "賴在隔壁的辣妹"
-title: "從噪音抱怨到反覆登門，鄰居關係怎麼轉向？"
+title: "IPZZ-968｜從噪音抱怨到反覆登門，鄰居關係怎麼轉向？"
 seoTitle: "IPZZ-968｜西宮夢的鄰居辣妹為何反覆登門？"
-socialTitle: "她原本是來抱怨噪音的：西宮夢的鄰居設定"
+socialTitle: "IPZZ-968｜她原本是來抱怨噪音的：西宮夢的鄰居設定"
 titleSignals:
   - "西宮夢"
   - "熱愛無套與騎乘位的辣妹"
@@ -25,6 +25,20 @@ heroUrl: /media/works/2026/11/IPZZ-968/hero-v1.jpg
 videoUrl: /media/works/2026/11/IPZZ-968/vertical-v1.mp4
 shortReview: "西宮夢演出的鄰居先因噪音登門，後來又屢次找理由來訪。公開簡介交代了關係轉向與重複相處的設定，適合想從人物互動切入選片的讀者。"
 editorialAngle: "比較同一份簡介的開場與後續設定：前者是帶著怒氣的鄰居衝突，後者是她主動回訪。這個轉變提供了比題材標籤更具體的選片線索。"
+shortBodyReason: "來源只交代初次抱怨與反覆來訪的關係轉向，未說明每次相處如何拍攝。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介支持本篇的選片切角：比較同一份簡介的開場與後續設定：前者是帶著怒氣的鄰居衝突，後者是她主動回訪。這個轉變提供了比題材標籤更具體的選片線索。"
+  dataCompleteness:
+    score: 6
+    reason: "來源列有日期、演員與未列系列；已核實版本片長未見。"
+  performerDistinctiveness:
+    score: 5
+    reason: "西宮夢有署名；目前沒有足夠的同演員比較資料。"
+  tagConsistency:
+    score: 7
+    reason: "來源有 9 項標籤，情節判斷仍以簡介為準。"
 sourceTags:
   - 中出
   - AV女優片
@@ -51,7 +65,7 @@ videoStatus: rendered
 featured: false
 ---
 
-## 從噪音抱怨到反覆登門，鄰居關係怎麼轉向？
+## IPZZ-968｜從噪音抱怨到反覆登門，鄰居關係怎麼轉向？
 
 ### 一次抱怨，怎麼變成反覆來訪？
 
@@ -63,4 +77,8 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據提供的 [CC18 作品頁來源快照](https://cc18.tv/player.php?uuid=awHWydlm2C&cat=19)。外部頁面未能開啟，也沒有影片抽樣；關係轉向及其選片意義是根據快照簡介所作的編輯判斷。
+本文依據提供的 [CC18 作品頁來源快照](https://cc18.tv/player.php?uuid=awHWydlm2C&cat=19)。沒有影片抽樣；關係轉向及其選片意義是根據快照簡介所作的編輯判斷。
+
+## 作品資料與核對
+
+番號 IPZZ-968（另可搜尋 IPZZ968、ipzz-968）；來源原題「熱愛無套與騎乘位的辣妹，為了陰角絕倫大雞巴今天也賴在隔壁家不走 西宮夢」。來源演員署名：西宮夢；片商：IDEA POCKET；系列欄：來源未列系列；來源檔日期：2026-11-06（日期類型待確認）。來源未提供已核實版本的片長。來源原文標籤：中出、AV女優片、騎乘位、癡女、辣妹、大屌、720p、独占配信、HD。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=awHWydlm2C&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-13288/)與[編輯方法](/method/)。
