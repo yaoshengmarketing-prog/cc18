@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/PmF3s9aC-800.jpg?v=1789501235
 heroUrl: /media/works/2026/09/HAWA-386/hero-v1.jpg
 videoUrl: /media/works/2026/09/HAWA-386/vertical-v1.mp4
-shortReview: "本作以「幫自墮落的我處理性慾」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "熟れたおばさん肉オナホに発射し放題！！的企劃呈現與觀看取向"
+shortReview: "年長已婚女性照顧生活散漫的大學生，關係後來擴及他的朋友；偏好一對一伴侶故事的人可先留意這點。"
+editorialAngle: "年長已婚女性以照顧介入大學生生活，關係後續擴及男方朋友"
 
 selectionScores:
   topicClarity:

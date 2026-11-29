@@ -21,8 +21,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/segSfz9is1H-800.jpg?v=1789173324
 heroUrl: /media/works/2026/09/TGBS-003/hero-v1.jpg
 videoUrl: /media/works/2026/09/TGBS-003/vertical-v1.mp4
-shortReview: "本作以「獨家」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "Tokyo Girls Bad Night～トーキョーガール的企劃呈現與觀看取向"
+shortReview: "美容師清美談起不愉快的聯誼與夜店經驗後，敘述者邀她回家；想看訪談轉向私下互動可留意，介意以負面回憶推進關係則可略過。"
+editorialAngle: "美容師清美的夜店回憶帶出私下邀約；選片取捨在於是否接受以負面經驗推進關係的設定"
 
 selectionScores:
   topicClarity:

@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/yTeg7p2pU3n-800.jpg?v=1788842255
 heroUrl: /media/works/2026/09/DLDSS-534/hero-v1.jpg
 videoUrl: /media/works/2026/09/DLDSS-534/vertical-v1.mp4
-shortReview: "本作以「人妻秘書」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "美乃雀的企劃呈現與觀看取向"
+shortReview: "美乃雀飾演的員工在職場受挫、被丈夫冷落後獲社長提拔為秘書；想看職場認可與婚姻失衡交錯的關係轉折，可選本作。"
+editorialAngle: "社長提拔受冷落的員工為秘書，職場認可與婚姻失衡交錯的關係轉折"
 selectionScores:
   topicClarity:
     score: 8

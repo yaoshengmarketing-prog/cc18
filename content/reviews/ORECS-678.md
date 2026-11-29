@@ -21,8 +21,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/2BrRC9GI01-800.jpg?v=1789511812
 heroUrl: /media/works/2026/09/ORECS-678/hero-v1.jpg
 videoUrl: /media/works/2026/09/ORECS-678/vertical-v1.mp4
-shortReview: "本作以「獨家」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "素人企劃的企劃呈現與觀看取向"
+shortReview: "出差飯店裡的上司與新人女員工同房，監控形式還加入獎金任務；若不願看職場壓力與報酬誘導，應略過。"
+editorialAngle: "出差飯店的監控與獎金任務交織；不願看職場壓力和報酬誘導者應略過"
 
 selectionScores:
   topicClarity:

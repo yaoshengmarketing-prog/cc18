@@ -21,8 +21,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/lh6cHkGtE5L-800.jpg?v=1789288831
 heroUrl: /media/works/2026/09/SKMJ-788/hero-v1.jpg
 videoUrl: /media/works/2026/09/SKMJ-788/vertical-v1.mp4
-shortReview: "本作以「賞金就越高」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "絶倫デカチン連続射精チャレンジ対決ww的企劃呈現與觀看取向"
+shortReview: "江之島的雙人比基尼企劃以完成次數連動賞金；來源未列可核對的出演者姓名，適合按挑戰形式選片。"
+editorialAngle: "江之島賞金挑戰適合按競賽規則選片；想追具名出演者或單一主線者可避開"
 
 selectionScores:
   topicClarity:
