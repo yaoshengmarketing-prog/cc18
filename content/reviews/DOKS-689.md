@@ -62,7 +62,7 @@ selectionScores:
     reason: "來源描述人事部長發現員工在公司外兼職，利用她們害怕被開除的處境施壓，並加入藥物設定。"
   dataCompleteness:
     score: 6
-    reason: "來源日期為 2026 年 9 月 1 日，片商 OFFICE K’S，系列與片長未列。"
+    reason: "來源日期為 2026 年 9 月 1 日，片商 OFFICE K’S，商品頁列 155 分鐘片長。"
   performerDistinctiveness:
     score: 6
     reason: "同日發行的DOKS-690也是 OFFICE K’S 的多演員企劃，但來源主張是參與者主動提供服務，沒有本作的人事部長與解僱威脅。"
@@ -77,7 +77,7 @@ DOKS-689 由 OFFICE K’S 發行，演員欄列泉莉音、川栄結愛、新田
 
 ## 可核對的資料
 
-來源日期為 2026 年 9 月 1 日，片商 OFFICE K’S，系列與片長未列。六位演員是來源正式關係欄的名單，但簡介沒有逐人分配角色或說明各自的故事，因此不能替任何一位編造情節。來源標籤含職場、藥物與羞辱等題材線索，完整清單保留於作品資料區；原始標題亦在該區，不在正文重述成人行為細節。[來源作品頁](https://cc18.tv/player.php?uuid=34BFSlkkqfh&cat=19)可查證。DOKS689、doks-689、doks689 均是 DOKS-689 的番號變體。
+來源日期為 2026 年 9 月 1 日，片商 OFFICE K’S，來源檔未列系列與片長；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_139doks689/)列發售日 2026-09-01、片長 155 分鐘、導演 HAM.the MC。六位演員是來源正式關係欄的名單，但簡介沒有逐人分配角色或說明各自的故事，因此不能替任何一位編造情節。來源標籤含職場、藥物與羞辱等題材線索，完整清單保留於作品資料區；原始標題亦在該區，不在正文重述成人行為細節。[來源作品頁](https://cc18.tv/player.php?uuid=34BFSlkkqfh&cat=19)可查證。DOKS689、doks-689、doks689 均是 DOKS-689 的番號變體。
 
 ## 同片商作品的選擇
 

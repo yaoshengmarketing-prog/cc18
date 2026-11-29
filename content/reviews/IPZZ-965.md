@@ -54,7 +54,7 @@ selectionScores:
     reason: "來源簡介明寫婚外情遭義父利用施壓。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；片商官方頁列發售日與 DVD 版本片長。"
   performerDistinctiveness:
     score: 5
     reason: "缺少同演員且可核實的比較對象。"
@@ -84,4 +84,4 @@ IPZZ-965 是IDEA POCKET收錄櫻空桃的作品。來源以婚外情遭義父利
 
 若要接著查找櫻空桃的本站收錄，可從[櫻空桃作品頁](/actresses/cc18-tv-actor-16989/)按來源日期對照；本篇的判斷仍以 IPZZ-965 的簡介為準。
 
-IPZZ-965（IPZZ965；ipzz-965）由IDEA POCKET收錄櫻空桃；來源檔日期為 2026-10-30，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=i5JXKBxvJcu&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+IPZZ-965（IPZZ965；ipzz-965）由IDEA POCKET收錄櫻空桃；來源檔記錄日期為 2026-10-30；[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ965)列發售日為 2026-11-03、DVD 版本片長 120 分鐘、導演為U吉。本站來源檔未列系列。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=i5JXKBxvJcu&cat=19)、[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ965)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

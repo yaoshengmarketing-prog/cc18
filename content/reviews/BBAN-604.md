@@ -52,7 +52,7 @@ selectionScores:
     reason: "來源簡介明寫為掩蓋過去而維持辣妹形象。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；片商官方頁列發售日與 DVD 版本片長。"
   performerDistinctiveness:
     score: 5
     reason: "缺少同演員且可核實的比較對象。"
@@ -82,4 +82,4 @@ BBAN-604 由ビビアン收錄響蓮與北岡果林。來源簡介先寫蓮原�
 
 若要接著查找響蓮的本站收錄，可從[響蓮作品頁](/actresses/cc18-tv-actor-28211/)按來源日期對照；本篇的判斷仍以 BBAN-604 的簡介為準。
 
-BBAN-604（BBAN604；bban-604）由ビビアン收錄響蓮、北岡果林；來源檔日期為 2026-09-04，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=sJlm_yaFe37&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+BBAN-604（BBAN604；bban-604）由ビビアン收錄響蓮、北岡果林；來源檔記錄日期為 2026-09-04；[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN604)列發售日為 2026-09-08、DVD 版本片長 140 分鐘、導演為三島六三郎。本站來源檔未列系列。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=sJlm_yaFe37&cat=19)、[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN604)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

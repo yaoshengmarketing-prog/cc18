@@ -78,4 +78,4 @@ jet映像簡介詳述葉山與星野兩家住同樓層，均有五年婚姻與�
 
 ## 作品資料與出處
 
-番號亦可寫作 NGOD358。來源檔日期 2026-09-04，尚未核對官方頁；演員：葉山小百合；片商：jet映像；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=lwmVXstpV2g&cat=19)，查核方法見[本站說明](/method/)。
+番號亦可寫作 NGOD358。來源檔日期 2026-09-04，[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ngod358/)列發售日 2026-09-08、片長 140 分鐘；演員：葉山小百合；片商：jet映像；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=lwmVXstpV2g&cat=19)，查核方法見[本站說明](/method/)。
