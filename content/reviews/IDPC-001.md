@@ -30,7 +30,7 @@ selectionScores:
     reason: "大原伶菜的出道作品被放在 IDEA POCKET 的 First Impression 企劃中，來源標為第 196 位。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；官方頁已列版本片長，來源檔日期仍按原值保留"
   performerDistinctiveness:
     score: 6
     reason: "大原伶菜為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,4 @@ shortBodyReason: "IDPC-001 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-IDPC-001 由IDEA POCKET收錄，出演者：大原伶菜；來源系列欄記為「First Impression」。來源檔的日期原值為 2026-10-30，官方發售日 2026-11-03；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=AcYoIVpyU6B&cat=19)及[本站方法](/method/)可供核對。
+IDPC-001 由IDEA POCKET收錄，出演者：大原伶菜；來源系列欄記為「First Impression」。來源檔的日期原值為 2026-10-30，官方發售日 2026-11-03；官方DVD片長 150 分鐘；官方導演署名 嵐山みちる。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=AcYoIVpyU6B&cat=19)及[本站方法](/method/)可供核對。
