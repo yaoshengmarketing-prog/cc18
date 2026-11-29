@@ -29,7 +29,7 @@ selectionScores:
     reason: "來源簡介寫明上司取得時間停止哨子，並用它騷擾員工。"
   dataCompleteness:
     score: 8
-    reason: "官方頁列發售日、DVD 片長與導演；來源檔日期性質尚未核實。"
+    reason: "官方頁列發售日、DVD 片長與導演；本站來源檔日期比官方發售日早四天。"
   performerDistinctiveness:
     score: 8
     reason: "SNOS-434 由初美なのか飾演主動邀約的理科女，本片則是受上司侵擾的員工。"
@@ -77,4 +77,4 @@ S1 Style 的 SNOS-393 由初美なのか出演。來源簡介寫明員工菜乃�
 
 ## 作品資料與出處
 
-本站來源檔記錄 2026-09-18，日期性質尚未核實。[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS393)列官方發售日 2026-09-22、DVD 版片長 120 分鐘及導演タイガー小堺。原始標題、演員、片商及完整標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=agGUzKVf8&cat=19)可核對故事前提。評析方法見[編輯方法](/method/)。
+本站來源檔日期為 2026-09-18，比官方發售日早四天；來源檔未標示發行類型。[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS393)列官方發售日 2026-09-22、DVD 版片長 120 分鐘及導演タイガー小堺。原始標題、演員、片商及完整標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=agGUzKVf8&cat=19)可核對故事前提。評析方法見[編輯方法](/method/)。
