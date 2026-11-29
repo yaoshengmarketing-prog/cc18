@@ -28,7 +28,7 @@
     "exclusions:test": "node --test tests/exclusions.test.mjs",
     "exclusions:postbuild": "node scripts/validate-exclusions-postbuild.mjs",
     "topic:test": "node --test tests/topic-catalog.test.mjs",
-    "validate": "npm run exclusions:test && npm run registry:validate && npm run content:validate && npm run taxonomy:test && npm run topic:test && npm run workflow:test && npm run editorial:policy:test && npm run source:test && npm run series:test && npm run evidence:test && npm run localization:test && npm run catalog-search:test && npm run media:test && npm run domain:test && npm run bridge:test && npm run worker:test && npm run discovery:test && npm run d1:test && npm run canary:test && npm run r2:auth:test && npm run editorial:provider:test && npm run editorial:safety:test && npm run editorial:local-source:test && npm run editorial:normalization:test && npm run editorial:qa-rules:test && npm run editorial:search:test && npm run image:provider:test && npm run video:props:test && npm run movie-cards:test && npm run publisher:test && npm run build && npm run evidence:postbuild && npm run movie-cards:postbuild && npm run catalog-search:postbuild && npm run exclusions:postbuild",
+    "validate": "npm run exclusions:test && npm run registry:validate && npm run content:validate && npm run taxonomy:test && npm run topic:test && npm run workflow:test && npm run editorial:policy:test && npm run source:test && npm run lastmod:test && npm run series:test && npm run evidence:test && npm run localization:test && npm run catalog-search:test && npm run media:test && npm run domain:test && npm run bridge:test && npm run worker:test && npm run discovery:test && npm run d1:test && npm run canary:test && npm run r2:auth:test && npm run editorial:provider:test && npm run editorial:safety:test && npm run editorial:local-source:test && npm run editorial:normalization:test && npm run editorial:qa-rules:test && npm run editorial:search:test && npm run image:provider:test && npm run video:props:test && npm run movie-cards:test && npm run publisher:test && npm run build && npm run evidence:postbuild && npm run movie-cards:postbuild && npm run catalog-search:postbuild && npm run exclusions:postbuild",
     "taxonomy:test": "node --test tests/tag-taxonomy-v3.test.mjs tests/topic-elements.test.mjs",
     "workflow:test": "node --test tests/agent-workflow.test.mjs tests/github-canary-workflow.test.mjs tests/editorial-draft-canary.test.mjs tests/editorial-rehydrate.test.mjs tests/recover23-source-binding.test.mjs tests/search-content-source-hash.test.mjs tests/editorial-missing-recovery.test.mjs",
     "editorial:policy:test": "node --test tests/editorial-policy-v3.test.mjs tests/editorial-knowledge.test.mjs",
@@ -98,7 +98,9 @@
     "movie-cards:postbuild": "node scripts/validate-movie-master-preview.mjs",
     "publisher:test": "node --test tests/publisher.test.mjs tests/publish-waves.test.mjs tests/source-preflight.test.mjs",
     "load:synthetic": "node scripts/load/synthetic-queue.mjs",
-    "publish:d1:process-one": "node scripts/publish/process-d1-one.mjs"
+    "publish:d1:process-one": "node scripts/publish/process-d1-one.mjs",
+    "lastmod:refresh": "node scripts/editorial/refresh-work-lastmod.mjs",
+    "lastmod:test": "node --test tests/work-lastmod.test.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "latest",
