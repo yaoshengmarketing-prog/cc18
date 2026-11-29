@@ -3,9 +3,9 @@ id: BOKD-322
 sourceTitle: "AV出道 我看起來這樣但其實有雞巴。神樂由良"
 workTitle: "神楽ゆら的男娘出道作"
 displayShortTitle: "神楽ゆら的出道介紹"
-title: "從系列反差到出道形象：神楽ゆら這次如何被介紹？"
+title: "BOKD-322｜從系列反差到出道形象：神楽ゆら這次如何被介紹？"
 seoTitle: "BOKD-322｜神楽ゆら的出道形象與系列反差設定"
-socialTitle: "神楽ゆら的出道作，宣傳重點放在哪裡？"
+socialTitle: "BOKD-322｜神楽ゆら的出道作，宣傳重點放在哪裡？"
 titleSignals:
   - "神楽ゆら"
   - "AV出道"
@@ -25,6 +25,20 @@ heroUrl: /media/works/2026/11/BOKD-322/hero-v1.jpg
 videoUrl: /media/works/2026/11/BOKD-322/vertical-v1.mp4
 shortReview: "系列名稱先提出外貌反差，本作再以「出道作」與文靜到大膽的形象轉換介紹神楽ゆら。想認識這位演員的讀者，可以從這個宣傳角度選片；故事與實際呈現仍無資料可判斷。"
 editorialAngle: "比較系列名稱與本作簡介的具體重心：前者提出外貌反差，後者加入出道身分及人物形象轉換。這是公開介紹方式的差異，不是對成片表演的評價。"
+shortBodyReason: "公開材料主要提供出道定位與人物形象，缺少可核對的故事進程；本文集中比較這兩項線索。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "來源簡介支持本篇的選片切角：比較系列名稱與本作簡介的具體重心：前者提出外貌反差，後者加入出道身分及人物形象轉換。這是公開介紹方式的差異，不是對成片表演的評價。"
+  dataCompleteness:
+    score: 7
+    reason: "來源列有日期、演員與系列；已核實版本片長未見。"
+  performerDistinctiveness:
+    score: 5
+    reason: "神楽ゆら有署名；目前沒有足夠的同演員比較資料。"
+  tagConsistency:
+    score: 7
+    reason: "來源有 10 項標籤，情節判斷仍以簡介為準。"
 sourceTags:
   - 中出
   - AV女優片
@@ -51,7 +65,7 @@ videoStatus: rendered
 featured: false
 ---
 
-## 從系列反差到出道形象：神楽ゆら這次如何被介紹？
+## BOKD-322｜從系列反差到出道形象：神楽ゆら這次如何被介紹？
 
 ### 系列概念之外，出道是本作的重點
 
@@ -64,3 +78,7 @@ featured: false
 ### 資料來源與材料範圍
 
 本文依據已核對的[本作來源快照](https://cc18.tv/player.php?uuid=yzapUVXic4c&cat=19)及其中記錄的[系列關係](https://cc18.tv/search.php?s_type=series&s_tid=569)。外部頁面未能開啟；沒有使用影片抽樣，也沒有同演員或同系列其他作品的可核對材料。
+
+## 作品資料與核對
+
+番號 BOKD-322（另可搜尋 BOKD322、bokd-322）；來源原題「AV出道 我看起來這樣但其實有雞巴。神樂由良」。來源演員署名：神楽ゆら；片商：僕たち男の娘；系列欄：こう見えてオチンチンついてます；來源檔日期：2026-11-06（日期類型待確認）。來源未提供已核實版本的片長。來源原文標籤：中出、AV女優片、變性人、女裝‧偽娘、出道作、720p、独占配信、HD、アナルセックス、アナルセックス（男の娘）。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yzapUVXic4c&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-54853/)與[編輯方法](/method/)。
