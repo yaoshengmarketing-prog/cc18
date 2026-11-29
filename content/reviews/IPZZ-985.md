@@ -30,7 +30,7 @@ selectionScores:
     reason: "來源標題與簡介共同指出「關西店員搬進東京熟客家」這個選片前提。"
   dataCompleteness:
     score: 7
-    reason: "來源列有演員、片商或來源欄、日期及簡介；片長與日期類型未核實。"
+    reason: "來源列有演員、片商或來源欄、日期及簡介；官方列發售日、DVD 片長與導演。"
   performerDistinctiveness:
     score: 5
     reason: "已確認美琴千緒出演，但此篇沒有足以成立的同演員具體設定對照。"
@@ -77,3 +77,7 @@ IPZZ-985 是IDEA POCKET收錄的美琴千緒作品。來源檔日期為 2026-10-
 ### 作品資料與出處
 
 番號：IPZZ-985（別寫 IPZZ985）；演員：美琴千緒；片商：IDEA POCKET；系列：來源未列；來源檔日期：2026-10-09（官方發售日 2026-10-13）。來源原文標籤：AV女優片、巨乳、癡女、淫語、M男、720p、独占配信、HD。原題與來源欄位見[作品來源頁](https://cc18.tv/player.php?uuid=xk_f5tOOF9I&cat=19)，也可查看[本站作品頁](/works/ipzz-985/)與[選片方法](/method/)。依公開資料評估，不代表觀看品質。
+
+## 官方資料核對
+
+本站來源檔日期 2026-10-09；官方發售日 2026-10-13；DVD 片長 120 分鐘；導演 ドラゴン西川。官方欄位依[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ985)核對，各項日期分別列示。

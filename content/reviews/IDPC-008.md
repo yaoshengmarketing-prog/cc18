@@ -54,14 +54,13 @@ selectionScores:
     reason: "新鮮人害怕失去工作位置而不敢求救，沉默有清楚的角色動機。"
   dataCompleteness:
     score: 7
-    reason: "角色年齡與職場背景有文字依據；片長及來源檔日期類型仍未明。"
+    reason: "角色年齡與職場背景有文字依據；官方列發售日與 DVD 片長。"
   performerDistinctiveness:
     score: 8
     reason: "IPZZ-943 的文案重在行為與角度，本作把職場處境置於前景。"
   tagConsistency:
     score: 7
     reason: "OL 標籤提示職業，卻未涵蓋不敢被周圍發現的壓力。"
-
 
 ---
 
@@ -79,6 +78,10 @@ IDPC-008 由愛才莉亞出演，IDEA POCKET 的文案將一名二十二歲新�
 
 ## 沉默設定的資料邊界
 
-IDPC-008 在來源檔標為 2026-11-06，但日期屬性未核實；愛才莉亞、IDEA POCKET 是演員與片商，系列未列。簡介中的二十二歲指虛構角色，與演員年齡無關。若避開職場脅迫，閱讀[原始作品頁](https://cc18.tv/player.php?uuid=quobCxxHl82&cat=19)的設定即可作決定；若想找著重攝影角度的介紹，上文 IPZZ-943 較直接。[編輯判讀原則](/method/)也適用於下方資料分數。
+IDPC-008 在來源檔標為 2026-11-06，此為本站來源檔日期；愛才莉亞、IDEA POCKET 是演員與片商，系列未列。簡介中的二十二歲指虛構角色，與演員年齡無關。若避開職場脅迫，閱讀[原始作品頁](https://cc18.tv/player.php?uuid=quobCxxHl82&cat=19)的設定即可作決定；若想找著重攝影角度的介紹，上文 IPZZ-943 較直接。[編輯判讀原則](/method/)也適用於下方資料分數。
 
 本作適合希望先確認職場壓力如何限制角色求救的讀者；不接受脅迫題材者可直接略過。
+
+## 官方資料核對
+
+本站來源檔日期 2026-11-06；官方發售日 2026-11-10；DVD 片長 120 分鐘；官方頁未列導演。官方欄位依[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IDPC008)核對，各項日期分別列示。
