@@ -34,7 +34,7 @@ selectionScores:
     reason: "家庭教師、父母離家三天與學生求愛均見來源簡介。"
   dataCompleteness:
     score: 7
-    reason: "有演員、片商及官方作品頁，來源日期類型與片長尚未確認。"
+    reason: "有演員、片商及官方作品頁，來源檔日期類型未核實；官方 DVD 片長已核實。"
   performerDistinctiveness:
     score: 8
     reason: "可與渚愛理的 SNOS-402 比較既有身分界線和打工同事的起點。"
@@ -80,4 +80,6 @@ S1 Style 的 SNOS-416 由渚愛理出演。片商簡介先交代家庭教師與�
 
 ### 資料來源與材料範圍
 
-番號 SNOS-416（SNOS416、snos-416），演員渚愛理，片商 S1 Style；來源檔日期 2026-10-23，官方發售日 2026-10-27。來源標籤「家教」對應人物身分，完整來源標籤見作品資料區；可核實片長與官方系列未列。本文依據 S1 的<a href="https://s1s1s1.com/works/detail/SNOS416">本作作品頁</a>、<a href="https://s1s1s1.com/works/detail/SNOS402">SNOS-402 作品頁</a>與<a href="https://s1s1s1.com/actress/detail/840696">人物頁</a>；資料方法見[本站說明](/method/)。四項資料評分依公開資料評估，不代表觀看品質。
+來源檔日期 2026-10-23（日期類型未核實）；官方發售日 2026-10-27；DVD片長 110 分鐘；官方導演／監督 ZAMPA。[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS416)與來源檔日期分列，兩者不合併。
+
+番號 SNOS-416（SNOS416、snos-416），演員渚愛理，片商 S1 Style；來源檔日期 2026-10-23，官方發售日 2026-10-27。來源標籤「家教」對應人物身分，完整來源標籤見作品資料區；官方系列欄未列。本文依據 S1 的<a href="https://s1s1s1.com/works/detail/SNOS416">本作作品頁</a>、<a href="https://s1s1s1.com/works/detail/SNOS402">SNOS-402 作品頁</a>與<a href="https://s1s1s1.com/actress/detail/840696">人物頁</a>；資料方法見[本站說明](/method/)。四項資料評分依公開資料評估，不代表觀看品質。
