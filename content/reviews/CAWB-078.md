@@ -30,7 +30,7 @@ selectionScores:
     reason: "片商週年、現役女大學生與新人亮相都由來源簡介提出。"
   dataCompleteness:
     score: 8
-    reason: "來源列有演員、片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+    reason: "來源列有演員、片商、日期與簡介；kawaii 官方頁另列發售日、DVD 片長及導演。"
   performerDistinctiveness:
     score: 6
     reason: "目前缺少足夠的同演員公開設定可作具體比較。"
@@ -71,6 +71,6 @@ CAWB-078 的來源簡介用 kawaii* 20 週年紀念來介紹今井なつめ，�
 
 ## 作品資料與選片取捨
 
-CAWB-078（亦可寫作 CAWB078、cawb-078）的來源演員：今井なつめ；片商：kawaii；來源系列：kawaii*新人デビュ→。來源檔日期：2026-10-30，未能讀取官方頁，日期類型尚未核實。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=2UQVJEtuaV&cat=19) 核對，可從[美少女題材](/tags/beautiful-girl/)檢索同題材收錄；編輯判讀方式見[編輯方法](/method/)。
+CAWB-078（亦可寫作 CAWB078、cawb-078）的來源演員：今井なつめ；片商：kawaii；來源系列：kawaii*新人デビュ→。來源檔日期原值：2026-10-30（類型未核實）；kawaii 官方發售日為 2026-11-03，DVD 收錄時間 180 分鐘，導演署名キョウセイ。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。官方欄位依[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB078)核對（2026-11-29）；資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=2UQVJEtuaV&cat=19) 核對，可從[美少女題材](/tags/beautiful-girl/)檢索同題材收錄；編輯判讀方式見[編輯方法](/method/)。
 
 適合：想看今井なつめ被放進 kawaii* 20 週年新人亮相企劃者。可能不適合：期待先讀到具體人物衝突或戲劇故事者。下方選片資料評分依公開資料評估，不代表觀看品質。
