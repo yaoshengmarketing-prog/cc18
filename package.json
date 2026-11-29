@@ -103,6 +103,7 @@
     "lastmod:test": "node --test tests/work-lastmod.test.mjs"
   },
   "dependencies": {
+    "@astrojs/markdown-remark": "^7.2.4",
     "@astrojs/sitemap": "latest",
     "@remotion/cli": "latest",
     "@remotion/transitions": "latest",
