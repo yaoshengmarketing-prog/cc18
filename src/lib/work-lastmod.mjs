@@ -14,7 +14,18 @@ export function parseFrontmatterDates(markdown) {
 
 export function toLastmodIso(value) {
   if (value == null || value === '') return undefined;
-  const date = value instanceof Date ? value : new Date(value);
+  if (value instanceof Date) {
+    return Number.isNaN(value.getTime()) ? undefined : value.toISOString();
+  }
+  let text = String(value).trim();
+  if ((text.startsWith('"') && text.endsWith('"')) || (text.startsWith("'") && text.endsWith("'"))) {
+    text = text.slice(1, -1).trim();
+  }
+  if (!text) return undefined;
+  // Date-only frontmatter must be stable across timezones (Windows vs CI).
+  const date = /^\d{4}-\d{2}-\d{2}$/u.test(text)
+    ? new Date(text + 'T00:00:00.000Z')
+    : new Date(text);
   return Number.isNaN(date.getTime()) ? undefined : date.toISOString();
 }
 

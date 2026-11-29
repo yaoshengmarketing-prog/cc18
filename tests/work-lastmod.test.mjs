@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   parseFrontmatterDates,
+  toLastmodIso,
   parseGitNameOnlyLog,
   pickWorkLastmod,
   lastmodForWork,
@@ -105,6 +106,19 @@ test('parseFrontmatterDates accepts updated as well as modifiedAt', () => {
     publishedAt: '2026-09-23',
     updatedAt: '2026-11-28',
   });
+});
+
+test('toLastmodIso strips YAML quotes and treats date-only values as UTC', () => {
+  assert.equal(toLastmodIso('"2026-11-29"'), '2026-11-29T00:00:00.000Z');
+  assert.equal(toLastmodIso('2026-11-29'), '2026-11-29T00:00:00.000Z');
+  assert.equal(
+    pickWorkLastmod({
+      gitDates: ['2026-11-29T00:55:15+08:00'],
+      frontmatterUpdated: '"2026-11-29"',
+      publishedAt: '2026-09-06',
+    }),
+    '2026-11-29T00:00:00.000Z',
+  );
 });
 
 test('gitMapIsUsable rejects a single-date (shallow checkout) map', () => {
