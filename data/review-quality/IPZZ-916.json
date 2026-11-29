@@ -1,65 +1,41 @@
 {
   "schema_version": 1,
   "id": "IPZZ-916",
-  "review_sha256": "2d0252588c6970f6fff72f7e9abc24dfe9fa0510dc412c73d48a793c2dae0de6",
-  "selected_thesis": "來源以公司車故障和盛夏電車通勤引出非自願騷擾；這是暴力風險題材，文字只用於辨識設定。",
+  "review_sha256": "e0223ba3b166509cf79474cce065252c6f08f12dc8e1b0c995fe488c2b0e704a",
+  "selected_thesis": "秘書被迫改搭電車的通勤危機",
   "title_basis": {
     "performer": "三澄寧々",
     "signals": [
       {
-        "type": "performer",
-        "value": "三澄寧々",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "三澄寧寧",
+        "value": "秘書被迫改搭電車的通勤危機",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "三澄寧々",
-    "presentation_feature": "三澄寧寧",
-    "editorial_judgment": "來源資料可確認本作以「三澄寧寧」作為主要作品線索。",
+    "primary_theme": "秘書被迫改搭電車的通勤危機",
+    "presentation_feature": "秘書被迫改搭電車的通勤危機",
+    "editorial_judgment": "IDEA POCKET 簡介先寫公司車故障，社長秘書三澄寧寧只得在盛夏搭電車，再遭遇非自願事件。",
     "source_keywords": [
-      "三澄寧々",
-      "三澄寧寧",
-      "高畫質",
-      "獨家配信"
+      "秘書被迫改搭電車的通勤危機"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "title：高貴的美人秘書因故在盛夏搭電車通勤，屈服於弱勢汗流浹背的肉體勞動者立場逆轉的靜默痴漢強姦 三澄寧寧",
-      "supports": "來源題名支持本篇以「秘書通勤遭遇騷擾的劇情」作為選片主軸。",
+      "signal": "data/source-records/IPZZ-916.json:title",
+      "supports": "來源標題支持辨認 IPZZ-916 與秘書被迫改搭電車的通勤危機。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "release_date：2026-09-04",
-      "supports": "來源發行日支持本站時間軸排序。",
+      "signal": "data/source-records/IPZZ-916.json:description",
+      "supports": "來源簡介支持本文對秘書被迫改搭電車的通勤危機的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "studio：IDEA POCKET",
-      "supports": "來源片商欄支持同片商比較範圍。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "description：公司車故障，被迫搭電車通勤的一週。 社長秘書寧寧在盛夏悶熱的電車內遭遇了痴漢… 「好香啊…這對色情的",
-      "supports": "來源簡介支持對人物或企劃設定的中性摘要。",
+      "signal": "data/source-records/IPZZ-916.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

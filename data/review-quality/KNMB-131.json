@@ -1,96 +1,59 @@
 {
   "schema_version": 1,
   "id": "KNMB-131",
-  "review_sha256": "88099b7e5972f27e78115551aa7681cf0b5ff7077b599f26b29aee9b35a34c82",
-  "selected_thesis": "系列以演員個人宣傳為核心，缺少角色故事與片長。",
+  "review_sha256": "09bd69f5578ef3de27ecd363782e1b1f4b3e692aa3d108f56916353c681da113",
+  "selected_thesis": "天羽梨梨花的紀錄片式包裝",
   "title_basis": {
     "performer": "天羽梨梨花",
     "signals": [
       {
-        "type": "performer",
-        "value": "天羽梨梨花",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "天羽梨梨花的情況",
+        "value": "天羽梨梨花的紀錄片式包裝",
         "source_field": "title"
-      },
-      {
-        "type": "series",
-        "value": "【生好き女優限定】生生生生生生生生生生ドキュメント",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "自拍形式",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "天羽梨梨花",
-    "presentation_feature": "天羽梨梨花的情況",
-    "editorial_judgment": "系列以演員個人宣傳為核心，缺少角色故事與片長。",
+    "primary_theme": "天羽梨梨花的紀錄片式包裝",
+    "presentation_feature": "天羽梨梨花的紀錄片式包裝",
+    "editorial_judgment": "來源把天羽梨梨花放進一個以本人自述偏好為賣點的「紀錄片」系列，並用重複語句強調主題。",
     "source_keywords": [
-      "天羽梨梨花",
-      "天羽梨梨花的情況",
-      "【生好き女優限定】生生生生生生生生生生ドキュメント",
-      "自拍形式"
+      "天羽梨梨花的紀錄片式包裝"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：天羽梨梨花",
-      "supports": "這項可追溯來源訊號支持文章以「天羽梨梨花」作為選片辨識與標題依據。",
+      "signal": "data/source-records/KNMB-131.json:title",
+      "supports": "來源標題支持辨認 KNMB-131 與天羽梨梨花的紀錄片式包裝。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：【生好き女優限定】生生生生生生生生生生ドキュメント",
-      "supports": "這項可追溯來源訊號支持文章以「【生好き女優限定】生生生生生生生生生生ドキュメント」作為選片辨識與標題依據。",
+      "signal": "data/source-records/KNMB-131.json:description",
+      "supports": "來源簡介支持本文對天羽梨梨花的紀錄片式包裝的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：自拍形式",
-      "supports": "這項可追溯來源訊號支持文章以「自拍形式」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：天羽梨梨花的情況",
-      "supports": "這項可追溯來源訊號支持文章以「天羽梨梨花的情況」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：自拍",
-      "supports": "這項可追溯來源訊號支持文章以「自拍」作為選片辨識與標題依據。",
+      "signal": "data/source-records/KNMB-131.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z",

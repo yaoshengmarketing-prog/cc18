@@ -1,65 +1,41 @@
 {
   "schema_version": 1,
   "id": "HOKS-235",
-  "review_sha256": "f82e1d87d33456b6c9398e5d736cf5cc40a974a2b57d06ebf116dcf1e6bb445e",
-  "selected_thesis": "來源將冬木舞飾演的妻子寫成結婚三十五年、支持丈夫工作後重新思考自身生活的人物；重點在婚姻背景而非單一標籤。",
+  "review_sha256": "e5a02b2a585898b84df19350df1f88b8cbb2ad29fb076a2310e4f9a2f07e9e00",
+  "selected_thesis": "長年婚姻中的初次越界",
   "title_basis": {
     "performer": "冬木舞",
     "signals": [
       {
-        "type": "performer",
-        "value": "冬木舞",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "まじめ妻",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "長年婚姻中的初次越界",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "冬木舞",
-    "presentation_feature": "まじめ妻",
-    "editorial_judgment": "來源資料可確認本作以「まじめ妻」作為主要作品線索。",
+    "primary_theme": "長年婚姻中的初次越界",
+    "presentation_feature": "長年婚姻中的初次越界",
+    "editorial_judgment": "簡介交代冬木舞飾演的高木舞與丈夫共同走過三十五年婚姻，丈夫如今是雜誌總編輯，她則長期維持家庭生活。",
     "source_keywords": [
-      "冬木舞",
-      "まじめ妻",
-      "高畫質",
-      "獨家配信"
+      "長年婚姻中的初次越界"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "title：端莊人妻 初次出軌性愛 冬木舞",
-      "supports": "來源題名支持本篇以「長年婚姻中的關係轉向」作為選片主軸。",
+      "signal": "data/source-records/HOKS-235.json:title",
+      "supports": "來源標題支持辨認 HOKS-235 與長年婚姻中的初次越界。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "release_date：2026-09-12",
-      "supports": "來源發行日支持本站時間軸排序。",
+      "signal": "data/source-records/HOKS-235.json:description",
+      "supports": "來源簡介支持本文對長年婚姻中的初次越界的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "studio：faプロ",
-      "supports": "來源片商欄支持同片商比較範圍。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "description：結婚生活35年。從丈夫還在打拼的艱苦時代起就陪伴在側，一直支持著如今已成為官能小說雜誌總編輯的丈夫，",
-      "supports": "來源簡介支持對人物或企劃設定的中性摘要。",
+      "signal": "data/source-records/HOKS-235.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

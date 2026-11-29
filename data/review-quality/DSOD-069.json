@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "DSOD-069",
-  "review_sha256": "47f86f1de07851c31740800baac64bce4ffadffd45c5ba60613da685fb039427",
-  "selected_thesis": "這些條件讓「無法離開的空間」和上下級職務關係同時成為故事壓力。",
+  "review_sha256": "647fcc2fc4b552abb2e192fbd25e4abd1e6455c75c277a94f5aff5bc4164d2d4",
+  "selected_thesis": "豪雨出差迫使上司與部下同房",
   "title_basis": {
     "performer": "響蓮",
     "signals": [
       {
-        "type": "performer",
-        "value": "響蓮",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "豪雨出差迫使上司與部下同房",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "豪雨出差與上司同房",
-    "presentation_feature": "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
-    "editorial_judgment": "這些條件讓「無法離開的空間」和上下級職務關係同時成為故事壓力。",
+    "primary_theme": "豪雨出差迫使上司與部下同房",
+    "presentation_feature": "豪雨出差迫使上司與部下同房",
+    "editorial_judgment": "來源簡介交代響蓮與不擅長相處的上司出差，豪雨阻礙交通、酒後被安排同房。",
     "source_keywords": [
-      "響蓮",
-      "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
-      "美少女設定",
-      "高畫質"
+      "豪雨出差迫使上司與部下同房"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：響蓮",
-      "supports": "這項可追溯來源訊號支持文章以「響蓮」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DSOD-069.json:title",
+      "supports": "來源標題支持辨認 DSOD-069 與豪雨出差迫使上司與部下同房。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
-      "supports": "這項可追溯來源訊號支持文章以「出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DSOD-069.json:description",
+      "supports": "來源簡介支持本文對豪雨出差迫使上司與部下同房的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：響蓮",
-      "supports": "這項可追溯來源訊號支持文章以「響蓮」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DSOD-069.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

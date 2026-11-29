@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "ABF-393",
-  "review_sha256": "53f3611b5738a528a8318d829663bd1ffd4cdd9d3015a140287571e1bf81eb51",
-  "selected_thesis": "這是一個以單一感官主題組織宣傳的作品，人物關係與故事背景並非來源資料的重心。",
+  "review_sha256": "bc40926fd016d2d5bceaedd05ef89ae2623b1ae0ed3eebfc8030b29d71abae10",
+  "selected_thesis": "河合明日菜的潤滑液企劃",
   "title_basis": {
     "performer": "河合明日菜",
     "signals": [
       {
-        "type": "performer",
-        "value": "河合明日菜",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "究極のぬるぬるオーガズム",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "素人企劃",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "河合明日菜的潤滑液企劃",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "河合明日菜",
-    "presentation_feature": "究極のぬるぬるオーガズム",
-    "editorial_judgment": "來源資料可確認本作以「究極のぬるぬるオーガズム」作為主要作品線索。",
+    "primary_theme": "河合明日菜的潤滑液企劃",
+    "presentation_feature": "河合明日菜的潤滑液企劃",
+    "editorial_judgment": "PRESTIGE 文案以河合明日菜為核心，反覆強調潤滑液與身體題材。",
     "source_keywords": [
-      "河合明日菜",
-      "究極のぬるぬるオーガズム",
-      "素人企劃",
-      "高畫質"
+      "河合明日菜的潤滑液企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：河合明日菜",
-      "supports": "這項可追溯來源訊號支持文章以「河合明日菜」作為選片辨識與標題依據。",
+      "signal": "data/source-records/ABF-393.json:title",
+      "supports": "來源標題支持辨認 ABF-393 與河合明日菜的潤滑液企劃。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：究極のぬるぬるオーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「究極のぬるぬるオーガズム」作為選片辨識與標題依據。",
+      "signal": "data/source-records/ABF-393.json:description",
+      "supports": "來源簡介支持本文對河合明日菜的潤滑液企劃的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：素人企劃",
-      "supports": "這項可追溯來源訊號支持文章以「素人企劃」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：究極のぬるぬるオーガズム",
-      "supports": "這項可追溯來源訊號支持文章以「究極のぬるぬるオーガズム」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：素人",
-      "supports": "這項可追溯來源訊號支持文章以「素人」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
+      "signal": "data/source-records/ABF-393.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

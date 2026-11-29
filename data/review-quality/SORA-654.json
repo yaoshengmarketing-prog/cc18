@@ -1,66 +1,42 @@
 {
   "schema_version": 1,
   "id": "SORA-654",
-  "review_sha256": "5d370e0a485aa1be47426eb70e29999773e32ab40a876ff022defa09d15af1fd",
-  "selected_thesis": "這部作品目前最成立的觀看理由，是系列概念與演員標籤的組合強度，而不是已知劇情內容。",
+  "review_sha256": "8eb8133913b5e8dce77ef3fa8fe5eb739c91281efff1b3217fa8616f09d640b7",
+  "selected_thesis": "混混佔屋與姊姊代為承受的危機",
   "title_basis": {
     "performer": "一色沙羅",
     "signals": [
       {
-        "type": "performer",
-        "value": "一色沙羅",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "クズ勃起",
-        "source_field": "series"
-      },
-      {
-        "type": "body_type",
-        "value": "巨乳",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "混混佔屋與姊姊代為承受的危機",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "一色沙羅",
-    "presentation_feature": "クズ勃起",
-    "editorial_judgment": "以系列名稱「クズ勃起」作為核心入口，評估一色沙羅與「巨乳」等公開標籤如何把本作定位成概念先行的展示型選片。",
+    "primary_theme": "混混佔屋與姊姊代為承受的危機",
+    "presentation_feature": "混混佔屋與姊姊代為承受的危機",
+    "editorial_judgment": "來源簡介從家中被混混佔據一週開始，一色沙羅飾演的姊姊為了趕走對方而遭遇脅迫。",
     "source_keywords": [
-      "一色沙羅",
-      "クズ勃起",
-      "巨乳"
+      "混混佔屋與姊姊代為承受的危機"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "將「クズ勃起」視為本作最核心的選片依據。",
       "basis": "public_source",
-      "signal": "core_source_concept 與 series 同為「クズ勃起」"
+      "signal": "data/source-records/SORA-654.json:title",
+      "supports": "來源標題支持辨認 SORA-654 與混混佔屋與姊姊代為承受的危機。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "把一色沙羅放在選片說明的第一層，因為演員資訊是公開資料中最明確的人物線索。",
       "basis": "public_source",
-      "signal": "actress 為「一色沙羅」"
+      "signal": "data/source-records/SORA-654.json:description",
+      "supports": "來源簡介支持本文對混混佔屋與姊姊代為承受的危機的判讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "將作品判讀為偏展示型企劃，而非以人物關係或情節摘要取勝。",
       "basis": "public_source",
-      "signal": "topic_elements 主要集中在 identity、body、action、presentation；relationship、setting、clothing 皆未提供"
-    },
-    {
-      "observation_refs": [],
-      "supports": "以「巨乳」作為主要成人主題，因其為可追溯且明確的公開標籤。",
-      "basis": "public_source",
-      "signal": "safe_title_signals 與 topic_elements.body 皆出現「巨乳」"
-    },
-    {
-      "observation_refs": [],
-      "supports": "把高畫質與獨家配信視為次要加分，而非內容主軸。",
-      "basis": "public_source",
-      "signal": "safe_title_signals 與 topic_elements.presentation 出現「高畫質／HD／720p／4k／獨家配信」"
+      "signal": "data/source-records/SORA-654.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

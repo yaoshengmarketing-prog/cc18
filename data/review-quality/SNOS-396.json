@@ -1,95 +1,41 @@
 {
   "schema_version": 1,
   "id": "SNOS-396",
-  "review_sha256": "7a95d1ddf15cb762b315c7497699217d5cc856d4b6bfec5efeee14b3db253be1",
-  "selected_thesis": "湊羽琉的企劃呈現與觀看取向",
+  "review_sha256": "40cb9057b1b240aeb5c7252e62ac477b037b2e1b753683b1a1fd06755d1741a3",
+  "selected_thesis": "南羽琉的九種情境展示",
   "title_basis": {
     "performer": "湊羽琉",
     "signals": [
       {
-        "type": "performer",
-        "value": "湊羽琉",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "南羽琉",
+        "value": "南羽琉的九種情境展示",
         "source_field": "title"
-      },
-      {
-        "type": "act_or_position",
-        "value": "3p・4p",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "湊羽琉",
-    "presentation_feature": "南羽琉",
-    "editorial_judgment": "湊羽琉的企劃呈現與觀看取向",
+    "primary_theme": "南羽琉的九種情境展示",
+    "presentation_feature": "南羽琉的九種情境展示",
+    "editorial_judgment": "S1 文案直接把南羽琉、九種情境及 4K 規格放在企劃中心，並列出穿衣、步行、水中等狀態。",
     "source_keywords": [
-      "湊羽琉",
-      "南羽琉",
-      "3p・4p"
+      "南羽琉的九種情境展示"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：湊羽琉",
-      "supports": "這項可追溯來源訊號支持文章以「湊羽琉」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-396.json:title",
+      "supports": "來源標題支持辨認 SNOS-396 與南羽琉的九種情境展示。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-396.json:description",
+      "supports": "來源簡介支持本文對南羽琉的九種情境展示的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：南羽琉",
-      "supports": "這項可追溯來源訊號支持文章以「南羽琉」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：3p・4p",
-      "supports": "這項可追溯來源訊號支持文章以「3p・4p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/SNOS-396.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
