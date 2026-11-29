@@ -23,7 +23,7 @@ heroUrl: /media/works/2026/10/DVMM-457/hero-v1.jpg
 videoUrl: /media/works/2026/10/DVMM-457/vertical-v1.mp4
 shortReview: "DVMM-457 由釈アリス出演，中文來源名稱寫作「釋愛麗絲」，是同一人的不同寫法。片商與來源簡介都交代：敘述者在外送服務中遇見舊識，認出後打算抓住對方的弱點報復。想避開脅迫題材的讀者，看到這個前提就足以做決定。"
 editorialAngle: "來源與片商簡介以舊識重逢和報復為前提，適合拿來和同演員的鄰居互動或男士美容服務設定比較。"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，已另列官方發售日 2026-10-20"
 sourceTags:
   - AV女優片
   - 口交

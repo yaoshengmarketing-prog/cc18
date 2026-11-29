@@ -210,6 +210,21 @@ for (const file of await readdir(new URL('data/official-facts/', root)).catch(()
   if (autoExclusionDecision({title: facts.title_ja ?? ''}).excluded) throw new Error(`${id}: official title states a minor or school-age role; do not publish`);
 }
 
+
+let skipOfficialRequirement = new Set();
+let resolveStudioKey = () => null;
+try {
+  const officialMap = await import('./editorial/fetch-official-facts.mjs');
+  skipOfficialRequirement = await officialMap.loadSkipIds();
+  resolveStudioKey = officialMap.resolveStudioKey;
+} catch { /* isolated content fixtures may omit the fetcher */ }
+for (const record of published) {
+  if (skipOfficialRequirement.has(record.id)) continue;
+  const source = await readJson(`data/source-records/${record.id}.json`).catch(() => null);
+  if (!resolveStudioKey(record.id, source?.studio)) continue;
+  try { await readJson(`data/official-facts/${record.id}.json`); }
+  catch { blockers.push({id: record.id, code: 'OFFICIAL_FACTS_MISSING'}); }
+}
 console.log(`Content ${blockers.length ? 'invalid' : 'valid'}: ${published.length} published review(s), ${reviewFiles.length} total review file(s), ${warnings.length} warning(s), ${blockers.length} blocker(s).`);
 console.log(JSON.stringify({event: 'content_validation_summary', warning_counts: byCode(warnings), blocker_counts: byCode(blockers)}));
 if (warnings.length) console.warn(JSON.stringify({event: 'content_validation_warnings', counts: byCode(warnings)}));

@@ -3,7 +3,7 @@ import {readdir, readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
 import * as cheerio from 'cheerio';
-import {buildFacts, parseEight} from '../scripts/editorial/fetch-official-facts.mjs';
+import {buildFacts, parseEight, parseDeeps, unreadableFacts, resolveStudioKey} from '../scripts/editorial/fetch-official-facts.mjs';
 
 const base = () => ({
   schema_version: 1,
@@ -82,4 +82,32 @@ test('parseEight reads a series row whose .item sits beside an empty .td (OPPAI 
   assert.equal(facts.series, '系列名');
   assert.equal(facts.series_status, 'listed');
   assert.equal(facts.director_status, 'unlisted');
+});
+test('resolveStudioKey uses studio aliases and prefix hints', () => {
+  assert.equal(resolveStudioKey('MNGS-079', 'MOODYZ'), 'MOODYZ');
+  assert.equal(resolveStudioKey('DLDSS-529', ''), 'dahlia');
+  assert.equal(resolveStudioKey('MUDR-406', '無垢'), '無垢');
+  assert.equal(resolveStudioKey('FNS-233', ''), 'faleno');
+  assert.equal(resolveStudioKey('DAM-067', ''), null);
+});
+
+test('unreadable official facts validate and stay empty', () => {
+  const facts = unreadableFacts({
+    id: 'TEST-001',
+    url: 'https://example.com/works/detail/TEST001',
+    label: '官方作品頁',
+    checkedAt: '2026-11-29',
+    reason: 'official page not fetchable',
+  });
+  assert.equal(facts.fetch_status, 'unreadable');
+  assert.deepEqual(facts.pending, ['title_ja', 'performers_ja', 'dates', 'runtimes', 'director', 'series']);
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'TEST-001'));
+});
+
+test('parseDeeps reads table cells', () => {
+  const html = '<h1>DVMM-457</h1><table><tr><th>発売日</th><td>2026年10月20日</td></tr><tr><th>収録時間</th><td>125分</td></tr><tr><th>監督</th><td>赤井彗星</td></tr></table>';
+  const parsed = parseDeeps(cheerio.load(html));
+  assert.equal(parsed.rows['発売日'][0].text, '2026年10月20日');
+  assert.equal(parsed.rows['収録時間'][0].text, '125分');
+  assert.equal(parsed.rows['監督'][0].text, '赤井彗星');
 });

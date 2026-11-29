@@ -25,7 +25,7 @@ directorName: "ヒモパン・オブ・ジョイトイ"
 officialSeriesUnlisted: true
 performerNameJa: "楓ふうあ"
 performerRomaji: "KAEDE FUA"
-sourceReleaseDateNote: "來源檔原值，日期類型待確認"
+sourceReleaseDateNote: "來源檔原值，已另列官方發售日 2026-09-08"
 officialSources:
   - label: "S1 作品頁"
     url: https://s1s1s1.com/works/detail/SNOS401
