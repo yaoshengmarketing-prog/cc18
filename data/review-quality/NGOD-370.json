@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NGOD-370",
-  "review_sha256": "e25d5ef348e3b951ef50a93116f0f33046906a8eed0ba57c739ae18318c2540f",
-  "selected_thesis": "那賀崎雪音的母親角色在返鄉探親時遭親戚威脅",
+  "review_sha256": "551f4291c46d29a4e43a1214a88ab1ffcf6a3761509bd8c6b62623a187a0c7db",
+  "selected_thesis": "能接受親屬侵犯與脅迫題材才考慮本作；避開這類內容者應略過。",
   "title_basis": {
     "performer": "那賀崎雪音",
     "signals": [
@@ -40,20 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/NGOD-370.json:title",
-      "supports": "來源標題支持以 NGOD-370 識別本作與主要題材。",
+      "signal": "NGOD-370 的來源標題與演員、片商欄",
+      "supports": "那賀崎雪音飾演返鄉兒子的母親，親戚叔叔們到訪時，兒子發現他們對母親越界。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NGOD-370.json:description",
-      "supports": "來源簡介支持本文對「那賀崎雪音的母親角色在返鄉探親時遭親戚威脅」的判讀。",
+      "signal": "在都市讀書努力奮鬥的兒子，久違地回到了鄉下的老家探親。「歡迎回來，最近好嗎？」寡婦母親依然帶著不變的笑容溫柔地迎接他。同樣住在鄉下村莊的親戚叔叔們，也帶著一身酒臭味、滿臉通紅地闖進老家的和室，說是要來看回鄉探親的姪子。面對依然下流且大聲喧嘩",
+      "supports": "來源先安排溫柔的返家迎接，再讓原本熟悉的親戚聚會變成威脅。兒子的發現是故事切入點，不能由此斷言他後來能否保護母親。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NGOD-370.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "來源檔日期 2026-11-06；系列 未列",
+      "supports": "作品資料；日期類型待核實",
       "observation_refs": []
     }
   ],

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NACT-205",
-  "review_sha256": "9614ff11a2360d087ba2a916319207d2235676fcc61582226f7ebc67f45ea8b7",
-  "selected_thesis": "紺野光的作品以會學習的 AI 伴侶回應失去舊伴侶的空缺",
+  "review_sha256": "132f85aad9846f0745bac9cf34f08ce0c95d64546fad1a181de131f46104a566",
+  "selected_thesis": "想看人工伴侶與情感依附題材可選本作；若期待可核實的 AI 技術介紹，這只是虛構故事。",
   "title_basis": {
     "performer": "紺野光",
     "signals": [
@@ -34,20 +34,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/NACT-205.json:title",
-      "supports": "來源標題支持以 NACT-205 識別本作與主要題材。",
+      "signal": "NACT-205 的來源標題與演員、片商欄",
+      "supports": "紺野光飾演 AI 娃娃，男主角在弄壞陪伴多年的舊娃娃後遇到她。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NACT-205.json:description",
-      "supports": "來源簡介支持本文對「紺野光的作品以會學習的 AI 伴侶回應失去舊伴侶的空缺」的判讀。",
+      "signal": "一名男性不小心弄壞了陪伴自己多年、深愛著的充氣娃娃，正陷入深深的失意之中時，最新銳的AI搭載超高性能愛之娃娃出現在他面前！這個娃娃會不斷吸收人類的語言與行動，漸漸變得就像真正的女友一樣。他終於獲得了理想的戀人與真摯的愛，然而……",
+      "supports": "新娃娃會學習語言和行動，是來源的科幻設定；男主角從失落到把她當作理想戀人，是文案提出的關係變化。結尾的「然而」保留後續懸念，不能自行補出反轉。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NACT-205.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "來源檔日期 2026-11-05；系列 俺の彼女はAIラブドール",
+      "supports": "作品資料；日期類型待核實",
       "observation_refs": []
     }
   ],
