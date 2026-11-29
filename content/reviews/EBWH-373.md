@@ -29,7 +29,7 @@ selectionScores:
     reason: "清宮仁愛飾演的人氣酒店小姐，因客人怨恨而被掌握弱點；來源將公開形象與受脅迫處境對照。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；官方頁已列版本片長，來源檔日期仍按原值保留"
   performerDistinctiveness:
     score: 6
     reason: "清宮仁愛為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,4 @@ shortBodyReason: "EBWH-373 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-EBWH-373 由E-BODY收錄，出演者：清宮仁愛；來源未列系列名稱。來源檔的日期原值為 2026-10-16，官方發售日 2026-10-20；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=bEBzTOrYM3C&cat=19)及[本站方法](/method/)可供核對。
+EBWH-373 由E-BODY收錄，出演者：清宮仁愛；來源未列系列名稱。來源檔的日期原值為 2026-10-16，官方發售日 2026-10-20；官方DVD片長 170 分鐘；官方導演署名 トレンディ山口。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=bEBzTOrYM3C&cat=19)及[本站方法](/method/)可供核對。

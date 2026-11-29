@@ -30,7 +30,7 @@ selectionScores:
     reason: "鷲尾めい飾演的角色想讓喜歡的前輩稱讚自己變漂亮，因而聽朋友建議去美容院。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；官方頁已列版本片長，來源檔日期仍按原值保留"
   performerDistinctiveness:
     score: 6
     reason: "鷲尾めい為來源列名的出演者；本篇只比較其公開設定"
@@ -82,4 +82,4 @@ shortBodyReason: "SNOS-345 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-SNOS-345 由S1 Style收錄，出演者：鷲尾めい；來源未列系列名稱。來源檔的日期原值為 2026-08-21，官方發售日 2026-08-25；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=uqDKPGA7S7C&cat=19)及[本站方法](/method/)可供核對。
+SNOS-345 由S1 Style收錄，出演者：鷲尾めい；來源未列系列名稱。來源檔的日期原值為 2026-08-21，官方發售日 2026-08-25；官方DVD片長 120 分鐘。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=uqDKPGA7S7C&cat=19)及[本站方法](/method/)可供核對。

@@ -29,7 +29,7 @@ selectionScores:
     reason: "石原希望飾演與男友同住的女大學生，公寓工程噪音及隔壁住戶成為兩人接觸的背景。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定，來源日期類型與版本片長尚未核實"
+    reason: "簡介可確認設定；官方頁已列版本片長，來源檔日期仍按原值保留"
   performerDistinctiveness:
     score: 6
     reason: "石原希望為來源列名的出演者；本篇只比較其公開設定"
@@ -77,4 +77,4 @@ shortBodyReason: "MIDA-824 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-MIDA-824 由MOODYZ收錄，出演者：石原希望；來源未列系列名稱。來源檔的日期原值為 2026-10-16，官方發售日 2026-10-20；目前未核實特定版本的片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=kLcOeBHf8H&cat=19)及[本站方法](/method/)可供核對。
+MIDA-824 由MOODYZ收錄，出演者：石原希望；來源未列系列名稱。來源檔的日期原值為 2026-10-16，官方發售日 2026-10-20；官方DVD片長 140 分鐘；官方導演署名 加州夏。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=kLcOeBHf8H&cat=19)及[本站方法](/method/)可供核對。
