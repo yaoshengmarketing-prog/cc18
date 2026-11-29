@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "START-602",
-  "review_sha256": "ba6a2e31834a1900af7f724c88a5b42372ea5ed45c584f73347bc62890ec51be",
-  "selected_thesis": "minamo的企劃呈現與觀看取向",
+  "review_sha256": "d984375d5e37d5ecdb6e7e592fcd3f5457692bca02f42cfaf198fa8daf95874b",
+  "selected_thesis": "以四種變裝和主觀視角的組合，辨識本片的企劃取向。",
   "title_basis": {
     "performer": "minamo",
     "signals": [
@@ -13,89 +13,47 @@
       },
       {
         "type": "theme",
-        "value": "臉部特化",
+        "value": "四種變裝",
         "source_field": "title"
       },
       {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "主觀視角",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "minamo",
-    "presentation_feature": "臉部特化",
-    "editorial_judgment": "minamo的企劃呈現與觀看取向",
+    "primary_theme": "四種變裝與主觀視角",
+    "presentation_feature": "主觀視角",
+    "editorial_judgment": "以四種變裝和主觀視角的組合，辨識本片的企劃取向。",
     "source_keywords": [
       "minamo",
-      "臉部特化",
-      "高畫質",
-      "AV女優片"
+      "四種變裝",
+      "主觀視角"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：minamo",
-      "supports": "這項可追溯來源訊號支持文章以「minamo」作為選片辨識與標題依據。",
+      "signal": "source-record title：臉部特化 完全主觀視角直到內射為止都別移開視線 用誘惑淫語低喃痴女化 4種Cosplay情境 MINAMO",
+      "supports": "來源列出四種變裝情境，視角設定是貫穿這些造型的共同形式。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "source-record description：MINAMO的臉部特化完全主觀視角！（空姐、乳牛Cosplay、女王、賽博格）用Cosplay魅惑你的4種情境！MINAMO醬全身散發出的美貌讓任何男人都會完全勃起！從視覺到聽覺全",
+      "supports": "空服員、乳牛、女王與賽博格四種造型是來源明列的設定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：臉部特化",
-      "supports": "這項可追溯來源訊號支持文章以「臉部特化」作為選片辨識與標題依據。",
+      "signal": "source-record studio/date：SOD / 2026-09-01",
+      "supports": "作品資料與來源日期。",
       "observation_refs": []
     },
     {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：巨乳",
-      "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "basis": "official_page",
+      "signal": "https://sod-select.com/video/30407",
+      "supports": "官方頁列出品日、168 分鐘與導演；系列尚無可核值。",
       "observation_refs": []
     }
   ],

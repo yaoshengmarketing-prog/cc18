@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MUDR-409",
-  "review_sha256": "7aa8cb4e36e7846cdb133454f54390d46fc8382e489f087cee7253bbf5023039",
+  "review_sha256": "490cdfbf476e59dc34a88eee1e729f85fe18cc7a17b2c499ad5118655ba9e141",
   "selected_thesis": "四人留宿與友誼",
   "title_basis": {
     "performer": null,
@@ -54,6 +54,12 @@
       "basis": "public_source",
       "signal": "data/source-records/MUDR-409.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁 https://muku.tv/works/detail/MUDR409；查核日 2026-11-29；官方發售日 2026-10-20；DVD 版片長 140 分鐘；導演官方頁未列",
+      "supports": "MUDR-409 的官方版本資料。",
       "observation_refs": []
     }
   ],

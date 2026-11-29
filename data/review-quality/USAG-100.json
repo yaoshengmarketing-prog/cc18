@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "USAG-100",
-  "review_sha256": "65b5eb73a5c403adc56fa494643ab419e17062d575ec30af59dc634a049fbe69",
-  "selected_thesis": "如果你的選片習慣是先看羽月乃蒼，再看女大學生這類清楚題材標籤，USAG-100 的吸引力相當直接；但它目前並不是一部以劇情資訊取勝的作品。",
+  "review_sha256": "36678cbc99d90b6f2ba828e3796ac2e4c4ce2dca31b41b3dbc9bbd43cb5c997b",
+  "selected_thesis": "從債務動機與封閉社團場景，辨識本片的選片取捨。",
   "title_basis": {
     "performer": "羽月乃蒼",
     "signals": [
@@ -12,43 +12,43 @@
         "source_field": "actress"
       },
       {
-        "type": "identity",
-        "value": "女大學生",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "償債",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "會員制社團",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "羽月乃蒼",
-    "presentation_feature": "女大學生",
-    "editorial_judgment": "本作的公開資訊幾乎把重心集中在羽月乃蒼本人，並用「女大學生」「巨乳」「噴精」這類辨識度很高的題材標籤快速建立入口。由於缺少可延伸的人物關係、情節前提與場景設定，選片判斷上更適合視為以演出者與主題標示為核心的展示型企劃，而非劇情密度見長的作品。",
+    "primary_theme": "債務動機與會員制社團",
+    "presentation_feature": "會員制社團",
+    "editorial_judgment": "從債務動機與封閉社團場景，辨識本片的選片取捨。",
     "source_keywords": [
       "羽月乃蒼",
-      "女大學生"
+      "償債",
+      "會員制社團"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開資訊中最穩定、最具辨識度的核心就是演出者羽月乃蒼，因此標題與評價主軸都應以她為中心。",
       "basis": "public_source",
-      "signal": "羽月乃蒼"
+      "signal": "source-record title：會員制歐派潑精社團～為了償還債務而獻出巨乳的女大學生～ 羽月乃蒼",
+      "supports": "來源以償還債務作為加入會員制社團的理由，取捨在於是否接受經濟壓力前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "來源明確給出「女大學生」標籤，足以成為本作最主要的題材入口。",
       "basis": "public_source",
-      "signal": "女大學生"
+      "signal": "source-record description：「唔…好濃的氣味…但我得努力才行…」 那是一個只有少數人知道的會員制歐派顏射社團。為了償還債務而獻出巨乳的女大學生，其I罩杯的歐派被濃精弄得黏糊糊地弄髒。她獨自承受著腦中充滿性慾的",
+      "supports": "來源標題和簡介都把償債與會員制社團連成同一設定。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "除演出者與題材標籤外，公開資料未提供前提、人物關係或具體場景，較難支撐劇情向解讀，因此以展示型企劃來定位更貼切。",
       "basis": "public_source",
-      "signal": "展示型企劃"
-    },
-    {
-      "observation_refs": [],
-      "supports": "「女大學生」與「巨乳」「噴精」並列出現，形成直接而明快的題材組合，強化了本作的快速辨識度。",
-      "basis": "public_source",
-      "signal": "反差魅力"
+      "signal": "source-record studio/date：うさぎ/妄想族 / 2026-10-31",
+      "supports": "作品資料與來源日期。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
