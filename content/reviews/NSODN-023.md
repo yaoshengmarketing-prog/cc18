@@ -45,14 +45,14 @@ editorialTagIds:
   - story
   - showcase-format
 modifiedAt: 2026-11-29
-shortBodyReason: "三姊妹的生計困境已能和SNOS-358做設定對照，其他版本與演出資訊沒有可信欄位可補。"
+shortBodyReason: "三姊妹的生計困境已能和SNOS-358做設定對照，官方頁另有發售日與片長，演出細節仍無可信欄位可補。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "ノンフィクション列久和原聖羅、日向由奈與幸村泉希，可由原題或簡介確認。"
   dataCompleteness:
     score: 6
-    reason: "NSODN-023有來源日期與身分資料，版本資料仍待核。"
+    reason: "NSODN-023有來源日期與身分資料，官方頁已列片長與發售日。"
   performerDistinctiveness:
     score: 6
     reason: "與SNOS-358的可核設定不同。"
@@ -78,5 +78,7 @@ featured: false
 想看群像如何圍繞生計作決定可選本片；[SNOS-358](/works/snos-358/) 也列久和原聖羅與幸村泉希，卻是陪酒場所的競爭企劃。
 
 ## 作品資料與出處
+
+本站來源檔日期 2026-09-04；官方發售日 2026-09-08；官方頁標示片長 150 分鐘；導演欄尚未核對。官方欄位依[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsodn023/)核對，各項日期分別列示。
 
 番號亦可寫作 NSODN023。來源檔日期 2026-09-04；演員：久和原聖羅、日向由奈、幸村泉希；片商：ノンフィクション；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=6Glr8jcjZ9A&cat=19)，查核方法見[本站說明](/method/)。

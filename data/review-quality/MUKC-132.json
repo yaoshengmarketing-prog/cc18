@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MUKC-132",
-  "review_sha256": "9b09cf23c8be40a0dc954303e72a60d7d3a10c3615d39d0b5d7303152d0b9d71",
+  "review_sha256": "9ac07db5d10518d155229faff3452c353d3338470ad005ec8eefb8c79c06f78d",
   "selected_thesis": "偶像企劃與個人攝影",
   "title_basis": {
     "performer": "音田絵凛",
@@ -48,6 +48,12 @@
       "basis": "public_source",
       "signal": "data/source-records/MUKC-132.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "官方發售日 2026-09-15；DVD 140 分鐘；導演 unlisted",
+      "supports": "無垢 官方作品頁：https://muku.tv/works/detail/MUKC132；查核日 2026-11-29。",
       "observation_refs": []
     }
   ],

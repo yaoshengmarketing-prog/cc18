@@ -29,7 +29,7 @@ selectionScores:
     reason: "來源標題與簡介共同指出「himari 的雙導演主題企劃」這個選片前提。"
   dataCompleteness:
     score: 7
-    reason: "來源列有演員、片商或來源欄、日期及簡介；片長與日期類型未核實。"
+    reason: "來源列有演員、片商或來源欄、日期及簡介；來源檔日期類型未核實，官方頁已列 DVD 片長。"
   performerDistinctiveness:
     score: 5
     reason: "已確認himari出演，但此篇沒有足以成立的同演員具體設定對照。"
@@ -79,3 +79,7 @@ MIDA-819 是MOODYZ收錄的himari作品。來源檔日期為 2026-10-16，官方
 ### 作品資料與出處
 
 番號：MIDA-819（別寫 MIDA819）；演員：himari；片商：MOODYZ；系列：凄いパイズリ、凄い挟射；來源檔日期：2026-10-16（官方發售日 2026-10-20）。來源原文標籤：AV女優片、巨乳、癡女、乳交、超乳、720p、独占配信、HD、ノーブラ、4k。原題與來源欄位見[作品來源頁](https://cc18.tv/player.php?uuid=8vBSc10mkdb&cat=19)，也可查看[本站作品頁](/works/mida-819/)與[選片方法](/method/)。依公開資料評估，不代表觀看品質。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-10-16（日期類型未核實）；官方發售日 2026-10-20；DVD 片長 150 分鐘；導演 ドラゴン西川。以上依[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA819)（2026-11-29 核對）。

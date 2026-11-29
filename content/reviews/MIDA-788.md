@@ -42,14 +42,14 @@ canonicalTagIds:
 editorialTagIds:
   - showcase-format
 modifiedAt: 2026-11-29
-shortBodyReason: "眼鏡女性與交友軟體已能和DVMM-444做設定對照，其他版本與演出資訊沒有可信欄位可補。"
+shortBodyReason: "眼鏡女性與交友軟體已能和 DVMM-444 做設定對照；正文不推測演出細節。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "恋川こもも在 MOODYZ 本作的前提是透過交友軟體認識安靜的眼鏡女性，隨後出現外形反差與應召關係，可由原題或簡介確認。"
   dataCompleteness:
     score: 6
-    reason: "MIDA-788有來源日期與身分資料，版本資料仍待核。"
+    reason: "MIDA-788 有來源日期與身分資料，DVD 版片長與導演已核。"
   performerDistinctiveness:
     score: 6
     reason: "與DVMM-444的可核設定不同。"
@@ -77,3 +77,7 @@ featured: false
 ## 作品資料與出處
 
 番號亦可寫作 MIDA788。來源檔日期 2026-09-11，官方發售日 2026-09-15；演員：恋川こもも；片商：MOODYZ；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=3zn26nZF786&cat=19)，查核方法見[本站說明](/method/)。
+
+## 官方資料核對
+
+本站來源檔日期 2026-09-11 與官方發售日 2026-09-15 分別記錄；DVD 版片長 120 分鐘；官方導演欄列 TAKE-D。資料依[官方作品頁](https://moodyz.com/works/detail/MIDA788)核對。

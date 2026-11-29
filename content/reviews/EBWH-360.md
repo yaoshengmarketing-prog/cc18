@@ -57,14 +57,14 @@ selectionScores:
     reason: "啦啦隊成員獨自參加籃球隊遠征，在合宿遭灌酒與粗暴對待。"
   dataCompleteness:
     score: 7
-    reason: "來源有簡介和基本資料；片長未列。"
+    reason: "來源有簡介和基本資料；官方 DVD 片長 120 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "站內缺少可核實的同演員近例。"
   tagConsistency:
     score: 7
     reason: "標籤只補充簡介中的設定。"
-shortBodyReason: "來源只交代遠征及侵害前提，缺少可核實的角色後續與片長。"
+shortBodyReason: "來源只交代遠征及侵害前提，缺少可核實的角色後續。"
 ---
 
 ## EBWH-360 宇野こはる｜宇野こはる的遠征合宿
@@ -77,7 +77,7 @@ EBWH-360 是 E-BODY 收錄宇野こはる的作品。啦啦隊成員獨自參加
 
 ## 作品資料與出處
 
-番號 EBWH-360（EBWH360、ebwh-360）；演員：宇野こはる；片商：E-BODY。來源未列系列。本站來源檔日期 2026-10-16，日期類型未核實；片長未列。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=3pM_G6EIncH&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。 想從宇野こはる繼續找片，可查[演員索引](/actresses/)核對本站收錄範圍。
+番號 EBWH-360（EBWH360、ebwh-360）；演員：宇野こはる；片商：E-BODY。來源未列系列。本站來源檔日期 2026-10-16，與官方發售日 2026-10-20 分列；官方 DVD 片長 120 分鐘，導演イナバール。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=3pM_G6EIncH&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。 想從宇野こはる繼續找片，可查[演員索引](/actresses/)核對本站收錄範圍。
 
 ## 適合與不適合
 
@@ -87,3 +87,5 @@ EBWH-360 是 E-BODY 收錄宇野こはる的作品。啦啦隊成員獨自參加
 ## 選片資料評分
 
 四項分數依公開資料評估，不代表觀看品質。
+
+官方欄位見[E-BODY 官方作品頁](https://www.av-e-body.com/works/detail/EBWH360)（2026-11-29 查核）。

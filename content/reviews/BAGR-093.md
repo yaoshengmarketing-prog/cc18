@@ -30,7 +30,7 @@ selectionScores:
     reason: "第一人稱獨白與花的比喻提供明確主題。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商與日期有紀錄，角色身份與片長未提供。"
+    reason: "來源有演員、片商與簡介；FANZA 商品頁列官方發售日、官方頁片長及導演，角色身分未細列。"
   performerDistinctiveness:
     score: 8
     reason: "來源演員名與標題中文寫法可區分，未自行認定正式譯名。"
@@ -78,4 +78,4 @@ BAGR-093 的宣傳簡介由第一人稱說話：她接受邀約、追求親密�
 
 ## 作品資料與出處
 
-來源紀錄列 BAGR-093、梓まりの、片商 BALTAN＜バルタン＞，日期欄為 2026 年 9 月 5 日；本站未確認日期類型與片長。本文依據[BAGR-093 來源頁](https://cc18.tv/player.php?uuid=1GT01Rgfa7D&cat=19)及[BAGR-092 來源頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的本站快照，未使用影片抽樣。四項分數只衡量選片資料，詳見[編輯方法](/method/)。
+來源紀錄列 BAGR-093、梓まりの、片商 BALTAN＜バルタン＞，來源檔日期原值為 2026-09-05（類型未標明）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=bagr093/)列官方發售日 2026-09-08、官方頁片長 118 分鐘、導演リリーホワイト；官方系列欄仍待核。本文依據[BAGR-093 來源頁](https://cc18.tv/player.php?uuid=1GT01Rgfa7D&cat=19)及[BAGR-092 來源頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的本站快照，未使用影片抽樣。四項分數只衡量選片資料，詳見[編輯方法](/method/)。

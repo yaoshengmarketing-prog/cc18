@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DOKS-688",
-  "review_sha256": "c1dfee8b3346dd541bdaef74196c91f2f6d3530f763d4ebcda1b9a72e03c3066",
+  "review_sha256": "d69ccdc1bd4830a05196b67f5b8f0a79dd07d9f0057ee25894cdde8841aa04e7",
   "selected_thesis": "以宣傳所述長鏡頭、側面與主觀視角辨識多人系列企劃，標出實際影像未核的界線。",
   "title_basis": {
     "performer": "椿莉香、有加里野乃香、一色沙羅、藍瀬ミナ、さくまつな",
@@ -97,12 +97,29 @@
       "signal": "本機抽象創作主題：角色變化",
       "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-09-01；官方頁版本片長 176 分鐘；導演：助平オムツ",
+      "supports": "官方欄位與本站來源檔日期分列；核對日期 2026-11-29；https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_139doks688/",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-06T16:00:00.000Z",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MOPP-128",
-  "review_sha256": "6e4757ed274da675a593fdffb1bc3fecc8da16ae47e69d5799cd53c81d1650e8",
+  "review_sha256": "137bcb477d8285abcfa85e0eb67b24d0e3c0fd4bcd558b9e6800e3018136160a",
   "selected_thesis": "服務菜單與主導角色",
   "title_basis": {
     "performer": "宮野桜",
@@ -54,6 +54,12 @@
       "basis": "public_source",
       "signal": "data/source-records/MOPP-128.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-11-03；官方頁版本片長 131 分鐘；導演尚未核對官方頁",
+      "supports": "官方欄位與本站來源檔日期分列；核對日期 2026-11-29；https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mopp128/",
       "observation_refs": []
     }
   ],

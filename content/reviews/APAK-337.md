@@ -27,7 +27,7 @@ selectionScores:
     reason: "淺海なみ飾演的角色向教師相談身體困擾，文案以求助轉為成人題材的指導設定。"
   dataCompleteness:
     score: 6
-    reason: "來源有故事或企劃簡介，但日期類型及片長版本尚待核實"
+    reason: "來源有故事簡介；FANZA 商品頁列官方發售日、官方頁片長及導演，來源檔日期類型仍未標明。"
   performerDistinctiveness:
     score: 6
     reason: "浅海なみ的作品可按公開設定辨識"
@@ -78,4 +78,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-APAK-337，浅海なみ；オーロラプロジェクト・アネックス。來源檔系列欄：淫亂絶頂學生指導。來源檔記錄日期：2026-09-05（尚未核對官方頁）；片長與版本未見可核實欄位。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=by3fpQVWG8P&cat=19)；資料判讀方式見[本站方法](/method/)。
+APAK-337，浅海なみ；オーロラプロジェクト・アネックス。來源檔系列欄：淫亂絶頂學生指導。來源檔日期原值：2026-09-05（類型未標明）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=apak337/)列官方發售日 2026-09-08、官方頁片長 123 分鐘、導演 RK。完整來源標籤見作品資料區。[作品來源](https://cc18.tv/player.php?uuid=by3fpQVWG8P&cat=19)；資料判讀方式見[本站方法](/method/)。

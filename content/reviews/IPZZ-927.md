@@ -29,7 +29,7 @@ selectionScores:
     reason: "法事、昔日同學、已婚身分與飲酒都寫入簡介。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、日期與簡介齊全，系列及片長未列。"
+    reason: "演員、片商、日期與簡介齊全，來源系列欄未列；官方 DVD 版片長已核實。"
   performerDistinctiveness:
     score: 8
     reason: "站內 IPZZ-968 是鄰居登門，本作從舊識重逢開始。"
@@ -82,4 +82,6 @@ IPZZ-927 是 IDEA POCKET 收錄西宮夢的作品。來源把法事上與昔日�
 
 ## 作品資料與出處
 
-IPZZ-927 亦寫作 IPZZ927、ipzz-927、ipzz927。演員西宮夢，片商 IDEA POCKET；來源檔日期 2026-09-04，官方發售日 2026-09-08；來源未列系列與片長。原題與完整標籤見作品資料區。本文依 [CC18 來源頁](https://cc18.tv/player.php?uuid=AKgurYe0m8x&cat=19)的標題、簡介與欄位整理；選片資料評分依公開資料評估，不代表觀看品質，方法見[編輯方法](/method/)。
+IPZZ-927 亦寫作 IPZZ927、ipzz-927、ipzz927。演員西宮夢，片商 IDEA POCKET；來源檔日期 2026-09-04，官方發售日 2026-09-08；來源系列欄未列；官方 DVD 版片長為 120 分鐘。原題與完整標籤見作品資料區。本文依 [CC18 來源頁](https://cc18.tv/player.php?uuid=AKgurYe0m8x&cat=19)的標題、簡介與欄位整理；選片資料評分依公開資料評估，不代表觀看品質，方法見[編輯方法](/method/)。
+
+官方資料核對：[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ927)（查核日 2026-11-29）列出官方發售日 2026-09-08、DVD版 120 分鐘；導演：官方頁未列。
