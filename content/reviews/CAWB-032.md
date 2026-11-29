@@ -13,7 +13,7 @@ titleVersion: 1
 actress:
   - 白花にあ
 releaseDate: 2026-10-30
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: 來源檔原值；官方日期另列於正文
 publishedAt: 2026-11-03
 modifiedAt: 2026-11-29
 studio: "kawaii"
@@ -32,7 +32,7 @@ selectionScores:
     reason: "標題與簡介反覆指向女僕及主人關係。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、日期與簡介可查，系列和片長未列。"
+    reason: "來源檔日期類型未核實；kawaii 官方作品頁已列官方發售日與DVD片長、導演。"
   performerDistinctiveness:
     score: 5
     reason: "本站沒有可核對的白花にあ其他作品。"
@@ -80,4 +80,4 @@ CAWB-032 由白花にあ演出，片商為 kawaii。來源標題和簡介都把�
 
 ## 作品資料與出處
 
-番號 CAWB-032（CAWB032、cawb-032、cawb032）；演員白花にあ；片商 kawaii；來源系列未列。來源檔日期 2026-10-30，尚未核對官方頁；片長未列。角色判斷依[來源作品頁](https://cc18.tv/player.php?uuid=zzPKPugh6fC&cat=19)的標題與簡介。選片資料評分依公開資料評估，不代表觀看品質。
+番號 CAWB-032（CAWB032、cawb-032、cawb032）；演員白花にあ；片商 kawaii；來源系列未列。來源檔日期 2026-10-30（日期類型未核實）；官方發售日 2026-11-03；DVD片長 120 分鐘；導演 矢澤レシーブ（[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB032)）。角色判斷依[來源作品頁](https://cc18.tv/player.php?uuid=zzPKPugh6fC&cat=19)的標題與簡介。選片資料評分依公開資料評估，不代表觀看品質。

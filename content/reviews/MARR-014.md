@@ -14,7 +14,7 @@ titleVersion: 2
 actress:
   - 八蜜凛
 releaseDate: 2026-09-29
-sourceReleaseDateNote: "來源檔原值，尚未核對官方頁"
+sourceReleaseDateNote: 來源檔原值；官方日期另列於正文
 publishedAt: 2026-11-05
 studio: "マーレーインターナショナル"
 series: "ゆらら夢"
@@ -31,7 +31,7 @@ selectionScores:
     reason: "簡介明寫八蜜凛首部形象影片及靜岡鄉間旅館設定。"
   dataCompleteness:
     score: 6
-    reason: "來源列演員、系列、片商與日期；日期類型及片長未核實。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長、導演。"
   performerDistinctiveness:
     score: 8
     reason: "本站 FNS-261 以網紅與公寓清潔工的衝突為前提，本作是旅館形象影片。"
@@ -75,4 +75,4 @@ MARR-014 是マーレーインターナショナル收錄八蜜凛的「ゆら�
 
 ### 選片前留一個問題
 
-來源檔列番號 MARR-014、演員八蜜凛、片商マーレーインターナショナル、系列「ゆらら夢」、日期 2026-09-29（尚未核對官方頁）；未提供版本片長。MARR014、marr-014、marr014 是機械番號變體。完整原題與標籤見作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=6dx78MzrlbU&cat=19)支持上述設定，方法見[選片方法](/method/)。四項分數依公開資料評估，不代表觀看品質。
+來源檔列番號 MARR-014、演員八蜜凛、片商マーレーインターナショナル、系列「ゆらら夢」、來源檔日期 2026-09-29（日期類型未核實）；官方發售日 2026-09-29；官方頁片長 80 分鐘；導演 BAB（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr014tk/)）。MARR014、marr-014、marr014 是機械番號變體。完整原題與標籤見作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=6dx78MzrlbU&cat=19)支持上述設定，方法見[選片方法](/method/)。四項分數依公開資料評估，不代表觀看品質。
