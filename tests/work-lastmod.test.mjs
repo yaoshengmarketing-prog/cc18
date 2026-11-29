@@ -6,6 +6,9 @@ import {
   pickWorkLastmod,
   lastmodForWork,
   buildWorkLastmodMap,
+  gitMapIsUsable,
+  loadCommittedLastmodMap,
+  loadGitLastmodMap,
 } from '../src/lib/work-lastmod.mjs';
 
 test('pickWorkLastmod uses the latest of git and frontmatter, else publishedAt', () => {
@@ -88,6 +91,7 @@ content/reviews/YST-360.md
     ],
     isExcluded: (id) => id === 'YST-360',
     gitMap,
+    committedMap: new Map(),
     readMarkdown: (id) => markdowns[id],
     factsExists: () => false,
   });
@@ -101,4 +105,94 @@ test('parseFrontmatterDates accepts updated as well as modifiedAt', () => {
     publishedAt: '2026-09-23',
     updatedAt: '2026-11-28',
   });
+});
+
+test('gitMapIsUsable rejects a single-date (shallow checkout) map', () => {
+  const one = parseGitNameOnlyLog(`2026-11-29T15:56:08+08:00
+
+content/reviews/FNS-233.md
+content/reviews/HUBLK-081.md
+data/official-facts/FNS-233.json
+`);
+  assert.equal(gitMapIsUsable(one), false);
+  const many = parseGitNameOnlyLog(`2026-11-29T15:56:08+08:00
+
+content/reviews/A.md
+
+2026-11-29T15:03:29+08:00
+
+content/reviews/B.md
+
+2026-11-29T14:07:11+08:00
+
+content/reviews/C.md
+`);
+  assert.equal(gitMapIsUsable(many), true);
+});
+
+test('lastmodForWork and buildWorkLastmodMap use committed dates when git is empty', () => {
+  const markdown = 'publishedAt: 2026-09-23\nstatus: published\n';
+  assert.equal(
+    lastmodForWork('FNS-233', {
+      gitMap: new Map(),
+      committedIso: '2026-11-29T15:03:29+08:00',
+      markdown,
+      factsExists: false,
+    }),
+    '2026-11-29T07:03:29.000Z',
+  );
+  const built = buildWorkLastmodMap({
+    records: [{id: 'FNS-233', review_status: 'published'}],
+    gitMap: new Map(),
+    committedMap: new Map([['/works/fns-233/', '2026-11-29T15:03:29+08:00']]),
+    readMarkdown: () => markdown,
+    factsExists: () => false,
+  });
+  assert.equal(built.get('/works/fns-233/'), '2026-11-29T07:03:29.000Z');
+});
+
+test('loadCommittedLastmodMap reads data/work-lastmod.json entries', async () => {
+  const os = await import('node:os');
+  const path = await import('node:path');
+  const fs = await import('node:fs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'work-lastmod-'));
+  fs.mkdirSync(path.join(dir, 'data'));
+  fs.writeFileSync(path.join(dir, 'data', 'work-lastmod.json'), JSON.stringify({
+    entries: {
+      '/works/fns-233/': '2026-11-29T07:03:29.000Z',
+      'HUBLK-081': '2026-11-29T07:03:29.000Z',
+    },
+  }));
+  const map = loadCommittedLastmodMap(dir);
+  assert.equal(map.get('/works/fns-233/'), '2026-11-29T07:03:29.000Z');
+  assert.equal(map.get('/works/hublk-081/'), '2026-11-29T07:03:29.000Z');
+  fs.rmSync(dir, {recursive: true, force: true});
+});
+
+
+test('committed lastmod map matches git history when history is usable', async () => {
+  const {readFileSync, existsSync} = await import('node:fs');
+  const {resolve} = await import('node:path');
+  const gitMap = loadGitLastmodMap();
+  if (!gitMapIsUsable(gitMap)) return;
+  if (!existsSync('data/work-lastmod.json')) {
+    assert.fail('data/work-lastmod.json is missing; run npm run lastmod:refresh');
+  }
+  const {isExcluded} = await import('../src/lib/exclusions.mjs');
+  const registry = JSON.parse(readFileSync(resolve('data/movie-registry.json'), 'utf8'));
+  const expected = buildWorkLastmodMap({
+    records: registry.records,
+    isExcluded,
+    gitMap,
+    committedMap: new Map(),
+  });
+  const committed = JSON.parse(readFileSync('data/work-lastmod.json', 'utf8')).entries;
+  const missing = [];
+  const different = [];
+  for (const [path, iso] of expected) {
+    if (!(path in committed)) missing.push(path);
+    else if (committed[path] !== iso) different.push(path + ': committed ' + committed[path] + ' != ' + iso);
+  }
+  assert.equal(missing.length, 0, 'missing lastmod entries (run npm run lastmod:refresh): ' + missing.slice(0, 8).join(', '));
+  assert.equal(different.length, 0, 'stale lastmod entries (run npm run lastmod:refresh): ' + different.slice(0, 8).join('; '));
 });

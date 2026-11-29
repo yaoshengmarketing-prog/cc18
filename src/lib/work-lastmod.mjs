@@ -56,31 +56,72 @@ export function loadGitLastmodMap(cwd = process.cwd()) {
   }
 }
 
-export function lastmodForWork(id, {gitMap = new Map(), markdown, factsExists} = {}) {
+export function gitMapIsUsable(gitMap, {minDistinctDates = 3} = {}) {
+  const dates = new Set([...gitMap.values()].map(toLastmodIso).filter(Boolean));
+  return dates.size >= minDistinctDates;
+}
+
+export function loadCommittedLastmodMap(cwd = process.cwd()) {
+  const file = resolve(cwd, 'data/work-lastmod.json');
+  if (!existsSync(file)) return new Map();
+  try {
+    const data = JSON.parse(readFileSync(file, 'utf8'));
+    const entries = data?.entries && typeof data.entries === 'object' && !Array.isArray(data.entries)
+      ? data.entries
+      : {};
+    const map = new Map();
+    for (const [key, value] of Object.entries(entries)) {
+      const iso = toLastmodIso(value);
+      if (!iso) continue;
+      const path = key.startsWith('/works/') ? key : `/works/${String(key).toLowerCase()}/`;
+      map.set(path, iso);
+    }
+    return map;
+  } catch {
+    return new Map();
+  }
+}
+
+export function lastmodForWork(id, {gitMap = new Map(), committedIso, markdown, factsExists} = {}) {
   const {publishedAt, updatedAt} = parseFrontmatterDates(markdown);
   const reviewPath = `content/reviews/${id}.md`;
   const factsPath = `data/official-facts/${id}.json`;
   const gitDates = [gitMap.get(reviewPath)];
   if (factsExists !== false) gitDates.push(gitMap.get(factsPath));
-  return pickWorkLastmod({gitDates, frontmatterUpdated: updatedAt, publishedAt});
+  return pickWorkLastmod({gitDates: [...gitDates, committedIso], frontmatterUpdated: updatedAt, publishedAt});
 }
 
 export function buildWorkLastmodMap({
   records,
   isExcluded,
   cwd = process.cwd(),
-  gitMap = loadGitLastmodMap(cwd),
+  gitMap,
+  committedMap,
   readMarkdown = (id) => readFileSync(resolve(cwd, 'content/reviews', `${id}.md`), 'utf8'),
   factsExists = (id) => existsSync(resolve(cwd, 'data/official-facts', `${id}.json`)),
 } = {}) {
+  // Cloudflare Pages (and Actions default checkout) often have a shallow or
+  // single-commit tree, which would stamp every work with the deploy HEAD date.
+  // Prefer a committed lastmod map in that case; use live git only when history
+  // has enough distinct dates, and always take the latest of all sources.
+  const committed = committedMap ?? loadCommittedLastmodMap(cwd);
+  const autoLoadedGit = gitMap === undefined;
+  let git = autoLoadedGit ? loadGitLastmodMap(cwd) : gitMap;
+  if (autoLoadedGit && !gitMapIsUsable(git)) git = new Map();
   const map = new Map();
   for (const record of records ?? []) {
     if (record.review_status !== 'published') continue;
     if (isExcluded?.(record.id)) continue;
     let markdown = '';
     try { markdown = readMarkdown(record.id); } catch { continue; }
-    const lastmod = lastmodForWork(record.id, {gitMap, markdown, factsExists: factsExists(record.id)});
-    map.set(`/works/${String(record.id).toLowerCase()}/`, lastmod);
+    const path = `/works/${String(record.id).toLowerCase()}/`;
+    const lastmod = lastmodForWork(record.id, {
+      gitMap: git,
+      committedIso: committed.get(path),
+      markdown,
+      factsExists: factsExists(record.id),
+    });
+    map.set(path, lastmod);
   }
   return map;
 }
