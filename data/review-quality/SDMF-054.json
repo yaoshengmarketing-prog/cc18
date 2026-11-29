@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SDMF-054",
-  "review_sha256": "d2e1f0d29d955ed086a11affdbbec9d2a56e10859c497adef16c389d250a10a4",
-  "selected_thesis": "SDMF-054 的可判斷價值主要來自「桃色かぞく」系列概念、南あいり參演與戲劇連續劇形式，因此較適合把它視為系列向、演員向的選片，而非先以具體劇情內容下判斷。",
+  "review_sha256": "1d83322b13ab16f93481fc6c5a8ce9b784833489961bd21045a5ce648b59c8e8",
+  "selected_thesis": "只在能接受親屬權力與越界設定時考慮本作；避開此類題材的讀者應略過。",
   "title_basis": {
     "performer": "南あいり",
     "signals": [
@@ -39,28 +39,22 @@
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "公開來源已明示系列為「桃色かぞく」，因此系列企劃本身就是本作最穩定的辨識點。",
       "basis": "public_source",
-      "signal": "桃色かぞく"
+      "signal": "SDMF-054 的來源標題與演員、片商欄",
+      "supports": "南あいり飾演的妹妹原本與哥哥親近，後來交了男友並開始拉開距離；哥哥無法接受這種改變。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "演員欄位明示南あいり，代表本作至少可由演員偏好作為第一層選片入口。",
       "basis": "public_source",
-      "signal": "南あいり"
+      "signal": "我與妹妹愛莉從小關係就很好，她拜託我幫她剃掉剛長出來的陰毛，身為哥哥的我一直都欣然接受。但最近愛莉開始對異性產生興趣，對我變得有些疏遠，聽說她已經交了男朋友。我無法將共同生活了十幾年的愛莉拱手讓人。「還是哥哥比較好吧？」回過神來時，我已經在",
+      "supports": "來源先寫過去由哥哥協助她處理私密困擾，再把男友出現當成關係轉折。這是親屬越界題材，不能由「妹妹」或成長描寫推定角色具體年齡。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "作品被標示為「戲劇、連續劇」，可合理判斷其公開包裝傾向企劃敘事形式，而非只靠單一技術規格作為賣點。",
       "basis": "public_source",
-      "signal": "戲劇、連續劇"
-    },
-    {
-      "observation_refs": [],
-      "supports": "720p、HD、高畫質屬於觀看規格補充資訊，但不足以取代系列概念與演員組合作為核心判斷。",
-      "basis": "public_source",
-      "signal": "720p／HD／高畫質"
+      "signal": "來源檔日期 2026-10-27；系列 桃色かぞく",
+      "supports": "作品資料；日期類型待核實",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
