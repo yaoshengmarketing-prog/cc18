@@ -23,7 +23,7 @@ editorialAngle: "以女友外出期間的照顧與多年交情，辨識三天越
 shortBodyReason: "來源已有明確關係與時間前提，短評只解析可核對的設定，不補寫未公開的情節。"
 selectionScores:
   topicClarity: {score: 9, reason: "標題與簡介都說明女友外出、親友照顧與三天設定。"}
-  dataCompleteness: {score: 7, reason: "演員、片商與來源日期齊備，官方片長未核對。"}
+  dataCompleteness: {score: 7, reason: "演員、片商與來源日期齊備，官方頁已列 DVD 片長。"}
   performerDistinctiveness: {score: 7, reason: "三好佑香在本片擔任與女友相識多年的親友。"}
   tagConsistency: {score: 6, reason: "親吻等標籤存在，但未概括照顧與多年交情。"}
 sourceTags: [中出, AV女優片, 口交, 騎乘位, 姐姐系, 親吻, 720p, 独占配信, HD]
@@ -45,4 +45,8 @@ PRED-902 由三好佑香出演，來源設定男主角、女友與佑香自國�
 
 ## 作品資料與出處
 
-番號 PRED-902，亦可寫作 PRED902；片商 PREMIUM，本站來源檔日期為 2026 年 9 月 11 日，並未核對為官方 DVD 發售日或配信日。片長未有可靠版本資料。原始標題與完整標籤保留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=iBYoeKq9Gfp&cat=19)核對。
+番號 PRED-902，亦可寫作 PRED902；片商 PREMIUM，本站來源檔日期為 2026 年 9 月 11 日，並未核對為官方 DVD 發售日或配信日。來源檔未列片長。原始標題與完整標籤保留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=iBYoeKq9Gfp&cat=19)核對。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-09-11（日期類型未核實）；官方發售日 2026-09-15；DVD 片長 120 分鐘；導演 トレンディ山口。以上依[PREMIUM 官方作品頁](https://premium-beauty.com/works/detail/PRED902)（2026-11-29 核對）。

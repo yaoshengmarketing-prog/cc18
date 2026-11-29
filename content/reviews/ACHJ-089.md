@@ -31,7 +31,7 @@ selectionScores:
     reason: "標題與簡介交代鄰居關係及七種方法。"
   dataCompleteness:
     score: 7
-    reason: "演員、片商、系列與日期有紀錄，片長及角色分配未明。"
+    reason: "演員、片商、系列與日期有紀錄，來源檔未列片長，角色分配未明。"
   performerDistinctiveness:
     score: 7
     reason: "兩名演員列於來源，但簡介只明確點名藤浦惠。"
@@ -82,4 +82,8 @@ featured: false
 
 ## 作品資料與出處
 
-來源紀錄列出番號 ACHJ-089、藤浦惠與黒川一花、片商瑪丹娜、系列原名「七つの調教」，並有 2026 年 9 月 4 日的日期欄；該日期在本站紀錄中未標明發售或配信類型，片長亦未提供。以上依據[本作來源頁](https://cc18.tv/player.php?uuid=2gaAZhIGOar&cat=19)與[REBD-1062 來源頁](https://cc18.tv/player.php?uuid=1ZJyUswvh8R&cat=19)的本站快照，未使用影片抽樣。四項分數只評估選片資料，計算方式見[編輯方法](/method/)。
+來源紀錄列出番號 ACHJ-089、藤浦惠與黒川一花、片商瑪丹娜、系列原名「七つの調教」，並有 2026 年 9 月 4 日的日期欄；該日期在本站紀錄中未標明發售或配信類型，來源檔未列片長。以上依據[本作來源頁](https://cc18.tv/player.php?uuid=2gaAZhIGOar&cat=19)與[REBD-1062 來源頁](https://cc18.tv/player.php?uuid=1ZJyUswvh8R&cat=19)的本站快照，未使用影片抽樣。四項分數只評估選片資料，計算方式見[編輯方法](/method/)。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-09-04（日期類型未核實）；官方發售日 2026-09-08；DVD 片長 170 分鐘；導演 夢野あいだ。以上依[Madonna 官方作品頁](https://madonna-av.com/works/detail/ACHJ089)（2026-11-29 核對）。

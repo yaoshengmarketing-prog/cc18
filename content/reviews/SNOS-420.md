@@ -30,7 +30,7 @@ selectionScores:
     reason: "簡介連結男友的泳裝要求、電車事件與遠處旁觀。"
   dataCompleteness:
     score: 8
-    reason: "來源列有演員、片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+    reason: "來源列有演員、片商、日期、標籤及簡介；來源檔日期類型未核實，官方頁已列 DVD 片長。"
   performerDistinctiveness:
     score: 7
     reason: "正文與同演員作品比較具體設定，差異限於公開簡介。"
@@ -76,10 +76,14 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據已核對的 CC18 作品頁快照與人物關係資料。SNOS-403 的標題與簡介對親密行為的主動方說法不一，因此比較只採兩者一致的課堂、校內與同班同學設定。官方作品頁未能開啟，本文未使用影片抽樣。[SNOS-420 作品頁](https://cc18.tv/player.php?uuid=quVWHx4cT6M&cat=19)、[SNOS-403 作品頁](https://cc18.tv/player.php?uuid=Dv7OGKliu5J&cat=19)
+本文依據已核對的 CC18 作品頁快照與人物關係資料。SNOS-403 的標題與簡介對親密行為的主動方說法不一，因此比較只採兩者一致的課堂、校內與同班同學設定。官方作品頁已核對，本文未使用影片抽樣。[SNOS-420 作品頁](https://cc18.tv/player.php?uuid=quVWHx4cT6M&cat=19)、[SNOS-403 作品頁](https://cc18.tv/player.php?uuid=Dv7OGKliu5J&cat=19)
 
 ## 作品資料與選片取捨
 
 SNOS-420（亦可寫作 SNOS420、snos-420）的來源演員：白上咲花；片商：S1 Style；來源系列欄未列。來源檔日期：2026-10-23，已另列官方發售日 2026-10-27。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。延伸比較可讀 [SNOS-403](/works/snos-403/)；資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=quVWHx4cT6M&cat=19) 核對，編輯判讀方式見[編輯方法](/method/)。
 
 適合：想看男友要求與電車騷擾交疊成壓力者。可能不適合：希望避開騷擾或感情施壓情節者。下方選片資料評分依公開資料評估，不代表觀看品質。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-10-23（日期類型未核實）；官方發售日 2026-10-27；DVD 片長 120 分鐘；導演 ヒモパン・オブ・ジョイトイ。以上依[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS420)（2026-11-29 核對）。

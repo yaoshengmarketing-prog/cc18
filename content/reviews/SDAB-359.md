@@ -23,7 +23,7 @@ editorialAngle: "以精油按摩與道具的企劃組合辨識本作，並清楚
 shortBodyReason: "來源以企劃與標籤為主，避免把年齡形容與宣傳橋段擴寫成未證實內容。"
 selectionScores:
   topicClarity: {score: 8, reason: "精油按摩、弓道形象及道具設定在標題與簡介可見。"}
-  dataCompleteness: {score: 6, reason: "演員、片商與來源日期可查，官方片長未核對。"}
+  dataCompleteness: {score: 6, reason: "演員、片商與來源日期可查，官方頁已列片長。"}
   performerDistinctiveness: {score: 7, reason: "要結愛在本片與弓道形象及按摩設定連結。"}
   tagConsistency: {score: 7, reason: "玩具及精油標籤呼應簡介，多人標籤缺少具體關係說明。"}
 sourceTags: [AV女優片, 美少女, 玩具, 3p・4p, 720p, HD, 4P, ローション・オイル]
@@ -45,4 +45,8 @@ SDAB-359 由要結愛出演。來源標題寫弓道形象，簡介則以精油�
 
 ## 作品資料與出處
 
-番號 SDAB-359，亦可寫作 SDAB359。片商 SOD，本站來源檔日期為 2026 年 9 月 15 日，尚不能視為官方發售日。片長未取得可靠版本資料。原始標題與標籤可由[來源頁](https://cc18.tv/player.php?uuid=36trBiqWX88&cat=19)核對。
+番號 SDAB-359，亦可寫作 SDAB359。片商 SOD，本站來源檔日期為 2026 年 9 月 15 日，與官方出品日同為 2026 年 9 月 15 日，來源檔未標明日期類型。來源檔未列片長。原始標題與標籤可由[來源頁](https://cc18.tv/player.php?uuid=36trBiqWX88&cat=19)核對。
+
+## 官方欄位核對
+
+本站來源檔日期 2026-09-15（日期類型未核實）；官方出品日 2026-09-15；官方頁片長 139 分鐘（未標媒介版本）；導演 小松セブンティーン。以上依[SOD 官方作品頁](https://sod-select.com/video/30677)（2026-11-29 核對）。
