@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/B_hMB4i0u5p-800.jpg?v=1789951066
 heroUrl: /media/works/2026/09/MKON-149/hero-v1.jpg
 videoUrl: /media/works/2026/09/MKON-149/vertical-v1.mp4
-shortReview: "本作以「AV女優 ○○とは」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "波多野結衣的企劃呈現與觀看取向"
+shortReview: "MKON-149 以訪談介紹波多野結衣；來源簡介未列具體訪談題目。"
+editorialAngle: "以已公開的訪談形式與未列出的訪談題目，判斷本作適合哪種選片需求。"
 
 selectionScores:
   topicClarity:
@@ -29,7 +29,7 @@ selectionScores:
     reason: "波多野結衣這部作品以訪談為公開形式，來源宣稱要藉此介紹她的另一面。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定；本站來源檔有日期但未標明類型，也未列片長版本"
+    reason: "簡介可確認設定；FANZA 商品頁列出官方發售日、片長與導演，本站來源檔日期類型未明。"
   performerDistinctiveness:
     score: 6
     reason: "波多野結衣為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,4 @@ shortBodyReason: "MKON-149 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-MKON-149 由かぐや姫pt/妄想族收錄，出演者：波多野結衣；來源系列欄記為「AV女優 ○○とは？」。本站來源檔記錄日期為 2026-09-19，未標明日期類型；未列版本片長。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=B_hMB4i0u5p&cat=19)及[本站方法](/method/)可供核對。
+MKON-149 由かぐや姫pt/妄想族收錄，出演者：波多野結衣；來源系列欄記為「AV女優 ○○とは？」。本站來源檔記錄日期為 2026-09-19，未標明日期類型；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkon149/)另列官方發售日 2026-09-22、官方頁片長 122 分鐘、導演川野流。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=B_hMB4i0u5p&cat=19)及[本站方法](/method/)可供核對。

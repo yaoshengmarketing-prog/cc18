@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SW-1066",
-  "review_sha256": "91e982b595d58d2fcfa28e52107501d8ddd128864671fb5a1ad1c1b272c05731",
+  "review_sha256": "d15ddd6625545f1cc2ba0dc85f6dc306cb6d54331ed3381a8f1f69c97353ac16",
   "selected_thesis": "鄰居大姊姊的膝上襪造型",
   "title_basis": {
     "performer": null,
@@ -36,6 +36,12 @@
       "basis": "public_source",
       "signal": "data/source-records/SW-1066.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "data/official-facts/SW-1066.json；https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1sw1066/",
+      "supports": "官方發售日 2026-09-03；導演 ライト藤真；片長尚未核實",
       "observation_refs": []
     }
   ],

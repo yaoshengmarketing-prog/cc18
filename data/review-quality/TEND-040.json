@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "TEND-040",
-  "review_sha256": "fc5234a9febf424331e152c798f35809f9ed2282b7e151e9fd7fba75b601381d",
-  "selected_thesis": "來源明稱高城渚作品集並以 253 分鐘宣傳，應按合集形式選片。",
+  "review_sha256": "f5b5435e456b5096a6f0c727ec88b7b4a8df6dba80481280f7ed11ca31c893f2",
+  "selected_thesis": "來源明稱高城渚作品集，官方商品頁列 253 分鐘，應按合集形式選片。",
   "title_basis": {
     "performer": "高城渚",
     "signals": [
@@ -61,6 +61,14 @@
       "supports": "公開資料列有 720p、HD 與高畫質，說明畫質是輔助賣點，但並未取代核心概念本身。",
       "basis": "public_source",
       "signal": "720p／HD／高畫質"
+    },
+    {
+      "basis": "official_source",
+      "signal": "FANZA 商品頁：官方發售日 2026-10-06、該頁版本 253 分鐘",
+      "supports": "官方資料檔核對發售日與片長；來源檔另記 2026-10-20，日期類型未核。查核日為 2026-11-29。",
+      "observation_refs": [
+        "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1753tend040/"
+      ]
     }
   ],
   "unsupported_claims_excluded": [
