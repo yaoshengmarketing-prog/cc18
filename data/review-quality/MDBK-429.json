@@ -1,95 +1,41 @@
 {
   "schema_version": 1,
   "id": "MDBK-429",
-  "review_sha256": "5f9fd4066662a0fca36966b8c1f4f8d8a19908b5862632f8ede567148b35bfd5",
-  "selected_thesis": "天馬唯的企劃呈現與觀看取向",
+  "review_sha256": "c56e1f1fa5dbd36f73567017d2600c67d80753c5ac6af5b01cec7733be166634",
+  "selected_thesis": "三位貓咪扮裝者的居家企劃",
   "title_basis": {
     "performer": "天馬唯、南日菜乃、桜ゆの",
     "signals": [
       {
-        "type": "performer",
-        "value": "天馬唯",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "おしゃぶりペット",
-        "source_field": "series"
-      },
-      {
         "type": "theme",
-        "value": "角色扮演",
-        "source_field": "safe_signals"
+        "value": "三位貓咪扮裝者的居家企劃",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "天馬唯",
-    "presentation_feature": "おしゃぶりペット",
-    "editorial_judgment": "天馬唯的企劃呈現與觀看取向",
+    "primary_theme": "三位貓咪扮裝者的居家企劃",
+    "presentation_feature": "三位貓咪扮裝者的居家企劃",
+    "editorial_judgment": "來源簡介把三名出演者描寫成家中被主人稱為小貓咪的人物，配合貓耳標籤建立角色扮演題材。",
     "source_keywords": [
-      "天馬唯",
-      "おしゃぶりペット",
-      "角色扮演"
+      "三位貓咪扮裝者的居家企劃"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：天馬唯",
-      "supports": "這項可追溯來源訊號支持文章以「天馬唯」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MDBK-429.json:title",
+      "supports": "來源標題支持辨認 MDBK-429 與三位貓咪扮裝者的居家企劃。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：南日菜乃",
-      "supports": "這項可追溯來源訊號支持文章以「南日菜乃」作為選片辨識與標題依據。",
+      "signal": "data/source-records/MDBK-429.json:description",
+      "supports": "來源簡介支持本文對三位貓咪扮裝者的居家企劃的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：桜ゆの",
-      "supports": "這項可追溯來源訊號支持文章以「桜ゆの」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "series：おしゃぶりペット",
-      "supports": "這項可追溯來源訊號支持文章以「おしゃぶりペット」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：角色扮演",
-      "supports": "這項可追溯來源訊號支持文章以「角色扮演」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/MDBK-429.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

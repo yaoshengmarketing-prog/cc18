@@ -1,101 +1,41 @@
 {
   "schema_version": 1,
   "id": "HRSM-159",
-  "review_sha256": "4c04e8fa3f5ea5d65029b477889eed8b2c4a8145b0bdd32086f976dff08a1ded",
-  "selected_thesis": "素人企劃的企劃呈現與觀看取向",
+  "review_sha256": "7992cf379d8f808c6a680fd62a6fa25a04ad05c09c316c09399dfe1743038c2a",
+  "selected_thesis": "冰淇淋車看板娘的夏日場景",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "鮮奶油滿滿的播種4名",
+        "value": "冰淇淋車看板娘的夏日場景",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "素人企劃",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "素人",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "act_or_position",
-        "value": "中出",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "鮮奶油滿滿的播種4名",
-    "presentation_feature": "素人企劃",
-    "editorial_judgment": "素人企劃的企劃呈現與觀看取向",
+    "primary_theme": "冰淇淋車看板娘的夏日場景",
+    "presentation_feature": "冰淇淋車看板娘的夏日場景",
+    "editorial_judgment": "來源簡介先寫夏季街頭與活動會場常見的移動冰淇淋車，再將看板娘放進搭訕式企劃。",
     "source_keywords": [
-      "鮮奶油滿滿的播種4名",
-      "素人企劃",
-      "素人",
-      "中出"
+      "冰淇淋車看板娘的夏日場景"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "presentation：素人企劃",
-      "supports": "這項可追溯來源訊號支持文章以「素人企劃」作為選片辨識與標題依據。",
+      "signal": "data/source-records/HRSM-159.json:title",
+      "supports": "來源標題支持辨認 HRSM-159 與冰淇淋車看板娘的夏日場景。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/HRSM-159.json:description",
+      "supports": "來源簡介支持本文對冰淇淋車看板娘的夏日場景的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：鮮奶油滿滿的播種4名",
-      "supports": "這項可追溯來源訊號支持文章以「鮮奶油滿滿的播種4名」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：素人",
-      "supports": "這項可追溯來源訊號支持文章以「素人」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：淫亂・過激系",
-      "supports": "這項可追溯來源訊號支持文章以「淫亂・過激系」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：角色變化",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/HRSM-159.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

@@ -1,66 +1,42 @@
 {
   "schema_version": 1,
   "id": "MIDA-850",
-  "review_sha256": "4274529a1e12a5112892810bdc9013100e8486808282545dcd30ae13d8127d18",
-  "selected_thesis": "這是一部由「完全沒有劇本」統領選片邏輯的展示型系列作；五條戀與亂交標籤提供入口，但真正區隔它的，是企劃概念本身。",
+  "review_sha256": "e28ba6938249e54c98795b04dd37bb88d99c32224c85e5838a7a0aaf6015843e",
+  "selected_thesis": "禁慾一個月的企劃前提",
   "title_basis": {
     "performer": "五條戀",
     "signals": [
       {
-        "type": "performer",
-        "value": "五條戀",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "完全沒有劇本",
+        "value": "禁慾一個月的企劃前提",
         "source_field": "title"
-      },
-      {
-        "type": "act_or_position",
-        "value": "亂交",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "series",
-        "value": "※台本一切無し！一ヶ月禁欲した○○を焦らして寸止めを繰り返し",
-        "source_field": "series"
       }
     ],
-    "primary_theme": "五條戀",
-    "presentation_feature": "完全沒有劇本",
-    "editorial_judgment": "把這部作品定位為企劃先行的展示型選片，重點不是故事鋪陳，而是「完全沒有劇本」如何與系列公式、演員辨識度與成人題材標籤一起形成購片理由。",
+    "primary_theme": "禁慾一個月的企劃前提",
+    "presentation_feature": "禁慾一個月的企劃前提",
+    "editorial_judgment": "MOODYZ 文案以五條戀禁慾一個月作為企劃前提，隨後強調多人參與。",
     "source_keywords": [
-      "五條戀",
-      "完全沒有劇本",
-      "亂交",
-      "※台本一切無し！一ヶ月禁欲した○○を焦らして寸止めを繰り返し"
+      "禁慾一個月的企劃前提"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "作品最可追溯、也最具辨識度的核心賣點，是來源直接給出的「完全沒有劇本」。這讓選片重心自然落在企劃感與臨場包裝，而不是既定劇情。",
       "basis": "public_source",
-      "signal": "完全沒有劇本"
+      "signal": "data/source-records/MIDA-850.json:title",
+      "supports": "來源標題支持辨認 MIDA-850 與禁慾一個月的企劃前提。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "系列名稱直接揭示以長時間壓抑與反覆挑逗為前提的固定企劃公式，代表這類作品的吸引力來自設定設計，而非需要大量背景交代的人物關係。",
       "basis": "public_source",
-      "signal": "※台本一切無し！一ヶ月禁欲した○○を焦らして寸止めを繰り返し"
+      "signal": "data/source-records/MIDA-850.json:description",
+      "supports": "來源簡介支持本文對禁慾一個月的企劃前提的判讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開標籤同時提供了五條戀、巨乳、AV女優片與亂交等明確入口，顯示本片的市場辨識更偏向演員條件與成人題材類型，而不是世界觀或情節複雜度。",
       "basis": "public_source",
-      "signal": "五條戀／巨乳／AV女優片／亂交"
-    },
-    {
-      "observation_refs": [],
-      "supports": "目前公開資訊沒有補足人物關係、場景與具體劇情前提，因此不宜把它寫成關係轉折或情節密度很高的作品。",
-      "basis": "public_source",
-      "signal": "未提供人物關係與設定細節"
+      "signal": "data/source-records/MIDA-850.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

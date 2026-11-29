@@ -1,66 +1,42 @@
 {
   "schema_version": 1,
   "id": "ORECS-725",
-  "review_sha256": "1382496f2827ad8a9d11e761c8c7fc250e21eff42a4ebaaf11b9278e5daf3478",
-  "selected_thesis": "ORECS-725 的吸引力不在已知劇情，而在「獨家」包裝下，把素人、美少女設定與角色扮演集中成一個辨識度很高的配信企劃。",
+  "review_sha256": "3d4d253cb880cfc4d2e9aacd448c6fea5794e254a589064f10ae1ba3d571f30e",
+  "selected_thesis": "兩名成年扮裝者的街頭觀察",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "獨家",
+        "value": "兩名成年扮裝者的街頭觀察",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "素人企劃",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "theme",
-        "value": "角色扮演",
-        "source_field": "description"
-      },
-      {
-        "type": "identity",
-        "value": "美少女",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "獨家",
-    "presentation_feature": "素人企劃",
-    "editorial_judgment": "把本作視為以「獨家」包裝為核心的素人展示型企劃來評估，重點放在角色扮演與命名辨識度，而不是未被公開資料證明的劇情內容。",
+    "primary_theme": "兩名成年扮裝者的街頭觀察",
+    "presentation_feature": "兩名成年扮裝者的街頭觀察",
+    "editorial_judgment": "來源簡介分兩天介紹 T 醬與 A 醬，各自以迷你裙造型出現在藥妝店、速食店及公園等公共場景。",
     "source_keywords": [
-      "獨家",
-      "素人企劃",
-      "角色扮演",
-      "美少女"
+      "兩名成年扮裝者的街頭觀察"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "作品的可見賣點主要來自企劃包裝與屬性標籤，而非已公開的完整劇情。",
       "basis": "public_source",
-      "signal": "公開來源集中在「獨家」「素人企劃」「美少女設定」「角色扮演」等資訊，未提供可延伸的人物關係、場景脈絡或劇情摘要。"
+      "signal": "data/source-records/ORECS-725.json:title",
+      "supports": "來源標題支持辨認 ORECS-725 與兩名成年扮裝者的街頭觀察。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "本作較適合被歸納為展示型企劃選片。",
       "basis": "public_source",
-      "signal": "topic elements 同時列出「角色扮演」「中出」「720p／全高清(FHD)」「獨家限定」「配信専用」，呈現的是明確屬性組合與配信包裝。"
+      "signal": "data/source-records/ORECS-725.json:description",
+      "supports": "來源簡介支持本文對兩名成年扮裝者的街頭觀察的判讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "片名文字本身提供了辨識度，但不足以證明具體情節。",
       "basis": "public_source",
-      "signal": "來源摘錄包含「街中迷你裙觀察」「T醬和A醬」，可作為企劃命名線索，不能直接擴寫成已發生的街頭段落或固定人物關係。"
-    },
-    {
-      "observation_refs": [],
-      "supports": "選片判斷不能建立在演員或系列期待上。",
-      "basis": "public_source",
-      "signal": "公開資料中 actress 與 series 皆未提供可確認資訊。"
+      "signal": "data/source-records/ORECS-725.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

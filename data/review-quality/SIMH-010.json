@@ -1,54 +1,42 @@
 {
   "schema_version": 1,
   "id": "SIMH-010",
-  "review_sha256": "a56131922684ffdb2b7cfbe7c0f9ab0223a8a53faf36ae57025be0311c05b00c",
-  "selected_thesis": "這片最值得討論的不是未被證實的故事，而是「獨家自拍」如何成為主軸，並把美少女／癡女人設與外型標籤整理成一個明確的展示型企劃。",
+  "review_sha256": "0d2d84eb28bff1358bc535ebbefc0aa70599f82cc854a757d4f4c467e22fc426",
+  "selected_thesis": "直播主 lilia 的免費與付費段落",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "獨家",
+        "value": "直播主 lilia 的免費與付費段落",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "自拍形式",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "美少女",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "獨家",
-    "presentation_feature": "自拍形式",
-    "editorial_judgment": "以公開標籤來看，SIMH-010 的吸引力主要來自「獨家」與「自拍」這組配信企劃概念，再由美少女／癡女的人設詞與美尻等外型標示補強辨識度，因此選片重點應放在展示感與包裝方向，而不是未被證實的劇情想像。",
+    "primary_theme": "直播主 lilia 的免費與付費段落",
+    "presentation_feature": "直播主 lilia 的免費與付費段落",
+    "editorial_judgment": "簡介把 lilia 設為直播主，區分免費時段與付費時段，再提到後段自拍。",
     "source_keywords": [
-      "獨家",
-      "自拍形式",
-      "美少女"
+      "直播主 lilia 的免費與付費段落"
     ]
   },
   "evidence": [
     {
-      "observation_refs": [],
-      "supports": "作品的核心定位更接近配信型企劃，而非已知劇情導向作品。",
       "basis": "public_source",
-      "signal": "core_source_concept 為「獨家」，且 topic_elements.presentation 同時列出「自拍」「全高清 (FHD)」「獨家限定」「配信専用」。"
+      "signal": "data/source-records/SIMH-010.json:title",
+      "supports": "來源標題支持辨認 SIMH-010 與直播主 lilia 的免費與付費段落。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "選片吸引力主要由角色標籤先行建立。",
       "basis": "public_source",
-      "signal": "safe_title_signals 與 topic_elements.identity 均出現「美少女」「癡女」。"
+      "signal": "data/source-records/SIMH-010.json:description",
+      "supports": "來源簡介支持本文對直播主 lilia 的免費與付費段落的判讀。",
+      "observation_refs": []
     },
     {
-      "observation_refs": [],
-      "supports": "公開賣點也包含外型與玩法元素，但不足以推導具體橋段。",
       "basis": "public_source",
-      "signal": "safe_title_signals 有「美尻」，topic_elements.action 有「中出」「オモチャ」。"
+      "signal": "data/source-records/SIMH-010.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
