@@ -20,8 +20,8 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/6ovds4uSI_-800.jpg?v=1789418338
 heroUrl: /media/works/2026/09/SQTE-719/hero-v1.jpg
 videoUrl: /media/works/2026/09/SQTE-719/vertical-v1.mp4
-shortReview: "本作以「再用力拍我」為主要來源線索；其餘資訊不足處暫不補寫。"
-editorialAngle: "千葉優花的企劃呈現與觀看取向"
+shortReview: "SQTE-719 以千葉優花的受虐偏好為主題，來源也提及高風險行為；適合能接受強刺激題材的讀者，想找完整人物關係劇則缺少公開線索。"
+editorialAngle: "以千葉優花的受虐偏好與高風險互動為選片重點；只適合能接受強刺激題材的讀者。"
 
 selectionScores:
   topicClarity:
