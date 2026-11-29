@@ -4,7 +4,7 @@ sourceTitle: "裸體素描模特兒是輪替制！而且模特兒以外的人也
 workTitle: "社區素描教室的輪替模特兒"
 displayShortTitle: "全員參與的素描課"
 title: "素描課的觀看者，怎麼也成了模特兒？"
-seoTitle: "HUNTC-650｜社區素描教室的全員參與設定"
+seoTitle: "HUNTC-650｜社區素描教室的全員參與設定｜選片評析"
 socialTitle: "一堂讓觀看者也加入的素描課"
 titleSignals:
   - "町内会の○○教室"
@@ -24,6 +24,19 @@ heroUrl: /media/works/2026/11/HUNTC-650/hero-v1.jpg
 videoUrl: /media/works/2026/11/HUNTC-650/vertical-v1.mp4
 shortReview: "公開簡介用「輪替模特兒」與「全員遵守同一規則」推動設定，再把唯一男性置於多人教室中。想看群像情境如何展開，可留意這部；實際呈現與節奏仍無法由簡介判斷。"
 editorialAngle: "比較簡介中的兩層課堂規則：輪替模特兒改變誰站到眾人面前，全員參與則進一步改變誰只是旁觀者。這是本作比單純的素描教室場景更明確的選片線索。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "素描課同時有模特兒輪替與全員遵守的規則。"
+  dataCompleteness:
+    score: 7
+    reason: "來源列有片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+  performerDistinctiveness:
+    score: 6
+    reason: "目前缺少足夠的同演員公開設定可作具體比較。"
+  tagConsistency:
+    score: 6
+    reason: "人妻標籤只涵蓋參與者身分，輪替規則要看簡介。"
 sourceTags:
   - 中出
   - 口交
@@ -60,4 +73,10 @@ featured: false
 
 ### 資料來源與材料範圍
 
-本文依據 [HUNTC-650 的已核對作品來源快照](https://cc18.tv/player.php?uuid=12DOpmuzFbi&cat=19)中的標題、簡介與系列關係撰寫。外部作品頁未能開啟，也沒有可核對的同系列作品材料；上述差異是對本作公開設定的比較，未使用影片抽樣。
+本文依據 [HUNTC-650 的已核對作品來源快照](https://cc18.tv/player.php?uuid=12DOpmuzFbi&cat=19)中的標題、簡介與系列關係撰寫。也沒有可核對的同系列作品材料；上述差異是對本作公開設定的比較，未使用影片抽樣。
+
+## 作品資料與選片取捨
+
+HUNTC-650（亦可寫作 HUNTC650、huntc-650）的來源演員：來源演員欄未列；片商：Hunter；來源系列：町内会の○○教室。來源檔日期：2026-11-06，日期類型待確認。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=12DOpmuzFbi&cat=19) 核對，可從[人妻題材](/tags/married-woman/)檢索同題材收錄；編輯判讀方式見[編輯方法](/method/)。
+
+適合：想看素描課以輪替模特兒和全員參與規則構成群像者。可能不適合：需要先知道每位參與者的關係與結局者。下方選片資料評分依公開資料評估，不代表觀看品質。

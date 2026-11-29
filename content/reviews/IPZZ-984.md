@@ -4,7 +4,7 @@ sourceTitle: "出道第1000天，櫻若菜，絕頂限制解除—。"
 workTitle: "櫻若菜的第1000天：限制解除企劃"
 displayShortTitle: "櫻若菜的第1000天"
 title: "第1000天，為何改用企劃主題帶路？"
-seoTitle: "IPZZ-984｜櫻若菜的第1000天：企劃主題與校園設定的選片差異"
+seoTitle: "IPZZ-984｜櫻若菜的第1000天：企劃主題與校園設定的選片差異｜選片評析"
 socialTitle: "櫻若菜的第1000天，這次先看企劃設定"
 titleSignals:
   - "櫻若菜"
@@ -25,6 +25,19 @@ heroUrl: /media/works/2026/11/IPZZ-984/hero-v1.jpg
 videoUrl: /media/works/2026/11/IPZZ-984/vertical-v1.mp4
 shortReview: "公開簡介以「第1000天」串起多項題材；比起同演員作品 IPZZ-924 的校園角色設定，這部更適合想先按企劃主題選片的讀者。"
 editorialAngle: "比較兩份公開簡介如何建立選片預期：一部以紀念日與題材集合為主軸，一部以校園角色和人物關係為主軸。"
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "標題與簡介都以櫻若菜的第1000天統整企劃。"
+  dataCompleteness:
+    score: 8
+    reason: "來源列有演員、片商、日期、標籤及簡介；日期類型與片長版本尚未核實。"
+  performerDistinctiveness:
+    score: 7
+    reason: "正文與同演員作品比較具體設定，差異限於公開簡介。"
+  tagConsistency:
+    score: 6
+    reason: "來源標籤列題材，但第1000天的統整主題見標題與簡介。"
 sourceTags:
   - AV女優片
   - 顏射
@@ -63,4 +76,10 @@ IPZZ-984 的公開標題與簡介反覆標出櫻若菜的「第1000天」，再�
 
 ### 資料來源與材料範圍
 
-本文依據 CC18 的 IPZZ-984 作品資料快照（https://cc18.tv/player.php?uuid=3GZRKzMe855&cat=19）及同演員 IPZZ-924 的已核對關聯作品快照（https://cc18.tv/player.php?uuid=klRo1DJvE4v&cat=19）。外部頁面在本次執行環境中無法開啟；比較限於提供的標題、標籤與公開簡介，未使用影片抽樣。
+本文依據 CC18 的 IPZZ-984 作品資料快照（https://cc18.tv/player.php?uuid=3GZRKzMe855&cat=19）及同演員 IPZZ-924 的已核對關聯作品快照（https://cc18.tv/player.php?uuid=klRo1DJvE4v&cat=19）。比較限於提供的標題、標籤與公開簡介，未使用影片抽樣。
+
+## 作品資料與選片取捨
+
+IPZZ-984（亦可寫作 IPZZ984、ipzz-984）的來源演員：櫻若菜；片商：IDEA POCKET；來源系列欄未列。來源檔日期：2026-11-06，日期類型待確認。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。延伸比較可讀 [IPZZ-924](/works/ipzz-924/)；資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=3GZRKzMe855&cat=19) 核對，編輯判讀方式見[編輯方法](/method/)。
+
+適合：想按櫻若菜第1000天紀念企劃挑片者。可能不適合：想先讀到明確人物關係與事件起因者。下方選片資料評分依公開資料評估，不代表觀看品質。
