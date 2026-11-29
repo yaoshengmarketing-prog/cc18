@@ -2,19 +2,20 @@
 // Fetch official-site facts for published works and write data/official-facts/<ID>.json.
 //   node scripts/editorial/fetch-official-facts.mjs SNOS-470 MIDA-866 [--write] [--date=YYYY-MM-DD]
 //   node scripts/editorial/fetch-official-facts.mjs --ids-file=path.txt [--write]
-// Only studio official sites listed in STUDIOS are used. FANZA/DMM is not used:
-// the owner's PC is geo-blocked and the box hits the age gate, so it is not a
-// stable official source from our current networks. Nothing is guessed.
-// Failed reads write fetch_status=unreadable (or keep an existing readable file).
-// Source-record dates are never touched. Control and exclusion IDs are skipped.
+//   node scripts/editorial/fetch-official-facts.mjs --html-cache-dir=dir [--write]
+// Official studio pages are preferred. FANZA product pages are only used as a
+// labeled fallback when a cache provides them (or after a Japan-egress fetch).
+// Prefix-only studio guesses are written only after a successful official parse.
+// Control and exclusion IDs are skipped. Source-record dates are never touched.
 import {readFile, writeFile} from 'node:fs/promises';
+import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import * as cheerio from 'cheerio';
 import {validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
 import {autoExclusionDecision} from './lib/selection-gate.mjs';
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
-const compact = (code) => code.replace('-', '');
+export const compact = (code) => String(code).replace(/-/g, '');
 export const STUDIOS = {
   'S1 Style': {label: 'S1 官方作品頁', template: 'eight', url: (c) => `https://s1s1s1.com/works/detail/${compact(c)}`},
   MOODYZ: {label: 'MOODYZ 官方作品頁', template: 'eight', url: (c) => `https://moodyz.com/works/detail/${compact(c)}`},
@@ -32,8 +33,14 @@ export const STUDIOS = {
   'E-BODY': {label: 'E-BODY 官方作品頁', template: 'eight', url: (c) => `https://www.av-e-body.com/works/detail/${compact(c)}`},
   Fitch: {label: 'Fitch 官方作品頁', template: 'eight', url: (c) => `https://fitch-av.com/works/detail/${compact(c)}`},
   DEEPS: {label: 'DEEP\'S 官方作品頁', template: 'deeps', url: (c) => `https://deeps.net/item/detail.php?${c.toLowerCase()}`},
-  faleno: {label: 'faleno 官方作品頁', template: 'faleno', url: (c) => `https://faleno.jp/top/works/${c.toLowerCase()}/`},
-  prestige: {label: 'PRESTIGE 官方作品頁', template: 'prestige', url: (c) => `https://www.prestige-av.com/program/${compact(c).toLowerCase().replace(/^([a-z]+)(\d+)$/u, (_, a, n) => a + n.padStart(5, '0'))}`},
+  // Faleno product slugs are lowercase compact IDs (fns233), not hyphenated (fns-233).
+  faleno: {label: 'faleno 官方作品頁', template: 'faleno', url: (c) => `https://faleno.jp/top/works/${compact(c).toLowerCase()}/`, cookie: 'modal=off', unstableFromTw: true},
+  // Prestige is a JS app geo-blocked from Taiwan (CloudFront 403). Canonical URL is /goods/{uuid}?skuId=ID.
+  prestige: {label: 'PRESTIGE 官方作品頁', template: 'prestige', url: (c) => `https://www.prestige-av.com/goods?searchText=${encodeURIComponent(c)}`, cookie: '__age_auth__=true', geoBlockedFromTw: true},
+  Hunter: {label: 'Hunter 官方作品頁', template: 'eight', url: (c) => `https://hhh-av.com/works/detail/${compact(c)}`, prefixes: /^(HUNT|HUBLK|HHF|HHH)/u},
+  kawaii: {label: 'kawaii 官方作品頁', template: 'eight', url: (c) => `https://kawaiikawaii.jp/works/detail/${compact(c)}`, prefixes: /^CAWB$/u},
+  'ビビアン': {label: 'ビビアン 官方作品頁', template: 'eight', url: (c) => `https://bibian-av.com/works/detail/${compact(c)}`, prefixes: /^BBAN$/u},
+  SOD: {label: 'SOD 官方作品頁', template: 'sod', url: (c) => `https://sod-select.com/item/${c.toLowerCase()}`, prefixes: /^(START|SDAM|SDJS|SDDE|SDMM|SDAB|SDMF|SDNM|KUSE)$/u},
 };
 
 export const STUDIO_ALIASES = {
@@ -48,16 +55,41 @@ export const STUDIO_ALIASES = {
   PRESTIGE: 'prestige',
   Prestige: 'prestige',
   'プレステージ': 'prestige',
+  ハンター: 'Hunter',
+  hunter: 'Hunter',
+  HHH: 'Hunter',
+  Kawaii: 'kawaii',
+  KAWAII: 'kawaii',
+  bibian: 'ビビアン',
+  BIBIAN: 'ビビアン',
+  'SODクリエイト': 'SOD',
+  'SOD Create': 'SOD',
+  sod: 'SOD',
 };
 
 export const PREFIX_HINTS = {
   DLDSS: 'dahlia',
   MUDR: '無垢',
   FNS: 'faleno',
+  FCDSS: 'faleno',
   ABF: 'prestige',
   HMN: '本中',
   DVMM: 'DEEPS',
   DVDMS: 'DEEPS',
+  HUNTC: 'Hunter',
+  HUBLK: 'Hunter',
+  HHF: 'Hunter',
+  CAWB: 'kawaii',
+  BBAN: 'ビビアン',
+  START: 'SOD',
+  SDAM: 'SOD',
+  SDJS: 'SOD',
+  SDDE: 'SOD',
+  SDMM: 'SOD',
+  SDAB: 'SOD',
+  SDMF: 'SOD',
+  SDNM: 'SOD',
+  KUSE: 'SOD',
 };
 
 const DATE_LABELS = {
@@ -65,21 +97,54 @@ const DATE_LABELS = {
   'DVD発売日': ['dvd_release', '日本 DVD 發售日'],
   '配信開始日': ['distribution_start', '官方配信開始日'],
   '配信日': ['distribution_start', '官方配信開始日'],
+  '出品日': ['official_release', '官方出品日'],
 };
+const PERFORMER_LABELS = ['女優', '出演女優', '出演', '出演者'];
 const isoDate = (text) => {
   const m = String(text ?? '').match(/(\d{4})[年/.-](\d{1,2})[月/.-](\d{1,2})/u);
   return m ? `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}` : null;
 };
 const blank = (text) => !text || /^[-－ー—–\s]*$/u.test(text);
 
+export function parseMinutes(text) {
+  const s = String(text ?? '').trim();
+  const asMinutes = s.match(/(\d+)\s*分/u);
+  if (asMinutes) return Number(asMinutes[1]);
+  const hms = s.match(/(\d+):(\d{2}):(\d{2})/u);
+  if (hms) return Math.round((Number(hms[1]) * 3600 + Number(hms[2]) * 60 + Number(hms[3])) / 60);
+  const hm = s.match(/^(\d+):(\d{2})$/u);
+  if (hm) return Number(hm[1]) * 60 + Number(hm[2]);
+  return null;
+}
+
+export function idPrefix(id) {
+  return String(id ?? '').split('-')[0].toUpperCase();
+}
+
+export function studioAcceptsId(studioKey, id) {
+  const studio = STUDIOS[studioKey];
+  if (!studio?.prefixes) return true;
+  return studio.prefixes.test(idPrefix(id));
+}
+
 export function resolveStudioKey(id, sourceStudio) {
   const raw = String(sourceStudio ?? '').trim();
-  if (raw && STUDIOS[raw]) return raw;
-  if (raw && STUDIO_ALIASES[raw] && STUDIOS[STUDIO_ALIASES[raw]]) return STUDIO_ALIASES[raw];
-  const prefix = String(id ?? '').split('-')[0].toUpperCase();
-  const hinted = PREFIX_HINTS[prefix];
-  if (hinted && STUDIOS[hinted]) return hinted;
+  if (raw && STUDIOS[raw] && studioAcceptsId(raw, id)) return raw;
+  if (raw && STUDIO_ALIASES[raw] && STUDIOS[STUDIO_ALIASES[raw]] && studioAcceptsId(STUDIO_ALIASES[raw], id)) {
+    return STUDIO_ALIASES[raw];
+  }
+  const hinted = PREFIX_HINTS[idPrefix(id)];
+  if (hinted && STUDIOS[hinted] && studioAcceptsId(hinted, id)) return hinted;
   return null;
+}
+
+export function isPrefixOnlyGuess(id, sourceStudio) {
+  const raw = String(sourceStudio ?? '').trim();
+  if (raw && (STUDIOS[raw] || (STUDIO_ALIASES[raw] && STUDIOS[STUDIO_ALIASES[raw]]))) {
+    const key = STUDIOS[raw] ? raw : STUDIO_ALIASES[raw];
+    if (studioAcceptsId(key, id)) return false;
+  }
+  return Boolean(PREFIX_HINTS[idPrefix(id)]);
 }
 
 export async function loadSkipIds(root = new URL('../../', import.meta.url)) {
@@ -92,16 +157,59 @@ export async function loadSkipIds(root = new URL('../../', import.meta.url)) {
   return new Set([...pick('control'), ...pick('excluded'), ...pick('excluded_and_published')]);
 }
 
-async function getHtml(url) {
+const cookieFor = (url, studio) => {
+  if (studio?.cookie) return studio.cookie;
+  try {
+    const host = new URL(url).hostname;
+    if (host.endsWith('faleno.jp')) return 'modal=off';
+    if (host.endsWith('prestige-av.com')) return '__age_auth__=true';
+    if (host.endsWith('dmm.co.jp') || host.endsWith('fanza.jp') || host.includes('fanza')) return 'ckcy=1; age_check_done=1';
+  } catch { /* ignore */ }
+  return 'age_check=1';
+};
+
+export async function getHtml(url, {studio, timeoutMs = 20000} = {}) {
+  const cookie = cookieFor(url, studio);
   for (const attempt of [1, 2, 3]) {
     try {
-      const res = await fetch(url, {headers: {'user-agent': UA, 'accept-language': 'ja'}, redirect: 'follow', signal: AbortSignal.timeout(20000)});
-      if (res.status === 200) return await res.text();
-      if (res.status === 404 || res.status === 403) return null;
+      const res = await fetch(url, {
+        headers: {'user-agent': UA, 'accept-language': 'ja', cookie},
+        redirect: 'follow',
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (res.status === 200) return {html: await res.text(), status: 200, finalUrl: res.url};
+      if (res.status === 404 || res.status === 403) return {html: null, status: res.status, finalUrl: res.url};
     } catch { /* retry */ }
     await new Promise((resolve) => setTimeout(resolve, 800 * attempt));
   }
-  return null;
+  return {html: null, status: 0, finalUrl: url};
+}
+
+const addRow = (rows, label, text, version = null, href = null) => {
+  const cleanLabel = String(label ?? '').replace(/[：:]\s*$/u, '').replace(/\s+/gu, '').trim();
+  const cleanText = String(text ?? '').replace(/\s+/gu, ' ').trim();
+  if (!cleanLabel) return;
+  (rows[cleanLabel] ??= []).push({version, text: cleanText, href});
+};
+
+export function collectRows($) {
+  const rows = {};
+  $('tr').each((_, tr) => {
+    const cells = $(tr).children('th,td');
+    if (cells.length >= 2) {
+      addRow(rows, $(cells[0]).text(), $(cells[1]).text(), null, $(cells[1]).find('a').first().attr('href') ?? null);
+    }
+  });
+  $('dt').each((_, dt) => {
+    const dd = $(dt).next('dd');
+    if (dd.length) addRow(rows, $(dt).text(), dd.text(), null, dd.find('a').first().attr('href') ?? null);
+  });
+  $('li.clearfix, li').each((_, li) => {
+    const label = $(li).find('span, .th, dt').first().text();
+    const text = $(li).find('p, .td, dd, a').first().text() || $(li).clone().children('span, .th, dt').remove().end().text();
+    if (label) addRow(rows, label, text, null, $(li).find('a').first().attr('href') ?? null);
+  });
+  return rows;
 }
 
 export function parseEight($) {
@@ -134,7 +242,7 @@ export function parseDahlia($) {
     const key = `${label}|${isoDate(text) ?? text}`;
     if (!label || seen.has(key)) return;
     seen.add(key);
-    (rows[label] ??= []).push({version: null, text, href: null});
+    (rows[label] ??= []).push({version: null, text, href: $(li).find('a').first().attr('href') ?? null});
   });
   return {title: $('h1').first().text().trim(), rows, description: $('meta[name="description"]').attr('content') ?? ''};
 }
@@ -145,10 +253,74 @@ export function parseDeeps($) {
     const label = $(th).text().replace(/\s+/gu, ' ').trim();
     const text = $(th).next('td').text().replace(/\s+/gu, ' ').trim();
     if (!label) return;
-    (rows[label] ??= []).push({version: null, text, href: null});
+    (rows[label] ??= []).push({version: null, text, href: $(th).next('td').find('a').first().attr('href') ?? null});
   });
   const title = ($('h1').first().text() || $('title').first().text().split('|')[0] || '').replace(/\s+/gu, ' ').trim();
   return {title, rows, description: $('meta[name="description"]').attr('content') ?? ''};
+}
+
+const pageTitle = ($, fallbackSplit = /[|｜]/u) => {
+  const h1 = $('h1').first().text().replace(/\s+/gu, ' ').trim();
+  const title = $('title').first().text().split(fallbackSplit)[0].replace(/\s+/gu, ' ').trim();
+  return h1 || title || '';
+};
+
+export function parseFaleno($) {
+  const parsed = parseDahlia($);
+  const collected = collectRows($);
+  parsed.rows = Object.keys(parsed.rows).length ? parsed.rows : collected;
+  for (const [label, items] of Object.entries(collected)) {
+    if (!parsed.rows[label]) parsed.rows[label] = items;
+  }
+  parsed.title = pageTitle($) || parsed.title;
+  parsed.description = $('meta[name="description"]').attr('content') ?? parsed.description ?? '';
+  return parsed;
+}
+
+export function parsePrestige($) {
+  const rows = collectRows($);
+  const labels = [...Object.keys(DATE_LABELS), '収録時間', '監督', 'シリーズ', 'メーカー', 'レーベル', '品番', '出演者', '出演女優', '女優'];
+  $('*').each((_, el) => {
+    const own = $(el).clone().children().remove().end().text().replace(/\s+/gu, '').trim();
+    const match = labels.find((label) => own === label || own === `${label}：` || own === `${label}:`);
+    if (!match) return;
+    const sibling = $(el).next();
+    const text = (sibling.text() || $(el).parent().clone().children().first().remove().end().text()).replace(/\s+/gu, ' ').trim();
+    if (text && !(rows[match] ?? []).some((item) => item.text === text)) addRow(rows, match, text);
+  });
+  const h1s = $('h1').map((_, el) => $(el).text().replace(/\s+/gu, ' ').trim()).get().filter(Boolean);
+  let title = h1s.find((text) => !/^PRESTIGE/i.test(text) && text.length > 2) || h1s.at(-1) || pageTitle($);
+  title = title.replace(/^(新作|予約)\s+/u, '').trim();
+  const actress = [];
+  $('a[href*="actress="]').each((_, a) => {
+    const name = $(a).text().replace(/\s+/gu, ' ').trim();
+    if (name && !actress.includes(name)) actress.push(name);
+  });
+  if (actress.length) {
+    rows['出演者'] = actress.map((name) => ({version: null, text: name, href: null}));
+    delete rows['出演'];
+    delete rows['女優'];
+  }
+  return {title, rows, description: $('meta[name="description"]').attr('content') ?? ''};
+}
+
+export function parseSod($) {
+  const parsed = parseDeeps($);
+  parsed.title = pageTitle($, /[-|｜]/u) || parsed.title;
+  return parsed;
+}
+
+export function parseFanza($) {
+  const parsed = parseDeeps($);
+  const collected = collectRows($);
+  for (const [label, items] of Object.entries(collected)) {
+    if (!parsed.rows[label]) parsed.rows[label] = items;
+  }
+  let title = $('h1#title, h1').first().text().replace(/\s+/gu, ' ').trim();
+  if (!title) title = pageTitle($, /\s*-\s*(?:アダルト|FANZA|DMM)/u);
+  parsed.title = title.replace(/\s*-\s*(?:アダルト.*|FANZA.*)$/u, '').trim();
+  parsed.description = $('meta[name="description"]').attr('content') ?? '';
+  return parsed;
 }
 
 const fillPending = (facts) => {
@@ -164,52 +336,105 @@ const fillPending = (facts) => {
   return facts;
 };
 
-export function buildFacts({id, studioKey, url, parsed, checkedAt}) {
-  const studio = STUDIOS[studioKey];
-  const rows = parsed.rows;
+const rowsToParts = (rows, sourceIndex) => {
   const dates = [];
   for (const [label, [type, zh]] of Object.entries(DATE_LABELS)) {
     for (const item of rows[label] ?? []) {
       const value = isoDate(item.href ?? '') ?? isoDate(item.text);
-      if (value && !dates.some((d) => d.type === type && d.value === value)) dates.push({type, label: zh, value, source: 0});
+      if (value && !dates.some((d) => d.type === type && d.value === value && d.source === sourceIndex)) {
+        dates.push({type, label: zh, value, source: sourceIndex});
+      }
     }
   }
   const runtimes = [];
-  for (const item of [...(rows['収録時間'] ?? []), ...(rows['収録時間'] ?? [])]) {
-    const minutes = Number(String(item.text).match(/(\d+)\s*分/u)?.[1]);
-    if (minutes && !runtimes.some((entry) => entry.minutes === minutes && entry.version === (item.version ?? '官方頁'))) {
-      runtimes.push({version: item.version ?? '官方頁', minutes, source: 0});
+  for (const item of rows['収録時間'] ?? []) {
+    const minutes = parseMinutes(item.text);
+    const version = item.version ?? '官方頁';
+    if (minutes && !runtimes.some((entry) => entry.minutes === minutes && entry.version === version && entry.source === sourceIndex)) {
+      runtimes.push({version, minutes, source: sourceIndex});
     }
   }
-  const performerLabels = ['女優', '出演女優', '出演'];
-  const performers = performerLabels.flatMap((label) => rows[label] ?? []).map((item) => item.text).filter((name) => !blank(name));
+  const performers = PERFORMER_LABELS.flatMap((label) => rows[label] ?? []).map((item) => item.text).filter((name) => !blank(name));
   const director = (rows['監督'] ?? []).map((item) => item.text).find((name) => !blank(name)) ?? null;
   const series = (rows['シリーズ'] ?? []).map((item) => item.text).find((name) => !blank(name)) ?? null;
   const catalogCodes = [...(rows['品番'] ?? []), ...(rows['品番/価格'] ?? [])]
     .map((item) => ({version: item.version ?? '官方頁', code: String(item.text).split(/[\/\s]/u)[0]}))
     .filter((item) => item.code);
-  const titleJa = blank(parsed.title) ? null : parsed.title;
   const rowStatus = (field, value) => (value ? 'listed' : Object.hasOwn(rows, field) ? 'unlisted' : 'pending');
-  const directorStatus = rowStatus('監督', director);
-  const seriesStatus = rowStatus('シリーズ', series);
+  return {
+    dates, runtimes, performers, director, series, catalogCodes,
+    directorStatus: rowStatus('監督', director),
+    seriesStatus: rowStatus('シリーズ', series),
+  };
+};
+
+export function buildFacts({id, studioKey, url, parsed, checkedAt, sourceLabel}) {
+  const studio = studioKey ? STUDIOS[studioKey] : null;
+  const label = sourceLabel ?? studio?.label ?? '片商官網';
+  const parts = rowsToParts(parsed.rows, 0);
+  const titleJa = blank(parsed.title) ? null : parsed.title;
   const facts = fillPending({
     schema_version: 1,
     id,
     checked_at: checkedAt,
     title_ja: titleJa,
-    performers_ja: performers,
-    dates,
-    runtimes,
-    director,
-    director_status: directorStatus,
-    series,
-    series_status: seriesStatus,
-    catalog_codes: catalogCodes,
-    sources: [{label: studio.label, url, checked_at: checkedAt}],
+    performers_ja: parts.performers,
+    dates: parts.dates,
+    runtimes: parts.runtimes,
+    director: parts.director,
+    director_status: parts.directorStatus,
+    series: parts.series,
+    series_status: parts.seriesStatus,
+    catalog_codes: parts.catalogCodes,
+    sources: [{label, url, checked_at: checkedAt}],
     pending: [],
     fetch_status: 'read',
   });
   return facts;
+}
+
+export function mergeFanzaFacts(facts, {parsed, url, checkedAt}) {
+  const sourceIndex = facts.sources.length;
+  facts.sources.push({label: 'FANZA 商品頁', url, checked_at: checkedAt});
+  const parts = rowsToParts(parsed.rows, sourceIndex);
+  const listings = [];
+  if (facts.director) listings.push({value: facts.director, source: 0, status: facts.director_status});
+  if (parts.director && parts.director !== facts.director) {
+    listings.push({value: parts.director, source: sourceIndex, status: 'listed'});
+  } else if (!parts.director && Object.hasOwn(parsed.rows, '監督') && facts.director) {
+    listings.push({value: null, source: sourceIndex, status: 'unlisted'});
+  }
+  for (const date of parts.dates) {
+    if (!facts.dates.some((entry) => entry.type === date.type && entry.value === date.value)) facts.dates.push(date);
+  }
+  for (const runtime of parts.runtimes) {
+    if (!facts.runtimes.some((entry) => entry.minutes === runtime.minutes && entry.version === runtime.version)) {
+      facts.runtimes.push(runtime);
+    }
+  }
+  if (!facts.title_ja && !blank(parsed.title)) facts.title_ja = parsed.title;
+  for (const name of parts.performers) {
+    if (!facts.performers_ja.includes(name)) facts.performers_ja.push(name);
+  }
+  if (!facts.director && parts.director) {
+    facts.director = parts.director;
+    facts.director_status = 'listed';
+  }
+  if (!facts.series && parts.series) {
+    facts.series = parts.series;
+    facts.series_status = 'listed';
+  } else if (facts.series_status === 'pending' && Object.hasOwn(parsed.rows, 'シリーズ')) {
+    facts.series_status = parts.seriesStatus;
+    facts.series = parts.series;
+  }
+  for (const code of parts.catalogCodes) {
+    if (!facts.catalog_codes.some((entry) => entry.code === code.code)) facts.catalog_codes.push(code);
+  }
+  if (listings.length > 1) facts.director_listings = listings;
+  facts.checked_at = checkedAt;
+  delete facts.unreadable_reason;
+  facts.fetch_status = 'read';
+  return fillPending(facts);
 }
 
 export function unreadableFacts({id, url, label, checkedAt, reason}) {
@@ -235,32 +460,57 @@ export function unreadableFacts({id, url, label, checkedAt, reason}) {
 
 const looksLikeWorkPage = (html, parsed) => {
   if (!html) return false;
-  if (/404 Not Found|ページが見つかりません|このページはお住まいの地域/u.test(html) && !parsed?.title) return false;
+  if (/404 Not Found|ページが見つかりません|指定されたページが見つかりません|このページはお住まいの地域/u.test(html) && !parsed?.title) return false;
   const title = parsed?.title ?? '';
-  if (title === '404' || /just a moment|403 forbidden|年齢チェック/iu.test(title)) return false;
+  if (title === '404' || /just a moment|403 forbidden|年齢チェック|年齢認証/iu.test(title)) return false;
   const hasRows = parsed && Object.keys(parsed.rows ?? {}).length > 0;
-  const hasFacts = Boolean(parsed && ((parsed.rows['発売日'] ?? []).length || (parsed.rows['収録時間'] ?? []).length || (parsed.rows['監督'] ?? []).length));
+  const hasFacts = Boolean(parsed && (
+    (parsed.rows['発売日'] ?? []).length
+    || (parsed.rows['出品日'] ?? []).length
+    || (parsed.rows['配信日'] ?? []).length
+    || (parsed.rows['収録時間'] ?? []).length
+    || (parsed.rows['監督'] ?? []).length
+  ));
   return hasRows && (hasFacts || Boolean(title));
 };
 
 export function parseOfficialPage(studio, html) {
   const $ = cheerio.load(html);
-  if (studio.template === 'dahlia') return parseDahlia($);
-  if (studio.template === 'deeps') return parseDeeps($);
-  if (studio.template === 'eight') return parseEight($);
-  // faleno/prestige and other blocked templates: best-effort eight/dahlia-like scan
+  if (studio?.template === 'dahlia') return parseDahlia($);
+  if (studio?.template === 'deeps' || studio?.template === 'sod') return studio.template === 'sod' ? parseSod($) : parseDeeps($);
+  if (studio?.template === 'eight') return parseEight($);
+  if (studio?.template === 'faleno') return parseFaleno($);
+  if (studio?.template === 'prestige') return parsePrestige($);
+  if (studio?.template === 'fanza') return parseFanza($);
   const eight = parseEight($);
   if (Object.keys(eight.rows).length) return eight;
   const deeps = parseDeeps($);
   if (Object.keys(deeps.rows).length) return deeps;
-  return {title: $('h1').first().text().trim() || $('title').first().text().trim(), rows: {}, description: $('meta[name="description"]').attr('content') ?? ''};
+  return {title: pageTitle($), rows: collectRows($), description: $('meta[name="description"]').attr('content') ?? ''};
+}
+
+const catalogMatches = (facts, id) => {
+  if (!facts.catalog_codes.length) return true;
+  const needle = compact(id).toUpperCase();
+  return facts.catalog_codes.some((c) => {
+    const code = String(c.code).replace(/-/g, '').toUpperCase();
+    return code.includes(needle) || needle.includes(code);
+  });
+};
+
+async function loadHtmlCache(cacheDir, id) {
+  if (!cacheDir) return null;
+  try { return JSON.parse(await readFile(join(cacheDir, `${id}.json`), 'utf8')); }
+  catch { return null; }
 }
 
 async function main() {
   const args = process.argv.slice(2);
   const write = args.includes('--write');
+  const writeUnreadable = args.includes('--write-unreadable');
   const checkedAt = args.find((a) => a.startsWith('--date='))?.slice(7) ?? new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   const fileArg = args.find((a) => a.startsWith('--ids-file='))?.slice(11);
+  const cacheDir = args.find((a) => a.startsWith('--html-cache-dir='))?.slice(17) ?? null;
   let ids = args.filter((a) => !a.startsWith('--'));
   if (fileArg) {
     const text = await readFile(fileArg, 'utf8');
@@ -273,18 +523,62 @@ async function main() {
     let source;
     try { source = JSON.parse(await readFile(`data/source-records/${id}.json`, 'utf8')); }
     catch { report.push({id, status: 'skipped', reason: 'missing source record'}); continue; }
+    const prefixOnly = isPrefixOnlyGuess(id, source.studio);
     const studioKey = resolveStudioKey(id, source.studio);
     const studio = studioKey ? STUDIOS[studioKey] : null;
     if (!studio) { report.push({id, status: 'skipped', reason: `no reachable official site mapped for studio "${source.studio || ''}"`}); continue; }
-    const url = studio.url(id);
-    const html = await getHtml(url);
+    const cache = await loadHtmlCache(cacheDir, id);
+    const url = cache?.official?.url || studio.url(id);
+    let html = cache?.official?.html ?? null;
+    let fetchStatus = html ? 200 : null;
+    let finalUrl = url;
+    if (!html) {
+      const fetched = await getHtml(url, {studio});
+      html = fetched.html;
+      fetchStatus = fetched.status;
+      finalUrl = fetched.finalUrl || url;
+    }
     const existingPath = `data/official-facts/${id}.json`;
     let existing = null;
     try { existing = JSON.parse(await readFile(existingPath, 'utf8')); } catch { /* none */ }
+    const keepExistingReadable = () => existing?.fetch_status === 'read' || (existing && existing.fetch_status !== 'unreadable' && (existing.dates?.length || existing.runtimes?.length));
+    const fanzaCache = cache?.fanza?.html ? cache.fanza : null;
+
+    const applyFanza = (facts) => {
+      if (!fanzaCache) return facts;
+      const parsedFanza = parseOfficialPage({template: 'fanza'}, fanzaCache.html);
+      if (!looksLikeWorkPage(fanzaCache.html, parsedFanza)) return facts;
+      return mergeFanzaFacts(facts, {parsed: parsedFanza, url: fanzaCache.url, checkedAt: fanzaCache.fetched_at ?? checkedAt});
+    };
+
     if (!html) {
-      const reason = `official page not fetchable: ${url}`;
-      if (existing?.fetch_status === 'read' || (existing && existing.fetch_status !== 'unreadable' && (existing.dates?.length || existing.runtimes?.length))) {
-        report.push({id, status: 'kept-existing', reason});
+      const reason = `official page not fetchable: ${url}` + (fetchStatus ? ` (HTTP ${fetchStatus})` : '');
+      if (keepExistingReadable()) { report.push({id, status: 'kept-existing', reason}); continue; }
+      if (fanzaCache) {
+        const empty = unreadableFacts({id, url, label: studio.label, checkedAt, reason});
+        empty.sources = [];
+        empty.fetch_status = 'read';
+        delete empty.unreadable_reason;
+        const merged = applyFanza(empty);
+        if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
+          if (!catalogMatches(merged, id)) {
+            report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${merged.catalog_codes.map((c) => c.code).join(',')}`});
+            continue;
+          }
+          const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
+          if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
+          validateOfficialFacts(merged, id);
+          if (write) await writeFile(existingPath, `${JSON.stringify(merged, null, 2)}\n`);
+          report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja, fetch_status: merged.fetch_status, sources: merged.sources.map((s) => s.label)});
+          continue;
+        }
+      }
+      if (prefixOnly && !writeUnreadable) {
+        report.push({id, status: 'skipped-unconfirmed', reason: `prefix-only guess; official page not confirmed (${reason})`});
+        continue;
+      }
+      if ((studio.geoBlockedFromTw || studio.unstableFromTw) && !writeUnreadable) {
+        report.push({id, status: 'blocked-geo', reason, http: fetchStatus});
         continue;
       }
       const facts = unreadableFacts({id, url, label: studio.label, checkedAt, reason});
@@ -295,20 +589,34 @@ async function main() {
     }
     const parsed = parseOfficialPage(studio, html);
     if (!looksLikeWorkPage(html, parsed)) {
-      const reason = `official page did not expose work fields: ${url}`;
-      if (existing?.fetch_status === 'read' || (existing && (existing.dates?.length || existing.runtimes?.length))) {
-        report.push({id, status: 'kept-existing', reason});
+      const reason = `official page did not expose work fields: ${finalUrl}`;
+      if (keepExistingReadable()) { report.push({id, status: 'kept-existing', reason}); continue; }
+      if (fanzaCache) {
+        const empty = unreadableFacts({id, url: finalUrl, label: studio.label, checkedAt, reason});
+        empty.sources = [];
+        empty.fetch_status = 'read';
+        delete empty.unreadable_reason;
+        const merged = applyFanza(empty);
+        if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
+          validateOfficialFacts(merged, id);
+          if (write) await writeFile(existingPath, `${JSON.stringify(merged, null, 2)}\n`);
+          report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja});
+          continue;
+        }
+      }
+      if (prefixOnly && !writeUnreadable) {
+        report.push({id, status: 'skipped-unconfirmed', reason});
         continue;
       }
-      const facts = unreadableFacts({id, url, label: studio.label, checkedAt, reason});
+      const facts = unreadableFacts({id, url: finalUrl, label: studio.label, checkedAt, reason});
       validateOfficialFacts(facts, id);
       if (write) await writeFile(existingPath, `${JSON.stringify(facts, null, 2)}\n`);
       report.push({id, status: write ? 'written-unreadable' : 'unreadable', reason});
       continue;
     }
-    const facts = buildFacts({id, studioKey, url, parsed, checkedAt});
-    const codeOk = facts.catalog_codes.length === 0 || facts.catalog_codes.some((c) => c.code.replace(/-/g, '').toUpperCase().includes(compact(id).toUpperCase()) || compact(id).toUpperCase().includes(c.code.replace(/-/g, '').toUpperCase()));
-    if (!codeOk) {
+    let facts = buildFacts({id, studioKey, url: finalUrl, parsed, checkedAt});
+    facts = applyFanza(facts);
+    if (!catalogMatches(facts, id)) {
       report.push({id, status: 'skipped', reason: `official catalog code mismatch: ${facts.catalog_codes.map((c) => c.code).join(',')}`});
       continue;
     }
@@ -323,7 +631,7 @@ async function main() {
     };
     validateOfficialFacts(facts, id);
     if (write) await writeFile(existingPath, `${JSON.stringify(facts, null, 2)}\n`);
-    report.push({id, status: write ? 'written' : 'ok', checks, pending: facts.pending, title_ja: facts.title_ja, fetch_status: facts.fetch_status});
+    report.push({id, status: write ? 'written' : 'ok', checks, pending: facts.pending, title_ja: facts.title_ja, fetch_status: facts.fetch_status, url: finalUrl});
   }
   console.log(JSON.stringify(report, null, 2));
 }
