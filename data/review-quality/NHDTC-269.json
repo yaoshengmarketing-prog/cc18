@@ -1,59 +1,47 @@
 {
   "schema_version": 1,
   "id": "NHDTC-269",
-  "review_sha256": "ba1073db2dd4efd45699a77ad68f1da27bd92cbb306cbc66c032a01c6ec58567",
-  "selected_thesis": "卡店高價卡片受損造成不對等交換關係",
+  "review_sha256": "d8829dad11fe3b46db4e95ffa000a09ba14f546d9de65ccb5103f0bae2894cac",
+  "selected_thesis": "高價卡片損壞造成債務壓力",
   "title_basis": {
-    "performer": null,
+    "performer": "來源未列演員",
     "signals": [
       {
-        "type": "theme",
-        "value": "我幫她買下來",
-        "source_field": "title"
+        "type": "performer",
+        "value": "來源未列演員",
+        "source_field": "actress"
       },
       {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "body_type",
-        "value": "巨乳",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "act_or_position",
-        "value": "中出",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "高價卡片損壞造成債務壓力",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "我幫她買下來",
-    "presentation_feature": "高畫質",
-    "editorial_judgment": "聚焦賠償壓力如何推動關係，而非以身材或行為標籤代替作品設定。",
+    "primary_theme": "高價卡片損壞造成債務壓力",
+    "presentation_feature": "高價卡片損壞造成債務壓力",
+    "editorial_judgment": "能接受以債務壓力推動的虛構脅迫情節者才考慮；想看互相支持的職場故事者應排除。",
     "source_keywords": [
-      "我幫她買下來",
-      "高畫質",
-      "巨乳",
-      "中出"
+      "來源未列演員",
+      "高價卡片損壞造成債務壓力"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/NHDTC-269.json:title",
-      "supports": "來源標題支持以 NHDTC-269 識別本作與主要題材。",
+      "signal": "source-records/NHDTC-269.json title：被粗魯地幹到爽到連內射都允許的卡店巨乳打工妹。這是因為同事不小心弄傷了高價卡片，我幫她買下來，作為交換條件讓她持續為我提供性處理時的影片。",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NHDTC-269.json:description",
-      "supports": "來源簡介支持本文對「卡店高價卡片受損造成不對等交換關係」的判讀。",
+      "signal": "source-records/NHDTC-269.json description：打工中的大失誤！後輩妹子不小心弄傷了商品中的高價卡片。面對店長要求賠償而垂頭喪氣的她，我出手救濟！「既然我幫你買下來了，那作為交換…對吧w」趁虛而入進行色情交涉",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NHDTC-269.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "source-records/NHDTC-269.json release_date：2026-11-05",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],

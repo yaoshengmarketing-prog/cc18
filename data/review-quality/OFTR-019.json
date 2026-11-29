@@ -1,59 +1,47 @@
 {
   "schema_version": 1,
   "id": "OFTR-019",
-  "review_sha256": "bbb52ca3cb0c09e9825760ef992bca7d39a2e1fca417669cb159243ef6d8bdc5",
-  "selected_thesis": "到府收購服務把四名估價員放在同一企劃",
+  "review_sha256": "650cdfd8bb2f0b3cc7481f2f3bda4e0dcd09c8c2473bd4099ff490d34efe8058",
+  "selected_thesis": "四人到府估價的荒誕服務",
   "title_basis": {
-    "performer": null,
+    "performer": "來源未列演員",
     "signals": [
       {
-        "type": "theme",
-        "value": "可射精的出張收購本舖",
-        "source_field": "safe_signals"
+        "type": "performer",
+        "value": "來源未列演員",
+        "source_field": "actress"
       },
       {
-        "type": "theme",
-        "value": "企劃片",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "body_type",
-        "value": "巨乳",
-        "source_field": "safe_signals"
+        "type": "premise",
+        "value": "四人到府估價的荒誕服務",
+        "source_field": "description"
       }
     ],
-    "primary_theme": "可射精的出張收購本舖",
-    "presentation_feature": "企劃片",
-    "editorial_judgment": "比較來源簡介中的兩層設定：收購舊物是服務的表面任務，估價期間的成人服務才是企劃重心。四名估價員因此共用同一個到府情境，而非只靠多人標籤介紹作品。",
+    "primary_theme": "四人到府估價的荒誕服務",
+    "presentation_feature": "四人到府估價的荒誕服務",
+    "editorial_judgment": "想看多名角色輪流出場、又接受誇張商業語彙的人可選；要核對演員姓名或真實服務資訊的人不適合。",
     "source_keywords": [
-      "可射精的出張收購本舖",
-      "企劃片",
-      "高畫質",
-      "巨乳"
+      "來源未列演員",
+      "四人到府估價的荒誕服務"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "data/source-records/OFTR-019.json:title",
-      "supports": "來源標題支持以 OFTR-019 識別本作與主要題材。",
+      "signal": "source-records/OFTR-019.json title：可射精的出張收購本舖 業界首創！隨時隨地想射多少次就射多少次！要不要試試這項夢幻新服務，來場出張收購估價呢？",
+      "supports": "支持作品宣傳主題與原題保存。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/OFTR-019.json:description",
-      "supports": "來源簡介支持本文對「到府收購服務把四名估價員放在同一企劃」的判讀。",
+      "signal": "source-records/OFTR-019.json description：不只收購廢棄物品，連積壓在心頭的煩悶和精液全部都收購！？震撼業界的新服務！只要在估價期間，隨時隨地想射多少次就射多少次的『可射精出張收購本舖』，最強美女估價團將",
+      "supports": "支持本片設定與取捨。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/OFTR-019.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "source-records/OFTR-019.json release_date：2026-11-12",
+      "supports": "保留來源檔原值，未推定日期類型。",
       "observation_refs": []
     }
   ],
