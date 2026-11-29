@@ -44,14 +44,14 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
-shortBodyReason: "缺少官方版本資料與同演員作品對照，僅分析四種造型。"
+shortBodyReason: "官方版本資料已核對；缺少同演員作品對照，僅分析四種造型。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "四種變裝與主觀視角"
   dataCompleteness:
     score: 7
-    reason: "來源列四種造型，官方發售日及版本片長尚未核對。"
+    reason: "四種造型見來源簡介；官方出品日、168 分鐘與導演已核對。"
   performerDistinctiveness:
     score: 7
     reason: "START-660 只圍繞空服員形象轉換，本片列四種變裝。"
@@ -70,4 +70,4 @@ SOD 的 START-602 由 minamo 出演。來源簡介明列空服員、乳牛、女
 
 ## 官方資料與出處
 
-START-602 的本站來源檔日期為 2026-09-01；來源檔未標明這是哪種發行日期。START-602 的官方發售日、導演及版本片長尚未核對官方頁。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=nR0x7uyfZb4&cat=19)供核對。 評分方式見[編輯方法](/method/)。
+START-602 的本站來源檔日期為 2026-09-01；來源檔未標明這是哪種發行日期。[SOD 官方作品頁](https://sod-select.com/video/30407)列官方出品日 2026-09-01、官方頁版本片長 168 分鐘、導演 K*WEST；官方系列欄尚無可核值。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=nR0x7uyfZb4&cat=19)供核對。 評分方式見[編輯方法](/method/)。

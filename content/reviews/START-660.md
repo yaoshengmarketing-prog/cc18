@@ -53,7 +53,7 @@ selectionScores:
     reason: "空服員的公開與私下形象反差"
   dataCompleteness:
     score: 7
-    reason: "來源有角色互動前提，官方版本欄仍待核對。"
+    reason: "角色互動前提見來源簡介；官方出品日、140 分鐘與導演已核對。"
   performerDistinctiveness:
     score: 7
     reason: "START-602 用四種造型分流，本片聚焦空服員的私下態度轉換。"
@@ -72,4 +72,4 @@ SOD 的 START-660 由青空光出演。來源文案先寫她對人親切的空�
 
 ## 官方資料與出處
 
-START-660 的本站來源檔日期為 2026-10-13；來源檔未標明這是哪種發行日期。START-660 的官方發售日、導演及版本片長尚未核對官方頁。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=IInaRBpL21&cat=19)供核對。 評分方式見[編輯方法](/method/)。
+START-660 的本站來源檔日期為 2026-10-13；來源檔未標明這是哪種發行日期。[SOD 官方作品頁](https://sod-select.com/video/30762)列官方出品日 2026-10-13、官方頁版本片長 140 分鐘、導演沢庵；官方系列欄尚無可核值。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=IInaRBpL21&cat=19)供核對。 評分方式見[編輯方法](/method/)。
