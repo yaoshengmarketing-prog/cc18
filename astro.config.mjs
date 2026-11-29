@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {loadAggregateCatalog} from './src/lib/aggregate-catalog.mjs';
 import {isExcluded} from './src/lib/exclusions.mjs';
-import {remarkUnlinkPlaybackSources} from './src/lib/public-outbound.mjs';
+import {remarkUnlinkExcludedWorks, remarkUnlinkPlaybackSources} from './src/lib/public-outbound.mjs';
 import {buildWorkLastmodMap} from './src/lib/work-lastmod.mjs';
 
 const registry = JSON.parse(readFileSync(resolve('data/movie-registry.json'), 'utf8'));
@@ -30,5 +30,5 @@ export default defineConfig({
     return lastmod ? {...item, lastmod} : item;
   }})],
   build: {format: 'directory'},
-  markdown: {remarkPlugins: [remarkUnlinkPlaybackSources]},
+  markdown: {remarkPlugins: [remarkUnlinkPlaybackSources, remarkUnlinkExcludedWorks]},
 });

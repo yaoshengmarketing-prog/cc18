@@ -71,6 +71,20 @@ export const assertUniqueStableMovieIds = (masters) => {
   }
 };
 
+
+export const visiblePerformerLinksMatch = (actualPerformerLinks, expectedPerformers) => {
+  const expectedIds = expectedPerformers.map((performer) => performer.stable_performer_id);
+  const uniqueExpected = [...new Set(expectedIds)].sort();
+  const uniqueActual = [...new Set(actualPerformerLinks.map((link) => link.stablePerformerId))].sort();
+  if (uniqueActual.length !== uniqueExpected.length || uniqueActual.some((id, index) => id !== uniqueExpected[index])) {
+    return false;
+  }
+  return expectedPerformers.every((performer) => {
+    const matches = actualPerformerLinks.filter((link) => link.stablePerformerId === performer.stable_performer_id);
+    return matches.length >= 2 && matches.length <= 3 && matches.every((link) => link.href === performer.href);
+  });
+};
+
 export async function validateMovieMasterSurfaces() {
 const root = resolve(import.meta.dirname, '..');
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), 'utf8'));
@@ -320,18 +334,7 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
   });
   const actualPerformerLinks = [...workHtml.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)]
     .map((match) => ({href: match[1], stablePerformerId: match[2]}));
-  const expectedPerformerLinks = new Map(expectedPerformers.map((performer) => [performer.stable_performer_id, performer.href]));
-  const actualPerformerCounts = new Map();
-  for (const {href, stablePerformerId} of actualPerformerLinks) {
-    if (expectedPerformerLinks.get(stablePerformerId) !== href) {
-      throw new Error(`Visible performer link disagrees with typed relations for ${stableMovieId}: ${stablePerformerId}`);
-    }
-    actualPerformerCounts.set(stablePerformerId, (actualPerformerCounts.get(stablePerformerId) ?? 0) + 1);
-  }
-  if (expectedPerformers.some((performer) => {
-    const count = actualPerformerCounts.get(performer.stable_performer_id) ?? 0;
-    return count < 2 || count > 3;
-  })) {
+  if (!visiblePerformerLinksMatch(actualPerformerLinks, expectedPerformers)) {
     throw new Error(`Visible performer links disagree with typed relations for ${stableMovieId}`);
   }
   const canonical = workHtml.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
