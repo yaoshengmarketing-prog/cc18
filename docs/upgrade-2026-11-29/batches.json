@@ -1,0 +1,3854 @@
+{
+  "batch_size": 20,
+  "parallel_lines": 4,
+  "total_to_rewrite": 593,
+  "waves": 8,
+  "control_held_out": [
+    "YST-360",
+    "EBWH-384",
+    "HMN-913",
+    "SNOS-455",
+    "SNOS-386",
+    "START-666",
+    "BBAN-613",
+    "UMAN-017",
+    "BBAN-614",
+    "IPZZ-970",
+    "WAAA-694",
+    "WAAA-701",
+    "HSODA-132",
+    "NHDTC-245",
+    "HNHU-217",
+    "PYM-577",
+    "MIDA-776",
+    "WAAA-706",
+    "JERA-050",
+    "DDK-241",
+    "JIMMY-009",
+    "PPV-4977601",
+    "PRWF-016",
+    "MIDA-744",
+    "START-633",
+    "OAE-315",
+    "T-3800071",
+    "FNS-254",
+    "MIMK-291",
+    "TPNS-037"
+  ],
+  "trial_excluded_from_queue": [
+    "DVMM-457",
+    "PPPE-453",
+    "SDDE-773"
+  ],
+  "do_not_start_until_parent_confirms": true,
+  "waves_detail": [
+    {
+      "wave": 1,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "HUBLK-081",
+            "DOKS-690",
+            "DSOD-114",
+            "FNS-233",
+            "MUDR-406",
+            "MVSH-006",
+            "MMPB-144",
+            "MNGS-079",
+            "DAM-067",
+            "FNS-271",
+            "MVG-171",
+            "ORECZ-724",
+            "RKI-750",
+            "XVSR-906",
+            "ABF-389",
+            "ABF-395",
+            "ABF-398",
+            "ABF-403",
+            "ADN-813",
+            "AVK-018"
+          ],
+          "items": [
+            {
+              "id": "HUBLK-081",
+              "lane": "priority",
+              "format": "legacy"
+            },
+            {
+              "id": "DOKS-690",
+              "lane": "priority",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-114",
+              "lane": "priority",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-233",
+              "lane": "priority",
+              "format": "legacy"
+            },
+            {
+              "id": "MUDR-406",
+              "lane": "priority",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVSH-006",
+              "lane": "priority",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MMPB-144",
+              "lane": "priority",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MNGS-079",
+              "lane": "priority",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DAM-067",
+              "lane": "impressed_clean",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-271",
+              "lane": "impressed_clean",
+              "format": "legacy"
+            },
+            {
+              "id": "MVG-171",
+              "lane": "impressed_clean",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ORECZ-724",
+              "lane": "impressed_clean",
+              "format": "legacy"
+            },
+            {
+              "id": "RKI-750",
+              "lane": "impressed_clean",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "XVSR-906",
+              "lane": "impressed_clean",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-389",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-395",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-398",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-403",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ADN-813",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AVK-018",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "AVSA-462",
+            "BBAN-612",
+            "BOKD-322",
+            "CEMD-899",
+            "CMV-212",
+            "DLDSS-537",
+            "DLDSS-538",
+            "DLDSS-562",
+            "DLDSS-564",
+            "DOJN-033",
+            "DOKS-693",
+            "DSOD-061",
+            "DSOD-096",
+            "DSOD-097",
+            "DSOD-105",
+            "DSOD-109",
+            "DSOD-112",
+            "DSOD-117",
+            "DSOD-118",
+            "DSOD-125"
+          ],
+          "items": [
+            {
+              "id": "AVSA-462",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BBAN-612",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BOKD-322",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CEMD-899",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CMV-212",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-537",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-538",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-562",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-564",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DOJN-033",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DOKS-693",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-061",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-096",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-097",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-105",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-109",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-112",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-117",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-118",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-125",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "DSOD-136",
+            "EKDV-830",
+            "EKDV-831",
+            "EKDV-834",
+            "EROFV-400",
+            "EWDX-622",
+            "FNS-265",
+            "FNS-267",
+            "FNS-268",
+            "FNS-269",
+            "FSBK-030",
+            "FTHTD-227",
+            "GVG-362",
+            "GVH-885",
+            "GVH-895",
+            "HEYZO-3970",
+            "HEZ-933",
+            "HMN-905",
+            "HNHU-221",
+            "HNMG-003"
+          ],
+          "items": [
+            {
+              "id": "DSOD-136",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EKDV-830",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EKDV-831",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EKDV-834",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EROFV-400",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EWDX-622",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-265",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-267",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-268",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-269",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FSBK-030",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FTHTD-227",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GVG-362",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GVH-885",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GVH-895",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEYZO-3970",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEZ-933",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HMN-905",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HNHU-221",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HNMG-003",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "HODV-22112",
+            "HODV-22120",
+            "HUNTC-592",
+            "HUNTC-642",
+            "HUNTC-650",
+            "IDPC-006",
+            "IDPC-008",
+            "IENF-459",
+            "IESP-764",
+            "IPZZ-965",
+            "IPZZ-968",
+            "IPZZ-971",
+            "IPZZ-984",
+            "JUR-890",
+            "JUR-897",
+            "KUSE-045",
+            "MADV-643",
+            "MADV-646",
+            "MARN-007",
+            "MARR-014"
+          ],
+          "items": [
+            {
+              "id": "HODV-22112",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HODV-22120",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-592",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-642",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-650",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IDPC-006",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IDPC-008",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IENF-459",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IESP-764",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-965",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-968",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-971",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-984",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JUR-890",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JUR-897",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "KUSE-045",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MADV-643",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MADV-646",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MARN-007",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MARR-014",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "MBMH-097",
+            "MGOLD-064",
+            "MIDA-837",
+            "MIDA-866",
+            "MKMP-763",
+            "MKMP-770",
+            "NACT-208",
+            "NHDTC-261",
+            "NVH-091",
+            "ORECS-704",
+            "ORECZ-691",
+            "OTIM-707",
+            "RGAV-005",
+            "ROYD-353",
+            "SDAM-186",
+            "SDDE-771",
+            "SKEJ-100",
+            "SKTH-010",
+            "SNOS-347",
+            "SNOS-366"
+          ],
+          "items": [
+            {
+              "id": "MBMH-097",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MGOLD-064",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-837",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-866",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKMP-763",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKMP-770",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NACT-208",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NHDTC-261",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NVH-091",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECS-704",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECZ-691",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "OTIM-707",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "RGAV-005",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ROYD-353",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDAM-186",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDDE-771",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SKEJ-100",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SKTH-010",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-347",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-366",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "SNOS-407",
+            "SNOS-410",
+            "SNOS-415",
+            "SNOS-416",
+            "SNOS-420",
+            "SNOS-425",
+            "SNOS-431",
+            "SNOS-434",
+            "SNOS-452",
+            "SNOS-470",
+            "SNOS-475",
+            "SNOS-483",
+            "SNOS-484",
+            "SODAH-012",
+            "SPONE-001",
+            "START-632",
+            "STCV-610",
+            "STSK-251",
+            "T-3800073",
+            "TENN-052"
+          ],
+          "items": [
+            {
+              "id": "SNOS-407",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-410",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-415",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-416",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-420",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-425",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-431",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-434",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-452",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-470",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-475",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-483",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-484",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SODAH-012",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SPONE-001",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-632",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "STCV-610",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "STSK-251",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "T-3800073",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "TENN-052",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "TPIN-103",
+            "USBA-092",
+            "WAAA-696",
+            "XVSR-909",
+            "YMTK-146",
+            "YUJ-074",
+            "ZRK-005",
+            "AARM-366",
+            "ABF-383",
+            "ABF-385",
+            "ABF-386",
+            "ABF-394",
+            "ACHJ-089",
+            "ACZD-250",
+            "ADN-814",
+            "AGAV-184",
+            "ALOG-032",
+            "APAK-337",
+            "APNS-419",
+            "ATID-666"
+          ],
+          "items": [
+            {
+              "id": "TPIN-103",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "USBA-092",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "WAAA-696",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "XVSR-909",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "YMTK-146",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "YUJ-074",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ZRK-005",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AARM-366",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-383",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-385",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-386",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-394",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ACHJ-089",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ACZD-250",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ADN-814",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AGAV-184",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ALOG-032",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "APAK-337",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "APNS-419",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ATID-666",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "ATID-690",
+            "ATID-710",
+            "AVSA-455",
+            "AVSA-456",
+            "AWAW-029",
+            "AWAW-031",
+            "BACJ-190",
+            "BAGR-092",
+            "BAGR-093",
+            "BBAN-604",
+            "BBTU-119",
+            "BIJN-290",
+            "BONY-207",
+            "C-2989",
+            "CAWB-019",
+            "CAWB-032",
+            "CAWB-040",
+            "CAWB-044",
+            "CAWB-060",
+            "CAWB-069"
+          ],
+          "items": [
+            {
+              "id": "ATID-690",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ATID-710",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AVSA-455",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AVSA-456",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AWAW-029",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "AWAW-031",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BACJ-190",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BAGR-092",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BAGR-093",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BBAN-604",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BBTU-119",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BIJN-290",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "BONY-207",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "C-2989",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-019",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-032",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-040",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-044",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-060",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CAWB-069",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 3,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "CAWB-078",
+            "CEMD-885",
+            "CJOD-547",
+            "CJOD-548",
+            "CMN-265",
+            "CNSTV-044",
+            "CPZ69-015",
+            "DFE-118",
+            "DLDSS-529",
+            "DLDSS-534",
+            "DLDSS-546",
+            "DLDSS-565",
+            "DOKS-688",
+            "DRPT-124",
+            "DSJH-020",
+            "DSJH-021",
+            "DSOD-006",
+            "DSOD-010",
+            "DSOD-060",
+            "DSOD-072"
+          ],
+          "items": [
+            {
+              "id": "CAWB-078",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CEMD-885",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CJOD-547",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CJOD-548",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CMN-265",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CNSTV-044",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "CPZ69-015",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DFE-118",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-529",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-534",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-546",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DLDSS-565",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DOKS-688",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DRPT-124",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSJH-020",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSJH-021",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-006",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-010",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-060",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-072",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "DSOD-078",
+            "DSOD-080",
+            "DSOD-081",
+            "DSOD-108",
+            "DSOD-119",
+            "DVAJ-756",
+            "DVAJ-757",
+            "DVMM-442",
+            "DVMM-443",
+            "DVMM-444",
+            "DVMM-445",
+            "EBWH-360",
+            "EBWH-366",
+            "EBWH-373",
+            "EKDV-828",
+            "ENDS-322",
+            "EYAN-221",
+            "FEM-040",
+            "FJIN-169",
+            "FJIN-171"
+          ],
+          "items": [
+            {
+              "id": "DSOD-078",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-080",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-081",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-108",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DSOD-119",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVAJ-756",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVAJ-757",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVMM-442",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVMM-443",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVMM-444",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "DVMM-445",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EBWH-360",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EBWH-366",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EBWH-373",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EKDV-828",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ENDS-322",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "EYAN-221",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FEM-040",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FJIN-169",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FJIN-171",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "FNEW-025",
+            "FNS-257",
+            "FNS-261",
+            "FNS-272",
+            "FPRE-246",
+            "FSFST-007",
+            "GAREA-627",
+            "GS-2148",
+            "GVH-879",
+            "HAWA-386",
+            "HEYZO-3959",
+            "HEYZO-3964",
+            "HEYZO-3969",
+            "HEYZO-3994",
+            "HEZ-919",
+            "HJMO-739",
+            "HMN-911",
+            "HMN-918",
+            "HONB-499",
+            "HRSM-159"
+          ],
+          "items": [
+            {
+              "id": "FNEW-025",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-257",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-261",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FNS-272",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FPRE-246",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "FSFST-007",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GAREA-627",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GS-2148",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "GVH-879",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HAWA-386",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEYZO-3959",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEYZO-3964",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEYZO-3969",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEYZO-3994",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HEZ-919",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HJMO-739",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HMN-911",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HMN-918",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HONB-499",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HRSM-159",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "HUNTC-540",
+            "HUNTC-550",
+            "HUNTC-568",
+            "HUNTC-638",
+            "HUNTC-656",
+            "IDPC-001",
+            "INSTV-737",
+            "IPZZ-911",
+            "IPZZ-927",
+            "IPZZ-944",
+            "IPZZ-960",
+            "IPZZ-983",
+            "IPZZ-985",
+            "JJDA-083",
+            "JUNY-160",
+            "JUR-865",
+            "JUR-866",
+            "KIBD-355",
+            "KSBJ-445",
+            "MADM-223"
+          ],
+          "items": [
+            {
+              "id": "HUNTC-540",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-550",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-568",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-638",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "HUNTC-656",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IDPC-001",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "INSTV-737",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-911",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-927",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-944",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-960",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-983",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "IPZZ-985",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JJDA-083",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JUNY-160",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JUR-865",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "JUR-866",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "KIBD-355",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "KSBJ-445",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MADM-223",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 4,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "MANX-034",
+            "MARR-015",
+            "MCSR-639",
+            "MDBK-429",
+            "MFCI-001",
+            "MFCL-035",
+            "MFCS-228",
+            "MFYD-220",
+            "MIAB-677",
+            "MIAB-681",
+            "MIAB-682",
+            "MIDA-783",
+            "MIDA-786",
+            "MIDA-788",
+            "MIDA-791",
+            "MIDA-804",
+            "MIDA-819",
+            "MIDA-824",
+            "MIDA-829",
+            "MIDA-850"
+          ],
+          "items": [
+            {
+              "id": "MANX-034",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MARR-015",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MCSR-639",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MDBK-429",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MFCI-001",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MFCL-035",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MFCS-228",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MFYD-220",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIAB-677",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIAB-681",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIAB-682",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-783",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-786",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-788",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-791",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-804",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-819",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-824",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-829",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-850",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "MIDA-851",
+            "MIDA-853",
+            "MIFD-735",
+            "MIKR-121",
+            "MIKR-123",
+            "MIKR-129",
+            "MIKR-130",
+            "MILK-308",
+            "MISM-456",
+            "MKMP-751",
+            "MKMP-756",
+            "MKMP-758",
+            "MKON-148",
+            "MKON-149",
+            "NACT-176",
+            "NACT-185",
+            "NAMH-074",
+            "NGOD-358",
+            "NHDTC-234",
+            "NHDTC-247"
+          ],
+          "items": [
+            {
+              "id": "MIDA-851",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIDA-853",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIFD-735",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIKR-121",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIKR-123",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIKR-129",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MIKR-130",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MILK-308",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MISM-456",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKMP-751",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKMP-756",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKMP-758",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKON-148",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "MKON-149",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NACT-176",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NACT-185",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NAMH-074",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NGOD-358",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NHDTC-234",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NHDTC-247",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "NHDTC-252",
+            "NMSL-047",
+            "NNOD-002",
+            "NPJS-285",
+            "NSFS-513",
+            "NSODN-023",
+            "NVH-090",
+            "OFTR-015",
+            "OFTR-016",
+            "ORECS-678",
+            "ORECS-711",
+            "ORECS-725",
+            "ORECZ-666",
+            "ORECZ-670",
+            "ORECZ-722",
+            "OREMO-607",
+            "PAKO-108",
+            "PAKO-110",
+            "PKPD-434",
+            "PPPE-440"
+          ],
+          "items": [
+            {
+              "id": "NHDTC-252",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NMSL-047",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NNOD-002",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NPJS-285",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NSFS-513",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NSODN-023",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "NVH-090",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "OFTR-015",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "OFTR-016",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECS-678",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECS-711",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECS-725",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECZ-666",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECZ-670",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ORECZ-722",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "OREMO-607",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PAKO-108",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PAKO-110",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PKPD-434",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PPPE-440",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "PPPE-442",
+            "PPV-4975046",
+            "PPV-4976260",
+            "PPV-4977177",
+            "PPV-4992189",
+            "PRED-890",
+            "PRED-894",
+            "PRED-900",
+            "PRED-902",
+            "PRIAN-054",
+            "PS-134",
+            "PTS-555",
+            "REBD-1062",
+            "REBD-1063",
+            "REBD-1065",
+            "REBD-1077",
+            "ROYD-349",
+            "ROYD-350",
+            "ROYD-357",
+            "RT-039"
+          ],
+          "items": [
+            {
+              "id": "PPPE-442",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PPV-4975046",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PPV-4976260",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PPV-4977177",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PPV-4992189",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PRED-890",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PRED-894",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PRED-900",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PRED-902",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PRIAN-054",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PS-134",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "PTS-555",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "REBD-1062",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "REBD-1063",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "REBD-1065",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "REBD-1077",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ROYD-349",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ROYD-350",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ROYD-357",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "RT-039",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 5,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "RT-042",
+            "SCMF-004",
+            "SCOH-270",
+            "SDAB-358",
+            "SDAB-359",
+            "SDAM-181",
+            "SDAM-183",
+            "SDJS-386",
+            "SDJS-390",
+            "SDMF-054",
+            "SDMM-242",
+            "SIMH-010",
+            "SIRO-5722",
+            "SIRO-5734",
+            "SIRO-5749",
+            "SIRO-5780",
+            "SKMJ-786",
+            "SKMJ-788",
+            "SMOK-048",
+            "SNOS-313"
+          ],
+          "items": [
+            {
+              "id": "RT-042",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SCMF-004",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SCOH-270",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDAB-358",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDAB-359",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDAM-181",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDAM-183",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDJS-386",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDJS-390",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDMF-054",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SDMM-242",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SIMH-010",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SIRO-5722",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SIRO-5734",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SIRO-5749",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SIRO-5780",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SKMJ-786",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SKMJ-788",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SMOK-048",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-313",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "SNOS-330",
+            "SNOS-336",
+            "SNOS-337",
+            "SNOS-339",
+            "SNOS-342",
+            "SNOS-345",
+            "SNOS-360",
+            "SNOS-367",
+            "SNOS-369",
+            "SNOS-371",
+            "SNOS-375",
+            "SNOS-377",
+            "SNOS-380",
+            "SNOS-387",
+            "SNOS-393",
+            "SNOS-396",
+            "SNOS-397",
+            "SNOS-398",
+            "SNOS-399",
+            "SNOS-404"
+          ],
+          "items": [
+            {
+              "id": "SNOS-330",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-336",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-337",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-339",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-342",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-345",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-360",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-367",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-369",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-371",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-375",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-377",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-380",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-387",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-393",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-396",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-397",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-398",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-399",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-404",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "SNOS-409",
+            "SNOS-411",
+            "SNOS-444",
+            "SORA-654",
+            "SORA-657",
+            "SPSF-63",
+            "SQTE-716",
+            "SQTE-717",
+            "SQTE-718",
+            "SQTE-719",
+            "START-602",
+            "START-617",
+            "START-625",
+            "START-649",
+            "START-650",
+            "START-656",
+            "START-657",
+            "START-658",
+            "START-660",
+            "STVF-115"
+          ],
+          "items": [
+            {
+              "id": "SNOS-409",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-411",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SNOS-444",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SORA-654",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SORA-657",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SPSF-63",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SQTE-716",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SQTE-717",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SQTE-718",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SQTE-719",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-602",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-617",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-625",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-649",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-650",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-656",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-657",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-658",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "START-660",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "STVF-115",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "SUJI-318",
+            "SUJI-319",
+            "SVVRT-087",
+            "SY-228",
+            "TEND-040",
+            "TGBS-003",
+            "THPA-16",
+            "TIKB-226",
+            "TNOZ-050",
+            "UMAN-012",
+            "UMAN-013",
+            "UMD-1017",
+            "UMD-1019",
+            "URKK-124",
+            "USAG-100",
+            "WA-593",
+            "WA-597",
+            "WAAA-699",
+            "WAAA-705",
+            "YJNS-001"
+          ],
+          "items": [
+            {
+              "id": "SUJI-318",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SUJI-319",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SVVRT-087",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "SY-228",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "TEND-040",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "TGBS-003",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "THPA-16",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "TIKB-226",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "TNOZ-050",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "UMAN-012",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "UMAN-013",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "UMD-1017",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "UMD-1019",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "URKK-124",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "USAG-100",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "WA-593",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "WA-597",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "WAAA-699",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "WAAA-705",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "YJNS-001",
+              "lane": "full",
+              "format": "legacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 6,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "YMTK-148",
+            "ZOOO-311",
+            "ABF-382",
+            "ABF-393",
+            "AGAV-182",
+            "AMBI-214",
+            "ATID-707",
+            "BANK-248",
+            "BBAN-601",
+            "BBAN-609",
+            "BLOR-309",
+            "CEAD-763",
+            "CEMD-880",
+            "CEMD-889",
+            "CLOT-043",
+            "CLOT-044",
+            "DANDYA-050",
+            "DFDM-078",
+            "DLDSS-521",
+            "DLDSS-528"
+          ],
+          "items": [
+            {
+              "id": "YMTK-148",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ZOOO-311",
+              "lane": "full",
+              "format": "legacy"
+            },
+            {
+              "id": "ABF-382",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ABF-393",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "AGAV-182",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "AMBI-214",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ATID-707",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "BANK-248",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "BBAN-601",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "BBAN-609",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "BLOR-309",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "CEAD-763",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "CEMD-880",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "CEMD-889",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "CLOT-043",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "CLOT-044",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DANDYA-050",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DFDM-078",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-521",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-528",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "DLDSS-530",
+            "DLDSS-531",
+            "DLDSS-539",
+            "DLDSS-540",
+            "DLDSS-541",
+            "DLDSS-545",
+            "DLDSS-549",
+            "DLDSS-551",
+            "DLDSS-552",
+            "DOKS-689",
+            "DOKS-692",
+            "DSOD-031",
+            "DSOD-038",
+            "DSOD-054",
+            "DSOD-067",
+            "DSOD-069",
+            "DSOD-074",
+            "EKDV-826",
+            "EMBM-055",
+            "FCDSS-117"
+          ],
+          "items": [
+            {
+              "id": "DLDSS-530",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-531",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-539",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-540",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-541",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-545",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-549",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-551",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DLDSS-552",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DOKS-689",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DOKS-692",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-031",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-038",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-054",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-067",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-069",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "DSOD-074",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "EKDV-826",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "EMBM-055",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FCDSS-117",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "FERA-213",
+            "FJIN-170",
+            "FJIN-173",
+            "FLAV-428",
+            "FNS-243",
+            "FNS-244",
+            "FNS-253",
+            "FTKD-041",
+            "FWAY-103",
+            "FWAY-106",
+            "GOJI-110",
+            "GOJI-111",
+            "GVH-878",
+            "GVH-891",
+            "HAWA-385",
+            "HEYZO-3917",
+            "HEYZO-3939",
+            "HHF-111",
+            "HMN-894",
+            "HOKS-235"
+          ],
+          "items": [
+            {
+              "id": "FERA-213",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FJIN-170",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FJIN-173",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FLAV-428",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FNS-243",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FNS-244",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FNS-253",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FTKD-041",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FWAY-103",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "FWAY-106",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "GOJI-110",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "GOJI-111",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "GVH-878",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "GVH-891",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HAWA-385",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HEYZO-3917",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HEYZO-3939",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HHF-111",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HMN-894",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HOKS-235",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "HSM-090",
+            "HUBLK-079",
+            "HUNTC-572",
+            "HUNTC-626",
+            "HUNTC-658",
+            "HUNTC-659",
+            "IESP-765",
+            "IPZZ-916",
+            "IPZZ-941",
+            "IPZZ-943",
+            "IPZZ-978",
+            "IPZZ-986",
+            "IPZZ-988",
+            "JUR-850",
+            "JUR-862",
+            "KNMB-131",
+            "MAAN-1192",
+            "MIDA-785",
+            "MIDA-843",
+            "MIDA-844"
+          ],
+          "items": [
+            {
+              "id": "HSM-090",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HUBLK-079",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HUNTC-572",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HUNTC-626",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HUNTC-658",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "HUNTC-659",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IESP-765",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-916",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-941",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-943",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-978",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-986",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "IPZZ-988",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "JUR-850",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "JUR-862",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "KNMB-131",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MAAN-1192",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MIDA-785",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MIDA-843",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MIDA-844",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 7,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "MIDA-846",
+            "MILK-306",
+            "MISM-463",
+            "MMPV-005",
+            "MNGS-070",
+            "MNGS-077",
+            "MNGS-082",
+            "MOPP-128",
+            "MRSS-192",
+            "MUDR-397",
+            "MUDR-409",
+            "MUKC-132",
+            "MUKD-589",
+            "MUKD-590",
+            "MVG-172",
+            "MVG-174",
+            "MVSD-700",
+            "MVSD-706",
+            "MVSD-708",
+            "MVSD-709"
+          ],
+          "items": [
+            {
+              "id": "MIDA-846",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MILK-306",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MISM-463",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MMPV-005",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MNGS-070",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MNGS-077",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MNGS-082",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MOPP-128",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MRSS-192",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MUDR-397",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MUDR-409",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MUKC-132",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MUKD-589",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MUKD-590",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVG-172",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVG-174",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVSD-700",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVSD-706",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVSD-708",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MVSD-709",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "MXGS-1445",
+            "MXGS-1446",
+            "MXGS-1447",
+            "MXGS-1449",
+            "MXGS-1451",
+            "MXGS-1452",
+            "NACT-182",
+            "NACT-184",
+            "NACT-186",
+            "NACT-187",
+            "NACT-198",
+            "NACT-200",
+            "NACT-202",
+            "NACT-205",
+            "NEO-856",
+            "NEO-953",
+            "NEO-954",
+            "NGOD-355",
+            "NGOD-359",
+            "NGOD-361"
+          ],
+          "items": [
+            {
+              "id": "MXGS-1445",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MXGS-1446",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MXGS-1447",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MXGS-1449",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MXGS-1451",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "MXGS-1452",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-182",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-184",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-186",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-187",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-198",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-200",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-202",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NACT-205",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NEO-856",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NEO-953",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NEO-954",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NGOD-355",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NGOD-359",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NGOD-361",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 3,
+          "ids": [
+            "NGOD-362",
+            "NGOD-370",
+            "NHDTC-249",
+            "NHDTC-253",
+            "NHDTC-269",
+            "NINE-125",
+            "NINE-127",
+            "NLD-034",
+            "NOSKN-104",
+            "NSFS-514",
+            "NSODN-025",
+            "NSODN-028",
+            "OFTR-019",
+            "ORECZ-741",
+            "OREMO-606",
+            "OREMO-618",
+            "OREMO-621",
+            "PDVIJ-002",
+            "PETS-072",
+            "PIYO-238"
+          ],
+          "items": [
+            {
+              "id": "NGOD-362",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NGOD-370",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NHDTC-249",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NHDTC-253",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NHDTC-269",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NINE-125",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NINE-127",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NLD-034",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NOSKN-104",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NSFS-514",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NSODN-025",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "NSODN-028",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "OFTR-019",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ORECZ-741",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "OREMO-606",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "OREMO-618",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "OREMO-621",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PDVIJ-002",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PETS-072",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PIYO-238",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 4,
+          "ids": [
+            "PPPE-449",
+            "PPPE-451",
+            "PPPE-454",
+            "PPPE-455",
+            "PPV-4963928",
+            "PRED-898",
+            "PRED-899",
+            "PRIAN-055",
+            "PRIAN-058",
+            "PWIFE-1185",
+            "QRDA-216",
+            "REBD-1076",
+            "REBD-1081",
+            "REBD-1085",
+            "RKI-770",
+            "RLMP-013",
+            "RLMP-028",
+            "RLMP-030",
+            "ROE-522",
+            "ROE-541"
+          ],
+          "items": [
+            {
+              "id": "PPPE-449",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PPPE-451",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PPPE-454",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PPPE-455",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PPV-4963928",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PRED-898",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PRED-899",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PRIAN-055",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PRIAN-058",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "PWIFE-1185",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "QRDA-216",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "REBD-1076",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "REBD-1081",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "REBD-1085",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "RKI-770",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "RLMP-013",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "RLMP-028",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "RLMP-030",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROE-522",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROE-541",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "wave": 8,
+      "lines": [
+        {
+          "line": 1,
+          "ids": [
+            "ROYD-348",
+            "ROYD-361",
+            "ROYD-362",
+            "ROYD-363",
+            "ROYD-368",
+            "SAME-230",
+            "SAME-244",
+            "SCOP-932",
+            "SDAM-179",
+            "SDJS-382",
+            "SDMM-238",
+            "SDNM-560",
+            "SNOS-290",
+            "SNOS-333",
+            "SNOS-344",
+            "SNOS-358",
+            "SNOS-363",
+            "SNOS-364",
+            "SNOS-374",
+            "SNOS-400"
+          ],
+          "items": [
+            {
+              "id": "ROYD-348",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROYD-361",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROYD-362",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROYD-363",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "ROYD-368",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SAME-230",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SAME-244",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SCOP-932",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SDAM-179",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SDJS-382",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SDMM-238",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SDNM-560",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-290",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-333",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-344",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-358",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-363",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-364",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-374",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-400",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        },
+        {
+          "line": 2,
+          "ids": [
+            "SNOS-401",
+            "SNOS-405",
+            "SNOS-447",
+            "SPSF-55",
+            "START-601",
+            "START-621",
+            "SW-1065",
+            "SW-1066",
+            "TKG-003",
+            "TKG-004",
+            "TKG-005",
+            "TLDC-064",
+            "TPIN-102"
+          ],
+          "items": [
+            {
+              "id": "SNOS-401",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-405",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SNOS-447",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SPSF-55",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "START-601",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "START-621",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SW-1065",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "SW-1066",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "TKG-003",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "TKG-004",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "TKG-005",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "TLDC-064",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            },
+            {
+              "id": "TPIN-102",
+              "lane": "light",
+              "format": "selection-analysis-v1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

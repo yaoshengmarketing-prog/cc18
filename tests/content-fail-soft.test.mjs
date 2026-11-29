@@ -118,7 +118,7 @@ test('automated draft QA publishes sparse prose with notes instead of requesting
     assert.equal(report.publishable, true);
     assert.deepEqual(report.issues, []);
     assert.deepEqual(report.repair_issues, []);
-    assert.ok(report.notes.includes('insufficient_sections'));
+    assert.ok(!report.notes.includes('insufficient_sections')); // one heading is enough; section count is no longer a note
     assert.ok(report.notes.includes('missing_decision_value'));
     assert.ok(report.notes.includes('invalid_title_signal_count'));
     assert.ok(report.notes.includes('missing_movie_id_in_titles'));

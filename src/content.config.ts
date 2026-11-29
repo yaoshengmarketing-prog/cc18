@@ -53,6 +53,7 @@ const reviews = defineCollection({
     videoUrl: z.string().regex(/^\/media\/works\//).optional(),
     shortReview: z.string(),
     editorialFormat: z.literal('selection-analysis-v1').optional(),
+    shortBodyReason: z.string().min(8).optional(),
     ownerNote: z.string().min(1).optional(),
     selectionScores: z.object({
       topicClarity: z.object({score: z.number().min(0).max(10), reason: z.string().min(1)}),

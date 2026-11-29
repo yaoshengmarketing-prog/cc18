@@ -180,7 +180,8 @@ for (let index = 0; index < approvedReviews.length; index += 1) {
   }
   const approval = riskApprovals.approvals.find(({id}) => id === review.id);
   const issues = selectionIssues({body: review.body, publicCopy: review.markdown, quality: review.quality, source: review.source,
-    scoreDimensions: Object.keys(scorecard.dimensions), similarity: highest, approvedRisks: approval?.approved_terms ?? []});
+    scoreDimensions: Object.keys(scorecard.dimensions), similarity: highest, approvedRisks: approval?.approved_terms ?? [],
+    shortBodyReason: scalar(review.yaml, 'shortBodyReason')});
   const explicitSelection = scalar(review.yaml, 'editorialFormat') === 'selection-analysis-v1';
   const datedSelection = [review.publishedAt, review.updatedAt].some((date) => date && date.slice(0, 10) >= selectionStart);
   for (const issue of issues) {

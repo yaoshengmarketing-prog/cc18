@@ -191,7 +191,7 @@ export function validateSeriesPageHtml({series, html, file = series.href}) {
   }
 
   const expectedTitle = `${series.metadata_identity_label}系列作品整理｜JAV 影格`;
-  const expectedDescription = `整理${series.metadata_identity_label}在本站已發布的作品，目前收錄 ${series.public_work_count} 部；卡片依作品發行日新到舊。`;
+  const expectedDescription = `整理${series.metadata_identity_label}在本站已發布的作品，目前收錄 ${series.public_work_count} 部；卡片依本站來源檔日期新到舊。`;
   if (!html.includes(`<title>${expectedTitle}</title>`)) throw new Error(`${series.stable_series_id}: series title is not deterministic`);
   if (!html.includes(`<meta name="description" content="${expectedDescription}">`)) {
     throw new Error(`${series.stable_series_id}: series description is not deterministic`);

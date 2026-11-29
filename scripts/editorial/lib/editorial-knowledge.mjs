@@ -3,7 +3,7 @@ import {resolve} from 'node:path';
 
 // Editorial knowledge base read by every writer run (hourly cc18-editorial and parallel lines).
 // Only writing guidance; it never authorizes deleting, unpublishing or restructuring pages.
-export const knowledgeFiles = ['seo/knowledge/common-mistakes.md', 'seo/knowledge/good-examples.md', 'seo/knowledge/web-sources.md', 'seo/knowledge/series-page-checklist.md'];
+export const knowledgeFiles = ['seo/knowledge/upgrade-standard.md', 'seo/knowledge/common-mistakes.md', 'seo/knowledge/good-examples.md', 'seo/knowledge/web-sources.md', 'seo/knowledge/series-page-checklist.md'];
 
 export const loadEditorialKnowledge = async (root, {maxChars = 12000} = {}) => {
   const parts = [];

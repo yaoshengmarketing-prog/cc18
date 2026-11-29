@@ -3,14 +3,14 @@ import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {buildSafeTitleSignals} from './lib/safe-editorial-payload.mjs';
 import {editorialContentAssessment, hasReaderFacingProductionMeta, sitewideOriginalityAssessment, sourceOnlyGroundingIssues} from './lib/qa-rules.mjs';
-import {chineseCount, riskTerms} from './lib/selection-gate.mjs';
+import {chineseCount, internalCopy, requiredTradeoffPattern, riskTerms, softShortBodyCharacters} from './lib/selection-gate.mjs';
 
 const movieId = process.argv[2];
 if (!movieId) throw new Error('Usage: node scripts/editorial/qa-draft.mjs <MOVIE-ID>');
 const root = resolve(import.meta.dirname, '..', '..');
 const criticContract = await readFile(resolve(root, 'prompts/review-critic.md'), 'utf8');
-const minimumSelectionCharacters = Number(/^minimum_chinese_characters:\s*(\d+)/m.exec(criticContract)?.[1]);
-if (!Number.isInteger(minimumSelectionCharacters) || minimumSelectionCharacters < 600) throw new Error('Invalid selection critic contract');
+const shortBodyLimit = Number(/^soft_short_body_characters:\s*(\d+)/m.exec(criticContract)?.[1]);
+if (!Number.isInteger(shortBodyLimit) || shortBodyLimit !== softShortBodyCharacters) throw new Error('Invalid selection critic contract');
 const reviewArgument = process.argv.find((value) => value.startsWith('--review='))?.slice('--review='.length);
 const reportArgument = process.argv.find((value) => value.startsWith('--report='))?.slice('--report='.length);
 const markdown = await readFile(reviewArgument ? resolve(reviewArgument) : resolve(root, `content/reviews/${movieId}.md`), 'utf8');
@@ -59,7 +59,13 @@ const list = (key) => {
   return match ? [...match[1].matchAll(/^  - (.+)$/gm)].map((item) => item[1].trim().replace(/^['"]|['"]$/g, '')) : [];
 };
 if (scalar('editorialFormat') === 'selection-analysis-v1') {
-  if (chineseCount(body) < minimumSelectionCharacters) block('selection_body_too_short');
+  if (chineseCount(body) < shortBodyLimit && !scalar('shortBodyReason')) block('selection_body_too_short', {count: chineseCount(body)});
+  if (!requiredTradeoffPattern.test(body)) block('selection_required_blocks_missing');
+  const jargon = internalCopy.find((value) => body.includes(value) || frontmatter.includes(value));
+  if (jargon) block('selection_internal_copy', {detail: jargon});
+  if (/沒有提供 synopsis|沒有公開簡介|公開資料沒有提供 synopsis/u.test(body) && (source.description ?? '').trim()) {
+    block('selection_synopsis_contradiction');
+  }
   const riskText = [source.title, source.description, source.series, ...(source.source_tags ?? [])].filter(Boolean).join(' ');
   const matched = riskTerms.filter((term) => riskText.includes(term));
   const approvals = JSON.parse(await readFile(resolve(root, 'data/editorial-risk-approvals.json'), 'utf8'));
@@ -120,7 +126,7 @@ for (const sentence of sentences) counts.set(sentence, (counts.get(sentence) ?? 
 if ([...counts.values()].some((count) => count > 1)) warn('repeated_sentences');
 
 const headings = [...body.matchAll(localizedTitleVersion ? /^###\s+(.+)$/gm : /^##\s+(.+)$/gm)].map((match) => match[1]);
-if (!localizedTitleVersion && headings.length < 6) warn('insufficient_sections');
+if (!headings.length) warn('insufficient_sections');
 if (new Set(headings).size !== headings.length) warn('duplicate_section_headings');
 if (!localizedTitleVersion && (brief.evidence ?? []).length < 5) warn('insufficient_evidence');
 if ((brief.evidence ?? []).some((item) => ['video_sample', 'both'].includes(item.basis) && !(item.observation_refs ?? []).length)) warn('uncited_video_evidence');

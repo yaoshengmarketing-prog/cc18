@@ -16,7 +16,7 @@ npm run dev
 
 每小時的 `Content pipeline` 會處理新作品，Editorial 由 `scripts/editorial/build-from-analysis.mjs` 讀取 `prompts/review-writer.md` 產生草稿，`scripts/editorial/qa-draft.mjs` 執行 QA，再由 publisher 提交限定檔案。Writer 與 critic 契約見 `prompts/`；來源身分、標籤和演員顯示名不得由評論覆寫。不得把影片抽樣或公開簡介寫成完整觀看心得。
 
-新稿的目標格式是「選片評析」，詳見 `prompts/review-writer.md`。`editorialFormat: selection-analysis-v1` 的稿件須滿足 600 個中文字、至少三項 evidence、八項分數、最近 30 篇的相似度門檻，以及風險詞人工核可。舊稿與目前 publisher 的日期觸發稿暫時只警告，直到產線能穩定達標。人工核可只記錄於 `data/editorial-risk-approvals.json`；風險詞本身不是不收錄決定。
+新稿的目標格式是「選片評析」，詳見 `prompts/review-writer.md`。`editorialFormat: selection-analysis-v1` 的稿件須滿足必要區塊（導讀、本片解讀、具體取捨、作品資料與出處）；正文少於 400 個中文字時須在 `shortBodyReason` 說明原因。另須至少三項 evidence、八項分數、最近 30 篇的相似度門檻，以及風險詞人工核可。選片資料評分顯示在作品頁下方補充區，不代表觀看品質。舊稿與目前 publisher 的日期觸發稿暫時只警告，直到產線能穩定達標。人工核可只記錄於 `data/editorial-risk-approvals.json`；風險詞本身不是不收錄決定。
 
 ## 主要資料與文件
 
