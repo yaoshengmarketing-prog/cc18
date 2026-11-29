@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HUNTC-642",
-  "review_sha256": "5a4da4d2f6c33b469cd7023e74824b394b18d3f2acc7b1379a61de2a99151526",
-  "selected_thesis": "現有資料足以辨認課堂規範與違規競賽的設定關係，但不足以評價成片敘事、表演或系列特色。",
+  "review_sha256": "f18fc42cfe769027ca26aa1ab607b6854039293a7df428357f006ecc79fcda40",
+  "selected_thesis": "HUNTC-642 的課堂膽量賽以老師不易察覺、班級規範與午餐賭注為條件；想找競賽框架的讀者可據此辨認。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "趁著悠哉的老爺爺老師上課",
     "presentation_feature": "超エッチな小悪魔ヤリマン女子たち",
-    "editorial_judgment": "提供不含露骨描寫的來源分析。由於資料涉及學生性情境且未交代角色年齡，無法據此撰寫色情宣傳或情色選片推薦。",
+    "editorial_judgment": "以老師不易察覺、課堂規範及午餐賭注三項來源線索，辨認競賽設定；來源沒有明寫具體年齡。",
     "source_keywords": [
       "趁著悠哉的老爺爺老師上課",
       "超エッチな小悪魔ヤリマン女子たち",
@@ -49,6 +49,12 @@
       "signal": "提供的作品資料沒有演員姓名與角色年齡，也沒有已核對的關聯作品。",
       "supports": "不能補寫人物背景、確認角色成年，或宣稱本作相較同演員、同系列作品有何轉變。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列「學生妹」，簡介另列老師不易察覺與午餐賭注。",
+      "supports": "標籤只提供人物類型；競賽規則必須由簡介辨認，不能從課堂字詞推定具體年齡。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -59,7 +65,16 @@
     "同系列或片商其他作品的設定差異",
     "將日文系列名稱認定為作品日文原題"
   ],
-  "scores": null,
+  "scores": {
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-08T16:00:00.000Z"

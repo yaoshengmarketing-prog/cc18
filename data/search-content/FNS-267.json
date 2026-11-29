@@ -8,25 +8,37 @@
   "sample_windows": 0,
   "average_confidence": null,
   "quick_decision": {
-    "thesis": "選片重點在露營約會與事後查看錄影之間的資訊落差。",
+    "thesis": "露營約會結束後，男友重看紀念錄影才發現異樣；與 FNS-265 一開始就知道背叛的同居設定相比，選片差異在得知時點。",
     "story_density": "unknown",
     "pace": "unknown",
     "presentation": [
-      "公開簡介以雙人露營、營地員工介入、事後查看錄影三個設定推進懸念。"
+      "公開簡介從近乎包場的露營約會，轉到營地員工介入及數日後重看錄影。"
     ]
   },
   "timeline_summary": [],
   "audience_fit": {
     "for": [
-      "偏好角色互動、演員魅力與企劃推進的觀眾",
-      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+      "偏好事後由紀念錄影產生疑問的露營 NTR 設定的讀者"
     ],
     "not_for": [
-      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
-      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+      "想先確認錄影具體畫面或偏好當場得知真相的讀者"
     ]
   },
-  "recommendations": [],
+  "recommendations": [
+    {
+      "movie_id": "FNS-265",
+      "relation_type": "same_studio",
+      "reason": "同片商且都涉及伴侶背叛；FNS-265 開頭已寫男友知道女友出軌，本作讓男友事後看錄影才起疑。",
+      "shared_signals": [
+        "faleno",
+        "伴侶背叛設定"
+      ],
+      "contrast_signals": [
+        "FNS-265：已知背叛仍同居",
+        "FNS-267：事後重看露營錄影"
+      ]
+    }
+  ],
   "questions_answered": [
     "露營約會原本為何被設定成兩人獨處？",
     "男友在什麼時候發現異樣？",
