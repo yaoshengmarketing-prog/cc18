@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "SDNM-560",
-  "review_sha256": "e94d69c02605136ed59da5eeb3959a9255f9a568c8944901129bceb87f3271be",
-  "selected_thesis": "辨識最終章宣傳、民宿場地與已婚角色，保守處理未收錄的系列前作。",
+  "review_sha256": "f7a34b5f484f7117d89564066ab4bb9fb61fc9afb2790e941ed8ecbc64eeedd8",
+  "selected_thesis": "有澤真由香的民宿最終章",
   "title_basis": {
     "performer": "有澤まゆか",
     "signals": [
       {
-        "type": "performer",
-        "value": "有澤まゆか",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "有澤真由香",
+        "value": "有澤真由香的民宿最終章",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "有澤まゆか",
-    "presentation_feature": "有澤真由香",
-    "editorial_judgment": "來源資料可確認本作以「有澤真由香」作為主要作品線索。",
+    "primary_theme": "有澤真由香的民宿最終章",
+    "presentation_feature": "有澤真由香的民宿最終章",
+    "editorial_judgment": "來源將有澤真由香標為三十六歲並稱本片為「最終章」，場景放在小森林民宿。",
     "source_keywords": [
-      "有澤まゆか",
-      "有澤真由香",
-      "高畫質",
-      "AV女優片"
+      "有澤真由香的民宿最終章"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：有澤まゆか",
-      "supports": "這項可追溯來源訊號支持文章以「有澤まゆか」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SDNM-560.json:title",
+      "supports": "來源標題支持辨認 SDNM-560 與有澤真由香的民宿最終章。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SDNM-560.json:description",
+      "supports": "來源簡介支持本文對有澤真由香的民宿最終章的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：有澤真由香",
-      "supports": "這項可追溯來源訊號支持文章以「有澤真由香」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：中出",
-      "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：3p・4p",
-      "supports": "這項可追溯來源訊號支持文章以「3p・4p」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SDNM-560.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

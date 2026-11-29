@@ -1,59 +1,41 @@
 {
   "schema_version": 1,
   "id": "NSODN-028",
-  "review_sha256": "99e1dcc8f8d2f5a9092c16fa93d9de0163e2f4ba236d310d0405341c3985dc51",
-  "selected_thesis": "笹倉彩的婚活顧問角色以婚姻諮詢與密拍作故事入口",
+  "review_sha256": "8a0fa6b7b0114ae23f0cbcebf4f5f0f20a7c9c40dcb85b3b0002e21a310056d7",
+  "selected_thesis": "婚活顧問的教學與密拍設定",
   "title_basis": {
     "performer": "笹倉彩",
     "signals": [
       {
-        "type": "performer",
-        "value": "笹倉彩",
-        "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "紀錄片形式",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "婚活顧問的教學與密拍設定",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "笹倉彩",
-    "presentation_feature": "紀錄片形式",
-    "editorial_judgment": "比較同演員作品中的人物位置，說明婚活顧問設定的選片意義。",
+    "primary_theme": "婚活顧問的教學與密拍設定",
+    "presentation_feature": "婚活顧問的教學與密拍設定",
+    "editorial_judgment": "來源用傳聞中的結婚諮詢所作開端，再安排笹倉彩飾演的顧問為男性提供親密關係指導，並由第三方密拍。",
     "source_keywords": [
-      "笹倉彩",
-      "紀錄片形式",
-      "高畫質",
-      "獨家配信"
+      "婚活顧問的教學與密拍設定"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
       "signal": "data/source-records/NSODN-028.json:title",
-      "supports": "來源標題支持以 NSODN-028 識別本作與主要題材。",
+      "supports": "來源標題支持辨認 NSODN-028 與婚活顧問的教學與密拍設定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/NSODN-028.json:description",
-      "supports": "來源簡介支持本文對「笹倉彩的婚活顧問角色以婚姻諮詢與密拍作故事入口」的判讀。",
+      "supports": "來源簡介支持本文對婚活顧問的教學與密拍設定的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/NSODN-028.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/NSODN-028.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

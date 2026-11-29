@@ -1,96 +1,59 @@
 {
   "schema_version": 1,
   "id": "NACT-184",
-  "review_sha256": "9a37bbfba86973f0aa9c8009a15dd4737e76ea31599f46034e132838152abe1a",
-  "selected_thesis": "來源明列姐姐 25 歲，卻沒有交代弟弟年齡；本文不推斷。",
+  "review_sha256": "121a3f795b8e7e184917b13b72b7555d41aa68f59577bdf66dfd467cde2f4a10",
+  "selected_thesis": "二十五歲姊姊與弟弟的角色權力變化",
   "title_basis": {
     "performer": "かたよせ萩花",
     "signals": [
       {
-        "type": "performer",
-        "value": "かたよせ萩花",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "實地指導・姐弟亂倫",
+        "value": "二十五歲姊姊與弟弟的角色權力變化",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "AV女優片",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "かたよせ萩花",
-    "presentation_feature": "實地指導・姐弟亂倫",
-    "editorial_judgment": "來源明列姐姐 25 歲，卻沒有交代弟弟年齡；本文不推斷。",
+    "primary_theme": "二十五歲姊姊與弟弟的角色權力變化",
+    "presentation_feature": "二十五歲姊姊與弟弟的角色權力變化",
+    "editorial_judgment": "來源簡介把片寄萩花飾演的姊姊寫為二十五歲，由她提出「練習對象」的家庭關係題材，之後宣傳文案強調主導位置反轉。",
     "source_keywords": [
-      "かたよせ萩花",
-      "實地指導・姐弟亂倫",
-      "高畫質",
-      "AV女優片"
+      "二十五歲姊姊與弟弟的角色權力變化"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：かたよせ萩花",
-      "supports": "這項可追溯來源訊號支持文章以「かたよせ萩花」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NACT-184.json:title",
+      "supports": "來源標題支持辨認 NACT-184 與二十五歲姊姊與弟弟的角色權力變化。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NACT-184.json:description",
+      "supports": "來源簡介支持本文對二十五歲姊姊與弟弟的角色權力變化的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：實地指導・姐弟亂倫",
-      "supports": "這項可追溯來源訊號支持文章以「實地指導・姐弟亂倫」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：戲劇、連續劇",
-      "supports": "這項可追溯來源訊號支持文章以「戲劇、連續劇」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NACT-184.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-22T16:00:00.000Z"

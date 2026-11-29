@@ -1,89 +1,41 @@
 {
   "schema_version": 1,
   "id": "SNOS-400",
-  "review_sha256": "ac519ca3488e94e585a4be34afe427288790a7fba07e25d63b3154dad1a15236",
-  "selected_thesis": "來源資料可確認本作以「七森莉莉」作為主要作品線索。",
+  "review_sha256": "0b7e38598562d10d15988e4749f208f97726ed5f2ddb54589f58eb269b1331f0",
+  "selected_thesis": "七森莉莉的一個月禁慾規則",
   "title_basis": {
     "performer": "七森莉莉",
     "signals": [
       {
-        "type": "performer",
-        "value": "七森莉莉",
-        "source_field": "actress"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "獨家配信",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "七森莉莉的一個月禁慾規則",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "七森莉莉",
-    "presentation_feature": "高畫質",
-    "editorial_judgment": "來源資料可確認本作以「七森莉莉」作為主要作品線索。",
+    "primary_theme": "七森莉莉的一個月禁慾規則",
+    "presentation_feature": "七森莉莉的一個月禁慾規則",
+    "editorial_judgment": "S1 文案用一個月禁慾與後續浴池企劃連結七森莉莉的作品主題。",
     "source_keywords": [
-      "七森莉莉",
-      "高畫質",
-      "獨家配信"
+      "七森莉莉的一個月禁慾規則"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "超過20天後，私處就開始陣陣發癢，身體時刻感到悶熱燥熱…在撐完禁欲生活後，拍攝終於開始，她立刻被丟進媚藥浴缸，私處不停抽搐，淫水大量外流。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/SNOS-400.json:title",
+      "supports": "來源標題支持辨認 SNOS-400 與七森莉莉的一個月禁慾規則。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "performer：七森莉莉",
-      "supports": "這項可追溯來源訊號支持文章以「七森莉莉」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-400.json:description",
+      "supports": "來源簡介支持本文對七森莉莉的一個月禁慾規則的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：七森莉莉",
-      "supports": "這項可追溯來源訊號支持文章以「七森莉莉」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：3p・4p",
-      "supports": "這項可追溯來源訊號支持文章以「3p・4p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：淫亂・過激系",
-      "supports": "這項可追溯來源訊號支持文章以「淫亂・過激系」作為選片辨識與標題依據。",
+      "signal": "data/source-records/SNOS-400.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
