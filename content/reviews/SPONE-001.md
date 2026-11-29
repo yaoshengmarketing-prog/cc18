@@ -4,7 +4,7 @@ sourceTitle: "【特典影像收錄版】新人NO.1STYLE 國寶級清純面孔�
 workTitle: "蒼井すず出道作（特典影像收錄版）"
 displayShortTitle: "蒼井すず出道特典版"
 title: "蒼井すず的出道作，為什麼從長野到東京說起？"
-seoTitle: "SPONE-001 蒼井すず出道特典版｜人物設定與版本重點"
+seoTitle: "SPONE-001 蒼井すず選片評析｜蒼井すず的出道特典版"
 socialTitle: "從長野到東京，蒼井すず的出道作如何介紹新人？"
 titleSignals:
   - "蒼井すず"
@@ -16,6 +16,7 @@ actress:
   - 蒼井すず
 releaseDate: 2026-10-09
 publishedAt: 2026-11-09
+modifiedAt: 2026-11-29
 studio: "S1 Style"
 series: "新人NO.1 STYLE"
 sourceUrl: https://cc18.tv/player.php?uuid=BNwLu4ByF3k&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/BNwLu4ByF3k-800.jpg?v=1791837569
 heroUrl: /media/works/2026/10/SPONE-001/hero-v1.jpg
 videoUrl: /media/works/2026/10/SPONE-001/vertical-v1.mp4
-shortReview: "簡介用從長野來到東京的女大學生設定，為蒼井すず的出道交代一個起點。若你想從出道作認識她在宣傳中的初登場形象，這是明確的選片線索。片名也標示收錄特典影像，所附簡介未列出內容。"
+shortReview: "長野到東京、二十歲女大學生都是簡介對出道角色的宣傳介紹；「特典影像收錄版」是標題的版本資訊，來源沒有列出特典明細。"
 editorialAngle: "分開解讀簡介的人物設定與標題的版本標示，讓讀者判斷這部是否符合自己找出道作或找特典版的需求。"
 sourceTags:
   - 窈窕
@@ -49,9 +50,26 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "初到東京的二十歲大學生與出道包裝，讓新人介紹有具體起點。"
+  dataCompleteness:
+    score: 7
+    reason: "來源標示特典版，但未列特典明細、對應片長及日期類型。"
+  performerDistinctiveness:
+    score: 5
+    reason: "缺少蒼井すず其他已核對的站內作品簡介，無法做可靠的角色差異比較。"
+  tagConsistency:
+    score: 7
+    reason: "出道作標籤與標題一致，卻不包含長野到東京的背景。"
+
+shortBodyReason: "出道背景與特典版標示可核，特典明細及同演員站內作品比較資料仍缺。"
 ---
 
 ## 蒼井すず的出道作，為什麼從長野到東京說起？
+
+SPONE-001 是 S1 Style 對蒼井すず的出道介紹；來源將長野到東京的人物背景與特典版標示並列。
 
 ### 從長野到東京，給初登場一個起點
 
@@ -61,6 +79,6 @@ featured: false
 
 「紀錄片」出現在簡介裡，說明作品如何介紹這次出道。「特典影像收錄版」則寫在片名上，方便搜尋時辨識版本。若你是為某段額外影像而找片，還需要收錄明細才能判斷這版是否符合需求。
 
-### 資料來源與材料範圍
+## 出道與特典是兩種線索
 
-本文依據所附的 CC18 作品頁快照，使用標題、人物關係與公開簡介。外部作品頁未能開啟核讀，因此比較限於本作的簡介與版本標示。文中的人物背景屬於宣傳設定，未以訪談或影片抽樣查證。[CC18 作品頁](https://cc18.tv/player.php?uuid=BNwLu4ByF3k&cat=19)
+2026-10-09 是 SPONE-001 的來源檔日期，尚未對應到 DVD 或配信；蒼井すず、S1 Style 及「新人NO.1 STYLE」均照原欄保存。來源標題標示特典影像收錄版，卻未列特典內容或時長，因此要找特定片段的讀者仍須核對版本。簡介的二十歲與長野來東京屬出道宣傳設定。[來源資料](https://cc18.tv/player.php?uuid=BNwLu4ByF3k&cat=19)及[編輯方法](/method/)可區分原文與本文的選片解讀。

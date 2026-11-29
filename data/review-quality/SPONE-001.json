@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SPONE-001",
-  "review_sha256": "a4da8d136d7e22778728b66957c574f63b23df23d8f5b0dd3d27077221b18bfd",
-  "selected_thesis": "簡介用從長野來到東京的女大學生設定，將蒼井すず的出道包裝成一段人物初介紹。標題中的特典影像則是版本線索，能用來辨識版本，具體收錄內容仍待確認。",
+  "review_sha256": "fb60ca74b7cde149b00d2cc85a338341b625dcd4dc053a5df3e4ffd3239fbd0b",
+  "selected_thesis": "長野到東京、二十歲女大學生都是簡介對出道角色的宣傳介紹；「特典影像收錄版」是標題的版本資訊，來源沒有列出特典明細。",
   "title_basis": {
     "performer": "蒼井すず",
     "signals": [
@@ -49,6 +49,12 @@
       "signal": "來源標題明列特典影像收錄版。",
       "supports": "可依標題辨識此版本，所附資料未交代特典細目。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SPONE-001 來源簡介：蒼井すず的出道特典版",
+      "supports": "長野到東京、二十歲女大學生都是簡介對出道角色的宣傳介紹；「特典影像收錄版」是標題的版本資訊，來源沒有列出特典明細。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
@@ -57,7 +63,18 @@
     "推定特典影像的主題、片長或與其他版本的具體差異。",
     "依宣傳用語評斷成片的敘事密度、節奏或表演品質。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-08T16:00:00.000Z"

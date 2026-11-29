@@ -4,7 +4,7 @@ sourceTitle: "逃課的懲罰：處罰性中出性交 146cm迷你美少女日和
 workTitle: "佐々倉ひより的逃課懲罰"
 displayShortTitle: "逃課後的懲罰"
 title: "一場逃課，為何牽出兩名管教者？"
-seoTitle: "FSBK-030｜佐々倉ひより《逃課後的懲罰》設定解析"
+seoTitle: "FSBK-030 佐々倉ひより選片評析｜逃課後的管教衝突"
 socialTitle: "從繼父到補習班老師：這部逃課題材如何擴大角色關係"
 titleSignals:
   - "佐々倉ひより"
@@ -16,6 +16,7 @@ actress:
   - 佐々倉ひより
 releaseDate: 2026-11-12
 publishedAt: 2026-11-16
+modifiedAt: 2026-11-29
 studio: "First Star"
 series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=BZU02VDH5I&cat=19
@@ -23,7 +24,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/BZU02VDH5I-800.jpg?v=1794472663
 heroUrl: /media/works/2026/11/FSBK-030/hero-v1.jpg
 videoUrl: /media/works/2026/11/FSBK-030/vertical-v1.mp4
-shortReview: "公開簡介的重點是角色關係逐步擴大：繼父先發現逃課，補習班老師隨後加入。適合想先確認懲罰與權力關係設定的讀者；成片的敘事節奏仍無從判斷。"
+shortReview: "簡介先讓繼父發現逃課，再加入補習班老師，使管教身分由家中延伸到家外。這是含強迫與權力失衡的設定，若想避開這類題材，可直接略過。"
 editorialAngle: "比較簡介前後兩段的角色安排，說明新增補習班老師對選片判斷的意義。"
 sourceTags:
   - 中出
@@ -47,9 +48,26 @@ status: published
 imageStatus: rendered
 videoStatus: rendered
 featured: false
+selectionScores:
+  topicClarity:
+    score: 8
+    reason: "繼父發現逃課，補習班老師後來加入，權威角色由一人變成兩人。"
+  dataCompleteness:
+    score: 7
+    reason: "來源列明演員與片商，也附演出者成年聲明；日期類型和片長未列。"
+  performerDistinctiveness:
+    score: 5
+    reason: "沒有足夠的同演員作品簡介可作具體差異比較，故此項僅作保守評估。"
+  tagConsistency:
+    score: 7
+    reason: "迷你系標籤指外形，無法表達繼父與補習班老師構成的管教關係。"
+
+
 ---
 
 ## 一場逃課，為何牽出兩名管教者？
+
+First Star 的 FSBK-030 由佐々倉ひより出演，來源以逃課遭繼父發現為開端，之後又加入補習班老師。
 
 ### 從家中的訓話開始
 
@@ -59,6 +77,8 @@ featured: false
 
 簡介後段才加入補習班老師。與繼父代表的家庭關係相比，老師帶入另一種權威身分，使設定不再只圍繞家中的兩人。若你在意的是角色如何從單一管教者擴展為多人關係，這個差異比題材標籤更能說明作品的企劃方向；若你不喜歡強迫與權力失衡設定，也能據此避開。這些判斷只涉及公開設定，不能用來評價成片表現。
 
-### 資料來源與材料範圍
+## 家中與補習班之間
 
-材料為題供的 <a href="https://cc18.tv/player.php?uuid=BZU02VDH5I&amp;cat=19">CC18 作品頁來源快照</a>，包含作品名稱、人物關係與公開簡介。本次未能開啟外部頁面，也沒有可核對的同演員或同系列作品材料；角色安排與選片意義是依這份簡介作出的編輯判斷。
+FSBK-030 的來源欄記 2026-11-12，日期類型與片長版本都未提供；演員為佐々倉ひより，片商 First Star，未列系列。[作品來源](https://cc18.tv/player.php?uuid=BZU02VDH5I&cat=19)另明寫沒有未滿十八歲出演者，這是演出者說明，不能用來替劇中角色補年齡。簡介的強迫管教題材很明確，介意這類權力失衡的人可據此避開。資料判讀與下方分數的用途見[方法說明](/method/)。
+
+這部適合先依管教者身分辨認題材的人；若不接受強迫與權力失衡，來源前提已足以避開。

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SNOS-431",
-  "review_sha256": "27f1af8e843f9861e2eb3b3bce4b8495942d20da572ee9889cb0532f496e1016",
-  "selected_thesis": "田野憂的女僕主題作品用角色與五種情境建立選片理由；本作則把不同尺寸的接連登場與多次高潮放在前景。兩份簡介提供的是不同企劃入口，尚不足以判斷成片表現。",
+  "review_sha256": "d1e61fca0bf14f6b69f9c67de6f3a0fbed9c8ccfe67c24e9fc028c0069774de0",
+  "selected_thesis": "片名反覆強調同一成人主題，簡介沒有提供像女僕企劃那樣的人物關係。偏好角色或情節入口的讀者，可先比較兩份宣傳文字。",
   "title_basis": {
     "performer": "田野憂",
     "signals": [
@@ -49,13 +49,30 @@
       "signal": "SNOS-336 的簡介設定田野憂為異世界女僕，並列出五種奉仕情境。",
       "supports": "支持兩作在角色設定與企劃組織方式上的比較。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-431 來源簡介：田野憂的單一主題企劃",
+      "supports": "片名反覆強調同一成人主題，簡介沒有提供像女僕企劃那樣的人物關係。偏好角色或情節入口的讀者，可先比較兩份宣傳文字。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "不將宣傳簡介中的表情、台詞或高潮描述寫成已核實的觀影紀錄。",
     "不推論兩部作品的實際節奏、鏡位、表演品質或完整劇情。"
   ],
-  "scores": null,
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 8,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-11T16:00:00.000Z"
