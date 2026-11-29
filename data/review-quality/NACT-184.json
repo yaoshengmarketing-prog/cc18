@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NACT-184",
-  "review_sha256": "121a3f795b8e7e184917b13b72b7555d41aa68f59577bdf66dfd467cde2f4a10",
+  "review_sha256": "1fe4fce5665bdc8dfc2a4a4dbffb6d98b5e4e632d59a0a17c4fb4566bc075856",
   "selected_thesis": "二十五歲姊姊與弟弟的角色權力變化",
   "title_basis": {
     "performer": "かたよせ萩花",
@@ -37,6 +37,13 @@
       "signal": "data/source-records/NACT-184.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "官方發售日 2026-09-20；官方頁片長 108 分鐘；導演：レコバ",
+      "supports": "正文作品資料中的官方日期、版本片長與導演欄",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact184/",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [
