@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "WAAA-699",
-  "review_sha256": "4fe4f7ecedbccfa9eb4afd11ba3e3f41a6ae96a09b1a177700b45df6cb603c90",
+  "review_sha256": "8ed8cd274d68715751b1d59f3ea1c84e99dd3841869a984cf5e33ab33b2bdd9f",
   "selected_thesis": "這是一部以單點企劃辨識度取勝的反差型作品；公開資訊能證明其包裝方向很明確，但不足以把它寫成高敘事密度作品。",
   "title_basis": {
     "performer": "鈴之家鈴",
@@ -24,7 +24,7 @@
     ],
     "primary_theme": "鈴之家鈴",
     "presentation_feature": "將年紀小到像女兒一樣",
-    "editorial_judgment": "以公開資料可確認的企劃核心來看，這部作品的辨識度主要來自「將年紀小到像女兒一樣」這個強烈設定，並再疊加辣妹風格與美少女／學生系包裝，形成明確的反差型選片理由；相對地，能被公開資訊證明的劇情與互動細節有限，因此更適合被理解為設定先行的展示型企劃。",
+    "editorial_judgment": "以公開資料可確認的企劃核心來看，這部作品以年齡差距與打工辣妹的態度衝突作為選片線索；公開資訊對人物關係的後續發展著墨有限。",
     "source_keywords": [
       "鈴之家鈴",
       "將年紀小到像女兒一樣",
@@ -36,7 +36,7 @@
       "observation_refs": [],
       "supports": "本作最清楚的區別點是以「將年紀小到像女兒一樣」作為企劃核心，而不是已可驗證的複雜情節。",
       "basis": "public_source",
-      "signal": "core_source_concept"
+      "signal": "data/source-records/WAAA-699.json:title"
     },
     {
       "observation_refs": [],
@@ -46,15 +46,23 @@
     },
     {
       "observation_refs": [],
-      "supports": "公開標籤同時出現美少女設定、學生設定與辣妹風格，合理支持「反差魅力」是本作的主要包裝方向。",
+      "supports": "來源標籤列有「辣妹」與「美少女」；人物關係以來源簡介為準。",
       "basis": "public_source",
       "signal": "contrast packaging"
     },
     {
       "observation_refs": [],
-      "supports": "topic elements 提到巨乳與中出等成人標籤，但這些只能證明企劃賣點，不能外推出具體場景流程或戲劇結構。",
+      "supports": "來源標籤只支持分類，不能外推出具體場景流程或戲劇結構。",
       "basis": "public_source",
       "signal": "adult topic scope"
+    },
+    {
+      "observation_refs": [
+        "https://wanz-factory.com/works/detail/WAAA699"
+      ],
+      "supports": "正文分列官方發售日、DVD 片長及導演與系列欄狀態。",
+      "basis": "official_source",
+      "signal": "WANZ 官方頁：2026-11-03 發售、DVD 130 分鐘、導演與系列未列；查核日 2026-11-29"
     },
     {
       "observation_refs": [],
@@ -67,7 +75,6 @@
     "未宣稱存在可驗證的家庭倫理劇情或明確親屬關係設定。",
     "未描述任何未公開的場景、鏡位、表情、聲音、剪接或演技細節。",
     "未推定作品具有角色覺醒、主導權轉移或關係反轉等完整敘事。",
-    "未把學生設定延伸為具體校園情節。",
     "未把中出標籤延伸為可驗證的流程描寫。"
   ],
   "scores": null,
