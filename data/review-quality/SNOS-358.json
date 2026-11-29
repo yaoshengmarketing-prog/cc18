@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SNOS-358",
-  "review_sha256": "868f5e44e27dd142c7114d61741c4f6be4d3f741dca31220a8931b52e0a8c10c",
+  "review_sha256": "5cc41d9ceea5dcf12a9b46043faae2183faeec2dfb9b8fc75e5a5a80f4de9dde",
   "selected_thesis": "以酒店工作和採訪式宣傳辨識作品，保留四位演員的來源關係。",
   "title_basis": {
     "performer": "久和原聖羅、三田真鈴、幸村泉希、青坂あおい",
@@ -85,6 +85,14 @@
       "signal": "presentation：獨家配信",
       "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_source",
+      "signal": "S1 官方作品頁：2026-09-08、120 分鐘",
+      "supports": "版本日期、片長及已列的監督以官方資料檔核對；與來源檔不同的欄位分別標明。",
+      "observation_refs": [
+        "https://s1s1s1.com/works/detail/SNOS358"
+      ]
     }
   ],
   "unsupported_claims_excluded": [
