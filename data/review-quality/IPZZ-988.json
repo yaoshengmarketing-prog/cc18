@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "IPZZ-988",
-  "review_sha256": "5dca724be985c0401630b3935a674bc051a975bf662e11c6fefe86689d8ddc81",
-  "selected_thesis": "來源以神田真弥的美容師職業及受歡迎的宣傳說法介紹人物，核心是職業與出道，不是美容院內發生的故事。",
+  "review_sha256": "3ab7bc41ae13b8c3d9199f78a1073b06811bdab07588f66ee5f97ead6fbbf03c",
+  "selected_thesis": "神田真弥以美容師職業形象進入出道宣傳，沒有美容院內劇情證據。",
   "title_basis": {
     "performer": "神田真弥",
     "signals": [
@@ -61,6 +61,14 @@
       "signal": "description：等一下！我好像喜歡上這個女孩了！ 被告白的人數，竟然累計超過50人？！ 無論走到哪裡都被男人們寵愛，",
       "supports": "來源簡介支持對人物或企劃設定的中性摘要。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁的發售日、版本片長與導演欄",
+      "supports": "正文作品資料使用已核實的官方版本欄位。",
+      "observation_refs": [],
+      "source_url": "https://ideapocket.com/works/detail/IPZZ988",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [

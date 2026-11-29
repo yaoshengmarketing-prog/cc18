@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MIDA-846",
-  "review_sha256": "897130ab3c65451bab80161f7c6afabd6900adf8ac38019f30f21a866010273b",
-  "selected_thesis": "同居關係使聲音企劃有固定人物框架，與多造型展示不同。",
+  "review_sha256": "5be9d8f74b4ba7006e0d48caa8eaf1f63cfcfcd5df719306f0880955c6df4023",
+  "selected_thesis": "同居戀人關係、懷孕願望與 ASMR 宣傳共同構成聲音企劃。",
   "title_basis": {
     "performer": "八木奈奈",
     "signals": [
@@ -85,12 +85,31 @@
       "signal": "act_or_position：騎乘位",
       "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁的發售日、版本片長與導演欄",
+      "supports": "正文作品資料使用已核實的官方版本欄位。",
+      "observation_refs": [],
+      "source_url": "https://moodyz.com/works/detail/MIDA846",
+      "checked_at": "2026-11-29"
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-11-02T16:00:00.000Z"
