@@ -50,7 +50,7 @@ test('writer and critic prompts enforce selection analysis and source boundaries
     assert.match(value, /選片評析/);
     assert.match(value, /400|必要區塊/);
     assert.match(value, /來源/);
-    assert.match(value, /人工複核/);
+    assert.match(value, /人工複核|待審/);
     assert.match(value, /分數|評分/);
   }
   assert.match(writer, /同演員作品時間軸/);

@@ -88,6 +88,7 @@ export function validatePerformerHtmlFileSet({allHtmlPaths, performers}) {
   const expected = new Set([
     'actresses/index.html',
     ...performers.map(({route_segment: segment}) => `actresses/${segment}/index.html`),
+    ...performers.filter(({encyclopedia}) => encyclopedia).map(({route_segment: segment}) => `actresses/${segment}/works/index.html`),
   ]);
   const actual = allHtmlPaths.filter((path) => path.startsWith('actresses/'));
   const missing = [...expected].filter((path) => !actual.includes(path));
@@ -132,6 +133,24 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   }
   if (!shouldIndex && (robotsValues.length !== 1 || robotsValues[0] !== 'noindex,follow')) {
     throw new Error(`${performer.stable_performer_id}: thin performer must render noindex,follow`);
+  }
+
+  if (performer.encyclopedia) {
+    const $ = load(html);
+    const records = recordsFromHtml(html, file);
+    const person = records.find((record) => record?.['@type'] === 'Person');
+    const alternateNames = performer.encyclopedia.identity.aliases.map(({name}) => name);
+    const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
+    if ($('h1').text() !== performer.primary_display_name
+      || $('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
+      || person?.name !== performer.primary_display_name
+      || person?.url !== expectedCanonical
+      || !sameOrderedValues(asNameArray(person.alternateName), alternateNames)
+      || !sameOrderedValues(visibleAliases, alternateNames)
+      || !records.some((record) => record?.['@type'] === 'FAQPage')) {
+      throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
+    }
+    return {canonical: expectedCanonical, shouldIndex, alternateNames: []};
   }
 
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
@@ -441,7 +460,7 @@ export async function runPostbuildSeo({
     .filter((url) => url.startsWith(`${siteOrigin}/actresses/`) && url !== `${siteOrigin}/actresses/`);
   const expectedIndexedDetails = catalog.performers
     .filter(({index_decision: decision}) => decision === 'INDEX_READY')
-    .map(performerCanonical)
+    .flatMap((performer) => [performerCanonical(performer), ...(performer.encyclopedia ? [new URL(`${performer.href}works/`, siteOrigin).href] : [])])
     .sort();
   if (!sameOrderedValues([...sitemapPerformerDetails].sort(), expectedIndexedDetails)) {
     throw new Error(`Performer sitemap set mismatch: ${sitemapPerformerDetails.join(',') || 'none'}`);

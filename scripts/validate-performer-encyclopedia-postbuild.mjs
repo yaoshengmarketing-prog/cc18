@@ -1,0 +1,52 @@
+import {readFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {load} from 'cheerio';
+import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
+
+const root = resolve(import.meta.dirname, '..');
+const sitemap = await readFile(resolve(root, 'dist/sitemap-0.xml'), 'utf8');
+for (const record of await loadPerformerEncyclopedias()) {
+  const route = `/actresses/${record.route_segment}/`;
+  const html = await readFile(resolve(root, `dist${route}index.html`), 'utf8');
+  const $ = load(html);
+  if (Buffer.byteLength(html, 'utf8') >= 400 * 1024) throw new Error(`${route}: HTML exceeds 400KB`);
+  if ($('meta[name="robots"]').attr('content')?.includes('noindex')) throw new Error(`${route}: must be indexable`);
+  if (!sitemap.includes(route)) throw new Error(`${route}: absent from sitemap`);
+  const worksRoute = `${route}works/`;
+  if (!$(`a[href="${worksRoute}"]`).length) throw new Error(`${route}: missing works link`);
+  const schemas = JSON.parse($('script[type="application/ld+json"]').first().html());
+  const person = schemas.find((item) => item['@type'] === 'Person');
+  const faq = schemas.find((item) => item['@type'] === 'FAQPage');
+  const visible = $('[data-alias]').map((_, node) => $(node).text()).get();
+  if (JSON.stringify(person.alternateName) !== JSON.stringify(visible)) throw new Error(`${route}: alternateName differs from visible aliases`);
+  if (faq?.mainEntity.length !== record.faq.length) throw new Error(`${route}: FAQ schema differs`);
+  $('a[href]').each((_, node) => {
+    const href = $(node).attr('href');
+    if (/^https?:\/\//u.test(href) && !$(node).attr('rel')?.split(/\s+/u).includes('sponsored')) {
+      throw new Error(`${route}: external link without sponsored: ${href}`);
+    }
+  });
+  const worksHtml = await readFile(resolve(root, `dist${worksRoute}index.html`), 'utf8');
+  const works = load(worksHtml);
+  if (works('meta[name="robots"]').attr('content')?.includes('noindex')) throw new Error(`${worksRoute}: must be indexable`);
+  if (works('link[rel="canonical"]').attr('href') !== `https://jav.com.tw${worksRoute}`) throw new Error(`${worksRoute}: wrong canonical`);
+  if (!sitemap.includes(worksRoute)) throw new Error(`${worksRoute}: absent from sitemap`);
+  works('a[href]').each((_, node) => {
+    const href = works(node).attr('href');
+    if (/^https?:\/\//u.test(href) && !works(node).attr('rel')?.split(/\s+/u).includes('sponsored')) {
+      throw new Error(`${worksRoute}: external link without sponsored: ${href}`);
+    }
+  });
+  if (record.route_segment === 'cc18-tv-actor-24264') {
+    const withheld = record.filmography.find((work) => work.code === 'SVDVD-899');
+    if (!withheld || withheld.title_ja != null) throw new Error('SVDVD-899: expected withheld title in source');
+    for (const [pageRoute, page] of [[route, $], [worksRoute, works]]) {
+      const item = page('li').filter((_, node) => page(node).text().includes('SVDVD-899')).first();
+      if (pageRoute === route && !item.length) continue;
+      if (!item.length || !item.text().includes(withheld.title_withheld_note) || item.find('[lang="ja"]').text() !== withheld.title_withheld_note) {
+        throw new Error(`${pageRoute}: SVDVD-899 must show only the code and review note`);
+      }
+    }
+  }
+}
+console.log('Five performer encyclopedia pages and works directories passed postbuild validation.');

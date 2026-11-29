@@ -18,6 +18,7 @@ import {
   validateMovieMasterAgainstIndexEntry,
 } from './movie-master-identity.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
+import {encyclopediaIndexDecision, loadPerformerEncyclopedias, validatePerformerEncyclopedia} from './performer-encyclopedia.mjs';
 
 const root = resolveProjectRoot();
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), 'utf8'));
@@ -109,7 +110,7 @@ export const validatePublicPerformerIndexEntry = (card, entry, master) => {
   return true;
 };
 
-export function buildPerformerCatalog({cards, masters, localization, searchIndex, profiles = {profiles: []}}) {
+export function buildPerformerCatalog({cards, masters, localization, searchIndex, profiles = {profiles: []}, encyclopedias = []}) {
   if (!Array.isArray(cards) || !Array.isArray(masters)
     || !Array.isArray(localization?.performers) || !Array.isArray(searchIndex?.performers)) {
     throw new Error('Performer catalog inputs are incomplete');
@@ -160,6 +161,17 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
   }
 
   const localizationById = buildPerformerLocalizationMap(localization);
+  const encyclopediaById = new Map();
+  const publishedCodes = new Set(cards.map((card) => card.catalog_code.toUpperCase()));
+  for (const raw of encyclopedias) {
+    const encyclopedia = validatePerformerEncyclopedia(raw);
+    const id = encyclopedia.stable_performer_id;
+    if (encyclopediaById.has(id)) throw new Error(`Duplicate encyclopedia performer ID ${id}`);
+    encyclopediaById.set(id, {
+      ...encyclopedia,
+      on_site_codes: [...publishedCodes].filter((code) => encyclopedia.filmography.some((work) => work.code === code)),
+    });
+  }
   const profileById = buildPerformerProfileMap(profiles);
   const searchById = new Map(searchIndex.performers.map((record) => [record.stable_actor_id, record]));
   const masterById = new Map(publicMasters.map((master) => [master.stable_movie_id, master]));
@@ -246,12 +258,13 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
     }
     const sourceTitleAliases = searchableAliases.filter(({type}) => type === 'SOURCE_TITLE_ALIAS');
     const schemaAlternateNames = localized.schema_alternate_names;
-    const index = performerIndexDecision(publicWorks.length);
+    const encyclopedia = encyclopediaById.get(id) ?? null;
+    const index = encyclopedia ? encyclopediaIndexDecision(encyclopedia) : performerIndexDecision(publicWorks.length);
     performers.push({
       stable_performer_id: id,
       route_segment: performerRouteSegment(id),
       href: performerHref(id),
-      primary_display_name: primaryDisplayName,
+      primary_display_name: encyclopedia?.identity.zh_main ?? primaryDisplayName,
       display_name_zh_tw: localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,
@@ -259,10 +272,28 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       source_title_aliases: sourceTitleAliases,
       schema_alternate_names: schemaAlternateNames,
       profile: profileById.get(id) ?? null,
+      encyclopedia,
       public_work_count: publicWorks.length,
       public_works: publicWorks,
       index_decision: index.decision,
       index_reason: index.reason,
+    });
+  }
+
+  for (const [id, encyclopedia] of encyclopediaById) {
+    if (performers.some((performer) => performer.stable_performer_id === id)) continue;
+    const index = encyclopediaIndexDecision(encyclopedia);
+    performers.push({
+      stable_performer_id: id,
+      route_segment: performerRouteSegment(id),
+      href: performerHref(id),
+      primary_display_name: encyclopedia.identity.zh_main,
+      display_name_zh_tw: encyclopedia.identity.zh_main,
+      name_ja: encyclopedia.identity.name_ja,
+      source_name: encyclopedia.identity.name_ja,
+      searchable_aliases: [], source_title_aliases: [], schema_alternate_names: [],
+      profile: null, encyclopedia, public_work_count: 0, public_works: [],
+      index_decision: index.decision, index_reason: index.reason,
     });
   }
 
@@ -338,14 +369,16 @@ export async function loadPerformerCatalog({
   loadLocalization = () => readJson('data/localization/performers-zh-tw.json'),
   loadSearchIndex = () => readJson('data/search-index-v1.json'),
   loadProfiles = () => readJson('data/localization/performer-profiles.json'),
+  loadEncyclopedias = loadPerformerEncyclopedias,
   loadMaster = readJson,
 } = {}) {
-  const [cardCatalog, index, localization, searchIndex, profiles] = await Promise.all([
+  const [cardCatalog, index, localization, searchIndex, profiles, encyclopedias] = await Promise.all([
     loadCardCatalog(),
     loadIndex(),
     loadLocalization(),
     loadSearchIndex(),
     loadProfiles(),
+    loadEncyclopedias(),
   ]);
   const cards = cardCatalog.cards;
   const allEntries = index.entries ?? [];
@@ -362,5 +395,5 @@ export async function loadPerformerCatalog({
     validatePublicPerformerIndexEntry(card, entry, master);
     return master;
   }));
-  return buildPerformerCatalog({cards, masters, localization, searchIndex, profiles});
+  return buildPerformerCatalog({cards, masters, localization, searchIndex, profiles, encyclopedias});
 }
