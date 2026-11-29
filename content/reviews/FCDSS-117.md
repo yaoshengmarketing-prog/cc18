@@ -42,8 +42,7 @@ sourceTags:
 canonicalTagIds:
   - large-breasts
   - hd
-editorialTagIds:
-  []
+editorialTagIds: []
 status: published
 imageStatus: rendered
 videoStatus: rendered
@@ -57,13 +56,14 @@ selectionScores:
     reason: "簡介提到競泳、啦啦隊與網球等造型，並以十五場、四小時作宣傳；正式資料欄沒有獨立片長，不應把宣傳時數直接升格為經核實的規格。"
   dataCompleteness:
     score: 7
-    reason: "本作來源發行日為 2026 年 9 月 3 日，片商 faleno，系列欄為總集篇；正式演員名單及原始標題保留於作品資料區。"
+    reason: "來源列有日期與簡介；未能讀取官方頁，無法核對版本片長及導演。"
   performerDistinctiveness:
     score: 8
     reason: "同片商的FNS-244以一位辦公室後輩與同事聚餐後的借宿為故事軸，依人物關係選片；FCDSS-117 則按運動服裝主題跨演員集合。"
   tagConsistency:
     score: 7
     reason: "來源標籤「泳裝」「啦啦隊女孩」「アスリート」可支持運動服裝主題，其他完整標籤亦在資料區。"
+sourceReleaseDateNote: 來源檔原值；未能讀取官方頁
 ---
 
 ## FCDSS-117｜運動制服主題總集篇選片評析
@@ -92,3 +92,5 @@ FCDSS-117 是 faleno 的多人總集篇，來源以女子運動員的競技服�
 ## 評分與資料來源
 
 運動服裝的主題明確，但素材對應、正式片長及逐人配置不完整。同演員差異以合輯和獨立劇情的形式對照，標籤能支持場景種類，無法說明素材出處。評分依公開資料，不代表觀看品質。本文據[來源作品頁](https://cc18.tv/player.php?uuid=f8_6QxBrQfs&cat=19)及本站收錄紀錄整理，公式見[編輯方法](/method/)。
+
+本次未能讀取官方頁；來源文案的「四小時」是宣傳用語，沒有獨立核實的版本片長。 [片商官方作品頁](https://faleno.jp/top/works/fcdss-117/)記錄本次查核狀態。

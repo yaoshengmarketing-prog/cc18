@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MIDA-844",
-  "review_sha256": "db4fde31ff2c116f3be266da4e6ef6c30f0876ff4e64e1e23c98a05c3db937cb",
+  "review_sha256": "a502d11b3aabb31ee13a34281ac9e629ab7c732661c210bc430f73b66651b708",
   "selected_thesis": "來源重點是多套造型與視聽形式，而非固定人物關係。",
   "title_basis": {
     "performer": "井上もも",
@@ -85,12 +85,29 @@
       "signal": "act_or_position：口交",
       "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "https://moodyz.com/works/detail/MIDA844",
+      "supports": "片商官方頁另列官方發售日 2026-11-03，DVD 120 分鐘，導演肉尊；來源檔日期保留原值，兩者不混稱。",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-10-31T16:00:00.000Z"
