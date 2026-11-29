@@ -28,6 +28,9 @@ interface PerformerPageRecord {
   index_decision: 'INDEX_READY' | 'NOINDEX_THIN';
 }
 interface ProfileSource {label: string; url: string; checked_at?: string | null;}
+interface SourcedText {value: string; source: ProfileSource;}
+interface SourcedInt {value: number; source: ProfileSource;}
+interface SourcedList {values: string[]; source: ProfileSource;}
 interface PerformerProfile {
   name_ja: string | null;
   name_romaji: string | null;
@@ -35,6 +38,15 @@ interface PerformerProfile {
   debut: {year_month: string; studio: string | null; source: ProfileSource} | null;
   debut_work: {catalog_code: string; title_ja: string | null; release_date: string | null; release_date_type: string; source: ProfileSource; cross_checks: ProfileSource[]} | null;
   exclusive_studio: {name: string; from: string | null; to: string | null; source: ProfileSource} | null;
+  birth_date: SourcedText | null;
+  age: SourcedInt | null;
+  birthplace: SourcedText | null;
+  height_cm: SourcedInt | null;
+  bust_cm: SourcedInt | null;
+  waist_cm: SourcedInt | null;
+  hip_cm: SourcedInt | null;
+  cup: SourcedText | null;
+  hobbies: SourcedList | null;
   checked_at: string | null;
 }
 interface PublicWorkCard {
@@ -102,7 +114,13 @@ const profileEvents = profile ? [
     sources: [sourceLink(profile.debut_work.source), ...profile.debut_work.cross_checks.map(sourceLink)],
   },
 ].filter(Boolean) as Array<{when: string; precision: string; text: string; sources: ProfileSource[]}> : [];
-const hasProfile = Boolean(profile && (profile.name_ja || profile.name_romaji || profileEvents.length || profile.exclusive_studio));
+const hasOfficialBio = Boolean(profile && (profile.birth_date || profile.age || profile.birthplace || profile.height_cm || profile.bust_cm || profile.waist_cm || profile.hip_cm || profile.cup || profile.hobbies));
+const hasProfile = Boolean(profile && (profile.name_ja || profile.name_romaji || profileEvents.length || profile.exclusive_studio || hasOfficialBio));
+const credit = (source: ProfileSource) => (
+  <>資料取自{source.label}（<a href={source.url} rel="noopener noreferrer" target="_blank">{source.label}</a>）</>
+);
+const formatBirthDate = (value: string) => value.replace(/^(\d{4})-0?(\d{1,2})-0?(\d{1,2})$/u, '$1年$2月$3日');
+
 const structuredData = [
   {
     '@context': 'https://schema.org',
@@ -171,11 +189,44 @@ const structuredData = [
       <dl class="performer-profile-facts">
         {(profile.name_ja || profile.name_romaji) && <div>
           <dt>日文名／羅馬字</dt>
-          <dd><span lang="ja">{profile.name_ja ?? '待確認'}</span>{profile.name_romaji && <> ／ {profile.name_romaji}</>}{profile.name_source && <> <a href={profile.name_source.url} rel="noopener noreferrer" target="_blank">{profile.name_source.label}</a></>}</dd>
+          <dd><span lang="ja">{profile.name_ja ?? '待確認'}</span>{profile.name_romaji && <> ／ {profile.name_romaji}</>}{profile.name_source && <> {credit(profile.name_source)}</>}</dd>
+        </div>}
+        {profile.birth_date && <div>
+          <dt>生日</dt>
+          <dd>{formatBirthDate(profile.birth_date.value)} {credit(profile.birth_date.source)}</dd>
+        </div>}
+        {profile.age && <div>
+          <dt>年齡</dt>
+          <dd>{profile.age.value} 歲 {credit(profile.age.source)}</dd>
+        </div>}
+        {profile.birthplace && <div>
+          <dt>出身地</dt>
+          <dd>{profile.birthplace.value} {credit(profile.birthplace.source)}</dd>
+        </div>}
+        {profile.height_cm && <div>
+          <dt>身高</dt>
+          <dd>{profile.height_cm.value} cm {credit(profile.height_cm.source)}</dd>
+        </div>}
+        {(profile.bust_cm || profile.waist_cm || profile.hip_cm) && <div>
+          <dt>三圍</dt>
+          <dd>
+            {profile.bust_cm && <>B{profile.bust_cm.value} cm</>}
+            {profile.waist_cm && <>{profile.bust_cm ? '／' : ''}W{profile.waist_cm.value} cm</>}
+            {profile.hip_cm && <>{(profile.bust_cm || profile.waist_cm) ? '／' : ''}H{profile.hip_cm.value} cm</>}
+            {' '}{credit((profile.bust_cm ?? profile.waist_cm ?? profile.hip_cm)!.source)}
+          </dd>
+        </div>}
+        {profile.cup && <div>
+          <dt>罩杯</dt>
+          <dd>{profile.cup.value} {credit(profile.cup.source)}</dd>
+        </div>}
+        {profile.hobbies && <div>
+          <dt>興趣</dt>
+          <dd>{profile.hobbies.values.join('、')} {credit(profile.hobbies.source)}</dd>
         </div>}
         {profile.exclusive_studio && <div>
           <dt>專屬片商</dt>
-          <dd>{profile.exclusive_studio.name}<span class="profile-pending">　起訖期間{profile.exclusive_studio.from || profile.exclusive_studio.to ? `：${profile.exclusive_studio.from ?? '待確認'} 至 ${profile.exclusive_studio.to ?? '待確認'}` : '待確認'}</span> <a href={profile.exclusive_studio.source.url} rel="noopener noreferrer" target="_blank">{profile.exclusive_studio.source.label}</a></dd>
+          <dd>{profile.exclusive_studio.name}<span class="profile-pending">　起訖期間{profile.exclusive_studio.from || profile.exclusive_studio.to ? `：${profile.exclusive_studio.from ?? '待確認'} 至 ${profile.exclusive_studio.to ?? '待確認'}` : '待確認'}</span> {credit(profile.exclusive_studio.source)}</dd>
         </div>}
       </dl>
       {profileEvents.length > 0 && <ol class="performer-profile-timeline">

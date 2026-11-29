@@ -86,6 +86,42 @@ export const validatePerformerProfile = (profile, id) => {
       source: profileSource(studio.source, `${id} profile.exclusive_studio.source`),
     };
   }
+  const sourcedText = (item, label) => {
+    if (item === null || item === undefined) return null;
+    const value = text(item.value, `${label} value`);
+    return {value, source: profileSource(item.source, `${label} source`)};
+  };
+  const sourcedInt = (item, label) => {
+    if (item === null || item === undefined) return null;
+    if (!Number.isInteger(item.value) || item.value <= 0) throw new Error(`${label} value must be a positive integer`);
+    return {value: item.value, source: profileSource(item.source, `${label} source`)};
+  };
+  const sourcedDate = (item, label) => {
+    if (item === null || item === undefined) return null;
+    const value = optionalDate(item.value, DATE_PATTERN, `${label} value`);
+    if (!value) throw new Error(`${label} requires value`);
+    return {value, source: profileSource(item.source, `${label} source`)};
+  };
+  const sourcedList = (item, label) => {
+    if (item === null || item === undefined) return null;
+    if (!Array.isArray(item.values) || item.values.length === 0) throw new Error(`${label} values must be a non-empty array`);
+    return {
+      values: item.values.map((value, index) => text(value, `${label} values[${index}]`)),
+      source: profileSource(item.source, `${label} source`),
+    };
+  };
+  // Official public biography facts only. Age is stored only when the source
+  // itself publishes a numeric age; never compute age from birth_date.
+  out.birth_date = sourcedDate(profile.birth_date, `${id} profile.birth_date`);
+  out.age = sourcedInt(profile.age, `${id} profile.age`);
+  out.birthplace = sourcedText(profile.birthplace, `${id} profile.birthplace`);
+  out.height_cm = sourcedInt(profile.height_cm, `${id} profile.height_cm`);
+  out.bust_cm = sourcedInt(profile.bust_cm, `${id} profile.bust_cm`);
+  out.waist_cm = sourcedInt(profile.waist_cm, `${id} profile.waist_cm`);
+  out.hip_cm = sourcedInt(profile.hip_cm, `${id} profile.hip_cm`);
+  out.cup = sourcedText(profile.cup, `${id} profile.cup`);
+  out.hobbies = sourcedList(profile.hobbies, `${id} profile.hobbies`);
+  if (out.age && !profile.age?.source) throw new Error(`${id}: profile.age requires a source`);
   return out;
 };
 

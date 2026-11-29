@@ -20,6 +20,7 @@ export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
   '小日向みゆう',
   '涼森れむ',
   '一色さら',
+  '八掛海',
 ];
 
 export const FORBIDDEN_SCHEMA_ALTERNATE_NAMES = [
