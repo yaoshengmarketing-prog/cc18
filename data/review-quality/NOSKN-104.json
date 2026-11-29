@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NOSKN-104",
-  "review_sha256": "77a543ff4693369936f72431675cebca438fbc91ffcad42fc7b7ffa6d063dbfc",
-  "selected_thesis": "用攝影會、溫泉與角色扮演三項來源線索，對照同演員的其他企劃。",
+  "review_sha256": "50ca6b9fa8e6b38f789cc35a19db291494eb1897f7d932af14b07a284b812c50",
+  "selected_thesis": "糸井瑠花的貓娘造型被放進溫泉旅館攝影會；BAGR-092 則從既有情侶關係與報復設定出發。",
   "title_basis": {
     "performer": "糸井瑠花",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "糸井瑠花",
     "presentation_feature": "美少女設定",
-    "editorial_judgment": "來源資料可確認本作以「糸井瑠花」作為主要作品線索。",
+    "editorial_judgment": "糸井瑠花的貓娘造型被放進溫泉旅館攝影會；BAGR-092 則從既有情侶關係與報復設定出發。",
     "source_keywords": [
       "糸井瑠花",
       "美少女設定",
@@ -40,62 +40,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "這裡是一家溫泉旅館…。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/NOSKN-104.json:title",
+      "supports": "標題指向貓娘角色扮演與溫泉拍攝會。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "據說在這家旅館舉辦的Cosplay拍攝會之所以預約爆滿，是有著某個原因。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/NOSKN-104.json:description",
+      "supports": "簡介交代溫泉旅館、預約及雙人攝影會前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "雖然心想「該不會有地下選項吧…」，但還是前往溫泉旅館參加兩人對拍會。",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "performer：糸井瑠花",
-      "supports": "這項可追溯來源訊號支持文章以「糸井瑠花」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：角色扮演",
-      "supports": "這項可追溯來源訊號支持文章以「角色扮演」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：偶像設定",
-      "supports": "這項可追溯來源訊號支持文章以「偶像設定」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：糸井瑠花",
-      "supports": "這項可追溯來源訊號支持文章以「糸井瑠花」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
+      "signal": "data/source-records/NOSKN-104.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列糸井瑠花、ノースキンズ與角色扮演標籤。",
       "observation_refs": []
     }
   ],

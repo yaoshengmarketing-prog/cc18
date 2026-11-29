@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MVSD-700",
-  "review_sha256": "60ccfe8297c4d6bcb297496db1afa1e2a86369a615b808d9efd1e3129a374231",
-  "selected_thesis": "藥物與辣妹企劃",
+  "review_sha256": "e7a004a5bd24a35838cdf69b439109565ea88ca461c109de5a84379fd9f7eddc",
+  "selected_thesis": "來源以混血辣妹和藥物作用作宣傳核心；偏好具體人物關係者可改查 MVSD-706 的美容沙龍設定。",
   "title_basis": {
     "performer": null,
     "signals": [
@@ -19,7 +19,7 @@
     ],
     "primary_theme": "OD",
     "presentation_feature": "辣妹",
-    "editorial_judgment": "藥物與辣妹企劃",
+    "editorial_judgment": "來源以混血辣妹和藥物作用作宣傳核心；偏好具體人物關係者可改查 MVSD-706 的美容沙龍設定。",
     "source_keywords": [
       "OD",
       "辣妹"
@@ -29,19 +29,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/MVSD-700.json:title",
-      "supports": "來源標題支持作品番號與核心題材。",
+      "supports": "標題以混血辣妹和藥物作用作宣傳前提。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/MVSD-700.json:description",
-      "supports": "來源簡介支持本文的人物關係與情節前提。",
+      "supports": "簡介持續圍繞藥物作用，未交代完整人物關係。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MVSD-700.json:source_tags,release_date,studio,actress",
-      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "signal": "data/source-records/MVSD-700.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列 M's Video、日期與辣妹等標籤，未列具名演員。",
       "observation_refs": []
     }
   ],

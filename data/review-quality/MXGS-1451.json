@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MXGS-1451",
-  "review_sha256": "afbd368cc58049537346d1b9004e94487ab47eb26dc48d4da350f5491820e3ce",
-  "selected_thesis": "由衣陽菜的角色扮演咖啡廳用集點規則包裝熟客服務",
+  "review_sha256": "f9e102fcbbb3036ef03717f0e77055d050df0ded435c13cecd201d1b076896d1",
+  "selected_thesis": "由衣陽菜擔任角色扮演咖啡廳店主，標題用集點與熟客規則建立期待；MMPB-144 則是多人概念咖啡廳。",
   "title_basis": {
     "performer": "由衣陽菜",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "由衣陽菜",
     "presentation_feature": "哈囉",
-    "editorial_judgment": "把「哈囉」視為作品最有辨識度的企劃提示，不外推未公開劇情；改以由衣陽菜、角色扮演與公開標籤的組合，判斷這是一部偏展示型、選片邏輯清楚的作品。",
+    "editorial_judgment": "由衣陽菜擔任角色扮演咖啡廳店主，標題用集點與熟客規則建立期待；MMPB-144 則是多人概念咖啡廳。",
     "source_keywords": [
       "由衣陽菜",
       "哈囉",
@@ -41,19 +41,19 @@
     {
       "basis": "public_source",
       "signal": "data/source-records/MXGS-1451.json:title",
-      "supports": "來源標題支持以 MXGS-1451 識別本作與主要題材。",
+      "supports": "標題提出咖啡廳集點與熟客規則。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/MXGS-1451.json:description",
-      "supports": "來源簡介支持本文對「由衣陽菜的角色扮演咖啡廳用集點規則包裝熟客服務」的判讀。",
+      "supports": "簡介指定由衣陽菜為角色扮演咖啡廳店主。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MXGS-1451.json:source_tags,release_date,studio,actress",
-      "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "signal": "data/source-records/MXGS-1451.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源列由衣陽菜、MAXING 與女僕、角色扮演標籤。",
       "observation_refs": []
     }
   ],

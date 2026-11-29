@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "START-601",
-  "review_sha256": "6e6e64adb4f40df6afec0ac17ad3ea363510312e4b2f767098078070a78ce78b",
-  "selected_thesis": "來源資料可確認本作以「一宮留衣」作為主要作品線索。",
+  "review_sha256": "b3e447673fc1150b66e386cf15da5d0558d85c2b48d52bd5f587ff66dae08006",
+  "selected_thesis": "一宮留衣的女大學生角色因選美與主播機會引起競爭者報復；須留意羞辱與脅迫題材。",
   "title_basis": {
     "performer": "一宮留衣",
     "signals": [
@@ -22,9 +22,9 @@
         "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "一宮留衣",
+    "primary_theme": "大學選美與報復",
     "presentation_feature": "美少女設定",
-    "editorial_judgment": "來源資料可確認本作以「一宮留衣」作為主要作品線索。",
+    "editorial_judgment": "一宮留衣的女大學生角色因選美與主播機會引起競爭者報復；須留意羞辱與脅迫題材。",
     "source_keywords": [
       "一宮留衣",
       "美少女設定",
@@ -34,50 +34,20 @@
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：一宮留衣",
-      "supports": "這項可追溯來源訊號支持文章以「一宮留衣」作為選片辨識與標題依據。",
+      "signal": "data/source-records/START-601.json:title",
+      "supports": "標題提出選美、主播機會與社群羞辱。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "data/source-records/START-601.json:description",
+      "supports": "簡介明寫女大學生角色及其他參賽者的報復動機。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：一宮留衣",
-      "supports": "這項可追溯來源訊號支持文章以「一宮留衣」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：女大學生",
-      "supports": "這項可追溯來源訊號支持文章以「女大學生」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "body_type：窈窕",
-      "supports": "這項可追溯來源訊號支持文章以「窈窕」作為選片辨識與標題依據。",
+      "signal": "data/source-records/START-601.json:actress,studio,series,source_tags,release_date",
+      "supports": "來源演員為一宮留衣，片商 SOD，標籤列女大學生。",
       "observation_refs": []
     }
   ],
