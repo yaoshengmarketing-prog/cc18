@@ -1,83 +1,41 @@
 {
   "schema_version": 1,
   "id": "DLDSS-528",
-  "review_sha256": "26927c9cf5163397cb4590e180055d072b9c1a1300b58755e8a2f78ec0a90695",
-  "selected_thesis": "年齡、家庭與前職都是來源的人物宣傳設定；不能把這段第一人稱簡介當成已核實的演員履歷。",
+  "review_sha256": "04b8b0f519d8dfcd0f810a3762601c9a9b9505bd08221a3e0940b315b4ad93a0",
+  "selected_thesis": "宮上唯依花的前秘書出道設定",
   "title_basis": {
     "performer": "宮上唯依花",
     "signals": [
       {
-        "type": "performer",
-        "value": "宮上唯依花",
-        "source_field": "actress"
-      },
-      {
-        "type": "series",
-        "value": "dahlia出道",
-        "source_field": "series"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
+        "type": "theme",
+        "value": "宮上唯依花的前秘書出道設定",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "宮上唯依花",
-    "presentation_feature": "dahlia出道",
-    "editorial_judgment": "來源資料可確認本作以「dahlia出道」作為主要作品線索。",
+    "primary_theme": "宮上唯依花的前秘書出道設定",
+    "presentation_feature": "宮上唯依花的前秘書出道設定",
+    "editorial_judgment": "DAHLIA 官方介紹把宮上唯依花的前秘書經歷、婚後育兒及四十八歲出道並列。",
     "source_keywords": [
-      "宮上唯依花",
-      "dahlia出道",
-      "高畫質"
+      "宮上唯依花的前秘書出道設定"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "performer：宮上唯依花",
-      "supports": "這項可追溯來源訊號支持文章以「宮上唯依花」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DLDSS-528.json:title",
+      "supports": "來源標題支持辨認 DLDSS-528 與宮上唯依花的前秘書出道設定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "series：dahlia出道",
-      "supports": "這項可追溯來源訊號支持文章以「dahlia出道」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DLDSS-528.json:description",
+      "supports": "來源簡介支持本文對宮上唯依花的前秘書出道設定的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：dahlia出道",
-      "supports": "這項可追溯來源訊號支持文章以「dahlia出道」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：AV女優片",
-      "supports": "這項可追溯來源訊號支持文章以「AV女優片」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：人妻・主婦",
-      "supports": "這項可追溯來源訊號支持文章以「人妻・主婦」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：720p",
-      "supports": "這項可追溯來源訊號支持文章以「720p」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：HD",
-      "supports": "這項可追溯來源訊號支持文章以「HD」作為選片辨識與標題依據。",
+      "signal": "data/source-records/DLDSS-528.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

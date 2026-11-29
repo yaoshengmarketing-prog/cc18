@@ -1,96 +1,59 @@
 {
   "schema_version": 1,
   "id": "GOJI-111",
-  "review_sha256": "4f3b2942fcac3b5e049ae00b53c27976c3ea5a40193e2055ec8904e0875d5357",
-  "selected_thesis": "簡介以公開身分與私人生活的反差作為兩話故事的主軸。",
+  "review_sha256": "da2e9edada38cfd9b6843c82b7266dee059107ba1efc47f502646c4b7c3f01ef",
+  "selected_thesis": "公開身分與家庭身分的落差",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "教師與學生",
+        "value": "公開身分與家庭身分的落差",
         "source_field": "title"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "setting",
-        "value": "學生設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "高畫質",
-        "source_field": "safe_signals"
       }
     ],
-    "primary_theme": "教師與學生",
-    "presentation_feature": "美少女設定",
-    "editorial_judgment": "簡介以公開身分與私人生活的反差作為兩話故事的主軸。",
+    "primary_theme": "公開身分與家庭身分的落差",
+    "presentation_feature": "公開身分與家庭身分的落差",
+    "editorial_judgment": "來源標題稱「教師與學生」，簡介又寫兩人已婚且在家共同生活。",
     "source_keywords": [
-      "教師與學生",
-      "美少女設定",
-      "學生設定",
-      "高畫質"
+      "公開身分與家庭身分的落差"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "data/source-records/GOJI-111.json:title",
+      "supports": "來源標題支持辨認 GOJI-111 與公開身分與家庭身分的落差。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "setting：學生設定",
-      "supports": "這項可追溯來源訊號支持文章以「學生設定」作為選片辨識與標題依據。",
+      "signal": "data/source-records/GOJI-111.json:description",
+      "supports": "來源簡介支持本文對公開身分與家庭身分的落差的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：教師與學生",
-      "supports": "這項可追溯來源訊號支持文章以「教師與學生」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：學生妹",
-      "supports": "這項可追溯來源訊號支持文章以「學生妹」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：口交",
-      "supports": "這項可追溯來源訊號支持文章以「口交」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "act_or_position：騎乘位",
-      "supports": "這項可追溯來源訊號支持文章以「騎乘位」作為選片辨識與標題依據。",
+      "signal": "data/source-records/GOJI-111.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
     "未保留缺少足夠影片引用的觀看觀察。"
   ],
-  "scores": {"overall":8,"source_fidelity":9,"identity_integrity":9,"specificity":8,"originality":8,"narrative_coherence":8,"analysis_depth":8,"search_value":8,"decision_value":8,"low_repetition":8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-05T16:00:00.000Z"

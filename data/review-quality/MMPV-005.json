@@ -1,59 +1,41 @@
 {
   "schema_version": 1,
   "id": "MMPV-005",
-  "review_sha256": "31e7e38e3d0949d7bdcf9adb420b2c9cc8bb31bac0489ccf9e1e946603becc9c",
-  "selected_thesis": "教室把柄與主觀視角",
+  "review_sha256": "d3d0ceb672bc86aeaf1fe8bf97c011ad49f30120bb8f6d44a0845890f48960d2",
+  "selected_thesis": "松井日奈子的主觀視角設定",
   "title_basis": {
     "performer": "松井日奈子",
     "signals": [
       {
-        "type": "performer",
-        "value": "松井日奈子",
-        "source_field": "actress"
-      },
-      {
         "type": "theme",
-        "value": "顔シコ",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "series",
-        "value": "顔シコ！",
-        "source_field": "series"
-      },
-      {
-        "type": "setting",
-        "value": "學生設定",
-        "source_field": "safe_signals"
+        "value": "松井日奈子的主觀視角設定",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "松井日奈子",
-    "presentation_feature": "顔シコ",
-    "editorial_judgment": "教室把柄與主觀視角",
+    "primary_theme": "松井日奈子的主觀視角設定",
+    "presentation_feature": "松井日奈子的主觀視角設定",
+    "editorial_judgment": "來源簡介以暗戀松井小姐的人被她發現為起點，之後把她的凝視與言語主導放進主觀視角企劃。",
     "source_keywords": [
-      "松井日奈子",
-      "顔シコ",
-      "顔シコ！",
-      "學生設定"
+      "松井日奈子的主觀視角設定"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
       "signal": "data/source-records/MMPV-005.json:title",
-      "supports": "來源標題支持作品番號與核心題材。",
+      "supports": "來源標題支持辨認 MMPV-005 與松井日奈子的主觀視角設定。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
       "signal": "data/source-records/MMPV-005.json:description",
-      "supports": "來源簡介支持本文的人物關係與情節前提。",
+      "supports": "來源簡介支持本文對松井日奈子的主觀視角設定的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "data/source-records/MMPV-005.json:source_tags,release_date,studio,actress",
-      "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "signal": "data/source-records/MMPV-005.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],

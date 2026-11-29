@@ -1,101 +1,41 @@
 {
   "schema_version": 1,
   "id": "TIKB-226",
-  "review_sha256": "a7899fa0fb2f3d806dcf6388e15da21e7bef8c1f10c22cf1636aea169a650563",
-  "selected_thesis": "美少女設定的企劃呈現與觀看取向",
+  "review_sha256": "5e9d3ad936dbd6db10b37c4c7d741535c6123f673536a0022f83afc68b0a0cad",
+  "selected_thesis": "Cosplayer 的採訪轉向拍攝會",
   "title_basis": {
     "performer": null,
     "signals": [
       {
         "type": "theme",
-        "value": "性慾大爆發的肉棒中毒者",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "presentation",
-        "value": "美少女設定",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "theme",
-        "value": "角色扮演",
-        "source_field": "safe_signals"
-      },
-      {
-        "type": "identity",
-        "value": "癡女",
-        "source_field": "safe_signals"
+        "value": "Cosplayer 的採訪轉向拍攝會",
+        "source_field": "title"
       }
     ],
-    "primary_theme": "性慾大爆發的肉棒中毒者",
-    "presentation_feature": "美少女設定",
-    "editorial_judgment": "美少女設定的企劃呈現與觀看取向",
+    "primary_theme": "Cosplayer 的採訪轉向拍攝會",
+    "presentation_feature": "Cosplayer 的採訪轉向拍攝會",
+    "editorial_judgment": "簡介先交代導演 Choco 透過社群媒體約訪 Cosplayer 由奈，再將採訪安排帶到拍攝會。",
     "source_keywords": [
-      "性慾大爆發的肉棒中毒者",
-      "美少女設定",
-      "角色扮演",
-      "癡女"
+      "Cosplayer 的採訪轉向拍攝會"
     ]
   },
   "evidence": [
     {
       "basis": "public_source",
-      "signal": "參加Cosplay拍攝會的由奈醬，擁有過於可愛的臉蛋和145公分的迷你美少女身材，讓人心跳加速！",
-      "supports": "支持對公開企劃設定的評論，不代表觀看過影片。",
+      "signal": "data/source-records/TIKB-226.json:title",
+      "supports": "來源標題支持辨認 TIKB-226 與Cosplayer 的採訪轉向拍攝會。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "presentation：美少女設定",
-      "supports": "這項可追溯來源訊號支持文章以「美少女設定」作為選片辨識與標題依據。",
+      "signal": "data/source-records/TIKB-226.json:description",
+      "supports": "來源簡介支持本文對Cosplayer 的採訪轉向拍攝會的判讀。",
       "observation_refs": []
     },
     {
       "basis": "public_source",
-      "signal": "theme：角色扮演",
-      "supports": "這項可追溯來源訊號支持文章以「角色扮演」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：高畫質",
-      "supports": "這項可追溯來源訊號支持文章以「高畫質」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "presentation：獨家配信",
-      "supports": "這項可追溯來源訊號支持文章以「獨家配信」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "theme：性慾大爆發的肉棒中毒者",
-      "supports": "這項可追溯來源訊號支持文章以「性慾大爆發的肉棒中毒者」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：癡女",
-      "supports": "這項可追溯來源訊號支持文章以「癡女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "identity：美少女",
-      "supports": "這項可追溯來源訊號支持文章以「美少女」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "public_source",
-      "signal": "costume：角色扮演",
-      "supports": "這項可追溯來源訊號支持文章以「角色扮演」作為選片辨識與標題依據。",
-      "observation_refs": []
-    },
-    {
-      "basis": "creative_reconstruction",
-      "signal": "本機抽象創作主題：企劃設定",
-      "supports": "這項主題只支持影評的創作切角與段落組織，不宣稱為逐幕影片事實。",
+      "signal": "data/source-records/TIKB-226.json:source_relations",
+      "supports": "出演者、片商與標籤均按來源檔保存。",
       "observation_refs": []
     }
   ],
