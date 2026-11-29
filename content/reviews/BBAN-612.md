@@ -50,7 +50,7 @@ selectionScores:
     reason: "來源簡介明寫圖書室的師生關係。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；片商官方頁列發售日與 DVD 版本片長。"
   performerDistinctiveness:
     score: 7
     reason: "可與 SQTE-716 的來源設定作對照。"
@@ -84,4 +84,4 @@ BBAN-612 是ビビアン收錄天美芽愛、花守夏步的作品。來源以�
 
 若要接著查找天美芽愛的本站收錄，可從[天美芽愛作品頁](/actresses/cc18-tv-actor-29108/)按來源日期對照；本篇的判斷仍以 BBAN-612 的簡介為準。
 
-BBAN-612（BBAN612；bban-612）由ビビアン收錄天美芽愛、花守夏步；來源檔日期為 2026-11-06，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=E5n7HYFUG89&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+BBAN-612（BBAN612；bban-612）由ビビアン收錄天美芽愛、花守夏步；來源檔記錄日期為 2026-11-06；[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN612)列發售日為 2026-11-10、DVD 版本片長 130 分鐘、導演為アズマックス。本站來源檔未列系列。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=E5n7HYFUG89&cat=19)、[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN612)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

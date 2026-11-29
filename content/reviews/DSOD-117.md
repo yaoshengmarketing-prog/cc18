@@ -53,7 +53,7 @@ selectionScores:
     reason: "來源簡介明寫瑜伽工作室營業權遭威脅。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；片商官方頁列發售日與 DVD 版本片長。"
   performerDistinctiveness:
     score: 7
     reason: "可與 DSOD-074 的來源設定作對照。"
@@ -91,4 +91,4 @@ DSOD-117 是ダスッ！收錄姬咲華的作品。來源以瑜伽工作室營�
 
 若要接著查找姬咲華的本站收錄，可從[姬咲華作品頁](/actresses/cc18-tv-actor-25186/)按來源日期對照；本篇的判斷仍以 DSOD-117 的簡介為準。
 
-DSOD-117（DSOD117；dsod-117）由ダスッ！收錄姬咲華；來源檔日期為 2026-10-23，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=6O9pzltkt4k&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+DSOD-117（DSOD117；dsod-117）由ダスッ！收錄姬咲華；來源檔記錄日期為 2026-10-23；[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod117)列發售日為 2026-10-27、DVD 版本片長 130 分鐘、導演為コスモアタック渡辺。本站來源檔未列系列。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=6O9pzltkt4k&cat=19)、[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod117)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

@@ -52,7 +52,7 @@ selectionScores:
     reason: "來源簡介明寫職場失意後改變服裝的決定。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；片商官方頁列發售日與 DVD 版本片長。"
   performerDistinctiveness:
     score: 7
     reason: "可與 ROYD-350 的來源設定作對照。"
@@ -82,4 +82,4 @@ ATID-710 是 ATTACKERS 收錄木下日葵（花澤日葵）的作品。來源簡
 
 若要接著查找木下日葵（花澤日葵）的本站收錄，可從[木下日葵（花澤日葵）作品頁](/actresses/cc18-tv-actor-30287/)按來源日期對照；本篇的判斷仍以 ATID-710 的簡介為準。
 
-ATID-710（ATID710；atid-710）由ATTACKERS收錄木下日葵（花澤日葵）；來源檔日期為 2026-10-30，日期類型尚待確認。本站來源檔未列系列。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=epd4MQqA1p&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+ATID-710（ATID710；atid-710）由ATTACKERS收錄木下日葵（花澤日葵）；來源檔記錄日期為 2026-10-30；[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ATID710)列發售日為 2026-11-03、DVD 版本片長 120 分鐘、導演為サバス堀中。本站來源檔未列系列。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=epd4MQqA1p&cat=19)、[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ATID710)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。

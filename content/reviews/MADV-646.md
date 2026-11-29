@@ -63,7 +63,7 @@ selectionScores:
     reason: "來源簡介明寫辦公室保密約定與特殊服裝反差。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；片長或日期類型仍待確認。"
+    reason: "來源保有演員、日期及簡介；商品頁列發售日與片長。"
   performerDistinctiveness:
     score: 5
     reason: "缺少同演員且可核實的比較對象。"
@@ -93,4 +93,4 @@ MADV-646 是水晶映像收錄森澤佳奈(飯岡加奈子)的作品。來源以
 
 若要接著查找森澤佳奈(飯岡加奈子)的本站收錄，可從[森澤佳奈(飯岡加奈子)作品頁](/actresses/cc18-tv-actor-5180/)按來源日期對照；本篇的判斷仍以 MADV-646 的簡介為準。
 
-MADV-646（MADV646；madv-646）由水晶映像收錄森澤佳奈(飯岡加奈子)；來源檔日期為 2026-11-07，日期類型尚待確認。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區，片長來源未提供。資料依[來源作品頁](https://cc18.tv/player.php?uuid=eylcDJRS61t&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+MADV-646（MADV646；madv-646）由水晶映像收錄森澤佳奈(飯岡加奈子)；來源檔記錄日期為 2026-11-07；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=madv646/)列發售日為 2026-11-10、片長 150 分鐘。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=eylcDJRS61t&cat=19)、[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=madv646/)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
