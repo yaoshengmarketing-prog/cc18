@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OREMO-642",
+  "review_sha256": "aa878be098244da361dd1a4b40b642393595f6cf888e737f32abc8097ae32990",
+  "selected_thesis": "本作可按匿名素人與偷窺題材辨識，但簡介沒有交代人物關係或事件經過；需要明確劇情前提的讀者，現有資料不足以支持選擇。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以化名和標籤的資訊界線為主軸，說明本作適合按題材初步篩選，卻不足以按人物關係或劇情選片。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "題供來源快照的簡介寫明「澪」是假名，人物關係欄為空。",
+      "supports": "不能將澪或來源標題中的美緒當作已核實的演員姓名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供來源快照列有「素人」與「偷窺」標籤。",
+      "supports": "兩者可作選片時的題材線索，但不能據此補出具體場景或故事經過。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供來源快照另列強迫情境相關標籤。",
+      "supports": "希望避開這類題材的讀者，應將該分類納入取捨。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將第三方網站推測的人物身分寫成演員事實。",
+    "未把「獨家」推論為作品品質、實際觀看感受或已核實的發行安排。",
+    "未補寫片商、官方系列、片長、具體場景或人物關係。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
