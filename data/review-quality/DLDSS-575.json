@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-575",
+  "review_sha256": "a3ca4b87c874f685ed738bae742c357c5ae0d2a25777b5d4b0eb1b7b136f4825",
+  "selected_thesis": "本作的選片線索是妻子原想幫丈夫爭取工作機會，卻被上司以加薪要脅，並將這件事瞞著丈夫；DLDSS-565 則從丈夫出軌使旅行變調開始。兩部都涉及婚姻危機與非自願情境，但人物關係及事件起點不同。",
+  "title_basis": {
+    "performer": "角奈保",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "角奈保",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "今年薪水又漲了喔",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "角奈保",
+    "presentation_feature": "今年薪水又漲了喔",
+    "editorial_judgment": "以加薪背後的要脅為核心，對照同演員另一部由丈夫出軌引發的婚姻危機。",
+    "source_keywords": [
+      "角奈保",
+      "今年薪水又漲了喔",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 本作簡介寫明奈保邀請丈夫的上司田淵到家中，後來被要求以丈夫加薪作為交換條件。",
+      "supports": "本作以職場權力介入婚姻、妻子隱瞞要脅為主要選片設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 的 DLDSS-565 簡介以夫妻旅行途中發現丈夫出軌開場，接著寫到陌生男子的非自願侵害。",
+      "supports": "同演員兩作的婚姻危機起點與涉入人物不同，可供具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 本作頁列 2026 年 11 月 15 日配信開始、12 月 3 日發售，收錄時間 165 分鐘。",
+      "supports": "版本資訊與提供的來源檔日期分列，不將不同日期合稱為同一發行日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論丈夫得知真相後的反應或故事結局。",
+    "不依宣傳簡介推論實際演出、節奏或成片品質。",
+    "不把同演員、同片商及相近番號視為同一官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
