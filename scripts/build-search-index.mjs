@@ -18,6 +18,7 @@ const root = resolve(import.meta.dirname, '..');
 const outputPath = resolve(root, 'data/search-index-v1.json');
 const readText = (path) => readFile(resolve(root, path), 'utf8');
 const readJson = async (path) => JSON.parse(await readText(path));
+const displayOverrides = JSON.parse(await readFile(resolve(root, 'data/display-overrides.json'), 'utf8')).works ?? {};
 const clean = (value) => typeof value === 'string' && value.trim() ? value.trim() : null;
 const stableJson = (value) => `${JSON.stringify(value, null, 2)}\n`;
 
@@ -199,7 +200,7 @@ export async function buildSearchIndex() {
       card: {...card, canonical_topics: topicIds.map((id) => ({id, label: taxonomyLabels.get(id)}))},
       performer_ids: performerIds,
       search: {
-        source_title: clean(master.source?.source_title),
+        source_title: clean(displayOverrides[master.catalog_code ?? '']?.source_title ?? displayOverrides[String(master.stable_movie_id ?? '').replace(/^cc18:/, '')]?.source_title ?? master.source?.source_title),
         source_tags: (master.source?.source_tags ?? []).map(clean).filter(Boolean),
         article_title: clean(master.titles?.article_title),
         display_short_title: clean(master.titles?.display_short_title),
