@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-584",
+  "review_sha256": "add129d9aa7f48b4983adf5bfeecd287ce062d7771d3f16db2a87bb657932fbc",
+  "selected_thesis": "本作的辨識點是下屬因長期受責罵而設局報復上司；與升任秘書後展開關係的 DLDSS-534，以及舊日騷擾者因經濟困境再次出現的 DLDSS-541 相比，選片關鍵是能否接受以職場報復和非自願侵害為核心的設定。",
+  "title_basis": {
+    "performer": "美乃雀",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美乃雀",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "就算這樣我還是上司啊",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美乃雀",
+    "presentation_feature": "就算這樣我還是上司啊",
+    "editorial_judgment": "以同演員作品的人物處境作對照，說明本作的職場報復設定及其題材界線。",
+    "source_keywords": [
+      "美乃雀",
+      "就算這樣我還是上司啊",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱雀因職場壓力對下屬嚴厲，矢野與羽田因而怨恨並設局。",
+      "supports": "職場上下級衝突與報復動機是本作的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述設局後發生強制侵犯與拍攝。",
+      "supports": "選片時需留意非自願侵害題材，不能將它概括成普通辦公室戀情。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-534 的來源簡介寫到雀受社長賞識而升任秘書，並交代她在婚姻中的孤寂。",
+      "supports": "該作從提拔與孤寂展開，與本作的下屬報復起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-541 的來源簡介寫到昔日騷擾雀的社長，在她與丈夫面臨經濟困境後再次出現。",
+      "supports": "該作的壓力來自舊日騷擾者與經濟困境，與本作的在職下屬設局不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、表演、聲音或敘事節奏。",
+    "未將來源標籤中的人妻、主婦或畫質分類當成已核實的情節與版本規格。",
+    "未把同演員、同片商作品稱為同一官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
