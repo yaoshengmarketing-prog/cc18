@@ -14,7 +14,7 @@ titleSignals:
 titleVersion: 2
 actress:
   []
-releaseDate: 2026-10-07
+releaseDate: 2026-10-29
 publishedAt: 2026-11-08
 studio: ""
 series: "もう俺の専用ザーメン便器確定www"
@@ -88,4 +88,4 @@ CNSTV-044 是來源片商未列收錄的作品。來源以丈夫出差與兩次�
 
 ## 作品資料與出處
 
-CNSTV-044（CNSTV044；cnstv-044）由來源片商未列收錄；本站來源檔記錄日期為 2026-10-07。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區；來源檔未列片長。資料依[來源作品頁](https://cc18.tv/player.php?uuid=tLpj8eWBabh&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+CNSTV-044（CNSTV044；cnstv-044）由來源片商未列收錄；官方發售日為 2026-10-29。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區；來源檔未列片長。資料依[來源作品頁](https://cc18.tv/player.php?uuid=tLpj8eWBabh&cat=19)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
