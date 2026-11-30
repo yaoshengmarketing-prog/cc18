@@ -1,4 +1,4 @@
----
+﻿---
 import {displayOverrideFor} from '../lib/display-overrides';
 import type {Review} from '../lib/reviews';
 import {formatDate} from '../lib/reviews';
@@ -97,7 +97,7 @@ const officialSourceItems = [
 ];
 const publicSourceUrls = new Set(officialPublicSources(official, review.data.officialSources).map((item) => item.url));
 const pendingLabels: Record<string, string> = {title_ja: '日文原題', performers_ja: '演員日文名', dates: '日期', runtimes: '片長', director: '導演', series: '系列'};
-const withheldFields = new Set(official?.withheld_fields ?? []);
+const withheldFields = new Set<string>(official?.withheld_fields ?? []);
 const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.has(field)).map((field) => pendingLabels[field]).filter(Boolean).join('、');
 ---
 
