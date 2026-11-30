@@ -15,6 +15,9 @@ export const validatePerformerEncyclopedia = (record) => {
   parsePerformerStableId(record.stable_performer_id);
   if (record.route_segment !== performerRouteSegment(record.stable_performer_id)) throw new Error(`${record.stable_performer_id}: encyclopedia route mismatch`);
   if (typeof record.identity?.zh_main !== 'string' || !record.identity.zh_main.trim()) throw new Error(`${record.stable_performer_id}: missing Chinese main name`);
+  for (const key of ['frozen_page_name', 'aka']) {
+    if (record.identity[key] !== undefined && (typeof record.identity[key] !== 'string' || !record.identity[key].trim())) throw new Error(`${record.stable_performer_id}: invalid identity.${key}`);
+  }
   if (!Array.isArray(record.filmography) || !Array.isArray(record.picks)) throw new Error(`${record.stable_performer_id}: incomplete encyclopedia works`);
   const leads = new Set(record.filmography.filter((work) => work.kind === 'lead').map((work) => work.code));
   for (const pick of record.picks) {

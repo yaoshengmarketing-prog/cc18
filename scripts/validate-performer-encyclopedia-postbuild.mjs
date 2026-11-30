@@ -5,13 +5,18 @@ import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs'
 
 const root = resolve(import.meta.dirname, '..');
 const sitemap = await readFile(resolve(root, 'dist/sitemap-0.xml'), 'utf8');
-for (const record of await loadPerformerEncyclopedias()) {
+const records = await loadPerformerEncyclopedias();
+for (const record of records) {
   const route = `/actresses/${record.route_segment}/`;
   const html = await readFile(resolve(root, `dist${route}index.html`), 'utf8');
   const $ = load(html);
   if (Buffer.byteLength(html, 'utf8') >= 400 * 1024) throw new Error(`${route}: HTML exceeds 400KB`);
   if ($('meta[name="robots"]').attr('content')?.includes('noindex')) throw new Error(`${route}: must be indexable`);
+  if ($('link[rel="canonical"]').attr('href') !== `https://jav.com.tw${route}`) throw new Error(`${route}: wrong canonical`);
   if (!sitemap.includes(route)) throw new Error(`${route}: absent from sitemap`);
+  const expectedH1 = record.identity.frozen_page_name ?? record.identity.zh_main;
+  if ($('h1').first().text().trim() !== expectedH1) throw new Error(`${route}: H1 must stay ${expectedH1}`);
+  if (record.identity.aka && $('[data-aka]').first().text().trim() !== record.identity.aka) throw new Error(`${route}: visible aka missing`);
   const worksRoute = `${route}works/`;
   if (!$(`a[href="${worksRoute}"]`).length) throw new Error(`${route}: missing works link`);
   const schemas = JSON.parse($('script[type="application/ld+json"]').first().html());
@@ -37,6 +42,16 @@ for (const record of await loadPerformerEncyclopedias()) {
       throw new Error(`${worksRoute}: external link without sponsored: ${href}`);
     }
   });
+  for (const withheld of record.filmography.filter((work) => work.title_ja === null)) {
+    if (!withheld.title_withheld_note) throw new Error(`${route}: ${withheld.code} has no review note`);
+    for (const [pageRoute, page] of [[route, $], [worksRoute, works]]) {
+      const item = page('[data-filmography] li').filter((_, node) => page(node).text().includes(withheld.code)).first();
+      if (pageRoute === route && !item.length) continue;
+      if (!item.length || item.find('[lang="ja"]').length !== 1 || item.find('[lang="ja"]').text() !== withheld.title_withheld_note) {
+        throw new Error(`${pageRoute}: ${withheld.code} must show only the code and review note in place of its title`);
+      }
+    }
+  }
   if (record.route_segment === 'cc18-tv-actor-24264') {
     const withheld = record.filmography.find((work) => work.code === 'SVDVD-899');
     if (!withheld || withheld.title_ja != null) throw new Error('SVDVD-899: expected withheld title in source');
@@ -49,4 +64,4 @@ for (const record of await loadPerformerEncyclopedias()) {
     }
   }
 }
-console.log('Five performer encyclopedia pages and works directories passed postbuild validation.');
+console.log(`${records.length} performer encyclopedia pages and works directories passed postbuild validation.`);
