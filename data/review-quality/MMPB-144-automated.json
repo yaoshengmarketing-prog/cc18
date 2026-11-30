@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "MMPB-144",
-  "checked_at": "2026-11-30T16:37:53.360Z",
-  "review_sha256": "c993bfc2da3e4d7123fdbc11ea1488bc49bb456debf1dfc6b39672b82474cf20",
+  "checked_at": "2026-11-30T17:12:53.623Z",
+  "review_sha256": "240afed14690db12f11ef3343e9d1f99a02a3b59771c1d2fb43e305a143025fb",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -11,7 +11,6 @@
   "notes": [
     "title_lacks_source_signals",
     "missing_decision_value",
-    "body_lacks_source_adult_vocabulary",
     "title_lacks_primary_source_adult_topic",
     "source_core_concept_not_developed",
     "insufficient_evidence",
@@ -25,11 +24,6 @@
     {
       "code": "missing_decision_value",
       "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "body_lacks_source_adult_vocabulary",
-      "scope": "PASS_WITH_NOTES",
-      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "title_lacks_primary_source_adult_topic",
@@ -51,7 +45,7 @@
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 8,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
