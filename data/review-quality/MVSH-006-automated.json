@@ -1,32 +1,33 @@
 {
   "schema_version": 2,
   "id": "MVSH-006",
-  "checked_at": "2026-09-19T06:09:53.206Z",
-  "review_sha256": "82582285e8fad401ce4f142e955d33baf3951976066ca5f37fedbc2662d6002a",
+  "checked_at": "2026-11-30T16:49:08.813Z",
+  "review_sha256": "bb0ceb5eab37463538f084eecbc0792cc003f3ad9c91fa25002a32ec1df6863a",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
+    "title_lacks_source_signals",
+    "formulaic_pivot_observed",
     "body_lacks_source_adult_vocabulary",
-    "insufficient_sections"
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "formulaic_pivot_observed",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
+      "matches": 1,
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "如果只根據目前可追溯的公開資訊來看，這部作品最清楚的吸引點不是複雜劇情，而是「搬到對面房間的大姊姊」這個核心企劃。這個概念本身就帶有很強的日常距離感：不是遙遠、抽象的人設，而是被放進住家對門這種近身生活半徑裡。對選片來說，這種設定的優勢在於它能立刻建立觀看方向，讓人預期作品會把重"
+          "paragraph": 4,
+          "excerpt": "兩人不是在職場或旅途中認識，而是住得近、從窗戶就能互相注意。簡介之後才安排走進彼此房間，讓「看得見」與「可以接近」成為不同階段的情境。這個空間設計與一般陌生人約會不同，也解釋已婚男子為何反覆面臨妻子是否在場的顧慮。來源沒有提供妻子的視角或最終是否知情，不能把婚姻結果寫成既定事實。"
         }
       ]
     },
@@ -36,8 +37,14 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     }
   ],
   "metrics": {
@@ -46,6 +53,6 @@
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 0
+    "recommendations": 2
   }
 }

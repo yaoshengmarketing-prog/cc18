@@ -74,6 +74,9 @@ const editorialTags = reviewEditorialTags(review);
 const canonicalTags = visibleTags(review);
 const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_relations?.tags);
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
+const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
+const isBestAnswerTrial = trialIds.has(review.data.id);
+const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
 if (!quality?.approved_for_publish) throw new Error(`${review.data.id}: approved review quality record missing`);
 if (!evidence) throw new Error(`${review.data.id}: Movie Master Evidence projection missing`);
 // The existing Evidence projection describes the material used, not editorial depth.
@@ -122,13 +125,16 @@ const coPerformers = isSelectionAnalysis ? performers.filter((item: OrderedPerfo
 const studioCounts = new Map<string, number>();
 for (const item of actorWorks) if (item.data.studio) studioCounts.set(item.data.studio, (studioCounts.get(item.data.studio) ?? 0) + 1);
 const frequentStudios = [...studioCounts].filter(([, count]) => count >= 2).sort((a, b) => b[1] - a[1]);
-const scoreFields = review.data.selectionScores ? [
+const allScoreFields = review.data.selectionScores ? [
   ['題材明確度', 0.30, review.data.selectionScores.topicClarity],
   ['資料完整度', 0.25, review.data.selectionScores.dataCompleteness],
   ['同演員差異度', 0.25, review.data.selectionScores.performerDistinctiveness],
   ['標籤一致度', 0.20, review.data.selectionScores.tagConsistency],
 ] as const : [];
-const totalScore = scoreFields.reduce((sum, [, weight, item]) => sum + weight * item.score, 0);
+const scoreFields = isBestAnswerTrial && !hasPerformerNames
+  ? allScoreFields.filter(([label]) => label !== '同演員差異度') : allScoreFields;
+const showTotalScore = scoreFields.length === 4;
+const totalScore = allScoreFields.reduce((sum, [, weight, item]) => sum + weight * item.score, 0);
 const structuredData: Array<Record<string, unknown>> = [
   {
     '@context': 'https://schema.org',
@@ -182,11 +188,11 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     </nav>
     <header class="work-page-hero">
       <div class="work-hero-copy">
-        <p class="work-identity"><span class="mono-value">{review.data.id}</span><span class="work-material-label">{articleLabel}</span></p>
+        <p class="work-identity"><span class="mono-value">{review.data.id}</span>{isBestAnswerTrial && <span class="mono-value">／ {review.data.id.replace('-', '')}</span>}<span class="work-material-label">{articleLabel}</span></p>
         <h1>{heading}</h1>
-        {titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
-        {review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
-        {showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
+        {!isBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
+        {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
+        {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
             {officialCastText
@@ -197,6 +203,8 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
           </p>
         )}
         <p class="lead">{lead}</p>
+        {isBestAnswerTrial && !hasPerformerNames && <p class="source-name">來源檔未列演員署名；標題或簡介中的稱呼不作演員姓名。</p>}
+        {isBestAnswerTrial && <nav class="work-quick-links" aria-label="查資料捷徑"><a href="#work-facts">作品資料</a><a href="#source-record">來源原文</a>{hasComparisonTable && <a href="#work-comparison">與其他作品比較</a>}</nav>}
         {(hasPerformerNames || series.length > 0 || aggregates.length > 0) && <div class="work-identity-links">
           {hasPerformerNames && !showPilotBlocks && <div>演員 {performers.length
             ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a></>)
@@ -214,7 +222,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       </figure>
     </header>
 
-    {isSelectionAnalysis && <section class="selection-analysis" aria-label="選片補充資料">
+    {isSelectionAnalysis && !isBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
       <div class="selection-panel">
         <h2>番號別寫法</h2>
         <p class="mono-value">{[review.data.id, review.data.id.replace('-', ''), review.data.id.toLowerCase(), review.data.id.toLowerCase().replace('-', '')].join(' / ')}</p>
@@ -252,7 +260,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
-    <details class="work-details" open={pilotNames.size > 0}>
+    <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial}>
       <summary>名稱與完整作品資料</summary>
       <WorkFacts review={review} source={source} search={search} performers={performers} series={series} />
     </details>
@@ -269,11 +277,11 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       {editorialTags.length > 0 && <div><p class="tag-label editorial-tag-label">影評觀點</p><TagList tags={editorialTags} /></div>}
     </section>}
     <TopicElements sourceTags={review.data.sourceTags} sourceTagRelations={source?.source_relations?.tags} />
-    {search && <DecisionGuide content={search} related={related} timeline={evidence.timeline} />}
+    {search && <DecisionGuide content={search} related={related} timeline={evidence.timeline} showEvidenceMetrics={!isBestAnswerTrial || (search.sample_windows ?? 0) > 0} />}
     {scoreFields.length > 0 && <section class="selection-analysis work-score-supplement" aria-label="選片資料評分">
       <div class="selection-panel">
         <p class="eyebrow">SUPPLEMENT</p>
-        <h2>選片資料評分：{totalScore.toFixed(1)} / 10</h2>
+        <h2>選片資料評分{showTotalScore && `：${totalScore.toFixed(1)} / 10`}</h2>
         <p>這是依公開資料做的選片資訊評分，不代表觀看品質，也不用來排列作品好不好看。<a href="/method/">查看評分公式</a></p>
         <dl>{scoreFields.map(([label, weight, item]) => <div><dt>{label}（{Math.round(weight * 100)}%）</dt><dd><strong>{item.score} / 10</strong>　{item.reason}</dd></div>)}</dl>
       </div>

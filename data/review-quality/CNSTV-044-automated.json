@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "CNSTV-044",
-  "checked_at": "2026-11-08T03:46:34.064Z",
-  "review_sha256": "65501eb4d822f8fd568eb57ac30b4b8109466d1e63df2a2d3f3aeb6bccb61bee",
+  "checked_at": "2026-11-30T16:37:55.538Z",
+  "review_sha256": "0d4fd8591123110926bd8ce618d4e7252752e33bdf02c3006110412a64b14629",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -12,6 +12,7 @@
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
@@ -29,12 +30,16 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 3,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

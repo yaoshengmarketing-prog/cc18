@@ -87,14 +87,15 @@ export function sourceSiteDisplayName(sourceSite) {
 
 export function officialPublicSources(official, reviewOfficialSources = []) {
   const items = [
-    ...(reviewOfficialSources ?? []),
+    ...(reviewOfficialSources ?? []).map((item) => ({...item, verified: true})),
     ...(official?.sources ?? []).map((item) => ({
       label: item.label,
       url: item.url,
       checkedAt: item.checked_at,
+      verified: official?.fetch_status !== 'unreadable',
     })),
   ];
-  return items.filter((item) => isPublicDataUrl(item.url));
+  return items.filter((item) => item.verified && !/查無|未能讀取|候選/iu.test(item.label ?? '') && isPublicDataUrl(item.url));
 }
 
 export function publicWorkDataHref(official, review = {}) {

@@ -7,6 +7,7 @@ import {durationLabel} from '../lib/search-content';
 import type {SourceRecord} from '../lib/source-records';
 import {officialFactsFor} from '../lib/official-facts';
 import {isControlWork} from '../lib/control-group.mjs';
+import {officialPublicSources} from '../lib/public-outbound.mjs';
 
 interface PerformerLink {
   stable_performer_id: string;
@@ -94,6 +95,7 @@ const officialSourceItems = [
   ...(review.data.officialSources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: item.checkedAt})),
   ...(official?.sources ?? []).map((item) => ({label: item.label, url: item.url, checkedAt: new Date(`${item.checked_at}T12:00:00Z`)})),
 ];
+const publicSourceUrls = new Set(officialPublicSources(official, review.data.officialSources).map((item) => item.url));
 const pendingLabels: Record<string, string> = {title_ja: '日文原題', performers_ja: '演員日文名', dates: '日期', runtimes: '片長', director: '導演', series: '系列'};
 const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field]).filter(Boolean).join('、');
 ---
@@ -107,7 +109,8 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
     <p>{hasOfficialFacts ? '資料整理自 CC18 作品頁與下列官方或商品資料來源；不同來源的日期分列保存。' : '資料整理自 CC18 作品頁；若原始資料異動，以來源頁為準。'}</p>
   </div>
   <dl class="fact-grid">
-    <div><dt>番號</dt><dd class="mono-value">{review.data.id}</dd></div>
+    <div><dt>番號</dt><dd class="mono-value">{review.data.id}（{review.data.id.replace('-', '')}）</dd></div>
+    {!hasPerformerNames && <div><dt>演員署名</dt><dd>來源檔未列演員署名</dd></div>}
     <div><dt>CC18 來源檔日期</dt><dd>{formatDate(review.data.releaseDate)}{review.data.sourceReleaseDateNote && <small class="fact-note">{review.data.sourceReleaseDateNote}</small>}{!review.data.sourceReleaseDateNote && siteDateDiffers && <small class="fact-note">與官方日期分列保存</small>}</dd></div>
     {displayedOfficialDates.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
     {hasPerformerNames && <div>
@@ -137,10 +140,11 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
   {officialSourceItems.length > 0 && (
     <div class="official-sources">
       <p>官方或商品資料來源</p>
+      <p class="fact-note">本站不提供播放或下載；可點的連結只指向已核實的官方或商品資料頁，查無或未能讀取的紀錄以純文字保留。</p>
       <ul>
         {officialSourceItems.map((item) => (
           <li>
-            <a href={item.url} target="_blank" rel="noopener noreferrer">{item.label}</a>
+            {publicSourceUrls.has(item.url) ? <a href={item.url} target="_blank" rel="noopener noreferrer">{item.label}</a> : <span>{item.label}</span>}
             {item.checkedAt && <span>核對於 {formatDate(item.checkedAt)}</span>}
           </li>
         ))}
@@ -148,7 +152,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
       {pendingText && <p class="official-pending">官方頁未取得、待確認：{pendingText}</p>}
     </div>
   )}
-  <details class="source-record" data-nosnippet>
+  <details class="source-record" id="source-record" data-nosnippet>
     <summary>查看 CC18 原始標題與公開簡介</summary>
     <div>
       <p><b>原始標題</b>{displayOverrideFor(review.data.id)?.source_title ?? source?.title ?? review.data.sourceTitle}</p>
