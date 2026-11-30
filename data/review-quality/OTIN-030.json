@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OTIN-030",
+  "review_sha256": "0a96192c062e8d2fa4bd8f7bd9d04afab81923e2bf0a0b0b70a1b5c4b9b60368",
+  "selected_thesis": "本作把前同級生重逢與已婚身分連在一起；想看舊識再遇後的秘密關係，可先查本作，偏好診察室重逢或家庭脅迫設定則可選同演員的其他作品。",
+  "title_basis": {
+    "performer": "紺野光",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "紺野光",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "唾液直流",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "元同級生とイチャラブ沼不倫",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "紺野光",
+    "presentation_feature": "唾液直流",
+    "editorial_judgment": "以重逢時的人物身分作比較：本作的前同級生已婚，SKTH-010 的昔日同班同學則是診察室裡的主治醫生。",
+    "source_keywords": [
+      "紺野光",
+      "唾液直流",
+      "元同級生とイチャラブ沼不倫",
+      "角色扮演"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題、簡介與人物關係",
+      "supports": "紺野光演出；故事前提是與已婚的前同級生重逢。來源另列不倫與角色扮演標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SKTH-010 來源簡介",
+      "supports": "同演員作品也有昔日同班同學多年後重逢，但重逢地點是診察室，對方是主治醫生。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-176 來源簡介",
+      "supports": "同演員作品也使用已婚人物設定，但關係是義父與媳婦，且簡介涉及脅迫。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源系列名稱當成已核實的片商官方系列或推定集數。",
+    "未推論實際畫面、演出品質、敘事節奏或作品片長。",
+    "未將來源紀錄日期稱為特定版本的發售日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
