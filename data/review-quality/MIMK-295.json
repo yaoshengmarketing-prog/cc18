@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIMK-295",
+  "review_sha256": "ac5d2d7b41162c76ed179f4c06f086e30c7e06117eb56ca25fd0c97eb28fd465",
+  "selected_thesis": "本作的關係衝突從欠租開始：房東掌握減租條件，千冬則在家計壓力下瞞著丈夫接受提議。選片時，這個起點比一般的婚外情標籤更有辨識力。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "真人版",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "真人版",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以欠租、減租提議與隱瞞丈夫的先後關係，辨認本作的故事前提。",
+    "source_keywords": [
+      "真人版",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "丈夫辭職創業後，家計陷入困境，這個月再次拖欠房租。",
+      "supports": "欠租是故事起點，並與夫妻的經濟壓力相連。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "房東提出以親密關係換取減租。",
+      "supports": "房東與千冬的關係由減租提議開始，牽涉經濟壓力。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介均寫到千冬瞞著丈夫與房東往來。",
+      "supports": "祕密關係是本作公開設定中的主要衝突。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未核實演員、片商及官方系列，不補寫相關身分或作品比較。",
+    "來源宣稱改編自 yomodayomo 原作及銷量數字；未取得原作資料，不用它們判斷改編忠實度或成片品質。",
+    "不由「LTX破解版」及畫質標籤推論影像品質，也不描述未觀看的畫面、聲音或節奏。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
