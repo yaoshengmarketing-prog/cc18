@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "TEK-067",
+  "review_sha256": "e097d5ca9c7706d510fe9cba7a1789e681105f6d01622ccfb92d93a51c58faee",
+  "selected_thesis": "《Princess Peach》值得從三上悠亞的一部限定出道企劃來辨認；「限定」描述的是當時的安排，不能概括她後來的作品。與後續主打回歸的《快感》及交往情境作品相比，本作的選片線索是出道身分與企劃定位。",
+  "title_basis": {
+    "performer": "三上悠亞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三上悠亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Princess",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三上悠亞",
+    "presentation_feature": "Princess",
+    "editorial_judgment": "以官方作品頁與本人訪談釐清「一部限定」的時間脈絡，再用同演員作品的具體設定差異幫助選片。",
+    "source_keywords": [
+      "三上悠亞",
+      "Princess",
+      "美少女設定",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MUTEKI 官方作品頁將《Princess Peach》介紹為一部限定的出道作品，列出 2015 年 6 月 1 日發售及 DVD、Blu-ray 各 180 分鐘。",
+      "supports": "本作的出道企劃定位與版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "三上悠亞在訪談中說，原先只打算出演一部，之後才收到繼續出演的邀請。",
+      "supports": "「一部限定」是當初的安排，不能用來描述她後來的全部出演經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUTEKI 官方把《快感》介紹為《Princess Peach》的後續作品；《ボクのカノジョは三上悠亜》則設定為交往、同居與約會情境。",
+      "supports": "同演員作品之間有可供選片的企劃差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的 SKE48 身分寫成已由本作官方頁核實的人物資料。",
+    "不根據宣傳詞評斷畫面、演出或成片品質。",
+    "不把《Princess Peach》推定為官方系列名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
