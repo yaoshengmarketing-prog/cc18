@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-541",
+  "review_sha256": "025bc21f7c4538d4798eaf176d328012e97971179700195d8236052fc974fb16",
+  "selected_thesis": "本作的辨識點是已有婚約的護理師在急診室遇見厭惡的前男友；想按人物關係選片，可優先看這部，想看以三上悠亞轉戰 S1 為主題的特別企劃，則查 SNIS-786。",
+  "title_basis": {
+    "performer": "三上悠亞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三上悠亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三上悠亞",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以既有婚約和前男友重逢兩項設定，說明本作與同演員轉戰片商特別版的選片差異。",
+    "source_keywords": [
+      "三上悠亞",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明護理師、同院醫師求婚、急診室與厭惡的前男友重逢。",
+      "supports": "婚約與舊關係的衝突是本作可核對的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNIS-786 的來源標題與簡介聚焦三上悠亞轉戰 S1 的四小時特別版。",
+      "supports": "兩部同由三上悠亞演出，但公開資料提供的選片線索不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已保存的 S1 官方資料列出本作發售日、DVD 與 Blu-ray 片長，系列欄未列。",
+      "supports": "可分別核對版本資料；不能將本作歸入未經確認的官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳用語當成演出品質或實際觀看感受。",
+    "未推測本作的鏡頭、聲音、節奏或具體段落。",
+    "未把同演員、同片商視為同一官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}

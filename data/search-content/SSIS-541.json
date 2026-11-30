@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "SSIS-541",
+  "generated_at": "2026-11-30T04:04:57.739Z",
+  "source_snapshot_hash": "sha256:d616e9887b59d46c94093bb2d72dc978b24706134eac7daf51af7d89a8c7662a",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看婚約受到前男友重逢衝擊的角色設定，可先查本作；想看轉戰 S1 的特別企劃，可查 SNIS-786。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以護理師的現有婚約、急診室重逢與過去關係為主軸。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "TEK-067",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "Princess",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SNIS-786",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "NO.1",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的故事起點是什麼？",
+    "它與三上悠亞的轉戰 S1 特別版有何選片差別？",
+    "公開資料能確認哪些版本資訊？"
+  ]
+}
