@@ -1,14 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readFile, readdir} from 'node:fs/promises';
 import {loadPerformerEncyclopedias, validatePerformerEncyclopedia, encyclopediaIndexDecision} from '../src/lib/performer-encyclopedia.mjs';
 import {loadPerformerCatalog, performerIndexDecision} from '../src/lib/performer-catalog.mjs';
 
 const forbidden = /線上看|免費看|幼女|蘿莉|ロリ|JK|像學生/u;
 
-test('five verified encyclopedias preserve their routes and lead picks', async () => {
+test('verified encyclopedias preserve their routes and lead picks', async () => {
   const records = await loadPerformerEncyclopedias();
-  assert.equal(records.length, 5);
+  const files = (await readdir(new URL('../data/performer-encyclopedia/', import.meta.url))).filter((name) => name.endsWith('.json'));
+  assert.ok(records.length >= 10);
+  assert.equal(records.length, files.length);
   for (const record of records) {
     assert.equal(record.route_segment, `cc18-tv-actor-${record.stable_performer_id.split(':').at(-1)}`);
     const works = new Map(record.filmography.map((work) => [work.code, work]));
@@ -36,6 +38,12 @@ test('encyclopedia index path leaves ordinary performer decisions intact', async
   assert.ok(Number.isInteger(mikami.public_work_count) && mikami.public_work_count >= 0);
   assert.equal(mikami.index_decision, 'INDEX_READY');
   assert.equal(mikami.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
+  for (const id of [30368, 5509]) {
+    const person = catalog.performers.find((item) => item.stable_performer_id === `cc18.tv:actor:${id}`);
+    assert.equal(person.public_work_count, 0);
+    assert.equal(person.index_decision, 'INDEX_READY');
+    assert.equal(person.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
+  }
   for (const person of catalog.performers.filter((item) => !item.encyclopedia)) {
     assert.deepEqual({decision: person.index_decision, reason: person.index_reason}, performerIndexDecision(person.public_work_count));
   }
