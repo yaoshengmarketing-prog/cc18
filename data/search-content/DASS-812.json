@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "DASS-812",
+  "generated_at": "2026-11-30T11:05:11.743Z",
+  "source_snapshot_hash": "sha256:03dfa9b4db4c9a31cf77607d70d7492b3ed817b1b3f32c50d618f61b03dda620",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "以金錢反制欺負者、介入其伴侶關係，是本作與同演員伴侶照顧題材的關鍵差異。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以彩票中獎、專用電話和報復動機建立三人關係衝突。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MNGS-077",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "散發異味的臭大叔",
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "一條美緒",
+        "松本一香"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "健一為何開始報復？",
+    "和花在公開設定中與欺負者是什麼關係？",
+    "本作與 YUJ-074 的伴侶設定差在哪裡？"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DASS-812",
+  "review_sha256": "81ca904480230dcd67187197f19dd46d4a2793dc425bab8859a4ef3ba8986abf",
+  "selected_thesis": "本作的辨識點是健一中獎後以金錢反制欺負他的人，並介入對方與和花的伴侶關係；想看既有伴侶互相照顧的設定，YUJ-074 更貼近需求。",
+  "title_basis": {
+    "performer": "美園和花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美園和花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "絕對命令訂閱",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美園和花",
+    "presentation_feature": "絕對命令訂閱",
+    "editorial_judgment": "從中獎帶來的權力變化與伴侶關係衝突判斷題材，並以同演員作品對照不同的人物起點。",
+    "source_keywords": [
+      "美園和花",
+      "絕對命令訂閱",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明健一受欺負、彩票高額中獎，並取得中獎者專用電話。",
+      "supports": "中獎與專用電話是報復設定的明確起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱和花為欺負者的女友，並寫明健一利用金錢向對方報復。",
+      "supports": "選片重點包含金錢帶來的權力變化，以及對既有伴侶關係的介入。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YUJ-074 的已核對來源簡介以女友照顧發燒伴侶為起點。",
+      "supports": "兩部同演員作品可按伴侶互相照顧或外人介入伴侶關係來區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "既有片商官方頁查核快照列 DVD 發售日為 2025 年 12 月 9 日、DVD 片長為 120 分鐘；本站來源檔另列 2025 年 12 月 5 日。",
+      "supports": "兩個日期應分列，不能把來源檔日期直接稱為 DVD 發售日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將標題中的「絕對命令訂閱」認定為官方系列名稱。",
+    "不推論專用電話在影片中的操作方式、實際呈現的場面或演出效果。",
+    "不將來源檔的 2025 年 12 月 5 日推定為配信日期。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}

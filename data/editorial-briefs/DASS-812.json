@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "id": "DASS-812",
+  "generated_at": "2026-11-30T11:05:07.539Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DASS-812.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "絕對命令訂閱",
+    "premise": "作品以「絕對命令訂閱」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「絕對命令訂閱」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "絕對命令訂閱",
+      "可愛但欺負人的臭婊子",
+      "美園和花"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由美園和花演出，本作與 YUJ-074 的伴侶關係設定有何差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=lcc_gDK91N&cat=19",
+      "supports": "本作來源資料列出演員、片商及劇情前提：健一受欺負後獲得高額彩票獎金與專用電話，藉金錢向欺負他的人報復，並牽涉對方的女友和花。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hh5inLbHa5X&cat=19",
+      "supports": "YUJ-074 的已核對來源簡介以女友照顧發燒伴侶為起點，可用來比較兩部作品的伴侶關係。"
+    },
+    {
+      "url": "https://dasdas.jp/works/detail/dass812",
+      "supports": "既有官方資料查核快照記錄 DVD 發售日為 2025 年 12 月 9 日、片長 120 分鐘；本次未能重新開啟官方頁。"
+    }
+  ],
+  "angle_candidates": [
+    "彩票中獎與專用電話如何成為報復設定的起點",
+    "與同演員的 YUJ-074 比較伴侶關係：照顧伴侶與介入他人關係",
+    "絕對命令訂閱的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是健一中獎後以金錢反制欺負他的人，並介入對方與和花的伴侶關係；想看既有伴侶互相照顧的設定，YUJ-074 更貼近需求。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "美園和花",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "絕對命令訂閱",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "美園和花｜彩票中獎後的報復設定",
+  "display_short_title": "中獎後的報復",
+  "title": "金錢如何改變原有的欺負關係",
+  "seo_title": "DASS-812 美園和花｜中獎後介入伴侶關係的選片評析",
+  "social_title": "美園和花：一通專用電話引出的報復設定",
+  "short_review": "來源簡介以健一受欺負、彩票中獎及取得專用電話串起報復動機。美園和花飾演欺負者的女友，伴侶關係因健一的介入成為衝突焦點。若想看同演員演出的伴侶照顧題材，可對照 YUJ-074。",
+  "editorial_angle": "從中獎帶來的權力變化與伴侶關係衝突判斷題材，並以同演員作品對照不同的人物起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明健一受欺負、彩票高額中獎，並取得中獎者專用電話。",
+      "supports": "中獎與專用電話是報復設定的明確起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱和花為欺負者的女友，並寫明健一利用金錢向對方報復。",
+      "supports": "選片重點包含金錢帶來的權力變化，以及對既有伴侶關係的介入。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YUJ-074 的已核對來源簡介以女友照顧發燒伴侶為起點。",
+      "supports": "兩部同演員作品可按伴侶互相照顧或外人介入伴侶關係來區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "既有片商官方頁查核快照列 DVD 發售日為 2025 年 12 月 9 日、DVD 片長為 120 分鐘；本站來源檔另列 2025 年 12 月 5 日。",
+      "supports": "兩個日期應分列，不能把來源檔日期直接稱為 DVD 發售日。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將標題中的「絕對命令訂閱」認定為官方系列名稱。",
+    "不推論專用電話在影片中的操作方式、實際呈現的場面或演出效果。",
+    "不將來源檔的 2025 年 12 月 5 日推定為配信日期。"
+  ],
+  "decision_guide": {
+    "thesis": "以金錢反制欺負者、介入其伴侶關係，是本作與同演員伴侶照顧題材的關鍵差異。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以彩票中獎、專用電話和報復動機建立三人關係衝突。"
+    ],
+    "audience_for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "audience_not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ],
+    "questions_answered": [
+      "健一為何開始報復？",
+      "和花在公開設定中與欺負者是什麼關係？",
+      "本作與 YUJ-074 的伴侶設定差在哪裡？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從中獎開始的關係反轉",
+      "body": "DASS-812 由美園和花演出，片商來源名稱為ダスッ！。來源簡介寫明，受欺負的健一中了高額彩票，取得中獎者專用電話後，以金錢向欺負他的人報復。和花在設定中是對方的女友，因此本作的衝突不只圍繞健一與欺負者，也牽動原有的伴侶關係。這是公開文案提供的故事前提，不能據此判斷成片如何呈現。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "同樣由美園和花演出的 YUJ-074，已核對簡介從女友照顧發燒伴侶開始；兩人原本就是交往對象。本作則由健一介入另一段伴侶關係，並以報復推動事件。偏好伴侶照顧設定，可先查 YUJ-074；想看中獎後的權力變化如何牽動三人關係，本作的來源設定更直接。這項比較只涉及人物起點，並非觀看品質的評語。"
+    },
+    {
+      "heading": "作品資料與出處",
+      "body": "本站來源檔日期為 2025 年 12 月 5 日，日期類型尚未核實。既有ダスッ！官方作品頁查核快照另列日本 DVD 發售日為 2025 年 12 月 9 日、DVD 片長 120 分鐘；本次未能重新開啟該頁。劇情依據為本作與 YUJ-074 的已核對來源簡介，原始標題及完整標籤可在各自作品資料區核對。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "03dfa9b4db4c9a31cf77607d70d7492b3ed817b1b3f32c50d618f61b03dda620",
+    "response_sha256": "a497ea0a60455badba4f0f197570f95a309c7f5b3ee61ccff899ee3cf5b1b71d",
+    "research_input_sha256": "05fb6c367c5ccd55c392b19c390f7ec20873d928bc27d6dec86cf86fbed700a8",
+    "related_source_ids": [
+      "DSOD-112",
+      "YUJ-074",
+      "MMPB-144",
+      "MKMP-758",
+      "MNGS-077"
+    ]
+  }
+}
