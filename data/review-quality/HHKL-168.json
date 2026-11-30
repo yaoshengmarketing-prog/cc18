@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "HHKL-168",
+  "review_sha256": "c71c727a871946b33e93e4cf6670e74108f399ec3a131f8e74b7ea6b73f4fda1",
+  "selected_thesis": "本作的辨識點是原本沒有戀愛關係的兄妹，因借穿襯衫而產生曖昧；與從既有戀人關係出發的 YUJ-074 相比，讀者可依是否接受手足禁忌題材做選擇。",
+  "title_basis": {
+    "performer": "美園和花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美園和花",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "プレミアム☆セレクト",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美園和花",
+    "presentation_feature": "プレミアム☆セレクト",
+    "editorial_judgment": "以人物原有關係為選片線索，對照兄妹間逐漸產生的曖昧與戀人間的照顧情境。",
+    "source_keywords": [
+      "美園和花",
+      "プレミアム☆セレクト",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明妹妹經常穿哥哥的衣服，這次借穿襯衫後，兩人的關係轉向曖昧。",
+      "supports": "借衣是本作的故事起點，手足禁忌是主要選片界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YUJ-074 的來源簡介以女友照顧發燒的伴侶開場。",
+      "supports": "同演員兩作的人物原有關係不同：一部是兄妹，一部是戀人。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源資料列出演員美園和花、片商 Hunter，來源檔日期原值為 2024-12-21。",
+      "supports": "作品身分與來源日期可辨識；現有材料未確認該日期對應的發行版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將簡介中的關係轉變寫成已觀察到的表演、畫面或節奏。",
+    "未把來源系列名稱當成已核實的片商官方系列，也未推論系列固定情節。",
+    "未推定片長、導演或來源日期所對應的發行版本。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
