@@ -36,6 +36,8 @@ test('publish commit date is pinned to whole seconds', () => {
 
 test('work-lastmod.json is a publisher-allowed path', () => {
   assert.ok(allowedPublishPaths('TEK-067').has(WORK_LASTMOD_PATH));
+  // Editorial checkpoints carry official facts; dropping them turns main red with OFFICIAL_FACTS_MISSING.
+  assert.ok(allowedPublishPaths('SNIS-786').has('data/official-facts/SNIS-786.json'));
 });
 
 test('lastmod stamped before the publish commit equals a post-commit refresh', () => {
