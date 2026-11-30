@@ -1,4 +1,5 @@
 ---
+import {displayOverrideFor} from '../../lib/display-overrides';
 import {getCollection, render} from 'astro:content';
 import {isExcluded} from '../../lib/exclusions.mjs';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -82,14 +83,16 @@ const articleLabel = evidence.evidence_level === 'DISTRIBUTED_SAMPLE' ? '影片�
 const lead = review.data.shortReview;
 const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || officialFactsFor(review.data.id)?.title_ja;
 const metaDescription = isSelectionAnalysis ? lead : `${review.data.id}｜${lead}`;
-const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(review.data.sourceTitle)
-  && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(review.data.sourceTitle)
-  && review.data.sourceTitle.length <= 36;
-const heading = (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
-  ?? (sourceTitleIsReadableZh ? review.data.sourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
+const displayOverride = displayOverrideFor(review.data.id);
+const visibleSourceTitle = displayOverride?.source_title ?? review.data.sourceTitle;
+const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(visibleSourceTitle)
+  && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(visibleSourceTitle)
+  && visibleSourceTitle.length <= 36;
+const heading = displayOverride?.heading ?? (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
+  ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
-const showSourceName = review.data.sourceTitle !== heading;
+const showSourceName = visibleSourceTitle !== heading;
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
 const showPilotBlocks = !isControlWork(review.data.id);
@@ -183,7 +186,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <h1>{heading}</h1>
         {titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
-        {showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{review.data.sourceTitle}</b></p>}
+        {showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
             {officialCastText

@@ -1,4 +1,5 @@
 ---
+import {displayOverrideFor} from '../lib/display-overrides';
 import type {Review} from '../lib/reviews';
 import {formatDate} from '../lib/reviews';
 import type {SearchContent} from '../lib/search-content';
@@ -150,8 +151,8 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
   <details class="source-record" data-nosnippet>
     <summary>查看 CC18 原始標題與公開簡介</summary>
     <div>
-      <p><b>原始標題</b>{source?.title ?? review.data.sourceTitle}</p>
-      {source?.description && <p><b>公開簡介</b>{source.description}</p>}
+      <p><b>原始標題</b>{displayOverrideFor(review.data.id)?.source_title ?? source?.title ?? review.data.sourceTitle}</p>
+      {source?.description && <p><b>公開簡介</b>{displayOverrideFor(review.data.id)?.source_description ?? source.description}</p>}
     </div>
   </details>
 </section>
