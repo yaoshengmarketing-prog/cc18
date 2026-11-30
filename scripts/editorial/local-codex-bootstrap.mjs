@@ -1,8 +1,40 @@
 import {spawn, spawnSync} from 'node:child_process';
+import {existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {copyFile, mkdir, mkdtemp, readFile, rename, rm, symlink, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
-import {dirname, join, relative, resolve} from 'node:path';
+import path, {dirname, join, relative, resolve} from 'node:path';
+
+// <package-manager-resolver>
+// Order: bundled pnpm beside the running node (original layout) -> pnpm on PATH
+// (including %APPDATA%\npm global installs) -> npm bundled with node. Each candidate is a
+// JavaScript entry run with process.execPath, so Windows .cmd shims are never spawned.
+function resolvePackageManager({execPath = process.execPath, env = process.env, platform = process.platform, exists = existsSync, pathApi = path} = {}) {
+  const {dirname, join, resolve} = pathApi;
+  const nodeDir = dirname(execPath);
+  const bundled = resolve(nodeDir, '..', 'node_modules/pnpm/bin/pnpm.mjs');
+  if (exists(bundled)) return {source: 'bundled_pnpm', entry: bundled, kind: 'pnpm'};
+  const pathKey = Object.keys(env).find((key) => key.toUpperCase() === 'PATH') ?? 'PATH';
+  const sep = platform === 'win32' ? ';' : pathApi.delimiter;
+  const dirs = String(env[pathKey] ?? '').split(sep).filter(Boolean);
+  if (platform === 'win32' && env.APPDATA) dirs.push(join(env.APPDATA, 'npm'));
+  for (const dir of dirs) {
+    for (const entry of [join(dir, 'node_modules', 'pnpm', 'bin', 'pnpm.mjs'), resolve(dir, '..', 'lib', 'node_modules', 'pnpm', 'bin', 'pnpm.mjs')]) {
+      if (exists(entry)) return {source: 'path_pnpm', entry, kind: 'pnpm'};
+    }
+  }
+  for (const entry of [join(nodeDir, 'node_modules', 'npm', 'bin', 'npm-cli.js'), resolve(nodeDir, '..', 'lib', 'node_modules', 'npm', 'bin', 'npm-cli.js')]) {
+    if (exists(entry)) return {source: 'bundled_npm', entry, kind: 'npm'};
+  }
+  return null;
+}
+function packageManagerInstallArgs(manager, installRoot) {
+  const ci = ['ci', '--prefix', installRoot, '--no-audit', '--no-fund'];
+  return manager.kind === 'pnpm'
+    ? [manager.entry, 'dlx', 'npm@11.6.2', ...ci]
+    : [manager.entry, 'exec', '--yes', '--package=npm@11.6.2', '--', 'npm', ...ci];
+}
+// </package-manager-resolver>
 
 const repositoryRoot = resolve(process.argv[2] ?? process.cwd());
 const preflightOnly = process.argv.includes('--preflight');
@@ -52,10 +84,12 @@ try {
         await mkdir(installRoot);
         await copyFile(join(worktree, 'package.json'), join(installRoot, 'package.json'));
         await copyFile(join(worktree, 'package-lock.json'), join(installRoot, 'package-lock.json'));
-        const pnpm = resolve(dirname(process.execPath), '..', 'node_modules/pnpm/bin/pnpm.mjs');
+        const manager = resolvePackageManager();
+        if (!manager) throw new Error('Editorial dependency install: no pnpm (bundled or PATH) or bundled npm found');
+        console.log(JSON.stringify({event: 'local_codex_bootstrap_package_manager', source: manager.source, kind: manager.kind, entry: manager.entry}));
         const code = await new Promise((resolveRun, rejectRun) => {
           const child = spawn(process.execPath,
-            [pnpm, 'dlx', 'npm@11.6.2', 'ci', '--prefix', installRoot, '--no-audit', '--no-fund'],
+            packageManagerInstallArgs(manager, installRoot),
             {cwd: installRoot, env: process.env, windowsHide: true, stdio: 'inherit'});
           child.once('error', rejectRun);
           child.once('close', resolveRun);
