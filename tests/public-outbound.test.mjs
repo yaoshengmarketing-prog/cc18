@@ -4,6 +4,7 @@ import {
   isExcludedWorkHref,
   isPlaybackOrInternalSourceUrl,
   isPublicDataUrl,
+  officialPublicSources,
   publicWorkDataHref,
   remarkUnlinkExcludedWorks,
   remarkUnlinkPlaybackSources,
@@ -18,10 +19,56 @@ test('cc18 player and homepage URLs are internal source links, not public data l
 });
 
 test('FANZA product and official studio work pages are public data URLs', () => {
+  assert.equal(isPublicDataUrl('https://api.video.dmm.co.jp/graphql'), false);
+  assert.equal(isPublicDataUrl('https://video.dmm.co.jp/av/content/?id=h_1472cnstv00044'), true);
+  assert.equal(isPublicDataUrl('https://video.dmm.co.jp/amateur/content/?id=dam067'), true);
   assert.equal(isPublicDataUrl('https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fns233/'), true);
   assert.equal(isPublicDataUrl('https://faleno.jp/top/works/fns233/'), true);
   assert.equal(isPublicDataUrl('https://s1s1s1.com/works/detail/SNOS366'), true);
   assert.equal(isPublicDataUrl('https://www.dmm.co.jp/mono/dvd/-/list/=/article=recommend/'), false);
+});
+
+
+test('verified modern FANZA product pages stay clickable; 查無候選 stay records', () => {
+  const verified = {
+    fetch_status: 'read',
+    sources: [
+      {label: 'FANZA 商品頁', url: 'https://video.dmm.co.jp/amateur/content/?id=dam067'},
+      {label: 'FANZA 商品頁（公開 GraphQL api.video.dmm.co.jp，台灣 IP 讀取）', url: 'https://video.dmm.co.jp/av/content/?id=h_1472cnstv00044'},
+    ],
+  };
+  assert.deepEqual(officialPublicSources(verified).map(({url}) => url), verified.sources.map(({url}) => url));
+
+  const missing = {
+    fetch_status: 'unreadable',
+    sources: [
+      {label: 'FANZA 公開前端 API（查無）', url: 'https://api.video.dmm.co.jp/graphql'},
+      {label: 'FANZA 商品頁候選（查無：orecs00725）', url: 'https://video.dmm.co.jp/av/content/?id=orecs00725'},
+    ],
+  };
+  assert.equal(isPublicDataUrl(missing.sources[1].url), true);
+  assert.deepEqual(officialPublicSources(missing), []);
+});
+
+test('unreadable and missing official candidates remain records, not public links', () => {
+  const official = {
+    fetch_status: 'unreadable',
+    sources: [
+      {label: 'FANZA 公開前端 API（查無）', url: 'https://api.video.dmm.co.jp/graphql'},
+      {label: 'FANZA 商品頁候選（查無）', url: 'https://video.dmm.co.jp/av/content/?id=orecs00725'},
+      {label: '商品頁候選（查無）', url: 'https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=orecs00725/'},
+    ],
+  };
+  assert.deepEqual(officialPublicSources(official), []);
+  assert.equal(publicWorkDataHref(official), null);
+});
+
+test('verified official and product data pages stay clickable', () => {
+  const official = {fetch_status: 'read', sources: [
+    {label: "DEEP'S 官方作品頁", url: 'https://deeps.net/item/detail.php?dvmm-457'},
+    {label: 'FANZA 商品頁', url: 'https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpb144/'},
+  ]};
+  assert.deepEqual(officialPublicSources(official).map(({url}) => url), official.sources.map(({url}) => url));
 });
 
 test('publicWorkDataHref returns the first official data URL and ignores player URLs', () => {

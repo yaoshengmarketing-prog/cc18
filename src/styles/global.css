@@ -469,6 +469,11 @@ body { background: var(--paper); }
 .work-video video { display: block; width: 100%; max-height: 350px; }
 .work-details { margin: 28px 0; border: 1px solid var(--line); background: var(--white); }
 .work-details > summary { padding: 18px 24px; color: var(--ink); font-weight: 800; cursor: pointer; }
+.work-quick-links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 14px 0 20px; font-size: 14px; }
+.work-quick-links a { color: var(--apricot-dark); font-weight: 700; }
+.article-body .work-comparison { overflow-x: auto; margin: 20px 0 28px; }
+.article-body .work-comparison table { width: 100%; border-collapse: collapse; min-width: 540px; }
+.article-body .work-comparison th, .article-body .work-comparison td { border-bottom: 1px solid var(--line); padding: 12px; text-align: left; vertical-align: top; }
 .work-details .fact-sheet { margin: 0; border: 0; border-top: 1px solid var(--line); }
 .work-source-link:focus-visible, .work-identity-links a:focus-visible, .work-after-article a:focus-visible, .work-details > summary:focus-visible, .work-materials-note summary:focus-visible { outline: 3px solid var(--apricot-dark); outline-offset: 3px; }
 

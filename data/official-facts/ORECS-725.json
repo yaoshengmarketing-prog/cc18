@@ -3,44 +3,50 @@
   "id": "ORECS-725",
   "checked_at": "2026-11-30",
   "title_ja": null,
+  "withheld_fields": [
+    "title_ja"
+  ],
+  "maker": "俺の素人-Z- SECOND IMPACT",
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "performers_status": "unlisted",
+  "dates": [
+    {
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-10-28",
+      "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-28",
+      "source": 0
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 129,
+      "source": 0
+    }
+  ],
   "director": null,
-  "director_status": "pending",
-  "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "director_status": "unlisted",
+  "series": "街中ミニスカ観察",
+  "series_status": "listed",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "h_1732orecs00725"
+    }
+  ],
   "sources": [
     {
-      "label": "FANZA 公開前端 API（查無）",
+      "label": "FANZA 商品資料",
       "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
-    {
-      "label": "FANZA 商品頁候選（查無：orecs00725）",
-      "url": "https://video.dmm.co.jp/av/content/?id=orecs00725",
-      "checked_at": "2026-11-30"
-    },
-    {
-      "label": "FANZA 商品頁候選（查無：orecs725）",
-      "url": "https://video.dmm.co.jp/av/content/?id=orecs725",
-      "checked_at": "2026-11-30"
-    },
-    {
-      "label": "FANZA 商品頁候選（查無：1orecs00725）",
-      "url": "https://video.dmm.co.jp/av/content/?id=1orecs00725",
       "checked_at": "2026-11-30"
     }
   ],
-  "pending": [
-    "title_ja",
-    "performers_ja",
-    "dates",
-    "runtimes",
-    "director",
-    "series"
-  ],
-  "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：orecs00725、orecs725、1orecs00725；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "pending": [],
+  "fetch_status": "read"
 }

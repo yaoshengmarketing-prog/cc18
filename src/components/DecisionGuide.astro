@@ -11,8 +11,8 @@ interface TimelineItem {
   summary: string;
   evidence_windows: number[];
 }
-interface Props {content: SearchContent; related: Map<string, Review>; timeline?: TimelineItem[];}
-const {content, related, timeline = []} = Astro.props;
+interface Props {content: SearchContent; related: Map<string, Review>; timeline?: TimelineItem[]; showEvidenceMetrics?: boolean;}
+const {content, related, timeline = [], showEvidenceMetrics = true} = Astro.props;
 const phaseLabel = {opening: '開端', middle: '中段', late: '後段'};
 const view = decisionGuideViewModel(content, timeline);
 const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recommendations, hasMetrics, hasContent} = view;
@@ -29,8 +29,8 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
   <div class="decision-summary">
     {thesis && <p class="decision-thesis">{thesis}</p>}
     {hasMetrics && <dl class="decision-metrics">
-      {quickDecision?.story_density && <div><dt>故事密度</dt><dd>{decisionLevelLabel(quickDecision.story_density)}</dd></div>}
-      {quickDecision?.pace && <div><dt>節奏傾向</dt><dd>{paceLabel(quickDecision.pace)}</dd></div>}
+      {showEvidenceMetrics && quickDecision?.story_density && quickDecision.story_density !== 'unknown' && <div><dt>故事密度</dt><dd>{decisionLevelLabel(quickDecision.story_density)}</dd></div>}
+      {showEvidenceMetrics && quickDecision?.pace && quickDecision.pace !== 'unknown' && <div><dt>節奏傾向</dt><dd>{paceLabel(quickDecision.pace)}</dd></div>}
       {presentation.length > 0 && <div><dt>呈現方式</dt><dd>{presentation.join(' · ')}</dd></div>}
     </dl>}
   </div>

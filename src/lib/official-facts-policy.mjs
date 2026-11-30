@@ -28,7 +28,20 @@ export function validateOfficialFacts(facts, id) {
     if (!Number.isInteger(value) || value < 0 || value >= facts.sources.length) fail(`${where} has an invalid source index`);
   };
   if (facts.title_ja !== null && !nonEmpty(facts.title_ja)) fail('title_ja must be a string or null');
+  if (facts.maker !== undefined && facts.maker !== null && !nonEmpty(facts.maker)) fail('maker must be a non-empty string or null');
+  if (facts.withheld_fields !== undefined) {
+    if (!Array.isArray(facts.withheld_fields) || facts.withheld_fields.some((field) => !OFFICIAL_PENDING_FIELDS.includes(field))) {
+      fail('withheld_fields has unsupported fields');
+    }
+  }
+  const withheld = new Set(facts.withheld_fields ?? []);
+  if (withheld.has('title_ja') && facts.title_ja) fail('withheld title_ja must be null');
   if (!Array.isArray(facts.performers_ja) || facts.performers_ja.some((name) => !nonEmpty(name))) fail('performers_ja must be a string array');
+  if (facts.performers_status !== undefined && !['listed', 'unlisted', 'pending'].includes(facts.performers_status)) {
+    fail('performers_status must be listed, unlisted or pending');
+  }
+  if (facts.performers_status === 'listed' && facts.performers_ja.length === 0) fail('listed performers_status requires performers_ja');
+  if (facts.performers_status === 'unlisted' && facts.performers_ja.length > 0) fail('unlisted performers_status requires empty performers_ja');
   if (!Array.isArray(facts.dates)) fail('dates must be an array');
   for (const entry of facts.dates) {
     if (!OFFICIAL_DATE_TYPES.includes(entry?.type)) fail(`unsupported date type ${entry?.type}`);
@@ -51,8 +64,8 @@ export function validateOfficialFacts(facts, id) {
   if (!Array.isArray(facts.pending) || facts.pending.some((field) => !OFFICIAL_PENDING_FIELDS.includes(field))) fail('pending has unsupported fields');
   // A field marked pending must really be empty, and an empty field must be marked pending.
   const empties = {
-    title_ja: !facts.title_ja,
-    performers_ja: facts.performers_ja.length === 0,
+    title_ja: !facts.title_ja && !withheld.has('title_ja'),
+    performers_ja: facts.performers_ja.length === 0 && facts.performers_status !== 'unlisted',
     dates: facts.dates.length === 0,
     runtimes: facts.runtimes.length === 0,
     director: facts.director_status === 'pending',
