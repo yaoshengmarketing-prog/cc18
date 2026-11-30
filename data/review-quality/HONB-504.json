@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HONB-504",
+  "review_sha256": "a6ba58338d7c3dfdd9b1d754a70efdef26f6d11cf837f35012d048de01191adf",
+  "selected_thesis": "本作的選片線索是「港區某人的匿名流出」與富裕階層設定；相較於 HONB-499 的房內搜出影片資料，兩者的影片來歷和人物背景不同，不能只憑同片商或相似標籤視為同一題材。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "在港區就沒問題1",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "窈窕",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "巨乳",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "在港區就沒問題1",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從公開簡介中的影片來歷切入，對照同片商作品的具體設定，讓讀者按偏好的故事前提選擇。",
+    "source_keywords": [
+      "在港區就沒問題1",
+      "高畫質",
+      "窈窕",
+      "巨乳"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱影片來自東京港區某人匿名流出，並提到富裕階層的娛樂。",
+      "supports": "港區、匿名流出與階層背景是文案明示的選片線索；這些說法仍屬作品設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HONB-499 的來源簡介以某人房內搜出大量影片資料開場；兩作來源片商均列為 mercury。",
+      "supports": "可比較同片商兩作的影片來歷：一部稱匿名流出，一部稱房內搜出；讀者可依偏好的開場設定取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源未列演員或系列關係；HONB-499 的來源另列「昭和ならセーフ」系列。",
+      "supports": "不能僅憑本作標題中的「1」認定其官方系列身分，也不能將兩作歸為同一系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "匿名流出或富裕階層行為曾在現實中發生",
+    "港區是已核實的實際拍攝地",
+    "標題中的「1」代表已確認的官方系列第一集",
+    "任何演員身分、實際畫面、聲音、台詞或觀看品質"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
