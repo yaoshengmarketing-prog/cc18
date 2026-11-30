@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "HNHU-221",
+  "checked_at": "2026-11-30",
+  "title_ja": null,
+  "performers_ja": [],
+  "dates": [],
+  "runtimes": [],
+  "director": null,
+  "director_status": "pending",
+  "series": null,
+  "series_status": "pending",
+  "catalog_codes": [],
+  "sources": [
+    {
+      "label": "FANZA 公開前端 API（查無）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA 商品頁候選（查無：hnhu00221）",
+      "url": "https://video.dmm.co.jp/av/content/?id=hnhu00221",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA 商品頁候選（查無：hnhu221）",
+      "url": "https://video.dmm.co.jp/av/content/?id=hnhu221",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA 商品頁候選（查無：1hnhu00221）",
+      "url": "https://video.dmm.co.jp/av/content/?id=1hnhu00221",
+      "checked_at": "2026-11-30"
+    }
+  ],
+  "pending": [
+    "title_ja",
+    "performers_ja",
+    "dates",
+    "runtimes",
+    "director",
+    "series"
+  ],
+  "fetch_status": "unreadable",
+  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：hnhu00221、hnhu221、1hnhu00221；查詢網址：https://api.video.dmm.co.jp/graphql"
+}
