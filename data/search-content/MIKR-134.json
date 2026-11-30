@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIKR-134",
+  "generated_at": "2026-11-30T10:42:21.336Z",
+  "source_snapshot_hash": "sha256:ec5540525003a5646ed37f60539a3ceb073764d89e9a2a61016bd3848ef4044c",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按固定的男士美容服務情境選片，可查本作；想按露營約會及地點變換選片，可查 MIKR-129。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方簡介以男士美容服務串起五個單元，並列出五套服裝。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIKR-123",
+      "relation_type": "same_performer",
+      "reason": "同樣由白川美玲出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白川美玲"
+      ],
+      "contrast_signals": [
+        "白川汁",
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "MIKR-129",
+      "relation_type": "same_performer",
+      "reason": "同樣由白川美玲出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白川美玲"
+      ],
+      "contrast_signals": [
+        "白川美玲一直想做的事",
+        "癡女"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的核心情境是什麼？",
+    "它與同演員的露營約會作品有何具體差異？",
+    "公開資料能確認哪些版本資訊？"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-134",
+  "generated_at": "2026-11-30T10:42:11.506Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIKR-134.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "被美麗的大姊姊凝視著",
+    "premise": "作品以「被美麗的大姊姊凝視著」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「被美麗的大姊姊凝視著」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "被美麗的大姊姊凝視著",
+      "白川美玲",
+      "打手槍"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [
+      "美容院"
+    ],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "白川美玲作品中，同樣以她主動照顧男性為設定時，本作與露營約會企劃有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIKR134",
+      "supports": "MOODYZ 官方作品頁列出男士美容設定、五個單元與五套服裝；日本 DVD 發售日為 2026 年 11 月 17 日，片長 160 分鐘，系列欄未列名稱。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=cm5wusdAR3J&cat=19",
+      "supports": "依題目提供、已核對的關聯作品資料：MIKR-129 同樣由白川美玲演出，設定為與一名男性共度露營約會，並列出車內、營地與帳篷等地點。本次未讀取該頁全文。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=s6XBsZCkR6k&cat=19",
+      "supports": "依題目提供的本作來源資料核對演員、片商、來源檔日期與「美容院」「姐姐系」等標籤。本次未讀取該頁全文。"
+    }
+  ],
+  "angle_candidates": [
+    "比較固定的男士美容服務情境與跨地點的露營約會設定",
+    "從五個單元、五套服裝判斷本作的企劃辨識點",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作把白川美玲主動照顧男性的設定集中在男士美容服務；同演員的 MIKR-129 則以一整天的露營約會和不同地點作為選片線索。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白川美玲",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "被美麗的大姊姊凝視著",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白川美玲的甜虐美容",
+  "display_short_title": "白川美玲男士美容企劃",
+  "title": "從露營約會轉向男士美容服務",
+  "seo_title": "MIKR-134 白川美玲男士美容選片評析",
+  "social_title": "白川美玲的男士美容設定，怎麼與露營約會區分？",
+  "short_review": "白川美玲的這部作品以男士美容服務為核心，官方簡介列出五個單元與五套服裝。若想看固定服務情境，可先查本作；偏好一整天、跨地點的約會前提，則可對照 MIKR-129。",
+  "editorial_angle": "以「互動發生在什麼情境」作為比較重點：本作是男士美容服務，MIKR-129 是露營約會。五個單元與服裝數量屬片方公布的企劃資訊，不據此推論實際呈現效果。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁將本作設定為男士美容服務，並列出五個單元與五套服裝。",
+      "supports": "本作的選片線索是固定服務情境及單元安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題目提供的已核對關聯資料將 MIKR-129 設定為露營約會，列出車內、營地與帳篷等地點。",
+      "supports": "兩作可按服務情境與跨地點約會的差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方頁列日本 DVD 發售日為 2026 年 11 月 17 日、DVD 片長 160 分鐘，系列欄未列名稱。",
+      "supports": "版本資料與系列狀態可明確標示，且不把兩作稱為同系列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把片方形容互動方式的文案寫成已核實的演出或觀看感受。",
+    "不因兩作同演員、同片商或題材相近而稱它們屬於同一官方系列。",
+    "不以官方列出的單元數推論故事密度或播放節奏。"
+  ],
+  "decision_guide": {
+    "thesis": "想按固定的男士美容服務情境選片，可查本作；想按露營約會及地點變換選片，可查 MIKR-129。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方簡介以男士美容服務串起五個單元，並列出五套服裝。"
+    ],
+    "audience_for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "audience_not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ],
+    "questions_answered": [
+      "本作的核心情境是什麼？",
+      "它與同演員的露營約會作品有何具體差異？",
+      "公開資料能確認哪些版本資訊？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "男士美容是本作的選片起點",
+      "body": "MIKR-134 由白川美玲演出、MOODYZ 推出。官方簡介將她安排在男士美容服務的情境中，並列出五個單元與五套服裝。來源標籤中的「美容院」指出場所類型；比起只看「姐姐系」標籤，服務情境更能說明這部作品如何與她的其他企劃區分。"
+    },
+    {
+      "heading": "與露營約會怎麼選",
+      "body": "同樣由白川美玲演出的 MIKR-129，已核對的來源簡介以兩人共度一整天的露營約會為前提，提到車內、營地與帳篷。本作則把互動放在男士美容服務中。想找服務場所與單元安排，可先查本作；想找約會前提及不同地點，MIKR-129 的設定更直接。這項比較只涉及公開前提，不評斷兩部的成片品質。"
+    },
+    {
+      "heading": "作品資料與出處",
+      "body": "本作來源檔日期為 2026 年 11 月 13 日，日期類型尚未核實；[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIKR134)另列日本 DVD 發售日為 11 月 17 日、DVD 片長 160 分鐘，系列欄未列名稱。露營約會的比較依題目提供、已核對的 [MIKR-129 關聯作品資料](https://cc18.tv/player.php?uuid=cm5wusdAR3J&cat=19)；本作原始標題與完整標籤見[作品來源頁](https://cc18.tv/player.php?uuid=s6XBsZCkR6k&cat=19)。本文依公開設定提供選片判斷，不代表觀看品質。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ec5540525003a5646ed37f60539a3ceb073764d89e9a2a61016bd3848ef4044c",
+    "response_sha256": "c9aaed1c527f02a229e6c3482a7df28754862d4ed7d21194598183990d894f65",
+    "research_input_sha256": "69dfc3449a527846b0f6fe155d322202f932aa167835cc7396ac6f63a27773b3",
+    "related_source_ids": [
+      "MIKR-129",
+      "MIKR-123"
+    ]
+  }
+}
