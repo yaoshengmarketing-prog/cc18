@@ -14,6 +14,9 @@ for (const record of records) {
   if ($('meta[name="robots"]').attr('content')?.includes('noindex')) throw new Error(`${route}: must be indexable`);
   if ($('link[rel="canonical"]').attr('href') !== `https://jav.com.tw${route}`) throw new Error(`${route}: wrong canonical`);
   if (!sitemap.includes(route)) throw new Error(`${route}: absent from sitemap`);
+  const expectedH1 = record.identity.frozen_page_name ?? record.identity.zh_main;
+  if ($('h1').first().text().trim() !== expectedH1) throw new Error(`${route}: H1 must stay ${expectedH1}`);
+  if (record.identity.aka && $('[data-aka]').first().text().trim() !== record.identity.aka) throw new Error(`${route}: visible aka missing`);
   const worksRoute = `${route}works/`;
   if (!$(`a[href="${worksRoute}"]`).length) throw new Error(`${route}: missing works link`);
   const schemas = JSON.parse($('script[type="application/ld+json"]').first().html());

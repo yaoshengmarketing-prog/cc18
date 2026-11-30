@@ -21,7 +21,8 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
   <header class="encyclopedia-hero">
     <figure><img src={data.headshot.src} alt={data.headshot.alt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>
     <div>
-      <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.zh_main}</h1>
+      <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.frozen_page_name ?? data.identity.zh_main}</h1>
+      {(data.identity.frozen_page_name || data.identity.aka) && <p class="encyclopedia-main-name" data-main-name={data.identity.zh_main}><strong>{data.identity.zh_main}</strong>{data.identity.aka && <>　<span data-aka>{data.identity.aka}</span></>}</p>}
       <p><span lang="ja">{data.identity.name_ja}</span> · {data.identity.ruby} · {data.identity.romaji}</p>
       <p>也寫作：{data.identity.aliases.map((alias, index) => <>{index > 0 && '、'}<span data-alias={alias.name}>{alias.name}</span> <small>（{alias.type}）</small></>)}</p>
       <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>

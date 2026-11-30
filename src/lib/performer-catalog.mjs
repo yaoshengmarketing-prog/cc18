@@ -264,7 +264,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       stable_performer_id: id,
       route_segment: performerRouteSegment(id),
       href: performerHref(id),
-      primary_display_name: encyclopedia?.identity.zh_main ?? primaryDisplayName,
+      // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
+      primary_display_name: encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName,
       display_name_zh_tw: localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,
