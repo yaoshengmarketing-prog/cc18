@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "movie_id": "SSIS-270",
+  "generated_at": "2026-11-30T06:59:38.368Z",
+  "source_snapshot_hash": "sha256:0dcec1972f14e0b5d3d59be0e5469e835c153fe7b626c540a645d240b5468eef",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "按明確的感官主題選本作；按引退紀錄設定選 SSIS-834。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源將本作描述為單一感官主題企劃，未提供足以判斷實際呈現方式的資料。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "TEK-067",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "Princess",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SNIS-786",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "NO.1",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SSIS-834",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "完全引退",
+        "自拍形式"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作公開資料的核心設定是什麼？",
+    "它與 SSIS-834 在選片前提上有何差異？"
+  ]
+}

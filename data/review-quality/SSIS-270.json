@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-270",
+  "review_sha256": "07e4b0d92e7b8d9305725a142e97ca047024c95bcf40d7cde3895e6c92172cf0",
+  "selected_thesis": "本作適合先按明確的感官主題挑片；若想看以生涯收尾為前提的紀錄式設定，SSIS-834 的公開資料更切題。",
+  "title_basis": {
+    "performer": "三上悠亞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三上悠亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "ひたすら小悪魔チクビッ痴",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三上悠亞",
+    "presentation_feature": "ひたすら小悪魔チクビッ痴",
+    "editorial_judgment": "以兩部同演員作品的公開設定，區分主題企劃與引退紀錄式企劃。",
+    "source_keywords": [
+      "三上悠亞",
+      "ひたすら小悪魔チクビッ痴",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介反覆指向同一感官主題",
+      "supports": "本作可依單一主題辨識，但不能據此推論實際呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-834 來源簡介以最後一天及引退紀錄為敘事前提",
+      "supports": "兩部作品的事前選片線索不同：一部偏向主題，一部偏向生涯收尾的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題標示「200分鐘」",
+      "supports": "只能確認來源標題如此標示；本文不將它改寫成已核實的特定版本片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳文案中的反應或數字當成已核實的成片結果。",
+    "不依來源簡介推論鏡頭、節奏或演出品質。",
+    "不把來源標題的片長標示當作已核實的 DVD 或數位版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
