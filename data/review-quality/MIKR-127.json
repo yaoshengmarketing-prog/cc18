@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-127",
+  "review_sha256": "ce4a9c18694dd7391b7d6b113c3e76ae633b5aade41d4e6550a52d791a818f7d",
+  "selected_thesis": "MIKR-127 的選片線索是男裝社員在工作與合住生活中隱瞞身分；MIKR-121 則以十二小時和參與人數變化作為企劃規則。兩者適合不同的題材需求。",
+  "title_basis": {
+    "performer": "白岩冬萌",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白岩冬萌",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "男裝社員挑戰失敗",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白岩冬萌",
+    "presentation_feature": "男裝社員挑戰失敗",
+    "editorial_judgment": "以男裝入職後的持續曝光風險，對照同演員作品中以時間與參與人數推動的企劃規則。",
+    "source_keywords": [
+      "白岩冬萌",
+      "男裝社員挑戰失敗",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的官方簡介列出男裝面試、入職、更衣室、男廁與合住宿舍。",
+      "supports": "職場身分必須持續隱瞞，是本作比成人內容標籤更具體的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-121 的官方簡介以十二小時、工作室移動、短暫換裝與參與人數增加描述企劃。",
+      "supports": "同演員比較可落在職場身分劇情與時間規則的差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-127 官方頁列 DVD 140 分鐘及 2026 年 11 月 17 日發售；本站來源日期原值為 2026 年 11 月 13 日。",
+      "supports": "兩個日期須分別呈現，DVD 片長也不能用來推論敘事密度或節奏。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站演員關係名稱為白岩冬萌，MOODYZ 官方出演欄寫作白羅冬萌。",
+      "supports": "本文沿用本站演員關係名稱，保留官方署名差異供核對，不自行判定其中一種寫法取代另一種。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論實際鏡頭、演出、聲音或情節節奏。",
+    "不把宣傳中的身分曝光與群體情境當作已確認的具體畫面。",
+    "不將兩部同片商、同演員作品稱為同一官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}
