@@ -13,6 +13,7 @@ export const allowedPublishPaths = (movieId) => {
     `data/media-manifests/${id}.json`,
     `data/search-content/${id}.json`,
     `data/source-records/${id}.json`,
+    `data/official-facts/${id}.json`,
     `data/image-briefs/${id}.json`,
     `data/editorial-briefs/${id}.json`,
     `data/editorial-usage/${id}.json`,
