@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-795",
+  "review_sha256": "a065a9ff02b7e5c458fbc7f2b38f1e8ade2ea86971c1bd86ea82e08947a9a3fc",
+  "selected_thesis": "本作以引退倒數和連續七日秘密下藥作為宣傳前提；相較以轉至 S1 為賣點的 SNIS-786，選片關鍵是讀者是否接受非自願用藥設定。",
+  "title_basis": {
+    "performer": "三上悠亞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三上悠亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三上悠亞",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以同演員、同片商作品的公開設定作對照，讓讀者先辨認本作的非自願用藥題材，再決定是否選片。",
+    "source_keywords": [
+      "三上悠亞",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介提及引退前一週、秘密下藥及經紀人協助拍攝前安排。",
+      "supports": "引退倒數與非自願用藥是本作可辨識的宣傳設定；不能據此確認演員的實際引退經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作已核對的 S1 官方資料快照列出 2023 年 7 月 18 日發售，DVD 與 Blu-ray 各 130 分鐘。",
+      "supports": "可提供有版本依據的發售日與片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNIS-786 的來源標題以轉至 S1 和四小時特別版為主；已核對的 S1 官方資料快照列出 DVD 與 Blu-ray 各 240 分鐘。",
+      "supports": "兩部的宣傳前提與版本片長不同，可用於具體選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "三上悠亞的實際引退時程或私人經歷",
+    "藥物的真實使用、作用與拍攝現場情況",
+    "畫面、聲音、表演及敘事節奏的觀影評價"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}

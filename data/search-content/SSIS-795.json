@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "SSIS-795",
+  "generated_at": "2026-11-30T04:01:22.962Z",
+  "source_snapshot_hash": "sha256:a23445713b93749ff18731c2fce82e2ed4d96dad58dfc240e387abf0b64430ef",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按三上悠亞在 S1 的作品挑片，先分辨本作的引退倒數與秘密下藥設定，和 SNIS-786 的移籍特別版定位。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開文案以拍攝前一週的秘密安排建立情境；S1 官方資料快照列出 DVD 與 Bl"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找三上悠亞引退倒數宣傳設定，且能接受非自願用藥題材的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "不想接觸秘密下藥情境的讀者；若想從 S1 移籍企劃認識她的作品，可先查 SNIS-786。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "TEK-067",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "Princess",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SNIS-786",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "NO.1",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的公開設定是什麼？",
+    "它與三上悠亞的 S1 移籍特別版差在哪裡？",
+    "哪項題材界線最影響選片？"
+  ]
+}
