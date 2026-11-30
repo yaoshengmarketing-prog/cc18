@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-834",
+  "review_sha256": "d801fd9ecd844546569010407627adab1073d19d8a27349f673ef7fcfda2b7c9",
+  "selected_thesis": "SSIS-834 的可辨識之處是以引退前最後一天作為作品主軸；想按三上悠亞不同職涯節點的公開設定選片，可與主打轉至 S1 的 SNIS-786 對照。",
+  "title_basis": {
+    "performer": "三上悠亞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三上悠亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "完全引退",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三上悠亞",
+    "presentation_feature": "完全引退",
+    "editorial_judgment": "用同演員作品的企劃起點比較選片方向：本作聚焦最後一天，SNIS-786 聚焦轉至 S1。",
+    "source_keywords": [
+      "三上悠亞",
+      "完全引退",
+      "自拍形式",
+      "紀錄片形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介以「最後一天」及引退結局作為主軸，來源另列「紀錄片」標籤。",
+      "supports": "可將告別節點視為本作的選片線索，但不能由標籤推定成片的紀實程度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNIS-786 的來源標題標示三上悠亞轉至 S1，並稱為四小時特別版。",
+      "supports": "兩作同樣由三上悠亞演出，但公開設定分別指向轉換片商與引退前最後一天。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 S1 官方資料快照列出本作 2023 年 8 月 15 日發售，DVD 與 Blu-ray 均為 150 分鐘，系列欄未列。",
+      "supports": "可提供版本資料；不將本作與比較作品稱作同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳文案中的「最後一次」延伸為已獨立核實的私人活動紀錄。",
+    "不由「紀錄片」標籤推論實際鏡頭、聲音、情緒或紀實程度。",
+    "不依宣傳形容詞評斷演出或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}

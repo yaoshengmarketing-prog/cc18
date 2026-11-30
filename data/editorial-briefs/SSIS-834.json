@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-834",
+  "generated_at": "2026-11-30T03:57:35.674Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SSIS-834.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "完全引退",
+    "premise": "作品以「完全引退」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「完全引退」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "完全引退",
+      "AV女優",
+      "最後的1日",
+      "三上悠亞最後一次性愛",
+      "紀錄片"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "自拍",
+      "720p"
+    ]
+  },
+  "research_question": "三上悠亞這部以「最後一天」為主題的作品，與同樣由她演出的 S1 作品相比，選片重點有何不同？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SSIS834",
+      "supports": "已核對的 S1 官方資料快照列出本作日文原題、2023 年 8 月 15 日發售、DVD 與 Blu-ray 各 150 分鐘；官方系列欄未列。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=pvFJG2Xwj2B&cat=19",
+      "supports": "本作來源標題、簡介與「紀錄片」標籤均以引退前最後一天為企劃主軸。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vYd0FkcHQbc&cat=19",
+      "supports": "經同演員關係核對的 SNIS-786，來源標題以三上悠亞轉至 S1 及四小時特別版為主題。"
+    }
+  ],
+  "angle_candidates": [
+    "以引退前最後一天的企劃設定，對照同演員轉至 S1 的特別版",
+    "說明「紀錄片」標籤能幫助辨認題材，卻不足以判斷實際拍攝手法",
+    "紀錄片形式的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "SSIS-834 的可辨識之處是以引退前最後一天作為作品主軸；想按三上悠亞不同職涯節點的公開設定選片，可與主打轉至 S1 的 SNIS-786 對照。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "三上悠亞",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "完全引退",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "自拍形式",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "紀錄片形式",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "三上悠亞的最後一天",
+  "display_short_title": "三上悠亞的最後一天",
+  "title": "從轉至 S1 到最後一天：兩種企劃怎麼選",
+  "seo_title": "SSIS-834 三上悠亞最後一天｜引退企劃選片評析",
+  "social_title": "三上悠亞的最後一天：與轉至 S1 特別版有何不同？",
+  "short_review": "SSIS-834 的來源以三上悠亞引退前最後一天為主題，並列有「紀錄片」標籤。若想找以這個告別節點為中心的作品，本作比主打轉至 S1 的 SNIS-786 更符合方向；標籤本身無法證明實際拍攝手法。",
+  "editorial_angle": "用同演員作品的企劃起點比較選片方向：本作聚焦最後一天，SNIS-786 聚焦轉至 S1。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介以「最後一天」及引退結局作為主軸，來源另列「紀錄片」標籤。",
+      "supports": "可將告別節點視為本作的選片線索，但不能由標籤推定成片的紀實程度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNIS-786 的來源標題標示三上悠亞轉至 S1，並稱為四小時特別版。",
+      "supports": "兩作同樣由三上悠亞演出，但公開設定分別指向轉換片商與引退前最後一天。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 S1 官方資料快照列出本作 2023 年 8 月 15 日發售，DVD 與 Blu-ray 均為 150 分鐘，系列欄未列。",
+      "supports": "可提供版本資料；不將本作與比較作品稱作同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把宣傳文案中的「最後一次」延伸為已獨立核實的私人活動紀錄。",
+    "不由「紀錄片」標籤推論實際鏡頭、聲音、情緒或紀實程度。",
+    "不依宣傳形容詞評斷演出或影片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想按告別節點選三上悠亞作品，可先看本作公開設定；想找轉至 S1 的企劃，則查 SNIS-786。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源以引退前最後一天為主題，並標為「紀錄片」；實際呈現方式未由公開資料確認。"
+    ],
+    "audience_for": [
+      "想找以三上悠亞引退前最後一天為主題的讀者",
+      "想比較她在 S1 不同職涯節點企劃的讀者"
+    ],
+    "audience_not_for": [
+      "主要想找轉至 S1 特別版的讀者，可先查 SNIS-786",
+      "需要依實際拍攝手法或觀看節奏選片的讀者"
+    ],
+    "questions_answered": [
+      "本作的公開企劃主軸是什麼？",
+      "它與同演員的 SNIS-786 在設定上有何差別？",
+      "公開資料能確認哪些版本資訊？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "最後一天是本作的選片線索",
+      "body": "SSIS-834 由 S1 Style 推出，來源標題與簡介都以三上悠亞引退前「最後一天」為主題，並列有「紀錄片」標籤。讀者若是沿著告別節點找作品，這個設定比外觀或畫質標籤更能說明選片理由。「紀錄片」是來源的分類與宣傳說法，不能單憑它判斷影片實際如何拍攝。"
+    },
+    {
+      "heading": "與轉至 S1 的特別版怎麼選",
+      "body": "同樣由三上悠亞演出的 SNIS-786，來源標題主打轉至 S1，並標示為四小時特別版；本作則把焦點放在引退前最後一天。兩者的差別是公開企劃所選的職涯節點：想從加入 S1 的主題查起，可看 SNIS-786；想找告別主題，SSIS-834 更直接。這項比較只涉及來源設定，不評斷兩部影片的實際表現。"
+    },
+    {
+      "heading": "作品資料與出處",
+      "body": "本作番號 SSIS-834。已核對的 [S1 官方作品資料](https://s1s1s1.com/works/detail/SSIS834)快照列出 2023 年 8 月 15 日發售，DVD 與 Blu-ray 版本均為 150 分鐘，官方系列欄未列。企劃描述取自[本作來源頁](https://cc18.tv/player.php?uuid=pvFJG2Xwj2B&cat=19)；比較所用的轉至 S1 設定取自 [SNIS-786 來源頁](https://cc18.tv/player.php?uuid=vYd0FkcHQbc&cat=19)。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7a9571f9a0375c694b9381440090c45f84f076e0ac2d91848d363233e3103a70",
+    "response_sha256": "d6b9fe03093c4a304416df6a63fea3975a44557e740d6dc784bc87311e44fa23",
+    "research_input_sha256": "d85deacec21f648a5b39992cdadb4d451e4835d6d90059574b410744af246297",
+    "related_source_ids": [
+      "SNIS-786",
+      "TEK-067"
+    ]
+  }
+}

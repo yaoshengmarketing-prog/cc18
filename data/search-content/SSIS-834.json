@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "SSIS-834",
+  "generated_at": "2026-11-30T03:57:37.741Z",
+  "source_snapshot_hash": "sha256:7a9571f9a0375c694b9381440090c45f84f076e0ac2d91848d363233e3103a70",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按告別節點選三上悠亞作品，可先看本作公開設定；想找轉至 S1 的企劃，則查 SNIS-786。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源以引退前最後一天為主題，並標為「紀錄片」；實際呈現方式未由公開資料確認。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找以三上悠亞引退前最後一天為主題的讀者",
+      "想比較她在 S1 不同職涯節點企劃的讀者"
+    ],
+    "not_for": [
+      "主要想找轉至 S1 特別版的讀者，可先查 SNIS-786",
+      "需要依實際拍攝手法或觀看節奏選片的讀者"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "TEK-067",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "Princess",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SNIS-786",
+      "relation_type": "same_performer",
+      "reason": "同樣由三上悠亞出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三上悠亞"
+      ],
+      "contrast_signals": [
+        "NO.1",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的公開企劃主軸是什麼？",
+    "它與同演員的 SNIS-786 在設定上有何差別？",
+    "公開資料能確認哪些版本資訊？"
+  ]
+}
