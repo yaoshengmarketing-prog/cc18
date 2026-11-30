@@ -8,6 +8,7 @@ import {queueStoreFromEnvironment} from '../queue/store.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {workCanonicalUrl} from '../../src/lib/work-url.mjs';
 import {frontmatterValue, selectPublishChanges, verifyLiveRelease, verifyPublicMedia} from './lib/publisher.mjs';
+import {publishCommitDate, writePublishLastmod, WORK_LASTMOD_PATH} from './lib/publish-lastmod.mjs';
 
 const requestedMovieId = process.argv[2]?.trim().toUpperCase() ?? null;
 if (requestedMovieId && !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/.test(requestedMovieId)) throw new Error('Usage: npm run publish:d1:process-one -- [MOVIE-ID]');
@@ -47,8 +48,8 @@ if (isExcluded(movieId)) {
   process.exit(0);
 }
 const slug = movieId.toLowerCase();
-const run = (command, args) => new Promise((resolveRun, rejectRun) => {
-  const child = spawn(command, args, {cwd: root, stdio: 'inherit'});
+const run = (command, args, env = {}) => new Promise((resolveRun, rejectRun) => {
+  const child = spawn(command, args, {cwd: root, stdio: 'inherit', env: {...process.env, ...env}});
   child.once('error', (error) => rejectRun(Object.assign(error, {code: 'PUBLISH_GIT_FAILED'})));
   child.once('exit', (code) => code === 0 ? resolveRun() : rejectRun(Object.assign(new Error(`${command} exited with ${code}`), {code: command === process.execPath ? 'PUBLISH_VALIDATION_FAILED' : 'PUBLISH_GIT_FAILED'})));
 });
@@ -107,9 +108,16 @@ try {
   }
   let commit = capture(['rev-parse', 'HEAD']);
   if (changes.length) {
-    const existing = changes.filter((path) => existsSync(resolve(root, path)));
+    // Stamp lastmod inside the same commit, pinned to that commit's date, so main stays green.
+    const committedAt = publishCommitDate();
+    try {
+      writePublishLastmod({cwd: root, isExcluded, changedPaths: changes, committedAt});
+    } catch (error) {
+      throw Object.assign(error, {code: error.code ?? 'PUBLISH_VALIDATION_FAILED'});
+    }
+    const existing = [...new Set([...changes, WORK_LASTMOD_PATH])].filter((path) => existsSync(resolve(root, path)));
     await run('git', ['add', '--', ...existing]);
-    await run('git', ['commit', '-m', `content: publish ${movieId}`]);
+    await run('git', ['commit', '-m', `content: publish ${movieId}`], {GIT_COMMITTER_DATE: committedAt, GIT_AUTHOR_DATE: committedAt});
     await run('git', ['push', 'origin', 'HEAD:main']);
     commit = capture(['rev-parse', 'HEAD']);
   }

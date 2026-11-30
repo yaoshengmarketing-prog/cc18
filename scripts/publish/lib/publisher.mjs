@@ -20,6 +20,7 @@ export const allowedPublishPaths = (movieId) => {
     'data/movie-master/index.json',
     'data/search-index-v1.json',
     'data/tag-candidates.json',
+    'data/work-lastmod.json',
     `video/examples/${slug}.json`,
   ]);
 };
