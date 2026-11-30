@@ -73,7 +73,17 @@ export function isPublicDataUrl(value) {
   if (isPlaybackOrInternalSourceUrl(url.href)) return false;
   const host = url.hostname.toLowerCase();
   if (/dmm\.co\.jp$/u.test(host) || /dmm\.com$/u.test(host)) {
-    return /[?&/]cid=/iu.test(`${url.pathname}${url.search}`) && !/recommend|list\/=\/article/iu.test(url.pathname);
+    if (/^api\.video\.dmm\.co\.jp$/u.test(host) || /\/graphql\b/iu.test(url.pathname)) return false;
+    if (/recommend|list\/=\/article/iu.test(url.pathname)) return false;
+    const pathAndQuery = `${url.pathname}${url.search}`;
+    if (/[?&/]cid=/iu.test(pathAndQuery)) return true;
+    // Modern FANZA storefront product pages use /av|amateur/content/?id=
+    if (/^video\.dmm\.co\.jp$/u.test(host)
+      && /\/(?:av|amateur)\/content\/?$/iu.test(url.pathname)
+      && url.searchParams.get('id')) {
+      return true;
+    }
+    return false;
   }
   if (!PUBLIC_DATA_HOSTS.has(host) && !PUBLIC_DATA_HOSTS.has(host.replace(/^www\./u, ''))) return false;
   return /\/(works|goods|item|video|all|top\/works|product)\b/iu.test(url.pathname);
