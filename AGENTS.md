@@ -9,3 +9,10 @@
 
 1. 先讀 `seo/CONTENT-RULES.md`（用語、官方人物資料、標題凍結），再讀 `prompts/review-writer.md` 與 `prompts/review-critic.md`。
 2. 再讀 `seo/knowledge/upgrade-standard.md`、`seo/knowledge/common-mistakes.md`、`seo/knowledge/good-examples.md`、`seo/knowledge/web-sources.md`。若檔案尚未合併，合併後按此順序閱讀。
+
+## 合併方式（2026-11-30 站主決定）
+
+- 所有 PR 一律用 **merge commit** 合併（`gh pr merge <N> --merge`），**不要用 squash**，也不要用 rebase。
+- 原因：sitemap lastmod 取自 review／official-facts 檔案的 git committer 時間；squash 會產生新時間的 commit，使 main 的 `lastmod:test` 變紅。PR 內先跑 `npm run lastmod:refresh` 並提交，用 merge commit 合併後 main 會維持一致。
+- 長期方案（改用內容日期產生 lastmod）另案處理。
+- 合併時段：只在每小時 :50–:10，避開 :17 與 :40。

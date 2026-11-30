@@ -14,7 +14,7 @@ titleSignals:
 titleVersion: 2
 actress:
   []
-releaseDate: 2026-10-07
+releaseDate: 2026-10-29
 publishedAt: 2026-11-08
 studio: ""
 series: "もう俺の専用ザーメン便器確定www"
