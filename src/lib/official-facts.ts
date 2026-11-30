@@ -4,7 +4,10 @@ export interface OfficialFacts {
   id: string;
   checked_at: string;
   title_ja: string | null;
+  withheld_fields?: Array<'title_ja' | 'performers_ja' | 'dates' | 'runtimes' | 'director' | 'series'>;
+  maker?: string | null;
   performers_ja: string[];
+  performers_status?: 'listed' | 'unlisted' | 'pending';
   dates: Array<{type: 'dvd_release' | 'distribution_start' | 'official_release'; label: string; value: string; source: number}>;
   runtimes: Array<{version: string; minutes: number; source: number}>;
   director: string | null;

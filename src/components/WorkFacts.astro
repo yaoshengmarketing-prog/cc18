@@ -97,7 +97,8 @@ const officialSourceItems = [
 ];
 const publicSourceUrls = new Set(officialPublicSources(official, review.data.officialSources).map((item) => item.url));
 const pendingLabels: Record<string, string> = {title_ja: '日文原題', performers_ja: '演員日文名', dates: '日期', runtimes: '片長', director: '導演', series: '系列'};
-const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field]).filter(Boolean).join('、');
+const withheldFields = new Set(official?.withheld_fields ?? []);
+const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.has(field)).map((field) => pendingLabels[field]).filter(Boolean).join('、');
 ---
 
 <section class="fact-sheet" aria-labelledby="fact-sheet-title">
@@ -110,7 +111,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
   </div>
   <dl class="fact-grid">
     <div><dt>番號</dt><dd class="mono-value">{review.data.id}（{review.data.id.replace('-', '')}）</dd></div>
-    {!hasPerformerNames && <div><dt>演員署名</dt><dd>來源檔未列演員署名</dd></div>}
+    {!hasPerformerNames && <div><dt>演員署名</dt><dd>{official?.performers_status === 'unlisted' ? '來源檔未列演員署名；官方商品資料的演員欄亦空白' : '來源檔未列演員署名'}</dd></div>}
     <div><dt>CC18 來源檔日期</dt><dd>{formatDate(review.data.releaseDate)}{review.data.sourceReleaseDateNote && <small class="fact-note">{review.data.sourceReleaseDateNote}</small>}{!review.data.sourceReleaseDateNote && siteDateDiffers && <small class="fact-note">與官方日期分列保存</small>}</dd></div>
     {displayedOfficialDates.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
     {hasPerformerNames && <div>
@@ -121,6 +122,7 @@ const pendingText = (official?.pending ?? []).map((field) => pendingLabels[field
     </div>}
     {performerJaFromOfficial && <div><dt>演員日文名</dt><dd lang="ja">{performerJaFromOfficial}</dd></div>}
     <div><dt>來源檔片商</dt><dd>{review.data.studio || '來源檔未列片商'}</dd></div>
+    {official?.maker && <div><dt>官方片商</dt><dd>{official.maker}</dd></div>}
     {officialStudioName && <div><dt>官方發行</dt><dd>{officialStudioName}</dd></div>}
     <div><dt>系列</dt><dd>{series.length
       ? series.map((item, index) => <>{index > 0 && '、'}<a href={item.href} data-series-id={item.stable_series_id}>{item.display_name}</a></>)
