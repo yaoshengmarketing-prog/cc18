@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HJBB-248",
+  "review_sha256": "90a3bda6f255da7e5441c4aeb73fd00860982314bfe28fd66396645b72a9a1b4",
+  "selected_thesis": "公開簡介把黑褲襪造型、挑戰落敗與羞恥懲罰連在一起；OL提供人物身分線索，但現有資料不足以把本作當成職場關係劇情推薦。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "中出",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "OL",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "中出",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "區分OL人物標籤與簡介實際強調的挑戰設定，協助讀者按題材選片。",
+    "source_keywords": [
+      "中出",
+      "高畫質",
+      "獨家配信",
+      "OL"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「OL」與褲襪相關分類。",
+      "supports": "職業身分和服裝是可確認的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述參與固定器具挑戰，落敗後進入羞恥懲罰環節。",
+      "supports": "挑戰規則比工作事件更能說明公開設定的重心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源未列演員或系列關係，簡介也未交代同事關係與具體工作事件。",
+      "supports": "目前無法建立同演員、同系列或職場人物關係的具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員身分、官方系列或片長。",
+    "未把OL標籤延伸成辦公室劇情。",
+    "未描述實際畫面、演出、聲音或節奏。",
+    "未以宣傳用語判斷成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
