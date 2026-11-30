@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "movie_id": "START-663",
+  "generated_at": "2026-11-30T00:42:23.578Z",
+  "source_snapshot_hash": "sha256:2103c399c3ae1a2e45bbd712c45e90b90aa508dc6962f749eeb8549dae4e7f28",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "偏好以知情落差推動的剪影企劃，可先看本作；偏好偵探角色與案件設定，可查同樣由神木麗演出的《泡泡浴女郎偵探》。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以剪影幕和人物知情差異介紹企劃；實際影像呈現未核對。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "START-649",
+      "relation_type": "same_performer",
+      "reason": "同樣由神木麗出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "神木麗"
+      ],
+      "contrast_signals": [
+        "泡泡浴女郎偵探",
+        "戲劇、連續劇"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的剪影企劃由誰知情？",
+    "它與神木麗的偵探角色作品有何設定差異？",
+    "兩種設定各適合哪類選片需求？"
+  ]
+}
