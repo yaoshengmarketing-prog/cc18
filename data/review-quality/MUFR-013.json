@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MUFR-013",
+  "review_sha256": "64ac9677337af055b63196b9af7dca8759f037bb37a079cccb94a9836574dc12",
+  "selected_thesis": "MUFR-013 的公開設定重點是旁觀者被發現後受邀加入；BBAN-601 則從已建立的女性伴侶關係出發。兩者可按想看的關係起點區分，無須由宣傳文案推測成片品質。",
+  "title_basis": {
+    "performer": "小日向芽瑠、桃瀨日葵",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小日向芽瑠",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "沒想到竟然被邀請去她們家",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "桃瀨日葵",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小日向芽瑠",
+    "presentation_feature": "沒想到竟然被邀請去她們家",
+    "editorial_judgment": "以人物關係如何開始作為選片依據，對照本作的受邀設定與 BBAN-601 的既有伴侶設定。",
+    "source_keywords": [
+      "小日向芽瑠",
+      "沒想到竟然被邀請去她們家",
+      "桃瀨日葵",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁的簡介寫明，旁觀者在校園劇情中被發現，之後受邀到家中。",
+      "supports": "本作以旁觀者身分改變作為故事起點與選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "BBAN-601 片商官方簡介以已在交往的女性伴侶及其日常、主從關係為設定。",
+      "supports": "兩作可按「受邀加入」與「既有伴侶」的關係起點區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUFR-013 官方演員欄只列小日向める；已核對的來源紀錄另列桃瀨日葵。",
+      "supports": "保留來源人物關係，同時向讀者說明兩份公開資料的演員欄差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把校園角色設定推論為演員的真實年齡或經歷。",
+    "未推論實際畫面、表演、聲音、節奏或作品品質。",
+    "未把 BBAN-601 稱為本作的同系列作品，也未消除兩份資料的演員欄差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
