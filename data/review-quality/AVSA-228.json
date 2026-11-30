@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "AVSA-228",
+  "review_sha256": "fe824a0594c03c0bff4b9b19ab373faaf53969a74d971ab31cd72f52fc6261ff",
+  "selected_thesis": "本作的可確認賣點集中在美園和花、魚眼與角色扮演；想按造型主題挑片，可先看本作，想要明確的店內競爭或戀人關係設定，另兩部的公開簡介更直接。",
+  "title_basis": {
+    "performer": "美園和花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美園和花",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "super",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美園和花",
+    "presentation_feature": "super",
+    "editorial_judgment": "以公開標題和標籤辨認造型賣點，並用同演員作品的具體設定差異協助選片。",
+    "source_keywords": [
+      "美園和花",
+      "super",
+      "角色扮演"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作標題提到魚眼與貼近拍攝，作品資料列美園和花為演員，標籤含角色扮演。",
+      "supports": "本作可依造型與拍攝概念辨識，但標題不足以證明實際鏡位安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MMPB-144 的簡介列出概念咖啡廳、多種服裝與店內競爭。",
+      "supports": "兩作都有服裝線索；MMPB-144 另有明確的職場競爭設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YUJ-074 的簡介從女友照顧發燒伴侶開始。",
+      "supports": "偏好已有戀人關係作為故事起點的讀者，可據此與本作區分。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將標題中的魚眼與貼近拍攝寫成已確認的實際鏡位或觀看感受。",
+    "未由宣傳文案推論演出、畫質或故事品質。",
+    "未將來源所列的「super」認定為片商官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-29T16:00:00.000Z"
+}

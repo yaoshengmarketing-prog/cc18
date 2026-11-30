@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "movie_id": "AVSA-228",
+  "generated_at": "2026-11-30T12:04:26.798Z",
+  "source_snapshot_hash": "sha256:3bb5b6b373caa687ff74803535e27315aafabac0c3d46a3a367c0239a29c72d9",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "先按造型與拍攝概念挑片可看本作；若選片關鍵是人物關係或競爭設定，應先查有明確故事前提的同演員作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開標題主打魚眼與貼近拍攝，標籤列角色扮演；實際呈現方式尚無可核對資料。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MNGS-077",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "散發異味的臭大叔",
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "一條美緒",
+        "松本一香"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 MMPB-144 都有服裝線索，差在哪裡？",
+    "若想看明確的戀人關係設定，應先查哪部同演員作品？"
+  ]
+}
