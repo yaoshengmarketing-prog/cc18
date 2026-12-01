@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "TPIN-102",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": "母の愛と歪な家庭の事情",
   "performers_ja": [
     "むとうあやか",
@@ -29,25 +29,28 @@
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "FANZA CID tpin00102 對碼品番",
       "code": "TPIN-102"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "tpin00102"
     }
   ],
   "sources": [
     {
       "label": "FANZA 商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=tpin00102",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "椿鳳院",
+  "performers_status": "listed"
 }

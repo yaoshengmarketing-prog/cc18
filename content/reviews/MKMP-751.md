@@ -76,4 +76,4 @@ million 將尾崎惠梨香與五種情境並列，文案主打主動女性的控
 
 ## 作品資料與出處
 
-番號亦可寫作 MKMP751。來源檔日期 2026-09-05，[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkmp751/)列發售日 2026-09-08、片長 155 分鐘、導演 K*WEST；演員：尾崎惠梨香；片商：million；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=xwCM8dwkb74&cat=19)，查核方法見[本站說明](/method/)。
+番號亦可寫作 MKMP751。來源檔日期 2026-09-05，[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=mkmp00751)列發售日 2026-09-08、片長 155 分鐘、導演 K*WEST；演員：尾崎惠梨香；片商：million；來源未列系列。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=xwCM8dwkb74&cat=19)，查核方法見[本站說明](/method/)。

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NSODN-028",
-  "checked_at": "2026-11-29",
-  "title_ja": "「結婚で一番大切なのはカラダの相性です」噂のカリスマ婚活アドバイザーがカラダを使って弱者男性にセックスをアドバイスしてくれる一部始終に密着。",
+  "checked_at": "2026-12-01",
+  "title_ja": "「結婚で一番大切なのはカラダの相性です」噂のカリスマ婚活アドバイザーがカラダを使って弱者男性にセックスをアドバイスしてくれる一部始終に密着。 笹倉彩",
   "performers_ja": [
     "笹倉彩"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-10",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-06",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 120,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 116,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "nsodn028"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "nsodn00028"
     }
   ],
   "sources": [
@@ -36,11 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsodn028/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=nsodn00028",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "ノンフィクション",
+  "performers_status": "listed"
 }

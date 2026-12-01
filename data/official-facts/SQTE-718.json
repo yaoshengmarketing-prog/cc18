@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SQTE-718",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "いつでも使えるオナホ後輩 月野江すい",
   "performers_ja": [
     "月野江すい"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-15",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-12",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 103,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 104,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": "いつでも使えるオナホ後輩",
   "series_status": "listed",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "sqte718"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "sqte00718"
     }
   ],
   "sources": [
@@ -36,10 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sqte718/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=sqte00718",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "S-Cute",
+  "performers_status": "listed"
 }

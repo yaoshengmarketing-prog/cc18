@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "FEM-040",
-  "checked_at": "2026-11-29",
-  "title_ja": null,
+  "checked_at": "2026-12-01",
+  "title_ja": "メス男子が本気女装したら絶世の美女になって新人デビュー しろろ",
   "performers_ja": [],
   "dates": [
     {
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-19",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,16 +23,25 @@
       "version": "官方頁",
       "minutes": 133,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 135,
+      "source": 1
     }
   ],
   "director": "レコバ",
   "director_status": "listed",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "fem040"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "fem00040"
     }
   ],
   "sources": [
@@ -34,12 +49,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=fem040/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=fem00040",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "title_ja",
-    "performers_ja",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "おペニペニワールドフェムボーイ/妄想族",
+  "performers_status": "unlisted"
 }

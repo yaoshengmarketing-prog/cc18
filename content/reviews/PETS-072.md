@@ -88,6 +88,6 @@ PETS-072 由 petshop/妄想族收錄，來源把短髮、偏中性的外觀與�
 
 ## 官方資料與出處
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pets072/)列官方發售日 2026-09-22、官方頁片長 112 分鐘；導演尚未核實。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=pets00072)列官方發售日 2026-09-22、官方頁片長 112 分鐘；導演尚未核實。
 
 PETS-072 的導演尚未核實。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=1dgxxgwo67y&cat=19)可核對人物關係或企劃前提。評分方式見[編輯方法](/method/)。

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DLDSS-538",
-  "checked_at": "2026-11-29",
-  "title_ja": "未亡人、禁じられた“密会” 追憶の中出し別荘。 小沢菜穂",
+  "checked_at": "2026-12-01",
+  "title_ja": "未亡人、禁じられた‘密会’ 追憶の中出し別荘。 小沢菜穂",
   "performers_ja": [
     "小沢菜穂"
   ],
@@ -18,6 +18,12 @@
       "label": "官方配信開始日",
       "value": "2026-10-11",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-01",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -25,22 +31,37 @@
       "version": "官方頁",
       "minutes": 130,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 134,
+      "source": 1
     }
   ],
-  "director": null,
-  "director_status": "unlisted",
+  "director": "ハナサカジン",
+  "director_status": "listed",
   "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "series_status": "unlisted",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "1dldss00538"
+    }
+  ],
   "sources": [
     {
       "label": "DAHLIA 官方作品頁",
       "url": "https://dahlia-av.jp/works/dldss538/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1dldss00538",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "DAHLIA",
+  "performers_status": "listed"
 }

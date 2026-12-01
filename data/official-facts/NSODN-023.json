@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NSODN-023",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "万引き美人三姉妹 セックス晒して貧乏脱出物語。",
   "performers_ja": [
     "日向由奈",
@@ -14,6 +14,12 @@
       "label": "官方發售日",
       "value": "2026-09-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-04",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -21,16 +27,25 @@
       "version": "官方頁",
       "minutes": 150,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 146,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "nsodn023"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "nsodn00023"
     }
   ],
   "sources": [
@@ -38,11 +53,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsodn023/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=nsodn00023",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "ノンフィクション",
+  "performers_status": "listed"
 }
