@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "FWAY-037",
+  "review_sha256": "f9990762c07ba23d21082c70450c52cf0e2de23894048ccbff4d867c1325383d",
+  "selected_thesis": "本作以與石川澪共度山村夏日作為公開設定；若選片重點是明確的戀人身分與主觀視角，MIDA-837 的來源描述更直接。",
+  "title_basis": {
+    "performer": "石川澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石川澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "八月末",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石川澪",
+    "presentation_feature": "八月末",
+    "editorial_judgment": "以人物關係是否明確、敘事視角是否被指定，區分兩部同演員作品的選片用途。",
+    "source_keywords": [
+      "石川澪",
+      "八月末",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FAIR＆WAY 官方簡介寫到天空、群山、人煙稀少的山村，以及與石川澪共度夏日回憶。",
+      "supports": "本作可辨認的主軸是山村夏日情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作官方頁的類型含「カップル」，但簡介沒有交代兩人原本是否交往。",
+      "supports": "類型可作篩選線索，不能據此補寫具體戀人關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "隨題提供的 MIDA-837 來源快照明寫戀人設定與全片主觀視角。",
+      "supports": "需要先確認戀人身分與視角形式的讀者，有更明確的同演員候選作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源紀錄日期為 2024 年 11 月 8 日；官方頁的「発売日」為 2024 年 11 月 12 日，並列 DVD、Blu-ray 各 100 分鐘。",
+      "supports": "兩種日期分列；版本片長可由官方頁核對。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「カップル」類型補寫成兩人已有交往史。",
+    "不由夏日景物文案推論實際畫面、節奏或演出品質。",
+    "不將來源紀錄的 2024 年 11 月 8 日逕稱為配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

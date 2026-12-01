@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "FWAY-037",
+  "generated_at": "2026-12-01T20:58:40.546Z",
+  "source_snapshot_hash": "sha256:124a4c6e62bf522b92f1f9cea7bfc6d2d83524279f6e31737bd5b4dda6affd53",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按山村與夏日回憶選片，本作的設定明確；想先確認戀人身分和主觀視角，可查 MIDA-837。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以山村景色和兩人共度夏日為主；未指定主觀視角。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIDA-837",
+      "relation_type": "same_performer",
+      "reason": "同樣由石川澪出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "石川澪"
+      ],
+      "contrast_signals": [
+        "什麼我都願意為你做",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "MIDE-974",
+      "relation_type": "same_performer",
+      "reason": "同樣由石川澪出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "石川澪"
+      ],
+      "contrast_signals": [
+        "新人",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "MIMK-267",
+      "relation_type": "same_performer",
+      "reason": "同樣由石川澪出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "石川澪"
+      ],
+      "contrast_signals": [
+        "カラミざかり",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作公開設定的地點與情境是什麼？",
+    "它與 MIDA-837 的戀人、主觀視角設定差在哪裡？",
+    "來源紀錄日期與官方發售日應如何分開閱讀？"
+  ]
+}
