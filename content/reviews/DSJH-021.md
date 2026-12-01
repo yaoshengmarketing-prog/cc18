@@ -65,7 +65,7 @@ selectionScores:
   tagConsistency:
     score: 7
     reason: "標籤只補充簡介中的設定。"
-shortBodyReason: "來源已足以交代設定與取捨，但片長或可核實的延伸比較不足，故正文從簡。"
+shortBodyReason: "來源已足以交代設定與取捨，配信版片長已另核實，但可核實的延伸比較不足，故正文從簡。"
 ---
 
 ## DSJH-021 椿莉香｜多位 OL 的把柄與蔑視眼神
