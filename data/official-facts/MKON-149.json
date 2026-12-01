@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MKON-149",
-  "checked_at": "2026-11-29",
-  "title_ja": null,
+  "checked_at": "2026-12-01",
+  "title_ja": "AV女優 波多野結衣とは？",
   "performers_ja": [
     "波多野結衣"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-19",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 122,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 125,
+      "source": 1
     }
   ],
   "director": "川野流",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "mkon149"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "mkon00149"
     }
   ],
   "sources": [
@@ -36,10 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkon149/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mkon00149",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "title_ja"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "かぐや姫Pt/妄想族",
+  "performers_status": "listed"
 }
