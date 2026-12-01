@@ -32,14 +32,14 @@ sourceTags:
 canonicalTagIds:
   - story
 modifiedAt: 2026-11-29
-shortBodyReason: "羽月乃蒼的南國形象已能和MKMP-763做設定對照，其他版本與演出資訊沒有可信欄位可補。"
+shortBodyReason: "羽月乃蒼的南國形象已能和MKMP-763做設定對照；官方發售、配信與片長已核實，鏡頭與聲音等製作細節沒有可信欄位可補。"
 selectionScores:
   topicClarity:
     score: 8
     reason: "アースダイバー以羽月乃蒼、南國自然背景與首次全裸登場作宣傳，可由原題或簡介確認。"
   dataCompleteness:
     score: 6
-    reason: "PRIAN-054有來源日期與身分資料，版本資料仍待核。"
+    reason: "PRIAN-054有來源日期與身分資料；已另以 FANZA 商品頁核實官方發售日、官方配信開始日與配信版片長。"
   performerDistinctiveness:
     score: 6
     reason: "與MKMP-763的可核設定不同。"
