@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "movie_id": "PRED-904",
+  "generated_at": "2026-12-01T21:42:56.245Z",
+  "source_snapshot_hash": "sha256:bc15a4ec755f76dc4019dccdc704258ad060e63328aa1e43e1c07012d204e773",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看反覆碰面的通勤前輩與辦公室關係，選本作；想看陌生人與記憶空白作為起點，可比較 PPPE-454。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以通勤電車開場，並將兩人的關係延伸到辦公室；未據此判斷實際呈現方式。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按前輩 OL、通勤與職場熟人關係挑片的讀者。",
+      "想比較楪可憐在不同人物關係設定中所演角色的讀者。"
+    ],
+    "not_for": [
+      "偏好故事從互不相識、記憶空白開始的讀者，可先查 PPPE-454。",
+      "不想接觸以車廂越界接觸作為故事開端的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PRED-890",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "PPPE-454",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "宿醉",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的人物原本是否認識？",
+    "它與 PPPE-454 的故事起點有何差別？",
+    "公開資料能確認哪些版本資訊？"
+  ]
+}

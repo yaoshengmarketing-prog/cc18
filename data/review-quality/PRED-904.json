@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PRED-904",
+  "review_sha256": "60bae92de22338e471b4028138cdba1d5d79a4d79aa14927bb9bc81ae655dbfc",
+  "selected_thesis": "本作的選片線索是通勤時反覆碰面的前輩 OL 與辦公室關係；相較於 PPPE-454 的陌生人相遇，讀者可按自己偏好的關係起點選擇。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在電車通勤途中",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "在電車通勤途中",
+    "editorial_judgment": "以人物原本是否相識，區分楪可憐兩部作品的故事起點。",
+    "source_keywords": [
+      "楪可憐",
+      "在電車通勤途中",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方簡介寫明兩人在通勤電車上經常碰面，楪可憐飾演前輩 OL，後續設定延伸至辦公室。",
+      "supports": "本作以既有的職場熟人關係串起兩個場合。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OPPAI 官方簡介以宿醉醒來、記憶空白及身旁的陌生人開場。",
+      "supports": "PPPE-454 與本作在人物是否原本相識這一點上不同，可形成具體選片取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列日本 DVD 發售日 2026 年 11 月 17 日、DVD 片長 120 分鐘，系列欄未列名稱；本站來源檔日期原值為 2026 年 11 月 13 日。",
+      "supports": "作品資料須分別標示官方 DVD 日期與來源檔日期，不將兩者合併。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳簡介寫成已觀看的畫面、台詞或演出評價。",
+    "不推論車廂裡最初的越界接觸因後續劇情而獲得事前同意。",
+    "不把相同演員或相近番號視為官方系列關係。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
