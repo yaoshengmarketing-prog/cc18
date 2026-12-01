@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "NSFS-513",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "従業員に狂い堕ちた・・ 社長夫人のふしだらな肉体 Nia",
   "performers_ja": [
     "Nia（伊東める）"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-19",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 109,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 110,
+      "source": 1
     }
   ],
   "director": "ながえ",
   "director_status": "listed",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "nsfs513"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "nsfs00513"
     }
   ],
   "sources": [
@@ -36,10 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsfs513/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=nsfs00513",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "ながえスタイル",
+  "performers_status": "listed"
 }

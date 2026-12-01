@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HUBLK-079",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "娘、口姦",
   "performers_ja": [],
   "dates": [
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-18",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 150,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 154,
+      "source": 1
     }
   ],
   "director": "ジェミニ",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "HUBLK079"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "hublk00079"
     }
   ],
   "sources": [
@@ -34,10 +49,15 @@
       "label": "Hunter 官方作品頁",
       "url": "https://hhh-av.com/works/detail/HUBLK079",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=hublk00079",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "Hunter",
+  "performers_status": "unlisted"
 }

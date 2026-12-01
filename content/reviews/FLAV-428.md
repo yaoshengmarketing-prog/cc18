@@ -70,4 +70,6 @@ featured: false
 
 ## 作品資料與出處
 
-番號 FLAV-428；來源片商 デジタルアーク；來源檔日期 2026-09-19（日期類型未核實）；官方發售日 2026-09-22；官方頁片長 145 分鐘；導演 カシマ（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=flav428/)）。[來源作品頁](https://cc18.tv/player.php?uuid=8ljXsPZ1m9L&cat=19)保存原始標題與完整標籤。目前採已核實的 FANZA 商品頁資料；片商單品頁未另行核實。資料判讀方法見[本站說明](/method/)。
+番號 FLAV-428；來源片商 デジタルアーク；來源檔日期 2026-09-19（日期類型未核實）；官方發售日 2026-09-22；既有官方頁版本片長 145 分鐘；導演 カシマ（既有官方頁資料）。[來源作品頁](https://cc18.tv/player.php?uuid=8ljXsPZ1m9L&cat=19)保存原始標題與完整標籤。目前採已核實的 FANZA 商品頁資料；片商單品頁未另行核實。資料判讀方法見[本站說明](/method/)。
+
+[FANZA 配信商品頁](https://video.dmm.co.jp/av/content/?id=flav00428)列配信版片長 150 分鐘。

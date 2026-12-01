@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HUNTC-656",
-  "checked_at": "2026-11-29",
-  "title_ja": "私立性交学園～SEX偏差値70 越えの高みへ　本校は少子化対策の一環で設立された学校である。生徒たちは男女共に授業の一環としてSEXする前提で入学している。どの授業も性行為を必ず営むように作られており、性というものに真摯に向き合い日本の未来を支える…",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [],
   "dates": [
     {
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-09-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-04",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 170,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 173,
+      "source": 1
     }
   ],
   "director": "ころすけ",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "HUNTC656"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "huntc00656"
     }
   ],
   "sources": [
@@ -34,10 +49,18 @@
       "label": "Hunter 官方作品頁",
       "url": "https://hhh-av.com/works/detail/HUNTC656",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "Hunter",
+  "performers_status": "unlisted"
 }

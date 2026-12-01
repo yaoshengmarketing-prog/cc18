@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MUDR-409",
-  "checked_at": "2026-11-29",
-  "title_ja": "仲良し女のこ4人ものがたり  青春はまぶしい(お泊り会編)",
+  "checked_at": "2026-12-01",
+  "title_ja": "仲良し女のこ4人ものがたり 青春はまぶしい（お泊り会編）",
   "performers_ja": [],
   "dates": [
     {
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-10-20",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-16",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 141,
+      "source": 1
     }
   ],
   "director": null,
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "MUDR409"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "mudr00409"
     }
   ],
   "sources": [
@@ -34,10 +49,15 @@
       "label": "無垢 官方作品頁",
       "url": "https://muku.tv/works/detail/MUDR409",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mudr00409",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "無垢",
+  "performers_status": "unlisted"
 }

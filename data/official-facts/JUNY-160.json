@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "JUNY-160",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "幸せなはずの結婚生活に疑問を感じた元水泳インストラクターの童顔むっちり人妻が夫が留守の間に1度限りのAVデビュー！",
   "performers_ja": [],
   "dates": [
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-11-03",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-30",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 130,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 129,
+      "source": 1
     }
   ],
   "director": "ハマ・カズトモ",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "JUNY160"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "juny00160"
     }
   ],
   "sources": [
@@ -34,10 +49,15 @@
       "label": "Fitch 官方作品頁",
       "url": "https://fitch-av.com/works/detail/JUNY160",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=juny00160",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "Fitch",
+  "performers_status": "unlisted"
 }

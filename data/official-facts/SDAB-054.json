@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SDAB-054",
-  "checked_at": "2026-11-30",
-  "title_ja": "「私にＨを教えて下さい」美園和花１８歳ＳＯＤ専属ＡＶデビュー",
+  "checked_at": "2026-12-01",
+  "title_ja": "「私にHを教えて下さい」 美園和花 18歳 SOD専属AVデビュー",
   "performers_ja": [
     "美園和花"
   ],
@@ -12,6 +12,12 @@
       "label": "官方出品日",
       "value": "2018-02-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2018-02-08",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 140,
+      "source": 1
     }
   ],
   "director": "一ノ瀬くるみ",
   "director_status": "listed",
-  "series": null,
-  "series_status": "pending",
+  "series": "SOD専属AVデビュー",
+  "series_status": "listed",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "SDAB-054"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "1sdab00054"
     }
   ],
   "sources": [
@@ -36,10 +51,15 @@
       "label": "SOD 官方作品頁",
       "url": "https://sod-select.com/video/23845",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1sdab00054",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "SODクリエイト",
+  "performers_status": "listed"
 }

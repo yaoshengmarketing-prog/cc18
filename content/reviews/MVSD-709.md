@@ -72,4 +72,6 @@ M's Video收錄深雪しおり的 MVSD-709 以深雪詩織的本人自述企劃�
 
 ## 作品資料與出處
 
-番號 MVSD-709；出演者深雪しおり，來源片商 M's Video。來源檔日期 2026-11-13；既有商品資料列官方發售日 2026-11-17、片長 170 分鐘、導演真咲南朋。原始標題與完整標籤見[來源作品頁](https://cc18.tv/player.php?uuid=c_O9xjJu80&cat=19)，版本欄位見[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mvsd709/)；資料判讀方法見[本站說明](/method/)。
+番號 MVSD-709；出演者深雪しおり，來源片商 M's Video。來源檔日期 2026-11-13；既有商品資料列官方發售日 2026-11-17 與導演真咲南朋。既有官方頁資料記錄的版本片長為 170 分鐘。原始標題與完整標籤見[來源作品頁](https://cc18.tv/player.php?uuid=c_O9xjJu80&cat=19)，版本欄位見既有官方頁資料；資料判讀方法見[本站說明](/method/)。
+
+[FANZA 配信商品頁](https://video.dmm.co.jp/av/content/?id=mvsd00709)列配信版片長 172 分鐘。

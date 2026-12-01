@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "URKK-124",
-  "checked_at": "2026-11-30",
-  "title_ja": "「おまんまんで熱冷ましだよ」多幸感200％ハーレム看病",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [
     "倉木しおり",
     "山下紗和",
@@ -33,22 +33,29 @@
   "director": "川崎即射坊",
   "director_status": "listed",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "FANZA CID urkk00124 對碼品番",
       "code": "URKK-124"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "urkk00124"
     }
   ],
   "sources": [
     {
-      "label": "FANZA 商品頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=urkk00124",
-      "checked_at": "2026-11-30"
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "series"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "unfinished",
+  "performers_status": "listed"
 }
