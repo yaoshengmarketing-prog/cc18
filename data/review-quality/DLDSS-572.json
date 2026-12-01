@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-572",
+  "review_sha256": "8359d774222779602b684fe257000116a84ad40e24b1d76f98091701443f461a",
+  "selected_thesis": "兩部作品共享同住義父與丈夫上班的故事框架；本作較可辨識的差別，是以結婚四年、丈夫有潔癖且不主動親近，交代婚姻中的距離。這是選擇故事前提的線索，不能據此推論成片表現。",
+  "title_basis": {
+    "performer": "美咲佳奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美咲佳奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "老公朝九晚六上班不在家",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "夫が出社して帰宅する定時9時から18時まで…義父と’孫作り’",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美咲佳奈",
+    "presentation_feature": "老公朝九晚六上班不在家",
+    "editorial_judgment": "以同系列作品共有的家庭與上班時段設定為基準，比較兩部簡介如何說明夫妻疏離，並提醒讀者本作含有非自願情境。",
+    "source_keywords": [
+      "美咲佳奈",
+      "老公朝九晚六上班不在家",
+      "夫が出社して帰宅する定時9時から18時まで…義父と’孫作り’",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照記載夫妻婚後四年搬回老家，丈夫有潔癖且不主動親近妻子。",
+      "supports": "本作將婚姻中的距離寫成家庭衝突的起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-521 來源快照記載夫妻搬回老家照顧獨居義父，丈夫嚴守作息，不喜生活被打亂。",
+      "supports": "兩部有相近的同住與上班時段設定，但對丈夫疏離的交代不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作與 DLDSS-521 的來源簡介都描述義父在丈夫上班後越過妻子的意願。",
+      "supports": "兩部都涉及非自願情境，這是選片時需要事先知道的題材界線。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將系列名稱當成本作日文原題。",
+    "未推論兩部的劇情豐富度、演出、畫面、聲音或節奏。",
+    "未把來源檔日期改稱特定版本的發售日，也未補寫片長或導演。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

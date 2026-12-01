@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "DLDSS-572",
+  "generated_at": "2026-12-01T17:42:52.088Z",
+  "source_snapshot_hash": "sha256:654bd158c3d7b25bf066dd605927e6d33a5476b284237b1a0a01164adc2befd2",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "若想從相近的同住家庭題材中挑片，本作的辨識點是丈夫有潔癖且不主動親近；DLDSS-521 則以丈夫嚴守作息交代夫妻疏離。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以家庭同住、丈夫上班的固定時段與夫妻疏離作為故事前提。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "DLDSS-521",
+      "relation_type": "same_series",
+      "reason": "同屬「夫が出社して帰宅する定時9時から18時まで…義父と’孫作り’の中出しSEXに励んでいます―。」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "夫が出社して帰宅する定時9時から18時まで…義父と’孫作り’の中出しSEXに励んでいます―。"
+      ],
+      "contrast_signals": [
+        "與田鈴",
+        "從丈夫出門上班到回家"
+      ]
+    },
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由美咲佳奈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美咲佳奈"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的家庭關係與衝突起點是什麼？",
+    "它和 DLDSS-521 在丈夫設定上有何差別？",
+    "選片前需要留意哪項題材界線？"
+  ]
+}
