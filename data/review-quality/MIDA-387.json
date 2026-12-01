@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-387",
+  "review_sha256": "2165f825255313e7298a8a136521f00e45d1ee67ecbfb45d460ced20143999b1",
+  "selected_thesis": "本作的辨識點是衛生委員以健康主張挑戰校規，並將風紀委員捲入強迫性互動；選片時應先確認自己是否接受這種人物關係。",
+  "title_basis": {
+    "performer": "石川澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石川澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "請穿上",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石川澪",
+    "presentation_feature": "請穿上",
+    "editorial_judgment": "以衛生主張和校規的衝突辨識本作，並與同演員的戀人題材比較互動前提，協助讀者選擇。",
+    "source_keywords": [
+      "石川澪",
+      "請穿上",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介列出衛生委員石川、風紀委員藍井，以及兩人對校規的分歧。",
+      "supports": "本作以兩名委員的主張衝突作為故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作簡介明示後續涉及強迫性互動。",
+      "supports": "選片時需留意人物互動的界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 的 MIDA-837 作品頁以戀人願意回應伴侶要求為設定。",
+      "supports": "兩部同演員作品可按人物關係及互動前提區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 MOODYZ 官方資料快照列本作日本發售日為 2025 年 12 月 2 日，DVD 與 Blu-ray 各 140 分鐘。",
+      "supports": "版本資料可與來源檔的 2025 年 11 月 28 日日期原值分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把角色稱謂推論為演員本人年齡。",
+    "未推論實際畫面、聲音、表演或敘事節奏。",
+    "未把兩部同演員作品稱為同一系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
