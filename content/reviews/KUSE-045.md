@@ -76,4 +76,4 @@ KUSE-045 由香椎もか出演，來源片商 SOD。公開簡介先以超市正�
 
 ## 作品資料與出處
 
-KUSE-045 的本站來源檔日期為 2026-10-27（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=1kuse00045)列出官方發售日 2026-11-19、官方頁標示片長 160 分鐘；導演 苺原。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+KUSE-045 的本站來源檔日期為 2026-10-27（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=1kuse00045)列出官方發售日 2026-11-19、FANZA 配信版標示片長 161 分鐘；導演 苺原。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=p38uolDRS5E&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

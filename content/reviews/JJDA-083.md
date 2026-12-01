@@ -82,4 +82,4 @@ shortBodyReason: "JJDA-083 來源簡介可確認上述設定與取捨，但缺�
 
 JJDA-083 由熟女大学/熟女卍收錄，出演者：波多野結衣；來源未列系列名稱。來源檔的日期原值為 2026-10-30，來源檔日期類型未核實；來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=lRTfLVkKk3B&cat=19)及[本站方法](/method/)可供核對。
 
-[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=jjda00083)（查核日 2026-11-29）列官方發售日 2026-11-04、官方頁片長 120 分鐘；導演：官方資料尚待核實。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=jjda00083)（查核日 2026-11-29）列官方發售日 2026-11-04、FANZA 配信版片長 121 分鐘；導演：官方資料尚待核實。

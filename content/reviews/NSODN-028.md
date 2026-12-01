@@ -73,4 +73,4 @@ featured: false
 
 ## 作品資料與出處
 
-NSODN-028 的本站來源檔日期為 2026-11-06（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=nsodn00028)列出官方發售日 2026-11-10、官方頁標示片長 120 分鐘；導演欄尚待核對。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=m8ptW4xRfbz&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+NSODN-028 的本站來源檔日期為 2026-11-06（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=nsodn00028)列出官方發售日 2026-11-10、FANZA 配信版標示片長 116 分鐘；導演欄尚待核對。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=m8ptW4xRfbz&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

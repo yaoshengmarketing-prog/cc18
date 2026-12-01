@@ -80,4 +80,4 @@ shortBodyReason: "NGOD-370 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-NGOD-370 由jet映像收錄，出演者：那賀崎雪音；來源未列系列名稱。來源檔日期：2026-11-06（日期類型未核實）；官方發售日：2026-11-10；官方頁版本片長：140 分鐘；導演：尚無已核實資料（[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=ngod00370)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=yDmNTsAnLdP&cat=19)及[本站方法](/method/)可供核對。
+NGOD-370 由jet映像收錄，出演者：那賀崎雪音；來源未列系列名稱。來源檔日期：2026-11-06（日期類型未核實）；官方發售日：2026-11-10；FANZA 商品頁配信版片長：139 分鐘；導演：尚無已核實資料（[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=ngod00370)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=yDmNTsAnLdP&cat=19)及[本站方法](/method/)可供核對。
