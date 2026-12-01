@@ -58,7 +58,7 @@ selectionScores:
     reason: "多位 OL 被討厭的男人抓到把柄，被迫配合時仍用輕蔑眼神表達抗拒。"
   dataCompleteness:
     score: 7
-    reason: "來源有簡介和基本資料；片長未列。"
+    reason: "來源有簡介和基本資料；已另以 FANZA 商品頁核實官方日期與配信版片長。"
   performerDistinctiveness:
     score: 7
     reason: "有站內對照作品。"
