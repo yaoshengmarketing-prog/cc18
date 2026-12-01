@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-798",
+  "review_sha256": "f5b6ca128932e6d58f1640c561c5da6ab9ce9bf16d76bb0be305c29ecbeeb7b2",
+  "selected_thesis": "MIDA-798 以帶有性騷擾語彙的健康檢查企劃，將身體部位列為逐項觀察的對象；MIDA-837 則先建立戀人關係與主觀視角。想按檢查題材選片可看本作，想按戀人互動設定選片則可查後者。",
+  "title_basis": {
+    "performer": "石川澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石川澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石川澪",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以「檢查者逐項觀察」和「戀人關係中的主觀視角」作為同演員作品的選片分界。",
+    "source_keywords": [
+      "石川澪",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDA798",
+      "signal": "官方標題與簡介以健康檢查、全身部位的逐項觀察為核心設定。",
+      "supports": "本作可按檢查題材辨識；文案沒有提供足以判斷實際拍攝節奏的資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDA837",
+      "signal": "官方簡介設定石川澪演出戀人，並宣稱全片採主觀視角。",
+      "supports": "同演員兩作預先建立的人物關係與觀看位置不同，可據此選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDA798",
+      "signal": "官方頁列發售日為 2026 年 9 月 1 日、DVD 收錄時間 160 分鐘，系列欄未列名稱。",
+      "supports": "版本資料可與來源紀錄的 2026 年 8 月 28 日分開呈現；不能將兩作稱為同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將健康檢查設定寫成真實醫療檢查。",
+    "不從文案推論實際鏡位、節奏、演出表現或成片品質。",
+    "不把本作與 MIDA-837 稱為同一官方系列。",
+    "不將來源日期原值直接稱作 DVD 發售日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

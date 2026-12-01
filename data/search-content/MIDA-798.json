@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIDA-798",
+  "generated_at": "2026-12-01T19:58:51.132Z",
+  "source_snapshot_hash": "sha256:e019f6a2201e9b5afa08e972a68045bcaedeca283ec911ddbc2b0519730e1e68",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "選健康檢查與逐項觀察題材，可先查 MIDA-798；選既有戀人關係及主觀視角設定，可查 MIDA-837。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開文案以全身部位的逐項檢查組織本作設定，並使用性騷擾語彙；實際呈現方式未據此判"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找石川澪演出的健康檢查題材，並在選片前確認企劃重心的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "想找已建立戀人關係、以主觀視角為主要賣點的讀者；MIDA-837 的公開設定更明確。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIDA-837",
+      "relation_type": "same_performer",
+      "reason": "同樣由石川澪出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "石川澪"
+      ],
+      "contrast_signals": [
+        "什麼我都願意為你做",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "MIDE-974",
+      "relation_type": "same_performer",
+      "reason": "同樣由石川澪出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "石川澪"
+      ],
+      "contrast_signals": [
+        "新人",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作公開設定的核心是什麼？",
+    "它與同演員 MIDA-837 的人物關係及視角設定差在哪？",
+    "本作的來源日期與官方 DVD 發售日如何區分？"
+  ]
+}
