@@ -10,6 +10,7 @@ import {isExcluded} from './exclusions.mjs';
 import {resolvePublicWorkDate} from './public-work-date.mjs';
 
 const root = resolveProjectRoot();
+const displayOverrides = (await import('../../data/display-overrides.json', {with: {type: 'json'}})).default.works ?? {};
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), 'utf8'));
 const clean = (value) => typeof value === 'string' && value.trim() ? value.trim() : null;
 const promoRefPattern = /^data\/media-manifests\/([A-Z0-9-]+)\.json#\/video$/u;
@@ -208,7 +209,7 @@ export const loadPublishedMovieCardRecords = async ({
     const canonicalTopicTagIds = [...new Set(master.derived?.canonical_topic_tag_ids ?? [])]
       .filter((id) => typeof id === 'string' && tagLabels.has(id));
     const sourceReleaseDate = clean(master.source.release_date);
-    const publicDate = resolvePublicWorkDate(sourceReleaseDate, await loadOfficialFacts(master.source.catalog_code), master.source.catalog_code);
+    const publicDate = resolvePublicWorkDate(sourceReleaseDate, await loadOfficialFacts(master.source.catalog_code), master.source.catalog_code, displayOverrides[master.source.catalog_code]?.official_release);
 
     records.push({
       published_at: master.publishing?.published_at ?? null,

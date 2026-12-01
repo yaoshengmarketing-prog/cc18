@@ -1,6 +1,6 @@
 import data from '../../data/display-overrides.json';
 
-export interface DisplayOverride {heading?: string; source_title?: string; source_description?: string; reason: string; decided_at: string;}
+export interface DisplayOverride {heading?: string; source_title?: string; source_description?: string; official_release?: string; reason?: string; decided_at?: string;}
 
 const works = (data as {works: Record<string, DisplayOverride>}).works ?? {};
 
