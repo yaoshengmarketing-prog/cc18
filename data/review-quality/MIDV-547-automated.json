@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "id": "MIDV-547",
+  "checked_at": "2026-12-01T21:56:26.789Z",
+  "review_sha256": "389dff03d9d60f56750276cf9296379ac4e49351e085140a89cc6cda709860af",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "MIDV-547 是 MOODYZ 推出的石川澪作品。來源簡介先設定男主角邀女友泡溫泉，女友卻帶妹妹同行；接下來的三連泊，便以妹妹介入既有伴侶關係為主軸。選片時值得看的不是單一溫泉場景，而是「原本兩人同行，後來多了一人」這個關係變化。"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 3,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

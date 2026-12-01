@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-547",
+  "review_sha256": "930371c4ef8e7bfe0f6089b210f5ea5a4b8404518138d33d6c4fd3416ec2ca83",
+  "selected_thesis": "本作的辨識點是女友同行的旅行中，女友妹妹介入原有關係；想看既有伴侶彼此接納的設定，可對照 MIDA-837。",
+  "title_basis": {
+    "performer": "石川澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石川澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "三連泊宿場",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石川澪",
+    "presentation_feature": "三連泊宿場",
+    "editorial_judgment": "比較同樣由石川澪演出的兩部作品：本作以第三人介入伴侶關係為核心，MIDA-837 則從既有女友接納伴侶願望出發。",
+    "source_keywords": [
+      "石川澪",
+      "三連泊宿場",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介將女友、女友妹妹與溫泉三連泊放在同一故事前提中。",
+      "supports": "可將既有伴侶關係受到第三人介入，作為本作的選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-837 的簡介設定石川澪演出願意接納伴侶願望的女友。",
+      "supports": "兩作同由石川澪演出，但人物關係的起點不同，可供偏好不同關係題材的讀者比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方資料快照列出本作發售日、DVD 與 Blu-ray 片長，系列欄未列名稱。",
+      "supports": "可核對版本資料；不能將題材相近的作品稱為同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將標題中的次數當作已核實的實際畫面次數。",
+    "不推論兩部作品的演出、節奏或成片品質。",
+    "不因同演員或相近題材推定官方系列關係。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

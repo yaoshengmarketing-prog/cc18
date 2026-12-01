@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-547",
+  "generated_at": "2026-12-01T21:03:10.697Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDV-547.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "三連泊宿場",
+    "premise": "作品以「三連泊宿場」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「三連泊宿場」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "三連泊宿場",
+      "石川澪",
+      "打手槍"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由石川澪演出，本作與以女友關係為主的 MIDA-837，人物關係如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=1WXKw6iVt9K&cat=19",
+      "supports": "已核對的作品資料將溫泉三連泊、女友同行及女友妹妹介入列為本作設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kAbJtuqz785&cat=19",
+      "supports": "已核對的同演員作品資料將 MIDA-837 設定為女友願意接納伴侶的願望。"
+    },
+    {
+      "url": "https://moodyz.com/works/detail/MIDV547",
+      "supports": "已核對的 MOODYZ 官方資料快照列出本作日文原題、2023 年 12 月 5 日發售，以及 DVD、Blu-ray 各 150 分鐘；官方系列欄未列名稱。"
+    }
+  ],
+  "angle_candidates": [
+    "溫泉三連泊中的伴侶關係變化",
+    "同演員作品中，女友與女友妹妹兩種人物關係的選片差異",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是女友同行的旅行中，女友妹妹介入原有關係；想看既有伴侶彼此接納的設定，可對照 MIDA-837。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "石川澪",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "三連泊宿場",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "石川澪｜溫泉三連泊與女友妹妹的介入",
+  "display_short_title": "溫泉旅行中的關係變化",
+  "title": "三連泊設定如何改變人物關係",
+  "seo_title": "MIDV-547 石川澪｜溫泉三連泊與女友妹妹的介入",
+  "social_title": "石川澪的溫泉三連泊：女友妹妹介入了什麼關係？",
+  "short_review": "本作以女友同行的溫泉旅行為起點，讓女友妹妹介入既有伴侶關係。若想按人物關係選片，這個前提比單看題材標籤更有用。",
+  "editorial_angle": "比較同樣由石川澪演出的兩部作品：本作以第三人介入伴侶關係為核心，MIDA-837 則從既有女友接納伴侶願望出發。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介將女友、女友妹妹與溫泉三連泊放在同一故事前提中。",
+      "supports": "可將既有伴侶關係受到第三人介入，作為本作的選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-837 的簡介設定石川澪演出願意接納伴侶願望的女友。",
+      "supports": "兩作同由石川澪演出，但人物關係的起點不同，可供偏好不同關係題材的讀者比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方資料快照列出本作發售日、DVD 與 Blu-ray 片長，系列欄未列名稱。",
+      "supports": "可核對版本資料；不能將題材相近的作品稱為同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將標題中的次數當作已核實的實際畫面次數。",
+    "不推論兩部作品的演出、節奏或成片品質。",
+    "不因同演員或相近題材推定官方系列關係。"
+  ],
+  "decision_guide": {
+    "thesis": "想看伴侶旅行因女友妹妹介入而產生關係衝突，可選本作；偏好既有女友接納伴侶願望的設定，可查 MIDA-837。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以溫泉三連泊和三人關係作為故事前提。"
+    ],
+    "audience_for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "audience_not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ],
+    "questions_answered": [
+      "本作的人物關係從哪裡開始變化？",
+      "它與 MIDA-837 的女友設定有何差別？",
+      "公開資料能核對哪些版本資訊？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從同行旅行到第三人介入",
+      "body": "MIDV-547 是 MOODYZ 推出的石川澪作品。來源簡介先設定男主角邀女友泡溫泉，女友卻帶妹妹同行；接下來的三連泊，便以妹妹介入既有伴侶關係為主軸。選片時值得看的不是單一溫泉場景，而是「原本兩人同行，後來多了一人」這個關係變化。"
+    },
+    {
+      "heading": "與石川澪另一部女友題材怎麼選",
+      "body": "同樣由石川澪演出的 MIDA-837，來源簡介設定她是願意接納伴侶願望的女友，關係從既有伴侶之間展開。本作則先有男主角與女友的關係，再由女友妹妹介入。想看第三人帶來的界線衝突，本作的前提較貼近；想看伴侶之間的接納設定，可查 MIDA-837。這是公開故事設定的差別，不能據此判斷哪部演得更好。"
+    },
+    {
+      "heading": "作品資料與出處",
+      "body": "本站來源列演員石川澪、片商 MOODYZ，來源檔日期為 2023 年 12 月 5 日。已核對的 MOODYZ 官方資料快照也列該日為發售日，DVD 與 Blu-ray 片長各 150 分鐘，系列欄未列名稱。人物關係依本作與 MIDA-837 的來源簡介整理；片長及發售日依 MOODYZ 官方作品資料。本文據公開設定協助選片，不代表觀看品質評價。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "cf7113ce97c09247deeb437a74270c01fa869b3037e31520d83694c991526950",
+    "response_sha256": "60bcd6da076746446e6d6db371bd51755af40ee521343f41d39806d640208c6b",
+    "research_input_sha256": "b0bd060366d6cc13f2f5454472c8a6742e3b4bd84be706b8d33d3a7a37390cd1",
+    "related_source_ids": [
+      "MIDA-387",
+      "MIDA-798",
+      "MIMK-267",
+      "MIDE-974",
+      "MIDA-837"
+    ]
+  }
+}
