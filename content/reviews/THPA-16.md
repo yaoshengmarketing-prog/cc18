@@ -47,7 +47,7 @@ selectionScores:
     reason: "人質被擬態怪人假扮的反轉"
   dataCompleteness:
     score: 7
-    reason: "本站來源檔有簡介與系列名，未列導演及版本片長。"
+    reason: "本站來源檔有簡介與系列名；已另以 GIGA 官網核實 DVD 發售日、導演與本編及メイキング片長。"
   performerDistinctiveness:
     score: 7
     reason: "本站暫無同演員的同系列作品可核對具體差異。"

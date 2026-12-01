@@ -27,7 +27,7 @@ selectionScores:
     reason: "來源標題與簡介指向萬聖節個人攝影會。"
   dataCompleteness:
     score: 5
-    reason: "已保存來源標題與簡介；官方欄位尚未核實。"
+    reason: "已保存來源標題與簡介；已另以 FANZA 商品頁核實官方日期、配信版片長與片商，官方演員與導演欄未列。"
   performerDistinctiveness:
     score: 5
     reason: "來源沒有可供穩定比較的演員署名。"
