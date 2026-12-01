@@ -22,7 +22,7 @@ test('FANZA product and official studio work pages are public data URLs', () => 
   assert.equal(isPublicDataUrl('https://api.video.dmm.co.jp/graphql'), false);
   assert.equal(isPublicDataUrl('https://video.dmm.co.jp/av/content/?id=h_1472cnstv00044'), true);
   assert.equal(isPublicDataUrl('https://video.dmm.co.jp/amateur/content/?id=dam067'), true);
-  assert.equal(isPublicDataUrl('https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fns233/'), true);
+  assert.equal(isPublicDataUrl('https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fns233/'), false);
   assert.equal(isPublicDataUrl('https://faleno.jp/top/works/fns233/'), true);
   assert.equal(isPublicDataUrl('https://s1s1s1.com/works/detail/SNOS366'), true);
   assert.equal(isPublicDataUrl('https://www.dmm.co.jp/mono/dvd/-/list/=/article=recommend/'), false);
@@ -68,7 +68,7 @@ test('verified official and product data pages stay clickable', () => {
     {label: "DEEP'S 官方作品頁", url: 'https://deeps.net/item/detail.php?dvmm-457'},
     {label: 'FANZA 商品頁', url: 'https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpb144/'},
   ]};
-  assert.deepEqual(officialPublicSources(official).map(({url}) => url), official.sources.map(({url}) => url));
+  assert.deepEqual(officialPublicSources(official).map(({url}) => url), [official.sources[0].url]);
 });
 
 test('publicWorkDataHref returns the first official data URL and ignores player URLs', () => {

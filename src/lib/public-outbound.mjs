@@ -75,9 +75,8 @@ export function isPublicDataUrl(value) {
   if (/dmm\.co\.jp$/u.test(host) || /dmm\.com$/u.test(host)) {
     if (/^api\.video\.dmm\.co\.jp$/u.test(host) || /\/graphql\b/iu.test(url.pathname)) return false;
     if (/recommend|list\/=\/article/iu.test(url.pathname)) return false;
-    const pathAndQuery = `${url.pathname}${url.search}`;
-    if (/[?&/]cid=/iu.test(pathAndQuery)) return true;
-    // Modern FANZA storefront product pages use /av|amateur/content/?id=
+    // Only verified modern FANZA product pages may be clickable. Classic
+    // www.dmm.co.jp/mono/dvd cid= URLs stay as records, not public hrefs.
     if (/^video\.dmm\.co\.jp$/u.test(host)
       && /\/(?:av|amateur)\/content\/?$/iu.test(url.pathname)
       && url.searchParams.get('id')) {
