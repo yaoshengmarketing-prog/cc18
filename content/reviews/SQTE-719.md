@@ -80,4 +80,4 @@ shortBodyReason: "SQTE-719 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-SQTE-719 由 S-Cute 收錄，出演者千葉優花；來源未列系列名稱。來源檔日期原值為 2026-09-12，日期類型未核實；[商品頁](https://video.dmm.co.jp/av/content/?id=sqte00719)列官方發售日 2026-09-15、官方頁版本片長 110 分鐘，導演欄尚待核實。來源標籤完整原文列於作品資料區；設定依[來源頁](https://cc18.tv/player.php?uuid=6ovds4uSI_&cat=19)，資料判讀見[本站方法](/method/)。
+SQTE-719 由 S-Cute 收錄，出演者千葉優花；來源未列系列名稱。來源檔日期原值為 2026-09-12，日期類型未核實；[商品頁](https://video.dmm.co.jp/av/content/?id=sqte00719)列官方發售日 2026-09-15、FANZA 商品頁配信版片長 111 分鐘，導演欄尚待核實。來源標籤完整原文列於作品資料區；設定依[來源頁](https://cc18.tv/player.php?uuid=6ovds4uSI_&cat=19)，資料判讀見[本站方法](/method/)。

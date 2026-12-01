@@ -82,4 +82,4 @@ shortBodyReason: "秘密邀約與婚姻身份的落差已說明選片理由；�
 
 ## 作品資料與核對
 
-AVSA-455 的本站來源檔日期為 2026-09-05（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=avsa00455)列出官方發售日 2026-09-08、官方頁標示片長 121 分鐘；導演 クリちゃん。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ncZrlWF1m3T&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+AVSA-455 的本站來源檔日期為 2026-09-05（日期類型未核實）。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=avsa00455)列出官方發售日 2026-09-08、FANZA 配信版標示片長 120 分鐘；導演 クリちゃん。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=ncZrlWF1m3T&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

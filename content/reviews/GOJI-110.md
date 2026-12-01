@@ -85,6 +85,6 @@ GOJI-110 也可寫成 GOJI110、goji-110、goji110；這些只是同一番號的
 
 ## 官方資料與出處
 
-[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_1729goji00110)（查核日 2026-11-29）列官方發售日 2026-08-31、官方頁片長 232 分鐘；導演：官方資料尚待核實。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_1729goji00110)（查核日 2026-11-29）列官方發售日 2026-08-31、FANZA 配信版片長 233 分鐘；導演：官方資料尚待核實。
 
 GOJI-110 的本站來源檔日期為 2026-08-31；來源檔未標明這是哪種發行日期。GOJI-110 的原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=yRM8dPHYq1p&cat=19)供核對。 評分方式見[編輯方法](/method/)。

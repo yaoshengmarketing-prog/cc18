@@ -66,7 +66,7 @@ featured: false
 
 ## 作品資料與選片取捨
 
-[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_491alog00032)（查核日 2026-11-29）列官方發售日 2026-09-12、官方頁片長 110 分鐘；導演：官方資料尚待核實。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_491alog00032)（查核日 2026-11-29）列官方發售日 2026-09-12、FANZA 配信版片長 112 分鐘；導演：官方資料尚待核實。
 
 ALOG-032（亦可寫作 ALOG032、alog-032）的來源演員：來源演員欄未列；片商：First Star；來源系列欄未列。來源檔日期：2026-09-12，來源檔日期類型未核實。來源標籤中的設定或規格可輔助篩選；完整來源標籤及原題見作品資料區。資料依 [CC18 作品頁](https://cc18.tv/player.php?uuid=3BIZBBsWD5f&cat=19) 核對，可從[自拍形式](/tags/self-shot/)檢索同題材收錄；編輯判讀方式見[編輯方法](/method/)。
 
