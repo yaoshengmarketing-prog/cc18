@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "EKDV-834",
   "checked_at": "2026-11-29",
-  "title_ja": "「すぐにイっちゃうマ○コでごめんなさい」学校では真面目…黒髪眼鏡な委員長はすぐにヤレてすぐにイク校則違反マ○コ女子 佐々倉ひより",
+  "title_ja": null,
   "performers_ja": [
     "佐々倉ひより"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-10",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-07",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 141,
+      "source": 1
     }
   ],
   "director": "パールライス坂上",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "ekdv834"
+    },
+    {
+      "version": "配信版",
+      "code": "ekdv00834"
     }
   ],
   "sources": [
@@ -36,8 +51,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv834/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

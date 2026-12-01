@@ -28,7 +28,7 @@ selectionScores:
     reason: "來源標題與簡介指向混混佔屋與姊姊代為承受的危機。"
   dataCompleteness:
     score: 5
-    reason: "來源有標題與簡介；商品頁另列官方發售日、120 分鐘片長與導演。"
+    reason: "來源有標題與簡介；商品頁另列官方發售日、DVD 版 120 分鐘與導演。"
   performerDistinctiveness:
     score: 7
     reason: "來源列出一色沙羅，本文只分析本片的設定。"
@@ -72,4 +72,5 @@ featured: false
 
 ## 作品資料與出處
 
-番號 SORA-654；出演者一色沙羅；來源片商山と空/妄想族；來源檔日期 2026-10-31，日期類型未核實。[商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tksora654/)列官方發售日 2026-11-04、官方頁版本片長 120 分鐘、導演ひでモンク。情節依[來源作品頁](https://cc18.tv/player.php?uuid=7XdiP4v0x3T&cat=19)；原始標題與完整標籤見作品資料區。資料判讀方法見[本站說明](/method/)。
+番號 SORA-654；出演者一色沙羅；來源片商山と空/妄想族；來源檔日期 2026-10-31，日期類型未核實。商品頁列官方發售日 2026-11-04、DVD 版 120 分鐘、導演ひでモンク。情節依[來源作品頁](https://cc18.tv/player.php?uuid=7XdiP4v0x3T&cat=19)；原始標題與完整標籤見作品資料區。資料判讀方法見[本站說明](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sora00654)，配信版片長為 124 分鐘。

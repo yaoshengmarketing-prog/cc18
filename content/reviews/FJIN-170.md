@@ -81,6 +81,7 @@ shortBodyReason: "FJIN-170 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=fjin170/)列官方發售日 2026-11-03、官方頁片長 130 分鐘；導演：TOKYO朗マン地下。
+FANZA 商品頁列官方發售日 2026-11-03、DVD 版 130 分鐘；導演：TOKYO朗マン地下。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=fjin00170)，配信版片長為 133 分鐘。
 
 FJIN-170 由funcity/妄想族收錄，出演者：宇佐美翠；來源系列欄記為「無愛想な○○の巨尻お姉さんと1週間フル勃起搾精性活」。來源檔日期原值為 2026-10-31。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=qcesDtzj95l&cat=19)及[本站方法](/method/)可供核對。

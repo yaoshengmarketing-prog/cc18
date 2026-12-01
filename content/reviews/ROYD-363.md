@@ -74,4 +74,5 @@ featured: false
 
 ## 作品資料與出處
 
-ROYD-363 的本站來源檔日期為 2026-10-09（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd363/)列出官方發售日 2026-10-13、官方頁標示片長 130 分鐘；導演 コンニャック神野。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=lrYgEBKkzbr&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+ROYD-363 的本站來源檔日期為 2026-10-09（日期類型未核實）。FANZA 商品頁列出官方發售日 2026-10-13、官方頁標示DVD 版 130 分鐘；導演 コンニャック神野。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=lrYgEBKkzbr&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=royd00363)，配信版片長為 128 分鐘。

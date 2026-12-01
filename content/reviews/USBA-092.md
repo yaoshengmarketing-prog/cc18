@@ -31,7 +31,7 @@ selectionScores:
     reason: "簡介以人物平日形象與不願示人的傾向形成反差，可與同演員家庭壓力題材區分。"
   dataCompleteness:
     score: 6
-    reason: "來源有簡介；既有商品資料列發售日、126 分鐘片長及導演。"
+    reason: "來源有簡介；既有商品資料列發售日、DVD 版 126 分鐘及導演。"
   performerDistinctiveness:
     score: 6
     reason: "真宮しおり的作品可按公開設定辨識"
@@ -80,4 +80,5 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-USBA-092，真宮しおり；來源片商 AVS collector’s，來源與既有商品資料的系列欄均列「Mの衝撃（AVS collector’s）」。來源檔日期 2026-11-07；商品資料列官方發售日 2026-11-10、片長 126 分鐘、導演薄刃紫翠。完整來源標籤見作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)、[商品資料頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=usba092/)；資料判讀方式見[本站方法](/method/)。
+USBA-092，真宮しおり；來源片商 AVS collector’s，來源與既有商品資料的系列欄均列「Mの衝撃（AVS collector’s）」。來源檔日期 2026-11-07；商品資料列官方發售日 2026-11-10、DVD 版 126 分鐘、導演薄刃紫翠。完整來源標籤見作品資料區。[來源作品頁](https://cc18.tv/player.php?uuid=2g7osihv3fq&cat=19)、商品資料頁；資料判讀方式見[本站方法](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=usba00092)，配信版片長為 126 分鐘。

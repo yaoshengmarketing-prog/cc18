@@ -29,7 +29,7 @@ selectionScores:
     reason: "泉莉音作品以拍攝中協商是否接受特定成人企劃為宣傳主軸，來源稱是一次限定的回歸。"
   dataCompleteness:
     score: 6
-    reason: "來源有故事或企劃簡介，但來源日期類型未核實；官方頁標示片長 167 分鐘"
+    reason: "來源有故事或企劃簡介，但來源日期類型未核實；官方頁標示DVD 版 167 分鐘"
   performerDistinctiveness:
     score: 6
     reason: "泉莉音的作品可按公開設定辨識"
@@ -80,4 +80,5 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-CEMD-885 的本站來源檔日期為 2026-09-05（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cemd885/)列出官方發售日 2026-09-08、官方頁標示片長 167 分鐘；導演 アングラ仁（JIN）。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=1htEt6U7oc&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+CEMD-885 的本站來源檔日期為 2026-09-05（日期類型未核實）。FANZA 商品頁列出官方發售日 2026-09-08、官方頁標示DVD 版 167 分鐘；導演 アングラ仁（JIN）。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=1htEt6U7oc&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=cemd00885)，配信版片長為 167 分鐘。

@@ -81,6 +81,7 @@ featured: false
 
 ## 作品資料與核對
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tkbokd322/)列官方發售日 2026-11-11、官方頁片長 130 分鐘；導演：どりかわ。
+FANZA 商品頁列官方發售日 2026-11-11、DVD 版 130 分鐘；導演：どりかわ。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=bokd00322)，配信版片長為 132 分鐘。
 
 番號 BOKD-322（另可搜尋 BOKD322、bokd-322）；來源原題「AV出道 我看起來這樣但其實有雞巴。神樂由良」。來源演員署名：神楽ゆら；片商：僕たち男の娘；系列欄：こう見えてオチンチンついてます；來源檔日期：2026-11-06。來源原文標籤：中出、AV女優片、變性人、女裝‧偽娘、出道作、720p、独占配信、HD、アナルセックス、アナルセックス（男の娘）。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yzapUVXic4c&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-54853/)與[編輯方法](/method/)。

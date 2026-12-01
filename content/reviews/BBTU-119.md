@@ -79,6 +79,7 @@ shortBodyReason: "公開簡介集中描寫九井珠奈緒與群體場面的安�
 
 ## 作品資料與核對
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=bbtu119/)（查核日 2026-11-29）列官方發售日 2026-09-15、官方頁片長 130 分鐘；導演：TENUN。
+FANZA 商品頁（查核日 2026-11-29）列官方發售日 2026-09-15、DVD 版 130 分鐘；導演：TENUN。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=bbtu00119)，配信版片長為 130 分鐘。
 
 番號 BBTU-119（另可搜尋 BBTU119、bbtu-119）；來源原題「乳噴！阿嘿顏巨乳濃精顏射 九井珠奈緒」。來源演員署名：九井珠奈緒；片商：ドグマ；系列欄：ぱいシャ！；來源檔日期：2026-09-12（來源檔日期類型未核實）。來源原文標籤：AV女優片、巨乳、亂交、拘束、噴精、720p、独占配信、HD、ローション・オイル、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=qAorRiwYhcE&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-28563/)與[編輯方法](/method/)。

@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-10-13",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-10",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 137,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 137,
+      "source": 1
     }
   ],
   "director": "アングラ仁（JIN）",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "cemd899"
+    },
+    {
+      "version": "配信版",
+      "code": "cemd00899"
     }
   ],
   "sources": [
@@ -36,6 +51,11 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cemd899/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=cemd00899",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],

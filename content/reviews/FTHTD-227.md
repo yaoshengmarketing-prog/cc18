@@ -67,4 +67,5 @@ FTHTD-227 由夕季千歲出演，來源片商 FALENO TUBE。簡介安排女上�
 
 ## 作品資料與出處
 
-番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期原值 2026-09-27（日期類型未核實）；官方發售日 2026-10-22；官方頁片長 149 分鐘；導演 矢澤レシーブ。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fthtd227/)列有上述官方資料。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 FTHTD-227（FTHTD227、fthtd-227、fthtd227）。來源檔日期原值 2026-09-27（日期類型未核實）；官方發售日 2026-10-22；DVD 版 149 分鐘；導演 矢澤レシーブ。FANZA 商品頁列有上述官方資料。完整原題及來源標籤見作品資料區；設定依[來源作品頁](https://cc18.tv/player.php?uuid=3ZM5yjuww1p&cat=19)。選片資料評分依公開資料評估，不代表觀看品質。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fthtd00227)，配信版片長為 149 分鐘。

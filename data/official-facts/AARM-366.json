@@ -16,6 +16,12 @@
       "label": "官方發售日",
       "value": "2026-09-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-03",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -23,6 +29,11 @@
       "version": "官方頁",
       "minutes": 130,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 128,
+      "source": 1
     }
   ],
   "director": "角脇しげお",
@@ -33,6 +44,10 @@
     {
       "version": "官方頁",
       "code": "aarm366"
+    },
+    {
+      "version": "配信版",
+      "code": "aarm00366"
     }
   ],
   "sources": [
@@ -40,6 +55,11 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=aarm366/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=aarm00366",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],

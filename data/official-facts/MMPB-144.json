@@ -21,6 +21,12 @@
       "label": "官方發售日",
       "value": "2026-11-03",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-31",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -28,6 +34,11 @@
       "version": "官方頁",
       "minutes": 240,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 240,
+      "source": 1
     }
   ],
   "director": "石切橋博士",
@@ -38,6 +49,10 @@
     {
       "version": "官方頁",
       "code": "mmpb144"
+    },
+    {
+      "version": "配信版",
+      "code": "mmpb00144"
     }
   ],
   "sources": [
@@ -45,6 +60,11 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpb144/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mmpb00144",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],

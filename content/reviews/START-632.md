@@ -79,6 +79,7 @@ START-632 的演員是渚戀生，來源片商列 SOD。簡介把工作中的密
 
 ## 作品資料與出處
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1start632/)列官方發售日 2026-10-22、官方頁片長 115 分鐘；導演：コスモアタック渡辺。
+FANZA 商品頁列官方發售日 2026-10-22、DVD 版 115 分鐘；導演：コスモアタック渡辺。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00632)，配信版片長為 116 分鐘。
 
 番號 START-632（START632、start-632、start632）；演員渚戀生；來源片商 SOD；來源未列系列。來源檔日期 2026-09-29。來源原題及完整原文標籤見作品資料區。情節依[來源作品頁](https://cc18.tv/player.php?uuid=kJRMGNBvr9I&cat=19)；詳見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。

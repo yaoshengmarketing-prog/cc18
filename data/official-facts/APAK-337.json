@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "APAK-337",
   "checked_at": "2026-11-29",
-  "title_ja": "中出し肉感マゾ絶頂天使なみ「ダメ！イグイグ！壊してください！」無邪気な坂道系美少女の教え子を鬼ピス激イキ！涙イラマ＆子宮直撃ガクブル絶頂！淫乱絶頂生徒指導 浅海なみ - アダルトDVD・ブルーレイ通販 - FANZA通販",
+  "title_ja": null,
   "performers_ja": [
     "浅海なみ"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-05",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 123,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 124,
+      "source": 1
     }
   ],
   "director": "RK",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "apak337"
+    },
+    {
+      "version": "配信版",
+      "code": "apak00337"
     }
   ],
   "sources": [
@@ -36,8 +51,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=apak337/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

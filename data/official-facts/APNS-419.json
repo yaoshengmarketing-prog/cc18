@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "APNS-419",
   "checked_at": "2026-11-29",
-  "title_ja": "露出願望に憑りつかれた女学生 オマ●コを見られる…と思うほど疼く子宮… 糸井瑠花",
+  "title_ja": null,
   "performers_ja": [
     "糸井瑠花"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-08-25",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-08-22",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 110,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 111,
+      "source": 1
     }
   ],
   "director": "那須之浩",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "apns419"
+    },
+    {
+      "version": "配信版",
+      "code": "apns00419"
     }
   ],
   "sources": [
@@ -36,8 +51,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=apns419/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }
