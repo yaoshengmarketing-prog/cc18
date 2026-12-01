@@ -55,7 +55,7 @@ selectionScores:
     reason: "加班辦公室的上下級關係"
   dataCompleteness:
     score: 7
-    reason: "來源檔記日期與片商；商品頁另列官方發售日、160 分鐘片長與導演。"
+    reason: "來源檔記日期與片商；商品頁另列官方發售日與導演；既有官方頁資料記錄的版本片長為 160 分鐘。"
   performerDistinctiveness:
     score: 7
     reason: "同演員 DSOD-067 是熱瑜伽教室的陌生男子下藥，本片為主管侵擾部下。"
@@ -74,4 +74,6 @@ SMOK-048 的來源把宍戶里帆放在新人部下的位置，場景是加班�
 
 ## 官方資料與出處
 
-SMOK-048 的本站來源檔日期為 2026-10-31，日期類型未核實；[商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tksmok048/)列官方發售日 2026-11-04、官方頁版本片長 160 分鐘、導演ナガセスウィング。原始標題與完整來源標籤保留在作品資料區；人物與情境可由[本站來源頁](https://cc18.tv/player.php?uuid=b8nsy4n8w4O&cat=19)核對。評分方式見[編輯方法](/method/)。
+SMOK-048 的本站來源檔日期為 2026-10-31，日期類型未核實；既有官方頁資料列官方發售日 2026-11-04、既有官方頁版本片長 160 分鐘、導演ナガセスウィング。原始標題與完整來源標籤保留在作品資料區；人物與情境可由[本站來源頁](https://cc18.tv/player.php?uuid=b8nsy4n8w4O&cat=19)核對。評分方式見[編輯方法](/method/)。
+
+[FANZA 配信商品頁](https://video.dmm.co.jp/av/content/?id=smok00048)已核到商品，並列出配信版片長 160 分鐘。

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HUNTC-642",
-  "checked_at": "2026-11-29",
-  "title_ja": "『授業中にどこまでエッチな事できるか勝負しよ』超エッチな小悪魔ヤリマン女子たちが、呑気なおじいちゃん先生の授業だからヤリタイ放題！「何をやってもバレないよ！」と言って授業中にお昼ご飯をかけたエッチなチキンレースを開催！",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [],
   "dates": [
     {
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-10-13",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-09",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 190,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 193,
+      "source": 1
     }
   ],
   "director": "ボルボ中野",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "HUNTC642"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "huntc00642"
     }
   ],
   "sources": [
@@ -34,10 +49,18 @@
       "label": "Hunter 官方作品頁",
       "url": "https://hhh-av.com/works/detail/HUNTC642",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "Hunter",
+  "performers_status": "unlisted"
 }

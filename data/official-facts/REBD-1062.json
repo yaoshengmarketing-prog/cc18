@@ -1,15 +1,23 @@
 {
   "schema_version": 1,
   "id": "REBD-1062",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "Meguri3 楽園の甘い囁き・めぐり",
-  "performers_ja": [],
+  "performers_ja": [
+    "めぐり（藤浦めぐ）"
+  ],
   "dates": [
     {
       "type": "official_release",
       "label": "官方發售日",
       "value": "2026-09-10",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-10",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +25,11 @@
       "version": "官方頁",
       "minutes": 70,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 72,
+      "source": 1
     }
   ],
   "director": "ザック荒井",
@@ -27,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "h_346rebd1062"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "h_346rebd01062"
     }
   ],
   "sources": [
@@ -34,10 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_346rebd1062/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_346rebd01062",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "REbecca",
+  "performers_status": "listed"
 }

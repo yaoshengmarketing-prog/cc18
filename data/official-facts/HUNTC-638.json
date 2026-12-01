@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HUNTC-638",
-  "checked_at": "2026-11-29",
-  "title_ja": "ボクも今日からSEX部！去年まで女子校だった学校に編入したらクラスで男子はボク１人！！放課後の SEX練習はボクのチ○ポ必須！童貞だったボクが部活動のおかげですっかりヤリチンに！",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [],
   "dates": [
     {
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-18",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 190,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 187,
+      "source": 1
     }
   ],
   "director": "ボルボ中野",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "HUNTC638"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "huntc00638"
     }
   ],
   "sources": [
@@ -34,10 +49,18 @@
       "label": "Hunter 官方作品頁",
       "url": "https://hhh-av.com/works/detail/HUNTC638",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "Hunter",
+  "performers_status": "unlisted"
 }
