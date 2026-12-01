@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "movie_id": "ABF-399",
+  "generated_at": "2026-11-30T08:45:11.479Z",
+  "source_snapshot_hash": "sha256:630bd62c7f56e6ba9d13f66e860f65019f42db52cd54f4c54ce8ff953cb651f2",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "依三種角色情境挑本作；依密室邀約或不同對手的組合，分別對照 ABF-403 與 ABF-383。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以三段獨立角色設定串連同一外觀題材。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ABF-383",
+      "relation_type": "same_performer",
+      "reason": "同樣由涼森玲夢出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "涼森玲夢"
+      ],
+      "contrast_signals": [
+        "月刊ハメ撮り",
+        "自拍形式"
+      ]
+    },
+    {
+      "movie_id": "ABF-403",
+      "relation_type": "same_performer",
+      "reason": "同樣由涼森玲夢出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "涼森玲夢"
+      ],
+      "contrast_signals": [
+        "ゼロ距離で痴女られる密室シチュエーション",
+        "素人企劃"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作公開設定包含哪三種角色？",
+    "它與 ABF-403、ABF-383 的三段企劃各有什麼選片差異？"
+  ]
+}
