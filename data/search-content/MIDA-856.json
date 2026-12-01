@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIDA-856",
+  "generated_at": "2026-12-01T01:43:49.515Z",
+  "source_snapshot_hash": "sha256:ee3d00d4e098b2441583b2eacf3ed578ec4b50bfc86de76e0316376d17873e97",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "偏好泡泡浴服務場景與潤滑液企劃，可先查本作；偏好有家庭角色關係前提的角色扮演，可先查 MIDA-781。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開資料以服務場景和潤滑液設定介紹本作；實際呈現方式未據此判定。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIDA-781",
+      "relation_type": "same_performer",
+      "reason": "同樣由奥井千晴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "奥井千晴"
+      ],
+      "contrast_signals": [
+        "奧井千晴",
+        "角色扮演"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的公開設定是什麼？",
+    "它與同演員的 MIDA-781 差在哪裡？",
+    "來源檔日期與官方日本發售日如何區分？"
+  ]
+}

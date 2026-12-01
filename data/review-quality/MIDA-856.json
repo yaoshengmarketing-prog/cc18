@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-856",
+  "review_sha256": "968dc739f8ac0fff5d63a5a8ea8739c48415b4d427b79b723c234754e952cd88",
+  "selected_thesis": "本作的公開設定集中在泡泡浴服務場景與潤滑液；MIDA-781 則以家庭角色關係和角色扮演建立前提。想按場景挑片可先看本作，想按人物關係挑片可先查 MIDA-781。",
+  "title_basis": {
+    "performer": "奥井千晴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "奥井千晴",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "奥井千晴",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從服務場景與人物關係的差別，選擇奥井千晴的作品",
+    "source_keywords": [
+      "奥井千晴",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列出泡泡浴服務企劃、潤滑液相關類型、奥井千晴、日本發售日與 DVD 片長。",
+      "supports": "本作以泡泡浴場景作為明確的事前選片線索；版本資料可與來源檔日期分開列示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供的 MIDA-781 關聯作品快照列出同演員，並描述家庭角色關係、角色扮演及主觀視角設定。",
+      "supports": "兩部可比較的差別是公開設定的切入點，並非成片品質或故事密度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供的 MIDA-856 來源快照記錄來源檔日期為 2026 年 11 月 13 日；MOODYZ 官方頁列日本發售日為 11 月 17 日，系列欄未列名稱。",
+      "supports": "兩個日期須依資料來源與日期類型分列；不能據此建立官方系列或推定配信日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案中的保證或效果當成實際觀看結論。",
+    "未推測鏡位、聲音、節奏、演出表現或故事密度。",
+    "未將 MIDA-781 與本作稱為同一官方系列，也未以番號推定前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
