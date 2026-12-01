@@ -1,4 +1,4 @@
-﻿---
+---
 import {displayOverrideFor} from '../lib/display-overrides';
 import type {Review} from '../lib/reviews';
 import {formatDate} from '../lib/reviews';
@@ -51,16 +51,22 @@ const slashDate = (value: string) => value.replaceAll('-', '/');
 const fetchStatus = official?.fetch_status ?? (official ? 'read' : null);
 const officialUnread = !official || fetchStatus === 'unreadable';
 const officialMissingLabel = official ? '未能讀取官方頁' : '尚未核對官方頁';
-const officialDates = review.data.officialDvdReleaseDate
+const overrideOfficialRelease = displayOverrideFor(review.data.id)?.official_release;
+const officialDates = (official?.dates ?? []).length
+  ? (official?.dates ?? []).map((item) => ({label: item.label, value: slashDate(item.value)}))
+  : overrideOfficialRelease
+  ? [{label: '官方發售日', value: slashDate(overrideOfficialRelease)}]
+  : review.data.officialDvdReleaseDate
   ? [{label: '日本 DVD 發售日', value: formatDate(review.data.officialDvdReleaseDate)}]
-  : (official?.dates ?? []).map((item) => ({label: item.label, value: slashDate(item.value)}));
+  : [];
 const officialDateFallback = officialUnread
   ? [{label: '官方發售日', value: officialMissingLabel}]
   : official && !official.dates.length
     ? [{label: '官方發售日', value: '官方頁未列'}]
     : [];
 const displayedOfficialDates = officialDates.length ? officialDates : officialDateFallback;
-const siteDateDiffers = Boolean(official?.dates.length) && !official!.dates.some((item) => item.value === review.data.releaseDate.toISOString().slice(0, 10));
+const siteDateDiffers = Boolean(overrideOfficialRelease || official?.dates.length) && ![overrideOfficialRelease, ...(official?.dates ?? []).map((item) => item.value)].includes(review.data.releaseDate.toISOString().slice(0, 10));
+const hasEditedSourceTitle = Boolean(displayOverrideFor(review.data.id)?.source_title);
 const displayedPerformerNames = performers.length
   ? performers.map((item) => item.primary_display_name)
   : review.data.actress;
@@ -155,9 +161,9 @@ const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.
     </div>
   )}
   <details class="source-record" id="source-record" data-nosnippet>
-    <summary>查看 CC18 原始標題與公開簡介</summary>
+    <summary>{hasEditedSourceTitle ? '查看 CC18 編輯標題與公開簡介' : '查看 CC18 原始標題與公開簡介'}</summary>
     <div>
-      <p><b>原始標題</b>{displayOverrideFor(review.data.id)?.source_title ?? source?.title ?? review.data.sourceTitle}</p>
+      <p><b>{hasEditedSourceTitle ? '編輯標題' : '原始標題'}</b>{displayOverrideFor(review.data.id)?.source_title ?? source?.title ?? review.data.sourceTitle}</p>
       {source?.description && <p><b>公開簡介</b>{displayOverrideFor(review.data.id)?.source_description ?? source.description}</p>}
     </div>
   </details>

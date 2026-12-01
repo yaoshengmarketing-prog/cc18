@@ -115,6 +115,9 @@ for (const movieId of candidates) {
         if (preflight.code !== 0) throw new Error(`${movieId}: source publication preflight failed before media generation`);
         sourcePreflightPassed = true;
         work.stages.push({stage: 'source_preflight', status: 'passed'});
+        const officialFacts = await run('scripts/canary/ensure-official-facts.mjs', [movieId]);
+        if (officialFacts.code !== 0) throw new Error(`${movieId}: OFFICIAL_FACTS_MISSING before media generation`);
+        work.stages.push({stage: 'official_facts_preflight', status: 'passed'});
       }
       const existing = await store.findJob({movieId, stage});
       if (existing?.status === 'completed') {

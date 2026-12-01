@@ -5,7 +5,7 @@ const validDate = (value) => {
   return parsed.getUTCFullYear() === year && parsed.getUTCMonth() === month - 1 && parsed.getUTCDate() === day;
 };
 
-export function resolvePublicWorkDate(sourceDate, facts, catalogCode) {
+export function resolvePublicWorkDate(sourceDate, facts, catalogCode, overrideDate = null) {
   const official = facts?.fetch_status === 'read' && facts.id === catalogCode
     ? facts.dates?.find((item) => (
       ['official_release', 'dvd_release'].includes(item.type)
@@ -14,6 +14,10 @@ export function resolvePublicWorkDate(sourceDate, facts, catalogCode) {
       && validDate(facts.sources[item.source].checked_at)
     ))
     : null;
+  if (validDate(overrideDate)) {
+    if (official && official.value !== overrideDate) throw new Error(`${catalogCode}: official release override disagrees with official facts`);
+    return {release_date: overrideDate, date_source: 'official_release'};
+  }
   if (official) return {release_date: official.value, date_source: 'official_release'};
   return {release_date: validDate(sourceDate) ? sourceDate : null, date_source: 'source_record'};
 }
