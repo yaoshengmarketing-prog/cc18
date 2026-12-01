@@ -28,7 +28,7 @@ selectionScores:
     reason: "簡介明確指出害怕兒子獨立的母親的前提。"
   dataCompleteness:
     score: 6
-    reason: "來源有標題與簡介；FANZA 商品頁另列官方發售日、片長與導演。"
+    reason: "來源有標題與簡介；FANZA 商品頁另列官方發售日、配信版片長 122 分鐘與導演。"
   performerDistinctiveness:
     score: 5
     reason: "站內缺少足以核對的同演員對照。"
@@ -73,7 +73,8 @@ KSBJ-445 收錄平岡里枝子，片商為ksb企画/エマニエル。平岡里�
 
 ## 資料與出處
 
-番號 KSBJ-445；演員：平岡里枝子；片商：ksb企画/エマニエル。本站來源檔記載日期為 2026-09-12，未註明日期類型；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ksbj445/)另列官方發售日 2026-09-15、官方頁片長 121 分鐘、導演 NAGARE。來源系列欄為「息子に色仕掛けをする淫母」，未以番號推定其他集數。原題與完整來源標籤留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=b08seCrKScm&cat=19)核對。
+番號 KSBJ-445；演員：平岡里枝子；片商：ksb企画/エマニエル。本站來源檔記載日期為 2026-09-12，未註明日期類型；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=ksbj00445)另列官方發售日 2026-09-15、配信版片長 122 分鐘、導演 NAGARE。
+既有官方頁資料記錄的版本片長為 121 分鐘。來源系列欄為「息子に色仕掛けをする淫母」，未以番號推定其他集數。原題與完整來源標籤留在作品資料區，可由[來源頁](https://cc18.tv/player.php?uuid=b08seCrKScm&cat=19)核對。
 
 ## 適合與取捨
 

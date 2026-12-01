@@ -29,7 +29,7 @@ selectionScores:
     reason: "波多野結衣這部作品以訪談為公開形式，來源宣稱要藉此介紹她的另一面。"
   dataCompleteness:
     score: 6
-    reason: "簡介可確認設定；FANZA 商品頁列出官方發售日、片長與導演，本站來源檔日期類型未明。"
+    reason: "簡介可確認設定；FANZA 商品頁列出官方發售日、配信版片長 125 分鐘與導演，本站來源檔日期類型未明。"
   performerDistinctiveness:
     score: 6
     reason: "波多野結衣為來源列名的出演者；本篇只比較其公開設定"
@@ -80,4 +80,5 @@ shortBodyReason: "MKON-149 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-MKON-149 由かぐや姫pt/妄想族收錄，出演者：波多野結衣；來源系列欄記為「AV女優 ○○とは？」。本站來源檔記錄日期為 2026-09-19，未標明日期類型；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkon149/)另列官方發售日 2026-09-22、官方頁片長 122 分鐘、導演川野流。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=B_hMB4i0u5p&cat=19)及[本站方法](/method/)可供核對。
+MKON-149 由かぐや姫pt/妄想族收錄，出演者：波多野結衣；來源系列欄記為「AV女優 ○○とは？」。本站來源檔記錄日期為 2026-09-19，未標明日期類型；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=mkon00149)另列官方發售日 2026-09-22、配信版片長 125 分鐘、導演川野流。
+既有官方頁資料記錄的版本片長為 122 分鐘。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=B_hMB4i0u5p&cat=19)及[本站方法](/method/)可供核對。

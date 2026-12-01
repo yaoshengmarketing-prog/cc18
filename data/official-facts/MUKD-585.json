@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-585",
+  "dates": [
+    {
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-09-15",
+      "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-11",
+      "source": 0
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 127,
+      "source": 0
+    }
+  ],
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "mukd00585"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "checked_at": "2026-12-01",
+  "fetch_status": "read",
+  "title_ja": null,
+  "withheld_fields": [
+    "title_ja"
+  ],
+  "maker": "無垢",
+  "performers_ja": [
+    "湯浅紬"
+  ],
+  "performers_status": "listed",
+  "director": null,
+  "director_status": "unlisted",
+  "series": null,
+  "series_status": "unlisted",
+  "pending": []
+}
