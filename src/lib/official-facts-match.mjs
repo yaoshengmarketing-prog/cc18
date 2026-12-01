@@ -28,13 +28,25 @@ export function normalizeCatalogCode(code) {
   return c;
 }
 
+// DMM/FANZA cids commonly zero-pad the trailing number (pppe00453, 1dldss00528, 1sw01065).
+// Unpadding must not create a match across a different numeric value (pppe4530 != PPPE-453)
+// or leftover series letters (1sdam067 != DAM-067).
+export function unpadCatalogNumber(code) {
+  const match = String(code ?? '').match(/^([a-z]+)0*([0-9]+)([a-z]*)$/u);
+  if (!match) return {base: String(code ?? ''), suffix: ''};
+  return {base: `${match[1]}${Number(match[2])}`, suffix: match[3]};
+}
+
 export function catalogCodeMatchesWork(workId, code) {
   const key = compactCatalog(workId);
   const normalized = normalizeCatalogCode(code);
   if (!key || !normalized) return false;
   if (normalized === key) return true;
   if (normalized.startsWith(key) && EDITION_SUFFIX.test(normalized.slice(key.length))) return true;
-  return false;
+  const work = unpadCatalogNumber(key);
+  const catalog = unpadCatalogNumber(normalized);
+  if (!work.base || work.base !== catalog.base) return false;
+  return catalog.suffix === work.suffix || EDITION_SUFFIX.test(catalog.suffix);
 }
 
 export function collectCatalogCodes(facts) {

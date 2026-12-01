@@ -19,6 +19,22 @@ test('tight catalog matching rejects neighboring series prefixes', () => {
   assert.equal(catalogCodeMatchesWork('AVK-018', '55davk018'), false);
 });
 
+test('zero-padded FANZA cids still tightly match the site work id', () => {
+  assert.equal(catalogCodeMatchesWork('PPPE-453', 'pppe00453'), true);
+  assert.equal(catalogCodeMatchesWork('DLDSS-528', '1dldss00528'), true);
+  assert.equal(catalogCodeMatchesWork('SW-1065', '1sw01065'), true);
+  assert.equal(catalogCodeMatchesWork('WAAA-706', 'waaa00706'), true);
+  assert.equal(catalogCodeMatchesWork('SDNM-565', '1sdnm00565'), true);
+  assert.equal(catalogCodeMatchesWork('CEAD-763', 'cead00763'), true);
+  assert.equal(catalogCodeMatchesWork('MFCI-001', 'mfci001'), true);
+  assert.equal(catalogCodeMatchesWork('THPA-16', 'thpa00016'), true);
+  assert.equal(catalogCodeMatchesWork('PPPE-453', 'pppe4530'), false);
+  assert.equal(catalogCodeMatchesWork('PPPE-453', 'pppe0004530'), false);
+  assert.equal(catalogCodeMatchesWork('DAM-067', '1sdam067'), false);
+  assert.equal(catalogCodeMatchesWork('RT-039', 'dvrt039'), false);
+});
+
+
 test('JA/ZH performer and title variants still count as a match', () => {
   assert.equal(namesMatch('十川亞里沙', '十川ありさ'), true);
   assert.equal(namesMatch('十川亞里沙', '十川亜里沙'), true);

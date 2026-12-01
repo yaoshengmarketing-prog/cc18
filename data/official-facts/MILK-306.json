@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MILK-306",
-  "checked_at": "2026-11-29",
-  "title_ja": "【FANZA限定】『先生だけに本当の私を見せてあげる』 性癖がバグってる今時J系と先生のいけない関係 天羽りりか チェキ付き",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [
     "天羽りりか"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-03",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-03",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -22,13 +28,17 @@
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "h_1240milk306tk"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "h_1240milk00306"
     }
   ],
   "sources": [
@@ -36,11 +46,18 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1240milk306tk/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "MILK",
+  "performers_status": "listed",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

@@ -81,4 +81,4 @@ featured: false
 
 ### 作品資料與出處
 
-番號 BIJN-290；來源檔日期 2026-10-31（日期類型未核實）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tkbijn290/)列官方發售日 2026-11-04、官方頁所列版本片長 114 分鐘，導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=iBUAWPNt5f&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 BIJN-290；來源檔日期 2026-10-31（日期類型未核實）；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=bijn00290)列官方發售日 2026-11-04、官方頁所列版本片長 114 分鐘，導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=iBUAWPNt5f&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

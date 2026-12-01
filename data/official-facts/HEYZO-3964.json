@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HEYZO-3964",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": null,
   "performers_ja": [],
   "dates": [],
@@ -12,11 +12,6 @@
   "series_status": "pending",
   "catalog_codes": [],
   "sources": [
-    {
-      "label": "FANZA 公開前端 API（查無）",
-      "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
     {
       "label": "FANZA 商品頁候選（查無：heyzo03964）",
       "url": "https://video.dmm.co.jp/av/content/?id=heyzo03964",
@@ -36,6 +31,11 @@
       "label": "FANZA 商品頁候選（查無：heyzo_hd_03964）",
       "url": "https://video.dmm.co.jp/av/content/?id=heyzo_hd_03964",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA GraphQL（未能讀取對應商品）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [
@@ -47,5 +47,5 @@
     "series"
   ],
   "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：heyzo03964、heyzo3964、1heyzo03964、heyzo_hd_03964；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：heyzo03964、heyzo3964、1heyzo03964、heyzo_hd_03964、1heyzo3964、h_118heyzo3964、118heyzo3964、h_019heyzo3964、h_047heyzo3964、h_113heyzo3964、h_173heyzo3964、h_346heyzo3964、h_458heyzo3964、h_491heyzo3964、h_1240heyzo3964、h_1495heyzo3964、h_1515heyzo3964、h_1605heyzo3964、h_1650heyzo3964、h_1729heyzo3964、h_1732heyzo3964、h_1745heyzo3964、h_1753heyzo3964、h_1819heyzo3964、h_021heyzo3964、h_068heyzo3964、h_086heyzo3964、h_139heyzo3964、h_237heyzo3964、h_460heyzo3964、h_1133heyzo3964、2heyzo3964、7heyzo3964、9heyzo3964、13heyzo3964、24heyzo3964、41heyzo3964、48heyzo3964、57heyzo3964、59heyzo3964、125heyzo3964、140heyzo3964、433heyzo3964、h_118heyzo03964、118heyzo03964、h_019heyzo03964、h_047heyzo03964、h_113heyzo03964、h_173heyzo03964、h_346heyzo03964、h_458heyzo03964、h_491heyzo03964、h_1240heyzo03964、h_1495heyzo03964、h_1515heyzo03964、h_1605heyzo03964、h_1650heyzo03964、h_1729heyzo03964、h_1732heyzo03964、h_1745heyzo03964、h_1753heyzo03964、h_1819heyzo03964、h_021heyzo03964、h_068heyzo03964、h_086heyzo03964、h_139heyzo03964、h_237heyzo03964、h_460heyzo03964、h_1133heyzo03964、2heyzo03964、7heyzo03964、9heyzo03964、13heyzo03964、24heyzo03964、41heyzo03964、48heyzo03964、57heyzo03964、59heyzo03964、125heyzo03964、140heyzo03964、433heyzo03964"
 }

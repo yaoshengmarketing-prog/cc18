@@ -18,6 +18,12 @@
       "label": "官方配信開始日",
       "value": "2026-11-06",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-12-01",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -25,23 +31,37 @@
       "version": "官方頁",
       "minutes": 175,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 179,
+      "source": 1
     }
   ],
-  "director": null,
-  "director_status": "pending",
-  "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "director": "真咲南朋",
+  "director_status": "listed",
+  "series": "「これでも私は上司ですー。」",
+  "series_status": "listed",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "1dldss00584"
+    }
+  ],
   "sources": [
     {
       "label": "DAHLIA 官方作品頁",
       "url": "https://dahlia-av.jp/works/dldss584/",
       "checked_at": "2026-12-01"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1dldss00584",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "DAHLIA",
+  "performers_status": "listed"
 }

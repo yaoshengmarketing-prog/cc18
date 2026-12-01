@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "THPA-16",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": null,
   "performers_ja": [],
   "dates": [],
@@ -12,11 +12,6 @@
   "series_status": "pending",
   "catalog_codes": [],
   "sources": [
-    {
-      "label": "FANZA 公開前端 API（查無）",
-      "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
     {
       "label": "FANZA 商品頁候選（查無：thpa00016）",
       "url": "https://video.dmm.co.jp/av/content/?id=thpa00016",
@@ -36,6 +31,11 @@
       "label": "FANZA 商品頁候選（查無：THPA-16）",
       "url": "https://video.dmm.co.jp/av/content/?id=THPA-16",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA GraphQL（未能讀取對應商品）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [
@@ -47,5 +47,5 @@
     "series"
   ],
   "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：thpa00016、thpa16、1thpa00016、THPA-16；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：thpa00016、thpa16、1thpa00016、thpa、1thpa16、h_118thpa16、118thpa16、h_019thpa16、h_047thpa16、h_113thpa16、h_173thpa16、h_346thpa16、h_458thpa16、h_491thpa16、h_1240thpa16、h_1495thpa16、h_1515thpa16、h_1605thpa16、h_1650thpa16、h_1729thpa16、h_1732thpa16、h_1745thpa16、h_1753thpa16、h_1819thpa16、h_021thpa16、h_068thpa16、h_086thpa16、h_139thpa16、h_237thpa16、h_460thpa16、h_1133thpa16、2thpa16、7thpa16、9thpa16、13thpa16、24thpa16、41thpa16、48thpa16、57thpa16、59thpa16、125thpa16、140thpa16、433thpa16、h_118thpa00016、118thpa00016、h_019thpa00016、h_047thpa00016、h_113thpa00016、h_173thpa00016、h_346thpa00016、h_458thpa00016、h_491thpa00016、h_1240thpa00016、h_1495thpa00016、h_1515thpa00016、h_1605thpa00016、h_1650thpa00016、h_1729thpa00016、h_1732thpa00016、h_1745thpa00016、h_1753thpa00016、h_1819thpa00016、h_021thpa00016、h_068thpa00016、h_086thpa00016、h_139thpa00016、h_237thpa00016、h_460thpa00016、h_1133thpa00016、2thpa00016、7thpa00016、9thpa00016、13thpa00016、24thpa00016、41thpa00016、48thpa00016、57thpa00016、59thpa00016、125thpa00016、140thpa00016、433thpa00016"
 }

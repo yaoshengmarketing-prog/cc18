@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DLDSS-541",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "娼婦 今夜、私は最も醜い男に抱かれますー。 美乃すずめ",
   "performers_ja": [
     "美乃すずめ"
@@ -18,6 +18,12 @@
       "label": "官方配信開始日",
       "value": "2026-08-13",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-03",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -25,23 +31,37 @@
       "version": "官方頁",
       "minutes": 150,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 153,
+      "source": 1
     }
   ],
-  "director": null,
-  "director_status": "pending",
-  "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "director": "太宰珍歩",
+  "director_status": "listed",
+  "series": "娼婦 今夜、私は最も醜い男に抱かれますー。",
+  "series_status": "listed",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "1dldss00541"
+    }
+  ],
   "sources": [
     {
       "label": "DAHLIA 官方作品頁",
       "url": "https://dahlia-av.jp/works/dldss541/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1dldss00541",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "DAHLIA",
+  "performers_status": "listed"
 }

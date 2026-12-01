@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "GAREA-627",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": "せりあ",
   "performers_ja": [],
   "dates": [
@@ -20,26 +20,28 @@
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "FANZA CID garea627 對碼品番",
       "code": "GAREA-627"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "garea627"
     }
   ],
   "sources": [
     {
       "label": "FANZA 商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=garea627",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja",
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "G-AREA",
+  "performers_status": "unlisted"
 }

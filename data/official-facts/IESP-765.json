@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "IESP-765",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "天音るな 子作り新婚生活",
   "performers_ja": [
     "天音るな"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-03",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-02",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -22,13 +28,17 @@
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "1iesp765"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "1iesp00765"
     }
   ],
   "sources": [
@@ -36,11 +46,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1iesp765/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1iesp00765",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "アイエナジー",
+  "performers_status": "listed"
 }

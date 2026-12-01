@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "RT-039",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": null,
   "performers_ja": [],
   "dates": [],
@@ -12,11 +12,6 @@
   "series_status": "pending",
   "catalog_codes": [],
   "sources": [
-    {
-      "label": "FANZA 公開前端 API（查無）",
-      "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
     {
       "label": "FANZA 商品頁候選（查無：rt00039）",
       "url": "https://video.dmm.co.jp/av/content/?id=rt00039",
@@ -31,6 +26,11 @@
       "label": "FANZA 商品頁候選（查無：1rt00039）",
       "url": "https://video.dmm.co.jp/av/content/?id=1rt00039",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA GraphQL（未能讀取對應商品）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [
@@ -42,5 +42,5 @@
     "series"
   ],
   "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：rt00039、rt039、1rt00039；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：rt00039、rt039、1rt00039、1rt039、h_118rt039、118rt039、h_019rt039、h_047rt039、h_113rt039、h_173rt039、h_346rt039、h_458rt039、h_491rt039、h_1240rt039、h_1495rt039、h_1515rt039、h_1605rt039、h_1650rt039、h_1729rt039、h_1732rt039、h_1745rt039、h_1753rt039、h_1819rt039、h_021rt039、h_068rt039、h_086rt039、h_139rt039、h_237rt039、h_460rt039、h_1133rt039、2rt039、7rt039、9rt039、13rt039、24rt039、41rt039、48rt039、57rt039、59rt039、125rt039、140rt039、433rt039、rt39、1rt39、h_118rt39、118rt39、h_019rt39、h_047rt39、h_113rt39、h_173rt39、h_346rt39、h_458rt39、h_491rt39、h_1240rt39、h_1495rt39、h_1515rt39、h_1605rt39、h_1650rt39、h_1729rt39、h_1732rt39、h_1745rt39、h_1753rt39、h_1819rt39、h_021rt39、h_068rt39、h_086rt39、h_139rt39、h_237rt39、h_460rt39、h_1133rt39、2rt39、7rt39、9rt39、13rt39、24rt39、41rt39、48rt39、57rt39、59rt39、125rt39、140rt39、433rt39、h_118rt00039、118rt00039、h_019rt00039、h_047rt00039、h_113rt00039、h_173rt00039、h_346rt00039、h_458rt00039、h_491rt00039、h_1240rt00039、h_1495rt00039、h_1515rt00039、h_1605rt00039、h_1650rt00039、h_1729rt00039、h_1732rt00039、h_1745rt00039、h_1753rt00039、h_1819rt00039、h_021rt00039、h_068rt00039、h_086rt00039、h_139rt00039、h_237rt00039、h_460rt00039、h_1133rt00039、2rt00039、7rt00039、9rt00039、13rt00039、24rt00039、41rt00039、48rt00039、57rt00039、59rt00039、125rt00039、140rt00039、433rt00039"
 }
