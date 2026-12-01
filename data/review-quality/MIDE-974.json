@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "MIDE-974",
+  "review_sha256": "99e1ae99197c167df3eaf78819448c8ae0358edd6cf560a30380c13510cfec10",
+  "selected_thesis": "MIDE-974 的公開設定以認識新人石川澪為起點；同演員的 MIDA-837 則先建立戀人關係與觀眾的主觀視點。兩部適合不同的選片需求。",
+  "title_basis": {
+    "performer": "石川澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石川澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "新人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石川澪",
+    "presentation_feature": "新人",
+    "editorial_judgment": "以片商公開設定比較石川澪的新人介紹與戀人企劃，說明觀眾進入作品的起點如何不同。",
+    "source_keywords": [
+      "石川澪",
+      "新人",
+      "美少女設定",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDE974",
+      "signal": "官方標題標示新人出道，簡介以「普通」的大學生形象介紹石川澪。",
+      "supports": "本作的宣傳重心是讓觀眾認識新人；「普通」是片商的呈現方式，不能當成已核實的個人經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDA837",
+      "signal": "官方簡介設定戀人關係，並明列全片採主觀視角。",
+      "supports": "同演員作品提供了具體對照：觀眾先接受既定的伴侶關係與視點，而非從新人介紹進入。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://moodyz.com/works/detail/MIDE974",
+      "signal": "官方列出 2021 年 10 月 5 日發售；DVD 與 Blu-ray 各 210 分鐘，系列欄未列名稱。",
+      "supports": "可核對本作的發售與版本資料；兩部作品不據此稱為同一官方系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳中的大學生形象當成石川澪已核實的個人經歷。",
+    "不由「巨星原石」等宣傳語推論成片品質或日後地位。",
+    "不推測畫面、表演、聲音或實際節奏。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
