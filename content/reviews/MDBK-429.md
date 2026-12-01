@@ -73,4 +73,5 @@ bazooka 收錄天馬唯、南日菜乃、桜ゆの的 MDBK-429 以三位貓咪�
 
 ## 作品資料與出處
 
-番號 MDBK-429；來源檔日期 2026-09-05（日期類型未核實）；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mdbk429/)列官方發售日 2026-09-08、官方頁所列版本片長 150 分鐘，導演 K太郎。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=iBdwUWHXMat&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 MDBK-429；來源檔日期 2026-09-05（日期類型未核實）；FANZA 商品頁列官方發售日 2026-09-08、DVD 版 150 分鐘，導演 K太郎。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=iBdwUWHXMat&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mdbk00429)，配信版片長為 151 分鐘。

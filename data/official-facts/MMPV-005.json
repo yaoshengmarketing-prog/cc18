@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MMPV-005",
   "checked_at": "2026-11-29",
-  "title_ja": "顔シコ！顔面ドアップ誘惑主観 イキ顔ガン見が大好きな松井さんに軽蔑＆罵倒されながら愛でられたい 松井日奈子",
+  "title_ja": null,
   "performers_ja": [
     "松井日奈子"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-15",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-12",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 123,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 122,
+      "source": 1
     }
   ],
   "director": "DJジャム",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "mmpv005"
+    },
+    {
+      "version": "配信版",
+      "code": "mmpv00005"
     }
   ],
   "sources": [
@@ -36,8 +51,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mmpv005/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

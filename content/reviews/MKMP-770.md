@@ -90,4 +90,5 @@ MKMP-770 是million收錄乙愛麗絲的作品。來源以乙愛麗絲參與既�
 
 若要接著查找乙愛麗絲的本站收錄，可從[乙愛麗絲作品頁](/actresses/cc18-tv-actor-25796/)按來源日期對照；本篇的判斷仍以 MKMP-770 的簡介為準。
 
-MKMP-770（MKMP770；mkmp-770）由million收錄乙愛麗絲；來源檔記錄日期為 2026-11-07；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkmp770/)列發售日為 2026-11-10、片長 120 分鐘、導演為小松セブンティーン。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=uAy9mlXx99O&cat=19)、[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mkmp770/)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+MKMP-770（MKMP770；mkmp-770）由million收錄乙愛麗絲；來源檔記錄日期為 2026-11-07；FANZA 商品頁列發售日為 2026-11-10、DVD 版 120 分鐘、導演為小松セブンティーン。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=uAy9mlXx99O&cat=19)、FANZA 商品頁及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mkmp00770)，配信版片長為 125 分鐘。

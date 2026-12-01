@@ -87,4 +87,5 @@ selectionScores:
 
 若要接著查找七海那美的本站收錄，可從[七海那美作品頁](/actresses/cc18-tv-actor-30106/)按來源日期對照；本篇的判斷仍以 ROYD-353 的簡介為準。
 
-ROYD-353（ROYD353；royd-353）由ロイヤル收錄七海那美；來源檔記錄日期為 2026-09-25；[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd353/)列發售日為 2026-09-29、片長 140 分鐘、導演為コンニャック神野。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=sbliiXmWx9Z&cat=19)、[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd353/)及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+ROYD-353（ROYD353；royd-353）由ロイヤル收錄七海那美；來源檔記錄日期為 2026-09-25；FANZA 商品頁列發售日為 2026-09-29、DVD 版 140 分鐘、導演為コンニャック神野。來源系列原文見本頁資料區。完整原題與來源標籤見作品資料區。資料依[來源作品頁](https://cc18.tv/player.php?uuid=sbliiXmWx9Z&cat=19)、FANZA 商品頁及本站收錄紀錄整理；評分衡量公開資料的可辨識程度，依公開資料評估，不代表觀看品質。判讀方式見[編輯方法](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=royd00353)，配信版片長為 137 分鐘。

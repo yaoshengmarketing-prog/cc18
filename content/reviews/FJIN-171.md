@@ -55,7 +55,7 @@ selectionScores:
     reason: "做清潔代行的男主角到府應門，遇見昔日欺負他的青梅竹馬，舊怨轉向報復。"
   dataCompleteness:
     score: 7
-    reason: "來源有簡介和基本資料；官方頁列片長 125 分鐘。"
+    reason: "來源有簡介和基本資料；DVD 版 125 分鐘。"
   performerDistinctiveness:
     score: 7
     reason: "有站內對照作品。"
@@ -79,7 +79,7 @@ FJIN-171 是 funcity/妄想族 收錄天馬唯的作品。做清潔代行的男�
 
 ## 作品資料與出處
 
-番號 FJIN-171（FJIN171、fjin-171）；演員：天馬唯；片商：funcity/妄想族。系列原名見作品資料區。本站來源檔日期 2026-10-31，與官方發售日 2026-11-03 分列；官方頁列片長 125 分鐘，導演ひむろっく。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=cPFl7bn1Zdt&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。
+番號 FJIN-171（FJIN171、fjin-171）；演員：天馬唯；片商：funcity/妄想族。系列原名見作品資料區。本站來源檔日期 2026-10-31，與官方發售日 2026-11-03 分列；DVD 版 125 分鐘，導演ひむろっく。來源原題及完整標籤見作品資料區。依[來源作品頁](https://cc18.tv/player.php?uuid=cPFl7bn1Zdt&cat=19)及本站紀錄整理；方法見[編輯方法](/method/)。
 
 ## 適合與不適合
 
@@ -90,4 +90,5 @@ FJIN-171 是 funcity/妄想族 收錄天馬唯的作品。做清潔代行的男�
 
 四項分數依公開資料評估，不代表觀看品質。
 
-官方欄位見[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=fjin171/)（2026-11-29 查核）。
+官方欄位見FANZA 商品頁（2026-11-29 查核）。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=fjin00171)，配信版片長為 126 分鐘。

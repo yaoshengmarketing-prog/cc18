@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-10-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-22",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 149,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 149,
+      "source": 1
     }
   ],
   "director": "矢澤レシーブ",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "1fthtd227"
+    },
+    {
+      "version": "配信版",
+      "code": "1fthtd00227"
     }
   ],
   "sources": [
@@ -36,6 +51,11 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1fthtd227/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00227",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],

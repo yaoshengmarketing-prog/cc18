@@ -30,7 +30,7 @@ selectionScores:
     reason: "到府身分與精油主題在簡介中連結。"
   dataCompleteness:
     score: 7
-    reason: "演員、系列和發行日可核，官方頁標示片長 120 分鐘。"
+    reason: "演員、系列和發行日可核，官方頁標示DVD 版 120 分鐘。"
   performerDistinctiveness:
     score: 8
     reason: "可與綾瀬ことね的職場女職員角色對照。"
@@ -88,4 +88,4 @@ NACT-186 由プラネットプラス推出。綾瀬ことね在プラネット�
 
 ## 作品資料與出處
 
-NACT-186 的本站來源檔日期為 2026-09-20（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact186/)列出官方發售日 2026-09-20、官方頁標示片長 120 分鐘；導演 ひむろっく。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=7MYD927I74u&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+NACT-186 的本站來源檔日期為 2026-09-20（日期類型未核實）。FANZA 商品頁列出官方發售日 2026-09-20、官方頁標示先前官方商品頁資料記錄的 DVD 版 120 分鐘；導演 ひむろっく。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=7MYD927I74u&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

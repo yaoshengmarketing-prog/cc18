@@ -80,4 +80,5 @@ featured: false
 
 ## 作品資料與出處
 
-番號亦可寫作 ROYD350。來源檔日期 2026-09-04，[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=royd350/)列發售日 2026-09-08、片長 120 分鐘、導演 モリキ；演員：木下日葵（花澤日葵）；片商：ロイヤル；來源系列「両リーグ性覇」。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=qwco1jepw7z&cat=19)，查核方法見[本站說明](/method/)。
+番號亦可寫作 ROYD350。來源檔日期 2026-09-04，FANZA 商品頁列發售日 2026-09-08、DVD 版 120 分鐘、導演 モリキ；演員：木下日葵（花澤日葵）；片商：ロイヤル；來源系列「両リーグ性覇」。原題與完整標籤保留於作品資料區。設定依[來源頁](https://cc18.tv/player.php?uuid=qwco1jepw7z&cat=19)，查核方法見[本站說明](/method/)。
+另據[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=royd00350)，配信版片長為 117 分鐘。

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "CPZ69-015",
   "checked_at": "2026-11-29",
-  "title_ja": "推しの双子 枕営業スキャンダル・ダブル美巨乳3P編",
+  "title_ja": null,
   "performers_ja": [
     "綾瀬こころ",
     "七原さゆ"
@@ -13,6 +13,12 @@
       "label": "官方發售日",
       "value": "2026-09-17",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-08-27",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -20,6 +26,11 @@
       "version": "官方頁",
       "minutes": 142,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 142,
+      "source": 1
     }
   ],
   "director": "アキバマサト",
@@ -30,6 +41,10 @@
     {
       "version": "官方頁",
       "code": "1cpz69015"
+    },
+    {
+      "version": "配信版",
+      "code": "1cpz6900015"
     }
   ],
   "sources": [
@@ -37,8 +52,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1cpz69015/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

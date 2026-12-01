@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "GVH-895",
   "checked_at": "2026-11-29",
-  "title_ja": "【人間失格】さんざんレ×プやぶっかけされた憧れのあの子を見て、クズ射精を何度もキメてしまった僕 幸村泉希",
+  "title_ja": null,
   "performers_ja": [
     "幸村泉希"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-10",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-07",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 150,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 153,
+      "source": 1
     }
   ],
   "director": "春花幸男",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "gvh895"
+    },
+    {
+      "version": "配信版",
+      "code": "gvh00895"
     }
   ],
   "sources": [
@@ -36,8 +51,16 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=gvh895/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }
