@@ -83,4 +83,4 @@ I.ENERGY 的[IESP-764](/works/iesp-764/)以搜查官與藥物脅迫作為來源�
 
 ## 官方資料與出處
 
-IESP-765 來源檔日期原值 2026-09-02（日期類型未核實）；官方發售日 2026-09-03；官方頁片長 123 分鐘；導演仍待官方頁核對。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1iesp765/)列有發售日與片長。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=9N9h8mQjB4w&cat=19)供核對。 評分方式見[編輯方法](/method/)。
+IESP-765 來源檔日期原值 2026-09-02（日期類型未核實）；官方發售日 2026-09-03；官方頁片長 123 分鐘；導演仍待官方頁核對。[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=1iesp00765)列有發售日與片長。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=9N9h8mQjB4w&cat=19)供核對。 評分方式見[編輯方法](/method/)。

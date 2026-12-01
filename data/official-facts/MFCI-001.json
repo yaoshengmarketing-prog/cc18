@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MFCI-001",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": "ゆの＆りあ",
   "performers_ja": [],
   "dates": [
@@ -20,26 +20,28 @@
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "FANZA CID mfci001 對碼品番",
       "code": "MFCI-001"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "mfci001"
     }
   ],
   "sources": [
     {
       "label": "FANZA 商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=mfci001",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja",
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "MOON FORCE うぇぇぇい",
+  "performers_status": "unlisted"
 }

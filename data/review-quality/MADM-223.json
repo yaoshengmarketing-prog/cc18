@@ -1,69 +1,63 @@
 {
-    "schema_version":  1,
-    "id":  "MADM-223",
-    "review_sha256":  "886f37c4f370854427a070ecf12e8eb87f0a393a02827be408d7434b1c680365",
-    "selected_thesis":  "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。選片取捨：想看有日常約會前提的人妻題材；期待夫妻激烈爭執。",
-    "title_basis":  {
-                        "performer":  "流川春香",
-                        "signals":  [
-                                        {
-                                            "type":  "performer",
-                                            "value":  "流川春香",
-                                            "source_field":  "actress"
-                                        },
-                                        {
-                                            "type":  "series",
-                                            "value":  "人妻不倫デート",
-                                            "source_field":  "series"
-                                        },
-                                        {
-                                            "type":  "identity",
-                                            "value":  "人妻・主婦",
-                                            "source_field":  "safe_signals"
-                                        }
-                                    ],
-                        "primary_theme":  "流川春香",
-                        "presentation_feature":  "人妻不倫デート",
-                        "editorial_judgment":  "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。選片取捨：想看有日常約會前提的人妻題材；期待夫妻激烈爭執。",
-                        "source_keywords":  [
-                                                "流川春香",
-                                                "人妻不倫デート",
-                                                "人妻・主婦"
-                                            ]
-                    },
-    "evidence":  [
-                     {
-                         "basis":  "public_source",
-                         "signal":  "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。",
-                         "supports":  "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "簡介列出開車、繁華街與飯店約會，另提後日安排，並非只有抽象系列名。",
-                         "supports":  "簡介列出開車、繁華街與飯店約會，另提後日安排，並非只有抽象系列名。",
-                         "observation_refs":  [
-
-                                              ]
-                     },
-                     {
-                         "basis":  "public_source",
-                         "signal":  "演員、片商、日期及來源標籤依來源紀錄。",
-                         "supports":  "演員、片商、日期及來源標籤依來源紀錄。",
-                         "observation_refs":  [
-
-                                              ]
-                     }
-                 ],
-    "unsupported_claims_excluded":  [
-                                        "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
-                                    ],
-    "scores":  null,
-    "rewrite_attempts":  0,
-    "approved_for_publish":  true,
-    "approved_at":  "2026-09-08T16:00:00.000Z",
-    "pre_approval_rewrite_attempts_observed":  0,
-    "approval_path":  "completed_d1_rehydration_without_rewrite"
+  "schema_version": 1,
+  "id": "MADM-223",
+  "review_sha256": "3ab0f3bf85f59378cf50ff8fdb39824fccb13d2c40f72cde13fec066f94c4388",
+  "selected_thesis": "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。選片取捨：想看有日常約會前提的人妻題材；期待夫妻激烈爭執。",
+  "title_basis": {
+    "performer": "流川春香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "流川春香",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "人妻不倫デート",
+        "source_field": "series"
+      },
+      {
+        "type": "identity",
+        "value": "人妻・主婦",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "流川春香",
+    "presentation_feature": "人妻不倫デート",
+    "editorial_judgment": "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。選片取捨：想看有日常約會前提的人妻題材；期待夫妻激烈爭執。",
+    "source_keywords": [
+      "流川春香",
+      "人妻不倫デート",
+      "人妻・主婦"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。",
+      "supports": "春香被設定為結婚四年的 29 歲主婦；夫妻關係尚好，親密生活卻冷淡。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "簡介列出開車、繁華街與飯店約會，另提後日安排，並非只有抽象系列名。",
+      "supports": "簡介列出開車、繁華街與飯店約會，另提後日安排，並非只有抽象系列名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "演員、片商、日期及來源標籤依來源紀錄。",
+      "supports": "演員、片商、日期及來源標籤依來源紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-09-08T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
 }

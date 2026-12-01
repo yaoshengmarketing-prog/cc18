@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "STCV-610",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": null,
   "performers_ja": [],
   "dates": [],
@@ -12,11 +12,6 @@
   "series_status": "pending",
   "catalog_codes": [],
   "sources": [
-    {
-      "label": "FANZA 公開前端 API（查無）",
-      "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
     {
       "label": "FANZA 商品頁候選（查無：stcv00610）",
       "url": "https://video.dmm.co.jp/av/content/?id=stcv00610",
@@ -31,6 +26,11 @@
       "label": "FANZA 商品頁候選（查無：1stcv00610）",
       "url": "https://video.dmm.co.jp/av/content/?id=1stcv00610",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA GraphQL（未能讀取對應商品）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [
@@ -42,5 +42,5 @@
     "series"
   ],
   "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：stcv00610、stcv610、1stcv00610；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：stcv00610、stcv610、1stcv00610、1stcv610、h_118stcv610、118stcv610、h_019stcv610、h_047stcv610、h_113stcv610、h_173stcv610、h_346stcv610、h_458stcv610、h_491stcv610、h_1240stcv610、h_1495stcv610、h_1515stcv610、h_1605stcv610、h_1650stcv610、h_1729stcv610、h_1732stcv610、h_1745stcv610、h_1753stcv610、h_1819stcv610、h_021stcv610、h_068stcv610、h_086stcv610、h_139stcv610、h_237stcv610、h_460stcv610、h_1133stcv610、2stcv610、7stcv610、9stcv610、13stcv610、24stcv610、41stcv610、48stcv610、57stcv610、59stcv610、125stcv610、140stcv610、433stcv610、h_118stcv00610、118stcv00610、h_019stcv00610、h_047stcv00610、h_113stcv00610、h_173stcv00610、h_346stcv00610、h_458stcv00610、h_491stcv00610、h_1240stcv00610、h_1495stcv00610、h_1515stcv00610、h_1605stcv00610、h_1650stcv00610、h_1729stcv00610、h_1732stcv00610、h_1745stcv00610、h_1753stcv00610、h_1819stcv00610、h_021stcv00610、h_068stcv00610、h_086stcv00610、h_139stcv00610、h_237stcv00610、h_460stcv00610、h_1133stcv00610、2stcv00610、7stcv00610、9stcv00610、13stcv00610、24stcv00610、41stcv00610、48stcv00610、57stcv00610、59stcv00610、125stcv00610、140stcv00610、433stcv00610"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "PPPE-453",
-  "checked_at": "2026-11-29",
-  "title_ja": "スペンス乳腺開発クリニックspecial",
+  "checked_at": "2026-12-01",
+  "title_ja": "スペンス乳腺開発クリニックspecial 桃園怜奈",
   "performers_ja": [
     "桃園怜奈"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-10-20",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-16",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 120,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 117,
+      "source": 1
     }
   ],
   "director": null,
@@ -29,6 +40,10 @@
     {
       "version": "DVD",
       "code": "PPPE453"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "pppe00453"
     }
   ],
   "sources": [
@@ -36,7 +51,15 @@
       "label": "OPPAI 官方作品頁",
       "url": "https://oppai-av.com/works/detail/PPPE453",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=pppe00453",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": []
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "OPPAI",
+  "performers_status": "listed"
 }

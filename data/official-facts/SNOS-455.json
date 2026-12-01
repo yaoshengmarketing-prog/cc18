@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "SNOS-455",
-  "checked_at": "2026-11-29",
-  "title_ja": "「いっぱいイジメてください…」勤勉生徒の裏顔はおじさん好き好きいいなりマゾ",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [
     "榊原萌"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-24",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-20",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 138,
+      "source": 1
     }
   ],
   "director": "嵐山みちる",
@@ -29,6 +40,10 @@
     {
       "version": "DVD",
       "code": "SNOS455"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "snos00455"
     }
   ],
   "sources": [
@@ -36,7 +51,18 @@
       "label": "S1 官方作品頁",
       "url": "https://s1s1s1.com/works/detail/SNOS455",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": []
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "エスワン ナンバーワンスタイル",
+  "performers_status": "listed",
+  "withheld_fields": [
+    "title_ja"
+  ]
 }

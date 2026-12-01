@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SKEJ-100",
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-01",
   "title_ja": null,
   "performers_ja": [],
   "dates": [],
@@ -12,11 +12,6 @@
   "series_status": "pending",
   "catalog_codes": [],
   "sources": [
-    {
-      "label": "FANZA 公開前端 API（查無）",
-      "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-11-30"
-    },
     {
       "label": "FANZA 商品頁候選（查無：skej00100）",
       "url": "https://video.dmm.co.jp/av/content/?id=skej00100",
@@ -31,6 +26,11 @@
       "label": "FANZA 商品頁候選（查無：1skej00100）",
       "url": "https://video.dmm.co.jp/av/content/?id=1skej00100",
       "checked_at": "2026-11-30"
+    },
+    {
+      "label": "FANZA GraphQL（未能讀取對應商品）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
   "pending": [
@@ -42,5 +42,5 @@
     "series"
   ],
   "fetch_status": "unreadable",
-  "unreadable_reason": "查無：片商官網擷取器未找到可對應官網；FANZA API 所試 CID 均無商品；試過 CID：skej00100、skej100、1skej00100；查詢網址：https://api.video.dmm.co.jp/graphql"
+  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：skej00100、skej100、1skej00100、1skej100、h_118skej100、118skej100、h_019skej100、h_047skej100、h_113skej100、h_173skej100、h_346skej100、h_458skej100、h_491skej100、h_1240skej100、h_1495skej100、h_1515skej100、h_1605skej100、h_1650skej100、h_1729skej100、h_1732skej100、h_1745skej100、h_1753skej100、h_1819skej100、h_021skej100、h_068skej100、h_086skej100、h_139skej100、h_237skej100、h_460skej100、h_1133skej100、2skej100、7skej100、9skej100、13skej100、24skej100、41skej100、48skej100、57skej100、59skej100、125skej100、140skej100、433skej100、h_118skej00100、118skej00100、h_019skej00100、h_047skej00100、h_113skej00100、h_173skej00100、h_346skej00100、h_458skej00100、h_491skej00100、h_1240skej00100、h_1495skej00100、h_1515skej00100、h_1605skej00100、h_1650skej00100、h_1729skej00100、h_1732skej00100、h_1745skej00100、h_1753skej00100、h_1819skej00100、h_021skej00100、h_068skej00100、h_086skej00100、h_139skej00100、h_237skej00100、h_460skej00100、h_1133skej00100、2skej00100、7skej00100、9skej00100、13skej00100、24skej00100、41skej00100、48skej00100、57skej00100、59skej00100、125skej00100、140skej00100、433skej00100"
 }

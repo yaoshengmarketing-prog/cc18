@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MADV-643",
-  "checked_at": "2026-11-29",
-  "title_ja": "学校イチ美人でむっつりスケベな女生徒に校則違反体操着で迫られ…何度も何度も蓬と中出しSEXしてしまった 持野蓬",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [
     "持野蓬"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-10-13",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-10",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 130,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 128,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": "生徒に校則違反体操着で迫られ…",
   "series_status": "listed",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "madv643"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "madv00643"
     }
   ],
   "sources": [
@@ -36,10 +51,18 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=madv643/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "クリスタル映像",
+  "performers_status": "listed"
 }

@@ -1,29 +1,48 @@
 {
   "schema_version": 1,
   "id": "PWIFE-1185",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "はるか 3",
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-01-01",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 60,
+      "source": 1
+    }
+  ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "series_status": "unlisted",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "pwife1185"
+    }
+  ],
   "sources": [
     {
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/monthly/premium/-/detail/=/cid=pwife1185/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=pwife1185",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja",
-    "dates",
-    "runtimes",
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "P-WIFE",
+  "performers_status": "unlisted"
 }
