@@ -29,7 +29,7 @@ selectionScores:
     reason: "千葉優花的作品把外形介紹與強烈的受虐偏好並列，來源沒有建立職業或家庭角色。"
   dataCompleteness:
     score: 5
-    reason: "簡介可確認設定；商品頁另列官方發售日與 110 分鐘片長，導演尚待核實。"
+    reason: "簡介可確認設定；商品頁另列官方發售日與配信版片長 111 分鐘，導演尚待核實。"
   performerDistinctiveness:
     score: 6
     reason: "千葉優花為來源列名的出演者；本篇只比較其公開設定"

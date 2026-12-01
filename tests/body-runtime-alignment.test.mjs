@@ -7,16 +7,55 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MODERN_HREF = /https:\/\/video\.dmm\.co\.jp\/(?:av|amateur)\/content\/\?id=/;
 const MINUTES = /(\d{2,4})\s*分鐘/g;
-const PENDING_DURATION = /片長欄[^。\n]{0,8}(?:仍待核實|尚未核實|待核實)/;
+const PENDING_DURATION = /片長欄[^。\n]{0,8}(?:仍待核實|尚未核實|待核實)|(?:，|；|。|、)片長仍待核實|(?:，|；|。|、)片長尚未核實/;
+const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+const FANZA_OR_PRODUCT = /FANZA|商品頁/;
+const TITLE_KEYS = new Set(['title', 'seoTitle', 'socialTitle']);
 
 function bodyOf(markdown) {
   const start = markdown.indexOf('\n---\n');
   return start >= 0 ? markdown.slice(start + 5) : markdown;
 }
 
-function deliveryMinutes(facts) {
+function frontmatterOf(markdown) {
+  if (!markdown.startsWith('---')) return '';
+  const end = markdown.indexOf('\n---', 3);
+  return end >= 0 ? markdown.slice(0, end + 4) : '';
+}
+
+function quotedFields(frontmatter) {
+  const fields = [];
+  const pattern = /^[ \t]*([A-Za-z][\w]*):\s*"(.*)"\s*$/gm;
+  let match;
+  while ((match = pattern.exec(frontmatter))) {
+    fields.push({ key: match[1], value: match[2] });
+  }
+  return fields;
+}
+
+function officialMinutes(facts) {
+  const hit = (facts.runtimes || []).find((item) => {
+    const version = String(item.version || '');
+    return version.includes('官方') || version.includes('DVD');
+  });
+  return hit && Number.isFinite(hit.minutes) ? hit.minutes : null;
+}
+
+export function deliveryMinutes(facts) {
   const hit = (facts.runtimes || []).find((item) => String(item.version || '').includes('配信'));
   return hit && Number.isFinite(hit.minutes) ? hit.minutes : null;
+}
+
+function unlabeledMinutes(text) {
+  const labeled = new Set(
+    [...text.matchAll(LABELED_OFFICIAL)]
+      .flatMap((match) => [match[1], match[2]])
+      .filter(Boolean)
+      .map(Number),
+  );
+  return [...text.matchAll(MINUTES)]
+    .map((match) => Number(match[1]))
+    .filter((value) => value !== 2 && value !== 24 && !labeled.has(value));
 }
 
 export function findBodyRuntimeMismatches(body, facts) {
@@ -36,6 +75,41 @@ export function findBodyRuntimeMismatches(body, facts) {
       }
     } else if (minutes.length) {
       issues.push(`現代 FANZA 連結句寫了 ${minutes.join('、')} 分鐘，但 official-facts 沒有配信版片長；分鐘數不得跟新版連結寫在一起`);
+    }
+  }
+  return issues;
+}
+
+export function findCopyRuntimeMismatches(markdown, facts) {
+  const delivery = deliveryMinutes(facts);
+  const official = officialMinutes(facts);
+  const issues = [];
+  const fields = quotedFields(frontmatterOf(markdown))
+    .filter((field) => !TITLE_KEYS.has(field.key))
+    .map((field) => ({ source: `frontmatter.${field.key}`, text: field.value }));
+  const bodyUnits = bodyOf(markdown)
+    .split(/(?<=。)|(?<=\n)/)
+    .map((text) => text.replace(/\n/g, ' ').trim())
+    .filter(Boolean)
+    .map((text) => ({ source: 'body', text }));
+
+  for (const { source, text } of [...fields, ...bodyUnits]) {
+    if (delivery != null && PENDING_DURATION.test(text) && !/官方頁片長尚未核實/.test(text)) {
+      issues.push(`${source} 仍寫片長待核實，但資料卡已有配信版 ${delivery} 分鐘`);
+    }
+    if (!FANZA_OR_PRODUCT.test(text) && !/既有商品資料/.test(text)) continue;
+    const minutes = unlabeledMinutes(text);
+    if (!minutes.length) continue;
+    if (delivery != null) {
+      const wrong = minutes.filter((value) => value !== delivery);
+      if (wrong.length) {
+        issues.push(`${source} 把 ${wrong.join('、')} 分鐘寫成 FANZA／商品頁或商品資料所列，與資料卡配信版 ${delivery} 分鐘不符`);
+      }
+    } else {
+      const mixed = minutes.filter((value) => value === official || official == null);
+      if (mixed.length && !/既有官方頁資料記錄的版本/.test(text)) {
+        issues.push(`${source} 把 ${mixed.join('、')} 分鐘寫成 FANZA／商品頁所列，但資料卡沒有配信版；應標「既有官方頁資料記錄的版本」`);
+      }
     }
   }
   return issues;
@@ -63,25 +137,47 @@ test('without a 配信版 record, minutes must not sit on the new-version link l
   assert.deepEqual(findBodyRuntimeMismatches(fixed, facts), []);
 });
 
-test('published reviews with a modern FANZA href keep body runtimes aligned with official-facts', async () => {
+test('score reasons must not attribute an official-page runtime to the FANZA product page', () => {
+  const markdown = `---\nselectionScores:\n  dataCompleteness:\n    reason: "番號、演員、片商及來源標籤可核對；FANZA 商品頁另列發售日、122 分鐘片長及導演。"\n---\nbody\n`;
+  const facts = { runtimes: [{ version: '官方頁', minutes: 122 }] };
+  assert.ok(findCopyRuntimeMismatches(markdown, facts).length > 0);
+  const fixed = `---\nselectionScores:\n  dataCompleteness:\n    reason: "番號、演員、片商及來源標籤可核對；FANZA 商品頁另列發售日及導演；既有官方頁資料記錄的版本片長為 122 分鐘。"\n---\n既有官方頁資料記錄的版本片長為 122 分鐘；配信版片長尚無紀錄。\n`;
+  assert.deepEqual(findCopyRuntimeMismatches(fixed, facts), []);
+});
+
+test('score reasons must use the 配信版 runtime and not say duration is still pending', () => {
+  const stale = `---\nselectionScores:\n  dataCompleteness:\n    reason: "既有商品資料列發售日、180 分鐘片長及導演。"\n---\n`;
+  const pending = `---\nselectionScores:\n  dataCompleteness:\n    reason: "FANZA 商品頁列出導演，片長仍待核實。"\n---\n`;
+  const facts = { runtimes: [{ version: '官方頁', minutes: 180 }, { version: '配信版', minutes: 184 }] };
+  const factsPending = { runtimes: [{ version: '配信版', minutes: 187 }] };
+  assert.ok(findCopyRuntimeMismatches(stale, facts).length > 0);
+  assert.ok(findCopyRuntimeMismatches(pending, factsPending).length > 0);
+  const fixed = `---\nselectionScores:\n  dataCompleteness:\n    reason: "既有商品資料列發售日、配信版片長 184 分鐘及導演。"\n---\n`;
+  const fixedPending = `---\nselectionScores:\n  dataCompleteness:\n    reason: "FANZA 商品頁列出導演，並列出配信版片長 187 分鐘。"\n---\n`;
+  assert.deepEqual(findCopyRuntimeMismatches(fixed, facts), []);
+  assert.deepEqual(findCopyRuntimeMismatches(fixedPending, factsPending), []);
+});
+
+test('published reviews keep body and score-reason runtimes aligned with official-facts', async () => {
   const reviewDir = path.join(ROOT, 'content/reviews');
   const files = (await readdir(reviewDir)).filter((name) => name.endsWith('.md'));
   const failures = [];
   for (const file of files) {
     const id = file.replace(/\.md$/, '');
     const markdown = await readFile(path.join(reviewDir, file), 'utf8');
-    if (!/^publishable:\s*true\s*$/m.test(markdown) && !/^draft:\s*false\s*$/m.test(markdown)) {
-      // still check any review that already has a modern product href
-    }
     const body = bodyOf(markdown);
-    if (!MODERN_HREF.test(body)) continue;
     let facts;
     try {
       facts = JSON.parse(await readFile(path.join(ROOT, 'data/official-facts', `${id}.json`), 'utf8'));
     } catch {
       continue;
     }
-    const issues = findBodyRuntimeMismatches(body, facts);
+    const hasModernHref = MODERN_HREF.test(body);
+    const issues = [
+      ...(hasModernHref ? findBodyRuntimeMismatches(body, facts) : []),
+      // 已換成現代 FANZA 連結的頁，正文與評分理由都不得再把舊版分鐘數說成商品頁所列，或在已有配信版時寫片長待核實。
+      ...(hasModernHref ? findCopyRuntimeMismatches(markdown, facts) : []),
+    ];
     if (issues.length) failures.push(`${id}: ${issues.join('；')}`);
   }
   assert.deepEqual(failures, []);

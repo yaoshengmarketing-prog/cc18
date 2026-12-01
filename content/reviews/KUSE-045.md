@@ -34,7 +34,7 @@ selectionScores:
     reason: "出道定位與主打題材在標題、簡介中均明示。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、職業設定齊備，來源系列未列；官方頁標示片長 160 分鐘。"
+    reason: "演員、片商、職業設定齊備，來源系列未列；配信版標示片長 161 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "本站來源檔目前只有香椎もか這筆作品。"

@@ -32,7 +32,7 @@ selectionScores:
     reason: "題名及簡介支持「木村愛心的形象展示企劃」，主題可辨。"
   dataCompleteness:
     score: 7
-    reason: "來源身分與標籤可核對；FANZA 商品頁列官方發售日與官方頁片長，導演及系列仍待核。"
+    reason: "來源身分與標籤可核對；FANZA 商品頁列官方發售日與配信版片長 108 分鐘，導演及系列仍待核。"
   performerDistinctiveness:
     score: 5
     reason: "本站尚無其他可確認的同演員條目。"

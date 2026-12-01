@@ -31,7 +31,7 @@ selectionScores:
     reason: "簡介明稱十週年紀念第二彈，並列三位演員。"
   dataCompleteness:
     score: 7
-    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長、導演。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與配信版片長 204 分鐘、導演。"
   performerDistinctiveness:
     score: 8
     reason: "本站青井藍其他收錄作品為單人署名，可辨本作三人陣容。"

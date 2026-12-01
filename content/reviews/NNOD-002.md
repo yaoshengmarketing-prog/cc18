@@ -32,7 +32,7 @@ selectionScores:
     reason: "來源簡介提供柏木每天錯過末班車等可辨認線索。"
   dataCompleteness:
     score: 7
-    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與官方頁片長，導演署名尚未核實。"
+    reason: "來源檔日期類型未核實；FANZA 商品頁已列官方發售日與配信版片長 134 分鐘，導演署名尚未核實。"
   performerDistinctiveness:
     score: 8
     reason: "波多野結衣在 RLMP-028 的上司關係由部下反制，本作由上司挽留辭職者。"

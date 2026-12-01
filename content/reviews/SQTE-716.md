@@ -55,7 +55,7 @@ selectionScores:
     reason: "系列名稱與四段安排提供作品結構線索。"
   dataCompleteness:
     score: 6
-    reason: "來源日期與 FANZA 商品頁日期分列，商品頁列片長 106 分鐘；導演待核對。"
+    reason: "來源日期與 FANZA 商品頁日期分列，商品頁列配信版片長 107 分鐘；導演待核對。"
   performerDistinctiveness:
     score: 7
     reason: "DLDSS-545 可作花守夏步的跨題材比較。"
