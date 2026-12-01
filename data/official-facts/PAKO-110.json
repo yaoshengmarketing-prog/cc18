@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "PAKO-110",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-01",
   "title_ja": "ディスコナンパ04",
   "performers_ja": [],
   "dates": [
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-10-27",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-27",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -17,16 +23,25 @@
       "version": "官方頁",
       "minutes": 116,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 112,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": "ディスコナンパ",
   "series_status": "listed",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "h_1133pako110"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "h_1133pako00110"
     }
   ],
   "sources": [
@@ -34,11 +49,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1133pako110/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1133pako00110",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "performers_ja",
-    "director"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "MERCURY（マーキュリー）",
+  "performers_status": "unlisted"
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "BAGR-093",
-  "review_sha256": "8f6c5155bbfe2d12dff1160e02c82e75e9d17701831d2fda7ff2ef4bbce9b223",
+  "review_sha256": "31f89688fac240f45ca2cec598f6700420d3395a3963f9ea1c9993ae4af9a70d",
   "selected_thesis": "從第一人稱孤獨獨白辨識本作，並區分來源演員名與標題中文寫法。",
   "title_basis": {
     "performer": "梓まりの",
@@ -108,7 +108,18 @@
   "unsupported_claims_excluded": [
     "創作內容不改動番號、演員、日期、系列、來源連結或 Registry"
   ],
-  "scores": {"overall": 8, "source_fidelity": 9, "identity_integrity": 9, "specificity": 8, "originality": 8, "narrative_coherence": 8, "analysis_depth": 8, "search_value": 8, "decision_value": 8, "low_repetition": 8},
+  "scores": {
+    "overall": 8,
+    "source_fidelity": 9,
+    "identity_integrity": 9,
+    "specificity": 8,
+    "originality": 8,
+    "narrative_coherence": 8,
+    "analysis_depth": 8,
+    "search_value": 8,
+    "decision_value": 8,
+    "low_repetition": 8
+  },
   "rewrite_attempts": 0,
   "approved_for_publish": true,
   "approved_at": "2026-09-07T16:00:00.000Z",

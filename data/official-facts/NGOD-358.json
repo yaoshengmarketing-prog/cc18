@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "NGOD-358",
-  "checked_at": "2026-11-29",
-  "title_ja": "お隣の相性抜群なご主人と… バレたら即離婚のスリルが気持ち良すぎてやめられない。既婚者同士のベロキス劣情W不倫SEX",
+  "checked_at": "2026-12-01",
+  "title_ja": "お隣の相性抜群なご主人と… バレたら即離婚のスリルが気持ち良すぎてやめられない。既婚者同士のベロキス劣情W不倫SEX 葉山さゆり",
   "performers_ja": [
     "葉山さゆり"
   ],
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-08",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-04",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,16 +25,25 @@
       "version": "官方頁",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 136,
+      "source": 1
     }
   ],
   "director": null,
-  "director_status": "pending",
+  "director_status": "unlisted",
   "series": null,
-  "series_status": "pending",
+  "series_status": "unlisted",
   "catalog_codes": [
     {
       "version": "官方頁",
       "code": "ngod358"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "ngod00358"
     }
   ],
   "sources": [
@@ -36,11 +51,15 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ngod358/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ngod00358",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "director",
-    "series"
-  ],
-  "fetch_status": "read"
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "JET映像",
+  "performers_status": "listed"
 }

@@ -81,4 +81,4 @@ shortBodyReason: "DVAJ-756 來源簡介可確認上述設定與取捨，但缺�
 
 ### 作品資料與出處
 
-DVAJ-756 由ALICE JAPAN收錄，出演者：桜ゆの；來源未列系列名稱。來源檔日期：2026-09-05（日期類型未核實）；官方發售日：2026-09-08；官方頁版本片長：145 分鐘；導演：トレンディ山口（[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dvaj756/)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=D_aSKu2kB6G&cat=19)及[本站方法](/method/)可供核對。
+DVAJ-756 由ALICE JAPAN收錄，出演者：桜ゆの；來源未列系列名稱。來源檔日期：2026-09-05（日期類型未核實）；官方發售日：2026-09-08；官方頁版本片長：145 分鐘；導演：トレンディ山口（[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=dvaj00756)，2026-11-29 核對）。來源標籤完整原文列於作品資料區。[來源頁](https://cc18.tv/player.php?uuid=D_aSKu2kB6G&cat=19)及[本站方法](/method/)可供核對。

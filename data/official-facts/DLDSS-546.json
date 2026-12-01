@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "DLDSS-546",
-  "checked_at": "2026-11-29",
-  "title_ja": "市民プールそのうち出禁確定。 ”バグった”競泳水着の人妻が週３泳ぎにやってきますー。 叶愛",
+  "checked_at": "2026-12-01",
+  "title_ja": null,
   "performers_ja": [
     "叶愛"
   ],
@@ -18,6 +18,12 @@
       "label": "官方配信開始日",
       "value": "2026-09-19",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-01",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -25,22 +31,40 @@
       "version": "官方頁",
       "minutes": 145,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 149,
+      "source": 1
     }
   ],
-  "director": null,
-  "director_status": "unlisted",
+  "director": "ひむろっく",
+  "director_status": "listed",
   "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "series_status": "unlisted",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "1dldss00546"
+    }
+  ],
   "sources": [
     {
       "label": "DAHLIA 官方作品頁",
       "url": "https://dahlia-av.jp/works/dldss546/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-01"
     }
   ],
-  "pending": [
-    "series"
+  "pending": [],
+  "fetch_status": "read",
+  "withheld_fields": [
+    "title_ja"
   ],
-  "fetch_status": "read"
+  "maker": "DAHLIA",
+  "performers_status": "listed"
 }

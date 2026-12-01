@@ -77,6 +77,6 @@ AVS collector’s 的 AVSA-456 由北野未奈出演。來源簡介把她放在�
 
 ### 作品資料與出處
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=avsa456/)列官方發售日 2026-09-08、官方頁片長 125 分鐘；導演：ラッシャーみよし。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=avsa00456)列官方發售日 2026-09-08、官方頁片長 125 分鐘；導演：ラッシャーみよし。
 
 番號 AVSA-456（AVSA456、avsa-456）、演員北野未奈、片商 AVS collector’s；來源檔日期 2026-09-05。來源設定類標籤有癡女、監禁、M男，完整來源標籤見作品資料區；官方系列尚未核實。[原始作品頁](https://cc18.tv/player.php?uuid=y2Q67JmY114&cat=19)提供情節依據，資料方法見[本站說明](/method/)；[本站作品索引](/works/)可供進一步挑選。四項選片資料評分依公開資料評估，不代表觀看品質。

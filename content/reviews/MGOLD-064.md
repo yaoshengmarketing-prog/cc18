@@ -68,4 +68,4 @@ shortBodyReason: "目前可核對的公開資料以本片設定為主，足夠�
 
 ### 作品資料與出處
 
-MGOLD-064 的本站來源檔日期為 2026-09-28（日期類型未核實）。[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1mgold064tk/)列出官方發售日 2026-10-22、官方頁標示片長 155 分鐘；導演 磯井啓。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=qMxLwzyzseQ&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。
+MGOLD-064 的本站來源檔日期為 2026-09-28（日期類型未核實）。FANZA 商品頁列出官方發售日 2026-10-22、官方頁標示片長 155 分鐘；導演 磯井啓。原題及完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=qMxLwzyzseQ&cat=19)可核對來源紀錄，資料判讀見[編輯方法](/method/)。

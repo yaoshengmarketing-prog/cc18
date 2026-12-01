@@ -89,4 +89,4 @@ MVSD-708 的來源檔日期為 2026 年 10 月 16 日，片商 M's Video；來�
 
 ## 官方資料與出處
 
-[FANZA 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mvsd708/)列官方發售日 2026-10-20、官方頁片長 120 分鐘；導演尚待核實。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=lr3YPBGzh3Y&cat=19)可核對人物關係或企劃前提。評分方式見[編輯方法](/method/)。
+[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=mvsd00708)列官方發售日 2026-10-20、官方頁片長 120 分鐘；導演尚待核實。原始標題與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=lr3YPBGzh3Y&cat=19)可核對人物關係或企劃前提。評分方式見[編輯方法](/method/)。
