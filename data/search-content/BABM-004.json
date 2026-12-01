@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "movie_id": "BABM-004",
+  "generated_at": "2026-12-01T18:04:56.464Z",
+  "source_snapshot_hash": "sha256:34b4b8d030fe2a911b15505941579690b97ec6662775ad22eff8f5ac9c460992",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "依照顧關係的起點選片：本作是鄰居備晚餐後轉入母親式照顧；YUJ-074 是既有伴侶在生病時互相照顧。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以晚餐與餐後稱讚建立角色關係；實際呈現方式未核實。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MNGS-077",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "散發異味的臭大叔",
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由美園和花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美園和花"
+      ],
+      "contrast_signals": [
+        "一條美緒",
+        "松本一香"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作的照顧關係如何開始？",
+    "它與同演員的伴侶照顧題材有何設定差異？"
+  ]
+}
