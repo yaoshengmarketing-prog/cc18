@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "DLDSS-581",
+  "generated_at": "2026-12-01T19:43:14.273Z",
+  "source_snapshot_hash": "sha256:e8a5d5560c73da65bb3ce46de30db2823b27a2033041e697655bab70ec167e25",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看夫妻同行後因短暫分開而出現失聯疑問，可選本作；想看帶著過去關係赴約，可比較 DLDSS-538；想看社群回應促成飯店見面，可比較 DLDSS-552。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以丈夫的等待和自責交代故事疑問；溫泉旅館是夫妻分頭行動的場所。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好已婚人物與溫泉旅行設定，且在意「妻子遲未歸來」這個故事起點的讀者",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "想找角色主動安排密會的讀者；DLDSS-538 或 DLDSS-552 的公開設定更直接",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "DLDSS-552",
+      "relation_type": "same_performer",
+      "reason": "同樣由小澤菜穗出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "小澤菜穗"
+      ],
+      "contrast_signals": [
+        "小沢菜穂",
+        "こんなおばさんでもナマでしてくれますか？"
+      ]
+    },
+    {
+      "movie_id": "DLDSS-538",
+      "relation_type": "same_performer",
+      "reason": "同樣由小澤菜穗出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "小澤菜穗"
+      ],
+      "contrast_signals": [
+        "未亡人",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "夫妻為何來到溫泉旅館？",
+    "妻子離開房間後，丈夫處於什麼位置？",
+    "本作與同演員另外兩部以外出場所為轉折的作品差在哪？"
+  ]
+}

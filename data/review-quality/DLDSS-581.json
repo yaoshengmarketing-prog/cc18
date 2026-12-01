@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-581",
+  "review_sha256": "b5db40bc17110cc508e6932b74f5c764d8d57a938974adb3e750c821f22ce331",
+  "selected_thesis": "本作的辨識點是夫妻同行卻在旅館分開行動，丈夫等待獨自泡湯的妻子歸來；相較於另兩部角色主動赴約的設定，選片差異在於關係轉折由等待與失聯開始。",
+  "title_basis": {
+    "performer": "小澤菜穗",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小澤菜穗",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "いくら名湯だからって",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "「いくら名湯だからって…。」",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小澤菜穗",
+    "presentation_feature": "いくら名湯だからって",
+    "editorial_judgment": "以「誰在等待、對方為何離開」比較三部同演員作品：本作是丈夫等待泡湯未歸的妻子；DLDSS-538 是未亡人在別莊等待丈夫的部下；DLDSS-552 則是已婚角色因社群回應而赴飯店見面。",
+    "source_keywords": [
+      "小澤菜穗",
+      "いくら名湯だからって",
+      "「いくら名湯だからって…。」",
+      "溫泉場景"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫夫妻十多年未一起旅行，妻子抽中溫泉旅行獎券，到旅館後獨自泡湯，丈夫留在房內。",
+      "supports": "溫泉旅行、夫妻分頭行動及丈夫等待，是本作可核對的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-538 的已核對簡介寫小澤菜穗飾演的未亡人在別莊等待丈夫的部下。",
+      "supports": "兩部都有等待，但等待者、對象及此前的關係不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-552 的已核對簡介寫已婚角色因社群媒體上的回應，決定與年輕人到飯店見面。",
+      "supports": "飯店赴約由角色的主動決定推動，與本作丈夫在旅館等待妻子歸來的起點不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "妻子失聯的原因與後續遭遇",
+    "實際畫面、表演、聲音與敘事節奏",
+    "把來源所列日文系列名稱當成本作日文原題或已核實的片商官方系列"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
