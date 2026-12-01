@@ -31,7 +31,7 @@ selectionScores:
     reason: "簡介清楚寫出偷聽、受傷與報復意圖。"
   dataCompleteness:
     score: 7
-    reason: "來源有演員、片商與簡介；FANZA 商品頁列官方發售日、官方頁片長及導演，系列仍待核。"
+    reason: "來源有演員、片商與簡介；FANZA 商品頁列官方發售日、配信版片長 127 分鐘及導演，系列仍待核。"
   performerDistinctiveness:
     score: 8
     reason: "與 CEMD-889 的約會情境、BBAN-613 的聯誼情境能分辨。"

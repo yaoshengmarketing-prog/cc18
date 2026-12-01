@@ -29,7 +29,7 @@ selectionScores:
     reason: "來源簡介支持本篇的選片切角：以隱瞞丈夫的私人偏好、交友軟體邀約及在家相見，分析公開簡介如何建立良妻形象與秘密行動的反差。"
   dataCompleteness:
     score: 6
-    reason: "來源列有日期、演員與未列系列；官方頁標示片長 121 分鐘。"
+    reason: "來源列有日期、演員與未列系列；配信版標示片長 120 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "新村朱里有署名；目前沒有足夠的同演員比較資料。"

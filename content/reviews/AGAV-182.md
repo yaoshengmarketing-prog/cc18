@@ -57,7 +57,7 @@ selectionScores:
     reason: "來源標題與簡介均圍繞被窩與偷襲設定，主軸可以辨識。"
   dataCompleteness:
     score: 7
-    reason: "番號、演員、片商及來源標籤可核對；FANZA 商品頁另列發售日、122 分鐘片長及導演。"
+    reason: "番號、演員、片商及來源標籤可核對；FANZA 商品頁另列發售日及導演；既有官方頁資料記錄的版本片長為 122 分鐘。"
   performerDistinctiveness:
     score: 7
     reason: "依本站收錄範圍，被窩與偷襲設定是比對同演員作品的具體切入點。"

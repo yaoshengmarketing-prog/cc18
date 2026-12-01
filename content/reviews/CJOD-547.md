@@ -57,7 +57,7 @@ selectionScores:
     reason: "即將結婚、女友好友與秘密約定，讓關係張力有具體來源。"
   dataCompleteness:
     score: 7
-    reason: "宣傳規格有明示；既有商品資料列發售日、180 分鐘片長及導演。"
+    reason: "宣傳規格有明示；既有商品資料列發售日、配信版片長 184 分鐘及導演。"
   performerDistinctiveness:
     score: 8
     reason: "MKMP-758 是新井里真參與的多人精選集，本作以她的單一角色關係為前提。"

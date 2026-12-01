@@ -57,7 +57,7 @@ selectionScores:
     reason: "後輩角色及物化稱呼在系列與簡介均可辨。"
   dataCompleteness:
     score: 6
-    reason: "演員、片商、系列與官方頁片長可核對；導演尚未核對官方頁。"
+    reason: "演員、片商、系列與配信版片長可核對；導演尚未核對官方頁。"
   performerDistinctiveness:
     score: 5
     reason: "尚未核對同演員其他條目的具體設定。"

@@ -49,7 +49,7 @@ selectionScores:
     reason: "來源簡介明寫擁擠電車中的抹胸服裝與騷擾設定。"
   dataCompleteness:
     score: 6
-    reason: "來源保有演員、日期及簡介；來源檔未列片長；FANZA 商品頁列收錄時間 135 分鐘。"
+    reason: "來源保有演員、日期及簡介；來源檔未列片長；FANZA 商品頁列配信版收錄時間 140 分鐘。"
   performerDistinctiveness:
     score: 7
     reason: "可與 NOSKN-104 的來源設定作對照。"

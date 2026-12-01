@@ -31,7 +31,7 @@ selectionScores:
     reason: "來源簡介提供昭和ならセーフ等可辨認線索。"
   dataCompleteness:
     score: 7
-    reason: "來源有系列與簡介，但未列演員名單；官方商品頁標示片長 56 分鐘。"
+    reason: "來源有系列與簡介，但未列演員名單；既有官方頁資料記錄的版本片長為 56 分鐘。"
   performerDistinctiveness:
     score: 5
     reason: "本作未列具名出演者；以「昭和ならセーフ」命名不足以建立同演員對讀。"
