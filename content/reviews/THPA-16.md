@@ -66,4 +66,4 @@ GIGA 的 THPA-16 由由良佳奈飾演水手美人魚。來源簡介從營救被
 
 ## 作品資料與出處
 
-THPA-16 的本站來源檔記錄日期 2026-09-04，未標明日期類型，也未列導演及版本片長。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=e1ndXOLfL6T&cat=19)供核對。
+THPA-16 的本站來源檔記錄日期 2026-09-04。已核實的[GIGA 官方作品頁](https://www.giga-web.jp/product/index.php?product_id=7753)列 DVD 發售日 2026-08-28，本編 85 分鐘、メイキング 5 分鐘，導演 長谷川忠行，系列 スーパーヒロイン危機一髪。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=e1ndXOLfL6T&cat=19)供核對。
