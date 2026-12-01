@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "PRED-908",
+  "review_sha256": "6ac9cd3832da8dfbe1f7a9348fd2cbc7cf4e7fa82e38963060d8a94028c96f4a",
+  "selected_thesis": "本作以討厭的上司、出差共住一室及非自願情境建立衝突；同演員的 PRED-898 則以美容服務中的顧客接待為起點，兩者適合不同的職場題材需求。",
+  "title_basis": {
+    "performer": "田村香奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "田村香奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "田村香奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從出差住宿安排切入，辨別本作的上司部屬衝突與同演員美容服務作品的顧客接待設定。",
+    "source_keywords": [
+      "田村香奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "source_url": "https://cc18.tv/player.php?uuid=LjlWcF2i3o&cat=19",
+      "signal": "簡介寫明播報員為準備新節目與上司出差，並被安排共住一室。",
+      "supports": "本作的衝突起點是出差住宿安排與既有的上司部屬關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://cc18.tv/player.php?uuid=LjlWcF2i3o&cat=19",
+      "signal": "標題與簡介將上司描述為她最討厭的人，並使用強暴等非自願情境的宣傳敘述。",
+      "supports": "選片時應明確提示權力壓迫與非自願題材，不將其改寫為兩情相悅。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://cc18.tv/player.php?uuid=n35DAKgS653&cat=19",
+      "signal": "同演員作品的來源標題著重美容服務、服裝與年長顧客。",
+      "supports": "兩部作品雖同由田村香奈演出，職場角色與互動起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://premium-beauty.com/works/detail/PRED908",
+      "signal": "repo 保存的片商頁核對紀錄列 DVD 發售日 2026 年 11 月 17 日、片長 120 分鐘。",
+      "supports": "可分別標示 DVD 版本資料與來源紀錄的 2026 年 11 月 13 日日期原值。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論共住一室的實際鏡頭、表演、聲音或節奏。",
+    "不把宣傳文案中的心理轉變當作已核實的觀看結論。",
+    "不把兩部同演員、同片商作品稱為同一官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-11-30T16:00:00.000Z"
+}
