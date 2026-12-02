@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-241",
+  "generated_at": "2026-12-01T23:09:14.000Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NGOD-241.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "上京播種物語",
+    "premise": "作品以「上京播種物語」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「上京播種物語」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "上京播種物語",
+      "波多野結衣"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由波多野結衣演出，本作與《RLMP-028》的人物關係和故事起點有何差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=tZAJNAvp_d4&cat=19",
+      "supports": "本作資料列出波多野結衣、jet映像與來源日期 2024-12-06；簡介設定為父母探望在東京獨居的成年兒子，父親返鄉後，繼母留在公寓過夜。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=ngod00241",
+      "supports": "已核對的來源快照列出波多野結衣、JET映像、上京種付物語系列、片商發售日 2024-12-10，以及父親返鄉、繼母留宿的故事前提。本次未能開啟頁面重新核對。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vcdGmeMMo2h&cat=19",
+      "supports": "《RLMP-028》的已提供簡介以女上司訓話、部下反擊後兩人關係轉變為故事起點；與本作的家庭探訪設定可作人物關係比較。"
+    }
+  ],
+  "angle_candidates": [
+    "父親臨時返鄉，使原本的家庭探訪變成繼母與成年兒子在公寓留宿的設定。",
+    "同演員作品的關係對照：本作從家庭探訪開始，《RLMP-028》從職場上下級衝突開始。",
+    "上京播種物語的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是家庭探訪因父親返鄉而改變留宿安排；偏好這種家庭關係前提的讀者，可將它與波多野結衣的職場衝突題材分開挑選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "波多野結衣",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "上京播種物語",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "波多野結衣的東京探訪與繼母留宿設定",
+  "display_short_title": "東京探訪與繼母留宿",
+  "title": "父親返鄉後，家庭探訪如何改變",
+  "seo_title": "NGOD-241 波多野結衣｜東京探訪與繼母留宿選片評析",
+  "social_title": "波多野結衣的家庭探訪設定：從父親返鄉看選片差異",
+  "short_review": "父母探望在東京獨居的成年兒子，父親返鄉後由繼母留宿。本作適合想按家庭關係與臨時留宿前提挑片的讀者；若想看職場上下級衝突，可對照同演員的《RLMP-028》。",
+  "editorial_angle": "以父親返鄉造成的留宿安排為核心，對照同演員作品中不同的人物關係起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介寫明父母從鄉下到東京探望獨居的成年兒子，父親當晚返鄉，繼母留下過夜。",
+      "supports": "家庭探訪與臨時留宿是本作可核對的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料快照列出相同的探訪前提，並列出片商發售日 2024-12-10。",
+      "supports": "可交叉確認故事起點；片商發售日須與來源資料所列的 2024-12-06 分開記錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "《RLMP-028》的簡介以女上司訓話與部下反擊開場。",
+      "supports": "兩作雖同由波多野結衣演出，但一部從家庭探訪開始，另一部從職場上下級衝突開始。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推論留宿後的具體場面、對白或人物心理。",
+    "不以宣傳簡介判斷演出、節奏或成片品質。",
+    "不將來源資料日期 2024-12-06 推定為配信日或實體版發售日。"
+  ],
+  "decision_guide": {
+    "thesis": "以家庭探訪轉為繼母留宿的前提挑選本作；偏好職場權力關係起點，可查《RLMP-028》。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以東京單人公寓、父母探訪及父親返鄉交代人物關係的變化。"
+    ],
+    "audience_for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "audience_not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ],
+    "questions_answered": [
+      "本作的人物關係從哪裡開始？",
+      "父親返鄉在公開設定中造成什麼變化？",
+      "與同演員的《RLMP-028》相比，應按什麼差異選片？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從探訪變成留宿",
+      "body": "波多野結衣在本作的公開設定中飾演繼母。父母從鄉下到東京探望已獨居的成年兒子；簡介先交代他住在單人公寓、房間雜亂，以及繼母幫忙整理。當晚父親臨時返鄉，繼母留在公寓過夜。選片時值得注意的是這個安排如何改變原本的家庭探訪，而非僅看標題中的成人用語。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "同樣由波多野結衣演出的《RLMP-028》，公開簡介從女上司訓話、部下反擊，以及兩人關係轉變開始；本作則從父母探望成年兒子、父親離開後繼母留宿開始。想看職場上下級衝突，可查前者；想看家庭關係與臨時留宿如何構成故事前提，本作更符合條件。這是兩份簡介所能支持的設定差異，不是對成片表現的比較。"
+    },
+    {
+      "heading": "作品資料與出處",
+      "body": "本作番號為 NGOD-241，演員波多野結衣，來源片商名稱為 jet映像。來源資料所列日期為 2024-12-06，日期類型未核實；已核對的 [FANZA 商品資料](https://video.dmm.co.jp/av/content/?id=ngod00241)快照另列片商發售日 2024-12-10，兩者不可合併為同一日期。故事設定取自[本作來源頁](https://cc18.tv/player.php?uuid=tZAJNAvp_d4&cat=19)，對照依據為[《RLMP-028》來源頁](https://cc18.tv/player.php?uuid=vcdGmeMMo2h&cat=19)。本次無法重新開啟 FANZA 頁面；以上判斷限於已提供的公開資料與核對快照。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "251a3819dfa3f1ff9ae9c156d6cc0fe81bdfe82beb2c72103de89f4cab312b5d",
+    "response_sha256": "45592c340228a17123b287344ec8b247f2a6b116a9fbd02b5987cd63a730bf71",
+    "research_input_sha256": "7b3dae110ec6ba8aff7b7bf478ba8883a3b1edecc82f82f9f8c1d4e1f376f8ce",
+    "related_source_ids": [
+      "HNDS-061",
+      "RLMP-028",
+      "GVG-362",
+      "AARM-366",
+      "GVH-885",
+      "AVSA-462"
+    ],
+    "research_question": "What distinguishes the officially described household visit from other Hatano Yui works?",
+    "research_sources": [
+      {
+        "url": "https://video.dmm.co.jp/av/content/?id=ngod00241",
+        "supports": "FANZA public frontend API identifies NGOD-241, the Japanese product title, JET映像, 波多野結衣, the 上京種付物語 series, maker release date 2024-12-10, 124-minute digital runtime, and the plot premise: parents visit an adult son living alone in Tokyo; the father returns home and the stepmother stays at the apartment. These are product metadata and promotional synopsis, not observed scenes."
+      }
+    ],
+    "research_notes_sha256": "2f0627039ed4ba38b63e91440ab7a484b0d8f2838e9a92fbfd66b4564ad751f4"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-241",
+  "review_sha256": "9f6e17845c03539e7fd43bf2b2fb7152ba329b322c943cee156896cce9e1ac9c",
+  "selected_thesis": "本作的辨識點是家庭探訪因父親返鄉而改變留宿安排；偏好這種家庭關係前提的讀者，可將它與波多野結衣的職場衝突題材分開挑選。",
+  "title_basis": {
+    "performer": "波多野結衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "波多野結衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "上京播種物語",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "波多野結衣",
+    "presentation_feature": "上京播種物語",
+    "editorial_judgment": "以父親返鄉造成的留宿安排為核心，對照同演員作品中不同的人物關係起點。",
+    "source_keywords": [
+      "波多野結衣",
+      "上京播種物語",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介寫明父母從鄉下到東京探望獨居的成年兒子，父親當晚返鄉，繼母留下過夜。",
+      "supports": "家庭探訪與臨時留宿是本作可核對的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料快照列出相同的探訪前提，並列出片商發售日 2024-12-10。",
+      "supports": "可交叉確認故事起點；片商發售日須與來源資料所列的 2024-12-06 分開記錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "《RLMP-028》的簡介以女上司訓話與部下反擊開場。",
+      "supports": "兩作雖同由波多野結衣演出，但一部從家庭探訪開始，另一部從職場上下級衝突開始。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論留宿後的具體場面、對白或人物心理。",
+    "不以宣傳簡介判斷演出、節奏或成片品質。",
+    "不將來源資料日期 2024-12-06 推定為配信日或實體版發售日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
