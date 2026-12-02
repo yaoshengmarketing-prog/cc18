@@ -12,6 +12,48 @@ const isDate = (value) => {
 };
 const nonEmpty = (value) => typeof value === 'string' && value.trim().length > 0;
 
+export function normalizePerformerName(name) {
+  return String(name ?? '').normalize('NFKC').replace(/\s+/gu, ' ').trim();
+}
+
+export function performerNameBase(name) {
+  return normalizePerformerName(name).replace(/[（(][^（）()]*[）)]$/u, '').trim();
+}
+
+export function isRedundantPerformerName(name, existing = []) {
+  const normalized = normalizePerformerName(name);
+  if (!normalized) return true;
+  const others = existing.map(normalizePerformerName).filter(Boolean);
+  if (others.includes(normalized)) return true;
+  const base = performerNameBase(normalized);
+  if (base !== normalized && others.includes(base)) return true;
+  const parts = normalized.split(' ').filter(Boolean);
+  if (parts.length >= 2 && parts.every((part) => others.includes(part) || others.some((item) => performerNameBase(item) === part))) {
+    return true;
+  }
+  return false;
+}
+
+// Preferred names (studio official signatures) come first. Incoming FANZA or
+// source-file spellings are skipped when they only repeat an official name,
+// add a parenthetical alias, or concatenate names already listed.
+export function mergePerformerNames(preferred = [], incoming = []) {
+  const list = [];
+  const add = (raw) => {
+    const name = normalizePerformerName(raw);
+    if (!name || isRedundantPerformerName(name, list)) return;
+    const aliasIndex = list.findIndex((item) => performerNameBase(item) === name && item !== name);
+    if (aliasIndex >= 0) {
+      list[aliasIndex] = name;
+      return;
+    }
+    list.push(name);
+  };
+  for (const name of preferred) add(name);
+  for (const name of incoming) add(name);
+  return list;
+}
+
 export function validateOfficialFacts(facts, id) {
   const fail = (message) => { throw new Error(`${id}: official facts ${message}`); };
   if (!facts || typeof facts !== 'object') fail('must be an object');
@@ -38,7 +80,7 @@ export function validateOfficialFacts(facts, id) {
   if (withheld.has('title_ja') && facts.title_ja) fail('withheld title_ja must be null');
   if (!Array.isArray(facts.performers_ja) || facts.performers_ja.some((name) => !nonEmpty(name))) fail('performers_ja must be a string array');
   {
-    const normalized = facts.performers_ja.map((name) => name.normalize('NFKC').replace(/\s+/gu, ' ').trim());
+    const normalized = facts.performers_ja.map(normalizePerformerName);
     for (const [index, name] of normalized.entries()) {
       const parts = name.split(' ').filter(Boolean);
       const others = normalized.filter((_, otherIndex) => otherIndex !== index);

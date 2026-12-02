@@ -6,6 +6,7 @@ import {readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, appendF
 import {join, dirname} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {fileURLToPath} from 'node:url';
+import {mergePerformerNames} from '../../src/lib/official-facts-policy.mjs';
 
 const arg = (k, d = null) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
 const WT = arg('worktree');
@@ -219,7 +220,7 @@ function applyFanza(facts, item) {
     facts.series_status = 'unlisted';
   }
   for (const a of item.actresses ?? []) {
-    if (a?.name && !isJunk(a.name) && !facts.performers_ja.includes(a.name)) facts.performers_ja.push(a.name);
+    if (a?.name && !isJunk(a.name)) facts.performers_ja = mergePerformerNames(facts.performers_ja, [a.name]);
   }
   if (facts.performers_ja.length) facts.performers_status = 'listed';
   addUnique(facts.catalog_codes, {version: 'FANZA 品番', code: item.id}, (a, b) => a.code === b.code);
@@ -242,7 +243,8 @@ function mergeStudioFacts(existing, built) {
   }
   for (const c of built.catalog_codes) addUnique(facts.catalog_codes, c, (a, b) => a.code === b.code);
   if (!facts.title_ja && built.title_ja) facts.title_ja = built.title_ja;
-  for (const n of built.performers_ja) if (!facts.performers_ja.includes(n)) facts.performers_ja.push(n);
+  // Official studio signatures are preferred; FANZA alias/concat forms already in facts are dropped.
+  facts.performers_ja = mergePerformerNames(built.performers_ja, facts.performers_ja);
   if (facts.performers_ja.length) facts.performers_status = 'listed';
   if (!facts.director && built.director_status === 'listed') {
     facts.director = built.director;
