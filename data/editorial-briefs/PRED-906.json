@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "id": "PRED-906",
+  "generated_at": "2026-12-02T16:43:11.848Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/PRED-906.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "三好佑香",
+    "premise": "作品以「三好佑香」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「三好佑香」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "三好佑香",
+      "PRED-906-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "「エレガンス」是本作的官方系列名稱嗎？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 3 日核對的官方資料列出片商、廠牌標籤、演員、導演、日期與配信版片長；系列欄未列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=pred00906",
+      "supports": "FANZA 配信版商品頁與品番對應。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=y517UE1STbm&cat=19",
+      "supports": "本站來源檔的標題、家事代行設定與日期原值；本次未重新開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從家事委託變成再次登門的關係設定，判斷是否符合想找明確故事起點的讀者",
+    "區分廠牌標籤與官方系列，避免把本作當成續篇選片",
+    "三好佑香的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可辨識的選片線索是家事代行者登門後再次主動來訪的設定；エレガンス是廠牌標籤，官方系列未列，不能據此尋找前後作。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "三好佑香",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "三好佑香的家事代行來訪設定",
+  "display_short_title": "家事代行再次登門",
+  "title": "從家務委託到再次登門，怎麼判斷這部的設定",
+  "seo_title": "PRED-906 三好佑香｜家事代行設定選片評析",
+  "social_title": "三好佑香的家事代行題材：先看人物關係怎麼轉變",
+  "short_review": "公開簡介以獨居者請人協助打掃開場，接著寫家事代行者隔天再次登門。想找有明確相遇原因與後續來訪設定的讀者，可以從這條人物關係選片；實際呈現與口碑尚無資料可判斷。",
+  "editorial_angle": "以家事委託及再次登門這兩個公開設定辨識題材，同時釐清廠牌標籤不等於官方系列。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫獨居者因房間未妥善打掃而請家事代行，並寫對方隔天再次登門。",
+      "supports": "故事起點是家務委託，後續來訪是本作另一個明確的人物關係線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列片商為プレミアム、廠牌標籤為エレガンス，系列欄未列。",
+      "supports": "不能把廠牌標籤當成系列名稱，也不能推定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版片長 118 分鐘；本站來源檔日期為 2026-11-18。",
+      "supports": "三種日期須分列，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把エレガンス寫成官方系列或推定前後作。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推論演出品質、實際畫面、聲音或影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看由家事委託引出再次登門關係的讀者，可依公開設定考慮本作；想按官方系列順序選片，現有資料無法提供依據。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以家事代行者到訪及隔天再訪為主軸，並強調身形與成人情境；實際呈現方式尚無"
+    ],
+    "audience_for": [
+      "想找以家務委託作為相遇原因，且人物關係有再次來訪這一步的讀者。",
+      "偏好先核對配信日期與版本片長，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "想依官方系列的前後順序挑片的讀者，因本作官方系列欄未列。",
+      "需要先看官方評分、評論或章節表才決定的讀者，因這些資料尚無紀錄。"
+    ],
+    "questions_answered": [
+      "エレガンス是系列嗎？不是；已核對資料將它列為廠牌標籤，官方系列欄未列。",
+      "幾個日期有何不同？配信開始日、官方發售日及本站來源檔日期各有不同類型。",
+      "有配信版片長與評價嗎？配信版片長已有紀錄；FANZA 分數與評論尚無紀錄。"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "家事代行為何是選片線索",
+      "body": "PRED-906 由三好佑香演出，官方日文署名同為三好佑香，片商為プレミアム。來源簡介先寫獨居者因房間未妥善打掃而請家事代行，隨後把對方隔天再次登門，作為關係變化。這使「為何見面」與「為何再見面」都有公開文案可查。選片時，若在意人物如何從一次家務委託轉為再度來訪，本作比單看外觀標籤更容易辨認；若期待的是持續以打掃工作為中心的職業故事，簡介提供的方向則不相同。文案對身形及成人情境的描述屬宣傳重點，不能據此判斷實際演出或成片品質。"
+    },
+    {
+      "heading": "廠牌、系列與站內作品",
+      "body": "寫稿前要回答的背景問題是：「エレガンス」是否代表本作所屬的官方系列？已核對資料將エレガンス列為廠牌標籤，官方系列欄未列；兩者不能互換。因此，目前沒有依官方系列排列本作前後篇的依據，前作與後作也尚無紀錄。官方資料列導演為みならい，但尚無可核對材料用來比較其其他作品。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可提供的同演員站內作品連結。想沿著系列順序或同演員已發布評析挑片的讀者，現階段無法從本站取得這兩種對照。"
+    },
+    {
+      "heading": "日期、版本與正版入口",
+      "body": "FANZA 官方資料列本作官方配信開始日為 2026 年 11 月 13 日、官方發售日為 2026 年 11 月 17 日。本站來源檔日期原值為 2026 年 11 月 18 日，其日期類型尚未核實；三者分開記錄，不能把來源檔日期改稱其中一種官方日期。FANZA 品番為 pred00906。配信版片長為 118 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=pred00906)可作為本次提供的正版入口。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄；廠牌作品頁網址與 FANZA DVD 商品頁網址也尚無紀錄，因此無從比較版本片長差距。[本站來源頁](https://cc18.tv/player.php?uuid=y517UE1STbm&cat=19)用於追溯來源檔，不是片商官網，也不是此處列出的正版入口。"
+    },
+    {
+      "heading": "適合誰，以及資料能回答到哪裡",
+      "body": "想找「家事委託後再次登門」這種明確人物關係轉折的讀者，可以依來源簡介考慮本作；偏好按官方系列順序挑選，或希望先對照三好佑香的其他已發布站內評析者，目前缺少相應資料。來源文案沒有提供官方章節表，故官方章節尚無紀錄，也不能把文案提到的情境排列成影片分段。FANZA 評價分數與評論尚無紀錄，無法用官方評價判斷口碑。"
+    },
+    {
+      "heading": "常見問題與資料來源",
+      "body": "問：為何會看到三個不同日期？答：2026 年 11 月 13 日是官方配信開始日，11 月 17 日是官方發售日，11 月 18 日是日期類型尚未核實的本站來源檔原值。問：能用エレガンス找本作的前後篇嗎？答：它是已核對的廠牌標籤，官方系列欄未列，前後作尚無紀錄。問：有評價或章節可先參考嗎？答：FANZA 分數、評論及官方章節表均尚無紀錄。官方欄位依[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=pred00906)及其公開前端資料核對，來源設定與原始日期依[本站來源檔頁](https://cc18.tv/player.php?uuid=y517UE1STbm&cat=19)所附紀錄；本次官方資料核對日為 2026 年 12 月 3 日。本文沒有觀看影片內容，以上判斷僅涉及公開設定及已核對的作品資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1bcd368b294ce542aef7c7fe576746657c1ee0c0908f5e7a1322d43f6a4f75ba",
+    "response_sha256": "b124479710a88d0d1f3fc4b7655556a6e004a2d46d22eff0450798b069c38f8b",
+    "research_input_sha256": "b07ddc1ce202917ca5b56e8e28fc6f0dfa86dcc94e813540756e9c1837a861f1",
+    "official_facts_sha256": "c5a26a7f6b97b7864b1ca17a50ba80a8e65da574523b62abfde2699a2f32abb6",
+    "official_listings_sha256": "f589af65077874a1486898671d5a302732aac884688e0bce3e3ba1a926483af8",
+    "related_source_ids": [
+      "PRED-902"
+    ]
+  }
+}

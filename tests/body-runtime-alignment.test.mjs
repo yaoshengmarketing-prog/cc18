@@ -8,9 +8,16 @@ const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MODERN_HREF = /https:\/\/video\.dmm\.co\.jp\/(?:av|amateur)\/content\/\?id=/;
 const MINUTES = /(\d{2,4})\s*分鐘/g;
 const PENDING_DURATION = /片長欄[^。\n]{0,8}(?:仍待核實|尚未核實|待核實)|(?:，|；|。|、)片長仍待核實|(?:，|；|。|、)片長尚未核實/;
-const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n\d]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+test('既有官方頁片長標註要完整抓到三位數分鐘，不能只剩後兩位', () => {
+  const body = '既有官方頁資料記錄的版本片長為 105 分鐘，FANZA 配信版片長為 109 分鐘。';
+  const facts = { runtimes: [{ version: '官方頁', minutes: 105 }, { version: '配信版', minutes: 109 }] };
+  assert.deepEqual(findCopyRuntimeMismatches('---\n---\n' + body, facts), []);
+});
+
 const FANZA_OR_PRODUCT = /FANZA|商品頁/;
 const TITLE_KEYS = new Set(['title', 'seoTitle', 'socialTitle']);
+const DVD_OR_OFFICIAL_ON_LINE = /DVD\s*版\s*\d{2,4}\s*分鐘|官方頁[^。\n]{0,20}\d{2,4}\s*分鐘|既有官方頁資料記錄的版本[^。\n]{0,20}\d{2,4}\s*分鐘/;
 
 function bodyOf(markdown) {
   const start = markdown.indexOf('\n---\n');
@@ -64,6 +71,9 @@ export function findBodyRuntimeMismatches(body, facts) {
   const issues = [];
   for (const line of body.split(/\n/)) {
     if (!MODERN_HREF.test(line)) continue;
+    if (DVD_OR_OFFICIAL_ON_LINE.test(line)) {
+      issues.push('現代 FANZA 連結句同時寫了 DVD／官方頁片長；兩個版本與來源連結要分行書寫');
+    }
     const minutes = [...line.matchAll(MINUTES)].map((match) => Number(match[1]));
     if (delivery != null) {
       const wrong = minutes.filter((value) => value !== delivery);
@@ -119,8 +129,19 @@ test('a modern FANZA sentence must not keep an old official-page runtime when �
   const body = '[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_491knmb00131)列官方發售日 2026-08-27、官方頁所列版本片長 120 分鐘。';
   const facts = { runtimes: [{ version: '官方頁', minutes: 120 }, { version: '配信版', minutes: 130 }] };
   assert.deepEqual(findBodyRuntimeMismatches(body, facts), [
+    '現代 FANZA 連結句同時寫了 DVD／官方頁片長；兩個版本與來源連結要分行書寫',
     'modern FANZA 連結句寫了 120 分鐘，與資料卡配信版 130 分鐘不符',
   ]);
+});
+
+test('a modern FANZA sentence must not also state a DVD or official-page runtime, even if the minutes match 配信版', () => {
+  const body = '[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=hhf00111)列 DVD 版 240 分鐘。';
+  const facts = { runtimes: [{ version: 'DVD 版', minutes: 240 }, { version: '配信版', minutes: 240 }] };
+  assert.deepEqual(findBodyRuntimeMismatches(body, facts), [
+    '現代 FANZA 連結句同時寫了 DVD／官方頁片長；兩個版本與來源連結要分行書寫',
+  ]);
+  const fixed = '[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=hhf00111)列配信版片長 240 分鐘。\nDVD 版片長為 240 分鐘。';
+  assert.deepEqual(findBodyRuntimeMismatches(fixed, facts), []);
 });
 
 test('a modern FANZA sentence may state the 配信版 runtime', () => {

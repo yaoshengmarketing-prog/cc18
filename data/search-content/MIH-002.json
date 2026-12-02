@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIH-002",
+  "generated_at": "2026-12-02T17:01:32.444Z",
+  "source_snapshot_hash": "sha256:462cea6663bb888a52fc9bb50bc56b9aefc17be8413de77d0ac95a29ffbf7c8c",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "若要找喝酒與吞嚥結合的企劃，選本作；若要找粉絲參與及校園風格挑戰，先查 MIH-012。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開資料以企劃前提及成人內容類型介紹本作；實際呈現方式尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按「喝酒與吞嚥結合」這項明確企劃前提挑選松本一香作品的讀者。",
+      "想先核對發售、配信日期及不同版本片長，再決定購買版本的讀者。"
+    ],
+    "not_for": [
+      "想看粉絲參與挑戰或校園風格設定的讀者；MIH-012 的公開簡介更符合這項需求。",
+      "必須依官方章節表或 FANZA 評價選片的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MIDA-776",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "站街女救濟蕾絲邊",
+        "美少女"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "美園和花",
+        "一條美緒"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 MIH-012 的企劃前提差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "DVD 與配信版的片長為何不同？"
+  ]
+}
