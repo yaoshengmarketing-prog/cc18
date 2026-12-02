@@ -146,6 +146,14 @@
 
 ---
 
+
+### 17. GitHub Actions 的 CI 沒有建立 run，又無法手動重跑
+
+- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 已開，也做過空提交和關閉再開，但 `ci.yml` 從頭到尾沒有任何 workflow run（不是排隊、不是等核准、也不是 skipped）。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253) 以前有正常跑過 CI；[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 也有跑。Cloudflare Pages 有跑且通過。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。本機 `gh` 用的是站主帳號的 OAuth 權杖（含 `repo` 與 `workflow` 範圍），照理應該會觸發。
+- **根本原因：** `pull_request` 的 opened／synchronize／reopened 事件沒有在 GitHub 端排進 CI run。這次從 API 看不到對應的 run 紀錄，無法再往下查出事件為什麼被丟掉。同時 `ci.yml` 原本沒有 `workflow_dispatch`，所以事件沒排進來時，無法用 `gh workflow run` 手動補跑（嘗試時回 422）。
+- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑。在此之前，若沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機全部跑過，不能只看 Cloudflare Pages 綠就合併。
+- **還缺什麼：** 合併後要實際驗證一次手動 dispatch。GitHub 端無法從 repo 設定保證每則 pull_request 事件都會排進 run。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
