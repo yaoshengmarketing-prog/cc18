@@ -41,6 +41,38 @@ const preflightOnly = process.argv.includes('--preflight');
 const prepareDepsOnly = process.argv.includes('--prepare-deps');
 const systemTemp = process.platform === 'win32' && process.env.LOCALAPPDATA
   ? join(process.env.LOCALAPPDATA, 'Temp') : tmpdir();
+
+// <temp-tree-cleanup>
+// 與 scripts/lib/remove-temp-tree.mjs 相同策略：占用就重試，再不行改名 .stale-*，不殺程序、不讓清理失敗中斷已完成的寫稿。
+const TEMP_TREE_BUSY = new Set(['EBUSY', 'EPERM', 'ENOTEMPTY', 'EACCES']);
+const removeTempTree = async (dir, {label = 'temp', delaysMs = [200, 400, 800, 1600, 3200]} = {}) => {
+  if (!dir) throw new Error('removeTempTree: missing path');
+  const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+  let lastError;
+  for (let attempt = 0; attempt <= delaysMs.length; attempt++) {
+    try {
+      await rm(dir, {recursive: true, force: true});
+      return {ok: true, deferred: null};
+    } catch (error) {
+      if (error?.code === 'ENOENT') return {ok: true, deferred: null};
+      lastError = error;
+      if (!TEMP_TREE_BUSY.has(error?.code)) throw error;
+      if (attempt < delaysMs.length) await sleep(delaysMs[attempt]);
+    }
+  }
+  const stamp = new Date().toISOString().replaceAll(/[-:]/g, '').replace('T', '-').replace(/\.\d+Z$/, 'Z');
+  const stale = `${String(dir).replace(/[/\\]+$/, '')}.stale-${stamp}`;
+  try {
+    await rename(dir, stale);
+    console.log(JSON.stringify({event: 'temp_tree_cleanup_deferred', label, path: dir, stale, reason: lastError?.code}));
+    return {ok: false, deferred: stale};
+  } catch (error) {
+    console.log(JSON.stringify({event: 'temp_tree_cleanup_left_in_place', label, path: dir, reason: lastError?.code, rename_error: error.message}));
+    return {ok: false, deferred: null, error: lastError};
+  }
+};
+// </temp-tree-cleanup>
+
 const git = (args) => {
   const result = spawnSync('git', args, {cwd: repositoryRoot, encoding: 'utf8', windowsHide: true});
   if (result.status !== 0) throw new Error(result.stderr?.trim() || `git ${args.join(' ')} failed`);
@@ -102,7 +134,7 @@ try {
       } finally {
         const rel = relative(systemTemp, installParent);
         if (!rel || rel.startsWith('..')) throw new Error('Unsafe dependency install cleanup path');
-        await rm(installParent, {recursive: true, force: true});
+        await removeTempTree(installParent, {label: 'cc18-local-editorial-deps-build'});
       }
     }
   }
@@ -123,9 +155,13 @@ try {
     });
     process.exitCode = code ?? 1;
   }
-} finally {
-  if (added) git(['worktree', 'remove', '--force', worktree]);
+ } finally {
+  if (added) {
+    try { git(['worktree', 'remove', '--force', worktree]); }
+    catch { /* 占用時改由下面重試／改名處理，並 prune 殘留工作樹登記 */ }
+  }
   const rel = relative(systemTemp, parent);
   if (!rel || rel.startsWith('..')) throw new Error('Unsafe bootstrap cleanup path');
-  await rm(parent, {recursive: true, force: true});
+  await removeTempTree(parent, {label: 'cc18-local-editorial-bootstrap'});
+  try { git(['worktree', 'prune']); } catch {}
 }
