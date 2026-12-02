@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PRED-896",
+  "review_sha256": "80333e73c64ac607b58ad0308259da815193871056bf90dff1587ac1846e2f2f",
+  "selected_thesis": "本作的辨識點是既有女友關係中的挑逗與態度轉變；相較之下，MRSS-192 從陌生快遞員襲擊人妻開始。兩部都有宣傳文案描述的轉變，但人物關係與情境界線不同。",
+  "title_basis": {
+    "performer": "小野坂唯香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小野坂唯香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "結果一旦插入",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小野坂唯香",
+    "presentation_feature": "結果一旦插入",
+    "editorial_judgment": "從人物關係的起點辨認同演員作品：本作是女友先設下界線，MRSS-192 則以快遞員襲擊人妻開場。",
+    "source_keywords": [
+      "小野坂唯香",
+      "結果一旦插入",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介將角色設定為愛挑逗、起初不願進一步親密的女友，並以後續態度轉變作為主軸。",
+      "supports": "支持以既有戀人關係中的界線與轉變解讀本作的宣傳設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "兩部來源人物關係均列小野坂唯香；MRSS-192 的簡介以快遞員誤送包裹、襲擊人妻及反覆造訪為起點。",
+      "supports": "支持比較兩部的人物關係與情境界線，不能將 MRSS-192 的起點寫成戀人間挑逗。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源欄位未列片商或系列，標籤包含畫質及版本相關分類。",
+      "supports": "本文不建立官方系列關係，也不由版本標籤推論影片呈現效果。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的態度轉變寫成已觀看的表演或具體情節順序。",
+    "未推論影片節奏、畫面品質、片長或官方系列。",
+    "未將 MRSS-192 的襲擊設定描述為雙方原本同意的戀人互動。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
