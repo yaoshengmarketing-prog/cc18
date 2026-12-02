@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MVG-177",
+  "review_sha256": "c0e11711ac65ca2cab9b5c443a26433726a7e5e7c579f65670b833b6d82e299a",
+  "selected_thesis": "這部的辨識點是偶像團體內的前後輩衝突，以及由衝突引出的羞辱與強迫意味情境；只看題材標籤，讀不出這層人物關係。",
+  "title_basis": {
+    "performer": "花鳥斗架",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花鳥斗架",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "偶像設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花鳥斗架",
+    "presentation_feature": "偶像設定",
+    "editorial_judgment": "以三人團體內的前後輩關係，辨認本作帶有羞辱與強迫意味的懲罰題材。",
+    "source_keywords": [
+      "花鳥斗架",
+      "偶像設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明麗、鈴與斗架隸屬同一家事務所，並組成偶像團體。",
+      "supports": "三人團體是故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱斗架與兩位前輩發生衝突，隨後進入懲罰情境。",
+      "supports": "前後輩關係是本作選片時可辨識的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「偶像‧藝人」「罵倒」等題材詞，簡介另交代三人的關係。",
+      "supports": "標籤能提示題材，但不足以說明衝突如何開始。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將簡介中關於斗架與製作人關係的傳聞寫成事實。",
+    "未推論演員私生活、實際表演、畫面、聲音或敘事節奏。",
+    "未將來源檔日期改稱特定版本的發售日，也未推定官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
