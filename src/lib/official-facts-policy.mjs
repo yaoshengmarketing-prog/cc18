@@ -39,11 +39,18 @@ export function validateOfficialFacts(facts, id) {
   if (!Array.isArray(facts.performers_ja) || facts.performers_ja.some((name) => !nonEmpty(name))) fail('performers_ja must be a string array');
   {
     const normalized = facts.performers_ja.map((name) => name.normalize('NFKC').replace(/\s+/gu, ' ').trim());
+    if (new Set(normalized).size !== normalized.length) {
+      fail('performers_ja must not include the same name twice');
+    }
     for (const [index, name] of normalized.entries()) {
       const parts = name.split(' ').filter(Boolean);
       const others = normalized.filter((_, otherIndex) => otherIndex !== index);
       if (parts.length >= 2 && parts.every((part) => others.includes(part))) {
         fail('performers_ja must not include a concatenated entry that only repeats other names');
+      }
+      const baseName = name.replace(/[（(][^（）()]*[）)]$/u, '').trim();
+      if (baseName && baseName !== name && others.includes(baseName)) {
+        fail('performers_ja must not list a name together with the same name plus a parenthetical alias');
       }
     }
   }
