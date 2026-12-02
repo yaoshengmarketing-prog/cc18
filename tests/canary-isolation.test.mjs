@@ -56,7 +56,7 @@ test('isolated canary accepts an authorized checkpoint and enters the existing e
     const dependencies = join(temporary, 'dependencies');
     await mkdir(fixture);
     await mkdir(dependencies);
-    for (const path of ['scripts/canary/run.mjs', 'scripts/canary/isolation.mjs']) {
+    for (const path of ['scripts/canary/run.mjs', 'scripts/canary/isolation.mjs', 'scripts/lib/remove-temp-tree.mjs']) {
       await mkdir(join(fixture, ...path.split('/').slice(0, -1)), {recursive: true});
       await copyFile(new URL(`../${path}`, import.meta.url), join(fixture, ...path.split('/')));
     }

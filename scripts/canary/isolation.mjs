@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {copyFile, lstat, mkdir, mkdtemp, readFile, rm, stat, symlink, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {dirname, isAbsolute, join, relative, resolve} from 'node:path';
+import {removeTempTree} from '../lib/remove-temp-tree.mjs';
 
 const MOVIE_ID = /^[A-Z0-9]+(?:-[A-Z0-9]+)+$/u;
 const normalizePath = (value) => value.replaceAll('\\', '/');
@@ -235,7 +236,8 @@ export async function createCleanWorktree({repositoryRoot, baseRef = 'origin/mai
     return {parent, workspaceRoot, baseCommit, nodeModulesLinked: linkNodeModules};
   } catch (error) {
     try { git({root: repositoryRoot, args: ['worktree', 'remove', '--force', workspaceRoot]}); } catch {}
-    await rm(parent, {recursive: true, force: true});
+    await removeTempTree(parent, {label: 'cc18-one-work'});
+    try { git({root: repositoryRoot, args: ['worktree', 'prune']}); } catch {}
     throw error;
   }
 }
@@ -246,8 +248,11 @@ export async function removeCleanWorktree({repositoryRoot, parent, workspaceRoot
   if (!rel || rel.startsWith('..') || isAbsolute(rel)) throw new Error(`Unsafe canary worktree path: ${workspaceRoot}`);
   try {
     git({root: repositoryRoot, args: ['worktree', 'remove', '--force', workspaceRoot]});
+  } catch {
+    // 目錄占用時仍走下面的重試／改名清理，不讓占用錯誤蓋過已經完成的寫稿。
   } finally {
-    await rm(parent, {recursive: true, force: true});
+    await removeTempTree(parent, {label: 'cc18-one-work'});
+    try { git({root: repositoryRoot, args: ['worktree', 'prune']}); } catch {}
   }
 }
 
