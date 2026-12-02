@@ -9,6 +9,7 @@
 
 1. 先讀 `seo/CONTENT-RULES.md`（用語、官方人物資料、標題凍結），再讀 `prompts/review-writer.md` 與 `prompts/review-critic.md`。
 2. 再讀 `seo/knowledge/upgrade-standard.md`、`seo/knowledge/common-mistakes.md`、`seo/knowledge/good-examples.md`、`seo/knowledge/web-sources.md`。若檔案尚未合併，合併後按此順序閱讀。
+3. 再讀 `docs/ops/pitfalls.md`（踩過的坑、現有擋法與還缺什麼）。每次開工都要讀；能用程式擋的不要只寫在文件裡。
 
 ## 合併方式（2026-11-30 站主決定）
 
