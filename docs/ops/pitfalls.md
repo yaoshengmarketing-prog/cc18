@@ -147,12 +147,19 @@
 ---
 
 
-### 17. GitHub Actions 的 CI 沒有建立 run，又無法手動重跑
+### 17. GitHub Actions 的 CI 沒有立刻建立 run，又無法手動重跑
 
-- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 已開，也做過空提交和關閉再開，但 `ci.yml` 從頭到尾沒有任何 workflow run（不是排隊、不是等核准、也不是 skipped）。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253) 以前有正常跑過 CI；[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 也有跑。Cloudflare Pages 有跑且通過。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。本機 `gh` 用的是站主帳號的 OAuth 權杖（含 `repo` 與 `workflow` 範圍），照理應該會觸發。
-- **根本原因：** `pull_request` 的 opened／synchronize／reopened 事件沒有在 GitHub 端排進 CI run。這次從 API 看不到對應的 run 紀錄，無法再往下查出事件為什麼被丟掉。同時 `ci.yml` 原本沒有 `workflow_dispatch`，所以事件沒排進來時，無法用 `gh workflow run` 手動補跑（嘗試時回 422）。
-- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑。在此之前，若沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機全部跑過，不能只看 Cloudflare Pages 綠就合併。
-- **還缺什麼：** 合併後要實際驗證一次手動 dispatch。GitHub 端無法從 repo 設定保證每則 pull_request 事件都會排進 run。
+- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。
+- **根本原因：** 前幾次 `pull_request` 事件沒有立刻（或根本沒有）在 GitHub 端排進 CI run，原因從 API 看不到。同時 `ci.yml` 原本沒有 `workflow_dispatch`，事件沒排進來時無法用 `gh workflow run` 手動補跑（嘗試時回 422）。空提交後來有觸發，所以不是「這類檔案變更本來就不會跑 CI」。
+- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機全部跑過，不能只看 Cloudflare Pages 綠就合併。
+- **還缺什麼：** 合併後要實際驗證一次手動 dispatch。GitHub 端無法從 repo 設定保證每則 pull_request 事件都會立刻排進 run。
+
+### 18. main 上既有作品檢查變紅，會卡住其他本來無關的 PR
+
+- **發生什麼：** 2026-12-03 凌晨，`movie-cards:postbuild` 對 `cc18:START-665` 報「Visible performer links disagree with typed relations」。[#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 沒改過這部作品，本機與 GitHub CI 都因此變紅；同時間 [#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 的 CI 也因同一個錯誤失敗。稍早同一晚，main 上的 MIDA-771 官方片長對不齊也曾讓多個 PR 的 official-facts 檢查變紅。
+- **根本原因：** `ci.yml` 會對整個工作樹做 postbuild／official-facts，不限本 PR 改了哪些檔。hourly 或 Content pipeline 把有問題的頁面寫進 main 後，後續所有要合進 main 的 PR 都會紅。
+- **現在怎麼擋：** 合併前若看到這類與本 PR 無關的紅燈，不要把該 PR 合進去。要先單獨修好 main 上那部作品（或確認修復已在同一個 PR 裡），再重跑檢查。
+- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就停排程合併」的專門守門。`START-665` 的出演連結不一致仍待另修，本 PR 沒動它。
 
 ## 怎麼使用這份紀錄
 
