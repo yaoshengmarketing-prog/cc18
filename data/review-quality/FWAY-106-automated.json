@@ -1,22 +1,41 @@
 {
   "schema_version": 2,
   "id": "FWAY-106",
-  "checked_at": "2026-09-06T20:06:23.597Z",
-  "review_sha256": "adce8742f0fe3b0fe6f3b815a26a2b60a0be066b9915ed3ee92c66b456b124f1",
+  "checked_at": "2026-12-02T02:59:04.456Z",
+  "review_sha256": "b0e19a105ef99ceacd79921c8600f18b851745c3de80a857be7fd4a14e1a76fb",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
     "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -26,11 +45,19 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
@@ -39,7 +66,7 @@
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
