@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "HNMG-002",
+  "review_sha256": "772637ed58e7bd7fae292518f5481f4a1700cb606b4dd9ab38f99755ef8f5241",
+  "selected_thesis": "本作的選片關鍵是公開簡介明寫的欺瞞、摻藥與非自願情境；同演員作品的共同署名，不能取代對題材界線的判斷。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以公開簡介中的欺瞞與非自願設定作為主要取捨，並對照同演員作品的不同企劃前提。",
+    "source_keywords": [
+      "逢澤美優",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫明冒充知名實況主搭訕，並在飲料中摻藥。",
+      "supports": "本作以欺瞞及非自願情境為核心的題材判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列逢沢みゆ、導演 C:TAKERU、官方發售日與 DVD 版片長，系列欄未列。",
+      "supports": "作品身分與官方欄位的說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "配信資料與 DVD 資料分別標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員作品簡介分別指向概念咖啡廳、黑絲襪主題、精選合輯及《夢幻女郎》宣傳企劃。",
+      "supports": "同演員作品之間的具體選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將簡介中的宣傳描述寫成已觀看的畫面、台詞或演出評價。",
+    "未推定官方系列、前作、後作、FANZA 評分或影片章節。",
+    "未由同演員署名推定其他作品具有相同的非自願情節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
