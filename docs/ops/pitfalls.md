@@ -150,16 +150,16 @@
 ### 17. GitHub Actions 的 CI 沒有立刻建立 run，又無法手動重跑
 
 - **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。稍後 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 在同一場事故期間開出，則完全沒有 `ci.yml` run。
-- **根本原因：** 2026-12-02 16:26 UTC（台北時間 12 月 3 日 00:26）起，GitHub Status 發生「Incident with Webhooks and Actions」（https://www.githubstatus.com/ ，短網址 https://stspg.io/1vhl5mtky7g3）。Actions 一度是 major outage，官方說明部分 workflow run 可能延遲或根本無法啟動；Webhook 與 Pull Requests 也降級。這不是帳單或額度用完：cc18 是公開 repo，Actions 權限是開啟的，`ci.yml` 仍是 active；同一時段用 `workflow_dispatch` 觸發的 Content pipeline 仍能跑完（例如 01:44–01:49 台北）。帳單查詢 API 對這個帳號回 404 或需要額外 `user` 權限，沒有改過任何帳單或設定。另外 `ci.yml` 原本沒有 `workflow_dispatch`，事故期間就算想手動補跑也會被預設分支上的舊檔擋住（嘗試時回 422）。空提交在事故較早階段曾觸發過 #260 的 run，但 #262 在 01:39 以後開出時，開 PR、空提交、關閉再開與 force-push 都沒有建成 `ci.yml` run。
-- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、無鎖、無進行中 publish，才能在安全窗口用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
-- **還缺什麼：** 合併後要實際驗證一次手動 dispatch。GitHub 端無法從 repo 設定保證每則 pull_request 事件都會立刻排進 run。
+- **根本原因：** 2026-12-02 16:26 UTC（台北時間 12 月 3 日 00:26）起，GitHub Status 發生「Incident with Webhooks and Actions」（https://www.githubstatus.com/ ，短網址 https://stspg.io/1vhl5mtky7g3）。Actions 一度是 major outage，官方說明部分 workflow run 可能延遲或根本無法啟動；Webhook 與 Pull Requests 也降級。這不是帳單或額度用完：cc18 是公開 repo，Actions 權限是開啟的，`ci.yml` 仍是 active；同一時段用 `workflow_dispatch` 觸發的 Content pipeline 仍能跑完（例如 01:44–01:49 台北）。帳單查詢 API 對這個帳號回 404 或需要額外 `user` 權限，沒有改過任何帳單或設定。另外 `ci.yml` 原本沒有 `workflow_dispatch`，事故期間就算想手動補跑也會被預設分支上的舊檔擋住（嘗試時回 422）。空提交在事故較早階段曾觸發過 #260 的 run，但 #262 在 01:39 以後開出時，開 PR、空提交、關閉再開與 force-push 都沒有建成 `ci.yml` run。事故被官方標為恢復後，仍有漏跑：2026-12-03 02:46（台北時間 UTC+8）寫進 main 的 FNS-273（`e7c9d514`）沒有自動建立 `ci.yml` run；02:48 把這次發布同步進 #260 的 merge commit `1723f72e` 也沒有自動 CI。02:58 用 `gh workflow run ci.yml --ref docs/ops-pitfalls-20261203` 手動補跑，run 46945798350 約 2 分鐘後通過。
+- **現在怎麼擋：** 本項已隨 [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 於 2026-12-03 03:02（台北時間 UTC+8）合併進 main，`workflow_dispatch` 已在預設分支生效。若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。合併前對 PR 分支做的手動 dispatch 也已成功（見上）。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、無鎖、無進行中 publish，才能在安全窗口用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
+- **還缺什麼：** 手動 dispatch 已在 2026-12-03 02:58（台北時間 UTC+8）對 #260 當時的 head `1723f72e` 驗證成功（run 46945798350）。GitHub 端仍無法保證每則 pull_request 或 push 事件都會立刻排進 run；事故結束後若自動 CI 沒出現，就手動補跑。
 
 ### 18. main 上既有作品檢查變紅，會卡住其他本來無關的 PR
 
 - **發生什麼：** 2026-12-03 凌晨，`movie-cards:postbuild` 對 `cc18:START-665` 報「Visible performer links disagree with typed relations」。[#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 沒改過這部作品，本機與 GitHub CI 都因此變紅；同時間 [#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 的 CI 也因同一個錯誤失敗。稍早同一晚，main 上的 MIDA-771 官方片長對不齊也曾讓多個 PR 的 official-facts 檢查變紅。
 - **根本原因：** `ci.yml` 會對整個工作樹做 postbuild／official-facts，不限本 PR 改了哪些檔。hourly 或 Content pipeline 把有問題的頁面寫進 main 後，後續所有要合進 main 的 PR 都會紅。
 - **現在怎麼擋：** 合併前若看到這類與本 PR 無關的紅燈，不要把該 PR 合進去。要先單獨修好 main 上那部作品（或確認修復已在同一個 PR 裡），再重跑檢查。
-- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就停排程合併」的專門守門。`START-665` 的出演連結不一致仍待另修，本 PR 沒動它。
+- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就停排程合併」的專門守門。`START-665` 的出演連結已在 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 修正，並於 2026-12-03 02:07（台北時間 UTC+8）合併。
 
 ### 19. 官方演員名單把多人連寫收成一筆，頁面連錯人，CI 的出演連結檢查變紅
 
@@ -181,6 +181,14 @@
 - **根本原因：** `ci.yml` 會對整個工作樹做 official-facts 與 postbuild，不限本 PR 改了哪些檔。hourly 或 Content pipeline 在合併窗口前把有問題的新頁寫進 main，已開 PR 都會被連帶變紅。
 - **現在怎麼擋：** 合前必須再確認 main 有沒有新的 publish 提交；有就 rebase 並把 `ci.yml` 步驟重跑。不要在 hourly（:40）或 Content pipeline（:17）進行中合併。視窗內若剛有人合過，改等下一窗。
 - **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就暫緩合併」的專門守門。
+
+
+### 22. 背景工作跑太久，容易被中斷，變更還沒提交就沒了
+
+- **發生什麼：** 2026-12-02 到 12-03 夜間，多個長時間執行的工作（補官方資料、寫踩坑紀錄、修「作品比對失敗仍寫入」、UDN 補發等）做到一半被中斷。下一次開工又要重抓現況，已經改好但還沒提交的內容可能就此沒了。
+- **根本原因：** 單一工作包太大，又等到整包做完、檢查或合併前才一次提交；背景工作沒有在每個可獨立檢查的小步驟結束時入庫。
+- **現在怎麼擋：** 人工規則。長指令丟背景跑；每做完一個可獨立檢查的小步驟就提交並推送（例如：先寫紀錄、再補檢查、再同步 main）。不要等整包做完才第一次提交。
+- **還缺什麼：** 沒有程式能阻止工作被中斷。之後若再派長工作，工單本身就要寫明「小步提交」。
 
 
 ## 怎麼使用這份紀錄
