@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-410",
+  "review_sha256": "94698a5a70896787e906346513b7bf035de22a527fce8fcd7f14443c226b0bf5",
+  "selected_thesis": "本作的可辨識之處是以模擬考結果引出兄妹之間的三日專屬女僕設定；選片時應先確認自己是否接受親屬關係與支配題材，再與松本一香其他以外部企劃為起點的作品比較。",
+  "title_basis": {
+    "performer": "松本一香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "松本一香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "讓母狗妹妹3天",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "メスガキ妹を3日間…俺（兄）専用メイドにして理解らせる。",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "松本一香",
+    "presentation_feature": "讓母狗妹妹3天",
+    "editorial_judgment": "以公開簡介中的人物關係與企劃起點比較同演員作品，並分清官方日期和版本資料。",
+    "source_keywords": [
+      "松本一香",
+      "讓母狗妹妹3天",
+      "メスガキ妹を3日間…俺（兄）専用メイドにして理解らせる。",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔公開簡介",
+      "supports": "模擬考結果、兄妹關係與三日專屬女僕，是本作可核對的設定；不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料",
+      "supports": "官方發售日、DVD 版片長、導演、系列、廠牌與日文演員署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日與配信版片長；評價分數及章節表尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源快照及本站已發布評析",
+      "supports": "HMN-283、MIDA-776 與本作的企劃起點不同，且兩作均有本站評析頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期直接改稱官方發售日。",
+    "未由系列名稱推定前作、後作或固定情節。",
+    "未推論影片的畫面、聲音、演出或成片品質。",
+    "未使用尚無紀錄的 FANZA 評價、評論或章節資料。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

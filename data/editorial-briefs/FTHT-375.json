@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "FTHT-375",
+  "generated_at": "2026-12-02T10:42:34.135Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FTHT-375.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "上班時間哦",
+    "premise": "作品以「上班時間哦」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「上班時間哦」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "上班時間哦",
+      "現在有必要做這個嗎",
+      "02"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的選片重點是職場人物劇情，還是員工試用自家產品的企劃設定？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-02 已核對 FALENO TUBE、三位官方署名演員、系列、發售與配信日期，以及配信版片長。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1ftht00375",
+      "supports": "已提供的 FANZA 配信版商品頁；公開資料核對所得的作品品番為 1ftht00375。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hz8jatIyTc&cat=19",
+      "supports": "本站來源檔所記錄的中文標題、簡介與日期；本次未另行開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從公關部員工也須試用產品的設定，判斷這是否符合讀者想看的職場企劃。",
+    "釐清簡介提到九位女員工、官方資料列出三位演員的不同資訊範圍。",
+    "分開核對官方日期與本站來源檔日期，避免把它們當成同一天。"
+  ],
+  "selected_thesis": "來源簡介把跨部門試用自家產品作為本作的辨識點；想按職場試用企劃挑片，可以據此選擇，但現有資料不足以判斷各演員的角色分配或故事比重。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "上班時間哦",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "成人用品公司的職場試用企劃",
+  "display_short_title": "女員工試用企劃",
+  "title": "從跨部門試用設定判斷這部怎麼選",
+  "seo_title": "FTHT-375｜成人用品公司職場試用企劃選片評析",
+  "social_title": "成人用品公司的員工試用企劃，該怎麼選？",
+  "short_review": "來源簡介以公關部員工也參與自家產品試用，帶出跨部門的職場企劃。適合想先按這個設定挑片的讀者；演員各自的角色與段落尚無紀錄。",
+  "editorial_angle": "以「誰需要試用產品」這個職場設定為選片依據，並釐清簡介人數與官方演員署名不能直接畫上等號。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介提到公關部員工也為推銷自家產品而試用，並稱有九位女員工。",
+      "supports": "職場與跨部門試用是可辨識的公開設定；簡介所稱人數不能直接當成官方演員名單。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列 FALENO TUBE、系列「女子社員にモニター」，以及相月菜緒、八森わか菜、音羽美鈴三位演員。",
+      "supports": "可核對片商、系列與官方演員署名，但不足以分配個別角色或推定系列前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日與配信開始日均為 2026-12-17，配信版片長為 123 分鐘；本站來源檔日期為 2026-12-02。",
+      "supports": "三項日期紀錄須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把簡介中的九位女員工改寫成九位已核實的演員，也不指派三位官方署名演員各自的角色。",
+    "不因標題含「#02」就指定前作、後作或系列固定安排。",
+    "不從宣傳設定推論成片品質、實際場面或觀看感受。"
+  ],
+  "decision_guide": {
+    "thesis": "以跨部門試用自家產品的職場企劃作為選片依據。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女員工試用產品及對產品提出偏好為設定；官方資料列有三位演員與系列名稱，"
+    ],
+    "audience_for": [
+      "想找成人用品公司職場設定，尤其在意員工試用自家產品這個企劃起點的讀者。",
+      "希望先核對配信版規格、演員署名與日期類型，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "需要先確認三位演員各自扮演哪位員工、各占多少內容才會選片的讀者；現有資料無法回答。",
+      "想依官方章節表或既有評價挑選的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "這部的公開設定是什麼？",
+      "簡介中的九位女員工是否等於官方列出的演員人數？",
+      "官方日期、來源檔日期及配信版片長如何區分？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先回答選片問題",
+      "body": "FTHT-375 由 FALENO TUBE 推出，官方資料列出演員相月菜緒、八森わか菜、音羽美鈴；目前沒有可對應的已核准繁中顯示名，因此沿用官方日文署名。寫稿前要回答的問題是：本作該按職場人物劇情選，還是按員工試用自家產品的企劃選？本站來源簡介以一名自稱在公關部工作的員工為開端，說明即使不屬於相關部門，員工仍為推銷產品而親自試用，並寫到對產品強度與震動偏好的問答。就目前可核對的材料，較具體的選片線索是「跨部門試用」這項職場安排；人物之間是否另有完整劇情，尚無紀錄。"
+    },
+    {
+      "heading": "簡介人數與官方演員署名",
+      "body": "來源簡介稱有九位女員工，FANZA 公開資料則列出相月菜緒、八森わか菜、音羽美鈴三位演員。兩份資料說的是不同欄位，不能據此認定九位女員工都已獲官方署名，也不能把三位演員逐一對應到簡介中的角色。這個差別影響選片方式：若你想看的是多人參與產品試用的宣傳設定，來源簡介提供了方向；若你必須先知道每位演員的角色或內容分配，現有資料還不能支持決定。官方系列名稱為「女子社員にモニター」，但目前沒有已核對的同系列作品可作具體設定比較；標題中的「#02」也不足以指定前後作。導演尚無紀錄，前作與後作尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "官方發售日是 2026 年 12 月 17 日，官方配信開始日也是 2026 年 12 月 17 日。本站來源檔日期原值為 2026 年 12 月 2 日，其日期類型尚未核實；它與兩項官方日期分開保留，不能改稱官方發售日或配信開始日。FANZA 品番為 1ftht00375，官方資料另列標籤／廠牌「.Fes」。配信版片長為 123 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1ftht00375)對應的配信版片長為 123 分鐘。本站另有[來源作品頁](https://cc18.tv/player.php?uuid=hz8jatIyTc&cat=19)供對照來源檔；它不是片商官網，本次也未另行開啟。已提供資料中沒有可列出的片商單品頁或 FANZA DVD 商品頁網址。"
+    },
+    {
+      "heading": "適合誰，以及還不能回答什麼",
+      "body": "若你偏好明確的職場企劃，尤其想看「員工為推銷自家產品而試用」這個設定，本作的公開簡介足以提供初步判斷。若你選片時更在意演員各自的角色、官方章節安排，或與另一部同系列作品的具體差異，現有資料不足以完成這些比較。程式掃描本站已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此沒有可核對的同演員站內作品連結。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄；不能把這些空缺解讀為作品評價或影片結構。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "問：12 月 2 日與 12 月 17 日，哪一天是配信開始日？答：官方配信開始日為 2026 年 12 月 17 日；2026 年 12 月 2 日是本站來源檔日期，類型尚未核實。問：簡介寫九位女員工，是否代表官方列出九位演員？答：不能這樣推定；目前可核對的官方演員署名只有相月菜緒、八森わか菜、音羽美鈴。問：能先看評分或章節挑片嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "資料出處",
+      "body": "官方欄位依 2026 年 12 月 2 日以台灣 IP 核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)及[配信版商品頁](https://video.dmm.co.jp/av/content/?id=1ftht00375)整理；中文設定、標題與來源檔日期依本站作品資料快照記錄。本文比較的是公開設定及其選片意義，本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "aa8cd1023f04b4ddb0dad25b1a990e12912f61033a7e9537ea14a390a0868c70",
+    "response_sha256": "e09b532881ae8b43a5104d02085dc37ccaa74e3ab55767ced45b87c27decc982",
+    "research_input_sha256": "c067fc88b7028c63f7df434454f6ec29aafb49bbf567e6efa749e597aabf9418",
+    "official_facts_sha256": "bb943b62b9ced52ac67f0833c469ed0860cea853e1c7b361d052c6913ca0bbde",
+    "official_listings_sha256": "b9035665e3e360fda3718a2bc3ee60361f7d8cb0957edf950076b54f872cf45b",
+    "related_source_ids": []
+  }
+}

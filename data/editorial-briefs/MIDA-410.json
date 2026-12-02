@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-410",
+  "generated_at": "2026-12-02T16:02:57.260Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-410.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "讓母狗妹妹3天",
+    "premise": "作品以「讓母狗妹妹3天」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「讓母狗妹妹3天」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "讓母狗妹妹3天",
+      "松本一香"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由松本一香演出的本站作品中，這部的三日女僕設定與其他企劃有什麼可核對的差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA410",
+      "supports": "核對官方發售日、DVD 版片長、導演、系列、廠牌與演員日文署名。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tZCEKbyxX1J&cat=19",
+      "supports": "提供本作來源檔的日期與公開簡介；本次未另行開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hFfVNax199D&cat=19",
+      "supports": "已提供的 HMN-283 來源快照以籌措製作費與賽馬為企劃起點。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eH_8joSBkaK&cat=19",
+      "supports": "已提供的 MIDA-776 來源快照以接觸公園裡的站街女性為企劃起點。"
+    }
+  ],
+  "angle_candidates": [
+    "從兄妹關係與三日專屬女僕設定，辨認本作的題材界線。",
+    "比較同演員作品各自的企劃起點，協助讀者按設定選片。",
+    "釐清發售、配信與來源檔日期，以及兩種版本片長。"
+  ],
+  "selected_thesis": "本作的可辨識之處是以模擬考結果引出兄妹之間的三日專屬女僕設定；選片時應先確認自己是否接受親屬關係與支配題材，再與松本一香其他以外部企劃為起點的作品比較。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松本一香",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "讓母狗妹妹3天",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "メスガキ妹を3日間…俺（兄）専用メイドにして理解らせる。",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "松本一香的三日女僕設定",
+  "display_short_title": "三日女僕設定",
+  "title": "從兄妹關係看三日設定的選片界線",
+  "seo_title": "MIDA-410 松本一香｜三日女僕設定選片評析",
+  "social_title": "松本一香的三日女僕設定：先看人物關係再選片",
+  "short_review": "MIDA-410 的來源簡介以模擬考結果帶出兄妹之間的三日專屬女僕設定。這是親屬關係與支配題材；若偏好以賽馬籌資或接觸其他女性為起點的企劃，可對照松本一香在本站的其他評析。",
+  "editorial_angle": "以公開簡介中的人物關係與企劃起點比較同演員作品，並分清官方日期和版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔公開簡介",
+      "supports": "模擬考結果、兄妹關係與三日專屬女僕，是本作可核對的設定；不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料",
+      "supports": "官方發售日、DVD 版片長、導演、系列、廠牌與日文演員署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日與配信版片長；評價分數及章節表尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源快照及本站已發布評析",
+      "supports": "HMN-283、MIDA-776 與本作的企劃起點不同，且兩作均有本站評析頁。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期直接改稱官方發售日。",
+    "未由系列名稱推定前作、後作或固定情節。",
+    "未推論影片的畫面、聲音、演出或成片品質。",
+    "未使用尚無紀錄的 FANZA 評價、評論或章節資料。"
+  ],
+  "decision_guide": {
+    "thesis": "想看以兄妹關係、考試結果與限時女僕安排構成前提的讀者，可先查本作；對親屬或支配題材有顧慮的讀者，宜選其他企劃。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介提出三日設定，但官方章節表尚無紀錄，不能將三日寫成已核對的影片分段。"
+    ],
+    "audience_for": [
+      "偏好角色互動、演員魅力與企劃推進的觀眾",
+      "願意接受鋪陳並觀察前後節奏差異的觀眾"
+    ],
+    "audience_not_for": [
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾",
+      "偏好強情節衝突、不喜歡展示型企劃的觀眾"
+    ],
+    "questions_answered": [
+      "三種日期各代表什麼？",
+      "DVD 版與配信版的片長為何不同？",
+      "本作與本站其他松本一香作品應如何按設定選擇？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從什麼問題開始選這部",
+      "body": "MIDA-410 由松本一香演出，片商為 MOODYZ；官方日文署名是松本いちか。值得先問的是：若已看過本站其他松本一香作品的介紹，這部提供了什麼不同的故事前提？本作來源檔的公開簡介把模擬考結果、兄妹關係和三日專屬女僕安排連在一起。考試結果是安排的起點，親屬關係與支配題材則是選片時更需要先確認的界線。公開資料足以辨認這個前提，尚不足以判斷影片如何呈現人物互動。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "本站已發布的[HMN-283](/works/hmn-283/)以籌措製作費、再把目標放上賽馬作為企劃起點；[MIDA-776](/works/mida-776/)則以接觸公園裡的站街女性為起點。兩者都同樣由松本一香演出，但前者重在籌資目標，後者重在與其他女性接觸，本作則先建立兄妹之間的三日安排。想按單一家庭人物關係挑片，可先查本作；想看目標導向或對外接觸的企劃，可分別查上述兩篇。本站另有[SDAB-108](/works/sdab-108/)、[MMPB-144](/works/mmpb-144/)與[MKMP-758](/works/mkmp-758/)的已發布評析，可繼續按各篇公開設定比較。這些連結表示同演員的本站收錄作品，不表示它們屬於本作的官方系列。"
+    },
+    {
+      "heading": "官方身分、日期與版本",
+      "body": "MOODYZ 官方作品頁列導演宝瀬博教、廠牌 MOODYZ DIVA，系列欄的名稱與本作官方日文題名相同。官方資料及本站已發布頁尚無可核對的前作或後作紀錄，因此不按番號推定順序。官方發售日是 2025 年 12 月 2 日；官方配信開始日是 2025 年 11 月 28 日；本站來源檔日期原值也是 2025 年 11 月 28 日，但來源檔未標明日期類型。來源檔日期與配信開始日同日，可理解為配信開始日，仍須與官方發售日分開保留。\n[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA410)記錄 DVD 版 150 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00410)對應配信版 152 分鐘。\n兩版相差 2 分鐘；這是版本資料的差異，不能由此推論增減了哪些內容。DVD 品番為 MIDA410，FANZA 品番為 mida00410。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "若你接受親屬關係與支配題材，並想找一部從考試結果引出限時女僕安排的作品，本作的公開前提相當明確。若你避開這類人物關係，或較想看松本一香參與賽馬籌資、接觸其他女性的企劃，上述同演員評析更適合作為選片入口。本次提供的官方資料摘要沒有收錄官方簡介全文；上述設定依來源檔公開簡介整理。官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄，女優官方 X 也尚無紀錄。公開文案中的『三日』是設定，不能當作已核對的影片分段或成片品質評語。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩個日期？答：2025 年 12 月 2 日是 MOODYZ 列出的官方發售日；2025 年 11 月 28 日是核對到的官方配信開始日，同日也出現在日期類型未標明的本站來源檔。\n問：兩種片長該看哪個？答：請按所選版本看資料；DVD 版與配信版各有自己的紀錄，不能互換。\n問：能先查評價或按章節挑選嗎？答：本次核對資料中的 FANZA 評價分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料入口包括[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA410)、[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713450)及上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida410/)的網址取自片商官方作品頁購買連結，本次未開啟該 DVD 頁，本文沒有引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=tZCEKbyxX1J&cat=19)供對照來源檔，並非片商官網。官方作品、女優頁及 FANZA 公開前端資料的本次核對日為 2026 年 12 月 3 日；來源頁內容依已提供的來源快照整理。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "61fa368d6a2c6dc64dff4f39491db25c591a94904aafb804eb7590edefe01598",
+    "response_sha256": "b86c9fdecdd8c9fb91f1a94b456fa2a3fcf5c7de003c2a6e9d83541f82bc1886",
+    "research_input_sha256": "3521e5675e04d2734db18a9f601a089c2104c21a1df970dc890f70143545d7c1",
+    "official_facts_sha256": "50933cd7f4b0e88a7713eefcd0ab77372193dfb5887d2ff5c50fe9f67222f307",
+    "official_listings_sha256": "717b192095765011e7ddfcf661f27b6842cd0205a84028f259054675f5fbc21e",
+    "related_source_ids": [
+      "HMN-283",
+      "SDAB-108",
+      "MMPB-144",
+      "MIDA-776",
+      "MKMP-758"
+    ]
+  }
+}
