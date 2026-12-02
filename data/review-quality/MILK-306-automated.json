@@ -1,36 +1,55 @@
 {
   "schema_version": 2,
   "id": "MILK-306",
-  "checked_at": "2026-09-06T20:20:35.937Z",
-  "review_sha256": "431eaa6e8cf999fdf6f3fc0a92902f17b4ee1f59aa16a7ecb61af08bba6d5ac4",
+  "checked_at": "2026-12-02T11:16:59.621Z",
+  "review_sha256": "7063ebb4617a460b47ad0dd915188b074a4fdbcfce6164f09ac8697d94e1892c",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "missing_decision_value",
     "body_lacks_source_adult_vocabulary",
-    "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
+    {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "missing_decision_value",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "sitewide_reused_sentences",
-      "scope": "PASS_WITH_NOTES",
-      "reason": "SITEWIDE_ORIGINALITY_WARNING"
-    },
-    {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
@@ -39,7 +58,7 @@
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
