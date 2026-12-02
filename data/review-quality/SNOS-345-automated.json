@@ -1,16 +1,55 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "SNOS-345",
-  "checked_at": "2026-08-28T11:52:22.843Z",
-  "review_sha256": "09d38a5056a75fd38c18b254aa821006bce9a67a8f52984e4b6ef7e8feee9838",
+  "checked_at": "2026-12-02T04:07:40.042Z",
+  "review_sha256": "abc803bc02487f89c1ee8f02bb5e87c4bff8d9729e398ed8c492d1feccb0f46e",
+  "status": "PASS_WITH_NOTES",
   "passed": true,
+  "publishable": true,
   "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "incomplete_localized_title_roles",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
+  ],
+  "findings": [
+    {
+      "code": "incomplete_localized_title_roles",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
   "metrics": {
-    "sections": 7,
+    "sections": 3,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
