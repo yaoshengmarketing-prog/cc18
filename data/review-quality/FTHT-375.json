@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FTHT-375",
+  "review_sha256": "eadcd64607dd354848a0bcf7b4789519d1ea9a5864407dea02880612a711c758",
+  "selected_thesis": "來源簡介把跨部門試用自家產品作為本作的辨識點；想按職場試用企劃挑片，可以據此選擇，但現有資料不足以判斷各演員的角色分配或故事比重。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "上班時間哦",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "上班時間哦",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以「誰需要試用產品」這個職場設定為選片依據，並釐清簡介人數與官方演員署名不能直接畫上等號。",
+    "source_keywords": [
+      "上班時間哦",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介提到公關部員工也為推銷自家產品而試用，並稱有九位女員工。",
+      "supports": "職場與跨部門試用是可辨識的公開設定；簡介所稱人數不能直接當成官方演員名單。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列 FALENO TUBE、系列「女子社員にモニター」，以及相月菜緒、八森わか菜、音羽美鈴三位演員。",
+      "supports": "可核對片商、系列與官方演員署名，但不足以分配個別角色或推定系列前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日與配信開始日均為 2026-12-17，配信版片長為 123 分鐘；本站來源檔日期為 2026-12-02。",
+      "supports": "三項日期紀錄須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把簡介中的九位女員工改寫成九位已核實的演員，也不指派三位官方署名演員各自的角色。",
+    "不因標題含「#02」就指定前作、後作或系列固定安排。",
+    "不從宣傳設定推論成片品質、實際場面或觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
