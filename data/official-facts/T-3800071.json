@@ -3,28 +3,48 @@
   "id": "T-3800071",
   "title_ja": null,
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-16",
+      "source": 0
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 145,
+      "source": 0
+    }
+  ],
   "director": null,
   "director_status": "pending",
   "series": null,
   "series_status": "pending",
-  "catalog_codes": [],
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "55t3800071"
+    }
+  ],
   "sources": [
     {
       "label": "FANZA GraphQL（未能讀取對應商品）",
       "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-12-01"
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=55t3800071",
+      "checked_at": "2026-12-03"
     }
   ],
-  "checked_at": "2026-12-01",
-  "fetch_status": "unreadable",
-  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：t3800071、1t3800071、h_118t3800071、118t3800071、h_019t3800071、h_047t3800071、h_113t3800071、h_173t3800071、h_346t3800071、h_458t3800071、h_491t3800071、h_1240t3800071、h_1495t3800071、h_1515t3800071、h_1605t3800071、h_1650t3800071、h_1729t3800071、h_1732t3800071、h_1745t3800071、h_1753t3800071、h_1819t3800071、h_021t3800071、h_068t3800071、h_086t3800071、h_139t3800071、h_237t3800071、h_460t3800071、h_1133t3800071、2t3800071、7t3800071、9t3800071、13t3800071、24t3800071、41t3800071、48t3800071、57t3800071、59t3800071、125t3800071、140t3800071、433t3800071",
+  "checked_at": "2026-12-03",
+  "fetch_status": "read",
   "pending": [
     "title_ja",
     "performers_ja",
-    "dates",
-    "runtimes",
     "director",
     "series"
   ]
