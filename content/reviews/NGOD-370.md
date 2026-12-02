@@ -98,7 +98,7 @@ FANZA 配信版商品頁記錄的配信版片長為 139 分鐘，見[配信版�
 
 ### 正版哪裡看得到
 
-已核對的正版外連是上方的 FANZA 配信版商品頁。另有[本站來源頁](https://cc18.tv/player.php?uuid=yDmNTsAnLdP&cat=19)供核對來源檔，並非片商官網；本次沒有可列出的片商作品頁或 DVD 商品連結。
+已核對的正版外連是上方的 FANZA 配信版商品頁。另有[本站來源頁](https://cc18.tv/player.php?uuid=yDmNTsAnLdP&cat=19)供核對來源檔，並非片商官網；上述官方頁版本（DVD）的來源是[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ngod370/)（核對日 2026-11-29），與配信版分開列；本次沒有可列出的片商官網作品頁。
 
 ### 常見問題
 
