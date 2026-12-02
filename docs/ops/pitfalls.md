@@ -149,9 +149,9 @@
 
 ### 17. GitHub Actions 的 CI 沒有立刻建立 run，又無法手動重跑
 
-- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。
-- **根本原因：** 前幾次 `pull_request` 事件沒有立刻（或根本沒有）在 GitHub 端排進 CI run，原因從 API 看不到。同時 `ci.yml` 原本沒有 `workflow_dispatch`，事件沒排進來時無法用 `gh workflow run` 手動補跑（嘗試時回 422）。空提交後來有觸發，所以不是「這類檔案變更本來就不會跑 CI」。
-- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機全部跑過，不能只看 Cloudflare Pages 綠就合併。
+- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。稍後 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 在同一場事故期間開出，則完全沒有 `ci.yml` run。
+- **根本原因：** 2026-12-02 16:26 UTC（台北時間 12 月 3 日 00:26）起，GitHub Status 發生「Incident with Webhooks and Actions」（https://www.githubstatus.com/ ，短網址 https://stspg.io/1vhl5mtky7g3）。Actions 一度是 major outage，官方說明部分 workflow run 可能延遲或根本無法啟動；Webhook 與 Pull Requests 也降級。這不是帳單或額度用完：cc18 是公開 repo，Actions 權限是開啟的，`ci.yml` 仍是 active；同一時段用 `workflow_dispatch` 觸發的 Content pipeline 仍能跑完（例如 01:44–01:49 台北）。帳單查詢 API 對這個帳號回 404 或需要額外 `user` 權限，沒有改過任何帳單或設定。另外 `ci.yml` 原本沒有 `workflow_dispatch`，事故期間就算想手動補跑也會被預設分支上的舊檔擋住（嘗試時回 422）。空提交在事故較早階段曾觸發過 #260 的 run，但 #262 在 01:39 以後開出時，開 PR、空提交、關閉再開與 force-push 都沒有建成 `ci.yml` run。
+- **現在怎麼擋：** 本 PR 已在 `ci.yml` 加上 `workflow_dispatch`。這項要等合併進 main 之後才生效；以後若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、無鎖、無進行中 publish，才能在安全窗口用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
 - **還缺什麼：** 合併後要實際驗證一次手動 dispatch。GitHub 端無法從 repo 設定保證每則 pull_request 事件都會立刻排進 run。
 
 ### 18. main 上既有作品檢查變紅，會卡住其他本來無關的 PR
@@ -160,6 +160,28 @@
 - **根本原因：** `ci.yml` 會對整個工作樹做 postbuild／official-facts，不限本 PR 改了哪些檔。hourly 或 Content pipeline 把有問題的頁面寫進 main 後，後續所有要合進 main 的 PR 都會紅。
 - **現在怎麼擋：** 合併前若看到這類與本 PR 無關的紅燈，不要把該 PR 合進去。要先單獨修好 main 上那部作品（或確認修復已在同一個 PR 裡），再重跑檢查。
 - **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就停排程合併」的專門守門。`START-665` 的出演連結不一致仍待另修，本 PR 沒動它。
+
+### 19. 官方演員名單把多人連寫收成一筆，頁面連錯人，CI 的出演連結檢查變紅
+
+- **發生什麼：** 2026-12-03 凌晨，`movie-cards:postbuild` 對 `cc18:START-665` 報「Visible performer links disagree with typed relations」。官方資料只有青空ひかり、森あやみ兩人，但 `data/official-facts/START-665.json` 的 `performers_ja` 還多了一筆把兩人連寫的「森あやみ 青空ひかり」。頁面用 `namesMatch` 把這整段連到青空光（兩字「青空」重合），青空光的可見連結變成 4 個，超過允許的 2–3 個。關聯表本身沒有把人認錯。已在 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 刪掉該筆連寫，並在官方資料驗證加上守門。
+- **根本原因：** 抓官方演員欄時，可能同時收下「多人連寫的原始欄位」和拆開後的個別名字。連寫字串若與本站常用名部分重合，就會掛到錯誤的演員頁。
+- **現在怎麼擋：** `validateOfficialFacts` 會拒絕「只是把其他名字用空白連成一筆」的 `performers_ja` 項目；本機與 CI 的 official-facts 檢查會擋下來。
+- **還缺什麼：** 沒有改抓取程式（`refresh-page-facts.mjs` 當時另有工作在改）。若抓取端又寫出連寫，守門會擋，但仍要人工把名單改回官方的個別名字。
+
+### 20. 「既有官方頁」片長標注正則把三位數分鐘截成兩位
+
+- **發生什麼：** FNS-275 正文寫「既有官方頁資料記錄的版本片長為 105 分鐘」，並在同一句提到 FANZA 配信 109 分鐘。檢查把 105 誤判成「寫成 FANZA／商品頁所列」。追查後發現 `LABELED_OFFICIAL` 的前綴 `[^。\n]{0,20}` 會吞掉「105」的首位「1」，只標到「05」，105 就變成未標注分鐘。
+- **根本原因：** 正則前綴太貪心，又允許數字被吃進前綴，三位數（100 以上）的官方頁分鐘容易只剩後兩位。
+- **現在怎麼擋：** 前綴已改成 `[^。\n\d]{0,20}`，不能吞數字；並有單元測試確認 105 會完整標到。FNS-275 正文把官方頁 105 與 FANZA 109 拆成兩句，漢字數不變。
+- **還缺什麼：** 舊稿若仍把官方頁分鐘和 FANZA 寫在同一句，且標注格式不符，仍可能被抓。寫稿時官方頁與配信版分鐘應分句、並用已規定的標注句式。
+
+### 21. hourly 在合併準備中途把新頁寫進 main，讓本來已綠的檢查再變紅
+
+- **發生什麼：** 準備合併 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 時，本機檢查已對當時的 main 全綠。01:40（台北時間 UTC+8）的 hourly 接著跑完，01:44 派出 Content pipeline，01:48 把 FNS-275 寫進 main。這部新頁又踩了第 20 條的片長標注問題，#262 必須 rebase 並一併修正，才過得了 official-facts。01:50 窗口因此錯過。
+- **根本原因：** `ci.yml` 會對整個工作樹做 official-facts 與 postbuild，不限本 PR 改了哪些檔。hourly 或 Content pipeline 在合併窗口前把有問題的新頁寫進 main，已開 PR 都會被連帶變紅。
+- **現在怎麼擋：** 合前必須再確認 main 有沒有新的 publish 提交；有就 rebase 並把 `ci.yml` 步驟重跑。不要在 hourly（:40）或 Content pipeline（:17）進行中合併。視窗內若剛有人合過，改等下一窗。
+- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就暫緩合併」的專門守門。
+
 
 ## 怎麼使用這份紀錄
 
