@@ -33,14 +33,10 @@ test('encyclopedia index path leaves ordinary performer decisions intact', async
   assert.deepEqual(performerIndexDecision(2), {decision: 'INDEX_READY', reason: 'HAS_MULTIPLE_PUBLIC_WORKS'});
   assert.deepEqual(encyclopediaIndexDecision({}), {decision: 'INDEX_READY', reason: 'HAS_VERIFIED_ENCYCLOPEDIA'});
   const catalog = await loadPerformerCatalog();
-  const mikami = catalog.performers.find((person) => person.stable_performer_id === 'cc18.tv:actor:3941');
-  // Backfill now publishes Mikami's catalogue; the encyclopedia decision must hold at any count.
-  assert.ok(Number.isInteger(mikami.public_work_count) && mikami.public_work_count >= 0);
-  assert.equal(mikami.index_decision, 'INDEX_READY');
-  assert.equal(mikami.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
-  for (const id of [30368, 5509]) {
+  // Backfill may publish these encyclopedic performers' catalogues; the encyclopedia decision must hold at any count.
+  for (const id of [3941, 30368, 5509]) {
     const person = catalog.performers.find((item) => item.stable_performer_id === `cc18.tv:actor:${id}`);
-    assert.equal(person.public_work_count, 0);
+    assert.ok(Number.isInteger(person.public_work_count) && person.public_work_count >= 0);
     assert.equal(person.index_decision, 'INDEX_READY');
     assert.equal(person.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
   }
