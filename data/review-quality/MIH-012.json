@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIH-012",
+  "review_sha256": "92c4edffe3badce663f993ddc0761705f0d53c68356fd4f3b8ecedd0cd577753",
+  "selected_thesis": "本作的選片線索是粉絲感謝祭中的參與挑戰；同樣帶有校園風格的 MIDA-771，公開設定則圍繞轉校生身分揭露。兩者適合的題材偏好不同，版本資料也應分開核對。",
+  "title_basis": {
+    "performer": "松本一香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "松本一香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "素人粉絲感謝祭",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "松本一香",
+    "presentation_feature": "素人粉絲感謝祭",
+    "editorial_judgment": "用粉絲參與挑戰與轉校生身分揭露的設定差異，幫讀者在松本一香的站內作品之間選擇，並分清配信版與 DVD 版資料。",
+    "source_keywords": [
+      "松本一香",
+      "素人粉絲感謝祭",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以粉絲感謝祭、素人參與及限時挑戰為主軸",
+      "supports": "本作適合按參與型企劃挑選；文案中的意外反省會只作為宣傳設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-771 來源簡介以轉校生身分揭露與其後的人物關係為主軸",
+      "supports": "兩部雖都使用校園風格設定，推動情節的前提不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日、DVD 版片長、導演與空白系列欄",
+      "supports": "版本、導演與系列狀態須依官方欄位分別陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長",
+      "supports": "配信資料可與 DVD 資料對照，不能互換版本名稱。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的挑戰與意外情節寫成已觀看的畫面或實際演出評價。",
+    "未把同演員作品推定為官方系列或前後作。",
+    "未推測 FANZA 評分、評論、影片章節或演員經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

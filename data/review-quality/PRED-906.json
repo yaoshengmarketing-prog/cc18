@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "PRED-906",
+  "review_sha256": "cbc916ace7df9d215f5af414df28b6903d8929db9fbdc3590f4df1f855c47703",
+  "selected_thesis": "本作可辨識的選片線索是家事代行者登門後再次主動來訪的設定；エレガンス是廠牌標籤，官方系列未列，不能據此尋找前後作。",
+  "title_basis": {
+    "performer": "三好佑香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三好佑香",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三好佑香",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以家事委託及再次登門這兩個公開設定辨識題材，同時釐清廠牌標籤不等於官方系列。",
+    "source_keywords": [
+      "三好佑香",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫獨居者因房間未妥善打掃而請家事代行，並寫對方隔天再次登門。",
+      "supports": "故事起點是家務委託，後續來訪是本作另一個明確的人物關係線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列片商為プレミアム、廠牌標籤為エレガンス，系列欄未列。",
+      "supports": "不能把廠牌標籤當成系列名稱，也不能推定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版片長 118 分鐘；本站來源檔日期為 2026-11-18。",
+      "supports": "三種日期須分列，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把エレガンス寫成官方系列或推定前後作。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推論演出品質、實際畫面、聲音或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
