@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {factsAlignWithSiteWork} from '../src/lib/official-facts-match.mjs';
-import {resolveRefreshWrite} from '../scripts/editorial/lib/refresh-facts-decision.mjs';
+import {resolveRefreshWrite, isRefreshRejected, REFRESH_REJECTED_EXIT_CODE} from '../scripts/editorial/lib/refresh-facts-decision.mjs';
 
 const source = {
   id: 'TEST-001',
@@ -84,4 +84,12 @@ test('writes a matching refresh and marks it usable', () => {
   assert.equal(decision.usable, true);
   assert.equal(decision.rejected, false);
   assert.equal(decision.facts.runtimes[0].minutes, 121);
+});
+
+test('callers can tell a rejected refresh from a usable one (exit code 3 + rejected brief)', () => {
+  assert.equal(REFRESH_REJECTED_EXIT_CODE, 3);
+  assert.equal(isRefreshRejected({id: 'TEST-001', usable: false, rejected: true, reason: 'catalog code mismatch'}), true);
+  assert.equal(isRefreshRejected({id: 'TEST-001', usable: true}), false);
+  assert.equal(isRefreshRejected({id: 'TEST-001', usable: false}), false);
+  assert.equal(isRefreshRejected(null), false);
 });

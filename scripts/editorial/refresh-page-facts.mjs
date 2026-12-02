@@ -520,6 +520,8 @@ function frontmatterScalar(md, key) {
       reason: decision.reason,
       brief,
     }));
+    // 回傳失敗（exit 3）：呼叫端要跳過這次更新，不把對不上的資料交給寫手。
+    process.exitCode = 3;
     return;
   }
 
@@ -546,7 +548,6 @@ function frontmatterScalar(md, key) {
     usable: decision.usable,
     brief,
   };
-  console.log(JSON.stringify(result));
   console.log(JSON.stringify(result));
 })().catch((e) => {
   console.error(JSON.stringify({event: 'oldfix_refresh_facts_error', movie_id: ID, error: String(e.stack || e)}));

@@ -25,3 +25,11 @@ export function resolveRefreshWrite({incoming, existing = null, align = null}) {
     reason: align?.reason ?? null,
   };
 }
+
+// refresh-page-facts.mjs 在比對失敗時以這個代碼結束；呼叫端（local-codex-run、本機 oldfix-run）
+// 看到它就跳過這次更新，不把對不上的資料交給寫手，也不排除、不下架該作品。
+export const REFRESH_REJECTED_EXIT_CODE = 3;
+
+export function isRefreshRejected(brief) {
+  return Boolean(brief && brief.rejected === true && brief.usable === false);
+}
