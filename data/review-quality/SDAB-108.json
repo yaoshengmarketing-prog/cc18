@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SDAB-108",
+  "review_sha256": "b6968d0ea7804358a22c479c596505533d0e48045e688c2c6405c477525a4a97",
+  "selected_thesis": "SDAB-108 可確認的核心是松本一香的 SOD 專屬出道定位；來源簡介寫到另一位演員，不能據此補寫本片情節。選片時可將它與同演員的救濟企劃、概念咖啡廳企劃及精選合輯按公開設定區分。",
+  "title_basis": {
+    "performer": "松本一香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "松本一香",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "av",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "松本一香",
+    "presentation_feature": "av",
+    "editorial_judgment": "以官方出道定位為主軸，處理來源簡介的人物不一致，再與本站同演員作品比較企劃前提。",
+    "source_keywords": [
+      "松本一香",
+      "av",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁的標題與作品欄位",
+      "supports": "確認本作的 SOD 專屬出道定位、松本いちか的官方署名，以及導演馨和系列「AV-DEBUT青春時代」。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開資料",
+      "supports": "兩種版本片長分別記錄，官方出品日與配信開始日也各有日期類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的人物關係與簡介",
+      "supports": "人物關係列松本一香，簡介首句卻寫永野一夏；該簡介不能用來證成本片的情節設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析與提供的關聯作品資料",
+      "supports": "MIDA-776、MMPB-144 與 MKMP-758 分別提供救濟企劃、概念咖啡廳企劃及精選合輯的選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中永野一夏的設定移作松本一香在本片的情節。",
+    "不由「可愛」等標題宣傳語推論實際演出或成片品質。",
+    "不推定官方系列中的前作、後作或影片章節。",
+    "不補寫 FANZA 評分、評論、女優官方 X 或 DVD 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

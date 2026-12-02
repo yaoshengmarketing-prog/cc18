@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "SDAB-108",
+  "checked_at": "2026-12-02",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "青春時代",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1sdab00108",
+    "checked_at": "2026-12-02"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1sdab00108",
+      "checked_at": "2026-12-02",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "SOD 官方作品頁",
+      "url": "https://sod-select.com/video/17351",
+      "checked_at": "2026-12-02",
+      "opened": true
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=nu6eaMXe72J&cat=19",
+      "checked_at": "2026-12-02",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-02"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-02"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MIDA-776",
+      "title": "MIDA-776 松本一香｜站街女救濟蕾絲邊：設定先行的企劃片",
+      "path": "/works/mida-776/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-02"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-02"
+  }
+}
