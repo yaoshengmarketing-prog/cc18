@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "HMN-506",
+  "review_sha256": "7abcde85ac1aa14e73ad1099706814a1ad339c792d31ccdecbc170f10a783fbe",
+  "selected_thesis": "本作的選片線索是約會被安排在狹窄、附近可能有人的空間；這與女友姊姊介入的關係劇情，以及告別主題的作品不同。",
+  "title_basis": {
+    "performer": "美谷朱音（美谷朱里）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美谷朱音（美谷朱里）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被漂亮大姊帶進狹窄密室",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美谷朱音（美谷朱里）",
+    "presentation_feature": "被漂亮大姊帶進狹窄密室",
+    "editorial_judgment": "從公開設定比較約會場景、家庭關係與告別主題，讓讀者依偏好的情境選片。",
+    "source_keywords": [
+      "美谷朱音（美谷朱里）",
+      "被漂亮大姊帶進狹窄密室",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出狹窄空間及附近有人等情境",
+      "supports": "本作以場所和可能被旁人聽見的設定作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-634 來源簡介描述女友姊姊介入反省約定",
+      "supports": "兩部同演員作品的故事起點不同，可依偏好的關係設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-746 來源簡介以告別為宣傳主題",
+      "supports": "告別主題與本作的場所情境提供不同的選片方向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁與 FANZA 已核對資料分別記錄發售、配信及版本片長",
+      "supports": "日期和片長須按來源與版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、演出或影片分段。",
+    "未將宣傳描述當作成片品質或演員私生活的證據。",
+    "未用品番推定系列順序或前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
