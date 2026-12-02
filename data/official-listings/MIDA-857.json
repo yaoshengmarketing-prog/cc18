@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-857",
+  "checked_at": "2026-12-02",
+  "note": "示範用正版出處與標籤紀錄：只收官方頁或既有公開 API 可核對的項目；不取代 official-facts 的日期與片長。",
+  "label": {
+    "value": "MOODYZ DIVA",
+    "source_url": "https://moodyz.com/works/detail/MIDA857",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql",
+    "checked_at": "2026-12-02"
+  },
+  "links": [
+    {
+      "label": "MOODYZ 官方作品頁",
+      "url": "https://moodyz.com/works/detail/MIDA857",
+      "checked_at": "2026-12-02",
+      "opened": true
+    },
+    {
+      "label": "MOODYZ 官方女優頁（七沢みあ）",
+      "url": "https://moodyz.com/actress/detail/710895",
+      "checked_at": "2026-12-02",
+      "opened": true
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mida00857",
+      "checked_at": "2026-12-02",
+      "opened": true,
+      "via": "公開前端 GraphQL；商品頁 HTML 在本機為前端空殼，資料以 API 回傳為準"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida857/",
+      "checked_at": "2026-12-02",
+      "opened": false,
+      "listed_on": "https://moodyz.com/works/detail/MIDA857",
+      "note": "網址取自 MOODYZ 官方作品頁的 DVD 購買連結；本機直接開啟該 DVD 頁時顯示所在地區無法使用，故未讀取頁內其他欄位。"
+    }
+  ],
+  "actress_official_x": {
+    "url": "https://x.com/mia_nanasawa",
+    "listed_on": "https://moodyz.com/actress/detail/710895",
+    "checked_at": "2026-12-02"
+  },
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程可讀取作品資料，但不含評分欄位；本次未另開日本 IP。",
+    "checked_at": "2026-12-02"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；MOODYZ 官方作品頁也沒有章節表。",
+    "checked_at": "2026-12-02"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MIDA-744",
+      "status": "published",
+      "found_by": "repo search content/reviews for 七澤美亞|七沢みあ",
+      "checked_at": "2026-12-02"
+    }
+  ]
+}
