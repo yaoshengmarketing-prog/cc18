@@ -338,6 +338,10 @@ test('mergePerformerNames keeps official signatures and drops FANZA alias or con
     ['美谷朱音'],
   );
   assert.deepEqual(
+    mergePerformerNames(['美谷朱里'], ['美谷朱音（美谷朱里）']),
+    ['美谷朱里'],
+  );
+  assert.deepEqual(
     mergePerformerNames([], ['美谷朱音（美谷朱里）', '美谷朱音']),
     ['美谷朱音'],
   );

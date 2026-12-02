@@ -27,6 +27,9 @@ export function isRedundantPerformerName(name, existing = []) {
   if (others.includes(normalized)) return true;
   const base = performerNameBase(normalized);
   if (base !== normalized && others.includes(base)) return true;
+  const alias = normalized.match(/[（(]([^（）()]*)[）)]$/u)?.[1]?.trim();
+  if (alias && others.includes(alias)) return true;
+  if (others.some((item) => item.match(/[（(]([^（）()]*)[）)]$/u)?.[1]?.trim() === normalized)) return true;
   const parts = normalized.split(' ').filter(Boolean);
   if (parts.length >= 2 && parts.every((part) => others.includes(part) || others.some((item) => performerNameBase(item) === part))) {
     return true;
