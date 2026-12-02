@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2021-10-05",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2021-10-01",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -24,6 +30,11 @@
       "version": "Blu-ray",
       "minutes": 210,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 207,
+      "source": 2
     }
   ],
   "director": "うさぴょん。",
@@ -38,12 +49,26 @@
     {
       "version": "Blu-ray",
       "code": "9MIDE974"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "mide00974"
     }
   ],
   "sources": [
     {
       "label": "MOODYZ 官方作品頁",
       "url": "https://moodyz.com/works/detail/MIDE974",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mide00974",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MIAB-677",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "title_ja": "ドリームウーマンVol.101",
   "performers_ja": [
     "逢沢みゆ"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-09-15",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-11",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 180,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 185,
+      "source": 2
     }
   ],
   "director": "真咲南朋",
@@ -29,6 +40,10 @@
     {
       "version": "DVD",
       "code": "MIAB677"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "miab00677"
     }
   ],
   "sources": [
@@ -36,6 +51,16 @@
       "label": "MOODYZ 官方作品頁",
       "url": "https://moodyz.com/works/detail/MIAB677",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=miab00677",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],
