@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {factsAlignWithSiteWork} from '../src/lib/official-facts-match.mjs';
+import {factsAlignWithSiteWork, collectCatalogCodes} from '../src/lib/official-facts-match.mjs';
 import {resolveRefreshWrite, isRefreshRejected, REFRESH_REJECTED_EXIT_CODE} from '../scripts/editorial/lib/refresh-facts-decision.mjs';
 
 const source = {
@@ -92,4 +92,10 @@ test('callers can tell a rejected refresh from a usable one (exit code 3 + rejec
   assert.equal(isRefreshRejected({id: 'TEST-001', usable: true}), false);
   assert.equal(isRefreshRejected({id: 'TEST-001', usable: false}), false);
   assert.equal(isRefreshRejected(null), false);
+});
+test('MGS product_detail URLs yield the work code, not the path word "product_detail"', () => {
+  const facts = {sources: [{label: 'MGS動画 商品頁', url: 'https://www.mgstage.com/product/product_detail/ABF-399/', checked_at: '2026-12-03'}]};
+  assert.deepEqual(collectCatalogCodes(facts), ['ABF-399']);
+  const align = factsAlignWithSiteWork('ABF-399', {...facts, performers_ja: [], title_ja: null}, {id: 'ABF-399'});
+  assert.notEqual(align.reason, 'official catalog code mismatch: product_detail');
 });
