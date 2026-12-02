@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "movie_id": "SUJI-324",
+  "generated_at": "2026-12-02T06:43:44.260Z",
+  "source_snapshot_hash": "sha256:615f4ef018069f12e8c1bf1d6156c9869c7b82422bcb637f6e0386906df0b8b2",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "先看人物關係與情境界線，再用「可能被發現」作為輔助線索。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源宣傳以制服角色、噤聲壓力及被發現風險呈現本作，且涉及非自願情境。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按明確的噤聲與被發現設定，辨認善場麻美這部作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "想找職場同事群像的讀者，可先查 DOKS-693。",
+      "想找伴侶約會題材，或希望避開非自願情境的讀者，可先查 SQTE-717。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SQTE-717",
+      "relation_type": "same_performer",
+      "reason": "同樣由善場麻美(茉城麻美)出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "善場麻美(茉城麻美)"
+      ],
+      "contrast_signals": [
+        "假日與女友",
+        "假日與女友。"
+      ]
+    },
+    {
+      "movie_id": "FJIN-169",
+      "relation_type": "same_performer",
+      "reason": "同樣由善場麻美(茉城麻美)出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "善場麻美(茉城麻美)"
+      ],
+      "contrast_signals": [
+        "洗腦啟發Mind",
+        "洗脳啓発まいんどふぁっかー"
+      ]
+    },
+    {
+      "movie_id": "DOKS-693",
+      "relation_type": "same_performer",
+      "reason": "同樣由善場麻美(茉城麻美)出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "善場麻美(茉城麻美)"
+      ],
+      "contrast_signals": [
+        "山口由愛",
+        "口交"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 DOKS-693 共享哪個線索，又在哪些設定上不同？",
+    "同演員作品中，哪一部更接近伴侶約會題材？"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SUJI-324",
+  "review_sha256": "27ae961337aa03d2b87c62d9e3671e4fd1fa634e27cef167b9d31b2e003d961a",
+  "selected_thesis": "本作的辨識點是制服角色在無法出聲、擔心被發現的脅迫情境；相似的被發現風險不足以把它與職場包廂群像或伴侶約會題材歸為同一種選擇。",
+  "title_basis": {
+    "performer": "善場麻美(茉城麻美)",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "善場麻美(茉城麻美)",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "サイレント性交",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "善場麻美(茉城麻美)",
+    "presentation_feature": "サイレント性交",
+    "editorial_judgment": "從「可能被發現」這個共同線索切入，比較本作、職場包廂群像與伴侶約會題材的設定界線。",
+    "source_keywords": [
+      "善場麻美(茉城麻美)",
+      "サイレント性交",
+      "美少女設定",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述制服角色必須保持安靜，且擔心有人出現。",
+      "supports": "無法出聲與被發現風險是可核對的選片線索；來源措辭也顯示非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DOKS-693 的來源描述後輩同事群像、居酒屋包廂與可能被發現的風險。",
+      "supports": "兩作共享風險線索，但職場關係、人物數量與場合不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SQTE-717 的來源以女友與伴侶的溫泉約會為起點。",
+      "supports": "想找伴侶互動題材的讀者，有設定方向不同的同演員作品可參考。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定角色或演員的實際年齡。",
+    "不把來源宣傳情境寫成已觀看的畫面、聲音或表演評價。",
+    "不推定來源所列日文系列名已獲片商官方確認。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
