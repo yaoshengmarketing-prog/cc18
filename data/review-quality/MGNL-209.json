@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MGNL-209",
+  "review_sha256": "5c6ef76aa60711b9aef6dbccc254bf581e6db13dae15b4e92a82eabf5ac7d97a",
+  "selected_thesis": "來源簡介把「找朋友替身逃脫」設為目標，卻以學姐答應幫忙時已逾時作為轉折；選片時應同時留意求援設定與逾時後的受迫題材。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "利用朋友作為替身",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "利用朋友作為替身",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從求援規則與逾時轉折辨認作品題材，不把宣傳中的結果當成已觀看的情節細節。",
+    "source_keywords": [
+      "利用朋友作為替身",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定三十分鐘期限，須聯絡朋友充當替身才能離開密室。",
+      "supports": "限時求援是本作的主要前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱堇起初聯絡不到朋友，後來同社學姐答應幫忙，但期限已過。",
+      "supports": "朋友是否願意幫忙，與是否趕上期限，是兩個不同的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源資料未列可核對的演員、片商或系列關係，標籤僅列演員類型與畫質。",
+      "supports": "目前無足夠材料比較同演員、同系列或同片商作品。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "堇是演員本人的姓名或真實經歷",
+    "本作屬於某個已核實的官方系列",
+    "實際畫面、表演、節奏與結局"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}
