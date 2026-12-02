@@ -52,6 +52,10 @@ export function validateOfficialFacts(facts, id) {
       if (baseName && baseName !== name && others.includes(baseName)) {
         fail('performers_ja must not list a name together with the same name plus a parenthetical alias');
       }
+      const alias = name.match(/[（(]([^（）()]*)[）)]$/u)?.[1]?.trim();
+      if (alias && others.includes(alias)) {
+        fail('performers_ja must not list a name together with the same name plus a parenthetical alias');
+      }
     }
   }
   if (facts.performers_status !== undefined && !['listed', 'unlisted', 'pending'].includes(facts.performers_status)) {

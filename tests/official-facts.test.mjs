@@ -335,6 +335,8 @@ test('performers_ja rejects a name listed again with a parenthetical alias', () 
   const facts = base();
   facts.performers_ja = ['美谷朱音', '美谷朱音（美谷朱里）'];
   assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /parenthetical alias/);
+  facts.performers_ja = ['美谷朱里', '美谷朱音（美谷朱里）'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /parenthetical alias/);
   facts.performers_ja = ['美谷朱音', '美谷朱音'];
   assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /same name twice/);
   facts.performers_ja = ['美谷朱音'];
