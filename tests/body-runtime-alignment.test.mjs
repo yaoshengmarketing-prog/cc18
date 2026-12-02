@@ -8,7 +8,13 @@ const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MODERN_HREF = /https:\/\/video\.dmm\.co\.jp\/(?:av|amateur)\/content\/\?id=/;
 const MINUTES = /(\d{2,4})\s*分鐘/g;
 const PENDING_DURATION = /片長欄[^。\n]{0,8}(?:仍待核實|尚未核實|待核實)|(?:，|；|。|、)片長仍待核實|(?:，|；|。|、)片長尚未核實/;
-const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n\d]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+test('既有官方頁片長標註要完整抓到三位數分鐘，不能只剩後兩位', () => {
+  const body = '既有官方頁資料記錄的版本片長為 105 分鐘，FANZA 配信版片長為 109 分鐘。';
+  const facts = { runtimes: [{ version: '官方頁', minutes: 105 }, { version: '配信版', minutes: 109 }] };
+  assert.deepEqual(findCopyRuntimeMismatches('---\n---\n' + body, facts), []);
+});
+
 const FANZA_OR_PRODUCT = /FANZA|商品頁/;
 const TITLE_KEYS = new Set(['title', 'seoTitle', 'socialTitle']);
 
