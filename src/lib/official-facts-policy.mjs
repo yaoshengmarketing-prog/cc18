@@ -37,6 +37,16 @@ export function validateOfficialFacts(facts, id) {
   const withheld = new Set(facts.withheld_fields ?? []);
   if (withheld.has('title_ja') && facts.title_ja) fail('withheld title_ja must be null');
   if (!Array.isArray(facts.performers_ja) || facts.performers_ja.some((name) => !nonEmpty(name))) fail('performers_ja must be a string array');
+  {
+    const normalized = facts.performers_ja.map((name) => name.normalize('NFKC').replace(/\s+/gu, ' ').trim());
+    for (const [index, name] of normalized.entries()) {
+      const parts = name.split(' ').filter(Boolean);
+      const others = normalized.filter((_, otherIndex) => otherIndex !== index);
+      if (parts.length >= 2 && parts.every((part) => others.includes(part))) {
+        fail('performers_ja must not include a concatenated entry that only repeats other names');
+      }
+    }
+  }
   if (facts.performers_status !== undefined && !['listed', 'unlisted', 'pending'].includes(facts.performers_status)) {
     fail('performers_status must be listed, unlisted or pending');
   }
