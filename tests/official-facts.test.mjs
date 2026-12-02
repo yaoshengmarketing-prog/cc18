@@ -322,3 +322,11 @@ test('FANZA-only facts use the labeled FANZA source and validate', () => {
   assert.equal(merged.runtimes[0].minutes, 120);
   assert.doesNotThrow(() => validateOfficialFacts(merged, 'NACT-176'));
 });
+
+test('performers_ja rejects a concatenated entry that only repeats other names', () => {
+  const facts = base();
+  facts.performers_ja = ['森あやみ 青空ひかり', '青空ひかり', '森あやみ'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /concatenated entry/);
+  facts.performers_ja = ['青空ひかり', '森あやみ'];
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'TEST-001'));
+});
