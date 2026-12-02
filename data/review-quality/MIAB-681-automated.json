@@ -1,18 +1,44 @@
 {
   "schema_version": 2,
   "id": "MIAB-681",
-  "checked_at": "2026-11-16T12:46:43.388Z",
-  "review_sha256": "7e18878023bf154a01bb25e8d5d9443c578687b9c3dfd04ab47ef7406ff864e3",
+  "checked_at": "2026-12-02T07:27:28.142Z",
+  "review_sha256": "dc7346051082fa936acbb017251a76928c04041b67967fa5484d1d853dbc8d33",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
+    "conditional_review_voice_observed",
     "missing_creative_reconstruction_audit",
-    "insufficient_presentation_signals"
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "公開簡介交代的是妻子熟識的攝影師舉辦拍攝會、原定男性模特兒缺席，丈夫才被臨時推上場；北野未奈飾演的模特兒則趁妻子沒有留意時接近他。這裡的轉折不是夫妻事先商量第三方參與，而是代演造成的突發局面。宣傳所說的短暫休息，作用是加重隱瞞的壓力；官方章節表尚無紀錄，不能依文案推定實際段落或順"
+        }
+      ]
+    },
+    {
+      "code": "conditional_review_voice_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 8,
+          "excerpt": "若偏好丈夫事先坦白、妻子對模特兒邀約有機會表態的前提，[FJIN-173](/works/fjin-173/)更符合該選片方向；本作的公開設定強調意外代演與妻子不知情。若想看封閉公寓裡一人主導多人的權力設定，可轉看[AVSA-456](/works/avsa-456/)；MIAB"
+        }
+      ]
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
@@ -20,14 +46,22 @@
     {
       "code": "insufficient_presentation_signals",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 3
+    "search_questions": 2,
+    "recommendations": 0
   }
 }
