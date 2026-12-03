@@ -8,6 +8,7 @@ import {queueStoreFromEnvironment} from '../queue/store.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {workCanonicalUrl} from '../../src/lib/work-url.mjs';
 import {frontmatterValue, selectPublishChanges, verifyLiveRelease, verifyPublicMedia} from './lib/publisher.mjs';
+import {holdPublishForRepair} from './lib/hold-publish-for-repair.mjs';
 import {publishCommitDate, writePublishLastmod, WORK_LASTMOD_PATH} from './lib/publish-lastmod.mjs';
 
 const requestedMovieId = process.argv[2]?.trim().toUpperCase() ?? null;
@@ -68,6 +69,7 @@ const changedPaths = () => ({
 const delay = (milliseconds) => new Promise((resolveDelay) => setTimeout(resolveDelay, milliseconds));
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
 
+let publishedToMain = false;
 try {
   const reviewPath = resolve(root, `content/reviews/${movieId}.md`);
   const qualityPath = resolve(root, `data/review-quality/${movieId}.json`);
@@ -89,6 +91,15 @@ try {
   await run(process.execPath, [resolve(root, 'scripts/astro-build.mjs')]);
   await run(process.execPath, [resolve(root, 'scripts/build-movie-master.mjs'), '--check', `--include-work=${movieId}`]);
   await run(process.execPath, [resolve(root, 'scripts/build-search-index.mjs'), '--check']);
+  // These are the checks GitHub CI runs after a PR build. Main publishes do not
+  // start that workflow, so run them here and refuse to push if any fail.
+  await run(process.execPath, [resolve(root, 'scripts/validate-evidence-notice-postbuild.mjs')]);
+  await run(process.execPath, [resolve(root, 'scripts/validate-movie-master-preview.mjs')]);
+  await run(process.execPath, [resolve(root, 'scripts/validate-search-postbuild.mjs')]);
+  await run(process.execPath, [resolve(root, 'scripts/validate-exclusions-postbuild.mjs')]);
+  await run(process.execPath, [resolve(root, 'scripts/validate-performer-encyclopedia-postbuild.mjs')]);
+  await run(process.execPath, ['--test', resolve(root, 'tests/catalog-search-v1.test.mjs')]);
+  await run(process.execPath, ['--test', resolve(root, 'tests/performer-localization.test.mjs'), resolve(root, 'tests/performer-catalog.test.mjs'), resolve(root, 'tests/performer-encyclopedia.test.mjs')]);
 
   const heroPath = frontmatterValue(review, 'heroUrl');
   const videoPath = frontmatterValue(review, 'videoUrl');
@@ -119,6 +130,7 @@ try {
     await run('git', ['add', '--', ...existing]);
     await run('git', ['commit', '-m', `content: publish ${movieId}`], {GIT_COMMITTER_DATE: committedAt, GIT_AUTHOR_DATE: committedAt});
     await run('git', ['push', 'origin', 'HEAD:main']);
+    publishedToMain = true;
     commit = capture(['rev-parse', 'HEAD']);
   }
 
@@ -142,6 +154,12 @@ try {
   }
   throw Object.assign(new Error(`${movieId}: Cloudflare deployment timeout (${lastReason})`), {code: 'PUBLISH_DEPLOY_TIMEOUT'});
 } catch (error) {
+  if (!publishedToMain && error?.code === 'PUBLISH_VALIDATION_FAILED') {
+    // Leave files in place for repair. Do not delete, take down, or push.
+    try { holdPublishForRepair({root, movieId, reason: error.message}); } catch (holdError) {
+      console.error(holdError);
+    }
+  }
   const outcome = claimed.attempt >= claimed.max_attempts ? 'failed' : 'retry';
   await store.finishJob({
     jobId: claimed.id,

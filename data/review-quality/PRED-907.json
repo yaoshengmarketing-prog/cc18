@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "PRED-907",
+  "review_sha256": "3983e384aec7417cd21c34567b75a57c6e2060a242d5768ab89e47e48ea01f90",
+  "selected_thesis": "本作以搜查官遭敵對組織囚禁、審問為前提；選片時應先確認自己是否接受這種非自願題材，再與彩月七緒其他作品的人物關係作比較。",
+  "title_basis": {
+    "performer": "彩月七緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "彩月七緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "導致大腦當機痙攣絕頂",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "彩月七緒",
+    "presentation_feature": "導致大腦當機痙攣絕頂",
+    "editorial_judgment": "以人物關係和非自願題材界線選片，並分清官方配信資料與來源檔日期。",
+    "source_keywords": [
+      "彩月七緒",
+      "導致大腦當機痙攣絕頂",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述搜查官被敵對組織囚禁，並遭到審問。",
+      "supports": "本作的選片重點是受囚與權力壓制的設定，不能將宣傳中的反應描寫當成實看結論。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUR-897 來源簡介以丈夫造成工作損失、其上司藉此脅迫妻子為起點。",
+      "supports": "兩作雖同樣涉及脅迫，本作是敵對組織與搜查官的對立，JUR-897 則由婚姻和職場關係引出衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MNGS-079 來源簡介以攝影棚臨時代班及拍攝空檔的秘密關係為起點。",
+      "supports": "想從彩月七緒的站內作品挑選不同人物前提，可用攝影棚設定與本作的囚禁設定對照。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2026-11-17、配信開始日 2026-11-13、配信版片長 121 分鐘；來源檔日期為 2026-11-18。",
+      "supports": "三個日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、演出或節奏。",
+    "未將來源標題中的「LTX破解版」視為官方發行版本。",
+    "未以品番或題材相近推定同系列前後作。",
+    "未填入尚無紀錄的 FANZA 評分、評論、DVD 片長或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

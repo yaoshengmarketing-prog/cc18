@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-771",
+  "generated_at": "2026-12-02T15:57:27.515Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-771.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "其實是個女孩子",
+    "premise": "作品以「其實是個女孩子」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「其實是個女孩子」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "其實是個女孩子",
+      "松本一香"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由松本一香演出，MIDA-771 與本站已發布的 MIDA-776，公開設定有何差異，會影響誰的選片決定？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA771",
+      "supports": "官方原題、演員日文署名、發售日、DVD 版片長、導演與廠牌標籤；官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對的 FANZA 配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=zMKGEVjXNcH&cat=19",
+      "supports": "本站來源檔快照中的中文標題、日期與校園風格設定；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eH_8joSBkaK&cat=19",
+      "supports": "已提供的 MIDA-776 來源快照：松本一香參與以公園站街女性為對象的企劃，供設定比較；本次未另開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從轉校生身分揭露與救助關係，辨認本作的故事起點。",
+    "比較同演員的校園風格劇情與站街女性企劃，說明兩種選片需求。",
+    "其實是個女孩子的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以救助受霸凌者、轉校生身分揭露及其後的關係變化作為公開設定；想看這條人物關係線索，可優先考慮本作，想看松本一香主導的街頭救助企劃則可比較 MIDA-776。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松本一香",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "其實是個女孩子",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "松本一香｜救了我的轉校生松本君",
+  "display_short_title": "松本君的身分秘密",
+  "title": "轉校生身分揭露後，怎麼選這部校園風格作品",
+  "seo_title": "MIDA-771 松本一香｜轉校生身分揭露的校園風格選片評析",
+  "social_title": "松本一香的松本君設定：從救助關係挑選 MIDA-771",
+  "short_review": "公開設定從松本君救助受霸凌者開始，再以轉校生的身分秘密改變兩人的關係。適合想按人物關係挑選校園風格題材的讀者；若偏好松本一香主導的企劃，可對照 MIDA-776。",
+  "editorial_angle": "用身分揭露前後的人物關係作為選片線索，並與同演員已發布評析中的企劃題材比較。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題寫出松本君救助受霸凌者，以及轉校生其實是女性的前提。",
+      "supports": "本作的核心辨識點是救助關係與身分揭露。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介將體育館、廁所與教室列為校園風格情境。",
+      "supports": "可將校園風格視為選片線索，但不能據此編排影片章節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-776 的已提供來源快照描述松本一香接觸公園站街女性的企劃。",
+      "supports": "兩作可按人物關係劇情與街頭救助企劃的設定差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 已核對資料分別記錄 DVD 版及配信版的日期與片長。",
+      "supports": "兩種版本資料須分開標示，不以其中一筆覆蓋另一筆。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將校園風格或轉校生稱謂推論為人物年齡。",
+    "不把宣傳設定推論為成片品質、實際表演或影片章節。",
+    "不依番號相近推定 MIDA-776 是本作的前作或後作。",
+    "不補寫尚無紀錄的 FANZA 評分、評論或女優官方 X。"
+  ],
+  "decision_guide": {
+    "thesis": "想看救助關係因轉校生身分揭露而改變的校園風格設定，可選本作；想看松本一香主導的街頭救助企劃，可比較 MIDA-776。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開原題與來源簡介提供人物關係及校園風格場景，實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先確認松本君的身分秘密如何構成故事前提，再挑選松本一香作品的讀者。",
+      "偏好救助與關係變化這類明確人物設定的讀者。"
+    ],
+    "audience_not_for": [
+      "想找以松本一香主導街頭救助企劃為中心的讀者；MIDA-776 的公開設定較符合此需求。",
+      "需要官方章節表或已記錄的 FANZA 評價才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 MIDA-776 的公開設定差在哪裡？",
+      "官方發售日、配信開始日與本站來源檔日期如何區分？",
+      "DVD 版與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "松本君的身分秘密是選片起點",
+      "body": "MIDA-771 由松本一香演出，MOODYZ 官方日文署名為松本いちか。官方日文原題指出：松本君是救助受霸凌者的轉校生，而「其實是女性」構成身分揭露。本站來源簡介接著把兩人發現秘密後的關係，放進體育館、廁所與教室等校園風格情境。這些是公開文案提供的故事前提與場景，足以幫讀者辨認題材；官方簡介的其他細節尚無紀錄，不能據此判定實際情節順序或呈現效果。"
+    },
+    {
+      "heading": "與松本一香其他作品怎麼選",
+      "body": "本站已發布的[MIDA-776](/works/mida-776/)同樣由松本一香演出，但來源設定是她接觸公園站街女性的救助企劃；本作則以一位轉校生救助受霸凌者、隨後揭露身分為起點。想沿著兩人關係挑片，本作的前提較直接；想看由松本一香主導、接觸不同對象的企劃，可查 MIDA-776。另有[HMN-283](/works/hmn-283/)以籌製作費與賽馬目標串起企劃，[MMPB-144](/works/mmpb-144/)以概念咖啡廳的指名競爭為設定，[SDAB-108](/works/sdab-108/)可供查閱出道定位，[MKMP-758](/works/mkmp-758/)則是精選合輯。這些連結只代表本站已有同演員評析，不表示它們屬於同一官方系列。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2026 年 9 月 1 日，DVD 版片長為 120 分鐘，DVD 品番為 MIDA771；導演列 TAKE-D，標籤／廠牌列 MOODYZ DIVA，官方系列欄未列。FANZA 已核對資料列官方配信開始日為 2026 年 8 月 28 日，配信版片長為 121 分鐘，FANZA 品番為 mida00771。兩版紀錄相差 1 分鐘，現有資料沒有說明差異原因。本站來源檔日期原值也是 2026 年 8 月 28 日，與配信開始日同一天，可作為理解該日期的線索；來源檔本身的日期類型尚未核實，仍須分列。官方資料及本站來源快照均未建立本作的前作或後作關係，故前後作尚無紀錄。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "若選片時在意角色如何從救助關係走向身分揭露，本作的原題已提供明確入口；偏好校園風格場景，也可從來源簡介確認這個設定。若更想看以多位街頭女性為對象、由松本一香主導的企劃，MIDA-776 的公開前提更貼近需求。來源簡介涉及霸凌與帶有強迫意味的情境；不想接觸這類設定的讀者，選片前應留意。官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄，不能把公開文案當作口碑或觀看感受。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "本次核對日為 2026 年 12 月 2 日。發售日、DVD 版資料、導演與系列欄取自[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA771)；演員另有[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713450)，女優官方 X 尚無紀錄。配信日期與配信版資料取自 FANZA 公開前端已核對資料；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00771)可供查找該版本。另有[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida771/)，網址取自片商官網購買連結，本次未開啟該頁，故不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=zMKGEVjXNcH&cat=19)對應本文所用來源檔快照，並非片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：兩個日期為什麼不同？答：2026 年 9 月 1 日是 MOODYZ 官方發售日；2026 年 8 月 28 日是 FANZA 官方配信開始日，也是本站來源檔日期原值，但來源檔的日期類型尚未核實。問：片長為什麼有兩筆？答：MOODYZ 記錄 DVD 版片長為 120 分鐘，FANZA 已核對資料記錄配信版片長為 121 分鐘；差異原因尚無紀錄。問：能先看評價或章節再決定嗎？答：FANZA 評分、評論及官方章節表目前都尚無紀錄，現階段可依公開的人物關係與題材設定選擇。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "d6f46a61de34f208061387d7028cf75f21738f3d57abc34d9a7d90f23bb1f061",
+    "response_sha256": "b0c99704440526a7f796613946caafd8ede4a6a45add8bb2bd4152e1f2f24ef1",
+    "research_input_sha256": "7c4f64047d02966cf92f7278e8cb432ba0a983a2202c9ac08d7f172ddfb7f0f2",
+    "official_facts_sha256": "8626f5d91f67bb7a33d6177281c80639d0c8e8e14808dc7cd6e32e6757914e87",
+    "official_listings_sha256": "f28cd042f48ee1bd013ff4fd3694c1cb4b871047daeb704f4676cfe344d11f66",
+    "related_source_ids": [
+      "HMN-283",
+      "SDAB-108",
+      "MMPB-144",
+      "MIDA-776",
+      "MKMP-758"
+    ]
+  }
+}

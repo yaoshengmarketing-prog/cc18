@@ -3,28 +3,48 @@
   "id": "YST-360",
   "title_ja": null,
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-31",
+      "source": 0
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 102,
+      "source": 0
+    }
+  ],
   "director": null,
   "director_status": "pending",
   "series": null,
   "series_status": "pending",
-  "catalog_codes": [],
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "540yst00360"
+    }
+  ],
   "sources": [
     {
       "label": "FANZA GraphQL（未能讀取對應商品）",
       "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-12-01"
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=540yst00360",
+      "checked_at": "2026-12-03"
     }
   ],
-  "checked_at": "2026-12-01",
-  "fetch_status": "unreadable",
-  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：yst360、1yst360、h_118yst360、118yst360、h_019yst360、h_047yst360、h_113yst360、h_173yst360、h_346yst360、h_458yst360、h_491yst360、h_1240yst360、h_1495yst360、h_1515yst360、h_1605yst360、h_1650yst360、h_1729yst360、h_1732yst360、h_1745yst360、h_1753yst360、h_1819yst360、h_021yst360、h_068yst360、h_086yst360、h_139yst360、h_237yst360、h_460yst360、h_1133yst360、2yst360、7yst360、9yst360、13yst360、24yst360、41yst360、48yst360、57yst360、59yst360、125yst360、140yst360、433yst360、yst00360、1yst00360、h_118yst00360、118yst00360、h_019yst00360、h_047yst00360、h_113yst00360、h_173yst00360、h_346yst00360、h_458yst00360、h_491yst00360、h_1240yst00360、h_1495yst00360、h_1515yst00360、h_1605yst00360、h_1650yst00360、h_1729yst00360、h_1732yst00360、h_1745yst00360、h_1753yst00360、h_1819yst00360、h_021yst00360、h_068yst00360、h_086yst00360、h_139yst00360、h_237yst00360、h_460yst00360、h_1133yst00360、2yst00360、7yst00360、9yst00360、13yst00360、24yst00360、41yst00360、48yst00360、57yst00360、59yst00360、125yst00360、140yst00360、433yst00360",
+  "checked_at": "2026-12-03",
+  "fetch_status": "read",
   "pending": [
     "title_ja",
     "performers_ja",
-    "dates",
-    "runtimes",
     "director",
     "series"
   ]

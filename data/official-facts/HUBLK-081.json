@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HUBLK-081",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "title_ja": "公開処刑3",
   "performers_ja": [],
   "dates": [
@@ -10,6 +10,12 @@
       "label": "官方發售日",
       "value": "2026-09-22",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-18",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -17,6 +23,11 @@
       "version": "DVD",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 137,
+      "source": 2
     }
   ],
   "director": "ジェミニ",
@@ -27,6 +38,10 @@
     {
       "version": "DVD",
       "code": "HUBLK081"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "hublk00081"
     }
   ],
   "sources": [
@@ -34,6 +49,16 @@
       "label": "Hunter 官方作品頁",
       "url": "https://hhh-av.com/works/detail/HUBLK081",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=hublk00081",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],

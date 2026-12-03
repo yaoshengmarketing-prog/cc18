@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-130",
+  "checked_at": "2026-12-03",
+  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mikr00130",
+      "checked_at": "2026-12-03",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    }
+  ],
+  "fanza_delivery": {
+    "cid": "mikr00130",
+    "distribution_start": "2026-10-30",
+    "minutes": 120,
+    "checked_at": "2026-12-03",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=mikr00130",
+    "written_to_official_facts_runtime": true,
+    "official_release": "2026-11-03"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FNS-273",
+  "review_sha256": "2156260f7feb9873066107c813e430bf9bede5851a9ec5c2a5ca77dd97d8533b",
+  "selected_thesis": "本作的選片線索是既有伴侶關係受到新公司傳聞衝擊；同演員另兩部已發布評析，分別以舊友重逢與畢業後的師生關係為起點。",
+  "title_basis": {
+    "performer": "濱邊彌生",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "濱邊彌生",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "你女朋友入職的那間公司",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "濱邊彌生",
+    "presentation_feature": "你女朋友入職的那間公司",
+    "editorial_judgment": "比較同演員作品的人物關係起點，幫讀者按伴侶信任、舊友重逢或畢業後關係選片。",
+    "source_keywords": [
+      "濱邊彌生",
+      "你女朋友入職的那間公司",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "男友先因女友找到工作而放心，隨後收到朋友對新公司內部聚會的傳聞，形成既有伴侶關係中的不安。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源簡介",
+      "supports": "FNS-253 以大學生返鄉與昔日朋友重逢為起點；FNS-243 以畢業典禮後的師生關係為起點，可與本作比較人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料",
+      "supports": "官方發售日與配信開始日均為 2026-12-03；配信版片長為 138 分鐘；導演為太宰珍歩，官方系列欄未列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將新公司傳聞寫成真實公司的制度。",
+    "未由宣傳簡介推論影片品質、演員表現或實際段落。",
+    "未用品番順序推定前作或後作。",
+    "未填寫尚無紀錄的評分、評論、章節或實體版本片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

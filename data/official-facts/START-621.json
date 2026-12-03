@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "START-621",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "title_ja": "いいなり温泉旅行新川空",
   "performers_ja": [
     "新川空"
@@ -12,6 +12,18 @@
       "label": "官方出品日",
       "value": "2026-08-25",
       "source": 0
+    },
+    {
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-09-17",
+      "source": 2
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-08-25",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +31,11 @@
       "version": "官方頁",
       "minutes": 160,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 160,
+      "source": 2
     }
   ],
   "director": "ダイナナ",
@@ -29,6 +46,10 @@
     {
       "version": "官方頁",
       "code": "START-621"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "1start00621"
     }
   ],
   "sources": [
@@ -36,6 +57,16 @@
       "label": "SOD 官方作品頁",
       "url": "https://sod-select.com/video/30260",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1start00621",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],

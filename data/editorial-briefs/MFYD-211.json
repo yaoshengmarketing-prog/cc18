@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "MFYD-211",
+  "generated_at": "2026-12-03T00:43:24.298Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MFYD-211.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "MFYD-211-LTX",
+    "premise": "作品以「MFYD-211-LTX」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「MFYD-211-LTX」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "MFYD-211-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "標題中的「24 小時」是作品的企劃設定，還是配信版的實際片長？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 3 日核對的官方發售日、配信開始日、配信版片長、演員、片商、廠牌、導演與系列欄狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mfyd00211",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vbpaPhrGD10&cat=19",
+      "supports": "本站來源檔的日期、標題與公開簡介；此連結不是片商官網，本次未重新開啟。"
+    }
+  ],
+  "angle_candidates": [
+    "分清「24 小時」的宣傳設定與配信版片長，按題材而非標題數字選片。",
+    "以早晨至夜間的耐久設定，判斷本作是否符合偏好單一企劃主軸的讀者。",
+    "MFYD-211-LTX的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「24 小時」描述的是公開文案的耐久企劃設定；選片時應把它與已核對的配信版片長分開看。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "壇玲奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "MFYD-211-LTX",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "壇玲奈的晨至夜間耐久企劃",
+  "display_short_title": "壇玲奈全日耐久企劃",
+  "title": "「24 小時」是設定，片長須看配信版資料",
+  "seo_title": "MFYD-211 壇玲奈｜全日耐久企劃選片評析",
+  "social_title": "壇玲奈的全日耐久企劃：怎麼讀「24 小時」",
+  "short_review": "公開簡介以從早到晚的藥物耐久設定為主軸。「24 小時」是文案中的企劃說法，不能當成配信版片長；想避開藥物設定的讀者可據此先作取捨。",
+  "editorial_angle": "從宣傳設定與版本資料的差別切入，說明本作適合按耐久企劃選片的讀者，也交代目前缺少的評價與章節資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介以「24 小時」、從早到晚及藥物耐久作為企劃說法。",
+      "supports": "「24 小時」可用來辨識題材，不能直接當作版本片長或實際拍攝時間。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版片長 134 分鐘。",
+      "supports": "日期須分別標類型；片長須標配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列演員壇玲奈、片商 TAMEIKE、廠牌溜池ゴロー及導演豆沢豆太郎；系列欄未列。",
+      "supports": "作品身分與製作資料可以核對，不能據此推定系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-18，日期類型尚未核實。",
+      "supports": "來源檔日期須保留原值，不改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料沒有評價分數、官方章節表或其他已發布的同演員本站評析。",
+      "supports": "相關選片比較與評價只能標示現有資料範圍。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把「24 小時」解讀為配信版片長、實際拍攝時間或已觀看的內容。",
+    "不把來源宣傳的紀錄或最高次數說法當成已核實的演出成果。",
+    "不推定同系列、前作、後作、官方評價或影片章節。",
+    "不補寫未提供的片商作品頁、DVD 商品頁與其他同演員作品。"
+  ],
+  "decision_guide": {
+    "thesis": "想按從早到晚的耐久設定挑片，可先看本作；若需要已核實的觀看評價或章節安排，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以全日耐久和藥物設定串起不同情境；尚無官方章節表，無法確認成片如何安排。"
+    ],
+    "audience_for": [
+      "想找壇玲奈作品，且偏好以從早到晚的耐久企劃作為選片線索的讀者。",
+      "希望先分清宣傳中的時間設定與配信版實際片長的讀者。"
+    ],
+    "audience_not_for": [
+      "會避開藥物設定的讀者。",
+      "必須先取得官方章節表或可核對的 FANZA 評價才決定是否選片的讀者。"
+    ],
+    "questions_answered": [
+      "「24 小時」與配信版片長有何不同？",
+      "三個日期各代表什麼？",
+      "目前能否查到官方評價、章節或本站同演員評析？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "「24 小時」該怎麼讀",
+      "body": "MFYD-211 由壇玲奈演出。本站來源標題和簡介把「24 小時」寫成從早到晚的藥物耐久企劃，簡介提到由早晨開始及三溫暖等情境。這能回答選片前的一個關鍵問題：標題的時間是在說題材，還是在說影片版本？已核對的配信版資料另有明確片長，因此「24 小時」應視為公開文案的設定說法，不宜拿來估算觀看所需時間，也無法據此確認實際拍攝歷時。來源使用「最高紀錄」等宣傳語，本文只將其視為文案訴求，不據此評斷成片品質或演出成果。"
+    },
+    {
+      "heading": "設定如何影響選片",
+      "body": "本作的辨識點是以晨至夜間的耐久概念串起不同情境，藥物設定也是公開簡介明寫的前提。若想按單一、明確的耐久企劃挑片，這些資訊比來源檔中的畫質與版本標籤更有用；那些標籤並未說明人物關係或情境安排。若偏好先由明確的戀人、職場或家庭關係判斷故事，現有簡介沒有提供足以作這類比較的資料。避開藥物設定的讀者，也可直接依公開前提排除本作。官方簡介全文尚無紀錄；以上題材判讀依據為本站保存的公開來源簡介，並非對影片內容的觀看描述。"
+    },
+    {
+      "heading": "演員、製作與可比較範圍",
+      "body": "本站尚無壇玲奈的核准繁中顯示名，因此沿用人物關係中的原名「壇玲奈」；官方日文演員名同為壇玲奈。FANZA 公開資料列片商為 TAMEIKE、廠牌為溜池ゴロー，導演為豆沢豆太郎；官方系列欄未列。可核對的前作、後作尚無紀錄，不依番號或相近題材推算。程式掃描本站已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可供這篇連結比較的同演員站內作品。讀者目前能做的具體取捨，是依本作已公開的耐久與藥物設定判斷是否符合偏好；同演員、同系列或同片商作品之間的設定差異尚無足夠材料可寫。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開資料記錄的官方發售日是 2026 年 11 月 17 日，官方配信開始日是 2026 年 11 月 13 日。本站來源檔日期原值為 2026 年 11 月 18 日，其日期類型尚未核實；三者分開記錄，不互相替代。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。\n配信版片長為 134 分鐘，見 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mfyd00211)。\n片商作品頁網址尚無紀錄，FANZA DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=vbpaPhrGD10&cat=19)僅供核對來源檔，並非片商官網或正版購買連結。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "問：「24 小時」是否表示配信版片長？答：不是。它是來源標題與簡介中的企劃設定；配信版片長須看上方標明版本的官方紀錄。\n問：為何來源檔日期與官方日期不同？答：官方發售日、官方配信開始日各有明確類型，來源檔日期的類型尚未核實，不能把其中一天改稱另一種日期。\n問：已有評價或章節可參考嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，不能依公開簡介推定影片分段。本次官方欄位核對於 2026 年 12 月 3 日，依據為 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)與配信版商品資料；本站標題、日期及簡介依上述來源檔快照整理。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "58a3b5a0ca4f22c76c394c3dd5f64c3f485fe269360f6da1322c0827c9acdb9e",
+    "response_sha256": "041c60b06c20386ffcfc0d5b3e92e4c39fb384338ea887b66ee6530786bdc564",
+    "research_input_sha256": "a4e34949bc8c91b1431bbc0214f32908183b533d992056775836f7785e9c2f4c",
+    "official_facts_sha256": "1527cdf000ea5edb0c90be3b513da07c9eff2ab25808bed6e611267bf683b7ab",
+    "official_listings_sha256": "221930bed49b640ecd0a5f6c97c10e828cbf8d02de0e9d09f93696b893445ddf",
+    "related_source_ids": []
+  }
+}

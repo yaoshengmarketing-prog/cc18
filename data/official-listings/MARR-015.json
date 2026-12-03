@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "MARR-015",
+  "checked_at": "2026-12-03",
+  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長後寫入 official-facts。不改正文、不改來源檔日期。 片商官網頁可確認作品編號，但頁面未列出配信日或片長，日期與片長以 GraphQL 為準。",
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=5050marr00015",
+      "checked_at": "2026-12-03",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    }
+  ],
+  "fanza_delivery": {
+    "cid": "5050marr00015",
+    "distribution_start": "2026-10-29",
+    "minutes": 118,
+    "checked_at": "2026-12-03",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=5050marr00015",
+    "written_to_official_facts_runtime": true,
+    "official_release": "2026-10-29"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-429",
+  "generated_at": "2026-12-03T03:43:40.010Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-429.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "我要把你綁起來脫光",
+    "premise": "作品以「我要把你綁起來脫光」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「我要把你綁起來脫光」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "我要把你綁起來脫光",
+      "然後狠狠地幹個夠",
+      "新木希空",
+      "美少女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "淫亂・過激系"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的教師在偷竊事件後，原本打算如何處理，又是什麼改變了故事方向？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS429",
+      "supports": "核對官方題名、發售日、DVD 版片長、導演及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對配信開始日、配信版片長、品番與廠牌標籤。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3pR6f7hxQ3X&cat=19",
+      "supports": "來源簡介記述教師原想訓誡並保護對方，後來利用偷竊事件施加脅迫；來源檔日期另行保留。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/855268",
+      "supports": "核對新木希空的官方人物頁及其列出的 X 帳號。"
+    }
+  ],
+  "angle_candidates": [
+    "從教師原本的訓誡意圖與後來的脅迫行為，辨認本作的權力關係設定。",
+    "釐清同一天的配信開始日與來源檔日期，以及兩種版本的片長紀錄。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "偷竊事件在來源簡介中不是單純的勸誡契機，而是教師掌握把柄、轉向脅迫的起點；這項設定比制服標籤更能幫助讀者決定是否選片。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "新木希空",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "我要把你綁起來脫光",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "新木希空｜偷竊事件與教師權力關係",
+  "display_short_title": "新木希空的偷竊事件設定",
+  "title": "從訓誡轉向脅迫的師生關係設定",
+  "seo_title": "SNOS-429 新木希空｜偷竊事件與教師權力關係選片評析",
+  "social_title": "新木希空：偷竊事件如何改變教師的立場",
+  "short_review": "本作以教師發現班級成員偷竊為起點。來源簡介先寫他打算訓誡並保護對方，隨後轉為利用把柄施加脅迫。適合想先辨認權力關係與非自願題材界線的讀者；若想找以勸誡和保護為主的校園風格劇情，本作的公開設定並不符合。",
+  "editorial_angle": "以公開題名與來源簡介對照教師立場的轉變，說明選片時應注意的脅迫設定，並分清官方發售、配信與來源檔日期。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "教師發現偷竊後的立場轉變",
+      "supports": "來源簡介寫明教師原本想訓誡並保護對方，後來利用偷竊事件作為把柄；S1 官方題名也以教師抓到偷竊現場為起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本資料",
+      "supports": "S1 官方作品頁列 2026-11-24 為官方發售日、DVD 版 120 分鐘；FANZA 公開前端資料列 2026-11-20 為配信開始日、配信版 120 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "作品身分與資料缺口",
+      "supports": "S1 官方作品頁列出演者新木希空、導演 TAKE-D，系列欄未列；已核對資料沒有官方章節表或 FANZA 評價分數。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源簡介寫成已觀看的畫面、台詞或演出評價。",
+    "不推定官方系列、前後作或同演員其他已發布評析。",
+    "不將來源檔日期直接改標為官方配信開始日，也不補寫尚無紀錄的評分與章節。"
+  ],
+  "decision_guide": {
+    "thesis": "選片關鍵是教師由原本打算訓誡並保護，轉為利用偷竊把柄施加脅迫的設定。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開資料呈現校園風格、教師權力關係與非自願情境；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想在選片前確認作品是否以教師掌握把柄後的權力脅迫為核心設定的讀者。",
+      "會依非自願題材界線決定是否觀看，並需要先核對公開簡介與版本資料的讀者。"
+    ],
+    "audience_not_for": [
+      "想找教師以訓誡、保護及和平處理事件為主要方向的校園風格劇情讀者。",
+      "不想接觸以把柄與拘束推動情節的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "DVD 版與配信版的片長紀錄是否不同？",
+      "本站有無其他新木希空評析，FANZA 評價及官方章節表是否已有紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "偷竊事件為何是選片關鍵",
+      "body": "SNOS-429 由 S1 Style 收錄新木希空，片商官方日文署名同為「新木希空」。S1 官方題名確認了教師抓到偷竊現場這個起點；本站來源簡介則提供更具體的轉折：教師原本打算訓誡並保護對方，後來利用事件作為把柄，將人帶到自己家並施加脅迫。寫作前要回答的問題是：故事更接近教師處理偷竊事件，還是利用事件取得控制？就現有簡介而言，後者才是推動設定的方向。想找以勸誡、保護為主的校園風格劇情，會與這部的公開設定有明確落差；想先確認是否涉及權力壓迫與非自願情境，則可據此判斷。來源標籤中的「制服」只能提示服裝元素，無法交代這項人物關係變化。"
+    },
+    {
+      "heading": "人物、系列與站內對照",
+      "body": "本作的主要人物名稱使用來源人物關係與片商頁均列出的「新木希空」，不另取來源標題中的稱呼作為姓名。官方片商為エスワン ナンバーワンスタイル，FANZA 列出的廠牌標籤為 S1 NO.1 STYLE；S1 官方作品頁列導演 TAKE-D，官方系列欄未列。可核對的前後作尚無紀錄，不能用品番順序推定。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可連結的同演員作品對照。現有材料能比較的是本作內部兩種處理方向：原本打算訓誡並保護，與後來利用把柄施壓。兩者對想避開非自願題材的讀者，會導向不同的選片決定。"
+    },
+    {
+      "heading": "日期、片長與正版資料",
+      "body": "S1 官方作品頁列官方發售日為 2026 年 11 月 24 日；FANZA 公開前端資料列官方配信開始日為 2026 年 11 月 20 日。本站來源檔日期原值也是 2026 年 11 月 20 日，但其日期類型尚未核實，故與配信開始日分開記錄。S1 官方作品頁記錄 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00429)對應的配信版片長為 120 分鐘。\n兩版所列時長相同；這只是版本資料，不能據此推論內容呈現。DVD 品番為 SNOS429，FANZA 品番為 snos00429。正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS429)及[S1 官方女優頁](https://s1s1s1.com/actress/detail/855268)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos429/)的網址取自 S1 官方作品頁購買連結，本次未打開該 DVD 頁，沒有引用其其他欄位。人物頁另列[新木希空官方 X 帳號](https://x.com/araki_noa_)，本文沒有轉述貼文。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：11 月 20 日與 11 月 24 日哪個是發售日？答：S1 所列官方發售日是 11 月 24 日；FANZA 所列配信開始日是 11 月 20 日。本站來源檔也記 11 月 20 日，但日期類型尚無紀錄。\n問：兩種版本片長有差嗎？答：已核對的 DVD 版與配信版紀錄相同，不能把其中一版的資料改稱為另一版。\n問：可以參考其他新木希空評析、評價或章節表嗎？答：本站目前沒有其他已發布的同演員評析頁；FANZA 評價分數尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "上述官方欄位取自[S1 作品頁](https://s1s1s1.com/works/detail/SNOS429)、[S1 女優頁](https://s1s1s1.com/actress/detail/855268)與 FANZA 公開前端資料，均於 2026 年 12 月 3 日核對。情節轉折取自[本站來源頁](https://cc18.tv/player.php?uuid=3pR6f7hxQ3X&cat=19)所保存的簡介；片商官方簡介的更多細節尚無紀錄。本次沒有觀看影片內容，對實際表現、聲音與節奏均不作判斷。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4e1076e8622d56ad2b1241786b699480c0cf2d2e0c8aacb1f2a25cbb4cbdc5b9",
+    "response_sha256": "45d37a11bd7fe1c67178f361d500a6a126b003b7dada51d836afc7fab0886800",
+    "research_input_sha256": "e081395332393bc53035190a16cf62234562a125507ab3c8906e8f9210d522ef",
+    "official_facts_sha256": "a84dca5c2e9b8fa54b94def2a7b1808039beecf2205fb12840ea2aa65407b302",
+    "official_listings_sha256": "8e70fde3d39045f9c3e31db662f53c79f1aa865b99d39cf216671f3a19b52996",
+    "related_source_ids": []
+  }
+}

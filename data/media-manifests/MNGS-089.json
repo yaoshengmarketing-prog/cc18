@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "MNGS-089",
   "artwork_policy": "original_non_explicit_no_real_person_likeness",
-  "generated_at": "2026-12-01T18:04:26.057Z",
+  "generated_at": "2026-12-02T10:55:50.571Z",
   "assets": [
     {
       "role": "article_hero",
@@ -12,9 +12,10 @@
       "sha256": "653293ec90802fe6f44510f2799b86115ba8a36804ccf8399cbeac9ceacf51cc",
       "provider": "aitokenking",
       "model": "seedream-4.5",
-      "provider_task_id": "e25d51cf82d949bfbdb78fdbfcbc59bf",
-      "source_file": "article_hero.jpg",
-      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+      "provider_task_id": null,
+      "source_file": null,
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh",
+      "recovery": "rehydrated_from_hash_verified_r2_object"
     },
     {
       "role": "vertical_scene",
@@ -24,9 +25,10 @@
       "sha256": "393a3eb5a9d9d8cc12bedf3331ae28d284423181a2f783a51cbad42feff3d3dc",
       "provider": "aitokenking",
       "model": "seedream-4.5",
-      "provider_task_id": "8084523b53eb4e4d85e90df71ea4193d",
-      "source_file": "vertical_scene.jpg",
-      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+      "provider_task_id": null,
+      "source_file": null,
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh",
+      "recovery": "rehydrated_from_hash_verified_r2_object"
     }
   ],
   "video": {
@@ -36,10 +38,11 @@
     "height": 1920,
     "codec": "h264",
     "local_path": null,
-    "local_retention_status": "purged_after_r2_hash_verification",
+    "local_retention_status": "purged_before_r2_rehydration",
     "bytes": 2490225,
     "sha256": "ca53bc27b50c1fe95785566e63249c1680318a04b1b52aba4f6ce19500018693",
     "target_r2_key": "works/2026/11/MNGS-089/vertical-v1.mp4",
-    "public_path": "/media/works/2026/11/MNGS-089/vertical-v1.mp4"
+    "public_path": "/media/works/2026/11/MNGS-089/vertical-v1.mp4",
+    "recovery": "rehydrated_from_hash_verified_r2_object"
   }
 }

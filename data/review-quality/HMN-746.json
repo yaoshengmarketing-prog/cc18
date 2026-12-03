@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HMN-746",
+  "review_sha256": "f8170e1fafd2b59df99c5fe1a7687af3ea55e20f53c9ccf3e5fe66b34002cd4a",
+  "selected_thesis": "HMN-746 的公開文案以美谷朱音的引退告別為選片線索；官方未列系列或前後作。挑選版本時，應分別核對實體版與配信版的日期和片長。",
+  "title_basis": {
+    "performer": "美谷朱音（美谷朱里）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美谷朱音（美谷朱里）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "引退",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美谷朱音（美谷朱里）",
+    "presentation_feature": "引退",
+    "editorial_judgment": "以官方標題與來源簡介辨認告別企劃，並用分開標示的日期、片長和連結協助選擇版本；不把宣傳讚語當成成片評價。",
+    "source_keywords": [
+      "美谷朱音（美谷朱里）",
+      "引退",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題及來源簡介以引退、告別、回顧與致謝為主題",
+      "supports": "將本作定位為告別企劃，但不推論實際演出品質或人物經歷",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中列官方發售日、DVD 與 Blu-ray 片長；FANZA 公開資料另列配信開始日與配信版片長",
+      "supports": "日期與分鐘數須按類型、版本分開閱讀",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列導演真咲南朋，系列欄未列；本站掃描結果沒有其他已發布的同演員評析",
+      "supports": "不建立未核實的系列、前後作或站內同演員比較",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "「八年總結」僅作來源宣傳說法，不當作已核實的演藝年資。",
+    "不宣稱本作是官方系列的完結篇，也不指定前作或後作。",
+    "不推論版本片長差異對應哪些影片內容。",
+    "不補寫 FANZA 評分、評論、章節或觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
