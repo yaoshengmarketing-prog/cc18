@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "CJOD-549",
+  "review_sha256": "598ab20186f79ced05571191aca6ab63198bee08b93ce1449f765bb0e2f6da73",
+  "selected_thesis": "本作的辨識點是回鄉後與舊識相隔五年重逢，公開簡介將互動限於一天；想看服務情境的讀者，可對照釈アリス的 CJOD-548。",
+  "title_basis": {
+    "performer": "釈アリス",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "釈アリス",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在回鄉探親的偏鄉小村",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "釈アリス",
+    "presentation_feature": "在回鄉探親的偏鄉小村",
+    "editorial_judgment": "以重逢前已存在的人物關係為選片軸線，對照同演員的服務企劃、報復設定與對窗鄰居設定。",
+    "source_keywords": [
+      "釈アリス",
+      "在回鄉探親的偏鄉小村",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明回鄉探親、相隔五年重逢，以及只限一天的約定。",
+      "supports": "本作適合尋找舊識重逢與短暫相處設定的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CJOD-548 的來源快照以男士美容服務為企劃起點。",
+      "supports": "兩作的選片差異在既有感情與服務情境，而非同演員或相近番號。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 核對的 FANZA 公開資料列出發售、配信、片長、導演及演員欄位。",
+      "supports": "官方日期與配信版資料可分別標示；未列的系列不推定。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「釋愛麗絲」升為人物主要名稱；核准的繁中顯示名尚無紀錄，沿用人物關係中的釈アリス。",
+    "未推定同片商相近番號屬於官方系列或互為前後作。",
+    "未由宣傳形容推論影片品質、演出或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
