@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-473",
+  "generated_at": "2026-12-03T06:43:22.602Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-473.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "白上咲花",
+    "premise": "作品以「白上咲花」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「白上咲花」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "白上咲花",
+      "白上咲花"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "白上咲花的這部排球題材作品，與本站已發布的同演員作品相比，公開設定有什麼差異，讀者該如何選擇？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS473",
+      "supports": "核對本作日文標題、演員、官方發售日、DVD 版片長、導演，以及未列系列的狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及廠牌標示。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=29x2xPJZv9k&cat=19",
+      "supports": "對照本站來源標題、簡介及來源檔日期；本次使用已提供的來源快照，未另讀取該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=quVWHx4cT6M&cat=19",
+      "supports": "以已提供的來源快照比較 SNOS-420 的人物關係設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=Dv7OGKliu5J&cat=19",
+      "supports": "以已提供的來源快照比較 SNOS-403 的校園風格設定。"
+    }
+  ],
+  "angle_candidates": [
+    "排球人物設定與同演員劇情作品的選片差異",
+    "配信版與 DVD 版資料如何分開核對",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開辨識點是白上咲花的排球人物設定與外觀形容；相較之下，本站另兩部同演員作品各有更明確的人物關係或校園風格情境。讀者可依想看的設定選擇，無須把宣傳形容當成成片表現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白上咲花",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白上咲花的排球題材作品",
+  "display_short_title": "白上咲花｜排球題材",
+  "title": "排球設定如何與白上咲花的其他作品區分？",
+  "seo_title": "SNOS-473 白上咲花｜排球題材選片評析",
+  "social_title": "白上咲花的排球設定，和她的其他作品怎麼選？",
+  "short_review": "SNOS-473 以排球人物設定及白上咲花的外觀、性格形容作為公開賣點。若想先按人物關係挑片，本站另有同演員作品可對照；本作的公開資料則較適合用來確認題材與版本。",
+  "editorial_angle": "從排球設定與同演員作品的人物關係差異切入，並釐清配信、DVD 及來源檔的不同紀錄。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文標題以排球人物設定、纖細外觀和天然性格介紹本作。",
+      "supports": "本作可按排球人物設定辨識，但標題不足以證明片中有比賽場景或特定演出方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-420 的來源簡介寫到男友提出要求、在遠處旁觀，以及電車中的非自願情境。",
+      "supports": "該作著重人物控制關係；偏好或避開這類情境的讀者，可據此與本作區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-403 的來源標題與簡介採校園風格及同班人物關係。",
+      "supports": "尋找校園風格設定的讀者，可先查該作；本作已知的公開主軸是排球人物設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別列出 DVD 與配信版資料。",
+      "supports": "日期須按類型、片長須按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將排球題材推論為片中有比賽、訓練或特定場景。",
+    "未由宣傳形容推論成片品質、演員表現或影片節奏。",
+    "未把相近番號稱為官方前後作，也未補造系列或官方評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想按排球人物設定挑選白上咲花作品，可先看本作；想看校園風格或涉及男友控制的明確人物關係，則分別參考本站其他已發布評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開標題以排球人物設定、外觀與性格形容為主；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想找白上咲花的排球題材作品，並先確認公開設定與正版版本資料的讀者。",
+      "想比較同演員作品的題材起點，再決定要看人物設定或關係劇情的讀者。"
+    ],
+    "audience_not_for": [
+      "想先確認片中有無排球比賽或訓練段落的讀者；現有公開資料無法回答。",
+      "偏好以男友控制關係或校園風格情境為選片核心的讀者；本站另有設定更明確的同演員作品。"
+    ],
+    "questions_answered": [
+      "本作與本站其他白上咲花作品的公開設定差在哪？",
+      "配信、DVD 與來源檔的日期和片長該怎麼讀？",
+      "目前能否查到官方評價及章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "排球設定是本作的辨識點",
+      "body": "SNOS-473 由白上咲花演出，S1 Style 收錄；片商資料的廠牌標示為 S1 NO.1 STYLE，片商名稱另記為「エスワン ナンバーワンスタイル」。[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS473)的日文標題以排球人物設定、纖細外觀及天然性格介紹作品；本站來源標題也把排球放在前面，簡介則集中形容身形。這些是公開文案的選片線索，尚不能據此認定片中有比賽、訓練或特定段落。若讀者尋找的是排球人物設定，本作比單靠「修長」等外觀標籤更容易辨識；若需要先知道完整劇情如何推進，目前資料不足以回答。"
+    },
+    {
+      "heading": "與白上咲花其他作品怎麼選",
+      "body": "本站目前另有兩篇已發布的同演員評析。[SNOS-403](/works/snos-403/)的來源標題與簡介採校園風格及同班人物關係；想從這種情境挑片，可先查該篇。[SNOS-420](/works/snos-420/)的來源簡介則以男友提出要求、在遠處旁觀為起點，並涉及電車中的非自願情境；在意人物控制關係的讀者，應先確認這項設定是否符合自己的取向。本作目前可核對的重點是排球人物設定與宣傳形容，三部作品的選片差異在公開前提，不能延伸成對影片品質的比較。S1 官方作品頁未列系列；官方前作、後作也尚無紀錄，不能用品番順序替它們建立關係。"
+    },
+    {
+      "heading": "日期、版本與製作資料",
+      "body": "本作 DVD 品番為 SNOS473，FANZA 品番為 snos00473。[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS473)列官方發售日為 2026 年 11 月 24 日、導演為五右衛門，系列欄官方頁未列。該頁列 DVD 版 160 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00473)所對應的公開資料列官方配信開始日為 2026 年 11 月 20 日，配信版 158 分鐘。\n兩版片長相差 2 分鐘；這是版本紀錄的差異，不能推論差異出自哪些內容。本站來源檔日期原值也是 2026 年 11 月 20 日，與官方配信開始日相同，但來源檔本身的日期類型尚未核實，因此仍分開保留，不改稱官方發售日。"
+    },
+    {
+      "heading": "適合的選片方式與資料界線",
+      "body": "若你想看白上咲花以排球人物設定為主要宣傳線索的作品，本作值得列入候選；若選片時更重視已交代的人物衝突，SNOS-420 的公開簡介提供了較明確的關係前提。偏好校園風格情境者可查 SNOS-403。這些取捨只依公開標題與簡介成立。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此無法據此提供口碑判斷或影片分段說明。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼會看到兩個日期？** 2026 年 11 月 20 日是已核對的官方配信開始日，也與本站來源檔日期原值相同；2026 年 11 月 24 日是 S1 列出的官方發售日。來源檔日期的欄位類型尚未核實。\n\n**兩種片長該看哪個？** 請按購買版本核對：DVD 版 160 分鐘，配信版 158 分鐘。公開資料沒有說明差異所對應的內容。\n\n**有評分或章節表可參考嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄；目前不宜用它們推測口碑或段落安排。"
+    },
+    {
+      "heading": "正版連結與本次核對",
+      "body": "正版資料可查 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS473)、[S1 官方女優頁](https://s1s1s1.com/actress/detail/839300)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00473)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos473/)的網址取自 S1 官方作品頁購買連結，本次未打開該 DVD 頁，本文不引用其欄位。S1 女優頁另列白上咲花的[官方 X 帳號](https://x.com/emika_shirakami)；本文未轉述貼文。[本站來源頁](https://cc18.tv/player.php?uuid=29x2xPJZv9k&cat=19)供對照來源檔，並非片商官網。官方作品資料與 FANZA 公開前端資料的本次核對日為 2026 年 12 月 3 日；同演員比較依已提供的來源快照與本站已發布評析。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a7063bff41b32bf209198c52f232ae99c8e354299fb84b2d501e910851168d79",
+    "response_sha256": "9f2c581e10955842597259b6e4c19fe878a220e2dbdc4ffd8dd93f57ed2193b0",
+    "research_input_sha256": "0d793929d7c45e5f83241f5746e2b6e8bcbd852983bf08e3dcd36bccda462986",
+    "official_facts_sha256": "223701b47736822af001396930614dd12760f8c921043815a7e612a34fc021c3",
+    "official_listings_sha256": "6d836c0d7f81d457a94853dcd8f9bd95970a9e97a97cc696c7dff48d9a222ab5",
+    "related_source_ids": [
+      "SNOS-420",
+      "SNOS-403"
+    ]
+  }
+}
