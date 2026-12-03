@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PRED-362",
+  "review_sha256": "adf751a72c80cbee6fe29c01c52db880b256a6516deaa40b9f6a5d23dde959e3",
+  "selected_thesis": "本作的辨識點是妻子不在時，丈夫與妻妹之間的關係越界；選片時應先看是否接受這項家庭倫理前提，而非只按演員或成人內容標籤挑選。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "妻と倦怠期中の僕は○○に誘惑されて何度も、何度も、中出しをし",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "妻と倦怠期中の僕は○○に誘惑されて何度も、何度も、中出しをし",
+    "editorial_judgment": "以妻子缺席及妻妹身分解讀故事前提，對照楪可憐在後輩關係與婚姻債務題材中的不同角色設定。",
+    "source_keywords": [
+      "楪可憐",
+      "妻と倦怠期中の僕は○○に誘惑されて何度も、何度も、中出しをし",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方原題與本站來源簡介均指向夫妻倦怠、妻妹誘惑的設定；來源簡介另記妻子獨自旅行。",
+      "supports": "本作以家庭關係越界作為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-721 的已提供來源快照設定為熟識後輩在聚會後改變互動方式。",
+      "supports": "兩作同由楪可憐演出，但一部從家庭關係開始，另一部從後輩關係開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPPE-447 的已提供來源快照以丈夫債務及妻子遭脅迫為前提。",
+      "supports": "兩作都涉及婚姻，衝突起因及題材界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁與已提供的 FANZA 公開前端查核結果分別記錄實體版及配信版資料。",
+      "supports": "發售、配信日期與各版本片長須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的章節、畫面、聲音、表演或觀看節奏。",
+    "未將片名或宣傳設定當成楪可憐的個人經歷。",
+    "未依番號推定官方前作或後作，也未補寫 FANZA 評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
