@@ -310,6 +310,19 @@ function frontmatterScalar(md, key) {
     : (html, parsed) => Boolean(html && parsed && (parsed.title || Object.keys(parsed.rows || {}).length));
   const {catalogCodeMatchesWork} = matchMod;
   const {validateOfficialFacts} = policyMod;
+  let resolveRefreshWrite;
+  try {
+    ({resolveRefreshWrite} = await import(pathToFileURL(join(WT, 'scripts', 'editorial', 'lib', 'refresh-facts-decision.mjs')).href));
+  } catch {
+    resolveRefreshWrite = ({incoming, existing = null, align = null}) => {
+      if (align && align.ok === false) {
+        return {write: false, facts: existing ?? null, usable: false, rejected: true, reason: align.reason || 'mismatch'};
+      }
+      const facts = incoming ?? null;
+      const usable = Boolean(facts && facts.fetch_status === 'read' && ((facts.dates?.length ?? 0) > 0 || (facts.runtimes?.length ?? 0) > 0));
+      return {write: true, facts, usable, rejected: false, reason: align?.reason ?? null};
+    };
+  }
 
   const reviewPath = join(WT, 'content', 'reviews', `${ID}.md`);
   const factsPath = join(WT, 'data', 'official-facts', `${ID}.json`);
@@ -476,15 +489,45 @@ function frontmatterScalar(md, key) {
     listings.links.push({label: '本站來源頁', url: sourceUrl, checked_at: checkedAt, opened: false, note: '供核對來源檔，不是片商官網'});
   }
 
+  let align = null;
   if (facts.fetch_status === 'read') {
     try {
       if (source && matchMod.factsAlignWithSiteWork) {
-        const align = matchMod.factsAlignWithSiteWork(ID, facts, source);
-        if (align && align.ok === false) notes.push(`align_warning:${align.reason || 'mismatch'}`);
+        align = matchMod.factsAlignWithSiteWork(ID, facts, source);
       }
-    } catch (e) { notes.push(`align_error:${e.message || e}`); }
+    } catch (e) {
+      align = {ok: false, reason: `align_error:${e.message || e}`};
+    }
+  }
+  const decision = resolveRefreshWrite({incoming: facts, existing, align});
+  if (decision.rejected) {
+    notes.push(`align_rejected:${decision.reason}`);
+    const brief = decision.facts
+      ? `本次刷新抓到的資料與本作對不上（${decision.reason}），已停止寫入，保留原本已驗證的 official-facts。寫稿請只用既有檔案，不要用這次新抓的內容。`
+      : `本次刷新抓到的資料與本作對不上（${decision.reason}），已停止寫入。官方資料尚無紀錄。`;
+    if (OUT) {
+      mkdirSync(dirname(OUT), {recursive: true});
+      writeFileSync(OUT, JSON.stringify({id: ID, notes, usable: false, rejected: true, reason: decision.reason, brief, facts_path: factsPath, listings_path: listingsPath}, null, 2) + '\n', 'utf8');
+    }
+    console.log(JSON.stringify({
+      event: 'oldfix_refresh_facts',
+      movie_id: ID,
+      fetch_status: decision.facts?.fetch_status ?? 'rejected',
+      notes,
+      dates: decision.facts?.dates?.length ?? 0,
+      runtimes: decision.facts?.runtimes?.length ?? 0,
+      same_actress: decision.facts ? listings.same_actress_on_site.length : 0,
+      usable: false,
+      rejected: true,
+      reason: decision.reason,
+      brief,
+    }));
+    // 回傳失敗（exit 3）：呼叫端要跳過這次更新，不把對不上的資料交給寫手。
+    process.exitCode = 3;
+    return;
   }
 
+  facts = decision.facts;
   validateOfficialFacts(facts, ID);
   mkdirSync(dirname(factsPath), {recursive: true});
   writeFileSync(factsPath, `${JSON.stringify(facts, null, 2)}\n`, 'utf8');
@@ -494,7 +537,7 @@ function frontmatterScalar(md, key) {
   const brief = renderBrief({id: ID, facts, listings, notes, checkedAt, source});
   if (OUT) {
     mkdirSync(dirname(OUT), {recursive: true});
-    writeFileSync(OUT, JSON.stringify({id: ID, notes, usable: facts.fetch_status === 'read' && (facts.dates.length > 0 || facts.runtimes.length > 0), brief, facts_path: factsPath, listings_path: listingsPath}, null, 2) + '\n', 'utf8');
+    writeFileSync(OUT, JSON.stringify({id: ID, notes, usable: decision.usable, brief, facts_path: factsPath, listings_path: listingsPath}, null, 2) + '\n', 'utf8');
   }
   const result = {
     event: 'oldfix_refresh_facts',
@@ -504,7 +547,7 @@ function frontmatterScalar(md, key) {
     dates: facts.dates.length,
     runtimes: facts.runtimes.length,
     same_actress: listings.same_actress_on_site.length,
-    usable: facts.fetch_status === 'read' && (facts.dates.length > 0 || facts.runtimes.length > 0),
+    usable: decision.usable,
     brief,
   };
   console.log(JSON.stringify(result));
