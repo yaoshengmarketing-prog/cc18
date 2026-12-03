@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ORECS-748",
+  "review_sha256": "21c57c191cda8ba1cff45a0fffd9d6aa24ccc21571645456407a9c060951a816",
+  "selected_thesis": "「護士」標籤只指出職業外觀；來源簡介更具體地把入浴、穿衣與整理床單等照護工作，接到高齡男性的成人需求。讀者應依是否接受這項設定選片，而非把它當成一般醫療職場故事。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "依來源簡介辨認照護工作與成人需求如何連在同一設定中，並交代目前無法核實的官方欄位。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先描述協助入浴、穿衣及更換床單，後續轉向高齡男性的成人需求。",
+      "supports": "本作的選片重點是照護關係延伸出的成人情境，不能只靠職業標籤判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「護士」與「多種職業」，但未交代具體人物姓名或正式系列。",
+      "supports": "職業標籤可供初步篩選，人物身分與系列仍須標示為尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 的官方資料核對紀錄未取得日期、各版本片長、導演、系列、評價或章節表。",
+      "supports": "上述欄位不得由來源檔日期、標題或宣傳描述推算。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未由標題中的「兩名工作人員」推定已核實的演員人數或姓名。",
+    "未推定片長、導演、系列、前後作、評價、章節或影片實際呈現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
