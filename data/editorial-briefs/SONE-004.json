@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "SONE-004",
+  "generated_at": "2026-12-03T07:01:47.105Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-004.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "新人no.1",
+    "premise": "作品以「新人no.1」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「新人no.1」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "新人no.1",
+      "新人NO.1STYLE",
+      "逢澤美優",
+      "AV出道",
+      "真正偶像AV轉身的全記錄",
+      "潮吹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "逢澤美優這部出道企劃，與本站收錄的她其他作品相比，選片重點有什麼不同？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE004",
+      "supports": "核對官方發售日、DVD 與 Blu-ray 版片長、導演、系列、演員日文署名及購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長、廠牌標籤及 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=h3W08wrZ6C&cat=19",
+      "supports": "對照本站來源標題與簡介中的出道企劃設定；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/832751",
+      "supports": "核對片商女優頁所列的官方 X 帳號。"
+    }
+  ],
+  "angle_candidates": [
+    "從公開簡介辨認出道轉身紀錄企劃的選片重點",
+    "釐清實體版與配信版的日期、片長差異",
+    "比較同演員的出道企劃與後續角色設定作品"
+  ],
+  "selected_thesis": "本作的公開簡介以逢澤美優轉入成人作品的四個月為企劃主軸；站內其他同演員作品則有受託照顧、概念咖啡廳競爭或精選合輯等不同起點。這是事前可辨認的設定差異，不能據此推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "逢澤美優",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "新人no.1",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "紀錄片形式",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "逢澤美優的出道轉身紀錄企劃",
+  "display_short_title": "逢澤美優出道企劃",
+  "title": "從出道企劃設定挑選逢澤美優作品",
+  "seo_title": "SONE-004 逢澤美優｜出道轉身紀錄企劃選片評析",
+  "social_title": "逢澤美優的出道企劃：先看設定與版本差異",
+  "short_review": "來源簡介把逢澤美優轉入成人作品的過程設為主軸，與她在本站其他作品中的角色劇情、群像企劃和精選合輯不同。官方發售、配信日期及各版片長須分開看。",
+  "editorial_angle": "以出道轉身的公開設定為選片起點，對照同演員其他已發布評析，並釐清實體版與配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以轉入成人作品的四個月為企劃說法。",
+      "supports": "本作的選片重點是出道轉身設定；簡介中的個人經歷與情緒描述不當作已獨立核實的事實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列導演 TAKE-D、系列「新人NO.1 STYLE」、官方發售日及兩種實體版片長。",
+      "supports": "可明確標示官方身分與實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料可與官方發售及實體版資料分列，避免混用日期或分鐘數。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析涵蓋受託照顧、概念咖啡廳競爭及精選合輯等設定。",
+      "supports": "讀者可按企劃起點比較作品，而非僅按演員姓名挑選。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "來源簡介所述的演藝經歷、猶豫與決定，未當作獨立核實的人物傳記。",
+    "未從宣傳文案推論影片品質、演出實感或實際分段。",
+    "沒有資料可確認本作在官方系列中的前作或後作。"
+  ],
+  "decision_guide": {
+    "thesis": "想看以出道轉身為公開企劃主軸，可先查本作；想看明確的角色關係或多人主題企劃，可比較本站同演員其他作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介採跟隨出道轉身過程的紀錄式宣傳角度；官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想按逢澤美優的出道企劃設定選片，並先核對官方版本資料的讀者。",
+      "想比較同演員的轉身紀錄企劃與角色劇情作品的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好受託照顧與同居人物關係作為故事起點的讀者；本站的 EKDV-801 更貼近這項需求。",
+      "需要官方章節表或 FANZA 評分作為選片依據的讀者；兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "實體版與配信版的片長差在哪？",
+      "官方發售日、配信開始日與本站來源檔日期如何區分？",
+      "本作與站內同演員其他作品該怎麼選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出道企劃的選片起點",
+      "body": "SONE-004 是 S1 Style 收錄逢澤美優的作品；片商官方日文署名為逢沢みゆ。本站來源簡介把她轉入成人作品的過程，以及歷時四個月的跟隨記錄，放在宣傳中心。簡介也敘述她曾猶豫、拒絕，最後決定參與；這些是作品公開文案的說法，不能直接寫成已獨立核實的個人經歷。對選片而言，本作最明確的特徵是「出道轉身」的企劃框架，而非某一段可從標籤推知的情節。本站來源另標為「紀錄片」「藝人」「出道作」；這些分類呼應文案方向，但官方章節表尚無紀錄，無法據此列出影片分段。"
+    },
+    {
+      "heading": "和同演員作品怎麼選",
+      "body": "本站已發布的[EKDV-801](/works/ekdv-801/)以受託照顧某人為人物關係的起點；本作則以演員轉入成人作品的宣傳過程為中心。若想先看一個角色如何進入同居關係，可查 EKDV-801；若想看出道企劃如何被介紹，則從本作查起。[MMPB-144](/works/mmpb-144/)的公開設定是概念咖啡廳裡多位角色爭取客人指名，選片重點又轉為群像與競爭。本站還有同演員評析：[EMBM-055](/works/embm-055/)以六位已婚演員和黑絲襪主題為企劃、[HNMG-002](/works/hnmg-002/)涉及藥物與非自願設定、[MIAB-677](/works/miab-677/)以系列紀錄宣傳為重點，以及[MKMP-758](/works/mkmp-758/)的精選合輯。這些連結只表示本站已發布同演員評析，不代表它們屬於本作的官方系列或前後作。"
+    },
+    {
+      "heading": "官方身分、日期與版本",
+      "body": "片商官方資料列製作方為「エスワン ナンバーワンスタイル」，導演 TAKE-D，系列「新人NO.1 STYLE」；FANZA 所列廠牌標籤為「S1 NO.1 STYLE」。官方資料或本站已發布頁目前沒有可對上的本作前作、後作，故前後作尚無紀錄。S1 官方作品頁列官方發售日為 2023 年 12 月 12 日；FANZA 公開前端資料列官方配信開始日為 2023 年 12 月 8 日。本站來源檔日期原值為 2023 年 12 月 12 日，但其日期類型尚未核實；即使與官方發售日同日，也不能直接把兩者當成同一欄位。\nS1 官方作品頁記錄 DVD 版 180 分鐘、Blu-ray 版 180 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00004)對應的配信版為 176 分鐘。\n實體版紀錄比配信版紀錄多 4 分鐘；公開資料沒有說明差異原因。S1 列 DVD 品番 SONE004、Blu-ray 品番 9SONE004；FANZA 品番為 sone00004。"
+    },
+    {
+      "heading": "適合誰與正版資料入口",
+      "body": "想按出道轉身的公開設定挑選逢澤美優作品，或想先分清實體版與配信版資料的讀者，適合從本作查起。偏好有明確虛構人物關係的讀者，可先比較 EKDV-801；若選片一定要依官方章節或平台評價判斷，本作目前無法提供這兩項依據。正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE004)、[S1 官方女優頁](https://s1s1s1.com/actress/detail/832751)與[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00004)。片商作品頁另列兩個 FANZA 實體商品購買網址：[DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone004/)及[Blu-ray 品番對應商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9sone004/)；本次未開啟這兩個商品頁，故不引用其頁面欄位。片商女優頁列有[官方 X 帳號](https://x.com/Aizawa_miyu03)，本文未引用貼文。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩種片長？答：S1 記錄 DVD 版與 Blu-ray 版各 180 分鐘；FANZA 記錄配信版 176 分鐘。版本不同，現有資料尚無差異原因的說明。\n問：2023 年 12 月的兩個日期各指什麼？答：12 月 12 日是 S1 所列官方發售日，也與本站來源檔日期原值相同，但後者類型尚未核實；12 月 8 日是 FANZA 所列官方配信開始日。\n問：有官方章節或 FANZA 口碑可參考嗎？答：官方章節表尚無紀錄；FANZA 評價分數與評論尚無紀錄，不能據此判定口碑。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "官方欄位取自[S1 作品頁](https://s1s1s1.com/works/detail/SONE004)、[S1 女優頁](https://s1s1s1.com/actress/detail/832751)與 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026 年 12 月 3 日。出道企劃的敘述另對照[本站來源頁](https://cc18.tv/player.php?uuid=h3W08wrZ6C&cat=19)所保存的標題與簡介；該頁並非片商官網。本次沒有觀看影片內容，文中的比較只涉及公開設定與已核對的版本資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "31f9c11140f3ee751d0bfed75cf1e953fa0b80a71b7d9a3d142890e3be241f65",
+    "response_sha256": "11b09ab5ddb77ecbf129027124cdc97aa4719a4bb5ff73caa2fdb7a33ddfb389",
+    "research_input_sha256": "509880c0f704dbf439ed842da0596623236d0eb1af952aff74509a009ea07c07",
+    "official_facts_sha256": "0dcb978d8c5ae8b53826067dbe265cab2139a16b58d01ba600e27de60a001a03",
+    "official_listings_sha256": "8165b12ec0004ac93813344a3a70d80cf598111f7a875a3c96ede91f5af8730e",
+    "related_source_ids": [
+      "EKDV-801",
+      "HNMG-002",
+      "MMPB-144",
+      "EMBM-055",
+      "MKMP-758",
+      "MIAB-677"
+    ]
+  }
+}
