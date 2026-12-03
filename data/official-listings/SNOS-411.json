@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SNOS-411",
-  "checked_at": "2026-12-02",
+  "checked_at": "2026-12-03",
   "note": "OldFix 寫稿前刷新：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
   "label": {
     "value": "S1 NO.1 STYLE",
@@ -13,9 +13,9 @@
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=snos00411",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-03",
       "opened": true,
-      "via": "公開前端 GraphQL"
+      "via": "公開前端 GraphQL（2026-12-03 再查）"
     },
     {
       "label": "S1 官方作品頁",
@@ -73,5 +73,15 @@
     "queued": false,
     "reason": "necessary_fields_present",
     "checked_at": "2026-12-02"
+  },
+  "fanza_delivery": {
+    "cid": "snos00411",
+    "distribution_start": "2026-10-09",
+    "minutes": 120,
+    "official_release": "2026-10-13",
+    "checked_at": "2026-12-03",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=snos00411",
+    "written_to_official_facts_runtime": true,
+    "note": "2026-12-03 台灣 IP 再查 FANZA 公開前端 API（cid=snos00411）確認：配信開始日 2026-10-09、配信版 120 分；與本 PR 既有 official-facts 一致。"
   }
 }
