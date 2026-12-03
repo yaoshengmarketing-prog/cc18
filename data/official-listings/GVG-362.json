@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "GVG-362",
+  "checked_at": "2026-12-02",
+  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=13gvg00362",
+      "checked_at": "2026-12-02",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    }
+  ],
+  "fanza_delivery": {
+    "cid": "13gvg00362",
+    "distribution_start": "2016-09-14",
+    "official_release": "2016-09-15",
+    "minutes": 120,
+    "checked_at": "2026-12-02",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=13gvg00362",
+    "written_to_official_facts_runtime": true
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ATID-710",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "title_ja": "「まさかパンツが透けていたなんて…」デカ尻透けパンで無自覚挑発してくる部下を俺専用オナホにしてやった。",
   "performers_ja": [
     "木下ひまり"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-03",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-30",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 120,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 119,
+      "source": 1
     }
   ],
   "director": "サバス堀中",
@@ -29,6 +40,10 @@
     {
       "version": "DVD",
       "code": "ATID710"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "atid00710"
     }
   ],
   "sources": [
@@ -36,6 +51,16 @@
       "label": "ATTACKERS 官方作品頁",
       "url": "https://attackers.net/works/detail/ATID710",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=atid00710",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "FNS-243",
+  "checked_at": "2026-12-03",
+  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信片長並寫入 official-facts；片商官網配信日 2026-08-08 保留，不改為 FANZA 的 2026-09-03。不改正文。",
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1fns00243",
+      "checked_at": "2026-12-03",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    }
+  ],
+  "fanza_delivery": {
+    "cid": "1fns00243",
+    "distribution_start": "2026-09-03",
+    "minutes": 120,
+    "checked_at": "2026-12-03",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=1fns00243",
+    "written_to_official_facts_runtime": true,
+    "official_release": "2026-09-03"
+  }
+}

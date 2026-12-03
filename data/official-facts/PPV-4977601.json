@@ -3,8 +3,21 @@
   "id": "PPV-4977601",
   "title_ja": null,
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "official_release",
+      "label": "官方販售日",
+      "value": "2026-09-15",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "官方頁",
+      "minutes": 86,
+      "source": 1
+    }
+  ],
   "director": null,
   "director_status": "pending",
   "series": null,
@@ -15,16 +28,18 @@
       "label": "FANZA GraphQL（未能讀取對應商品）",
       "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-01"
+    },
+    {
+      "label": "FC2 Content Market official product page",
+      "url": "https://adult.contents.fc2.com/article/4977601/",
+      "checked_at": "2026-12-03"
     }
   ],
-  "checked_at": "2026-12-01",
-  "fetch_status": "unreadable",
-  "unreadable_reason": "FANZA GraphQL 台灣 IP 未找到可核實商品；試過 CID：ppv4977601、1ppv4977601、h_118ppv4977601、118ppv4977601、h_019ppv4977601、h_047ppv4977601、h_113ppv4977601、h_173ppv4977601、h_346ppv4977601、h_458ppv4977601、h_491ppv4977601、h_1240ppv4977601、h_1495ppv4977601、h_1515ppv4977601、h_1605ppv4977601、h_1650ppv4977601、h_1729ppv4977601、h_1732ppv4977601、h_1745ppv4977601、h_1753ppv4977601、h_1819ppv4977601、h_021ppv4977601、h_068ppv4977601、h_086ppv4977601、h_139ppv4977601、h_237ppv4977601、h_460ppv4977601、h_1133ppv4977601、2ppv4977601、7ppv4977601、9ppv4977601、13ppv4977601、24ppv4977601、41ppv4977601、48ppv4977601、57ppv4977601、59ppv4977601、125ppv4977601、140ppv4977601、433ppv4977601",
+  "checked_at": "2026-12-03",
+  "fetch_status": "read",
   "pending": [
     "title_ja",
     "performers_ja",
-    "dates",
-    "runtimes",
     "director",
     "series"
   ]

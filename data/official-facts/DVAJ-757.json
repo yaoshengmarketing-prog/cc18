@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DVAJ-757",
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "title_ja": null,
   "performers_ja": [
     "宍戸里帆"
@@ -25,6 +25,11 @@
       "version": "官方頁",
       "minutes": 127,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 127,
+      "source": 1
     }
   ],
   "director": "K.C.武田",
@@ -50,7 +55,12 @@
     {
       "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
       "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-12-01"
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dvaj00757",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],
