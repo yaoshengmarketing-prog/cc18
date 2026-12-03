@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "MVSD-618",
+  "generated_at": "2026-12-03T22:59:47.145Z",
+  "source_snapshot_hash": "sha256:0b32fd085befb9b7f54c83fe002525cd8f75f931bf476897a4ad253e19051946",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按口交與顏射的單一主題挑片，可先看本作；想按人物關係挑選，可對照同演員的女教師劇情作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開題名與來源簡介聚焦單一成人內容主題；沒有可核對的官方章節表。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先用明確主題篩選根尾朱里作品的讀者。",
+      "想分辨單人主題企劃與多人精選、女教師劇情設定的讀者。"
+    ],
+    "not_for": [
+      "優先尋找有明確人物關係與嫉妒衝突設定的讀者；PRED-888 的公開前提更接近這項需求。",
+      "需要官方章節表或已記錄的觀眾評價才決定選片的讀者；本作這兩項資料尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PBD-530",
+      "relation_type": "same_performer",
+      "reason": "同樣由根尾朱里出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "根尾朱里"
+      ],
+      "contrast_signals": [
+        "蓮實克蕾兒",
+        "JULIA"
+      ]
+    },
+    {
+      "movie_id": "PRED-888",
+      "relation_type": "same_performer",
+      "reason": "同樣由根尾朱里出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "根尾朱里"
+      ],
+      "contrast_signals": [
+        "高畫質",
+        "720p"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與根尾朱里其他本站作品的設定差在哪裡？",
+    "官方發售日與配信開始日各是哪一天？",
+    "目前有沒有可核對的章節與 FANZA 評價？"
+  ]
+}
