@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readdir, readFile} from 'node:fs/promises';
 import test from 'node:test';
-import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
+import {validateOfficialFacts, mergePerformerNames} from '../src/lib/official-facts-policy.mjs';
 import * as cheerio from 'cheerio';
 import {buildFacts, parseEight, parseDeeps, parseFaleno, parseSod, parseNaturalHigh, parseGloryQuest, mergeFanzaFacts, unreadableFacts, resolveStudioKey, STUDIOS, compact, parseMinutes, isPrefixOnlyGuess} from '../scripts/editorial/fetch-official-facts.mjs';
 
@@ -341,4 +341,24 @@ test('performers_ja rejects a name listed again with a parenthetical alias', () 
   assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /same name twice/);
   facts.performers_ja = ['美谷朱音'];
   assert.doesNotThrow(() => validateOfficialFacts(facts, 'TEST-001'));
+});
+
+test('mergePerformerNames keeps official signatures and drops FANZA alias or concatenated copies', () => {
+  assert.deepEqual(
+    mergePerformerNames(['美谷朱音'], ['美谷朱音（美谷朱里）', '美谷朱音']),
+    ['美谷朱音'],
+  );
+  assert.deepEqual(
+    mergePerformerNames(['美谷朱里'], ['美谷朱音（美谷朱里）']),
+    ['美谷朱里'],
+  );
+  assert.deepEqual(
+    mergePerformerNames([], ['美谷朱音（美谷朱里）', '美谷朱音']),
+    ['美谷朱音'],
+  );
+  assert.deepEqual(
+    mergePerformerNames(['青空ひかり', '森あやみ'], ['森あやみ 青空ひかり']),
+    ['青空ひかり', '森あやみ'],
+  );
+  assert.deepEqual(mergePerformerNames(['桜木なぎさ'], []), ['桜木なぎさ']);
 });
