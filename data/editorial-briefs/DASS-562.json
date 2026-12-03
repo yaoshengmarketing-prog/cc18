@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "id": "DASS-562",
+  "generated_at": "2026-12-03T06:04:58.426Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DASS-562.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "出張處集中豪雨",
+    "premise": "作品以「出張處集中豪雨」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「出張處集中豪雨」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "出張處集中豪雨",
+      "討厭的上司面前喝醉",
+      "突然同房一夜未眠",
+      "即使天亮了",
+      "逢澤美優",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣以豪雨中的出差與不喜歡的上司為前提，本作和關聯作品 DSOD-069 的事件起點有何差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dass562",
+      "supports": "本作的官方發售日、DVD 版片長、導演、系列、日文演員署名與作品原題。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本作的官方配信開始日與配信版片長；由已核對的公開前端資料摘要提供。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hCbyISJ4I9q&cat=19",
+      "supports": "本作來源檔的中文簡介、日期與人物關係；本次使用提供的來源快照，未另開此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=26Uf8Vi4n2L&cat=19",
+      "supports": "DSOD-069 的來源簡介與系列關係；本次使用提供的關聯作品快照，未另開此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9hR3nGqqy1&cat=19",
+      "supports": "MIAB-677 的來源簡介，用於比較同演員作品的企劃設定；本次使用提供的關聯作品快照，未另開此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "比較同系列關聯作品中，酒會後到旅館與候車時進居酒屋的不同起點。",
+    "比較逢澤美優的單一職場衝突設定與站內群像企劃。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可從豪雨出差、酒會醉倒及被迫與上司同房的連續設定辨認；與 DSOD-069 相近的是人物關係，選片差別在事件從哪裡開始，以及讀者是否接受非自願情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "逢澤美優",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "出張處集中豪雨",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "逢澤美優｜豪雨出差與上司同房",
+  "display_short_title": "豪雨出差與上司同房",
+  "title": "從酒會到旅館：辨認這部出差題材的界線",
+  "seo_title": "DASS-562 逢澤美優｜豪雨出差題材選片評析",
+  "social_title": "逢澤美優的豪雨出差題材：先看人物關係與選片界線",
+  "short_review": "逢澤美優演出的職場題材，以豪雨出差、酒會醉倒及與討厭的上司同房串起事件。公開簡介涉及非自願情境；想按人物關係挑片的讀者可先辨認這條界線。",
+  "editorial_angle": "依片商原題與來源簡介辨認職場衝突，並以同系列關聯作品的不同事件起點及同演員站內作品的不同企劃方式，說明選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列逢沢みゆ、導演イナバール、官方系列、發售日與 DVD 版片長。",
+      "supports": "身分、官方系列及實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信日期及與 DVD 版分開標示的片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述豪雨出差、酒會醉倒、被帶往旅館，以及上司趁機侵犯她。",
+      "supports": "本作的事件起點、非自願情境與適合程度判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-069 的來源快照描述因豪雨停在居酒屋等車，隨後醉倒。",
+      "supports": "兩部相近設定在飲酒場景與事件起點上的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析掃描列出五部同演員站內作品；MIAB-677 的來源簡介以系列紀錄宣傳為主。",
+      "supports": "站內延伸連結及單一劇情前提與企劃宣傳的選片差別。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源簡介當作已觀看的畫面或演出評價。",
+    "未將 DSOD-069 稱作經官方核對的前作或後作。",
+    "未推測 FANZA 評分、評論、章節、女優官方 X 或片商官方簡介全文。"
+  ],
+  "decision_guide": {
+    "thesis": "若想找從出差酒會走向同房衝突的單一職場設定，可先看本作公開資料；若不接受醉酒後遭侵犯的非自願情境，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開原題與來源簡介以豪雨出差、酒會醉倒、旅館同房及上司侵犯為設定；實際呈現方式尚"
+    ],
+    "audience_for": [
+      "想按逢澤美優的作品設定選片，並特別尋找出差與上下級衝突題材的讀者。",
+      "想比較相近系列設定從酒會或候車開始，並能先確認非自願題材界線的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受醉酒後遭上司侵犯等非自願情境的讀者。",
+      "想找多人參與的紀錄宣傳或精選合輯，而非單一職場事件前提的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？",
+      "它與同系列關聯作品、同演員站內作品的設定差在哪裡？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "豪雨如何改變這趟出差",
+      "body": "DASS-562 是ダスッ！推出、由逢澤美優演出的作品；片商官方日文署名為逢沢みゆ。片商原題與本站來源簡介都把豪雨、出差、討厭的上司及突然同房放在核心。來源簡介進一步寫到角色在酒會醉倒，被帶往旅館後遭上司侵犯。這是公開文案交代的人物處境，涉及非自願情境，不能當作浪漫關係來解讀。若讀者要按設定選片，關鍵是能否接受這種上下級權力關係與侵犯情節，而不是來源標籤中的外觀或規格分類。片商官方簡介全文尚無紀錄；本文對事件的細節只採用提供的來源簡介。"
+    },
+    {
+      "heading": "相近系列設定，事件從哪裡開始",
+      "body": "提供的關聯資料將 DSOD-069 與本作連到同名系列，兩部來源簡介也都有豪雨出差、討厭的上司與醉倒後的衝突。差別在飲酒前的安排：本作寫的是酒會後被帶往旅館；DSOD-069 的來源快照則寫因豪雨無法搭車，先在居酒屋候車，之後喝醉。想看正式出差酒會如何轉成住宿危機，本作的公開前提較直接；想看候車受阻成為事件起點，可查 DSOD-069 的來源設定。這只比較兩份文案，不能推論哪部影片的情節較完整。片商已在本作作品頁列出系列名稱；DSOD-069 的片商系列欄本次尚無核對紀錄，因此官方前作、後作及系列排序均尚無紀錄。"
+    },
+    {
+      "heading": "從逢澤美優的站內作品怎麼選",
+      "body": "本站另有五部已發布的同演員評析。[MIAB-677](/works/miab-677/)的來源簡介以「夢幻女郎」第101部及紀錄宣傳為主，適合想先看企劃賣點的人；本作則以豪雨、出差與單一上司關係作為選片線索。[MMPB-144](/works/mmpb-144/)是概念咖啡廳、多種服裝與指名競爭的群像設定，與本作的職場危機不同。[EMBM-055](/works/embm-055/)來源設定為六位已婚演員的黑絲襪主題；[MKMP-758](/works/mkmp-758/)是精選合輯，兩者也不是同一種事件前提。[HNMG-002](/works/hnmg-002/)的來源簡介涉及在飲品中加入藥物及趁人失去抵抗能力時侵犯，與本作都需要留意非自願界線，但其搭訕與下藥設定不同。這些連結只指向本站已發布評析，不代表作品屬同一官方系列。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "片商官方作品頁列官方發售日為 2024 年 12 月 24 日；FANZA 公開前端資料列官方配信開始日為 2024 年 12 月 20 日。本站來源檔日期原值也是 2024 年 12 月 20 日，與配信開始日同日，但來源檔未標明日期類型，故仍分列，不改稱官方日期。ダスッ！官方作品頁記錄 DVD 版 120 分鐘。\nFANZA 配信版商品頁為 [正版配信連結](https://video.dmm.co.jp/av/content/?id=dass00562)，配信版 119 分鐘。\n兩版官方紀錄相差一分鐘；這是版本資料差異，並非對影片內容的觀察。官方 DVD 品番為 DASS562，FANZA 品番為 dass00562。片商官方頁列導演イナバール，並列出日文系列名「出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部屋」；系列名不是本作的完整原題。官方章節表尚無紀錄，女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及哪些資料還不能回答",
+      "body": "想找逢澤美優的出差職場題材，且會先依公開簡介確認人物關係的讀者，本作有清楚的篩選線索：豪雨造成行程變動，酒會醉倒之後發生同房與侵犯。若不接受醉酒後遭上司侵犯的設定，這部不適合；若想找 MIAB-677 的紀錄宣傳或 MMPB-144 的多人服裝企劃，也可先看對應的站內評析。公開資料無法回答故事密度、實際節奏或拍攝呈現。FANZA 評價分數與評論尚無紀錄，不能據此聲稱已有口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩個日期？答：2024 年 12 月 24 日是片商列出的官方發售日；2024 年 12 月 20 日是 FANZA 核對到的配信開始日。本站來源檔日期也為後者當天，但其日期類型尚無紀錄。\n問：兩個片長該看哪個？答：DVD 版與配信版各有自己的官方紀錄，應依要選的版本核對；不能把其中一版的分鐘數寫成另一版。\n問：有評分或逐章介紹嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄，因此沒有可據以介紹的章節順序。"
+    },
+    {
+      "heading": "正版連結與核對範圍",
+      "body": "本次官方資料核對日為 2026 年 12 月 3 日。發售日、DVD 版資料、導演、系列與日文署名取自[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass562)；配信開始日與配信版資料取自已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。演員官方頁見[ダスッ！女優頁](https://dasdas.jp/actress/detail/832781)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass562/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，未引用其中欄位。本站的[來源作品頁](https://cc18.tv/player.php?uuid=hCbyISJ4I9q&cat=19)用於對照來源檔，並非片商官網。本次沒有觀看影片內容；上述選片判斷限於已核對的官方欄位與提供的來源快照。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "f5a2d5b9b2708caad270ee7b0c064038d815703d8f1552634100e3545a21062a",
+    "response_sha256": "3442e6041b5039df832e08ab7bf8401c116784f6f86553d5ca07ff2476f28752",
+    "research_input_sha256": "addb30d27fdcda721a2ec4db88a044dfe120cb2555cb18301c7620dcfffdd56f",
+    "official_facts_sha256": "6eab3f6c43ec738d178d91c98bde1014b1104098ae32f0540cf1b5e8050341cb",
+    "official_listings_sha256": "f68a624c0695ec1e3732dcd6cce7174438cc836259ed8384627d8631413e93a9",
+    "related_source_ids": [
+      "HNMG-002",
+      "DSOD-069",
+      "MMPB-144",
+      "EMBM-055",
+      "MKMP-758",
+      "MIAB-677"
+    ]
+  }
+}
