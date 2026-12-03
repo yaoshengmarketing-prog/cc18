@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-422",
+  "review_sha256": "e2d4e9a10e5031093453eadf6c9c2856bac1d893bef1de42140098b927124271",
+  "selected_thesis": "本作公開文案以第一人稱視點、反覆出現的感情拉扯及逆向寢取關係作為辨識點；選片時應先看是否想要這種關係設定，再按版本核對商品資料。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以關係起點及敘事前提比較河北彩花的站內作品，並釐清本作各版本資料。",
+    "source_keywords": [
+      "河北彩花",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介依序提到學校、大學、工作、同學會與訂婚前，標題及標籤另指向第一人稱與逆向寢取。",
+      "supports": "本作可按跨場合的感情拉扯設定選片，但不能據此推定影片章節或成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-377 的來源簡介以空服員女友及雙方信任為人物關係前提。",
+      "supports": "偏好已有伴侶關係的讀者，可與本作反覆出現的告白和誘惑設定作區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-371 的來源簡介以河北彩花走訪三名男性的紀錄片企劃為主。",
+      "supports": "偏好走訪企劃的讀者有另一個選擇；本作的公開設定則以第一人稱戀愛關係為中心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別列出實體版及配信版資料，核對日均為 2026-12-03。",
+      "supports": "日期須按類型、片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源中的宣傳讚語寫成演員表現或影片品質評價。",
+    "未推定學校至訂婚前的設定各自對應影片章節。",
+    "未將同演員、同片商或相近番號推定為官方系列或前後作。",
+    "未把來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
