@@ -59,7 +59,7 @@ export function collectCatalogCodes(facts) {
     const url = String(source?.url ?? '');
     const cid = url.match(/[?&/]cid=([^/&]+)/iu);
     if (cid) codes.push(cid[1]);
-    for (const path of url.matchAll(/\/(?:works\/detail|product|weare)\/([A-Za-z0-9_-]+)/gu)) {
+    for (const path of url.matchAll(/\/(?:works\/detail|product\/product_detail|product|weare)\/([A-Za-z0-9_-]+)/gu)) {
       codes.push(path[1]);
     }
   }

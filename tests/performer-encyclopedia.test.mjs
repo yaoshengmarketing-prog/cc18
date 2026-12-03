@@ -33,10 +33,17 @@ test('encyclopedia index path leaves ordinary performer decisions intact', async
   assert.deepEqual(performerIndexDecision(2), {decision: 'INDEX_READY', reason: 'HAS_MULTIPLE_PUBLIC_WORKS'});
   assert.deepEqual(encyclopediaIndexDecision({}), {decision: 'INDEX_READY', reason: 'HAS_VERIFIED_ENCYCLOPEDIA'});
   const catalog = await loadPerformerCatalog();
-  // Backfill may publish these encyclopedic performers' catalogues; the encyclopedia decision must hold at any count.
-  for (const id of [3941, 30368, 5509]) {
+  const mikami = catalog.performers.find((person) => person.stable_performer_id === 'cc18.tv:actor:3941');
+  // Backfill now publishes Mikami's catalogue; the encyclopedia decision must hold at any count.
+  assert.ok(Number.isInteger(mikami.public_work_count) && mikami.public_work_count >= 0);
+  assert.equal(mikami.index_decision, 'INDEX_READY');
+  assert.equal(mikami.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
+  // 美谷朱音（30368）已有本站發布頁（HMN-746、HMN-634、HMN-506 等），作品數會隨新發布增加，不可寫死。
+  // 高橋聖子（5509）目前仍無已發布頁。有已核實百科時，作品數量不論是 0 還是多部，索引決策都要維持 INDEX_READY。
+  for (const [id, minCount] of [[30368, 2], [5509, 0]]) {
     const person = catalog.performers.find((item) => item.stable_performer_id === `cc18.tv:actor:${id}`);
-    assert.ok(Number.isInteger(person.public_work_count) && person.public_work_count >= 0);
+    assert.ok(Number.isInteger(person.public_work_count) && person.public_work_count >= minCount, `actor ${id} public_work_count`);
+    if (id === 5509) assert.equal(person.public_work_count, 0);
     assert.equal(person.index_decision, 'INDEX_READY');
     assert.equal(person.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
   }

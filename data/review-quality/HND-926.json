@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HND-926",
+  "review_sha256": "f4e68d8093c7d11db7f9f45c4674d23a7cef7fb355b878cabbcc8d56315e74bf",
+  "selected_thesis": "本作的辨識點是男方認出新同事的成人演員身分，卻佯裝不知並向她告白；到家中作客後，身分是否早已被識破成為設定轉折。想看這種職場相識與身分揭露的讀者，可與同演員的一日體驗或約會題材分開選。",
+  "title_basis": {
+    "performer": "美谷朱音（美谷朱里）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美谷朱音（美谷朱里）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只有我知道她的存在",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美谷朱音（美谷朱里）",
+    "presentation_feature": "只有我知道她的存在",
+    "editorial_judgment": "以「誰知道對方的身分」作為選片線索，比較本作與同演員其他作品的人物關係起點。",
+    "source_keywords": [
+      "美谷朱音（美谷朱里）",
+      "只有我知道她的存在",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介與本中作品標題",
+      "supports": "新進公司的福田被男方認出是成人演員；男方佯裝不知、告白獲接受，並到她家作客。官方標題把她察覺男方知情列為後續轉折。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-300 與 HMN-506 的來源簡介",
+      "supports": "HMN-300 以一日風俗店體驗為前提；HMN-506 以約會中附近可能有人為前提。兩者與本作的職場相識及身分揭露不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁及 FANZA 已核對的公開前端資料",
+      "supports": "官方發售日為 2020 年 12 月 25 日，配信開始日為 2020 年 12 月 20 日；DVD 版與配信版各有獨立片長紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的翻譯別名升為人物主要名稱。",
+    "不由宣傳設定推論影片的表演、節奏或品質。",
+    "不把同演員作品推定為同系列或前後作，也不補寫未提供的官方章節與評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
