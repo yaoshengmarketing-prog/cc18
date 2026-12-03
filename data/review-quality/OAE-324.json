@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OAE-324",
+  "review_sha256": "e4ab9ae255b6309f1df5464ab9601f670c450c5ffe2d93eed9fe2b4e15db7219",
+  "selected_thesis": "公開簡介與分類支持把本作當作以希月あまね為中心的形象企劃來挑選；現有材料不足以建立人物關係劇情，也不足以和另一部作品比較實際呈現。",
+  "title_basis": {
+    "performer": "希月あまね",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希月あまね",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "ALL NUDE",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希月あまね",
+    "presentation_feature": "ALL NUDE",
+    "editorial_judgment": "以形象主題與版本資料協助選片，將宣傳措辭和可核對的作品事實分開。",
+    "source_keywords": [
+      "希月あまね",
+      "ALL NUDE",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以希月あまね的身形為宣傳重點，來源分類含「印象寫真」。",
+      "supports": "本作有明確的單一演員形象主題；簡介沒有提供可比較的人物關係設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分別列出 2026 年 11 月 24 日發售、11 月 20 日開始配信及配信版 101 分鐘。",
+      "supports": "日期須依類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析的同演員掃描結果為空；官方評分與章節資料尚無紀錄。",
+      "supports": "不建立同演員作品連結，也不推論口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把簡介所稱的「首部影像作品」當作已核實的演員出道經歷。",
+    "不由宣傳讚語推論實際演出或成片品質。",
+    "不推定導演、前後作、其他版本片長、官方評價或章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
