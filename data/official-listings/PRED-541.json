@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "PRED-541",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "エレガンス",
+    "source_url": "https://premium-beauty.com/works/detail/PRED541",
+    "checked_at": "2026-12-04",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=pred00541",
+      "checked_at": "2026-12-04",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "PREMIUM 官方作品頁",
+      "url": "https://premium-beauty.com/works/detail/PRED541",
+      "checked_at": "2026-12-04",
+      "opened": true
+    },
+    {
+      "label": "PREMIUM 官方女優頁",
+      "url": "https://premium-beauty.com/actress/detail/800157",
+      "checked_at": "2026-12-04",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pred541/",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "listed_on": "https://premium-beauty.com/works/detail/PRED541",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=hARqBeKLV5I&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "PBD-530",
+      "title": "多人題材精選，還是單人職場故事？",
+      "path": "/works/pbd-530/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PPPE-447",
+      "title": "婚姻與債務關係，如何影響這部作品的選片判斷",
+      "path": "/works/pppe-447/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PPPE-454",
+      "title": "PPPE-454｜記憶空白，讓這次的楪可憐作品多了一個問題",
+      "path": "/works/pppe-454/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PRED-721",
+      "title": "熟識的後輩，為何與酒後陌生人故事不同？",
+      "path": "/works/pred-721/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PRED-825",
+      "title": "從街頭到房間：這部楪可憐作品怎麼選",
+      "path": "/works/pred-825/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PRED-890",
+      "title": "PRED-890 楪可憐 × AV女優片｜楪可憐｜中出主題下的展示型企劃判讀",
+      "path": "/works/pred-890/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "PRED-904",
+      "title": "從電車到辦公室：前輩 OL 設定怎麼選",
+      "path": "/works/pred-904/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-04"
+  }
+}

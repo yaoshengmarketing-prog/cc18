@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "PRED-541",
+  "generated_at": "2026-12-03T16:59:37.166Z",
+  "source_snapshot_hash": "sha256:4691a8f5cdeebfa5f95a53479d7bc6e9e0e68579142e851100fe07e95de805b8",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "先依非自願題材與人物關係選片，再依官方日期和版本資料核對商品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開文案將競技泳裝、泳隊顧問與隊員造成的非自願情境放在中心；這是題材設定，尚不足"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找楪可憐的泳裝、教師角色設定，且能接受非自願題材的讀者。",
+      "想比較同演員在校園風格與職場通勤設定中人物關係的讀者。"
+    ],
+    "not_for": [
+      "不想接觸強迫或群體侵害題材的讀者。",
+      "想以已核實評分、評論或官方章節表選片的讀者；這些資料目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PRED-890",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "PPPE-454",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "宿醉",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "PRED-904",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "在電車通勤途中",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 PRED-904 的設定差在哪裡？",
+    "官方發售日與配信開始日各是哪一天？",
+    "DVD 與配信版片長如何分辨？",
+    "目前有沒有官方評價或章節表？"
+  ]
+}
