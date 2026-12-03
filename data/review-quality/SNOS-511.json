@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-511",
+  "review_sha256": "4fd9b0b699e3751a837d680fd0da2fcada86c76fcc21bed1215fc2935c795b63",
+  "selected_thesis": "來源簡介以多種首次情境介紹本作；選片時較有用的是辨別年長對象、拘束與多人設定是否符合自己的題材界線，同時分清配信與實體版本資料。",
+  "title_basis": {
+    "performer": "桐谷エマ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桐谷エマ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "桐谷艾瑪",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桐谷エマ",
+    "presentation_feature": "桐谷艾瑪",
+    "editorial_judgment": "把宣傳文案中的不同設定拆開，說明各自對選片的意義，並核對版本資料。",
+    "source_keywords": [
+      "桐谷エマ",
+      "桐谷艾瑪",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出多項首次情境，其中包括年長男性、拘束及多人設定。",
+      "supports": "以題材差異回答研究問題，並提醒讀者辨別自己能接受的情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁記錄 2026-11-24 發售、DVD 與 Blu-ray 版各 140 分鐘、導演嵐山みちる；系列欄未列。",
+      "supports": "標明實體版本與官方欄位狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端查核結果記錄 2026-11-20 配信開始、配信版 145 分鐘。",
+      "supports": "區分配信與實體版本，並解釋兩種日期及片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果沒有同演員其他作品。",
+      "supports": "不建立缺乏依據的同演員作品連結或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題的中文譯名升為桐谷エマ的主要名稱。",
+    "未將來源檔日期逕稱官方發售日或官方配信開始日。",
+    "未把宣傳文案當成演員真實經歷、影片章節或觀看後的品質評價。",
+    "未推定官方系列、前後作、FANZA 分數、評論或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
