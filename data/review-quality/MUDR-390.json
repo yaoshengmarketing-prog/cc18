@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-390",
+  "review_sha256": "34dfdda9796e3185274acb5b9c66cd09a78509e43bd0be1d7faca4dfb7388413",
+  "selected_thesis": "本作把匿名網路誹謗與辨識對方身分接成闖入住所的非自願報復設定；DSOD-031 則從當面霸凌及掌握證據展開。兩者的衝突起點和控制方式不同，適合按能否接受各自題材界線選片。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以衝突來源和非自願情境的具體差異，比較倉本蓳的報復題材作品，並提供不想看此類設定的讀者另一種企劃選項。",
+    "source_keywords": [
+      "倉本蓳",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源資料快照",
+      "supports": "公開簡介描述網路上的持續誹謗、辨識匿名者身分、闖入住所及非自願報復；來源檔日期為 2026-11-18。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁與女優頁核對摘要",
+      "supports": "確認片商、倉本すみれ的官方日文署名、官方發售日及 DVD 版片長；作品頁未列導演與系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料核對摘要",
+      "supports": "確認官方配信開始日、配信版片長與 FANZA 品番；評價分數及官方章節表尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員關聯作品快照與本站已發布評析清單",
+      "supports": "DSOD-031 以霸凌證據與藥物控制構成報復設定；WAAA-706 以體能展示為企劃主軸。兩部均有本站已發布評析頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的版本宣稱當作片商發行的官方版本。",
+    "不由報復宣傳措辭推論成片品質、演員表現或實際觀看節奏。",
+    "不推定官方系列、前後作、章節安排或 FANZA 評價。",
+    "不把來源檔日期改稱官方發售日或配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
