@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "MXGS-1453",
-  "checked_at": "2026-12-02",
-  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "checked_at": "2026-12-03",
+  "note": "日本 IP 在 FANZA 搜尋到品番後，以公開前端 API 核對配信日與配信片長。",
   "label": null,
   "links": [
     {
@@ -11,6 +11,13 @@
       "checked_at": "2026-12-02",
       "opened": false,
       "note": "供核對來源檔，不是片商官網"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_068mxgs01453",
+      "opened": true,
+      "via": "日本 IP 搜尋 + GraphQL",
+      "checked_at": "2026-12-03"
     }
   ],
   "actress_official_x": null,
@@ -32,5 +39,13 @@
     "budget_known": true,
     "remaining_usd": 4.75,
     "queued": true
+  },
+  "fanza_delivery": {
+    "cid": "h_068mxgs01453",
+    "distribution_start": "2026-11-16",
+    "minutes": 125,
+    "checked_at": "2026-12-03",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=h_068mxgs01453",
+    "written_to_official_facts_runtime": true
   }
 }

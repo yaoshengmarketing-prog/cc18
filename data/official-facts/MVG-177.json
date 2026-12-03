@@ -4,28 +4,59 @@
   "checked_at": "2026-12-02",
   "title_ja": null,
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-11-17",
+      "source": 2
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-14",
+      "source": 2
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 155,
+      "source": 2
+    }
+  ],
   "director": null,
   "director_status": "pending",
   "series": null,
   "series_status": "pending",
-  "catalog_codes": [],
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "mvg00177"
+    }
+  ],
   "sources": [
     {
       "label": "GloryQuest 官方作品頁（未能讀取官方頁）",
       "url": "https://www.gloryquest.tv/item.php?id=MVG-177",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mvg00177",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],
   "pending": [
     "title_ja",
     "performers_ja",
-    "dates",
-    "runtimes",
     "director",
     "series"
   ],
-  "fetch_status": "unreadable",
-  "unreadable_reason": "official page did not expose work fields: https://www.gloryquest.tv/item.php?id=MVG-177"
+  "fetch_status": "read"
 }

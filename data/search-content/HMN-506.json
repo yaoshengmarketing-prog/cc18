@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "HMN-506",
+  "generated_at": "2026-12-02T21:00:52.548Z",
+  "source_snapshot_hash": "sha256:13e80208ed1460a709abe72d115b84edc1a374a669f360996b054f580af7fe61",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看狹窄空間與附近有人構成的約會情境，可選本作；偏好女友姊姊介入既有關係或告別主題，可先比較同演員的站內評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以場所、旁人可能聽見及言語挑逗建立約會設定；實際呈現方式尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好以特定場所和旁人可能聽見的情境挑選約會題材的讀者。",
+      "想比較美谷朱音（美谷朱里）在不同公開設定中的作品起點的讀者。"
+    ],
+    "not_for": [
+      "主要想看女友、女友姊姊之間關係衝突的讀者；HMN-634 的來源設定更直接。",
+      "主要想找告別主題作品的讀者；HMN-746 的來源宣傳以此為中心。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "HMN-746",
+      "relation_type": "same_performer",
+      "reason": "同樣由美谷朱音（美谷朱里）出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美谷朱音（美谷朱里）"
+      ],
+      "contrast_signals": [
+        "引退",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "HMN-634",
+      "relation_type": "same_performer",
+      "reason": "同樣由美谷朱音（美谷朱里）出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美谷朱音（美谷朱里）"
+      ],
+      "contrast_signals": [
+        "跟姐姐幹砲嗎",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與本站另外兩部同演員作品的設定差在哪？",
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "DVD 與配信版片長為何不同？"
+  ]
+}

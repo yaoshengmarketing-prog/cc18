@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-17",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-13",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 120,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 120,
+      "source": 2
     }
   ],
   "director": "トレンディ山口",
@@ -29,12 +40,26 @@
     {
       "version": "DVD",
       "code": "PRED904"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "pred00904"
     }
   ],
   "sources": [
     {
       "label": "PREMIUM 官方作品頁",
       "url": "https://premium-beauty.com/works/detail/PRED904",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=pred00904",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],

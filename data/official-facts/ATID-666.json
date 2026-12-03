@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ATID-666",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-02",
   "title_ja": "私、あなたの元カノに抱かれてしまったの。あなた、許して…。",
   "performers_ja": [
     "北岡果林",
@@ -13,6 +13,12 @@
       "label": "官方發售日",
       "value": "2026-10-06",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-02",
+      "source": 1
     }
   ],
   "runtimes": [
@@ -20,6 +26,11 @@
       "version": "DVD",
       "minutes": 100,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 105,
+      "source": 1
     }
   ],
   "director": "森川圭",
@@ -30,6 +41,10 @@
     {
       "version": "DVD",
       "code": "ATID666"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "atid00666"
     }
   ],
   "sources": [
@@ -37,6 +52,16 @@
       "label": "ATTACKERS 官方作品頁",
       "url": "https://attackers.net/works/detail/ATID666",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=atid00666",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],
