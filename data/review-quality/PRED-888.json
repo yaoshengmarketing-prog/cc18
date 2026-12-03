@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "PRED-888",
+  "review_sha256": "b6c1c91d0e3b61e498eda0f94a9680e53783e308a9688fe80e1219b910e0c092",
+  "selected_thesis": "本作以女教師得知學生有女朋友後的嫉妒為劇情起點；PBD-530 則是圍繞職場與褲襪題材的多人精選集。兩者共享演員與服裝線索，選片時更有用的差別是人物關係與作品形式。",
+  "title_basis": {
+    "performer": "根尾朱里",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "根尾朱里",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "根尾朱里",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以嫉妒、既有戀情與師生權力關係辨認本作，再與同演員的多人職場精選集比較。",
+    "source_keywords": [
+      "根尾朱里",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定女教師得知學生有女朋友，因嫉妒而接近他。",
+      "supports": "本作的選片重點是既有戀情與師生關係交錯，而非單靠褲襪造型辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PBD-530 的來源簡介將作品稱為職場女性與褲襪題材的多人精選集。",
+      "supports": "PBD-530 與本作在人物數量、場景前提及作品形式上有可核對的差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列出發售日、DVD 版片長、導演 TAKE-D，系列欄未列。",
+      "supports": "版本資料與製作欄位可分別標示；無依據建立系列或前後作關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信開始日與配信版片長。",
+      "supports": "配信資料與片商所列 DVD 資料須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方發售日或官方配信開始日。",
+    "未推定官方系列、前作或後作。",
+    "未推論成片品質、實際段落、演出或觀眾口碑。",
+    "未引用未打開的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

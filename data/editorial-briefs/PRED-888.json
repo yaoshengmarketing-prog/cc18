@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "PRED-888",
+  "generated_at": "2026-12-03T22:01:26.073Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/PRED-888.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "根尾朱里",
+    "premise": "作品以「根尾朱里」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「根尾朱里」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "根尾朱里",
+      "根尾朱里"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由根尾朱里演出、也以褲襪為題材，本作與本站的 PBD-530 在設定上有何差異？",
+  "research_sources": [
+    {
+      "url": "https://premium-beauty.com/works/detail/PRED888",
+      "supports": "片商作品資料、官方發售日、DVD 版片長、導演、標籤與官方系列欄"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 配信開始日與配信版片長"
+    },
+    {
+      "url": "https://premium-beauty.com/actress/detail/177073",
+      "supports": "演員的官方日文署名"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=DIDx2Csl2de&cat=19",
+      "supports": "本站來源檔的日期、人物關係與公開簡介設定"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ucYDvZD45a3&cat=19",
+      "supports": "PBD-530 的公開簡介設定；本次依提供的來源快照比較"
+    }
+  ],
+  "angle_candidates": [
+    "以女教師的嫉妒與已有伴侶的學生之間的越界關係辨認本作",
+    "比較本作的單一師生設定與 PBD-530 的多人職場題材精選集",
+    "根尾朱里的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以女教師得知學生有女朋友後的嫉妒為劇情起點；PBD-530 則是圍繞職場與褲襪題材的多人精選集。兩者共享演員與服裝線索，選片時更有用的差別是人物關係與作品形式。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "根尾朱里",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "根尾朱里｜嫉妒引出的女教師設定",
+  "display_short_title": "女教師與嫉妒設定",
+  "title": "已有女友的學生，如何改變女教師題材的選片方向？",
+  "seo_title": "PRED-888 根尾朱里｜女教師嫉妒設定選片評析",
+  "social_title": "根尾朱里女教師題材：從人物關係選 PRED-888",
+  "short_review": "公開簡介以女教師得知學生有女朋友後的嫉妒為起點，並把褲襪造型放進兩人的越界關係。想找單一人物衝突，可先看本作設定；偏好多位演員的職場題材精選，則可比較 PBD-530。",
+  "editorial_angle": "以嫉妒、既有戀情與師生權力關係辨認本作，再與同演員的多人職場精選集比較。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定女教師得知學生有女朋友，因嫉妒而接近他。",
+      "supports": "本作的選片重點是既有戀情與師生關係交錯，而非單靠褲襪造型辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PBD-530 的來源簡介將作品稱為職場女性與褲襪題材的多人精選集。",
+      "supports": "PBD-530 與本作在人物數量、場景前提及作品形式上有可核對的差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列出發售日、DVD 版片長、導演 TAKE-D，系列欄未列。",
+      "supports": "版本資料與製作欄位可分別標示；無依據建立系列或前後作關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信開始日與配信版片長。",
+      "supports": "配信資料與片商所列 DVD 資料須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方發售日或官方配信開始日。",
+    "未推定官方系列、前作或後作。",
+    "未推論成片品質、實際段落、演出或觀眾口碑。",
+    "未引用未打開的 FANZA DVD 商品頁欄位。"
+  ],
+  "decision_guide": {
+    "thesis": "想看單一女教師角色因嫉妒介入既有戀情的公開設定，可選本作；想看多位演員組成的職場與褲襪題材精選集，可比較 PBD-530。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介集中於女教師、已有女朋友的學生，以及由嫉妒引出的越界關係；褲襪是造型線索"
+    ],
+    "audience_for": [
+      "想以女教師的嫉妒動機和既有戀情作為選片依據的讀者。",
+      "想在根尾朱里的本站作品中，選擇單一人物關係設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好多人職場題材精選集，而非單一師生關係設定的讀者。",
+      "不想接觸師生權力關係或介入既有戀情題材的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 版與配信版片長為何不同？",
+      "本作與同演員的 PBD-530 應如何選擇？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從人物關係辨認本作",
+      "body": "PRED-888 由 PREMIUM 推出，本站人物主要名稱為根尾朱里；片商官方日文署名為根尾あかり。公開簡介把她飾演的女教師得知心儀學生已有女朋友，設為嫉妒的起點，並寫到女朋友在旁時仍試圖接近對方。褲襪造型是文案中的明顯線索，但真正決定題材取向的是已有戀情與師生權力關係同時存在。這是公開文案所述的劇情設定，不能據此判斷成片如何處理人物界線或演員表現。"
+    },
+    {
+      "heading": "與根尾朱里其他本站作品怎麼選",
+      "body": "本站已發布的同演員評析有 [PBD-530](/works/pbd-530/)。其來源簡介指向多位演員參與的職場女性與褲襪題材精選集；本作的公開簡介則圍繞一位女教師、她的嫉妒，以及學生原本已有的戀情。兩部都有褲襪線索，卻不能因此當成同類故事。想先確認單一人物的動機與關係衝突，本作的設定較直接；想從多位演員與職場題材挑選，可先看 PBD-530。這項比較只涉及公開設定與作品形式，不評斷實際內容品質。"
+    },
+    {
+      "heading": "日期、版本與製作資料",
+      "body": "PREMIUM 官方作品頁列官方發售日為 2026 年 8 月 18 日；FANZA 公開前端資料列官方配信開始日為 2026 年 8 月 14 日。本站來源檔日期原值也是 2026 年 8 月 14 日，但該欄日期類型尚未核實；兩者同日，可理解為與配信開始日相符，不能直接改標為官方日期。DVD 品番為 PRED888，FANZA 品番為 pred00888。片商官方資料名稱為プレミアム，標籤為エレガンス，導演列 TAKE-D。官方系列欄未列；可核對的官方前作、後作關係尚無紀錄，不能用品番或相近題材推定。"
+    },
+    {
+      "heading": "片長與正版資料連結",
+      "body": "PREMIUM 官方作品頁列 DVD 版 130 分鐘。\nFANZA 配信版商品頁為 [正版配信連結](https://video.dmm.co.jp/av/content/?id=pred00888)；配信版片長為 132 分鐘。\n兩個版本的官方紀錄相差 2 分鐘，現有資料沒有說明差異原因。也可查閱 [PREMIUM 官方作品頁](https://premium-beauty.com/works/detail/PRED888)及[官方女優頁](https://premium-beauty.com/actress/detail/177073)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pred888/)的網址取自片商作品頁購買連結，本次未打開該商品頁，因此不引用其其他欄位。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "如果選片重點是女教師因嫉妒介入學生既有戀情，本作的公開簡介已給出明確前提；若只想找褲襪題材，還應留意這裡同時包含師生權力關係與越界設定。不偏好這類關係衝突、而想看多人職場題材精選的讀者，可改從 PBD-530 的資料比較。來源沒有提供可核對的完整章節表，不能把文案列出的情境寫成影片分段。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個不同日期？答：2026 年 8 月 18 日是片商列的官方發售日；2026 年 8 月 14 日是 FANZA 列的官方配信開始日。本站來源檔也記 8 月 14 日，但其日期類型尚未核實。\n問：為什麼片長有兩個數字？答：它們分屬 DVD 與配信版本；現有官方資料尚無差異原因的說明。\n問：已有評價或章節可以參考嗎？答：FANZA 評價分數尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "資料範圍與核對日",
+      "body": "本文依 [PREMIUM 作品頁](https://premium-beauty.com/works/detail/PRED888)、[PREMIUM 女優頁](https://premium-beauty.com/actress/detail/177073)、FANZA 公開前端資料與[本站來源頁](https://cc18.tv/player.php?uuid=DIDx2Csl2de&cat=19)所提供的資料整理，本次核對日為 2026 年 12 月 4 日。同演員比較另依本站已發布評析及所提供的 PBD-530 來源快照。本次沒有觀看影片內容，選片判斷限於公開設定與版本紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "f60cd393b1ae552a54615cc419d7376c27c28b468e27fdbe0ea48d2f39af9667",
+    "response_sha256": "081e46fa332fcd6fc24cae19bd11ea627783a33cad3da25fa03c904c705676c5",
+    "research_input_sha256": "f348375a0a34b3ccd0e360f18f10ec821a72865ea39ba7ad6da34a5cf99a0cf8",
+    "official_facts_sha256": "429999b245ee8fed02c57eec795fe3960266536462b725a2bf72b051b24c8a29",
+    "official_listings_sha256": "2b42dd4eb4f9e360343b516fc47c2a5840ea2339da74d438ec8eaff0e579497f",
+    "related_source_ids": [
+      "PBD-530"
+    ]
+  }
+}
