@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-380",
+  "review_sha256": "9ffffb92e2e5baf9b094b0a33938066772843e28b92ecd22e55548b70e080a0c",
+  "selected_thesis": "本作的選片線索是同住姊姊的家庭關係，以及返家後的黑絲襪穿著；它與同演員作品中的出差上司或受託照顧關係有明確的設定差異。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "黒パンストを見せつける姉ちゃん",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "黒パンストを見せつける姉ちゃん",
+    "editorial_judgment": "以公開簡介中的人物關係與服裝設定，和同演員已發布作品做具體取捨。",
+    "source_keywords": [
+      "逢澤美優",
+      "黒パンストを見せつける姉ちゃん",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照的簡介寫明同住姊姊返家後換下西裝、穿著黑絲襪，並以此推動後續情節。",
+      "supports": "本作可由家庭關係與黑絲襪穿著辨識，不能僅靠服裝標籤概括。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日 2026-11-24、配信開始日 2026-11-20、配信版 146 分鐘。",
+      "supports": "日期應分別標示類型，片長應標示版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析及提供的關聯作品簡介，分別記錄 DASS-562 的出差上司、EKDV-801 的受託照顧設定。",
+      "supports": "同演員作品可依人物關係做選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介寫成已觀看的畫面、台詞或演出評價。",
+    "未推定本作在官方系列中的集數、前作或後作。",
+    "未補寫 DVD 片長、官方章節、FANZA 評價或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
