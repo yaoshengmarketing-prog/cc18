@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MARR-015",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "title_ja": "【数量限定】ゆらら夢/YUUKA チェキ付き",
   "performers_ja": [
     "YUUKA（新妻ゆうか）"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-10-29",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-29",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 80,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 118,
+      "source": 2
     }
   ],
   "director": "BAB",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "n_1064marr015tk"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "5050marr00015"
     }
   ],
   "sources": [
@@ -36,8 +51,24 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr015tk/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=5050marr00015",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "マーレーインターナショナル公式配信サイト",
+      "url": "https://marrayinternational.net/item/1087",
+      "checked_at": "2026-12-03"
     }
   ],
   "pending": [],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "maker": "マーレーインターナショナル"
 }

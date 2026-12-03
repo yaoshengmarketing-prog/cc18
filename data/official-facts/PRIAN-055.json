@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "PRIAN-055",
-  "checked_at": "2026-11-29",
+  "checked_at": "2026-12-03",
   "title_ja": "【数量限定】Unveil/清宮仁愛（ブルーレイディスク） チェキ付き",
   "performers_ja": [
     "清宮仁愛"
@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-06-25",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-08-25",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 132,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 115,
+      "source": 2
     }
   ],
   "director": "リッキーヤノ",
@@ -29,6 +40,10 @@
     {
       "version": "官方頁",
       "code": "n_1544prian055btk"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "5389prian00055"
     }
   ],
   "sources": [
@@ -36,10 +51,21 @@
       "label": "FANZA 商品頁",
       "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1544prian055btk/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=5389prian00055",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-03"
     }
   ],
   "pending": [
     "series"
   ],
-  "fetch_status": "read"
+  "fetch_status": "read",
+  "maker": "アースダイバー"
 }
