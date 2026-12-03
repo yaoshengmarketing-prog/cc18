@@ -10,7 +10,7 @@
 
 - 排程與 Codex 不得自行排除、刪除或下架任何作品頁。被標「不碰／待審」的頁維持原樣，只是這輪不改稿。
 - 不准改 `functions/exclusion-ids.js`，不准動 slothub。
-- 合併只用 merge commit，不用 squash 或 rebase。合併時段只在每小時 :50–:59 或 :00–:10（台北時間 UTC+8），避開 :17 與 :40、backfill 鎖，以及進行中的 publish。
+- 合併只用 merge commit，不用 squash 或 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制：四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以合。
 - 正文漢字只增不減；title、seoTitle、socialTitle、H1 凍結。
 - 日本 IP 額度上限 US$4.75。官方資料對不上時，保留已驗證的資料，不要把錯誤結果寫進去。
 
@@ -93,8 +93,8 @@
 - **根本原因：** lastmod 目前跟 git 時間綁在一起；站內又有固定的整點作業。
 - **現在怎麼擋：**
   - 已有程式擋（本機自動合併）：`C:\Users\User\cc18-ops\oldfix-merge\run-merge-gate.ps1` 每小時 :51 與 :01 各檢查一次，只合併 `oldfix/` 開頭的已開 PR，一次一份，而且必須在 :51–:59 或 :00–:10、四把鎖都空、沒有進行中或排隊中的 Content pipeline、CI 全綠、可合併，才用 merge commit 合併。
-  - 人工規則（所有 PR，含非 oldfix）：見 `AGENTS.md`「合併方式」。用 `gh pr merge <N> --merge`，不要 squash、不要 rebase。時段是 :50–:59 或 :00–:10（台北時間 UTC+8），避開 :17 與 :40。PR 內先跑 `npm run lastmod:refresh` 並提交。
-- **還缺什麼：** GitHub 端沒有強制禁止 squash 的規則，人工合併時仍可能按錯。建議在 repo 設定「只允許 merge commit」（這要站主在 GitHub 開，本檔不擅自改設定）。長期方案是改用內容日期產生 lastmod，另案處理。
+  - 人工規則（所有 PR，含非 oldfix）：見 `AGENTS.md`「合併方式」。用 `gh pr merge <N> --merge`，不要 squash、不要 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制；四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，就可以合。PR 內先跑 `npm run lastmod:refresh` 並提交。
+- **還缺什麼：** GitHub 端沒有強制禁止 squash 的規則，人工合併時仍可能按錯。建議在 repo 設定「只允許 merge commit」（這要站主在 GitHub 開，本檔不擅自改設定）。本機 `oldfix-merge` 自動閘門目前仍只在 :51 與 :01 檢查，排程時刻不擅自改。長期方案是改用內容日期產生 lastmod，另案處理。
 
 ---
 
@@ -151,7 +151,7 @@
 
 - **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。稍後 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 在同一場事故期間開出，則完全沒有 `ci.yml` run。
 - **根本原因：** 2026-12-02 16:26 UTC（台北時間 12 月 3 日 00:26）起，GitHub Status 發生「Incident with Webhooks and Actions」（https://www.githubstatus.com/ ，短網址 https://stspg.io/1vhl5mtky7g3）。Actions 一度是 major outage，官方說明部分 workflow run 可能延遲或根本無法啟動；Webhook 與 Pull Requests 也降級。這不是帳單或額度用完：cc18 是公開 repo，Actions 權限是開啟的，`ci.yml` 仍是 active；同一時段用 `workflow_dispatch` 觸發的 Content pipeline 仍能跑完（例如 01:44–01:49 台北）。帳單查詢 API 對這個帳號回 404 或需要額外 `user` 權限，沒有改過任何帳單或設定。另外 `ci.yml` 原本沒有 `workflow_dispatch`，事故期間就算想手動補跑也會被預設分支上的舊檔擋住（嘗試時回 422）。空提交在事故較早階段曾觸發過 #260 的 run，但 #262 在 01:39 以後開出時，開 PR、空提交、關閉再開與 force-push 都沒有建成 `ci.yml` run。事故被官方標為恢復後，仍有漏跑：2026-12-03 02:46（台北時間 UTC+8）寫進 main 的 FNS-273（`e7c9d514`）沒有自動建立 `ci.yml` run；02:48 把這次發布同步進 #260 的 merge commit `1723f72e` 也沒有自動 CI。02:58 用 `gh workflow run ci.yml --ref docs/ops-pitfalls-20261203` 手動補跑，run 46945798350 約 2 分鐘後通過。
-- **現在怎麼擋：** 本項已隨 [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 於 2026-12-03 03:02（台北時間 UTC+8）合併進 main，`workflow_dispatch` 已在預設分支生效。若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。合併前對 PR 分支做的手動 dispatch 也已成功（見上）。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、無鎖、無進行中 publish，才能在安全窗口用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
+- **現在怎麼擋：** 本項已隨 [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 於 2026-12-03 03:02（台北時間 UTC+8）合併進 main，`workflow_dispatch` 已在預設分支生效。若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。合併前對 PR 分支做的手動 dispatch 也已成功（見上）。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、四把鎖空、沒有進行中的 Content pipeline，才能用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
 - **還缺什麼：** 手動 dispatch 已在 2026-12-03 02:58（台北時間 UTC+8）對 #260 當時的 head `1723f72e` 驗證成功（run 46945798350）。GitHub 端仍無法保證每則 pull_request 或 push 事件都會立刻排進 run；事故結束後若自動 CI 沒出現，就手動補跑。
 
 ### 18. main 上既有作品檢查變紅，會卡住其他本來無關的 PR
@@ -179,7 +179,7 @@
 
 - **發生什麼：** 準備合併 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 時，本機檢查已對當時的 main 全綠。01:40（台北時間 UTC+8）的 hourly 接著跑完，01:44 派出 Content pipeline，01:48 把 FNS-275 寫進 main。這部新頁又踩了第 20 條的片長標注問題，#262 必須 rebase 並一併修正，才過得了 official-facts。01:50 窗口因此錯過。
 - **根本原因：** `ci.yml` 會對整個工作樹做 official-facts 與 postbuild，不限本 PR 改了哪些檔。hourly 或 Content pipeline 在合併窗口前把有問題的新頁寫進 main，已開 PR 都會被連帶變紅。
-- **現在怎麼擋：** 合前必須再確認 main 有沒有新的 publish 提交；有就 rebase 並把 `ci.yml` 步驟重跑。不要在 hourly（:40）或 Content pipeline（:17）進行中合併。視窗內若剛有人合過，改等下一窗。
+- **現在怎麼擋：** 合前必須再確認 main 有沒有新的 publish 提交；有就先把 PR 更新到最新 main，等 CI 綠再合。四把鎖還在或 Content pipeline 還在跑時不要合。
 - **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就暫緩合併」的專門守門。
 
 
@@ -190,6 +190,41 @@
 - **現在怎麼擋：** 人工規則。長指令丟背景跑；每做完一個可獨立檢查的小步驟就提交並推送（例如：先寫紀錄、再補檢查、再同步 main）。不要等整包做完才第一次提交。
 - **還缺什麼：** 沒有程式能阻止工作被中斷。之後若再派長工作，工單本身就要寫明「小步提交」。
 
+
+### 23. 官方演員欄把署名與「現用名（署名）」或括號別名並列，同一人連結超過上限
+
+- **發生什麼：** 2026-12-03，HMN-746、HMN-634 的 official-facts 同時列出「美谷朱音」與「美谷朱音（美谷朱里）」。後來 backfill 又寫入 HMN-506、HMN-300、DASD-947、HND-926，改成並列「美谷朱里」與「美谷朱音（美谷朱里）」。`movie-cards:postbuild` 因此變紅（同一位演員的可見連結超過 2–3 條）。main 的每小時發布當下看起來沒問題，是因為那些發布根本不跑這項檢查。
+- **根本原因：** 寫入端只用字串完全相等來合併演員名。FANZA 常送來「現用名（官方署名）」或「官方署名（別名）」，與片商官方署名不是同一串字，就被當成第二筆收進去。
+- **現在怎麼擋：** 已有程式擋。[#264](https://github.com/yaoshengmarketing-prog/cc18/pull/264) 修正已進 main 的資料，並在 `official-facts-policy` 拒絕「署名 + 同一人的括號別名／現用名（署名）」。[#265](https://github.com/yaoshengmarketing-prog/cc18/pull/265) 讓寫入端 `mergePerformerNames` 以官方署名為準，不再另收這類第二筆。本機 oldfix 的 `refresh-page-facts.mjs` 已外科同步。
+- **還缺什麼：** 沒有。之後若再出現新的別名寫法，要把例子補進 `mergePerformerNames` 測試，不要只改單一作品檔。
+
+### 24. 每小時發布不跑 postbuild 與百科測試，會紅的頁可以直接進 main
+
+- **發生什麼：** 同上那幾部 HMN／HND／DASD 作品被推進 main 時，GitHub 的 `ci.yml` 通常沒有跟著跑（只看得到 Cloudflare Pages）。PR 一更新到最新 main，`movie-cards:postbuild` 才變紅。根本漏洞是發布路徑本身沒有這些檢查。
+- **根本原因：** `scripts/publish/process-d1-one.mjs` 推 main 前有 build、registry／content 檢查與 search-index `--check`，但沒跑全部 postbuild（含 movie-cards）與目錄／百科測試。
+- **現在怎麼擋：** 已有程式擋。[#265](https://github.com/yaoshengmarketing-prog/cc18/pull/265) 在推送前用 `process.execPath` 跑齊 postbuild 與 catalog-search、localization／encyclopedia 測試。檢查紅且還沒推出去就不推，該頁退回待修（不清稿、不下架，保留標題與正文漢字）。每小時發布是本機核准後派 GitHub Content pipeline，pipeline checkout main 再跑 publisher，所以合進 main 後下一次發布就生效。
+- **還缺什麼：** main 上的 content publish 仍然通常不會建 `ci.yml` run；防線是發布前檢查，不是合併後的 GitHub CI。
+
+### 25. 百科測試寫死公開作品數，新發布一出 CI 就紅
+
+- **發生什麼：** `tests/performer-encyclopedia.test.mjs` 一度把美谷朱音（30368）的 `public_work_count` 寫死成 0，main 已有 HMN-746、HMN-634 後變紅；改成 2 之後，HMN-506 一發布又對不上。
+- **根本原因：** 測試拿當下快照當永久數字。百科索引決策本來就應該在「0 部或多部」都維持 `INDEX_READY`，不該綁死作品數。
+- **現在怎麼擋：** 已有程式擋。[#264](https://github.com/yaoshengmarketing-prog/cc18/pull/264) 改為查下限（30368 至少 2 部），高橋聖子（5509）目前仍查恰好 0 部；有已核實百科時，決策必須是 `INDEX_READY`。
+- **還缺什麼：** 5509 若之後也有已發布頁，測試會再紅，那時應改成下限，不要再寫死新的確切數字。
+
+### 26. 固定合併時段被 backfill :52–:09 與整點後的發布吃掉
+
+- **發生什麼：** 2026-12-03 清晨，:50–:59 與 :00–:10 的合併窗口連續錯過。backfill 從每小時 :52 開跑，常常到下一個小時 :09 左右才放鎖；窗口裡又常有新的 content publish（例如 05:00 窗口的 HMN-506、05:50 窗口的 PRED-907、HMN-300）讓 PR 必須先更新、再等 CI，來不及在窗口內合。
+- **根本原因：** 人工合併時段剛好疊在 backfill（:52 起，約 17 分鐘）與發布後的 Content pipeline 上。規則愈嚴，能合的空隙愈小。
+- **現在怎麼擋：** 站主於 2026-12-03 08:47（台北時間 UTC+8）改規則：取消 :50–:10 時段限制。四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以用 merge commit 合，一次一包。見 `AGENTS.md`「合併方式」。
+- **還缺什麼：** 本機 `oldfix-merge` 自動閘門仍只在 :51 與 :01 檢查，排程時刻不擅自改，需站主決定要不要跟著調整。
+
+### 27. 長時間等待合併的背景工作會被中斷，錯過本來可合的空檔
+
+- **發生什麼：** 同一天為了等 :50–:10 窗口，背景工作要連續看鎖、pipeline 與 main 十幾到幾十分鐘。過程中任務被中斷後，#264 沒趕上當下已空的鎖，只好再等下一輪。
+- **根本原因：** 把「等到條件符合再合」做成一場很長的背景等待；一被打斷，進度與時機都要重抓。
+- **現在怎麼擋：** 人工規則。小步短回：每合完一包、或鎖被佔時最多等 15 分鐘就先回報卡在哪。不要把好幾個窗口的等待塞進同一場長工作。
+- **還缺什麼：** 沒有程式能阻止工作被中斷。工單本身要寫明「短做短回」。
 
 ## 怎麼使用這份紀錄
 
