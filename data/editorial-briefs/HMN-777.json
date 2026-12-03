@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "HMN-777",
+  "generated_at": "2026-12-03T22:07:02.266Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-777.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "拜託",
+    "premise": "作品以「拜託」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「拜託」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "拜託",
+      "到高潮前不要停下來",
+      "根尾朱里"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由根尾朱里演出，HMN-777 與本站已發布的 PBD-530，在人物關係和作品形式上有什麼差異？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN777",
+      "supports": "本作的官方發售日、DVD 版片長、導演、演員日文署名，以及官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本作的配信開始日與配信版片長；核對日為 2026 年 12 月 4 日。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=5dCjNnfE&cat=19",
+      "supports": "本作來源標題與簡介所述的哥哥女友、弟弟及祕密關係設定；本次使用已核對的來源快照，未重新開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ucYDvZD45a3&cat=19",
+      "supports": "PBD-530 來源快照所述的多人職場題材精選集設定；本站另有已發布評析可供對照。"
+    }
+  ],
+  "angle_candidates": [
+    "哥哥的女友與弟弟之間的祕密關係，如何構成本作的選片線索",
+    "單一人物關係設定與同演員多人題材精選集的取捨",
+    "拜託的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開簡介以哥哥的女友趁哥哥不在時接近弟弟為核心；相較於同演員參與的多人職場題材精選集，讀者可依想看單一關係設定或多位演員的主題彙編來選擇。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "根尾朱里",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "拜託",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "根尾朱里與哥哥女友的祕密關係",
+  "display_short_title": "哥哥女友的祕密關係",
+  "title": "單一祕密關係，還是多人職場題材精選？",
+  "seo_title": "HMN-777 根尾朱里｜哥哥女友祕密關係選片評析",
+  "social_title": "根尾朱里這部怎麼選？從人物關係比較多人精選集",
+  "short_review": "HMN-777 以哥哥的女友接近弟弟、兩人維持祕密關係為公開設定。想沿著這組人物關係挑片，可先看本作；想看多位演員與職場題材的彙編，可對照本站的 PBD-530。",
+  "editorial_angle": "以公開簡介中的人物關係回答選片問題，並與同演員參與的多人職場題材精選集比較作品形式。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以哥哥的女友、弟弟及哥哥不在場時的祕密關係為設定。",
+      "supports": "本作的核心選片線索是特定人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PBD-530 的來源資料列出多位演員，並將作品稱為職場女性題材精選集；本站掃描確認已有該作評析。",
+      "supports": "兩作可比較單一關係設定與多人主題彙編的取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列官方發售日 2025 年 12 月 16 日、DVD 版 120 分鐘及導演豆沢豆太郎；系列欄未列。",
+      "supports": "官方發售、DVD 版本與製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2025 年 12 月 12 日、配信版 116 分鐘。",
+      "supports": "配信日期與片長須和 DVD 資料分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期直接改稱官方發售日或配信開始日。",
+    "未推論實際畫面、表演、敘事節奏或影片品質。",
+    "未依番號推定官方系列或前後作，也未補寫尚無紀錄的評價與章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看哥哥女友與弟弟之間的單一祕密關係設定，可選本作；想看根尾朱里參與的多人職場題材精選，可對照 PBD-530。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介提出特定人物關係；官方章節表尚無紀錄，無法據此描述影片分段。"
+    ],
+    "audience_for": [
+      "想以哥哥女友與弟弟的祕密關係作為選片依據的讀者。",
+      "想比較根尾朱里在單一關係設定與多人題材精選集中所處作品形式的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好一次查看多位演員與職場題材彙編的讀者；PBD-530 的公開定位更接近這項需求。",
+      "需要先查官方章節或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 PBD-530 的具體設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長各是多少，評價和章節是否已有紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哥哥女友的設定選片",
+      "body": "HMN-777 是本中推出、由根尾朱里演出的作品；片商官方日文署名為根尾あかり。來源簡介以哥哥的女友首次來過夜為起點：她發現弟弟的私密舉動後，在哥哥不在時主動向弟弟暗示，兩人開始維持祕密關係。這些是公開文案中的故事設定，足以讓讀者辨認本作著重的家庭關係衝突；文案對角色或身體的誇飾語句，則不足以證明成片的表現。若想找的是有明確人物牽連、且祕密取決於哥哥是否在場的設定，本作比只看片商或成人內容標籤更容易判斷。"
+    },
+    {
+      "heading": "同演員作品怎麼選",
+      "body": "本站已發布的[PBD-530 評析](/works/pbd-530/)同樣收錄根尾朱里，但來源資料將它定位為多位演員參與的職場題材精選集，並非圍繞哥哥、女友與弟弟的一組人物關係。想看特定關係如何成為作品前提，可先查 HMN-777；想按職場題材一次查看多位演員，則可查 PBD-530。這項比較只涉及公開設定和作品形式，不表示哪一部的故事或演出較好。本中官方作品頁未列系列；可核對資料中，官方前作與後作也尚無紀錄，因此不將這兩部同演員作品稱為同系列或前後作。"
+    },
+    {
+      "heading": "日期、版本與官方資料",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HMN777)列官方發售日為 2025 年 12 月 16 日，導演為豆沢豆太郎，片商與標籤名稱均為本中；官方系列欄未列。DVD 品番為 HMN777。DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00777)對應品番 hmn00777；已核對的 FANZA 公開資料列官方配信開始日為 2025 年 12 月 12 日，配信版 116 分鐘。\n兩個版本的官方片長紀錄相差 4 分鐘；現有資料不能說明差異原因，也不據此推論內容增減。本站來源檔日期原值同為 2025 年 12 月 12 日，但其日期類型尚未核實，故與官方配信開始日分列；兩者同日，可作為理解來源日期的線索，不能直接視為同一欄位。以上官方資料於 2026 年 12 月 4 日核對自本中作品頁與 FANZA 公開前端資料；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "正版連結、評價與常見問題",
+      "body": "正版資料可查[本中官方作品頁](https://honnaka.jp/works/detail/HMN777)、[本中官方女優頁](https://honnaka.jp/actress/detail/610369/)及上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn777/)網址取自本中作品頁的購買連結，本次未開啟該 DVD 頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=5dCjNnfE&cat=19)供對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄；官方章節表尚無紀錄，官方女優 X 也尚無紀錄。\n\n常見問題一：為何有兩個日期？官方發售日與官方配信開始日屬不同類型；來源檔日期另保留原值，其類型尚未核實。\n常見問題二：為何有兩種片長？官方資料分別記錄 DVD 與配信版，應按版本閱讀，現有資料尚無差異原因。\n常見問題三：可以先看評價或章節選片嗎？目前兩項均尚無紀錄；較可靠的選片依據是已公開的人物關係設定，以及與 PBD-530 的作品形式差異。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1b9437c65023635d09b41dd33e5fc9ed7244b7445f15166c906d686139100070",
+    "response_sha256": "0803399b8c89aaa33037df930bb3e69ac692bf886df6ed33116259f638660c93",
+    "research_input_sha256": "f49a97e8454de3001793cafc6dd91b42e89be342b754d17af5f2948fe494a309",
+    "official_facts_sha256": "d1cd8fcf85d404fd23893992a45d5eea3ff46d5206f67a6190bdc4856dadd1ae",
+    "official_listings_sha256": "1c7324a0f3fb059b9474afbca20da8496547f0e821425563035fd08466d83137",
+    "related_source_ids": [
+      "PBD-530"
+    ]
+  }
+}
