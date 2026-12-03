@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-473",
+  "review_sha256": "669ae3a4fa5c814480acfb249b13bd1a53e0ef9d865e4f5499fe355e1e6eafa2",
+  "selected_thesis": "本作的公開辨識點是白上咲花的排球人物設定與外觀形容；相較之下，本站另兩部同演員作品各有更明確的人物關係或校園風格情境。讀者可依想看的設定選擇，無須把宣傳形容當成成片表現。",
+  "title_basis": {
+    "performer": "白上咲花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白上咲花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白上咲花",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "從排球設定與同演員作品的人物關係差異切入，並釐清配信、DVD 及來源檔的不同紀錄。",
+    "source_keywords": [
+      "白上咲花",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文標題以排球人物設定、纖細外觀和天然性格介紹本作。",
+      "supports": "本作可按排球人物設定辨識，但標題不足以證明片中有比賽場景或特定演出方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-420 的來源簡介寫到男友提出要求、在遠處旁觀，以及電車中的非自願情境。",
+      "supports": "該作著重人物控制關係；偏好或避開這類情境的讀者，可據此與本作區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-403 的來源標題與簡介採校園風格及同班人物關係。",
+      "supports": "尋找校園風格設定的讀者，可先查該作；本作已知的公開主軸是排球人物設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別列出 DVD 與配信版資料。",
+      "supports": "日期須按類型、片長須按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將排球題材推論為片中有比賽、訓練或特定場景。",
+    "未由宣傳形容推論成片品質、演員表現或影片節奏。",
+    "未把相近番號稱為官方前後作，也未補造系列或官方評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

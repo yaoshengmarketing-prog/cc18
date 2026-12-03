@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "SNOS-473",
+  "generated_at": "2026-12-03T06:43:24.721Z",
+  "source_snapshot_hash": "sha256:a7063bff41b32bf209198c52f232ae99c8e354299fb84b2d501e910851168d79",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按排球人物設定挑選白上咲花作品，可先看本作；想看校園風格或涉及男友控制的明確人物關係，則分別參考本站其他已發布評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開標題以排球人物設定、外觀與性格形容為主；實際呈現方式尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找白上咲花的排球題材作品，並先確認公開設定與正版版本資料的讀者。",
+      "想比較同演員作品的題材起點，再決定要看人物設定或關係劇情的讀者。"
+    ],
+    "not_for": [
+      "想先確認片中有無排球比賽或訓練段落的讀者；現有公開資料無法回答。",
+      "偏好以男友控制關係或校園風格情境為選片核心的讀者；本站另有設定更明確的同演員作品。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SNOS-403",
+      "relation_type": "same_performer",
+      "reason": "同樣由白上咲花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白上咲花"
+      ],
+      "contrast_signals": [
+        "美少女設定",
+        "學生設定"
+      ]
+    },
+    {
+      "movie_id": "SNOS-420",
+      "relation_type": "same_performer",
+      "reason": "同樣由白上咲花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白上咲花"
+      ],
+      "contrast_signals": [
+        "被男友命令穿學校泳裝上學",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與本站其他白上咲花作品的公開設定差在哪？",
+    "配信、DVD 與來源檔的日期和片長該怎麼讀？",
+    "目前能否查到官方評價及章節表？"
+  ]
+}
