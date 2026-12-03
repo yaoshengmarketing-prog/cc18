@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "DASS-562",
+  "review_sha256": "a6bb66d1e6c526f4f400c5e06c71284a9ebd14624e6d285f34382e3743051393",
+  "selected_thesis": "本作可從豪雨出差、酒會醉倒及被迫與上司同房的連續設定辨認；與 DSOD-069 相近的是人物關係，選片差別在事件從哪裡開始，以及讀者是否接受非自願情境。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "出張處集中豪雨",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "出張處集中豪雨",
+    "editorial_judgment": "依片商原題與來源簡介辨認職場衝突，並以同系列關聯作品的不同事件起點及同演員站內作品的不同企劃方式，說明選片取捨。",
+    "source_keywords": [
+      "逢澤美優",
+      "出張處集中豪雨",
+      "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列逢沢みゆ、導演イナバール、官方系列、發售日與 DVD 版片長。",
+      "supports": "身分、官方系列及實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信日期及與 DVD 版分開標示的片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述豪雨出差、酒會醉倒、被帶往旅館，以及上司趁機侵犯她。",
+      "supports": "本作的事件起點、非自願情境與適合程度判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-069 的來源快照描述因豪雨停在居酒屋等車，隨後醉倒。",
+      "supports": "兩部相近設定在飲酒場景與事件起點上的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析掃描列出五部同演員站內作品；MIAB-677 的來源簡介以系列紀錄宣傳為主。",
+      "supports": "站內延伸連結及單一劇情前提與企劃宣傳的選片差別。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介當作已觀看的畫面或演出評價。",
+    "未將 DSOD-069 稱作經官方核對的前作或後作。",
+    "未推測 FANZA 評分、評論、章節、女優官方 X 或片商官方簡介全文。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
