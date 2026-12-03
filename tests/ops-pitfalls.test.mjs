@@ -1,0 +1,24 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
+
+test('AGENTS.md 開工必讀指向踩坑紀錄', async () => {
+  const agents = await readFile(path.join(ROOT, 'AGENTS.md'), 'utf8');
+  assert.match(agents, /docs\/ops\/pitfalls\.md/);
+  assert.match(agents, /開工前必讀/);
+});
+
+test('踩坑紀錄存在且每條都有四段固定欄位', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  assert.match(text, /^# 踩坑紀錄/m);
+  assert.match(text, /發生什麼/);
+  assert.match(text, /根本原因/);
+  assert.match(text, /現在怎麼擋/);
+  assert.match(text, /還缺什麼/);
+  const sections = [...text.matchAll(/^### \d+\. .+$/gm)];
+  assert.ok(sections.length >= 10, `expected at least 10 numbered pitfalls, got ${sections.length}`);
+});

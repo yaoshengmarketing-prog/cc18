@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIH-002",
+  "review_sha256": "98e47aa52e35b4410c61e2a53aa07d8c1b22f0c4a9b287e7f283c722109ed989",
+  "selected_thesis": "本作的公開設定以喝酒與吞嚥結合的企劃為中心；MIH-012 則以粉絲參與校園風格挑戰為起點。兩部的選片差異在企劃前提，不能由宣傳文案推論成片品質。",
+  "title_basis": {
+    "performer": "松本一香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "松本一香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "便宜店家喝酒",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "松本一香",
+    "presentation_feature": "便宜店家喝酒",
+    "editorial_judgment": "先回答同演員作品如何選：本作以喝酒企劃作為辨識線索，MIH-012 以粉絲參與挑戰作為辨識線索；再分清官方日期與不同版本片長。",
+    "source_keywords": [
+      "松本一香",
+      "便宜店家喝酒",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介把喝酒與吞嚥結合為企劃。",
+      "supports": "可將這項企劃前提作為本作的選片線索，但不能據此描述實際畫面或表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIH-012 的來源簡介以粉絲參與及校園風格挑戰為起點。",
+      "supports": "兩部同由松本一香演出，公開設定卻分別指向喝酒企劃與粉絲參與挑戰。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日 2023 年 12 月 26 日、DVD 版 160 分鐘、導演さもあり；FANZA 公開資料列配信開始日 2023 年 12 月 22 日、配信版 165 分鐘。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源文案對演員意願或製作方式的說法當作已核實的幕後事實。",
+    "不推定本作與 MIH-012 為官方前後作，也不推定兩部影片的表現或品質。",
+    "不以尚無紀錄的評分、評論或章節表補寫口碑與影片分段。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readdir, readFile} from 'node:fs/promises';
 import test from 'node:test';
-import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
+import {validateOfficialFacts, mergePerformerNames} from '../src/lib/official-facts-policy.mjs';
 import * as cheerio from 'cheerio';
 import {buildFacts, parseEight, parseDeeps, parseFaleno, parseSod, parseNaturalHigh, parseGloryQuest, mergeFanzaFacts, unreadableFacts, resolveStudioKey, STUDIOS, compact, parseMinutes, isPrefixOnlyGuess} from '../scripts/editorial/fetch-official-facts.mjs';
 
@@ -321,4 +321,44 @@ test('FANZA-only facts use the labeled FANZA source and validate', () => {
   assert.equal(merged.dates[0].value, '2026-09-01');
   assert.equal(merged.runtimes[0].minutes, 120);
   assert.doesNotThrow(() => validateOfficialFacts(merged, 'NACT-176'));
+});
+
+test('performers_ja rejects a concatenated entry that only repeats other names', () => {
+  const facts = base();
+  facts.performers_ja = ['森あやみ 青空ひかり', '青空ひかり', '森あやみ'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /concatenated entry/);
+  facts.performers_ja = ['青空ひかり', '森あやみ'];
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'TEST-001'));
+});
+
+test('performers_ja rejects a name listed again with a parenthetical alias', () => {
+  const facts = base();
+  facts.performers_ja = ['美谷朱音', '美谷朱音（美谷朱里）'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /parenthetical alias/);
+  facts.performers_ja = ['美谷朱里', '美谷朱音（美谷朱里）'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /parenthetical alias/);
+  facts.performers_ja = ['美谷朱音', '美谷朱音'];
+  assert.throws(() => validateOfficialFacts(facts, 'TEST-001'), /same name twice/);
+  facts.performers_ja = ['美谷朱音'];
+  assert.doesNotThrow(() => validateOfficialFacts(facts, 'TEST-001'));
+});
+
+test('mergePerformerNames keeps official signatures and drops FANZA alias or concatenated copies', () => {
+  assert.deepEqual(
+    mergePerformerNames(['美谷朱音'], ['美谷朱音（美谷朱里）', '美谷朱音']),
+    ['美谷朱音'],
+  );
+  assert.deepEqual(
+    mergePerformerNames(['美谷朱里'], ['美谷朱音（美谷朱里）']),
+    ['美谷朱里'],
+  );
+  assert.deepEqual(
+    mergePerformerNames([], ['美谷朱音（美谷朱里）', '美谷朱音']),
+    ['美谷朱音'],
+  );
+  assert.deepEqual(
+    mergePerformerNames(['青空ひかり', '森あやみ'], ['森あやみ 青空ひかり']),
+    ['青空ひかり', '森あやみ'],
+  );
+  assert.deepEqual(mergePerformerNames(['桜木なぎさ'], []), ['桜木なぎさ']);
 });

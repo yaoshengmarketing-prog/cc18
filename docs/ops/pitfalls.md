@@ -1,0 +1,234 @@
+# 踩坑紀錄
+
+這份給 Codex 和本機排程相關工作「每次開工先讀」。目的不是再講一次寫稿用語，而是把我們實際踩過、會讓排程中斷、寫錯資料或誤擋作品的問題記下來，並寫清現在怎麼擋、還缺什麼。
+
+寫稿用語、模板句、假裝看過、演員名混用等，仍以 `seo/knowledge/common-mistakes.md` 為準。本檔專記營運與資料核對的坑。
+
+每條固定寫四段：**發生什麼**、**根本原因**、**現在怎麼擋**、**還缺什麼**。新踩到的坑要補進來；能用程式擋住的，不要只寫在文件裡。
+
+站主底線（2026-12-02 定案，之後未改前都照這個做）：
+
+- 排程與 Codex 不得自行排除、刪除或下架任何作品頁。被標「不碰／待審」的頁維持原樣，只是這輪不改稿。
+- 不准改 `functions/exclusion-ids.js`，不准動 slothub。
+- 合併只用 merge commit，不用 squash 或 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制：四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以合。
+- 正文漢字只增不減；title、seoTitle、socialTitle、H1 凍結。
+- 日本 IP 額度上限 US$4.75。官方資料對不上時，保留已驗證的資料，不要把錯誤結果寫進去。
+
+---
+
+## 2026-12-02 當天的坑
+
+### 1. 官方資料抓到另一部作品，只記警告仍寫入（修正中）
+
+- **發生什麼：** PR [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253) 把每小時新稿改成與舊頁相同的「寫稿前刷新」流程。審查意見指出：當片商網址指到另一部作品、或抓到的演員與來源檔對不上時，`factsAlignWithSiteWork()` 已經判定失敗，但 `scripts/editorial/refresh-page-facts.mjs` 只記一條 `align_warning:...`，資料還是會寫進 official-facts，並把 brief 標成可用。審查用測試資料重現：明明抓到的是 `OTHER-999`，卻寫進 `TEST-001`，回傳 `usable: true`。這份程式已在 17:01（台北時間 UTC+8）隨 #253 合併。當天 17:40 那輪確實用了新版，寫出的 [FTHT-375](https://jav.com.tw/works/ftht-375/) 後來是被 QA 以人物身分擋住，紀錄裡沒有「作品比對失敗」的警告，不能把那次擋稿當成這個 bug 已被觸發。18:47 另一輪已成功發布。
+- **根本原因：** 新的刷新程式拿掉了舊版 `fetch-official-facts.mjs` 裡「對不上就停止寫入」的擋法；`validateOfficialFacts()` 只檢查資料格式，不管是不是同一部作品。
+- **現在怎麼擋：** **修正中**（另案修改 `refresh-page-facts.mjs`）。本檔只記錄，不改那個檔。在修補合併前，寫稿與審稿時若看到 `align_warning`，應當成不可用，保留頁面上一次已核對的資料。
+- **還缺什麼：** 程式要改成「作品對不上就停止寫入、brief 不可用、保留舊資料」。修好後把本條改成「已有程式擋」，並補上測試名稱。在此之前不要把對不上的結果交給寫稿流程。
+
+### 2. DVD 版來源連結與串流版混在一起；DVD 分鐘寫進 FANZA 現代連結句
+
+- **發生什麼：** 兩件相關的事。
+  1. PR [#252](https://github.com/yaoshengmarketing-prog/cc18/pull/252)（SNOS-411、NGOD-370，至本條寫入時尚未合併）把 `data/official-facts/NGOD-370.json` 的 `sources[0]` 從 DVD 商品頁換成串流版現代網址。審查意見指出：原本 140 分鐘、2026-11-10 發售日仍指向來源編號 0，這樣會被誤算成串流版的資料；資料卡上的 DVD 連結也會消失，讀者無法核對正文提到的另一個版本。
+  2. 15:13（台北時間 UTC+8）舊頁排程補 HHF-111 時，把 DVD 240 分鐘寫進帶有 FANZA 現代連結的同一句，資料卡配信版是 244 分鐘。`tests/body-runtime-alignment.test.mjs` 因而變紅，當輪檢查失敗，頁面已還原並改列人工名單，未開 PR。同一輪 TIKB-226 也沒過；再往前 14:13 的 MUDR-397 同樣是 `official-facts:test` 失敗。
+- **根本原因：** 更新串流版資料時，覆寫了既有 DVD 來源，而不是另外追加一筆。正文把兩個版本的分鐘數和現代連結寫在同一行，檢查會把那一行的分鐘數當成配信版。
+- **現在怎麼擋：**
+  - 已有程式擋（不等分鐘數時）：`npm run official-facts:test` 裡的 `tests/body-runtime-alignment.test.mjs`（`findBodyRuntimeMismatches` / `findCopyRuntimeMismatches`）。HHF-111 就是被這項擋住的。
+  - 本 PR 新補：即使 DVD 分鐘剛好等於配信版，現代 FANZA 連結句裡只要同時出現「DVD 版／官方頁片長」，同樣判定失敗，避免兩個版本混在同一行卻因數字相同而漏掉。
+  - 人工規則：DVD 來源網址與核對日要保留，新查到的串流／API 來源另外追加。#252 尚未合併前，不要用它的資料覆寫 DVD 連結。
+  - 本 PR 亦修正已上線的 [MIDA-771](https://jav.com.tw/works/mida-771/) 常見問題：同一句同時提到 FANZA 與「DVD 版片長為 120 分鐘」，既有檢查認不出標籤，official-facts:test 在 main 上已變紅。改寫成「DVD 版 120 分鐘的片長」，漢字數不變。
+- **還缺什麼：** #252 要把 DVD 來源連結補回去，與串流版分開，不必重查整篇。建議再補一道 official-facts 檢查：若某筆片長或日期的 `source` 指向串流網址，卻寫的是 DVD 版資料，直接失敗。本檔不動 `refresh-page-facts.mjs`。
+
+### 3. Windows 清暫存資料夾遇到 EBUSY，hourly 當掉且沒寫 END
+
+- **發生什麼：** 12 月 2 日 11:40（台北時間 UTC+8）那輪已寫完 [MGMQ-173](https://jav.com.tw/works/mgmq-173/)，但清理暫存工作樹時 Node 丟出未捕捉的 `EBUSY: resource busy or locked, rmdir ...\cc18-one-work-9JM7XY\repo`，行程中斷，`run-20261202-114001.log` 沒有 `END`。當天稍早 06:40、07:40 也出現過同樣錯誤。因為紀錄沒有正常結束，12:13 的舊頁排程依規定讓路，沒有開跑。
+- **根本原因：** `scripts/canary/isolation.mjs` 的 `removeCleanWorktree`（以及 bootstrap 的 `finally`）在 `git worktree remove` 之後直接刪暫存目錄。Windows 上若還有程序占用該資料夾，`rmdir` 會丟 EBUSY，把已經完成的寫稿流程一起打斷。
+- **現在怎麼擋：** 已有程式擋。PR [#248](https://github.com/yaoshengmarketing-prog/cc18/pull/248) 已於 13:50（台北時間 UTC+8）合併：新增 `scripts/lib/remove-temp-tree.mjs`，遇到 EBUSY／EPERM／ENOTEMPTY／EACCES 先間隔重試，仍失敗就把目錄改名為 `.stale-*`，只記 log、不丟錯；並 `git worktree prune`。`local-codex-bootstrap.mjs` 內有同樣邏輯。相關測試：`remove-temp-tree`、`canary-isolation`、`local-codex-bootstrap-package-manager`。當天 15:40 那輪已正常寫出 `END exit=0`。
+- **還缺什麼：** 暫無必須再補的程式擋。殘留的 `.stale-*` 目錄可之後再人工清理，不要在排程進行中強刪占用中的資料夾。
+
+### 4. backfill 抓候選逾時
+
+- **發生什麼：** 舊作補收在選候選作品時，抓 cc18.tv 列表可能跑很久，單一連線卡住時整輪選片不會結束，後面的排程或鎖會受影響。
+- **根本原因：** `select-actress.mjs` 原本沒有整輪時間上限，也缺少單次請求逾時。
+- **現在怎麼擋：** 已有程式擋（本機腳本，在 `C:\Users\User\cc18-ops\backfill\select-actress.mjs`，不在 repo 排程時刻設定裡）。2026-12-02 加上整輪最多 300 秒（可用 `--max-seconds` 或環境變數 `CC18_SELECT_MAX_SECONDS`）；到時會把進度存進 work cache 與 partial 檔並正常結束，下一輪接續。每個請求另有 20 秒逾時。partial 檔不會被當成完整候選快取。
+- **還缺什麼：** 這份上限在本機 ops 腳本，不在 git repo。若之後重裝排程，要把這段一併帶過去。不必因此改 :52 或其他排程時刻。
+
+### 5. OldFix 連續失敗寫出 AUTO_STOP
+
+- **發生什麼：** 15:17（台北時間 UTC+8）舊頁排程寫出 `AUTO STOP ... oldfix-run exit=3 (consecutive failures=2)`，排程暫停。連續兩輪全套檢查失敗：14:13 的 MUDR-397（`official-facts:test` 失敗，頁改人工名單），以及 15:13 的 TIKB-226／HHF-111（見第 2 條）。STOP 檔後來在 15:20 改名保留為 `STOP.resolved-20261202-1517-hhf111-runtime-alignment`，連續失敗計數歸零，並換上新版 prompt 與刷新流程。
+- **根本原因：** `run-oldfix.ps1` 連續兩次 `oldfix-run` 非零結束（例如 exit=3）就寫 STOP，避免帶病繼續改稿。這是保護機制，但失敗原因當時是片長寫法（第 2 條），不是系統死掉。
+- **現在怎麼擋：** 已有程式擋。連續失敗滿 2 次仍會寫 STOP，必須人工看過原因、改名保留、把 `consecutive-failures.txt` 歸零後才恢復。單頁檢查失敗時，該頁會還原並改列人工名單，不開有問題的 PR。
+- **還缺什麼：** 人工規則。STOP 只改名、不刪除。不要為了趕工而關掉這道閘門。若同一類檢查反覆讓兩輪都失敗，應先修稿或修檢查，再恢復排程。
+
+### 6. QA 擋下 invented_performer_identity（FTHT-375，17:40）
+
+- **發生什麼：** 17:40（台北時間 UTC+8）那輪寫 [FTHT-375](https://jav.com.tw/works/ftht-375/) 時，`scripts/editorial/qa-draft.mjs` 以 `invented_performer_identity`（`IDENTITY_INVENTION`）擋下，草稿未送發布，該輪 `END exit=1`。來源檔當時沒有演員欄，官方刷新則核到日文署名相月菜緒、八森わか菜、音羽美鈴。18:47 另一輪重寫後通過，已發布（commit `5cd3bda5dee4ebd84bd755f4c53ac9968f4a5130`）。
+- **根本原因：** 審稿禁止發明未核准的人物身分。來源沒有已核准的繁中顯示名或來源人物原名時，不得自行翻譯或升格別名當主要名稱。17:40 的擋稿有效；不應把草稿強行重送。
+- **現在怎麼擋：** 已有程式擋。`qa-draft` 的 `invented_performer_identity` 為 BLOCK，檢查失敗就不會發布。寫稿規則：人物主要名稱優先用已核准繁中顯示名；沒有核准名時，用來源人物關係中的原名，官方日文名若已核對可並列。
+- **還缺什麼：** 寫稿端可再提醒「沒有核准中文名就沿用已核對的官方日文署名，不要自行音譯」。這不是放寬 QA，是讓第一稿少踩同一道擋。
+
+### 7. 內容篩選過嚴，一度擋掉 500 多頁
+
+- **發生什麼：** 整理舊頁待補名單時，曾用偏寬鬆的關鍵詞（學生、校園、制服、親屬、強迫等）把 600 多頁裡的 500 多頁挑出來暫緩。站主明確反對，並定案：只有官方原文明寫國小、國中、高中學生（日文：小学生、中学生、高校生；JK＝女子高生也視為高中）的作品才不碰。目前不碰的是 WAAA-699、CEAD-763、ORECS-725 共 3 部。其餘含人妻、女教師、OL、護士、校園風格、親屬或強迫設定的頁，一律照常補。被標不碰的頁維持原樣，不刪除、不下架。
+- **根本原因：** 篩選範圍寫得比站主底線寬，又把「暫緩」幾乎做成大規模停工。這不是程式自動下架，但是人工／腳本過濾過嚴。
+- **現在怎麼擋：** 人工規則，已寫進舊頁名單。`C:\Users\User\cc18-ops\oldfix\queue.json` 的 `skip_user` 只留上述 3 個番號；`hold_grok` 已清空，並註記 13:55（台北時間 UTC+8）已把其餘頁放回待補池。`select-actress.mjs` 對官方字面寫明國中／小學／中學生／未滿 18 的作品只標 `pending_minor`，不從站上排除。
+- **還缺什麼：** 建議補一道「只讀不改」的名單檢查：`skip_user`（或之後若把不碰名單納入 repo）不得自行擴大到這 3 部以外；擴大必須由站主核准。檢查可以報警，但不得刪頁或改 `functions/exclusion-ids.js`。在此之前，任何人開工都不得以「看起來敏感」為由再把作品移出待補池。
+
+### 8. UDN 密碼過時、超過 3 天要重新登入；張貼曾自行跳過題材；發文頁 404
+
+- **發生什麼：** 要用 UDN 部落格 rty05845 轉貼時，密碼庫裡的舊密碼登入失敗；帳號超過 3 天沒登入，也要重新登入。另外，排程曾因標題或簡介較為露骨而自行跳過若干篇（包括 SNOS-345、DFE-118、MGMQ-173、MIDA-387）。發文時還遇到過 `/manage/article/new` 回 404，不是當下可用的發文入口。
+- **根本原因：** 外部平台的登入狀態、密碼庫與後台路徑都會過期或變更；題材過濾是排程自己加的，不是站主指示。
+- **現在怎麼擋：** 目前仍是人工規則。密碼要由站主在密碼庫更新（只有站主能改）。登入超過約 3 天失效時，要請站主再登一次，不能把帳密寫進對話或 repo。題材上，除第 7 條那 3 部不碰外，UDN 不再因題材自行跳過，只把標題和介紹寫乾淨。發文前先確認實際可用的後台網址，不要死守舊路徑。
+- **還缺什麼：** 建議登入失敗或發文頁 404 時直接停止並寫清楚原因，不要默默跳過。不要在程式裡寫死可能會變的後台路徑而不做偵測。帳密不得入庫以外的任何檔案。
+
+### 9. Grok Bot 額度用完，排程中斷
+
+- **發生什麼：** 12 月 2 日晚上，Grok Bot 每週額度用完，原定 22:00（台北時間 UTC+8）的 UDN 張貼沒跑成，改新稿寫法的後續工作也一度中斷。額度約在每週三 23:42（台北時間 UTC+8）重置。本機 Codex 排程用的是另一份額度，不受這次中斷影響，仍照常跑。
+- **根本原因：** 依賴 Grok Bot 當下額度的工作，沒有「額度不足就改期並明白告知」的固定處理，容易讓人以為本機排程也停了。
+- **現在怎麼擋：** 人工規則。額度用完時先說明是哪一份額度、本機 Codex 是否仍在跑，並改到重置後再做。不要把 Grok Bot 額度與本機 Codex 額度混為一談。
+- **還缺什麼：** 建議在依賴 Grok Bot 的本機排程開頭先看額度；不足就寫「改期」、正常結束，不要中途默默失敗。重置時間若有變動，以用量頁為準。
+
+### 10. 合併時段與 merge commit 規則
+
+- **發生什麼：** sitemap 的 lastmod 取自作品頁／official-facts 檔案的 git committer 時間。若用 squash 合併，會另產生一個新時間的 commit，main 上的 `lastmod:test` 就會變紅。若在 :17（GitHub Content pipeline）或 :40（本機寫新稿）、或 backfill 鎖還在、或 publish 還在跑時合併，容易撞上檢查或發布。
+- **根本原因：** lastmod 目前跟 git 時間綁在一起；站內又有固定的整點作業。
+- **現在怎麼擋：**
+  - 已有程式擋（本機自動合併）：`C:\Users\User\cc18-ops\oldfix-merge\run-merge-gate.ps1` 每小時 :51 與 :01 各檢查一次，只合併 `oldfix/` 開頭的已開 PR，一次一份，而且必須在 :51–:59 或 :00–:10、四把鎖都空、沒有進行中或排隊中的 Content pipeline、CI 全綠、可合併，才用 merge commit 合併。
+  - 人工規則（所有 PR，含非 oldfix）：見 `AGENTS.md`「合併方式」。用 `gh pr merge <N> --merge`，不要 squash、不要 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制；四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，就可以合。PR 內先跑 `npm run lastmod:refresh` 並提交。
+- **還缺什麼：** GitHub 端沒有強制禁止 squash 的規則，人工合併時仍可能按錯。建議在 repo 設定「只允許 merge commit」（這要站主在 GitHub 開，本檔不擅自改設定）。本機 `oldfix-merge` 自動閘門目前仍只在 :51 與 :01 檢查，排程時刻不擅自改。長期方案是改用內容日期產生 lastmod，另案處理。
+
+---
+
+## 更早已確認的重大問題
+
+下列是 git 紀錄與先前修復裡已能核對的問題，一併列入，避免再犯。
+
+### 11. squash 合併讓 lastmod 檢查變紅
+
+- **發生什麼：** 多個 lastmod 後續 PR（例如與 squash 後時間不一致有關的修復）都是同一類問題：PR 在分支上已刷新 lastmod，squash 進 main 後時間對不上，`npm run lastmod:test` 變紅。
+- **根本原因：** 與第 10 條相同，lastmod 取 git committer 時間。
+- **現在怎麼擋：** 已有程式擋 `tests/work-lastmod.test.mjs`（`npm run lastmod:test`）；合併方式見第 10 條與 `AGENTS.md`。
+- **還缺什麼：** 同第 10 條，GitHub 端尚未強制 merge commit。
+
+### 12. 把不同日期混成一個「發行日」（CNSTV-044 等）
+
+- **發生什麼：** PR [#232](https://github.com/yaoshengmarketing-prog/cc18/pull/232)、[#233](https://github.com/yaoshengmarketing-prog/cc18/pull/233) 修正 CNSTV-044 等頁把來源檔日期、官方發售日或配信日寫成同一個「發行日」，或用其中一個覆蓋另一個。標題用詞也曾一併修正。
+- **根本原因：** 同一部作品常有多個日期，類型不同，不能互相取代。
+- **現在怎麼擋：** 人工規則見 `seo/knowledge/common-mistakes.md` 第 10 點；相關頁已修正。寫稿須按版本與日期類型分列；類型尚未核實時，保留原值並標「日期類型待確認」，不要猜。
+- **還缺什麼：** 沒有單獨一項「正文不得把兩種日期寫成同一個發行日」的全站掃描。若再補，應只報警、不自動改稿。
+
+### 13. 舊式 DMM 連結仍可點，或與已核實的現代 FANZA 連結並存
+
+- **發生什麼：** PR [#235](https://github.com/yaoshengmarketing-prog/cc18/pull/235)、[#244](https://github.com/yaoshengmarketing-prog/cc18/pull/244) 處理「只有現代 FANZA 商品頁可點」、以及把正文裡的舊式 DMM 連結改成已核實的現代連結。
+- **根本原因：** 舊連結失效或格式過時，讀者點了核對不到資料；若與新連結混用，也容易把舊版片長算到新頁上（與第 2 條相連）。
+- **現在怎麼擋：** 已有程式擋。外連規則在相關 outbound 檢查；片長對齊見 `tests/body-runtime-alignment.test.mjs`。沒核實過的舊連結不要當成可點的正版來源。
+- **還缺什麼：** 新稿若再寫入未核實的舊式 DMM 連結，依既有檢查處理。不要為了「有連結」而改回舊網址。
+
+### 14. 抓取失敗就把上次已核實的資料清掉
+
+- **發生什麼：** FANZA 或片商頁這次讀不到時，有過把上次已核實的片長、發售日或導演改成空白的情況。見 `seo/knowledge/common-mistakes.md` 第 13 點。
+- **根本原因：** 把「本次沒讀到」當成「官方已沒有這筆資料」。
+- **現在怎麼擋：** 人工規則：標「本次未能讀取」，保留上次已核值與查核日，等下次讀到再更新。第 1 條修好後，對不上的結果也應走同一原則。
+- **還缺什麼：** 建議在 official-facts 寫入時加檢查：本次 `unreadable` 或對不上時，不得把上次已核實的關鍵欄位改成空值。這會碰到正在修改的刷新程式，本 PR 不改那個檔，只列為建議。
+
+### 15. 把單次發布逾時當成整輪失敗，寫入 backfill STOP
+
+- **發生什麼：** 2026-12-02 01:52（台北時間 UTC+8）前後，MNGS-089 的單作品發布在正式站驗證時 `fetch` 逾時，D1 轉為 retry；該輪 2 部完成 Editorial、1 部發布失敗，錯誤率被算成 50%，超過 20% 自動停止門檻，於是寫入 STOP。該 STOP 後來改名為 `STOP.resolved-20261202-0215-publish-timeout-not-round-error`，認定這不是整輪寫稿失敗。
+- **根本原因：** 暫時性的網站驗證逾時，被自動停止規則當成內容品質或流程錯誤。
+- **現在怎麼擋：** 已有部分程式／流程擋。確認是連線逾時後，STOP 改名恢復，不把這種情況計入需停工的「連續寫稿失敗」。網路抓取失敗的重試與「不計入連續失敗」也已在 12 月 2 日的 backfill 腳本註記。
+- **還缺什麼：** 建議自動停止規則把「正式站驗證逾時／D1 retry」與真正的稿件或檢查失敗分開，避免再因單次網路逾時停掉整輪。
+
+### 16. 用錯編碼讀檔，誤判成亂碼
+
+- **發生什麼：** 本機 ops 腳本若用 Windows PowerShell 5.1 預設編碼讀 UTF-8 檔，會看成亂碼，曾因此寫出 STOP（後來改名 `STOP.resolved-20261130-0900-false-mojibake`）。檔案本身是正常的 UTF-8。
+- **根本原因：** PowerShell 5.1 的 `Get-Content` 預設不是 UTF-8。
+- **現在怎麼擋：** 人工規則，已寫在 backfill 流程說明：`.mjs`、`.json`、`.csv`、`.txt` 都以 UTF-8（無 BOM）為準；讀檔用 node `fs.readFileSync(path, 'utf8')` 或 `Get-Content -Encoding UTF8`。不要一看到「亂碼」就停排程或改檔。
+- **還缺什麼：** 本機腳本若還有未註明編碼的讀檔，應改掉。這不在本 PR 範圍。
+
+---
+
+
+### 17. GitHub Actions 的 CI 沒有立刻建立 run，又無法手動重跑
+
+- **發生什麼：** PR [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 開出後，前兩次提交（`07f40e7b`、`3ac90c7d`）都沒有對應的 `ci.yml` run。同時間 [#253](https://github.com/yaoshengmarketing-prog/cc18/pull/253)、[#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 有跑 CI。Cloudflare Pages 有跑。`ci.yml` 的觸發條件是 `push`（只限 main）和 `pull_request`（沒有 paths 過濾、沒有限制 types），workflow 是啟用的，repo 沒有 ruleset 或 branch protection；這個 PR 不是 fork、可合併、沒有寫 skip ci。後來空提交 `e9c9680e` 才在 2026-12-03 00:46 與 00:49（台北時間）各排進一次 CI，兩次都在 `movie-cards:postbuild` 失敗。另外，用 GitHub API `/actions/runs?head_sha=` 查同一個 SHA 會回 `total_count: 0`，但 `gh run list --workflow=ci.yml` 看得到 run，查詢方式本身也會誤判。稍後 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 在同一場事故期間開出，則完全沒有 `ci.yml` run。
+- **根本原因：** 2026-12-02 16:26 UTC（台北時間 12 月 3 日 00:26）起，GitHub Status 發生「Incident with Webhooks and Actions」（https://www.githubstatus.com/ ，短網址 https://stspg.io/1vhl5mtky7g3）。Actions 一度是 major outage，官方說明部分 workflow run 可能延遲或根本無法啟動；Webhook 與 Pull Requests 也降級。這不是帳單或額度用完：cc18 是公開 repo，Actions 權限是開啟的，`ci.yml` 仍是 active；同一時段用 `workflow_dispatch` 觸發的 Content pipeline 仍能跑完（例如 01:44–01:49 台北）。帳單查詢 API 對這個帳號回 404 或需要額外 `user` 權限，沒有改過任何帳單或設定。另外 `ci.yml` 原本沒有 `workflow_dispatch`，事故期間就算想手動補跑也會被預設分支上的舊檔擋住（嘗試時回 422）。空提交在事故較早階段曾觸發過 #260 的 run，但 #262 在 01:39 以後開出時，開 PR、空提交、關閉再開與 force-push 都沒有建成 `ci.yml` run。事故被官方標為恢復後，仍有漏跑：2026-12-03 02:46（台北時間 UTC+8）寫進 main 的 FNS-273（`e7c9d514`）沒有自動建立 `ci.yml` run；02:48 把這次發布同步進 #260 的 merge commit `1723f72e` 也沒有自動 CI。02:58 用 `gh workflow run ci.yml --ref docs/ops-pitfalls-20261203` 手動補跑，run 46945798350 約 2 分鐘後通過。
+- **現在怎麼擋：** 本項已隨 [#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 於 2026-12-03 03:02（台北時間 UTC+8）合併進 main，`workflow_dispatch` 已在預設分支生效。若 CI 沒自動出現，可用 `gh workflow run ci.yml --ref <branch>` 手動重跑，或再推一個空提交。合併前對 PR 分支做的手動 dispatch 也已成功（見上）。查有沒有 run 時不要只看 `/actions/runs?head_sha=`，改用 `gh run list --workflow=ci.yml` 或依分支過濾。若還沒有 GitHub 的 validate 檢查，要把 `ci.yml` 裡的步驟在本機對最新 main 全部跑過，並確認 Cloudflare Pages 綠、四把鎖空、沒有進行中的 Content pipeline，才能用 merge commit 合併；不能只看 Cloudflare Pages 綠。GitHub CI 若有跑且是紅的，就不要合。
+- **還缺什麼：** 手動 dispatch 已在 2026-12-03 02:58（台北時間 UTC+8）對 #260 當時的 head `1723f72e` 驗證成功（run 46945798350）。GitHub 端仍無法保證每則 pull_request 或 push 事件都會立刻排進 run；事故結束後若自動 CI 沒出現，就手動補跑。
+
+### 18. main 上既有作品檢查變紅，會卡住其他本來無關的 PR
+
+- **發生什麼：** 2026-12-03 凌晨，`movie-cards:postbuild` 對 `cc18:START-665` 報「Visible performer links disagree with typed relations」。[#260](https://github.com/yaoshengmarketing-prog/cc18/pull/260) 沒改過這部作品，本機與 GitHub CI 都因此變紅；同時間 [#254](https://github.com/yaoshengmarketing-prog/cc18/pull/254) 等已開 PR 的 CI 也因同一個錯誤失敗。稍早同一晚，main 上的 MIDA-771 官方片長對不齊也曾讓多個 PR 的 official-facts 檢查變紅。
+- **根本原因：** `ci.yml` 會對整個工作樹做 postbuild／official-facts，不限本 PR 改了哪些檔。hourly 或 Content pipeline 把有問題的頁面寫進 main 後，後續所有要合進 main 的 PR 都會紅。
+- **現在怎麼擋：** 合併前若看到這類與本 PR 無關的紅燈，不要把該 PR 合進去。要先單獨修好 main 上那部作品（或確認修復已在同一個 PR 裡），再重跑檢查。
+- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就停排程合併」的專門守門。`START-665` 的出演連結已在 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 修正，並於 2026-12-03 02:07（台北時間 UTC+8）合併。
+
+### 19. 官方演員名單把多人連寫收成一筆，頁面連錯人，CI 的出演連結檢查變紅
+
+- **發生什麼：** 2026-12-03 凌晨，`movie-cards:postbuild` 對 `cc18:START-665` 報「Visible performer links disagree with typed relations」。官方資料只有青空ひかり、森あやみ兩人，但 `data/official-facts/START-665.json` 的 `performers_ja` 還多了一筆把兩人連寫的「森あやみ 青空ひかり」。頁面用 `namesMatch` 把這整段連到青空光（兩字「青空」重合），青空光的可見連結變成 4 個，超過允許的 2–3 個。關聯表本身沒有把人認錯。已在 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 刪掉該筆連寫，並在官方資料驗證加上守門。
+- **根本原因：** 抓官方演員欄時，可能同時收下「多人連寫的原始欄位」和拆開後的個別名字。連寫字串若與本站常用名部分重合，就會掛到錯誤的演員頁。
+- **現在怎麼擋：** `validateOfficialFacts` 會拒絕「只是把其他名字用空白連成一筆」的 `performers_ja` 項目；本機與 CI 的 official-facts 檢查會擋下來。
+- **還缺什麼：** 沒有改抓取程式（`refresh-page-facts.mjs` 當時另有工作在改）。若抓取端又寫出連寫，守門會擋，但仍要人工把名單改回官方的個別名字。
+
+### 20. 「既有官方頁」片長標注正則把三位數分鐘截成兩位
+
+- **發生什麼：** FNS-275 正文寫「既有官方頁資料記錄的版本片長為 105 分鐘」，並在同一句提到 FANZA 配信 109 分鐘。檢查把 105 誤判成「寫成 FANZA／商品頁所列」。追查後發現 `LABELED_OFFICIAL` 的前綴 `[^。\n]{0,20}` 會吞掉「105」的首位「1」，只標到「05」，105 就變成未標注分鐘。
+- **根本原因：** 正則前綴太貪心，又允許數字被吃進前綴，三位數（100 以上）的官方頁分鐘容易只剩後兩位。
+- **現在怎麼擋：** 前綴已改成 `[^。\n\d]{0,20}`，不能吞數字；並有單元測試確認 105 會完整標到。FNS-275 正文把官方頁 105 與 FANZA 109 拆成兩句，漢字數不變。
+- **還缺什麼：** 舊稿若仍把官方頁分鐘和 FANZA 寫在同一句，且標注格式不符，仍可能被抓。寫稿時官方頁與配信版分鐘應分句、並用已規定的標注句式。
+
+### 21. hourly 在合併準備中途把新頁寫進 main，讓本來已綠的檢查再變紅
+
+- **發生什麼：** 準備合併 [#262](https://github.com/yaoshengmarketing-prog/cc18/pull/262) 時，本機檢查已對當時的 main 全綠。01:40（台北時間 UTC+8）的 hourly 接著跑完，01:44 派出 Content pipeline，01:48 把 FNS-275 寫進 main。這部新頁又踩了第 20 條的片長標注問題，#262 必須 rebase 並一併修正，才過得了 official-facts。01:50 窗口因此錯過。
+- **根本原因：** `ci.yml` 會對整個工作樹做 official-facts 與 postbuild，不限本 PR 改了哪些檔。hourly 或 Content pipeline 在合併窗口前把有問題的新頁寫進 main，已開 PR 都會被連帶變紅。
+- **現在怎麼擋：** 合前必須再確認 main 有沒有新的 publish 提交；有就先把 PR 更新到最新 main，等 CI 綠再合。四把鎖還在或 Content pipeline 還在跑時不要合。
+- **還缺什麼：** 還沒有「main 剛發布後自動重跑 CI、紅了就暫緩合併」的專門守門。
+
+
+### 22. 背景工作跑太久，容易被中斷，變更還沒提交就沒了
+
+- **發生什麼：** 2026-12-02 到 12-03 夜間，多個長時間執行的工作（補官方資料、寫踩坑紀錄、修「作品比對失敗仍寫入」、UDN 補發等）做到一半被中斷。下一次開工又要重抓現況，已經改好但還沒提交的內容可能就此沒了。
+- **根本原因：** 單一工作包太大，又等到整包做完、檢查或合併前才一次提交；背景工作沒有在每個可獨立檢查的小步驟結束時入庫。
+- **現在怎麼擋：** 人工規則。長指令丟背景跑；每做完一個可獨立檢查的小步驟就提交並推送（例如：先寫紀錄、再補檢查、再同步 main）。不要等整包做完才第一次提交。
+- **還缺什麼：** 沒有程式能阻止工作被中斷。之後若再派長工作，工單本身就要寫明「小步提交」。
+
+
+### 23. 官方演員欄把署名與「現用名（署名）」或括號別名並列，同一人連結超過上限
+
+- **發生什麼：** 2026-12-03，HMN-746、HMN-634 的 official-facts 同時列出「美谷朱音」與「美谷朱音（美谷朱里）」。後來 backfill 又寫入 HMN-506、HMN-300、DASD-947、HND-926，改成並列「美谷朱里」與「美谷朱音（美谷朱里）」。`movie-cards:postbuild` 因此變紅（同一位演員的可見連結超過 2–3 條）。main 的每小時發布當下看起來沒問題，是因為那些發布根本不跑這項檢查。
+- **根本原因：** 寫入端只用字串完全相等來合併演員名。FANZA 常送來「現用名（官方署名）」或「官方署名（別名）」，與片商官方署名不是同一串字，就被當成第二筆收進去。
+- **現在怎麼擋：** 已有程式擋。[#264](https://github.com/yaoshengmarketing-prog/cc18/pull/264) 修正已進 main 的資料，並在 `official-facts-policy` 拒絕「署名 + 同一人的括號別名／現用名（署名）」。[#265](https://github.com/yaoshengmarketing-prog/cc18/pull/265) 讓寫入端 `mergePerformerNames` 以官方署名為準，不再另收這類第二筆。本機 oldfix 的 `refresh-page-facts.mjs` 已外科同步。
+- **還缺什麼：** 沒有。之後若再出現新的別名寫法，要把例子補進 `mergePerformerNames` 測試，不要只改單一作品檔。
+
+### 24. 每小時發布不跑 postbuild 與百科測試，會紅的頁可以直接進 main
+
+- **發生什麼：** 同上那幾部 HMN／HND／DASD 作品被推進 main 時，GitHub 的 `ci.yml` 通常沒有跟著跑（只看得到 Cloudflare Pages）。PR 一更新到最新 main，`movie-cards:postbuild` 才變紅。根本漏洞是發布路徑本身沒有這些檢查。
+- **根本原因：** `scripts/publish/process-d1-one.mjs` 推 main 前有 build、registry／content 檢查與 search-index `--check`，但沒跑全部 postbuild（含 movie-cards）與目錄／百科測試。
+- **現在怎麼擋：** 已有程式擋。[#265](https://github.com/yaoshengmarketing-prog/cc18/pull/265) 在推送前用 `process.execPath` 跑齊 postbuild 與 catalog-search、localization／encyclopedia 測試。檢查紅且還沒推出去就不推，該頁退回待修（不清稿、不下架，保留標題與正文漢字）。每小時發布是本機核准後派 GitHub Content pipeline，pipeline checkout main 再跑 publisher，所以合進 main 後下一次發布就生效。
+- **還缺什麼：** main 上的 content publish 仍然通常不會建 `ci.yml` run；防線是發布前檢查，不是合併後的 GitHub CI。
+
+### 25. 百科測試寫死公開作品數，新發布一出 CI 就紅
+
+- **發生什麼：** `tests/performer-encyclopedia.test.mjs` 一度把美谷朱音（30368）的 `public_work_count` 寫死成 0，main 已有 HMN-746、HMN-634 後變紅；改成 2 之後，HMN-506 一發布又對不上。
+- **根本原因：** 測試拿當下快照當永久數字。百科索引決策本來就應該在「0 部或多部」都維持 `INDEX_READY`，不該綁死作品數。
+- **現在怎麼擋：** 已有程式擋。[#264](https://github.com/yaoshengmarketing-prog/cc18/pull/264) 改為查下限（30368 至少 2 部），高橋聖子（5509）目前仍查恰好 0 部；有已核實百科時，決策必須是 `INDEX_READY`。
+- **還缺什麼：** 5509 若之後也有已發布頁，測試會再紅，那時應改成下限，不要再寫死新的確切數字。
+
+### 26. 固定合併時段被 backfill :52–:09 與整點後的發布吃掉
+
+- **發生什麼：** 2026-12-03 清晨，:50–:59 與 :00–:10 的合併窗口連續錯過。backfill 從每小時 :52 開跑，常常到下一個小時 :09 左右才放鎖；窗口裡又常有新的 content publish（例如 05:00 窗口的 HMN-506、05:50 窗口的 PRED-907、HMN-300）讓 PR 必須先更新、再等 CI，來不及在窗口內合。
+- **根本原因：** 人工合併時段剛好疊在 backfill（:52 起，約 17 分鐘）與發布後的 Content pipeline 上。規則愈嚴，能合的空隙愈小。
+- **現在怎麼擋：** 站主於 2026-12-03 08:47（台北時間 UTC+8）改規則：取消 :50–:10 時段限制。四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以用 merge commit 合，一次一包。見 `AGENTS.md`「合併方式」。
+- **還缺什麼：** 本機 `oldfix-merge` 自動閘門仍只在 :51 與 :01 檢查，排程時刻不擅自改，需站主決定要不要跟著調整。
+
+### 27. 長時間等待合併的背景工作會被中斷，錯過本來可合的空檔
+
+- **發生什麼：** 同一天為了等 :50–:10 窗口，背景工作要連續看鎖、pipeline 與 main 十幾到幾十分鐘。過程中任務被中斷後，#264 沒趕上當下已空的鎖，只好再等下一輪。
+- **根本原因：** 把「等到條件符合再合」做成一場很長的背景等待；一被打斷，進度與時機都要重抓。
+- **現在怎麼擋：** 人工規則。小步短回：每合完一包、或鎖被佔時最多等 15 分鐘就先回報卡在哪。不要把好幾個窗口的等待塞進同一場長工作。
+- **還缺什麼：** 沒有程式能阻止工作被中斷。工單本身要寫明「短做短回」。
+
+## 怎麼使用這份紀錄
+
+1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
+2. 新踩到的坑：補一條，寫清四段，並註明日期與 PR／紀錄檔。
+3. 修好程式擋之後：把「修正中」或「還缺什麼」改成測試名稱或腳本名稱，不要刪掉歷史。
+4. 能小範圍安全補檢查時就補；不要改排程時刻，不要動 `functions/exclusion-ids.js`，不要動 slothub。
