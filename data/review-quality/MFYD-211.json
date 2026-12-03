@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "MFYD-211",
+  "review_sha256": "ffec58129853035706ef073e2dfb888bae3c42dfbf6c6c5c3120a1133a8b19cb",
+  "selected_thesis": "「24 小時」描述的是公開文案的耐久企劃設定；選片時應把它與已核對的配信版片長分開看。",
+  "title_basis": {
+    "performer": "壇玲奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "壇玲奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "MFYD-211-LTX",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "壇玲奈",
+    "presentation_feature": "MFYD-211-LTX",
+    "editorial_judgment": "從宣傳設定與版本資料的差別切入，說明本作適合按耐久企劃選片的讀者，也交代目前缺少的評價與章節資料。",
+    "source_keywords": [
+      "壇玲奈",
+      "MFYD-211-LTX",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介以「24 小時」、從早到晚及藥物耐久作為企劃說法。",
+      "supports": "「24 小時」可用來辨識題材，不能直接當作版本片長或實際拍攝時間。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版片長 134 分鐘。",
+      "supports": "日期須分別標類型；片長須標配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列演員壇玲奈、片商 TAMEIKE、廠牌溜池ゴロー及導演豆沢豆太郎；系列欄未列。",
+      "supports": "作品身分與製作資料可以核對，不能據此推定系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-18，日期類型尚未核實。",
+      "supports": "來源檔日期須保留原值，不改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料沒有評價分數、官方章節表或其他已發布的同演員本站評析。",
+      "supports": "相關選片比較與評價只能標示現有資料範圍。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「24 小時」解讀為配信版片長、實際拍攝時間或已觀看的內容。",
+    "不把來源宣傳的紀錄或最高次數說法當成已核實的演出成果。",
+    "不推定同系列、前作、後作、官方評價或影片章節。",
+    "不補寫未提供的片商作品頁、DVD 商品頁與其他同演員作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

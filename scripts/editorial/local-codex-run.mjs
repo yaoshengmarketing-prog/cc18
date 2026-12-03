@@ -5,6 +5,7 @@ import {open, readFile, unlink, writeFile} from 'node:fs/promises';
 import {hostname, tmpdir} from 'node:os';
 import {isAbsolute, join, relative, resolve} from 'node:path';
 import {WranglerQueueStore} from './lib/wrangler-queue-store.mjs';
+import {isRefreshRejected} from './lib/refresh-facts-decision.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {completeEditorialAfterCheckpoint} from './lib/handoff-order.mjs';
 import {isAdmittedCanaryWork} from '../canary/selection.mjs';
@@ -256,7 +257,32 @@ try {
         await runNode(isolated.workspaceRoot, 'scripts/editorial/fetch-official-facts.mjs', [movieId, '--write']);
       }
     } catch (error) {
-      console.log(JSON.stringify({event: 'local_codex_official_facts_fetch_failed', movie_id: movieId, message: error.message}));
+      // 官方資料比對失敗時 refresh-page-facts 會先寫好 brief（rejected: true）再以 exit 3 結束。
+      try {
+        const failedBrief = JSON.parse(await readFile(refreshBriefPath, 'utf8'));
+        if (isRefreshRejected(failedBrief)) refreshBrief = failedBrief;
+      } catch { /* no brief file: a plain fetch failure */ }
+      if (!isRefreshRejected(refreshBrief)) {
+        console.log(JSON.stringify({event: 'local_codex_official_facts_fetch_failed', movie_id: movieId, message: error.message}));
+      }
+    }
+    if (isRefreshRejected(refreshBrief)) {
+      // 抓到的是別部作品的資料：不交給寫手、這輪跳過；不排除、不下架，作品留在佇列稍後重試。
+      clearInterval(leaseTimer);
+      leaseTimer = null;
+      await leasePending;
+      leasePending = Promise.resolve();
+      leaseError = null;
+      const mismatchOutcome = claimed.attempt >= claimed.max_attempts ? 'failed' : 'retry';
+      await store.finishJob({jobId: claimed.id, workerId, outcome: mismatchOutcome, errorCode: 'OFFICIAL_FACTS_MISMATCH',
+        retryAt: mismatchOutcome === 'retry' ? new Date(Date.now() + 60 * 60_000).toISOString() : null});
+      claimed = null;
+      skipped.add(candidate.id);
+      console.log(JSON.stringify({event: 'local_codex_refresh_mismatch_skipped', run_id: runId, movie_id: movieId, reason: refreshBrief.reason ?? null}));
+      await removeCleanWorktree({repositoryRoot: root, ...isolated});
+      isolated = null;
+      if (selectedId) break;
+      continue;
     }
     let officialFacts = null;
     let officialListings = null;
