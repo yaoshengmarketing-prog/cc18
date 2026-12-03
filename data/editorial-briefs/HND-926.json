@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "HND-926",
+  "generated_at": "2026-12-02T22:05:41.785Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HND-926.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "只有我知道她的存在",
+    "premise": "作品以「只有我知道她的存在」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「只有我知道她的存在」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "只有我知道她的存在",
+      "來家裡玩後變了個人",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p"
+    ]
+  },
+  "research_question": "同樣由美谷朱音（美谷朱里）演出，本作的職場身分揭露設定，與本站其他作品有什麼可核對的差異？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HND926",
+      "supports": "本中作品頁列出官方發售日、DVD 版片長、導演與演員署名；系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的公開前端資料列出配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=wl4CfgyNTaU&cat=19",
+      "supports": "本站來源檔保留職場相識、告白與到家中作客的簡介設定，以及日期原值。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=lR_h_trAu7A&cat=19",
+      "supports": "HMN-300 的公開簡介以一日風俗店體驗為起點，可與本作的職場關係比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hfRf6aKjleG&cat=19",
+      "supports": "HMN-506 的公開簡介以狹窄空間與附近可能有人為約會設定，可與本作比較。"
+    }
+  ],
+  "angle_candidates": [
+    "從同事身分到身分揭露，判斷本作是否符合想看職場人物關係的讀者",
+    "比較同演員作品中，職場相識、一日體驗與約會設定的選片差異",
+    "只有我知道她的存在的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是男方認出新同事的成人演員身分，卻佯裝不知並向她告白；到家中作客後，身分是否早已被識破成為設定轉折。想看這種職場相識與身分揭露的讀者，可與同演員的一日體驗或約會題材分開選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "美谷朱音（美谷朱里）",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "只有我知道她的存在",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "美谷朱音（美谷朱里）｜新同事與身分揭露",
+  "display_short_title": "新同事與身分揭露",
+  "title": "認出新同事之後，告白如何改變兩人的關係？",
+  "seo_title": "HND-926 美谷朱音（美谷朱里）｜新同事與身分揭露選片評析",
+  "social_title": "美谷朱音（美谷朱里）的職場身分揭露題材怎麼選",
+  "short_review": "HND-926 從男方認出新同事的成人演員身分、佯裝不知並告白開始。公開設定的重點是兩人對彼此知情程度的落差；想看一日體驗或附近有人可能察覺的約會設定，可另查同演員作品。",
+  "editorial_angle": "以「誰知道對方的身分」作為選片線索，比較本作與同演員其他作品的人物關係起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介與本中作品標題",
+      "supports": "新進公司的福田被男方認出是成人演員；男方佯裝不知、告白獲接受，並到她家作客。官方標題把她察覺男方知情列為後續轉折。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-300 與 HMN-506 的來源簡介",
+      "supports": "HMN-300 以一日風俗店體驗為前提；HMN-506 以約會中附近可能有人為前提。兩者與本作的職場相識及身分揭露不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁及 FANZA 已核對的公開前端資料",
+      "supports": "官方發售日為 2020 年 12 月 25 日，配信開始日為 2020 年 12 月 20 日；DVD 版與配信版各有獨立片長紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的翻譯別名升為人物主要名稱。",
+    "不由宣傳設定推論影片的表演、節奏或品質。",
+    "不把同演員作品推定為同系列或前後作，也不補寫未提供的官方章節與評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想看職場相識後，雙方對成人演員身分的知情程度成為關係轉折，可從本作查起。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以新同事、告白、到家中作客與身分揭露串起設定；官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想看男方認出新同事身分、卻先佯裝不知的職場關係設定者。",
+      "想比較美谷朱音（美谷朱里）在職場相識、一日體驗與約會題材中不同人物起點者。"
+    ],
+    "audience_not_for": [
+      "主要想找風俗店一日體驗設定者；HMN-300 的公開前提更直接。",
+      "主要想找附近可能有人察覺的約會設定者；HMN-506 的公開前提更接近。"
+    ],
+    "questions_answered": [
+      "本作與同演員其他已發布評析的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 版與配信版片長為何不同，現有資料能確認什麼？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從新同事的身分開始選片",
+      "body": "HND-926 由本中推出，本站人物主要名稱採來源人物關係中的「美谷朱音（美谷朱里）」；本中作品資料另列日文署名「美谷朱里」。來源簡介稱，男方發現新到公司的福田是自己認得的成人演員，仍佯裝不知並向她告白，得到同意後到她家作客。本中日文作品標題則把她察覺男方其實知情，放在後續轉折的位置。選片時值得注意的是兩人起初對彼此知道多少並不對等，而非單靠「同事」或成人內容標籤辨認本作。這些都是公開文案中的故事設定，不能據此判斷成片如何呈現。"
+    },
+    {
+      "heading": "和同演員作品怎麼選",
+      "body": "本站已發布的同演員評析中，[HMN-300](/works/hmn-300/)以風俗店一日體驗為起點，重點在限時企劃與來客互動；本作則先建立新同事關係，再讓身分是否被認出成為轉折。若想從工作場合相識與告白進入故事，選本作較切題；若要找一日體驗企劃，先查 HMN-300。[HMN-506](/works/hmn-506/)的公開設定把約會安排在狹窄空間，並以附近可能有人察覺作為情境條件；它與本作要解開的身分問題不同。站內另有[HMN-634](/works/hmn-634/)，以女友姊姊介入既有關係為前提，以及[HMN-746](/works/hmn-746/)，以告別為主題。這些連結是同演員作品的選片對照，不表示它們與 HND-926 屬同一系列或互為續作。"
+    },
+    {
+      "heading": "適合的取向與目前答不了的問題",
+      "body": "本作適合想看職場相識、佯裝不知與身分揭露如何構成故事前提的讀者；也適合已在比較同演員作品、希望先按人物關係挑選的讀者。若偏好一日體驗的明確企劃，HMN-300 更接近需求；若想找約會時附近可能有人察覺的情境，則可先看 HMN-506 的資料。本中官方頁列導演為豆沢豆太郎，系列欄官方頁未列；可核對的官方前後作尚無紀錄。官方章節表尚無紀錄，因此無法按段落挑選；FANZA 評價分數與評論也尚無紀錄，不能把宣傳文案當作口碑。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HND926)列官方發售日為 2020 年 12 月 25 日，DVD 品番為 HND926。FANZA 已核對的公開前端資料列官方配信開始日為 2020 年 12 月 20 日，FANZA 品番為 hnd00926。本站來源檔日期原值是 2020 年 12 月 25 日，日期類型尚未核實；即使與官方發售日同一天，也仍分開保留。\nDVD 版片長為 150 分鐘，取自本中官方作品頁。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hnd00926)對應的配信版片長為 145 分鐘。\n兩個版本的官方紀錄相差 5 分鐘；現有資料不能說明差異由哪些內容造成。正版資料另可查[本中官方女優頁](https://honnaka.jp/actress/detail/608539)及[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hnd926/)。DVD 網址取自本中作品頁的購買連結，本次未打開該商品頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=wl4CfgyNTaU&cat=19)供對照原有標題與簡介，並非片商官網。以上官方作品頁、女優頁及 FANZA 公開前端資料於 2026 年 12 月 3 日核對；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "「12 月 20 日和 12 月 25 日哪個才是日期？」12 月 20 日是官方配信開始日；12 月 25 日是本中列出的官方發售日，本站來源檔也記錄 12 月 25 日，但其日期類型尚未核實。\n\n「兩個片長要以哪個為準？」DVD 版與配信版各有自己的紀錄，不能互換；選購時應對照所選版本。現有資料尚無紀錄可解釋兩版差異的原因。\n\n「有評分或章節可先參考嗎？」FANZA 評價分數、評論與官方章節表目前都尚無紀錄；可先依公開的人物關係設定，與站內同演員作品比較。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ece1618efcc26e9202f08f4284bc0c34ea5914e21d7c97ba8ed525695f451b83",
+    "response_sha256": "eb17dd395fd461142fb155df3881ba232834beec1eb0c07360ae0e23498c0b37",
+    "research_input_sha256": "fd7ab1f0eb9da9f06258131e8b2837b6d227178012c4245a37abe6a9dbf39767",
+    "official_facts_sha256": "5f2d6da83fa75faaeeb89aa868bef5a723cdb3b351c9bd0e9a94dbff74c07bc3",
+    "official_listings_sha256": "9e3a2bb672e23edfff3dc6cbbee2258d80c6e985a98d001bac19ff1ca11390d8",
+    "related_source_ids": [
+      "HMN-300",
+      "HMN-506",
+      "HMN-634",
+      "HMN-746"
+    ]
+  }
+}

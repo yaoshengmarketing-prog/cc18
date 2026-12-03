@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OREMO-648",
+  "review_sha256": "dc325e308daaf19ff9e60bfeadeac1f5752e8b62db1796f0e5115389e2879e23",
+  "selected_thesis": "目前可核對的選片線索是來源檔所述的成人制服角色扮演，以及官方配信資料；演員身分與可比較的同演員作品尚不足以建立作品時間軸。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以來源檔的角色扮演設定作選片起點，清楚區分宣傳描述與已核對的官方配信資料。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介明說由成人穿著制服進行角色扮演，標籤另列角色扮演與偷窺。",
+      "supports": "可將成人制服角色扮演列為選片線索，但不能據此描述實際場面或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出俺の素人-Z-、2026 年 11 月 18 日開始配信及配信版 51 分鐘。",
+      "supports": "廠牌、官方配信開始日與版本片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔與官方資料均未提供可確認的演員關係；本站已發布評析掃描結果為空。",
+      "supports": "不以來源標題推定演員姓名，也不建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「小夏」或官方商品題名「こなつ」推定為已核實的演員署名。",
+    "未把來源簡介的選美說法寫成人物經歷。",
+    "未推定發售日、導演、前後作、評價、章節或實際觀看內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
