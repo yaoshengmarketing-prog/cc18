@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2019-02-25",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2019-02-23",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "DVD",
       "minutes": 190,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 187,
+      "source": 2
     }
   ],
   "director": "タイガー小堺",
@@ -29,12 +40,26 @@
     {
       "version": "DVD",
       "code": "HNDS061"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "hnds00061"
     }
   ],
   "sources": [
     {
       "label": "本中 官方作品頁",
       "url": "https://honnaka.jp/works/detail/HNDS061",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=hnds00061",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],

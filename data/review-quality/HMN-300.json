@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "HMN-300",
+  "review_sha256": "6c2e814631b72670ab872699e29c898da7f24515380e87976efa8a226ac5dc62",
+  "selected_thesis": "本作以一日限定的風俗店體驗與客人能否忍住挑逗作為公開文案的選片線索；它與 HMN-634 的女友姊姊關係設定、HMN-746 的引退告別主題各有不同起點。",
+  "title_basis": {
+    "performer": "美谷朱音（美谷朱里）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美谷朱音（美谷朱里）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "某天",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美谷朱音（美谷朱里）",
+    "presentation_feature": "某天",
+    "editorial_judgment": "用公開設定區分一日體驗、女友姊姊介入與引退告別三種同演員作品，並把各版日期和片長分開核對。",
+    "source_keywords": [
+      "美谷朱音（美谷朱里）",
+      "某天",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定美谷朱音一日限定進入風俗店，並以客人能否忍住挑逗作為條件。",
+      "supports": "本作適合尋找單次體驗企劃的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-634 的來源簡介以女友姊姊介入及五天的關係安排為主。",
+      "supports": "兩部同演員作品可依一日體驗或持續人物關係來選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-746 的來源簡介明列引退與告別主題。",
+      "supports": "尋找告別企劃的讀者可與本作分開選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁與 FANZA 公開資料分別列有發售、配信及對應版本片長。",
+      "supports": "日期須依類型分列，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未依宣傳語推論實際演出、拍攝方式或成片品質。",
+    "未把同片商、同演員或相近番號推定為官方系列或前後作。",
+    "未補寫官方章節、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

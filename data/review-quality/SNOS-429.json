@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-429",
+  "review_sha256": "ee2c22b35cffb7befee880abe81067747fe6c9c7aa18e766b461868c67c3e3c7",
+  "selected_thesis": "偷竊事件在來源簡介中不是單純的勸誡契機，而是教師掌握把柄、轉向脅迫的起點；這項設定比制服標籤更能幫助讀者決定是否選片。",
+  "title_basis": {
+    "performer": "新木希空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新木希空",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "我要把你綁起來脫光",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新木希空",
+    "presentation_feature": "我要把你綁起來脫光",
+    "editorial_judgment": "以公開題名與來源簡介對照教師立場的轉變，說明選片時應注意的脅迫設定，並分清官方發售、配信與來源檔日期。",
+    "source_keywords": [
+      "新木希空",
+      "我要把你綁起來脫光",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "教師發現偷竊後的立場轉變",
+      "supports": "來源簡介寫明教師原本想訓誡並保護對方，後來利用偷竊事件作為把柄；S1 官方題名也以教師抓到偷竊現場為起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本資料",
+      "supports": "S1 官方作品頁列 2026-11-24 為官方發售日、DVD 版 120 分鐘；FANZA 公開前端資料列 2026-11-20 為配信開始日、配信版 120 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "作品身分與資料缺口",
+      "supports": "S1 官方作品頁列出演者新木希空、導演 TAKE-D，系列欄未列；已核對資料沒有官方章節表或 FANZA 評價分數。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介寫成已觀看的畫面、台詞或演出評價。",
+    "不推定官方系列、前後作或同演員其他已發布評析。",
+    "不將來源檔日期直接改標為官方配信開始日，也不補寫尚無紀錄的評分與章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

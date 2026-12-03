@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ENDS-333",
+  "review_sha256": "6a7f498e5a56cfe1120b974d90f19ff7702b6807f6a40913b56b2bfa7f7d6e43",
+  "selected_thesis": "本作可確認為援堂山的配信作品，來源文案主打無劇本的成人實戰企劃；現有材料不足以建立人物關係、劇情或同演員作品比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "把來源宣傳設定與已核對的配信資料分開閱讀，說清楚能據此選片的範圍。",
+    "source_keywords": [
+      "獨家",
+      "高畫質",
+      "獨家配信",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以無劇本成人實戰為訴求，標籤列有海外輸入、獨家限定與配信專用。",
+      "supports": "可按公開宣傳設定與來源分類辨識作品，但不能據此判斷實際呈現或獨家範圍。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對的官方配信開始日為 2026 年 11 月 17 日，配信版片長為 45 分鐘。",
+      "supports": "日期與片長可分別標為配信開始日及配信版紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料記錄片商為援堂山、商品標題為「セリーヌ」；演員署名尚無紀錄，官方系列欄未列。",
+      "supports": "不能把來源標題「賽琳」升為已核實的演員姓名，也不能建立系列或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "「賽琳」是已核實的演員署名",
+    "無劇本宣傳詞足以證明影片實際拍攝方式或品質",
+    "本作有已確認的前作、後作或同系列作品",
+    "FANZA 已有評分、評論或官方章節表"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

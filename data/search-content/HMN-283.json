@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "HMN-283",
+  "generated_at": "2026-12-02T15:06:31.086Z",
+  "source_snapshot_hash": "sha256:84da5af40936422475bcf3a5e610aefc282092c78e485c40fe8213700d2389f1",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按企劃目標選松本一香的作品，本作對應自籌經費與賽馬；MIDA-776 對應接觸站街女性的任務設定。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以籌款活動、賽馬及製作成人作品的目標串起企劃；官方章節表尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想看松本一香參與有明確籌款目標企劃的讀者。",
+      "想先比較同演員不同企劃目的，再決定查哪部作品的讀者。"
+    ],
+    "not_for": [
+      "偏好以接觸站街女性為任務起點的讀者；MIDA-776 的公開設定更符合這項需求。",
+      "需要官方章節表或 FANZA 評價才能選片的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MIDA-776",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "站街女救濟蕾絲邊",
+        "美少女"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由松本一香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "松本一香"
+      ],
+      "contrast_signals": [
+        "美園和花",
+        "一條美緒"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "三種日期各代表什麼？",
+    "DVD 與配信版片長為何不同？",
+    "本作與松本一香的其他本站作品怎麼選？"
+  ]
+}

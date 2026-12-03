@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "movie_id": "PRED-906",
+  "generated_at": "2026-12-02T16:43:22.044Z",
+  "source_snapshot_hash": "sha256:1bcd368b294ce542aef7c7fe576746657c1ee0c0908f5e7a1322d43f6a4f75ba",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看由家事委託引出再次登門關係的讀者，可依公開設定考慮本作；想按官方系列順序選片，現有資料無法提供依據。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以家事代行者到訪及隔天再訪為主軸，並強調身形與成人情境；實際呈現方式尚無"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找以家務委託作為相遇原因，且人物關係有再次來訪這一步的讀者。",
+      "偏好先核對配信日期與版本片長，再決定是否選片的讀者。"
+    ],
+    "not_for": [
+      "想依官方系列的前後順序挑片的讀者，因本作官方系列欄未列。",
+      "需要先看官方評分、評論或章節表才決定的讀者，因這些資料尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PRED-902",
+      "relation_type": "same_performer",
+      "reason": "同樣由三好佑香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三好佑香"
+      ],
+      "contrast_signals": [
+        "女友不在家",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "エレガンス是系列嗎？不是；已核對資料將它列為廠牌標籤，官方系列欄未列。",
+    "幾個日期有何不同？配信開始日、官方發售日及本站來源檔日期各有不同類型。",
+    "有配信版片長與評價嗎？配信版片長已有紀錄；FANZA 分數與評論尚無紀錄。"
+  ]
+}

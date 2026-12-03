@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "SDAB-108",
+  "generated_at": "2026-12-02T15:01:08.453Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SDAB-108.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "av",
+    "premise": "作品以「av」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「av」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "av",
+      "這可愛會讓人上癮",
+      "松本一香",
+      "SOD專屬",
+      "AV出道"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "SDAB-108 的可核對定位是什麼？它與本站其他松本一香作品，能依哪些公開設定做選擇？",
+  "research_sources": [
+    {
+      "url": "https://sod-select.com/video/17351",
+      "supports": "SOD 官方作品資料列出品番、出品日、演員日文署名、導演、系列與既有官方頁版本片長；日文標題將本作定位為 SOD 專屬出道作。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料列出配信開始日、配信版片長、品番與標籤。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=nu6eaMXe72J&cat=19",
+      "supports": "本站來源檔保存演員關係、標題、日期與簡介；本次未直接開啟此頁。簡介所寫人物與演員關係不一致。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eH_8joSBkaK&cat=19",
+      "supports": "已提供的關聯作品資料將 MIDA-776 描述為松本一香的救濟企劃。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=Ciqp48pHtd2&cat=19",
+      "supports": "已提供的關聯作品資料將 MKMP-758 描述為精選合輯。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2VVVjWfXU6F&cat=19",
+      "supports": "已提供的關聯作品資料將 MMPB-144 描述為概念咖啡廳與指名競爭企劃。"
+    }
+  ],
+  "angle_candidates": [
+    "以官方出道定位，對照同演員後續作品的不同企劃前提。",
+    "釐清來源簡介的人物不一致，以及官方頁與配信版的片長差異。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "SDAB-108 可確認的核心是松本一香的 SOD 專屬出道定位；來源簡介寫到另一位演員，不能據此補寫本片情節。選片時可將它與同演員的救濟企劃、概念咖啡廳企劃及精選合輯按公開設定區分。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松本一香",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "av",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "松本一香｜SOD 專屬出道作",
+  "display_short_title": "松本一香的 SOD 專屬出道作",
+  "title": "從出道定位與資料差異認識本作",
+  "seo_title": "SDAB-108 松本一香｜SOD 專屬出道作選片評析",
+  "social_title": "松本一香的 SOD 專屬出道作，與其他企劃怎麼選",
+  "short_review": "SOD 官方標題將本作定位為松本一香的專屬出道作。本站來源簡介卻寫到另一位演員，因此本文只依可核對的身分、版本資料與同演員作品設定，說明選片差異。",
+  "editorial_angle": "以官方出道定位為主軸，處理來源簡介的人物不一致，再與本站同演員作品比較企劃前提。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁的標題與作品欄位",
+      "supports": "確認本作的 SOD 專屬出道定位、松本いちか的官方署名，以及導演馨和系列「AV-DEBUT青春時代」。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開資料",
+      "supports": "兩種版本片長分別記錄，官方出品日與配信開始日也各有日期類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的人物關係與簡介",
+      "supports": "人物關係列松本一香，簡介首句卻寫永野一夏；該簡介不能用來證成本片的情節設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析與提供的關聯作品資料",
+      "supports": "MIDA-776、MMPB-144 與 MKMP-758 分別提供救濟企劃、概念咖啡廳企劃及精選合輯的選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中永野一夏的設定移作松本一香在本片的情節。",
+    "不由「可愛」等標題宣傳語推論實際演出或成片品質。",
+    "不推定官方系列中的前作、後作或影片章節。",
+    "不補寫 FANZA 評分、評論、女優官方 X 或 DVD 版片長。"
+  ],
+  "decision_guide": {
+    "thesis": "想從松本一香的 SOD 專屬出道定位認識本作，可先看 SDAB-108；若要明確的救濟企劃、概念咖啡廳企劃或精選合輯，本站另有對應評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方標題明示專屬出道定位；可用於描述本片情節的官方簡介內容與章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想按松本一香的 SOD 專屬出道定位找作品，並先核對官方資料的讀者。",
+      "想比較同演員作品在出道定位、救濟企劃與概念咖啡廳企劃之間有何設定差異的讀者。"
+    ],
+    "audience_not_for": [
+      "想先確認本片具體劇情再選片的讀者；目前可用的來源簡介與本片演員資料不一致。",
+      "想依官方章節表或既有觀眾評價挑片的讀者；這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "官方出品日、配信開始日與來源檔日期是否同一類資料？",
+      "既有官方頁版本與配信版的片長為何不同？",
+      "本作與本站其他松本一香評析，能依什麼公開設定區分？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出道定位能確認，簡介情節暫不能沿用",
+      "body": "SDAB-108 的本站人物關係列松本一香，SOD 官方作品頁以「松本いちか」署名，日文標題明示 SOD 專屬 AV 出道。這回答了本作最基本的選片問題：公開資料可確認的是演員與出道定位。來源檔簡介首句卻寫「永野一夏睽違兩個月的新作」，與本站人物關係及官方署名不符。因此，簡介後續對人物和對手的描述不能當成本片設定。官方簡介的具體情節內容尚無紀錄，官方章節表也尚無紀錄；標題中的讚語只能視為宣傳措辭，無法用來判斷作品品質。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "本站已有三篇同樣由松本一香演出的評析。[MIDA-776](/works/mida-776/)的來源設定是公園裡的女性與救濟企劃，選片重點在企劃提出的人物關係；[MMPB-144](/works/mmpb-144/)以概念咖啡廳、不同服裝概念及指名競爭為前提，適合先按群像與店內競爭設定篩選。[MKMP-758](/works/mkmp-758/)則是精選合輯，與本作的單一出道定位屬於不同的選片需求。若要找官方明示的 SOD 專屬出道作，本作的定位最直接；若更在意上述特定企劃前提，可先讀相應評析。這些差別來自公開標題與簡介，並非對影片呈現或演員表現的比較。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "SOD 官方作品頁列官方出品日為 2019 年 9 月 26 日；FANZA 公開資料列官方配信開始日同為 2019 年 9 月 26 日。本站來源檔日期原值也是 2019 年 9 月 26 日，但其日期類型尚未核實，故分列保留，不改稱官方出品日或配信開始日。既有官方頁資料記錄的版本片長為 168 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdab00108)所對應的配信版片長為 167 分鐘。\n既有官方頁資料記錄的版本與配信版相差 1 分鐘；兩筆資料各有版本標示，不互相改稱。DVD 版片長尚無紀錄。官方作品品番為 SDAB-108，FANZA 品番為 1sdab00108；官方片商名稱為 SODクリエイト，導演列馨，官方系列列「AV-DEBUT青春時代」，FANZA 標籤列「青春時代」。來源檔另有系列文字「av」，不能據此改寫官方系列。官方前後作尚無紀錄，女優官方 X 也尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及目前回答不了什麼",
+      "body": "這部適合想從松本一香的 SOD 專屬出道定位開始查作品，並願意依官方品番、日期及版本資料選片的讀者。來源標籤另列「制服」與「出道作」，可作搜尋線索；其中「制服」沒有補足具體情節。若想先知道清楚的人物關係與故事起點，[MIDA-776](/works/mida-776/)或[MMPB-144](/works/mmpb-144/)目前有較明確的公開企劃設定可供選擇。若想找精選合輯，可查[MKMP-758](/works/mkmp-758/)。本作的 FANZA 評價分數與評論尚無紀錄，不能以未取得的口碑替讀者下結論。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "**為什麼會看到兩種片長？** 既有官方頁資料記錄的版本與配信版各有自己的片長紀錄，相差 1 分鐘；目前資料不足以解釋差異原因。\n\n**三個日期相同，是否代表同一件事？** 不是。官方出品日、官方配信開始日有各自標明的類型；本站來源檔日期雖同日，類型仍尚未核實。\n\n**能先看評價或章節再決定嗎？** FANZA 評價分數、評論與官方章節表目前都尚無紀錄，因此無法按這些項目比較。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查[SOD 官方作品頁](https://sod-select.com/video/17351)。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdab00108)可對照配信版資料。\n[本站來源頁](https://cc18.tv/player.php?uuid=nu6eaMXe72J&cat=19)供核對來源檔，並非片商官網；本次未直接開啟該頁。DVD 商品頁網址尚無紀錄。官方欄位依 SOD 作品頁及 FANZA 公開資料整理，核對日為 2026 年 12 月 2 日；同演員比較依已提供的關聯作品資料與本站已發布評析。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a213689d4ff067b6789b12a25dc664cf268d2142c65e808349ef1ce48c18e4fb",
+    "response_sha256": "86169efd2530fab2fd1c762317007f2497a9317d04f56e4f5ccfe09b5fd9723d",
+    "research_input_sha256": "ce087e0c1fe6741398f44758d70c3fbf4e864abecff8d45ec5eb52a24dd90c35",
+    "official_facts_sha256": "57e7df4d15b1e04b0d132b31a41cb80475603eb9df0b17219957e3bb20da0f9c",
+    "official_listings_sha256": "792512edb9a2513a0de44bc71d3d6c8e8d0082e57540825c4dc53813b1b843d0",
+    "related_source_ids": [
+      "MMPB-144",
+      "MIDA-776",
+      "MKMP-758"
+    ]
+  }
+}
