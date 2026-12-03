@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "PRED-445",
+  "review_sha256": "e957f8293c26bdfb141b78bf436f043432bce0b1c5c5e782f9be40413889a7f1",
+  "selected_thesis": "本作的公開資料把攝影器材與近距離呈現放在中心；想按人物關係選片的讀者，可先比較楪可憐的其他已發布評析。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開設定區分攝影展示企劃與同演員的情境劇，並釐清配信、實體版本及三種日期紀錄。",
+    "source_keywords": [
+      "楪可憐",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與來源簡介皆以 4K 器材攝影為作品線索",
+      "supports": "本作可按攝影企劃挑選；文案不足以證明成片畫質或觀看感受。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPPE-454 以宿醉與記憶空白開場，PRED-904 以通勤及前輩同事關係開場",
+      "supports": "同演員作品可依故事起點，與本作的攝影主軸作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商記錄官方發售日及實體版片長，FANZA 公開資料記錄配信開始日及配信版片長",
+      "supports": "日期須分別標示類型，片長須分別標示版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁未列系列，現有資料沒有官方章節表或 FANZA 評價",
+      "supports": "不建立系列順序、影片分段或口碑結論。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未由 4K 宣傳語推斷實際畫質或拍攝效果。",
+    "未把標題中的「３本番 plus α」改寫成已核實的章節表。",
+    "未依番號推定官方前作、後作或系列。",
+    "未補寫觀看畫面、聲音、台詞或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
