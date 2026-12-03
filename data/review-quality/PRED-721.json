@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "PRED-721",
+  "review_sha256": "424450cd602d17059fbcc7b66b5054457cf3747d2491025ddb0bd98a27749c43",
+  "selected_thesis": "本作的辨識點是原本熟識、平日安靜樸素的打工後輩，在聚會後改變互動方式；若想看酒後醒來才面對陌生人與記憶空白，PPPE-454 的設定更貼近。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以人物原本是否相識，區分兩部同演員酒後題材的選片方向。",
+    "source_keywords": [
+      "楪可憐",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介中的聚會與後輩關係",
+      "supports": "敘述者原本認識可憐，認為她安靜樸素；聚會後，她的互動方式改變。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPPE-454 來源簡介中的宿醉起點",
+      "supports": "敘述者醒來時面對不認識的人，且對前一晚記憶空白，與本作的熟識後輩設定不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品資料",
+      "supports": "官方發售日為 2024-12-17；DVD 與 Blu-ray 各為 160 分鐘；導演署名きとるね川口，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "配信開始日為 2024-12-13，配信版為 159 分鐘；本次資料未提供評價分數或章節表。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將酒後設定推論為演員的真實經歷或影片品質。",
+    "未推測畫面、聲音、台詞、演出感受或實際段落安排。",
+    "未把相近番號或同演員作品稱為官方前後作或系列。",
+    "未引用未開啟的 FANZA 實體商品頁欄位，也未編造評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

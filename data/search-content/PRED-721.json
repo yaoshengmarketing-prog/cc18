@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "movie_id": "PRED-721",
+  "generated_at": "2026-12-03T11:00:12.583Z",
+  "source_snapshot_hash": "sha256:ce30ddc27fbfe944f446b0d628c47691d6c254601639024a373114a744a2487f",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看原本熟識的後輩在聚會後改變互動方式，可依本作的公開設定選片；想看宿醉後面對陌生人與記憶空白，可比較 PPPE-454。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以打工前後輩的既有印象與聚會後的轉變作為故事起點；實際呈現方式尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好角色原本相識，並以聚會前後的人物印象差異選片的讀者。",
+      "想比較楪可憐不同作品中人物關係起點的讀者。"
+    ],
+    "not_for": [
+      "偏好宿醉後才認識對方、且前一晚記憶空白設定的讀者；PPPE-454 更符合這項條件。",
+      "只想看以拍攝角度與身體展示為主題的企劃讀者；PRED-890 的來源設定更直接。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PRED-890",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "AV女優片"
+      ]
+    },
+    {
+      "movie_id": "PPPE-454",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "宿醉",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "PRED-904",
+      "relation_type": "same_performer",
+      "reason": "同樣由楪可憐出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楪可憐"
+      ],
+      "contrast_signals": [
+        "在電車通勤途中",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 PPPE-454 的酒後設定差在哪裡？",
+    "三種日期與各版本片長該如何區分？",
+    "目前有沒有官方評價分數或章節表？"
+  ]
+}
