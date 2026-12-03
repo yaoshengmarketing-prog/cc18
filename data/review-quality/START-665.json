@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "START-665",
+  "review_sha256": "0bfc84303426d4c286bfe5a47d35b3b0edda80046b9056875a0290357dcd7953",
+  "selected_thesis": "本作的選片關鍵是光進入小劇團後，排練要求、主演位置與原有戀人關係被連成同一條公開故事線；START-660 則從空服員的公開形象與私下角色反差切入。",
+  "title_basis": {
+    "performer": "青空光、森彩美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "青空光",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "小劇團的異常全裸排練",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "森彩美",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "青空光",
+    "presentation_feature": "小劇團的異常全裸排練",
+    "editorial_judgment": "從公開簡介中的排練要求、主演位置與戀人關係，判斷本作是否符合讀者想找的劇團故事；以同演員已發布評析作具體對照。",
+    "source_keywords": [
+      "青空光",
+      "小劇團的異常全裸排練",
+      "森彩美",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定",
+      "supports": "光是踏入小劇團排練的 OL；簡介把異常排練、戀人在場、取得主演位置及離開原有生活連成故事方向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品比較",
+      "supports": "START-660 的來源簡介以空服員公開形象與私下角色反差為起點，與本作的劇團及主演設定不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日期與版本資料",
+      "supports": "SOD 官方頁與 FANZA 公開前端資料分別支持官方出品日、發售日、配信開始日及各自標明版本的片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方身分欄位",
+      "supports": "SOD 官方頁列導演きとるね川口，系列欄未列；官方資料列片商 SODクリエイト，FANZA 資料列 SODSTAR 標籤。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期直接改稱官方發售日或配信開始日。",
+    "不推定 START-660 是本作前作，也不把兩部作品視為官方系列。",
+    "不由宣傳簡介推論影片畫面、演出品質或觀眾口碑。",
+    "不補寫未提供的 DVD、Blu-ray 版本片長、章節或商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-01T16:00:00.000Z"
+}

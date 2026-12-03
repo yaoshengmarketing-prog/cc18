@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-442",
+  "review_sha256": "2851b94c90292b38a5059a0ecb51bc588a34b913cbeca78d4f25b72f94529dcc",
+  "selected_thesis": "本作以更衣意外引出社團前輩與憧憬者的秘密關係；想按人物關係選片，可與溫泉旅行的情婦設定及以準備期為主的作品分開看。",
+  "title_basis": {
+    "performer": "蜜このは",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "蜜このは",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "偷看成熟社團前輩的更衣",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "蜜このは",
+    "presentation_feature": "偷看成熟社團前輩的更衣",
+    "editorial_judgment": "以人物關係作為選片依據：本作是憧憬社團前輩的秘密關係，SNOS-386 是溫泉旅館的情婦旅行，SNOS-337 則以一個月準備期為宣傳重點。",
+    "source_keywords": [
+      "蜜このは",
+      "偷看成熟社團前輩的更衣",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到社團前輩、更衣意外，以及從社團活動室延伸至住處的秘密關係。",
+      "supports": "本作的人物關係與場景起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-386 的來源簡介設定為與年長男性前往溫泉旅館的一泊二日情婦旅行；SNOS-337 的來源簡介強調一個月準備期。",
+      "supports": "同演員作品之間可供選片的具體設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列官方發售日 2026-11-24、DVD 與 Blu-ray 各 120 分鐘、導演五右衛門，系列欄未列。",
+      "supports": "實體版本資料與官方欄位狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2026-11-20、配信版 125 分鐘；評分與章節表尚無紀錄。",
+      "supports": "配信版本資料及目前無法回答的問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的「蜜戀乃葉」升為人物主要名稱。",
+    "不推定來源檔日期本身的日期類型。",
+    "不把 SNOS-337 或 SNOS-386 稱為本作前作或同系列作品。",
+    "不依宣傳形容推論成片品質、演出或實際段落安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

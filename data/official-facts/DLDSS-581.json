@@ -18,6 +18,12 @@
       "label": "官方配信開始日",
       "value": "2026-11-14",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-12-01",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -25,17 +31,37 @@
       "version": "官方頁",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 141,
+      "source": 2
     }
   ],
   "director": null,
   "director_status": "pending",
   "series": null,
   "series_status": "pending",
-  "catalog_codes": [],
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "1dldss00581"
+    }
+  ],
   "sources": [
     {
       "label": "DAHLIA 官方作品頁",
       "url": "https://dahlia-av.jp/works/dldss581/",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1dldss00581",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],

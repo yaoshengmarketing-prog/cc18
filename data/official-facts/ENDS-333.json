@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "ENDS-333",
+  "checked_at": "2026-12-02",
+  "title_ja": "セリーヌ",
+  "performers_ja": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-17",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 45,
+      "source": 1
+    }
+  ],
+  "director": null,
+  "director_status": "pending",
+  "series": null,
+  "series_status": "unlisted",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "ends333"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ends333",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-02"
+    }
+  ],
+  "pending": [
+    "performers_ja",
+    "director"
+  ],
+  "fetch_status": "read",
+  "maker": "援堂山"
+}

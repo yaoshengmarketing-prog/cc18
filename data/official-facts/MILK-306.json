@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MILK-306",
-  "checked_at": "2026-12-01",
+  "checked_at": "2026-12-02",
   "title_ja": null,
   "performers_ja": [
     "天羽りりか"
@@ -25,6 +25,11 @@
       "version": "官方頁",
       "minutes": 136,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 136,
+      "source": 1
     }
   ],
   "director": null,
@@ -50,7 +55,12 @@
     {
       "label": "FANZA GraphQL 商品資料（標題與類型保留不公開）",
       "url": "https://api.video.dmm.co.jp/graphql",
-      "checked_at": "2026-12-01"
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1240milk00306",
+      "checked_at": "2026-12-02"
     }
   ],
   "pending": [],

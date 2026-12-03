@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HMN-634",
+  "review_sha256": "2806606eadfc69afa7ab77012a41be57a2859fb80e80341940bbbc25a8f53705",
+  "selected_thesis": "公開簡介中的人物關係與連續五日設定，比單獨閱讀成人內容標籤更能判斷本作是否符合讀者想找的題材。",
+  "title_basis": {
+    "performer": "美谷朱音（美谷朱里）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美谷朱音（美谷朱里）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "跟姐姐幹砲嗎",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美谷朱音（美谷朱里）",
+    "presentation_feature": "跟姐姐幹砲嗎",
+    "editorial_judgment": "解讀反省約定、女友姊姊介入與五日設定如何影響選片，並分清官方發售、配信及實體版本資料。",
+    "source_keywords": [
+      "美谷朱音（美谷朱里）",
+      "跟姐姐幹砲嗎",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介交代外遇被發現、禁止自慰、女友姊姊朱音介入，以及連續五日的設定。",
+      "supports": "人物關係與時間範圍是本作可核對的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列導演赤井彗星，系列欄未列，DVD 與 Blu-ray 各為 150 分鐘。",
+      "supports": "可交代製作資料與實體版本，不能據此建立系列或推定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2024-12-13、配信版 154 分鐘。",
+      "supports": "配信資料須與本中官方發售日及實體版本片長分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果沒有其他已發布的同演員評析頁；FANZA 評價與官方章節表尚無紀錄。",
+      "supports": "目前不能建立站內同演員作品比較，也不能引用分數、評論或章節安排。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員的實際表現、影片畫面、聲音或節奏。",
+    "未把標籤當成已核實的影片分段。",
+    "未推定官方系列、前後作、評價分數或評論內容。",
+    "未把來源檔日期直接改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

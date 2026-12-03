@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "MXGS-1453",
+  "checked_at": "2026-12-03",
+  "title_ja": null,
+  "performers_ja": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-16",
+      "source": 2
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 125,
+      "source": 2
+    }
+  ],
+  "director": null,
+  "director_status": "pending",
+  "series": null,
+  "series_status": "pending",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "h_068mxgs01453"
+    }
+  ],
+  "sources": [
+    {
+      "label": "本次未能讀取官方頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mxgs1453",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_068mxgs01453",
+      "checked_at": "2026-12-03"
+    },
+    {
+      "label": "FANZA 公開前端 API（日本 IP 搜尋取得品番後核對）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-03"
+    }
+  ],
+  "pending": [
+    "title_ja",
+    "performers_ja",
+    "director",
+    "series"
+  ],
+  "fetch_status": "read"
+}

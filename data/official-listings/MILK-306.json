@@ -2,9 +2,16 @@
   "schema_version": 1,
   "id": "MILK-306",
   "checked_at": "2026-12-02",
-  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。",
   "label": null,
   "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1240milk00306",
+      "checked_at": "2026-12-02",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
     {
       "label": "本站來源頁",
       "url": "https://cc18.tv/player.php?uuid=z07G8oLtx3s&cat=19",
@@ -44,5 +51,14 @@
     "queued": false,
     "reason": "necessary_fields_present",
     "checked_at": "2026-12-02"
+  },
+  "fanza_delivery": {
+    "cid": "h_1240milk00306",
+    "distribution_start": "2026-09-03",
+    "official_release": "2026-09-03",
+    "minutes": 136,
+    "checked_at": "2026-12-02",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=h_1240milk00306",
+    "written_to_official_facts_runtime": true
   }
 }

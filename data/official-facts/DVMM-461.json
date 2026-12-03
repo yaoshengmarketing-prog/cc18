@@ -12,6 +12,12 @@
       "label": "官方發售日",
       "value": "2026-11-17",
       "source": 0
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-13",
+      "source": 2
     }
   ],
   "runtimes": [
@@ -19,6 +25,11 @@
       "version": "官方頁",
       "minutes": 140,
       "source": 0
+    },
+    {
+      "version": "配信版",
+      "minutes": 142,
+      "source": 2
     }
   ],
   "director": "ビバ☆ゴンゾ",
@@ -29,12 +40,26 @@
     {
       "version": "官方頁",
       "code": "DVMM-461"
+    },
+    {
+      "version": "FANZA 品番",
+      "code": "dvmm00461"
     }
   ],
   "sources": [
     {
       "label": "DEEP'S 官方作品頁",
       "url": "https://deeps.net/item/detail.php?dvmm-461",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dvmm00461",
+      "checked_at": "2026-12-02"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-02"
     }
   ],
