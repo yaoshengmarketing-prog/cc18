@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ECB-172",
+  "review_sha256": "d895a14092eea76377ae9478678631cf53167b014a17b1c8c206000fe9fea761",
+  "selected_thesis": "本作的可辨識之處是簡介先說明控制刺激的規則；同演員的站內作品則分別以探病、團體衝突或旅行偶遇建立情境。這些公開前提足以幫助選片，尚不足以評斷成片品質。",
+  "title_basis": {
+    "performer": "倉木詩織、依本詩織、真北祈、花鳥斗架、福原みな、橘いおり、響つかさ、高山エミリ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉木詩織",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "依本詩織",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "真北祈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "花鳥斗架",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "倉木詩織",
+    "presentation_feature": "依本詩織",
+    "editorial_judgment": "以來源簡介中的控制刺激規則為主軸，對照同演員已發布評析的具體情境，說明各自適合的選片需求。",
+    "source_keywords": [
+      "倉木詩織",
+      "依本詩織",
+      "真北祈",
+      "花鳥斗架"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述在高潮前或當下減弱、停止刺激，並列有八位演員。",
+      "supports": "本作可按企劃規則辨識，但不能據此推論每位演員的出場安排或實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "URKK-124 的來源簡介以四人到家探病為前提，本站已有已發布評析。",
+      "supports": "想選照顧情境的讀者，可與本作的控制刺激設定分開挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MVG-177 的來源簡介以三人團體內的衝突為前提，MAAN-1192 則以雙人旅行及泳池搭訕為前提；兩作均有本站已發布評析。",
+      "supports": "同演員關係提供比較入口，具體選擇仍取決於讀者偏好哪種公開設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對摘要只記錄 2026-09-27 為來源檔日期；官方日期、片長、導演、官方系列、評分與章節均無紀錄。",
+      "supports": "日期及版本資料必須保留各自狀態，不以來源檔日期或來源系列名稱補成官方欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將 2026-09-27 改稱官方發售日或配信開始日。",
+    "未從來源系列名稱推定官方系列、集數或前後作。",
+    "未補寫任何版本片長、官方評價、影片章節或觀看感受。",
+    "未將來源簡介的宣傳說法當作成片品質或演員表現的證據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

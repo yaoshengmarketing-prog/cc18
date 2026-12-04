@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SMRA-005",
+  "review_sha256": "24a0cbd3606305577bef6995b20a9496c9efa7090c1d9f29ac47ca264c866f7d",
+  "selected_thesis": "本作的可辨識之處，是來源簡介讓笹倉彩飾演的人物主動尋找伴侶；同演員的婚活顧問、健身課程與診所作品，則各有不同的角色職責或情境。這些公開設定能幫助選片，不能據此判斷成片表現。",
+  "title_basis": {
+    "performer": "笹倉彩",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "笹倉彩",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "愛人狩獵",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "愛人HUNT 逆ナンTRIP！！ 私のラブパートナー本気で探",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "笹倉彩",
+    "presentation_feature": "愛人狩獵",
+    "editorial_judgment": "以尋伴者、婚活顧問與健身課程參與者的角色位置差異，說明同演員作品的選片取捨。",
+    "source_keywords": [
+      "笹倉彩",
+      "愛人狩獵",
+      "愛人HUNT 逆ナンTRIP！！ 私のラブパートナー本気で探",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫笹倉彩展開逆向搭訕之旅，認真尋找伴侶。",
+      "supports": "本作以主動尋伴作為宣傳設定；不由文案推論實際互動或成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NSODN-028 的來源簡介將笹倉彩設定為婚活顧問，向男性提供指導。",
+      "supports": "可與本作的尋伴者位置比較，幫助讀者按人物職責選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-038 的來源簡介以已婚人物參與健身課程、教練越界為起點。",
+      "supports": "該作涉及不同的人物關係與非自願情境，適合用來說明題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料核對結果未取得本作的官方日期、版本片長、導演、系列、評分或章節表。",
+      "supports": "相關欄位須明列尚無紀錄，來源檔日期不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源簡介中的尋伴宣言當作笹倉彩的私人經歷。",
+    "不將來源所列系列名稱認定為已核實的官方系列，也不推定前後作。",
+    "不推測官方發售日、配信開始日、各版本片長、導演、評價或影片章節。",
+    "不根據宣傳文字描述實際畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

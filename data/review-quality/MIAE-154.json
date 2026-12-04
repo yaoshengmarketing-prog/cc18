@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIAE-154",
+  "review_sha256": "d34b6e309a9effe4d4c665da923ba08bf397bc93cf59855d7ef2901391f1e101",
+  "selected_thesis": "本作公開簡介以按摩服務中的主導互動為核心；同演員已發布評析中的三部作品，則各以家庭關係或幽會作為故事前提。這項差異比共同的演員或成人內容標籤更有助於選片。",
+  "title_basis": {
+    "performer": "君島美緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "君島美緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "猛尻到爆射淫技按摩",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "君島美緒",
+    "presentation_feature": "猛尻到爆射淫技按摩",
+    "editorial_judgment": "以公開簡介中的情境與人物關係比較同演員作品，並分清 DVD、配信版及來源檔的資料紀錄。",
+    "source_keywords": [
+      "君島美緒",
+      "猛尻到爆射淫技按摩",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以按摩服務及主導互動為重點",
+      "supports": "本作與家庭、幽會題材的選片差異",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "三部同演員已發布評析分別有公公介入、前輩之妻幽會、父親出差的來源設定",
+      "supports": "比較具體的人物關係，而非僅按演員姓名連結作品",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端記錄不同版本資料",
+      "supports": "分別標明官方發售日、配信開始日、DVD 版及配信版片長",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未依宣傳文案推論成片品質、表演或觀看感受。",
+    "未將同演員作品稱為官方系列或本作前後作。",
+    "未推測官方評價、評論數或影片章節。",
+    "未把來源檔日期改稱配信開始日，也未將來源標題的寫法升為人物主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
