@@ -210,7 +210,7 @@
 - **發生什麼：** `tests/performer-encyclopedia.test.mjs` 一度把美谷朱音（30368）的 `public_work_count` 寫死成 0，main 已有 HMN-746、HMN-634 後變紅；改成 2 之後，HMN-506 一發布又對不上。
 - **根本原因：** 測試拿當下快照當永久數字。百科索引決策本來就應該在「0 部或多部」都維持 `INDEX_READY`，不該綁死作品數。
 - **現在怎麼擋：** 已有程式擋。[#264](https://github.com/yaoshengmarketing-prog/cc18/pull/264) 改為查下限（30368 至少 2 部），高橋聖子（5509）目前仍查恰好 0 部；有已核實百科時，決策必須是 `INDEX_READY`。
-- **還缺什麼：** 5509 若之後也有已發布頁，測試會再紅，那時應改成下限，不要再寫死新的確切數字。
+- **還缺什麼：** 5509 若之後也有已發布頁，測試會再紅，那時應改成下限，不要再寫死新的確切數字。（後來確實發生，見第 35 條。）
 
 ### 26. 固定合併時段被 backfill :52–:09 與整點後的發布吃掉
 
@@ -246,6 +246,13 @@
 - **根本原因：** 整批檢查不分「紅在本輪改的頁」和「紅在本輪沒改的頁」，一律整批還原、丟人工池、計入連續失敗。OldFix 也沒有像合併閘門那樣的「STOP 放太久」警示和每輪 heartbeat，所以停了一天多都沒被發現。佇列的 `control` 名單只有 18 頁，少了 12 頁對照組。
 - **現在怎麼擋：** 已有程式擋（本機 `C:\Users\User\cc18-ops\oldfix\`，2026-12-04）。`oldfix-run.mjs`：整批檢查失敗時，先把本輪變更暫存到 `round-snapshots\<stamp>`，把 worktree 還原成該輪起點（origin/main）再跑一次同一個檢查當基準，判斷完再把本輪變更放回。基準也紅、且本輪紅字點名的頁都在基準點名的頁裡，就判定為「別頁紅」：不還原本輪寫好的頁、不丟人工池，佇列標 `kept_foreign_red`，以 exit 4 結束，並追加 `logs\FOREIGN-RED-ALERT.txt`；此時不 commit、不開 PR。其他情況照舊還原並丟人工池（exit 3）。`run-oldfix.ps1`：exit 4 不計連續失敗、不寫 AUTO STOP；STOP 可寫 `EXPIRES=`／`有效至：`，到期就忽略並繼續，未到期但逾 6 小時就寫 `STOP_STALE_ALERT` 到當次 log 並追加 `logs\STOP-STALE.txt`（同合併閘門）；每輪覆寫 `logs\heartbeat.txt`。佇列 `control` 補齊對照組 30 頁；另加 `rescue_hold` 名單（10 頁舊稿救援中，暫不排入）；`--ids` 手動指定也不能繞過對照組、不碰與 `rescue_hold` 名單。本機模擬：基準綠、紅在本輪改的頁 → own；基準紅在 MIDA-771、本輪只改 START-658 → foreign，且本輪變更完整放回。
 - **還缺什麼：** 別頁紅時保留的頁不會自動開 PR，要等別頁修好後由人工從 worktree 或 `round-snapshots` 取回。`kept_foreign_red` 的頁不會自動回到待補。警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻（:13）與每日上限本身不改。
+
+### 35. 百科測試仍把高橋聖子的公開作品數寫死為 0，發布前檢查擋掉 6 部她的作品
+
+- **發生什麼：** 2026-12-03 深夜到 12-04 清晨（台北時間 UTC+8），Content pipeline 有 8 次發布失敗。其中 6 次（12-04 02:53 MIDV-099、03:01 MIDV-010、03:54 MIDE-850、04:01 MIDE-709、04:07 SSNI-356、05:53 MIDE-489）都卡在發布前檢查的 `tests/performer-encyclopedia.test.mjs` 第 31 個測試「encyclopedia index path leaves ordinary performer decisions intact」：`assert.equal(person.public_work_count, 0)`（高橋聖子 5509）得到 `1 !== 0`。這 6 部都是高橋聖子的作品，發布時她的公開作品數從 0 變 1，測試就紅，程式不推 main，並把該頁退回 draft 待修、存進 `refs/notes/cc18-checkpoints/<id>`。另外 2 次（04:45 MKMP-768、06:02 PRED-888）是已推上 main 之後，等待 Cloudflare 部署的檢查逾時（`page_http_404`），兩頁其實已在 main，正式站也回 200。
+- **根本原因：** 坑 25 修美谷朱音（30368）時，只把 30368 改成查下限，卻替 5509 留了一行「目前仍無已發布頁，查恰好 0 部」。發布前檢查是拿「main＋正在發布的那一部」來跑測試，所以只要佇列裡輪到高橋聖子的作品，這行必紅。不是產生作品或女優目錄的程式有 bug：模擬把這 6 部各自設為已發布後，5509 的 `public_work_count` 都是 1，且等於她的公開作品清單長度。
+- **現在怎麼擋：** 已有程式擋。本 PR 刪掉 5509 寫死 0 的那行，改成只查下限；並對每一份已核實百科檢查：仍走百科索引決策（`INDEX_READY`／`HAS_VERIFIED_ENCYCLOPEDIA`），且 `public_work_count` 等於 `public_works.length`（數字和清單對不上才是程式 bug）。新增 `tests/encyclopedia-work-count-guard.test.mjs`，掃描百科測試原始碼，只要出現用 `equal`／`strictEqual`／`deepEqual` 把 `public_work_count` 或 `on_site_codes.length` 比對成確切數字就失敗；這個 guard 已加進 `npm run localization:test`（GitHub CI）與 `scripts/publish/process-d1-one.mjs` 的發布前檢查。
+- **還缺什麼：** guard 只看百科測試檔，其他測試檔若寫死作品數不會被它抓到。失敗後存下的 checkpoint 會保留「退回 draft」的狀態，補跑時靠 D1 已完成的 editorial 重新核可（`rehydrate-completed`）；補跑仍須照原本流程逐部派 Content pipeline（stage=end-to-end），且要等本修正合併後。
 
 ## 怎麼使用這份紀錄
 
