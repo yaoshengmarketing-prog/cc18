@@ -7,6 +7,7 @@ import {join, dirname} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {fileURLToPath} from 'node:url';
 import {mergePerformerNames} from '../../src/lib/official-facts-policy.mjs';
+import {fanzaCids, isKnownDifferentFanzaProduct} from './lib/fanza-cid-candidates.mjs';
 
 const arg = (k, d = null) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
 const WT = arg('worktree');
@@ -40,14 +41,6 @@ const stripAffi = (url) => {
   } catch {
     return String(url).replace(/\/[A-Za-z0-9_-]*affi-\d+\/?$/iu, '/');
   }
-};
-
-const fanzaCids = (id) => {
-  const [prefix, number] = id.toLowerCase().split('-');
-  return [...new Set(['', '1', '118', 'h_118', 'h_019', 'h_047', 'h_113', 'h_173'].flatMap((vendor) => [
-    `${vendor}${prefix}${number}`,
-    `${vendor}${prefix}${number.padStart(5, '0')}`,
-  ]))];
 };
 
 const upsertSource = (sources, label, url) => {
@@ -186,7 +179,7 @@ async function fetchFanzaGraphql(id, catalogCodeMatchesWork) {
       });
       if (!response.ok) continue;
       const item = (await response.json()).data?.ppvContent;
-      if (item && catalogCodeMatchesWork(id, item.id)) return item;
+      if (item && !isKnownDifferentFanzaProduct(id, item.id) && catalogCodeMatchesWork(id, item.id)) return item;
     } catch { /* next cid */ }
   }
   return null;
