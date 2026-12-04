@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-225",
+  "generated_at": "2026-12-04T02:44:21.098Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FTHTD-225.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "最終性戰",
+    "premise": "作品以「最終性戰」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「最終性戰」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "最終性戰",
+      "最終性戰"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由椿莉香演出，FTHTD-225 與本站已收錄的 HMN-931、DSJH-021，在公開設定上有什麼差別，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 4 日已核對的 FANZA 公開資料：發售日、配信開始日、配信版片長、演員日文署名、片商、標籤與系列欄。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00225",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9UavS4yyQ9f&cat=19",
+      "supports": "本站來源檔所記的日期、演員關係與故事簡介；本次未另開此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=wR0GryaT2n&cat=19",
+      "supports": "已提供的 HMN-931 來源快照：椿莉香參演，故事從女裝入住合租屋展開。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=s0pgZRwzd9a&cat=19",
+      "supports": "已提供的 DSJH-021 來源快照：與本作有共同演員，設定圍繞被抓住把柄的辦公室職員。"
+    }
+  ],
+  "angle_candidates": [
+    "從天界派遣天使到人間的群像設定，辨認本作與同演員其他作品的差異。",
+    "釐清來源檔日期與兩種官方日期，以及配信版片長。",
+    "比較奇幻任務、合租屋身分與職場脅迫三種故事起點。"
+  ],
+  "selected_thesis": "來源簡介以女神派遣天使處理人間問題、事件再波及天界，建立多人奇幻故事；想依這種設定選片的讀者，可將它與椿莉香參演的合租屋及職場題材區分。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "椿莉香",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "八ツ橋さい子",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "山口由愛",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "小日向芽瑠",
+      "source_field": "actress"
+    }
+  ],
+  "work_title": "世界終末的天界任務",
+  "display_short_title": "天界任務與人間變局",
+  "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+  "seo_title": "FTHTD-225 選片評析｜天界任務與同演員作品比較",
+  "social_title": "FTHTD-225：天使降臨的群像設定，和椿莉香其他作品差在哪？",
+  "short_review": "FTHTD-225 的來源簡介先設下女神派遣天使到人間的任務，再讓事件轉向天界。與椿莉香參演的合租屋、職場題材相比，選片差異在故事起點與人物關係，不能據此推論成片品質。",
+  "editorial_angle": "以可核對的故事前提比較同演員作品，並把官方日期、配信版片長及演員名單差異交代清楚。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "人間任務延伸至天界",
+      "supports": "本站來源簡介寫明女神莉香派遣天使降臨人間，後因事件使天界神祇捲入變局；這是本作可確認的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的設定差異",
+      "supports": "已提供的 HMN-931 來源快照從女裝入住合租屋展開，DSJH-021 則以辦公室職員被抓住把柄為前提；三部可按人物關係與題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本資料",
+      "supports": "已核對的 FANZA 公開資料分別列出官方發售日、官方配信開始日及配信版片長；來源檔另有日期原值，類型未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "演員名單存在差異",
+      "supports": "來源人物關係列七瀬栞，FANZA 已核對演員署名列梓まりの；現有材料不足以判定兩者的關係。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "任何實際畫面、聲音、台詞、演出或影片節奏的描述",
+    "導演姓名與系列前後作順序",
+    "官方章節安排、FANZA 評價分數及評論口碑",
+    "把來源檔日期認定為官方發售日或配信開始日",
+    "把來源與 FANZA 演員名單中不同的姓名視為同一人"
+  ],
+  "decision_guide": {
+    "thesis": "想找女神派遣天使、由人間任務牽動天界的多人奇幻設定，可先看本作的公開簡介；偏好合租屋身分安排或職場把柄關係，則可查同演員的其他本站評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女神、天使與人間任務串起多人設定，並提及事件波及天界；官方章節表尚無紀"
+    ],
+    "audience_for": [
+      "想按天界與人間兩層故事設定挑選多人作品的讀者。",
+      "想比較椿莉香在奇幻任務與合租屋身分設定中所屬作品的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以單一住處與隱藏身分作為故事起點的讀者，可先查 HMN-931。",
+      "不想選擇涉及職場把柄與脅迫設定的讀者，應留意 DSJH-021 與本作的題材差別，避免只憑共同演員選片。"
+    ],
+    "questions_answered": [
+      "本作與椿莉香參演的合租屋、職場題材有何設定差異？",
+      "來源檔日期和官方發售日、配信開始日各是什麼？",
+      "目前能確認哪個版本的片長、章節與評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先問：同演員作品該從哪個設定選？",
+      "body": "FTHTD-225 由 FALENO TUBE 推出。本站來源簡介把椿莉香飾演的女神莉香設為故事起點：她擔心人間人口減少，命令天使偽裝成人類、前往人間處理問題；簡介接著寫到某起事件使變局擴及天界。這些是公開文案提供的設定，足以讓讀者辨認它是一部以天界任務連起多位人物的作品。片商另行發布的官方簡介尚無紀錄，因此不能把來源文案當作已核對的片商逐字說法，也無從判斷影片實際如何呈現這段轉折。"
+    },
+    {
+      "heading": "人物與系列資料",
+      "body": "本站來源人物關係列出椿莉香、八ツ橋さい子、山口由愛、小日向芽瑠、真城かのん、塚本さや、七瀬栞、有馬せいな與若菜めあり。FANZA 已核對的日文署名則列椿りか、小日向める、塚本さや、梓まりの、山口由愛、若菜めあり、真城かのん、有馬せいな、八つ橋さい子。兩份名單在七瀬栞與梓まりの這一項不同，現有資料尚無紀錄可解釋差異，本文不將兩人合併或互相替換。FANZA 的系列欄記為「世界の終末～オハメ黙示録 最終性戦～」，標籤／廠牌欄記為 .WorKs；系列名稱本身不能證明作品的集數或前後順序。導演尚無紀錄，可核對的前作、後作也尚無紀錄。"
+    },
+    {
+      "heading": "和椿莉香其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[HMN-931](/works/hmn-931/)的來源快照從女裝入住女性合租屋、維持身分安排開始；本作的起點則是女神派遣天使處理人間問題。想看住處與身分如何牽動人物關係，可先查前者；想看奇幻任務如何帶出多人設定，本作的公開前提更貼近需求。[DSJH-021](/works/dsjh-021/)以辦公室職員被抓住把柄、遭到脅迫為設定，題材界線與本作不同。這些比較只回答選片前能確認的故事差異，不評斷三部的實際演出。"
+    },
+    {
+      "heading": "站內還有哪些同演員評析",
+      "body": "除上述兩部，程式掃描到的已發布同演員評析還有 [BAGR-093](/works/bagr-093/)、[DOKS-688](/works/doks-688/)、[DOKS-693](/works/doks-693/)、[DSJH-020](/works/dsjh-020/)、[MKMP-758](/works/mkmp-758/)、[MUFR-013](/works/mufr-013/) 與 [SUJI-319](/works/suji-319/)。這是本站已發布頁面的範圍，並非演員完整作品表；除已提供來源快照、足以說明設定的作品外，本文不憑標題推斷它們與本作的情節關係。"
+    },
+    {
+      "heading": "日期、片長與正版連結",
+      "body": "FANZA 公開資料列官方發售日為 2026 年 10 月 22 日，官方配信開始日也是 2026 年 10 月 22 日；兩者雖同日，仍是不同日期欄位。本站來源檔日期原值為 2026 年 9 月 27 日，日期類型尚無紀錄，不能改稱為官方發售日或配信開始日。FANZA 記錄的配信版片長為 133 分鐘；DVD 版、Blu-ray 版及其他既有官方頁版本片長均尚無紀錄。"
+    },
+    {
+      "heading": "官方資料、出處與核對範圍",
+      "body": "本次官方欄位核對日為 2026 年 12 月 4 日，依據 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fthtd00225)及其公開前端資料。提供的正版外連只有這個 FANZA 配信版商品頁；片商作品頁與 FANZA DVD 商品連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=9UavS4yyQ9f&cat=19)用於追溯來源檔，並非片商官網，本次未另開該頁。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能列出評價結論或影片分段。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何來源檔日期比官方日期早？答：來源檔只保留 2026 年 9 月 27 日原值，日期類型尚無紀錄；官方發售與配信開始各列為 2026 年 10 月 22 日，現有材料不能解釋日期差異。問：本作與 HMN-931 都有椿莉香，該先看哪一部資料？答：想查女裝入住合租屋的身分設定，先看 [HMN-931](/works/hmn-931/)；想查女神派遣天使、事件波及天界的設定，看本作。問：能依評分或章節挑選嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄，無法據此比較。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "894462a83aa29bc271ca973343caa6945ebe5b012caefe3ab616a596b14185ca",
+    "response_sha256": "18c7a75af7ce4695e8fd84b94edac91eccb8adc5bf4ca00d405a8f88096649a5",
+    "research_input_sha256": "6418995df2f62d5ff3678c802bb3890acf88f85a544371ff0a1228b01a2c6597",
+    "official_facts_sha256": "f45482d3f08d22b3ea897b391fab1866b771fdea003a0232e8ab87df60331d49",
+    "official_listings_sha256": "1933fa3cf6930820ce6f70a999888a4161b160b1f6938d1452203cde7e7dfb91",
+    "related_source_ids": [
+      "MUFR-013",
+      "HMN-931",
+      "DOKS-693",
+      "DSJH-021",
+      "DOKS-688",
+      "SUJI-319"
+    ]
+  }
+}
