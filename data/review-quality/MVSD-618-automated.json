@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "id": "MVSD-618",
+  "checked_at": "2026-12-03T23:11:33.831Z",
+  "review_sha256": "9e86d10ff64e08fb4235c2ebfe8ec9b88fc3e710dd03667dedf67e90e69a2e64",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit",
+    "missing_source_specific_title_concept",
+    "insufficient_presentation_signals"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "missing_source_specific_title_concept",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 2
+  }
+}

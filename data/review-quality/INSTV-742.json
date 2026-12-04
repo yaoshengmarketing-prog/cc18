@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "INSTV-742",
+  "review_sha256": "37ec34911fb50730fd116898d52c7966d7a9780982d0249052ee360923907497",
+  "selected_thesis": "來源標籤只能提供素人、自拍等分類線索；本作較具體的選片依據，是簡介所寫的少言寡語、相處時的不安感，以及旅館中的親密關係設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "回答「標籤是否足夠選片」：來源標籤列有素人、自拍與畫質分類，簡介則補出女孩的相處方式、親密關係及旅館場景。這些是公開設定的差異，不能推論實際影像或演出品質。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱女孩少言寡語，相處時使敘述者有些不安，並把親密時的性格反差列為重點。",
+      "supports": "文章以人物相處方式與反差作為主要選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將當天的情境設在便宜旅館。",
+      "supports": "旅館是可核對的公開場景設定，不能據此描述實際畫面。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「素人」「自拍」「720p」「全高清 (FHD)」「獨家限定」。",
+      "supports": "標籤提供分類與規格線索，沒有交代簡介中的相處關係；畫質與獨家標籤也不等於已核實的版本或銷售資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料核對摘要記載日期、片長、導演、系列及評價均尚無紀錄；同演員已發布評析掃描結果為空。",
+      "supports": "相關欄位須明寫尚無紀錄，不建立前後作或同演員比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「詩織」當作已核准的演員顯示名，也不把簡介中的「栞醬」當作已核實的演員署名。",
+    "不把來源檔日期改稱官方發售日或配信開始日。",
+    "不由「自拍」「獨家限定」標籤推論拍攝方式、販售範圍或成片品質。",
+    "不編造官方章節、評價、片長、導演、系列或前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

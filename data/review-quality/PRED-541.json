@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "PRED-541",
+  "review_sha256": "06f123c2b4655bbae8f148e334849b9ac7313a060bedb2a25ec60f2c1e9857eb",
+  "selected_thesis": "PRED-541 的辨識點是泳隊顧問遭隊員侵害的非自願設定；與 PRED-904 的通勤、辦公室關係相比，讀者應先按自己能否接受強迫題材選擇，再核對版本資料。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "游泳隊顧問強姦輪姦中出",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "水泳部顧問輪●レ●プ中出し",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "游泳隊顧問強姦輪姦中出",
+    "editorial_judgment": "用教師與隊員、職場前輩與通勤者兩組人物關係，說明同演員作品的題材差異；日期和片長依官方資料分別標示類型與版本。",
+    "source_keywords": [
+      "楪可憐",
+      "游泳隊顧問強姦輪姦中出",
+      "水泳部顧問輪●レ●プ中出し",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品資料",
+      "supports": "PREMIUM 官方作品頁列官方發售日 2023-12-19、DVD 版 150 分鐘、導演赤井彗星、官方系列、エレガンス廠牌及演員日文署名楪カレン。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "配信資料",
+      "supports": "已提供的 FANZA 公開前端核對結果列官方配信開始日 2023-12-15、配信版 151 分鐘；評分與章節表尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作公開設定",
+      "supports": "官方日文題名與已提供的來源簡介都將泳隊顧問、競技泳裝及隊員造成的非自願侵害列為設定，支持題材取捨，不支持對成片表現作判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品比較",
+      "supports": "已提供的 PRED-904 來源快照以電車通勤、前輩 OL 及辦公室為人物關係；與本作的泳隊顧問及隊員設定不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析",
+      "supports": "已提供的程式掃描結果列出七篇同演員已發布評析，可使用對應的 /works/ 內部連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定官方系列的集數、前作或後作。",
+    "不將宣傳文案當成已觀看的畫面、聲音、表演或成片品質。",
+    "不推定來源檔日期的類型，也不以兩個版本片長的差異推測內容增減。",
+    "不補寫 FANZA 評分、評論、官方章節或演員官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SONE-004",
+  "review_sha256": "45dd42c98dae7b3108e79b3897e6e6b53aae2414b1128007294e84f530b72eb4",
+  "selected_thesis": "本作的公開簡介以逢澤美優轉入成人作品的四個月為企劃主軸；站內其他同演員作品則有受託照顧、概念咖啡廳競爭或精選合輯等不同起點。這是事前可辨認的設定差異，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "新人no.1",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "新人no.1",
+    "editorial_judgment": "以出道轉身的公開設定為選片起點，對照同演員其他已發布評析，並釐清實體版與配信版資料。",
+    "source_keywords": [
+      "逢澤美優",
+      "新人no.1",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以轉入成人作品的四個月為企劃說法。",
+      "supports": "本作的選片重點是出道轉身設定；簡介中的個人經歷與情緒描述不當作已獨立核實的事實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列導演 TAKE-D、系列「新人NO.1 STYLE」、官方發售日及兩種實體版片長。",
+      "supports": "可明確標示官方身分與實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料可與官方發售及實體版資料分列，避免混用日期或分鐘數。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析涵蓋受託照顧、概念咖啡廳競爭及精選合輯等設定。",
+      "supports": "讀者可按企劃起點比較作品，而非僅按演員姓名挑選。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "來源簡介所述的演藝經歷、猶豫與決定，未當作獨立核實的人物傳記。",
+    "未從宣傳文案推論影片品質、演出實感或實際分段。",
+    "沒有資料可確認本作在官方系列中的前作或後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

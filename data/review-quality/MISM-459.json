@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MISM-459",
+  "review_sha256": "7c56e3e56947c27991682cb1daabd092582622381bf858de1f3fac7868ceed78",
+  "selected_thesis": "本作可確認的選片重點，是美波梢與坂本りお共同出演的女僕主從設定，以及來源標籤所提示的強迫與高強度成人題材；公開資料不足以評斷實際呈現。",
+  "title_basis": {
+    "performer": "美波梢、坂本りお",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美波梢",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "アナルメイドコレクション",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "坂本りお",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美波梢",
+    "presentation_feature": "アナルメイドコレクション",
+    "editorial_judgment": "以雙演員、女僕主從關係及強迫題材作為選片判斷，並釐清配信版與三種日期紀錄。",
+    "source_keywords": [
+      "美波梢",
+      "アナルメイドコレクション",
+      "坂本りお",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係列美波梢、坂本りお；官方資料列日文署名美波こづえ、坂本りお。",
+      "supports": "本作有兩位已核對的出演者，正文可並列來源名稱與官方日文署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以女僕服從主人為設定，來源標籤另列女僕與強迫題材。",
+      "supports": "選片時不能只把「女僕」理解為服裝線索；不接受強迫設定的讀者也有明確的避開依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日 2026-11-24、配信開始日 2026-11-20、配信版 128 分鐘。",
+      "supports": "日期需按類型分列，片長只能標為配信版紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演イナバール與系列アナルメイドコレクション；站內掃描未找到其他已發布的同演員評析。",
+      "supports": "可以交代導演與系列名稱，但不能推定前後作或建立沒有資料支持的站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源宣傳描述寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未推定系列集數、前後作、DVD 或 Blu-ray 片長。",
+    "未憑印象補入同演員作品、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

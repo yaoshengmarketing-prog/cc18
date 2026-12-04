@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HMN-647",
+  "review_sha256": "d3d9287d172cff1006db1da13ce82a6140440ee11660567c660cf35cd8a9dabd",
+  "selected_thesis": "本作的公開資料以逢澤美優的「解禁」宣傳和多人設定為辨識點；想看出差衝突或同居關係的讀者，可依同演員其他作品的不同前提選片。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "超S級美少女",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "超S級美少女",
+    "editorial_judgment": "以同演員作品的人物關係起點回答選片問題，將宣傳設定、官方版本資料與來源檔紀錄分開說明。",
+    "source_keywords": [
+      "逢澤美優",
+      "超S級美少女",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列逢沢みゆ、導演トレンディ山口及本中，系列欄未列。",
+      "supports": "作品身分、官方署名與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁與 FANZA 公開前端資料分別記錄 DVD、配信版的日期和片長。",
+      "supports": "按日期類型與版本分列資料，避免將兩種片長混用。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以「解禁」為宣傳重點；來源標題及標籤列有多人設定。",
+      "supports": "將本作辨識為解禁宣傳與多人設定的選片候選，不據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-562 的來源快照以出差、酒會及上司為起點；EKDV-801 以受託照顧及同居關係為起點。",
+      "supports": "同演員作品之間可核對的設定差異與選片取捨。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把文案中的「元偶像」當成已核實的人物經歷。",
+    "不推論實際畫面、聲音、演出表現或影片分段。",
+    "不依番號或題材推定官方系列及前後作。",
+    "不編造 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

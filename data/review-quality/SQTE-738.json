@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-738",
+  "review_sha256": "9cf869f0a5bbc6d20be66aa3f3d4815d5c46f8175bf737291fdab5034e18437f",
+  "selected_thesis": "本作以按摩服務中的角色互動作為選片線索；想看出差中的上司關係或受託照顧後的同居關係，應選同演員的其他作品。",
+  "title_basis": {
+    "performer": "逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "人に言えない私だけの裏エステ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "人に言えない私だけの裏エステ",
+    "editorial_judgment": "以服務關係和人物起點作比較，協助讀者在同演員作品之間選片。",
+    "source_keywords": [
+      "逢澤美優",
+      "人に言えない私だけの裏エステ",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定新人按摩師與客人，系列名稱為「人に言えない私だけの裏エステ」。",
+      "supports": "本作以按摩服務關係作為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-562 的來源簡介以出差、酒會及討厭的上司為故事前提。",
+      "supports": "DASS-562 與本作的人物關係及場景起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "EKDV-801 的來源簡介以受前輩所託照顧美優及共同生活為前提。",
+      "supports": "EKDV-801 適合尋找受託照顧關係的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期應按類型、片長應按版本說明。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案當作成片品質或演員實際表現的證據。",
+    "未推定同系列前後作、導演、DVD 版片長或官方評價。",
+    "未把來源檔日期直接改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}

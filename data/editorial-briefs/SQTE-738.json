@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-738",
+  "generated_at": "2026-12-03T07:59:05.618Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SQTE-738.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "逢澤美優",
+    "premise": "作品以「逢澤美優」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「逢澤美優」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "逢澤美優",
+      "逢澤美優"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [
+      "美容院"
+    ],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由逢澤美優演出，本作的按摩服務設定，與本站已發布的出差題材和受託照顧題材有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、日文署名、片商與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=sqte00738",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=qmLzBNwo84z&cat=19",
+      "supports": "提供本作標題、簡介、來源檔日期與人物關係的來源快照；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hCbyISJ4I9q&cat=19",
+      "supports": "提供 DASS-562 出差與上司設定的來源快照；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rFGPULXYvfd&cat=19",
+      "supports": "提供 EKDV-801 受託照顧設定的來源快照；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以按摩師與客人的服務關係，對照同演員作品中的職場出差和受託照顧關係。",
+    "釐清配信開始日、官方發售日與來源檔日期的不同用途。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以按摩服務中的角色互動作為選片線索；想看出差中的上司關係或受託照顧後的同居關係，應選同演員的其他作品。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "逢澤美優",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "人に言えない私だけの裏エステ",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "逢澤美優的專屬精油按摩",
+  "display_short_title": "逢澤美優的按摩服務設定",
+  "title": "從按摩服務關係挑選逢澤美優作品",
+  "seo_title": "SQTE-738｜逢澤美優的按摩服務題材選片評析",
+  "social_title": "逢澤美優的按摩服務設定，和她的出差題材有何不同？",
+  "short_review": "SQTE-738 的公開簡介以新人按摩師和客人的服務關係為中心。若想按人物關係挑選逢澤美優作品，本作與出差上司、受託照顧兩種設定的差別明確；公開資料尚不能回答實際呈現方式。",
+  "editorial_angle": "以服務關係和人物起點作比較，協助讀者在同演員作品之間選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定新人按摩師與客人，系列名稱為「人に言えない私だけの裏エステ」。",
+      "supports": "本作以按摩服務關係作為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-562 的來源簡介以出差、酒會及討厭的上司為故事前提。",
+      "supports": "DASS-562 與本作的人物關係及場景起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "EKDV-801 的來源簡介以受前輩所託照顧美優及共同生活為前提。",
+      "supports": "EKDV-801 適合尋找受託照顧關係的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期應按類型、片長應按版本說明。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案當作成片品質或演員實際表現的證據。",
+    "未推定同系列前後作、導演、DVD 版片長或官方評價。",
+    "未把來源檔日期直接改稱官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想看按摩師與客人的服務關係，可先查本作；想看出差上司或受託照顧的關係起點，可查同演員的其他已發布評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以新人按摩師、客人及精油按摩為設定；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想依按摩服務的角色關係挑選逢澤美優作品的讀者。",
+      "想先分清同演員作品各自的人物起點，再決定查哪一部的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好出差途中上司與下屬關係設定的讀者，可先查 DASS-562。",
+      "偏好受託照顧及共同生活設定的讀者，可先查 EKDV-801。"
+    ],
+    "questions_answered": [
+      "本作與同演員其他作品的設定差在哪裡？",
+      "官方發售日和配信開始日為何不同？",
+      "目前有哪些版本、評價與章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定開始選",
+      "body": "SQTE-738 是 S-Cute 收錄逢澤美優的作品；已核對的官方日文署名為逢沢みゆ。公開簡介把她設定為新人按摩師，以客人接受精油按摩作為互動起點。選片時值得先問的是：你想看服務者與客人的角色關係，還是想看其他情境先建立的人物牽連？本作的題材辨識點是按摩服務設定，來源標籤中的「美容院」只提供場景線索，沒有交代完整的人物關係。簡介中的稱讚與情節描述屬公開宣傳文案，不能據此判斷成片品質。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "本站已發布的同演員評析中，[DASS-562](/works/dass-562/)以出差、酒會和討厭的上司建立關係；它涉及上司襲擊的非自願設定。若不想接觸這類題材，本作的按摩服務前提與它不同，但公開簡介仍是選片前應先核對的範圍。[EKDV-801](/works/ekdv-801/)則從受前輩所託照顧美優開始，延伸到共同生活，也含非自願情境。想找受託照顧的人物安排，可查那部；想以按摩師與客人的服務關係為主要線索，則查本作。這些是公開設定的差異，不能用來比較三部的實際演出。\n\n本站另有[SONE-004](/works/sone-004/)的出道企劃評析、[MMPB-144](/works/mmpb-144/)的多人概念咖啡廳題材評析，以及[EMBM-055](/works/embm-055/)的多人黑絲襪主題評析。已發布的同演員評析還包括[HNMG-002](/works/hnmg-002/)、[MIAB-677](/works/miab-677/)與[MKMP-758](/works/mkmp-758/)。這份站內清單只表示本站目前可閱讀的評析範圍，不能當作演員完整作品目錄。"
+    },
+    {
+      "heading": "日期、版本與系列資料",
+      "body": "FANZA 已核對資料列官方發售日為 2026 年 12 月 1 日、官方配信開始日為 2026 年 11 月 28 日。本站來源檔日期原值也是 2026 年 11 月 28 日，但其日期類型尚未核實；兩者同日，可作為理解來源檔日期的線索，不能直接把該欄改標為官方配信開始日。\n\n配信版片長為 102 分鐘。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sqte00738)可核對商品連結。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，因此目前無從比較不同版本相差幾分鐘。FANZA 品番為 sqte00738。官方資料列系列「人に言えない私だけの裏エステ」；導演尚無紀錄，官方前作、後作與系列次序也尚無紀錄，不能按番號推定。"
+    },
+    {
+      "heading": "適合誰，以及資料的界線",
+      "body": "若你偏好先從人物身分和服務場景選片，本作的按摩師與客人設定足以作為查找理由。若你要的是有出差上司衝突的故事前提，DASS-562 更符合；若要受託照顧及共同生活的前提，EKDV-801 更直接。官方章節表尚無紀錄，無法據公開資料指出影片分段；FANZA 評價分數與評論尚無紀錄，也不能以宣傳文案代替口碑。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "問：為什麼有兩個官方日期？答：2026 年 11 月 28 日是官方配信開始日，2026 年 12 月 1 日是官方發售日，兩個欄位記錄的事件不同；本站來源檔另有同為 11 月 28 日的原值，日期類型尚未核實。\n\n問：是否能比較配信版與 DVD 版長短？答：目前只有配信版片長紀錄；DVD 版片長尚無紀錄，不能計算差值。\n\n問：能先看評價或章節決定嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄，目前只能依已公開的設定及版本資料篩選。"
+    },
+    {
+      "heading": "官方資料與出處",
+      "body": "上述官方欄位依[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sqte00738)及其公開前端資料核對，核對日為 2026 年 12 月 3 日。本站的[來源作品頁](https://cc18.tv/player.php?uuid=qmLzBNwo84z&cat=19)供對照來源檔，並非片商官網；本次未另開啟該頁。片商單品作品頁網址尚無紀錄，DVD 商品頁網址尚無紀錄。本文使用已核對的官方欄位與提供的來源快照，本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0dc7a0cc8c800c4e66f4cff697a0714b0eafc3ce07733fe5f422ec9834796707",
+    "response_sha256": "1345f27e3b80efd236a8eea63f52f7b723a68f7b79ae0173b375a6e64fc345a8",
+    "research_input_sha256": "bf5f224c7cc6db4e5b359dd6afa8c0fd51140e3fdbae848b07690e4edbb221b3",
+    "official_facts_sha256": "dee6e596204d3e7acc407bb81e9647475761cd295419de5405691ae346c7c4a9",
+    "official_listings_sha256": "52c149f1851f336de133bb54d94be9f76122b06fc28eea079e7c1d87a27193f9",
+    "related_source_ids": [
+      "SONE-004",
+      "DASS-562",
+      "EKDV-801",
+      "HNMG-002",
+      "MMPB-144",
+      "EMBM-055"
+    ]
+  }
+}

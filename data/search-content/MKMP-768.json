@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "movie_id": "MKMP-768",
+  "generated_at": "2026-12-03T20:44:07.706Z",
+  "source_snapshot_hash": "sha256:0b5203fb0a9a2c9be979a9f8ca2beef78d027744abf44cabc086f8e1b016a642",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想找明確的叱責女僕角色關係，可先看本作；想按多種情境或精選合輯挑選，則比較同演員的另外兩部作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開標題與簡介以女僕身分、言語叱責和主觀設定為辨識重點；實際呈現方式尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好先確認女僕角色及言語主導關係，再決定是否選片的讀者。",
+      "正在比較尾崎惠梨香本站作品，想區分單一角色設定與多情境企劃的讀者。"
+    ],
+    "not_for": [
+      "主要想依五種不同情境挑片的讀者；MKMP-751 的公開企劃更直接。",
+      "主要想找百段精選合輯的讀者；MKMP-758 的來源定位更明確。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由尾崎惠梨香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "尾崎惠梨香"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MKMP-751",
+      "relation_type": "same_performer",
+      "reason": "同樣由尾崎惠梨香出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "尾崎惠梨香"
+      ],
+      "contrast_signals": [
+        "極致痴女神作法",
+        "癡女"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與本站另外兩部尾崎惠梨香作品的公開設定差在哪？",
+    "官方發售日、配信開始日和來源檔日期如何區分？",
+    "目前有哪些已核對的版本、評價及章節資料？"
+  ]
+}

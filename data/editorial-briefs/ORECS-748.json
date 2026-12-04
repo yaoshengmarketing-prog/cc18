@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "ORECS-748",
+  "generated_at": "2026-12-03T22:42:05.539Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ORECS-748.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "兩名工作人員"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "「護士」標籤是否足以說明 ORECS-748 的選片重點？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=MkEznrVhc1&cat=19",
+      "supports": "本站來源快照記錄作品標題、2026-11-22 的來源檔日期、照護高齡男性的設定與職業標籤；本次未重新開啟頁面。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=orecs748",
+      "supports": "2026-12-04 的核對紀錄標示此頁未能讀取，因此不作為作品欄位的事實依據。"
+    }
+  ],
+  "angle_candidates": [
+    "從日常照護工作延伸至成人需求的設定",
+    "職業標籤與來源簡介能提供不同程度的選片線索",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「護士」標籤只指出職業外觀；來源簡介更具體地把入浴、穿衣與整理床單等照護工作，接到高齡男性的成人需求。讀者應依是否接受這項設定選片，而非把它當成一般醫療職場故事。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "高齡照護中的成人需求",
+  "display_short_title": "高齡照護設定",
+  "title": "從日常照護轉向成人需求的選片線索",
+  "seo_title": "ORECS-748｜高齡照護設定選片評析",
+  "social_title": "高齡照護設定：從來源簡介看選片取捨",
+  "short_review": "來源簡介以高齡男性的日常照護為起點，再轉向成人需求。「護士」標籤無法單獨說明這項轉折；若對照護關係中的性題材有顧慮，宜先避開。",
+  "editorial_angle": "依來源簡介辨認照護工作與成人需求如何連在同一設定中，並交代目前無法核實的官方欄位。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先描述協助入浴、穿衣及更換床單，後續轉向高齡男性的成人需求。",
+      "supports": "本作的選片重點是照護關係延伸出的成人情境，不能只靠職業標籤判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「護士」與「多種職業」，但未交代具體人物姓名或正式系列。",
+      "supports": "職業標籤可供初步篩選，人物身分與系列仍須標示為尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 的官方資料核對紀錄未取得日期、各版本片長、導演、系列、評價或章節表。",
+      "supports": "上述欄位不得由來源檔日期、標題或宣傳描述推算。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未由標題中的「兩名工作人員」推定已核實的演員人數或姓名。",
+    "未推定片長、導演、系列、前後作、評價、章節或影片實際呈現。"
+  ],
+  "decision_guide": {
+    "thesis": "想找照護工作與成人需求相連的設定，可參考本作來源簡介；若只想找一般醫療職場或需要官方版本資訊才能決定，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以入浴、穿衣與整理床單等日常照護工作起筆，再描述照護關係轉向成人需求；這"
+    ],
+    "audience_for": [
+      "想依高齡照護與成人需求相連的明確設定挑片的讀者。",
+      "想知道「護士」標籤之外，來源簡介實際交代了什麼的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找一般醫療職場故事、不接受照護關係延伸至性題材的讀者。",
+      "必須先核對官方發售日、配信日期或版本片長才決定的讀者。"
+    ],
+    "questions_answered": [
+      "來源檔日期是否等於官方發售日或配信開始日？目前不能確認。",
+      "各版本片長與官方評價是否可查？本次尚無紀錄。",
+      "本站是否有同演員的其他已發布評析？目前沒有找到。"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "設定重點在哪裡",
+      "body": "ORECS-748 的本站來源簡介從女性護理員照顧高齡男性寫起：協助入浴、穿衣與整理床單，之後把照護關係延伸至成人需求。這回答了選片時比職業名稱更具體的問題：「護士」標籤指出人物的工作身分，卻沒有說明本作為何以高齡照護為情境，也沒有交代成人情節與日常照護如何相連。若讀者要找的是這種關係設定，簡介比單看標籤更有用；若只想看一般醫療職場故事，本作的公開設定並不符合。來源標題提到「兩名工作人員」，但目前沒有可核對的人物名單，不能據此確認演員姓名或人數。演員主要名稱、官方日文署名均尚無紀錄。"
+    },
+    {
+      "heading": "能比較到哪一步",
+      "body": "目前本站沒有其他已發布的同演員評析頁；同系列、同片商及前後作也尚無可核對紀錄，因此不能建立跨作品的選片比較。就本作已知資料而言，日常照護工作與成人需求是兩個不同的選片線索：前者說明人物關係的起點，後者說明來源簡介實際要呈現的成人題材。讀者若只因「護士」或「多種職業」標籤而期待多種職場故事，可能會選錯方向；簡介所能確認的是高齡男性照護這一情境，並未提供逐段場景清單。這項區別只用來辨認題材，不表示影片情節品質或演出效果。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本站來源檔日期為 2026-11-22，日期類型尚未核實，不能改稱官方發售日或配信開始日。官方發售日尚無紀錄；官方配信開始日尚無紀錄。配信版片長尚無紀錄；DVD 版片長尚無紀錄；Blu-ray 版片長尚無紀錄；既有官方頁資料記錄的版本片長也尚無紀錄。導演、官方系列、廠牌與前後作均尚無紀錄，不能因番號或題材自行推定。官方作品簡介與官方章節表尚無紀錄，因此本文的設定判斷僅依本站來源簡介，不寫影片分段。"
+    },
+    {
+      "heading": "適合誰與資料限制",
+      "body": "偏好照護者與受照護者之間有明確成人題材設定的讀者，可用來源簡介判斷本作是否接近自己的選片方向。若不接受照護關係延伸至性題材，或希望先知道人物署名、正式系列與各版本資料，再決定是否選片，現有資料不足以滿足這些需求。來源文案描述的是作品設定，不能據此推論成片的表現。FANZA 評價分數與評論尚無紀錄，不能用宣傳文字替代口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：2026-11-22 是發售日還是配信開始日？答：它是本站來源檔日期，類型尚未核實；兩種官方日期都尚無紀錄。問：為何沒有列片長？答：配信版、DVD 版、Blu-ray 版與既有官方頁版本的片長均尚無紀錄，不能把任一版本的數字猜給另一版本。問：有沒有同演員作品、評價或章節可參考？答：本站目前沒有其他已發布的同演員評析頁；FANZA 評價與官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "出處與核對日",
+      "body": "本文使用[本站來源頁](https://cc18.tv/player.php?uuid=MkEznrVhc1&cat=19)所保存的標題、簡介與標籤快照；該連結供核對來源資料，並非片商官網或已確認的正版購買連結。本次沒有可列出的片商作品頁、FANZA 配信頁或 DVD 商品頁。2026-12-04 的官方資料核對紀錄顯示，[FANZA 候選頁](https://video.dmm.co.jp/av/content/?id=orecs748)未能讀取，故不從該頁引用作品事實。以上材料只支持公開設定與資料狀態；本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0f7928747097f7d171a9103226a103acd882501cb6d8b3e8a211b4786553b7fc",
+    "response_sha256": "6fee1a55a4fcceef103ca166b261f59b9def75177c60a4fb958eb03f0e21c4a2",
+    "research_input_sha256": "d450010128ad65852890502e437e7a740935901bc367f1130fe83f51a8be9a6e",
+    "official_facts_sha256": "289a6c349bc0f7647b4d94dcb44a341941bac299cb955fc1f048d0a448fea134",
+    "official_listings_sha256": "0c193404a830c981ddac5863e7744399a5fde36245aa67e25ccc5c7795b9e1a5",
+    "related_source_ids": []
+  }
+}

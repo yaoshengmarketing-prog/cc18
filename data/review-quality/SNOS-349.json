@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-349",
+  "review_sha256": "df75545418190951e6aa9e5176daa143bd76796407e0d03c2bdcd470267cb919",
+  "selected_thesis": "可核對的文案把希望みう的素顏與親吻放在選片前景；若讀者需要明確的人物關係或情節前提，現有公開資料不足以支持那種選法。",
+  "title_basis": {
+    "performer": "希望みう",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希望みう",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "特大號新人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希望みう",
+    "presentation_feature": "特大號新人",
+    "editorial_judgment": "以公開文案辨認作品主軸，並把配信、DVD 與 Blu-ray 的日期和片長分開核對。",
+    "source_keywords": [
+      "希望みう",
+      "特大號新人",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方標題與本站來源簡介都以希望みう的素顏、親吻和自然狀態為重點。",
+      "supports": "本作較適合先按這些公開設定篩選的讀者；文案不能證明成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列發售日、實體版片長與導演，系列欄未列。",
+      "supports": "可交代實體版資料，不能建立官方系列或推定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "配信紀錄須與 S1 官方作品頁的實體版紀錄分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源中文標題中的「希望美羽」升為演員主要名稱；目前沒有核准的繁中顯示名紀錄。",
+    "未將來源簡介的「第三部」當作已核實的作品順序，也未據此指定前作。",
+    "未由宣傳文案推論實際演出、畫面、聲音、節奏或影片品質。",
+    "未編造 FANZA 評分、評論、章節或同演員本站作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-02T16:00:00.000Z"
+}
