@@ -233,6 +233,12 @@
 - **現在怎麼擋：** 已有程式擋。本機 `oldfix-merge\run-merge-gate.ps1`：STOP 可寫 `EXPIRES=yyyy-MM-ddTHH:mm:ss+08:00`（或 `有效至：`）。已到期就寫 `STOP_EXPIRED_ALERT` 並忽略這份 STOP，繼續檢查其他合併條件；未到期但檔案逾 6 小時，或沒寫到期時間且已逾 6 小時，就寫 `STOP_STALE_ALERT` 到當次 log，並追加 `oldfix-merge\logs\STOP-STALE.txt`，但仍然暫停合併。新建 STOP 應寫明原因與到期時間，處理完就改名（例如 `STOP.resolved-日期-原因`），不要只留一個沒有期限的 STOP。
 - **還缺什麼：** 警示只寫在本機閘門 log 與 `STOP-STALE.txt`，沒有另推到聊天或站主通知。排程時刻本身不改。
 
+### 29. 合併閘門解析 gh JSON 失敗，已綠的 oldfix PR 整晚不合
+
+- **發生什麼：** 從 2026-12-02 16:51（台北時間 UTC+8）起，閘門只要走到「列出待合 PR」就寫 `ERROR parse pr list`，然後以 exit 3 結束。#251（當天 16:01）是排程最後一次成功自動合併；之後 #252、#255–#257 都是人工合的。#258（NEO-953）從 12/3 15:04 起 mergeStateStatus 已是 CLEAN、CI 全綠，整晚多次空檔（四把鎖都空、也沒有 Content pipeline 在跑）都沒合，到 12/4 09:20 仍是 OPEN。
+- **根本原因：** 本機排程跑的是 Windows PowerShell 5.1，系統代碼頁是 CP950；`gh pr list --json` 輸出 UTF-8。舊腳本用 `2>&1 | Out-String` 再 `ConvertFrom-Json`，等於用 CP950 解讀 UTF-8。PR 標題裡的中文會把 JSON 字串的引號吃掉或插入非法跳脫，解析失敗。互動視窗有時是 UTF-8，手動跑會成功，所以不容易發現。12/3 14:16 加上的 STOP 到期檢查與此無關；腳本本身也須存成 UTF-8 含 BOM，否則 PowerShell 5.1 會用 CP950 讀腳本而語法錯誤。
+- **現在怎麼擋：** 已有程式擋。本機 `oldfix-merge\run-merge-gate.ps1` 改為把 `gh` 的 stdout 重導到檔案，再用 UTF-8 讀出來解析（不再經過主控台代碼頁）；列表也不再抓用不到的 `title`。每次執行覆寫 `logs\heartbeat.txt`（時間、結果、當次 log 路徑）。若有 oldfix PR 已 CLEAN、可合併且 CI 綠超過 3 小時仍未合，追加寫入 `logs\STALE-PR.txt`。JSON 解析失敗寫 `logs\PARSE-ERROR.txt`；exit 非 0 寫 `logs\GATE-ERROR.txt`。
+- **還缺什麼：** 警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻本身不改。
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
