@@ -3,6 +3,7 @@ import {resolve} from 'node:path';
 import {validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
 import {catalogCodeMatchesWork, factsAlignWithSiteWork} from '../../src/lib/official-facts-match.mjs';
 import {autoExclusionDecision} from '../editorial/lib/selection-gate.mjs';
+import {fanzaCids, isKnownDifferentFanzaProduct} from '../editorial/lib/fanza-cid-candidates.mjs';
 import {loadSkipIds, resolveStudioKey, STUDIOS} from '../editorial/fetch-official-facts.mjs';
 
 const id = process.argv[2]?.trim().toUpperCase();
@@ -27,13 +28,9 @@ if (!studioKey) {
   process.exit(0);
 }
 const studio = STUDIOS[studioKey];
-const [prefix, number] = id.toLowerCase().split('-');
-const cids = [...new Set(['', '1', '118', 'h_118', 'h_019', 'h_047', 'h_113', 'h_173'].flatMap((vendor) => [
-  `${vendor}${prefix}${number}`, `${vendor}${prefix}${number.padStart(5, '0')}`,
-]))];
 const query = 'query($id:ID!){ppvContent(id:$id){id title makerReleasedAt deliveryStartDate duration actresses{name} maker{name} series{name} directors{name} genres{name} description}}';
 let found;
-for (const cid of cids) {
+for (const cid of fanzaCids(id)) {
   const response = await fetch('https://api.video.dmm.co.jp/graphql', {
     method: 'POST',
     headers: {'content-type': 'application/json', origin: 'https://video.dmm.co.jp', referer: 'https://video.dmm.co.jp/av/'},
@@ -42,7 +39,10 @@ for (const cid of cids) {
   });
   if (!response.ok) continue;
   const item = (await response.json()).data?.ppvContent;
-  if (item && catalogCodeMatchesWork(id, item.id)) { found = item; break; }
+  if (item && !isKnownDifferentFanzaProduct(id, item.id) && catalogCodeMatchesWork(id, item.id)) {
+    found = item;
+    break;
+  }
 }
 let facts;
 if (found) {
