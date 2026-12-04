@@ -239,6 +239,14 @@
 - **根本原因：** 本機排程跑的是 Windows PowerShell 5.1，系統代碼頁是 CP950；`gh pr list --json` 輸出 UTF-8。舊腳本用 `2>&1 | Out-String` 再 `ConvertFrom-Json`，等於用 CP950 解讀 UTF-8。PR 標題裡的中文會把 JSON 字串的引號吃掉或插入非法跳脫，解析失敗。互動視窗有時是 UTF-8，手動跑會成功，所以不容易發現。12/3 14:16 加上的 STOP 到期檢查與此無關；腳本本身也須存成 UTF-8 含 BOM，否則 PowerShell 5.1 會用 CP950 讀腳本而語法錯誤。
 - **現在怎麼擋：** 已有程式擋。本機 `oldfix-merge\run-merge-gate.ps1` 改為把 `gh` 的 stdout 重導到檔案，再用 UTF-8 讀出來解析（不再經過主控台代碼頁）；列表也不再抓用不到的 `title`。每次執行覆寫 `logs\heartbeat.txt`（時間、結果、當次 log 路徑）。若有 oldfix PR 已 CLEAN、可合併且 CI 綠超過 3 小時仍未合，追加寫入 `logs\STALE-PR.txt`。JSON 解析失敗寫 `logs\PARSE-ERROR.txt`；exit 非 0 寫 `logs\GATE-ERROR.txt`。
 - **還缺什麼：** 警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻本身不改。
+
+### 30. OldFix 因別頁既有檢查紅 AUTO STOP 約 33 小時，且沒有警示
+
+- **發生什麼：** 2026-12-03 00:19 與 01:19（台北時間 UTC+8）兩輪 OldFix，Codex 都已寫好 2 頁（IDPC-001、REBD-1063、START-658、FSFST-007），逐頁硬檢查與 qa-draft 都通過。但整批檢查 `official-facts:test` 紅在**另一頁 MIDA-771**（正文把 120 分鐘寫得像 FANZA 所列，資料卡配信版是 121 分鐘）。程式把整批還原，把寫好的頁丟進人工池，並以 exit 3 結束；連續失敗 2 次後 01:19 寫出 AUTO STOP。之後每小時 :13 的 OldFix 都只寫一行 `STOP_REASON: STOP file present` 就結束，直到 12/4 10:46 解除，停擺約 33 小時。MIDA-771 在 12/3 01:38 已修好進 main，但 STOP 沒人解。另外，對照組 30 頁裡有 12 頁在 OldFix 待補佇列，卻不在佇列的 `control` 跳過名單內。
+- **根本原因：** 整批檢查不分「紅在本輪改的頁」和「紅在本輪沒改的頁」，一律整批還原、丟人工池、計入連續失敗。OldFix 也沒有像合併閘門那樣的「STOP 放太久」警示和每輪 heartbeat，所以停了一天多都沒被發現。佇列的 `control` 名單只有 18 頁，少了 12 頁對照組。
+- **現在怎麼擋：** 已有程式擋（本機 `C:\Users\User\cc18-ops\oldfix\`，2026-12-04）。`oldfix-run.mjs`：整批檢查失敗時，先把本輪變更暫存到 `round-snapshots\<stamp>`，把 worktree 還原成該輪起點（origin/main）再跑一次同一個檢查當基準，判斷完再把本輪變更放回。基準也紅、且本輪紅字點名的頁都在基準點名的頁裡，就判定為「別頁紅」：不還原本輪寫好的頁、不丟人工池，佇列標 `kept_foreign_red`，以 exit 4 結束，並追加 `logs\FOREIGN-RED-ALERT.txt`；此時不 commit、不開 PR。其他情況照舊還原並丟人工池（exit 3）。`run-oldfix.ps1`：exit 4 不計連續失敗、不寫 AUTO STOP；STOP 可寫 `EXPIRES=`／`有效至：`，到期就忽略並繼續，未到期但逾 6 小時就寫 `STOP_STALE_ALERT` 到當次 log 並追加 `logs\STOP-STALE.txt`（同合併閘門）；每輪覆寫 `logs\heartbeat.txt`。佇列 `control` 補齊對照組 30 頁；另加 `rescue_hold` 名單（10 頁舊稿救援中，暫不排入）；`--ids` 手動指定也不能繞過對照組、不碰與 `rescue_hold` 名單。本機模擬：基準綠、紅在本輪改的頁 → own；基準紅在 MIDA-771、本輪只改 START-658 → foreign，且本輪變更完整放回。
+- **還缺什麼：** 別頁紅時保留的頁不會自動開 PR，要等別頁修好後由人工從 worktree 或 `round-snapshots` 取回。`kept_foreign_red` 的頁不會自動回到待補。警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻（:13）與每日上限本身不改。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
