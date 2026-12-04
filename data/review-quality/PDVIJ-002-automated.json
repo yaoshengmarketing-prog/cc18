@@ -1,20 +1,48 @@
 {
   "schema_version": 2,
   "id": "PDVIJ-002",
-  "checked_at": "2026-11-06T21:45:50.695Z",
-  "review_sha256": "449a7636f677847ee59b62e1c5bd8fde0dfb905b820789c42a495a4c8636ff9b",
+  "checked_at": "2026-12-04T05:18:23.209Z",
+  "review_sha256": "4ec61b5dbf5a02e146bbb93c69597d3d303657eccd5028722f711cd96c563693",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
     {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "這是グラフィティジャパン的 PDVIJ-002。官方日文演員署名同為愛川由美；本文沿用本站既有中文主名。公開簡介把關係起點放在女婿撞見岳母的私密時刻，接著以知情者的身分施壓。若選片時在意的不是籠統的禁忌標籤，而是誰掌握秘密、誰承受壓力，這項設定比較有辨識力。"
+        }
+      ]
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
       "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -23,7 +51,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
