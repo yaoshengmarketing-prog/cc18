@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "id": "HMN-288",
+  "generated_at": "2026-12-04T11:08:04.156Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-288.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "觀看小帳造成話題的影片",
+    "premise": "作品以「觀看小帳造成話題的影片」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「觀看小帳造成話題的影片」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "觀看小帳造成話題的影片",
+      "AIKA",
+      "中出",
+      "辣妹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻",
+      "辣妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由 AIKA 演出，HMN-288 與本站其他已發布作品相比，哪一種人物關係最能幫助讀者選片？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN288",
+      "supports": "核對日文原題、官方發售日、DVD 版片長、導演與官方系列欄；頁面亦列出 DVD 購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=EhuQuae8IfR&cat=19",
+      "supports": "本站來源檔記錄的演員、日期、標題與故事起點；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ziC1SggMzaC&cat=19",
+      "supports": "JUQ-501 的借住、親屬關係與報復設定，供同演員比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=qksvqg6_t3v&cat=19",
+      "supports": "PPPE-292 的間諜潛入與蒐集情報設定，供同演員比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=4OmIsGvtb9E&cat=19",
+      "supports": "REBD-1063 的海外拍攝與展示型企劃設定，供同演員比較。"
+    }
+  ],
+  "angle_candidates": [
+    "以朋友傳來的小帳影片揭露婚姻祕密，對照 AIKA 其他作品的人物關係起點。",
+    "釐清配信與 DVD 的日期、片長紀錄，讓讀者按版本查找。",
+    "區分本作的婚姻衝突、間諜任務與海外展示型企劃。"
+  ],
+  "selected_thesis": "HMN-288 的選片線索是朋友傳來的小帳影片讓丈夫發現妻子的祕密；它與 AIKA 其他已發布評析中的親屬報復、間諜潛入及海外展示企劃，有可核對的人物關係差異。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "AIKA",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "觀看小帳造成話題的影片",
+      "source_field": "title"
+    },
+    {
+      "type": "character",
+      "value": "人妻設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "辣妹風格",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "AIKA｜小帳影片揭露的辣妹妻子祕密",
+  "display_short_title": "辣妹妻子的小帳祕密",
+  "title": "從婚姻祕密選 AIKA 作品",
+  "seo_title": "HMN-288 AIKA｜辣妹妻子設定選片評析",
+  "social_title": "AIKA 的婚姻祕密題材：從小帳影片選片",
+  "short_review": "朋友傳來的小帳影片，讓丈夫認出片中是正在備孕的妻子。本作以婚姻中的祕密作為故事起點；想看任務型劇情或海外展示企劃，可對照 AIKA 的其他本站評析。",
+  "editorial_angle": "用祕密如何被發現、人物原本是什麼關係，比較同演員作品的選片方向；版本與日期則依官方資料分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁的日文原題與本站來源簡介",
+      "supports": "小帳影片、備孕中的辣妹妻子、角色扮演見面會，是本作公開設定的核心；不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁與 FANZA 公開前端資料，2026-12-04 核對",
+      "supports": "官方發售日與配信開始日分屬不同日期；DVD 版與配信版各有獨立片長紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUQ-501、PPPE-292、REBD-1063 的來源簡介及本站已發布評析",
+      "supports": "三部同演員作品分別以親屬報復、間諜任務、海外展示企劃為選片起點，可與本作的婚姻祕密設定比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把公開文案寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未將同演員作品推定為同系列或前後作。",
+    "未推測兩個版本片長不同的原因，亦未編造 FANZA 評分、評論或影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看婚姻關係因小帳影片而出現祕密衝突，可先查本作；想看報復、潛入任務或海外展示企劃，則查同演員的其他本站評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開文案以朋友傳來的影片作為事件起點，並列出妻子、角色扮演與見面會設定；實際呈現"
+    ],
+    "audience_for": [
+      "偏好從既有婚姻關係與祕密被發現的事件挑選 AIKA 作品的讀者。",
+      "需要先分清配信與 DVD 版本資料，再前往正版商品頁的讀者。"
+    ],
+    "audience_not_for": [
+      "想看以潛入蒐集情報推動故事的讀者；PPPE-292 的公開設定更貼近。",
+      "想看海外拍攝、以演員展示為主的企劃讀者；REBD-1063 的來源介紹更貼近。"
+    ],
+    "questions_answered": [
+      "本作與 AIKA 其他本站作品的關係設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "配信版與 DVD 版的片長紀錄如何區分？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "小帳影片如何成為選片線索",
+      "body": "HMN-288 由 AIKA 演出，片商為本中。本站來源簡介寫到，友人傳來一段引起話題的小帳影片，觀看者認出片中是正在備孕的辣妹妻子；角色扮演與見面會也是公開設定的一部分。本中官方日文原題同樣以「看見小帳熱門影片後發現妻子的祕密」為起點。這裡最值得先確認的，是故事從既有婚姻關係遭遇揭露開始，而不是陌生人相識或職業任務。公開文字能說明題材，尚無法回答影片如何安排情節或呈現角色。"
+    },
+    {
+      "heading": "同樣由 AIKA 演出，該怎麼選",
+      "body": "本站已發布的[JUQ-501](/works/juq-501/)從借住叔母家、發現其祕密後展開報復計畫；其中涉及親屬關係與非自願情境。想避開這類權力與報復設定、改看婚姻祕密被揭露的前提，本作的公開簡介更貼近。[PPPE-292](/works/pppe-292/)讓 AIKA 扮演為蒐集情報而潛入的間諜，讀者若要的是明確任務目標，可先查那部。[REBD-1063](/works/rebd-1063/)的來源介紹則聚焦泰國拍攝與演員展示企劃，沒有以本作這種婚姻祕密作為選片主軸。這些是本站已發布評析範圍內的設定對照，不是對各片成片品質的排序。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HMN288)列官方發售日為 2022 年 11 月 15 日，導演為タイガー小堺，DVD 品番為 HMN288；官方系列欄未列。FANZA 已核對的公開資料列官方配信開始日為 2022 年 11 月 11 日，FANZA 品番為 hmn00288。本站來源檔日期原值是 2022 年 11 月 15 日，日期類型尚未核實；即使它與官方發售日同日，也不將兩者合併解讀。\nDVD 版片長為 120 分鐘，依本中官方作品頁記錄。\n配信版片長為 119 分鐘，依 FANZA 公開前端資料記錄；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00288)可供查找。\nDVD 版與配信版的官方紀錄相差 1 分鐘，差異原因尚無紀錄。官方系列未列，前後作關係也尚無紀錄；不能只憑番號或共同演員補出順序。官方章節表尚無紀錄，因此本文不按想像替影片分段。"
+    },
+    {
+      "heading": "適合誰，以及資料還答不了什麼",
+      "body": "若你想從「朋友傳來的影片使丈夫得知妻子祕密」這個明確事件挑片，本作比只看「人妻」或「辣妹」標籤更容易辨識。偏好間諜任務的人，可查 PPPE-292；偏好海外展示企劃的人，可查 REBD-1063。若必須先知道實際故事密度、觀看節奏或各段內容才能決定，現有公開材料無法回答。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑；本中官方女優頁所列的官方 X 資訊亦尚無紀錄。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "正版資料與商品連結為[本中官方作品頁](https://honnaka.jp/works/detail/HMN288)、[本中官方女優頁](https://honnaka.jp/actress/detail/599262/)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00288)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn288/)的網址取自本中官方作品頁的購買連結；本次沒有開啟該 DVD 頁，也不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=EhuQuae8IfR&cat=19)供追溯來源檔，並非片商官網。官方作品頁、女優頁及 FANZA 公開前端資料的本次核對日為 2026 年 12 月 4 日。本文沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到不同的片長？答：本中作品頁記錄 DVD 版，FANZA 公開資料記錄配信版；兩者是各自標明版本的數字，差異原因尚無紀錄。\n\n問：來源檔日期和配信開始日為什麼不同？答：配信開始日是 FANZA 已核對的官方日期；來源檔日期保留原值，類型尚未核實，不能改稱配信開始日。\n\n問：有評價或章節可先參考嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄；可先按公開設定及同演員作品的題材差異挑選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "2c450ea5975fc1e718784fa8d1183959f992133f47b420b595736b7500953d15",
+    "response_sha256": "9670f511fad29d7c6b66da078504cbac27193eb90d7ddce1db41012ef7d2584f",
+    "research_input_sha256": "9dcf4ac00d8b38bd6aef69782e5a5401c8b320c96da7d8552568080d24051d97",
+    "official_facts_sha256": "0132eac3f5a6f1c51a2736ab64483f2d49d81a9f44a8955c2d490f7707ca2471",
+    "official_listings_sha256": "8aa01421c841d984d55505654dd8fc49287e16b8ff5afc4c1a4c6529aea63b31",
+    "related_source_ids": [
+      "JUQ-501",
+      "PPPE-292",
+      "REBD-1063"
+    ]
+  }
+}
