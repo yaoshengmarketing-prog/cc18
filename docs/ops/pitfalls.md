@@ -276,6 +276,13 @@
 - **現在怎麼擋：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs` 正文第 2 項已改成：來源檔日期即使與官方配信開始日同一天，也不能改稱為配信開始日；兩個日期要各自保留，並寫明「來源檔日期類型尚未核實」。程式檢查 `findSourceDateTypeInferences`（`scripts/editorial/lib/source-date-type-inference.mjs`）會在正文出現「來源檔日期」，又在附近把來源檔日期寫成「可理解為／視為配信開始日」或「可理解為與配信開始日相符」時變紅；「不能視為配信開始日」、以及只說「可理解為與配信開始日同日」的寫法不攔。此檢查已接進 `scripts/validate-content.mjs`（`SOURCE_DATE_TYPE_INFERENCE`）與 `npm run official-facts:test` 的 `tests/source-date-type-inference.test.mjs`。人工規則仍在：正文新增外部事實時，要在 `data/review-quality/<ID>.json` 的 evidence 補一筆：`source_url`、`checked_at`（UTC+8）、欄位與值。
 - **還缺什麼：** 還沒有自動檢查新增外部事實是否有 evidence。本機 OldFix 的 `oldfix-run.mjs` 本身沒有這句提示詞（它呼叫倉庫裡的 `local-codex-run.mjs`），所以沒改那個檔。
 
+### 35. 百科測試仍把高橋聖子的公開作品數寫死為 0，發布前檢查擋掉 6 部她的作品
+
+- **發生什麼：** 2026-12-03 深夜到 12-04 清晨（台北時間 UTC+8），Content pipeline 有 8 次發布失敗。其中 6 次（12-04 02:53 MIDV-099、03:01 MIDV-010、03:54 MIDE-850、04:01 MIDE-709、04:07 SSNI-356、05:53 MIDE-489）都卡在發布前檢查的 `tests/performer-encyclopedia.test.mjs` 第 31 個測試「encyclopedia index path leaves ordinary performer decisions intact」：`assert.equal(person.public_work_count, 0)`（高橋聖子 5509）得到 `1 !== 0`。這 6 部都是高橋聖子的作品，發布時她的公開作品數從 0 變 1，測試就紅，程式不推 main，並把該頁退回 draft 待修、存進 `refs/notes/cc18-checkpoints/<id>`。另外 2 次（04:45 MKMP-768、06:02 PRED-888）是已推上 main 之後，等待 Cloudflare 部署的檢查逾時（`page_http_404`），兩頁其實已在 main，正式站也回 200。
+- **根本原因：** 坑 25 修美谷朱音（30368）時，只把 30368 改成查下限，卻替 5509 留了一行「目前仍無已發布頁，查恰好 0 部」。發布前檢查是拿「main＋正在發布的那一部」來跑測試，所以只要佇列裡輪到高橋聖子的作品，這行必紅。不是產生作品或女優目錄的程式有 bug：模擬把這 6 部各自設為已發布後，5509 的 `public_work_count` 都是 1，且等於她的公開作品清單長度。
+- **現在怎麼擋：** 已有程式擋。本 PR 刪掉 5509 寫死 0 的那行，改成只查下限；並對每一份已核實百科檢查：仍走百科索引決策（`INDEX_READY`／`HAS_VERIFIED_ENCYCLOPEDIA`），且 `public_work_count` 等於 `public_works.length`（數字和清單對不上才是程式 bug）。新增 `tests/encyclopedia-work-count-guard.test.mjs`，掃描百科測試原始碼，只要出現用 `equal`／`strictEqual`／`deepEqual` 把 `public_work_count` 或 `on_site_codes.length` 比對成確切數字就失敗；這個 guard 已加進 `npm run localization:test`（GitHub CI）與 `scripts/publish/process-d1-one.mjs` 的發布前檢查。
+- **還缺什麼：** guard 只看百科測試檔，其他測試檔若寫死作品數不會被它抓到。失敗後存下的 checkpoint 會保留「退回 draft」的狀態，補跑時靠 D1 已完成的 editorial 重新核可（`rehydrate-completed`）；補跑仍須照原本流程逐部派 Content pipeline（stage=end-to-end），且要等本修正合併後。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
