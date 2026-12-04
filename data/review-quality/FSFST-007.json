@@ -55,6 +55,28 @@
       "supports": "安全訊號中出現「高畫質」「720p」，可作為技術呈現上的補充辨識，但不足以取代作品本身的企劃核心。",
       "basis": "public_source",
       "signal": "720p／高畫質"
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 公開前端 GraphQL ppvContent(id:\"1fsfst00007\")：label.name＝「FALENO star」",
+      "supports": "正文「作品資料與出處」所列「標籤／レーベル：FALENO star」及「FALENO star 標籤依 FANZA 公開前端資料」。",
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1fsfst00007",
+      "field": "label.name",
+      "value": "FALENO star",
+      "checked_at": "2026-12-04",
+      "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "FANZA 公開前端 GraphQL ppvContent(id:\"1fsfst00007\")：makerReleasedAt＝2026-11-26T15:00:00Z（日本時間 2026-11-27）；deliveryStartDate＝2026-11-26T15:00:00Z（日本時間 2026-11-27）；duration＝2991 秒（約 50 分鐘）；directors[0].name＝「嵐山みちる」；maker.name＝「FALENO」；actresses[0].name＝「桜羽潤」；series＝null",
+      "supports": "正文所列官方發售日 2026-11-27、官方配信開始日 2026-11-27、FANZA 配信版片長 50 分鐘、導演嵐山みちる、片商 FALENO、演員桜羽潤、官方系列欄未列。本站來源檔日期 2026-10-13 另列，日期類型尚未核實。",
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1fsfst00007",
+      "field": "makerReleasedAt / deliveryStartDate / duration / directors / maker / actresses / series",
+      "value": "2026-11-27 / 2026-11-27 / 2991 秒 / 嵐山みちる / FALENO / 桜羽潤 / null",
+      "checked_at": "2026-12-04",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

@@ -247,6 +247,13 @@
 - **現在怎麼擋：** 已有程式擋（本機 `C:\Users\User\cc18-ops\oldfix\`，2026-12-04）。`oldfix-run.mjs`：整批檢查失敗時，先把本輪變更暫存到 `round-snapshots\<stamp>`，把 worktree 還原成該輪起點（origin/main）再跑一次同一個檢查當基準，判斷完再把本輪變更放回。基準也紅、且本輪紅字點名的頁都在基準點名的頁裡，就判定為「別頁紅」：不還原本輪寫好的頁、不丟人工池，佇列標 `kept_foreign_red`，以 exit 4 結束，並追加 `logs\FOREIGN-RED-ALERT.txt`；此時不 commit、不開 PR。其他情況照舊還原並丟人工池（exit 3）。`run-oldfix.ps1`：exit 4 不計連續失敗、不寫 AUTO STOP；STOP 可寫 `EXPIRES=`／`有效至：`，到期就忽略並繼續，未到期但逾 6 小時就寫 `STOP_STALE_ALERT` 到當次 log 並追加 `logs\STOP-STALE.txt`（同合併閘門）；每輪覆寫 `logs\heartbeat.txt`。佇列 `control` 補齊對照組 30 頁；另加 `rescue_hold` 名單（10 頁舊稿救援中，暫不排入）；`--ids` 手動指定也不能繞過對照組、不碰與 `rescue_hold` 名單。本機模擬：基準綠、紅在本輪改的頁 → own；基準紅在 MIDA-771、本輪只改 START-658 → foreign，且本輪變更完整放回。
 - **還缺什麼：** 別頁紅時保留的頁不會自動開 PR，要等別頁修好後由人工從 worktree 或 `round-snapshots` 取回。`kept_foreign_red` 的頁不會自動回到待補。警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻（:13）與每日上限本身不改。
 
+### 34. 寫稿提示詞允許「來源檔日期可理解為配信開始日」，和 web-sources 的規則相反
+
+- **發生什麼：** PR #270（2026-12-04 11:31 台北時間 UTC+8 合併）救回的 10 頁舊稿中，MUDR-397、MVSD-706、TIKB-226、HHF-111 四頁在「作品資料與出處」寫了「來源檔日期與官方配信開始日同一天，因此來源檔日期可理解為配信開始日」。Codex 審稿指出這是只因日期數值相同就推定來源檔日期的類型。合併後另開本修正 PR，把這四句改成「來源檔日期的類型尚未核實，不能據此改稱為配信開始日」，並為各官方日期標出來源（FANZA 商品頁／片商官方作品頁）。同批 FSFST-007 正文新增「標籤／レーベル：FALENO star（依 FANZA 公開前端資料）」，但 `data/review-quality/FSFST-007.json` 沒有對應的 evidence；本次以 FANZA 公開前端 GraphQL（2026-12-04 讀取，`label.name`＝「FALENO star」）補上來源網址、查證日期、欄位與值。
+- **根本原因：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs`（commit bdad9c2e，2026-12-02 16:31）正文第 2 項寫「若配信開始日與來源檔日期同一天，可說明來源檔日期可理解為配信開始日」，與 `seo/knowledge/web-sources.md`「來源檔日期是哪一種日期仍未核實，不可據此改稱配信日」互相矛盾。寫手照提示詞寫，逐頁硬檢查與 qa-draft 也沒有攔這句。另外，補強舊頁時新增的外部事實只寫進正文，沒有同步補 review-quality 的 evidence。
+- **現在怎麼擋：** 人工規則：來源檔日期一律另列並寫「日期類型尚未核實」，就算和官方配信開始日或官方發售日同一天，也不寫「可理解為○○日」。審稿時用 `rg "可理解為" content/reviews` 查。正文新增外部事實（標籤、日期、片長、導演等）時，要在 `data/review-quality/<ID>.json` 的 evidence 補一筆：`source_url`、`checked_at`（UTC+8）、欄位與值。
+- **還缺什麼：** 提示詞那一句還沒改（本 PR 只修正 #270 的頁面，不改排程共用的寫稿程式），之後的新稿仍可能出現同樣寫法。也還沒有自動檢查會攔「可理解為配信開始日」，或檢查新增外部事實是否有 evidence。改提示詞與加檢查需另外處理。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
