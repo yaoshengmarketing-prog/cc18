@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "REBD-930",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=hU6JMuJAkce&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MIAA-196",
+      "title": "從公公介入的設定，辨認這部與同演員作品的差別",
+      "path": "/works/miaa-196/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "MIAE-154",
+      "title": "從按摩設定辨認君島美緒的不同作品",
+      "path": "/works/miae-154/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "VEC-559",
+      "title": "「不倫」標籤之外，還要看前輩之妻與幽會設定",
+      "path": "/works/vec-559/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "VENX-238",
+      "title": "從父親出差的設定選片",
+      "path": "/works/venx-238/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "japan_ip": {
+    "id": "REBD-930",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-04",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}
