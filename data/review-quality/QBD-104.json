@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "QBD-104",
+  "review_sha256": "df4c0886c34bb907be1db7cbcc5410ffe325065e0356e0406a6f2c7faa5db5bc",
+  "selected_thesis": "QBD-104 的來源簡介以制服、泳裝及體育服等造型變化辨識作品；本站另三部同演員評析各有較明確的人物關係或奇幻故事起點。讀者可依想看造型企劃，還是想看特定關係設定來選。",
+  "title_basis": {
+    "performer": "小日向芽瑠",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小日向芽瑠",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "制服美少女と性交",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小日向芽瑠",
+    "presentation_feature": "制服美少女と性交",
+    "editorial_judgment": "以公開簡介中的造型設定為選片起點，對照小日向芽瑠其他本站作品的人物關係與故事前提；官方日期、版本及系列資料不足之處逐項標明。",
+    "source_keywords": [
+      "小日向芽瑠",
+      "制服美少女と性交",
+      "美少女設定",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的人物關係與簡介記錄小日向芽瑠，並提到制服、泳裝及體育服。",
+      "supports": "本作可以造型設定作為主要選片線索；來源標題中的「小日向愛琉」不作為人物主要名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的同演員作品資料分別記錄 FTHTD-225 的奇幻群像、MUFR-013 的邀請加入設定，以及 SUJI-319 的鄉下舊識關係。",
+      "supports": "同演員作品可按故事前提與人物關係作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 的官方資料摘要未核得官方日期、片長、導演、系列、評價或章節表。",
+      "supports": "這些欄位只能標示尚無紀錄，不能由來源檔日期或系列名稱推算。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的翻譯別名升為演員主要名稱。",
+    "未把來源檔日期推定為官方發售日或配信開始日。",
+    "未把來源系列名稱當作已核實的官方系列，也未指定前作或後作。",
+    "未推論影片實際畫面、表演、節奏或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
