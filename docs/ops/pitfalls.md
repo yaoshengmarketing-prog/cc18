@@ -255,6 +255,20 @@
 - **還缺什麼：** 新廠商前綴需要有可核對的 CID 才能加入對照表。現有作品比對沒有年份比對，跨語言標題也可能無法判定，其他撞號仍需用來源核對。
 - **補充（2026-12-04 PR #275）：** 改了 `data/official-facts` 之後，`data/work-lastmod.json` 會過期，CI 的 lastmod:test 變紅（PR #275 第一次 CI 紅在 REBD-1069、INSTV-742、ORECS-748、STCV-610、STCVS-059 五頁）。資料 commit 之後要再跑  `npm run lastmod:refresh` 並一起 commit。補了官方發售日的作品，`data/search-index-v1.json` 的 `date_source` 也會從 `source_record` 變成 `official_release`，要跑 `npm run search-index:build` 一起更新（PR #275 第二次 CI 紅在這裡）。
 
+### 32. PowerShell 5.1 用管線把中文工單餵給 Codex，工單變「?」，Codex 直接 SKIP
+
+- **發生什麼：** 2026-12-04 13:28（台北時間 UTC+8）第 3 包第 1 批，用 PowerShell 腳本 `Get-Content -Raw -Encoding UTF8 prompt.txt | codex exec ... -` 派 3 頁（NHDTC-253、ROYD-361、FJIN-170）。三頁 Codex 都回 `SKIP …：訊息大量文字變成「?」`，沒改任何檔。
+- **根本原因：** Windows PowerShell 5.1 把字串送進外部程式的 stdin 時，用的是 `$OutputEncoding`（預設 ASCII／系統字碼頁），不是 UTF-8，中文在送出前就被換成 `?`。
+- **現在怎麼擋：** 人工規則：派 Codex 一律用 cmd 的檔案重導 `codex exec ... - < prompt.txt`（位元組原樣傳入），或由 Node `child.stdin.write(prompt)`（OldFix 的 oldfix-run.mjs 就是這樣）。本批改用 cmd 重導後 12 頁都正常寫完。派工後先看 Codex 回覆是不是 SKIP 與亂碼，再決定要不要重派。
+- **還缺什麼：** 沒有程式檢查 stdin 編碼；之後若做共用派工腳本，應固定用 Node 或 cmd 重導，並在 log 記下派工方式。
+
+### 33. 寫稿前刷新程式會改寫既有 official-listings 附檔，可能蓋掉先前核對紀錄
+
+- **發生什麼：** 2026-12-04 約 13:25（台北時間 UTC+8）第 3 包第 1 批，為了產生寫稿用的核對摘要，在獨立 worktree 對 12 頁跑 `C:\Users\User\cc18-ops\oldfix\refresh-page-facts.mjs`。它改了 10 個 `data/official-facts` 檔，改寫 5 個既有 `data/official-listings` 檔，並新增 7 個 listings 檔。其中 ABF-395 的 listings 原本記著 12/3 用日本 IP 開啟 MGS動画 商品頁核對的配信開始日、收錄時間與評分 4.8（15 件），被換成刷新程式自己的範本內容，MGS 那段紀錄整段消失。本批已把這些資料檔全部還原，沒有進 PR。
+- **根本原因：** 刷新程式寫 listings 時整份重寫，不是在既有內容上追加；「本次沒讀到」的舊核對紀錄不會保留。
+- **現在怎麼擋：** 人工規則：手動跑 refresh-page-facts 產生摘要時，`--root` 指到自己的暫存資料夾，跑完用 `git status` 看 data/official-facts、data/official-listings 有沒有變；有變就先比對差異，確認沒有丟掉舊紀錄才決定要不要保留，否則 `git checkout --` 還原。本批正文只用 brief 與倉庫裡原本的 official-facts。
+- **還缺什麼：** 刷新程式沒有「追加不覆寫」的保護，也沒有在覆寫前比對舊 listings 內容的檢查。修改刷新程式會碰到排程共用的程式，本 PR 不改，只列為建議。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
