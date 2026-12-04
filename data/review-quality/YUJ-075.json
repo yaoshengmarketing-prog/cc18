@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "YUJ-075",
+  "review_sha256": "6967a81111c27afd8201013db279ce38c83fdfcec08d69870a71a9f77170266f",
+  "selected_thesis": "本作可辨識的選片線索，是已有職場關係的後輩主動推進一段受過往失戀影響的關係；HMN-931 則從入住合租屋的身分安排開始，兩者適合不同的人物設定偏好。",
+  "title_basis": {
+    "performer": "結城莉乃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "結城莉乃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被職場後輩全盤肯定",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "冴えないモテない女性不信の僕を全肯定",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "結城莉乃",
+    "presentation_feature": "被職場後輩全盤肯定",
+    "editorial_judgment": "以公開簡介中的人物關係和主動邀約作判斷，並與同演員已發布評析的合租屋設定比較；版本、日期與評價各依已核對資料分列。",
+    "source_keywords": [
+      "結城莉乃",
+      "被職場後輩全盤肯定",
+      "冴えないモテない女性不信の僕を全肯定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "職場後輩與過往失戀",
+      "supports": "本作來源簡介記錄主角因大學時代失戀而不信任女性，職場後輩結城莉乃一直關心他，並主動提出邀約。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的設定差異",
+      "supports": "已提供的 HMN-931 來源快照以女裝入住女性專用合租屋為起點；本作從既有職場關係出發，因此可按人物關係選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本與日期",
+      "supports": "ATTACKERS 作品頁列官方發售日 2026-10-06、DVD 版 120 分鐘；FANZA 公開前端資料列官方配信開始日 2026-10-02、配信版 120 分鐘。來源檔同列 2026-10-02，但日期類型尚未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方製作資料與缺項",
+      "supports": "ATTACKERS 作品頁列導演真咲南朋、系列「冴えないモテない女性不信の僕を全肯定」及廠牌「誘女」；已提供資料未能確認前後作、官方章節表或 FANZA 評價。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的翻譯措辭當作官方中文原題或人物別名。",
+    "不由簡介推論影片的演出、畫面、聲音、節奏或成片品質。",
+    "不按系列名稱或品番推算前後作，也不編造 FANZA 分數、評論及章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
