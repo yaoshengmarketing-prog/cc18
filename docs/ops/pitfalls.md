@@ -253,6 +253,8 @@
 - **根本原因：** 寫稿前刷新與 canary 各自維護一份 CID 候選清單，兩份都只有八個通用前綴，漏了 `h_346`、`h_1472`、`h_1732` 等廠商前綴。
 - **現在怎麼擋：** 兩支程式共用 `fanza-cid-candidates.mjs`，先試 repo 資料中該 label 出現的額外廠商前綴，再依原順序試通用前綴。每個前綴都保留號碼原樣與補到五位的寫法，查到匹配商品即停止。只查該 label 的額外前綴，目前每部最多增加四次請求。TKG-003、TKG-004 與 GIGA 舊作撞號，共用模組會略過這兩筆錯配的 CID，API 即使回傳也會擋下。CI 透過 `official-facts:test` 驗證候選與撞號保護。
 - **還缺什麼：** 新廠商前綴需要有可核對的 CID 才能加入對照表。現有作品比對沒有年份比對，跨語言標題也可能無法判定，其他撞號仍需用來源核對。
+- **補充（2026-12-04 PR #275）：** 改了 data/official-facts 之後，data/work-lastmod.json 會過期，CI 的 lastmod:test 變紅（PR #275 第一次 CI 紅在 REBD-1069、INSTV-742、ORECS-748、STCV-610、STCVS-059 五頁）。資料 commit 之後要再跑 
+pm run lastmod:refresh 並一起 commit。
 
 ## 怎麼使用這份紀錄
 
