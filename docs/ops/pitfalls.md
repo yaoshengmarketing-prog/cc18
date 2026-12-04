@@ -251,8 +251,8 @@
 
 - **發生什麼：** PR #270（2026-12-04 11:31 台北時間 UTC+8 合併）救回的 10 頁舊稿中，MUDR-397、MVSD-706、TIKB-226、HHF-111 四頁在「作品資料與出處」寫了「來源檔日期與官方配信開始日同一天，因此來源檔日期可理解為配信開始日」。Codex 審稿指出這是只因日期數值相同就推定來源檔日期的類型。合併後另開本修正 PR，把這四句改成「來源檔日期的類型尚未核實，不能據此改稱為配信開始日」，並為各官方日期標出來源（FANZA 商品頁／片商官方作品頁）。同批 FSFST-007 正文新增「標籤／レーベル：FALENO star（依 FANZA 公開前端資料）」，但 `data/review-quality/FSFST-007.json` 沒有對應的 evidence；本次以 FANZA 公開前端 GraphQL（2026-12-04 讀取，`label.name`＝「FALENO star」）補上來源網址、查證日期、欄位與值。
 - **根本原因：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs`（commit bdad9c2e，2026-12-02 16:31）正文第 2 項寫「若配信開始日與來源檔日期同一天，可說明來源檔日期可理解為配信開始日」，與 `seo/knowledge/web-sources.md`「來源檔日期是哪一種日期仍未核實，不可據此改稱配信日」互相矛盾。寫手照提示詞寫，逐頁硬檢查與 qa-draft 也沒有攔這句。另外，補強舊頁時新增的外部事實只寫進正文，沒有同步補 review-quality 的 evidence。
-- **現在怎麼擋：** 人工規則：來源檔日期一律另列並寫「日期類型尚未核實」，就算和官方配信開始日或官方發售日同一天，也不寫「可理解為○○日」。審稿時用 `rg "可理解為" content/reviews` 查。正文新增外部事實（標籤、日期、片長、導演等）時，要在 `data/review-quality/<ID>.json` 的 evidence 補一筆：`source_url`、`checked_at`（UTC+8）、欄位與值。
-- **還缺什麼：** 提示詞那一句還沒改（本 PR 只修正 #270 的頁面，不改排程共用的寫稿程式），之後的新稿仍可能出現同樣寫法。也還沒有自動檢查會攔「可理解為配信開始日」，或檢查新增外部事實是否有 evidence。改提示詞與加檢查需另外處理。
+- **現在怎麼擋：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs` 正文第 2 項已改成：來源檔日期即使與官方配信開始日同一天，也不能改稱為配信開始日；兩個日期要各自保留，並寫明「來源檔日期類型尚未核實」。程式檢查 `findSourceDateTypeInferences`（`scripts/editorial/lib/source-date-type-inference.mjs`）會在正文出現「來源檔日期」，又在附近把來源檔日期寫成「可理解為／視為配信開始日」或「可理解為與配信開始日相符」時變紅；「不能視為配信開始日」、以及只說「可理解為與配信開始日同日」的寫法不攔。此檢查已接進 `scripts/validate-content.mjs`（`SOURCE_DATE_TYPE_INFERENCE`）與 `npm run official-facts:test` 的 `tests/source-date-type-inference.test.mjs`。人工規則仍在：正文新增外部事實時，要在 `data/review-quality/<ID>.json` 的 evidence 補一筆：`source_url`、`checked_at`（UTC+8）、欄位與值。
+- **還缺什麼：** 還沒有自動檢查新增外部事實是否有 evidence。本機 OldFix 的 `oldfix-run.mjs` 本身沒有這句提示詞（它呼叫倉庫裡的 `local-codex-run.mjs`），所以沒改那個檔。
 
 ## 怎麼使用這份紀錄
 
