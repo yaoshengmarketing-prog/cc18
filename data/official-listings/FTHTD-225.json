@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-225",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": ".WorKs",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1fthtd00225",
+    "checked_at": "2026-12-04"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00225",
+      "checked_at": "2026-12-04",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=9UavS4yyQ9f&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "BAGR-093",
+      "title": "BAGR-093 梓まりの｜孤獨獨白與艾莉卡之花",
+      "path": "/works/bagr-093/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "DOKS-688",
+      "title": "DOKS-688｜長鏡頭與雙視角的系列合輯",
+      "path": "/works/doks-688/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "DOKS-693",
+      "title": "DOKS-693｜同樣有善場麻美，酒局與溫泉約會差在哪裡？",
+      "path": "/works/doks-693/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "DSJH-021",
+      "title": "DSJH-021 椿莉香｜多位 OL 的把柄與蔑視眼神",
+      "path": "/works/dsjh-021/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "HMN-931",
+      "title": "從租屋理由開始的女裝身分設定",
+      "path": "/works/hmn-931/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "MUFR-013",
+      "title": "受邀加入，還是既有伴侶？從關係起點選片",
+      "path": "/works/mufr-013/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "SUJI-319",
+      "title": "SUJI-319 小日向芽瑠｜パイパン田舎美少女",
+      "path": "/works/suji-319/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-04"
+  }
+}
