@@ -1,36 +1,46 @@
 {
   "schema_version": 2,
   "id": "SNOS-367",
-  "checked_at": "2026-09-22T19:39:48.320Z",
-  "review_sha256": "f87f8b4644b8cd286a9190af798af8d65eb2bb2c86ae664711ab840390409352",
+  "checked_at": "2026-12-04T15:16:50.886Z",
+  "review_sha256": "982fe4283bbc901dce212a99edde97af90a51980f2cee4d95c0990aab22db9b0",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "untraceable_title_signal",
+    "body_lacks_source_adult_vocabulary",
+    "sitewide_reused_sentences",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "formulaic_pivot_observed",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只看目前可追溯的公開資訊，這部作品最明確的吸引點不是複雜劇情，而是圍繞早坂奏音所建立的角色印象與企劃包裝。來源同時給出「早坂奏音」作為核心概念，並帶有學生設定、學生妹、巨乳，以及高畫質、獨家配信等訊號，表示它的選片重心更偏向人物展示與題材辨識度，而不是需要大量前情鋪陳的故事型"
-        }
-      ]
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 6,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
