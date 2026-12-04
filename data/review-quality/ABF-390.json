@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ABF-390",
+  "review_sha256": "727fd474a67ab6d4f046fa818e2c9d2253cbda664c50a753d4d3f8cef4d9316a",
+  "selected_thesis": "本作的辨識點是失業後寄住哥哥家的處境，與嫂子因哥哥出軌而煩惱的關係交會；選片時應留意簡介也寫到男方無法拒絕的接觸。",
+  "title_basis": {
+    "performer": "野野浦暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "野野浦暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被暗暗憧憬的嫂子誘惑",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "密かに憧れていた兄嫁に誘惑され",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "野野浦暖",
+    "presentation_feature": "被暗暗憧憬的嫂子誘惑",
+    "editorial_judgment": "依來源簡介辨認家庭關係與接觸界線，不以宣傳形容或內容標籤推論成片表現。",
+    "source_keywords": [
+      "野野浦暖",
+      "被暗暗憧憬的嫂子誘惑",
+      "密かに憧れていた兄嫁に誘惑され",
+      "素人企劃"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明男方失業後暫住哥哥夫婦家，嫂子為哥哥出軌而煩惱。",
+      "supports": "寄住處境與婚姻矛盾是可核對的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到嫂子主動親吻，男方稱自己無法拒絕。",
+      "supports": "選片提醒須包含帶有非自願意味的接觸設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照列出演員野野浦暖、來源檔日期 2026-10-01；已提供的官方核對摘要未取得發售日、配信日或版本片長。",
+      "supports": "身分與日期分別標示，缺少的官方欄位明寫尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推定片長、導演、官方系列、前後作或 FANZA 評價。",
+    "未將來源標題中的稱呼當成另有核准的人物顯示名，也未描述未觀看的影片內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
