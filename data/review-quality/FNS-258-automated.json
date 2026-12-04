@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "id": "FNS-258",
+  "checked_at": "2026-12-04T10:51:30.049Z",
+  "review_sha256": "2713a6fcbacc8ebf1f52ccfb9a4a9c4baeb2450b78d4193ee7f26bdc509af985",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "FNS-258 由 RARA 演出，官方片商資料列為 FALENO，廠牌為 FALENO star。寫作前要回答的問題是：水手服在本作的公開設定裡，主要是服裝賣點，還是夫妻關係的轉折？本站來源簡介寫的是一對夫妻因互不理解而逐漸疏遠；妻子帶來水手服，成為兩人再次靠近的契機。據此選片"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}
