@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MARN-006",
+  "review_sha256": "c8cded09c11bde8b2b2ae4ac46f28970886d505ff91c541296dbf2f2b7afc6b0",
+  "selected_thesis": "MARN-006 的來源簡介著重波多野結衣加入「Anew」的企劃宣傳，沒有交代旅館接待或夫妻衝突那樣的人物關係；選片時可先按想看演員形象企劃，還是明確情境故事來區分。",
+  "title_basis": {
+    "performer": "波多野結衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "波多野結衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "アニュー",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "波多野結衣",
+    "presentation_feature": "アニュー",
+    "editorial_judgment": "以來源簡介是否提供具體人物關係為比較點，說明本作與波多野結衣其他已發布評析的選片差異。",
+    "source_keywords": [
+      "波多野結衣",
+      "アニュー",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MARN-006 來源檔快照",
+      "supports": "演員關係記載波多野結衣，片商來源名稱為マーレーインターナショナル，系列關係原文為「アニュー」；簡介聚焦她加入「Anew」及形象宣傳，標籤含「印象寫真」。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CJOD-543 來源快照與本站已發布評析",
+      "supports": "同樣由波多野結衣演出，公開設定以旅館接待為中心，可與本作的企劃宣傳重點比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MYBA-053 來源快照與本站已發布評析",
+      "supports": "同樣由波多野結衣演出，公開設定從夫妻爭執開始，可與本作比較人物關係是否已在簡介中建立。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 官方資料核對摘要",
+      "supports": "官方日期、各版本片長、導演、官方系列、評價分數及章節表均尚無紀錄；本站來源檔日期為 2026-09-29，日期類型未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源的讚語改寫成對成片品質或演員實際表現的評價。",
+    "不把來源關係中的「アニュー」直接認定為已核實的官方系列，也不推定前後作。",
+    "不把 2026-09-29 改稱官方發售日或配信開始日，不推測片長、章節與觀看細節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

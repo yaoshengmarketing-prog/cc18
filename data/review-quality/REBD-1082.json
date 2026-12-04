@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "REBD-1082",
+  "review_sha256": "7b638ad2b5c681345471af406bc36614a6d8d4495f4836d62fa5bc6991f8138c",
+  "selected_thesis": "來源簡介把中國風內衣與勾勒身形的服飾放在選片重點；想按造型挑選君島美緒作品的讀者，可將本作與本站已有明確人物關係設定的作品分開比較。",
+  "title_basis": {
+    "performer": "君島美緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "君島美緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Mio8",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "Mio（君島みお）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "君島美緒",
+    "presentation_feature": "Mio8",
+    "editorial_judgment": "用來源簡介中的服裝線索，對照同演員已發布作品的人物關係，協助讀者依題材選片。",
+    "source_keywords": [
+      "君島美緒",
+      "Mio8",
+      "Mio（君島みお）",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述中國風內衣與勾勒身形的服飾",
+      "supports": "本作可依服裝造型辨識；文案中的讚語不能據以判斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的同演員關聯作品簡介分別描述家庭、按摩與幽會設定",
+      "supports": "比較可落在造型企劃與具體人物關係的差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 的核對資料未取得官方日期、片長、導演、系列、評價及章節表",
+      "supports": "這些欄位只能標示尚無紀錄，不能由來源檔日期或宣傳文案推算。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案所稱「系列第八彈」當作已核實的官方集數或前後作順序。",
+    "未將來源文案對演員活動狀態的宣傳說法當作已核實的人物經歷。",
+    "未推測官方發售日、配信開始日、任何版本片長、實際段落或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

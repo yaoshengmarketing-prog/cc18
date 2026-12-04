@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-243",
+  "generated_at": "2026-12-04T09:42:27.204Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NHDTC-243.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "浣腸",
+    "premise": "作品以「浣腸」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「浣腸」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "浣腸",
+      "美尻"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [
+      "窈窕",
+      "美尻"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作能否憑同棟公寓的鄰居設定，與只按題材標籤選片區分？",
+  "research_sources": [
+    {
+      "url": "https://www.naturalhigh.co.jp/all/nhdtc-243/",
+      "supports": "核對官方題名、發售日、既有官方頁資料記錄的版本片長、導演與系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=koHmjq6rk7W&cat=19",
+      "supports": "來源檔保留的日期、簡介與標籤；本次未重新開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "同棟公寓的鄰居設定，比外觀與行為標籤更能說明本作的選片方向。",
+    "官方頁與配信版的片長、日期應按各自資料類型閱讀。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開設定將同棟公寓的鄰居遭非自願侵犯作為情境核心；讀者應先按是否接受這個題材取捨，再看標籤與版本資料。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "浣腸",
+      "source_field": "description"
+    },
+    {
+      "type": "series",
+      "value": "同じマンションに住む無防備な透けパン美尻女に浣腸をぶち込んだ",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "同棟公寓鄰居情境第三作",
+  "display_short_title": "同棟公寓鄰居情境",
+  "title": "從鄰居設定判斷題材界線",
+  "seo_title": "NHDTC-243｜同棟公寓鄰居情境選片評析",
+  "social_title": "同棟公寓的鄰居設定，適合怎麼選？",
+  "short_review": "本作的公開設定從同棟公寓的鄰居相遇展開，並涉及非自願侵犯。想按明確情境挑片的讀者可先辨認這個前提；不接受該題材的讀者可直接避開。",
+  "editorial_angle": "以鄰居關係與非自願情境作選片判斷，並釐清來源檔、片商與配信版資料的差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列出本作品的題名、發售日、導演與系列。",
+      "supports": "可確認同棟公寓的系列設定及作品身分，不能僅憑題名中的「3」推定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以公寓公共空間的鄰居遭襲為起點，來源標籤則偏向外觀及成人內容類別。",
+      "supports": "鄰居相遇與非自願情境比單項標籤更能幫助讀者判斷是否適合選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁與 FANZA 配信資料各記錄一種版本片長；官方發售日、配信開始日與來源檔日期分屬不同資料。",
+      "supports": "版本及日期須分開標示，不能互相替代。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷尚無紀錄。",
+    "同系列前後作及官方章節安排尚無紀錄。",
+    "不根據宣傳文案判斷影片品質、實際演出或觀看節奏。"
+  ],
+  "decision_guide": {
+    "thesis": "先判斷是否接受同棟公寓鄰居遭非自願侵犯的設定，再用官方版本資料確認所選商品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開題名與來源簡介共同指向鄰居情境；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想找以同棟公寓鄰居相遇為明確前提，並能接受非自願侵犯題材的成人讀者。",
+      "需要先核對片商資料與配信版差異，再決定版本的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受非自願侵犯題材的讀者。",
+      "希望依已核實的演員名單、章節表或使用者評價選片的讀者；這些資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "為何官方頁與配信版片長不同？",
+      "目前能否比較同演員作品，或參考評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看本作的選片前提",
+      "body": "NHDTC-243 由 Natural High 推出。片商官方題名與系列欄都指向同棟公寓的鄰居情境；本站來源簡介進一步把公寓公共空間的相遇、從背後襲擊及灌腸列為設定。這是非自願侵犯題材，應以中性方式辨認其界線。來源的外觀與成人內容標籤只能指出分類，無法代替鄰居關係和事件起點。想按明確場所與人物關係選片，可先看這個設定；不接受非自願侵犯題材，則不適合選本作。這項取捨依公開文字作出，不是對成片品質的判斷。"
+    },
+    {
+      "heading": "身分、系列與可比較範圍",
+      "body": "片商官方資料署名ナチュラルハイ，本站記為 Natural High；導演列為シンメトリー中田。官方頁列有同棟公寓鄰居情境的日文系列名稱，但本次材料沒有可核對的同系列其他單作，前作、後作尚無紀錄，不能只按題名末尾的「3」推定順序。演員姓名尚無紀錄，因此也無法把來源標題中的稱呼當成人物名稱。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，沒有可據此建立的同演員作品比較。若讀者原本想沿演員作品挑片，本作目前更適合按公開情境判斷。官方標籤或廠牌細項尚無紀錄。"
+    },
+    {
+      "heading": "日期與版本資料",
+      "body": "Natural High 官方作品頁列官方發售日為 2026 年 10 月 22 日；FANZA 公開配信資料列官方配信開始日同為 2026 年 10 月 22 日。本站來源檔日期為 2026 年 9 月 29 日，其日期類型尚未核實，不能改稱官方發售日或配信開始日。既有官方頁資料記錄的版本片長為 205 分鐘。\nFANZA [配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00243)所對應的配信版片長為 208 分鐘。\n兩筆版本紀錄相差 3 分鐘；現有資料沒有說明差異原因，選購時應按所需版本核對。DVD 版片長及商品連結尚無紀錄。"
+    },
+    {
+      "heading": "正版連結、評價與查核範圍",
+      "body": "正版資料可查看 [Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-243/)及上列 FANZA 配信版商品頁。[本站來源頁](https://cc18.tv/player.php?uuid=koHmjq6rk7W&cat=19)供對照來源檔，並非片商官網；本次未重新開啟該頁。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能用評價推論口碑，或替影片劃分段落。片商官方頁與 FANZA 公開配信資料於 2026 年 12 月 4 日核對；本文沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩個片長？答：它們分別是既有官方頁資料記錄的版本與 FANZA 配信版紀錄，差異原因尚無紀錄。問：9 月 29 日是不是較早的配信日？答：那是本站來源檔日期，類型尚未核實；已核對的官方發售日及配信開始日均為 10 月 22 日。問：能用同演員作品、評價或章節來比較嗎？答：目前本站沒有其他已發布的同演員評析頁，FANZA 評價及官方章節表也尚無紀錄；可先依鄰居設定及其非自願情境判斷是否符合自己的選片界線。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "cb2e636d8655c26e3bb88c5df6246956a7ad89b5cd8af4fe8b3ec77125baaa81",
+    "response_sha256": "c223060054894ad2c73b971b614a522bc2411b48ad9f7165d593a12443207db3",
+    "research_input_sha256": "5f9695edfe7fa0dbcd433b21de2afdcce660f2edcee99979ea059caa5f1952ae",
+    "official_facts_sha256": "01abf448dcd1121ed63d258107e36d972ad233d5bbb306b0bbe87632b1b07cf1",
+    "official_listings_sha256": "9c75fbc8e8a85045f9848d3267289e980ee9e597bf487fca558a31eff443cac6",
+    "related_source_ids": []
+  }
+}
