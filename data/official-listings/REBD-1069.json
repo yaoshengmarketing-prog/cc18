@@ -6,6 +6,13 @@
   "label": null,
   "links": [
     {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_346rebd01069",
+      "checked_at": "2026-12-04",
+      "opened": true,
+      "via": "公開前端 GraphQL（台灣 IP）"
+    },
+    {
       "label": "本站來源頁",
       "url": "https://cc18.tv/player.php?uuid=2NqIV8Y9k36&cat=19",
       "checked_at": "2026-12-04",
@@ -35,10 +42,23 @@
   ],
   "japan_ip": {
     "id": "REBD-1069",
-    "reason": "missing:dates,runtimes",
+    "reason": "resolved:dates,runtimes found via FANZA GraphQL (Taiwan IP) with vendor-prefix cid",
     "checked_at": "2026-12-04",
     "budget_known": true,
     "remaining_usd": 4.75,
-    "queued": true
+    "queued": false
+  },
+  "fanza_delivery": {
+    "cid": "h_346rebd01069",
+    "title_ja": "Shizuku 恋するひとしずく・柏木雫",
+    "distribution_start": "2026-09-24",
+    "official_release": "2026-09-24",
+    "duration_seconds": 4773,
+    "minutes": 80,
+    "checked_at": "2026-12-04",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=h_346rebd01069",
+    "via": "FANZA 公開前端 GraphQL（台灣 IP，第 4 包廠商前綴候選）",
+    "identity_check": "catalogCodeMatchesWork 與 factsAlignWithSiteWork 皆通過；FANZA 日期（日本時間）與本站來源檔日期相同",
+    "written_to_official_facts_runtime": true
   }
 }
