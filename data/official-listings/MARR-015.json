@@ -1,24 +1,33 @@
 {
   "schema_version": 1,
   "id": "MARR-015",
-  "checked_at": "2026-12-03",
-  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長後寫入 official-facts。不改正文、不改來源檔日期。 片商官網頁可確認作品編號，但頁面未列出配信日或片長，日期與片長以 GraphQL 為準。",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
   "links": [
     {
-      "label": "FANZA 配信版商品頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=5050marr00015",
-      "checked_at": "2026-12-03",
-      "opened": true,
-      "via": "公開前端 GraphQL"
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=h6qodG49mcw&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "5050marr00015",
-    "distribution_start": "2026-10-29",
-    "minutes": 118,
-    "checked_at": "2026-12-03",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=5050marr00015",
-    "written_to_official_facts_runtime": true,
-    "official_release": "2026-10-29"
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-04"
   }
 }

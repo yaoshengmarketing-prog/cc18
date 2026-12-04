@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DOKS-691",
+  "review_sha256": "fae363b7c0da248b2cc872b6b6dbcefcf08941684274c27c57455bd7667c0024",
+  "selected_thesis": "DOKS-691 的來源簡介把多人制服造型與玩具題材放在中心；若讀者想按人物關係選片，善場麻美的溫泉約會或職場酒局作品提供了更明確的關係前提。",
+  "title_basis": {
+    "performer": "山口由愛、善場麻美(茉城麻美)、松山みなみ、七美まみ、青坂あおい",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "山口由愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "善場麻美(茉城麻美)",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "松山みなみ",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "七美まみ",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "山口由愛",
+    "presentation_feature": "善場麻美(茉城麻美)",
+    "editorial_judgment": "比較公開設定能回答的選片問題：本作側重多人造型與題材，關聯作品則各有溫泉約會或職場酒局的人物關係。",
+    "source_keywords": [
+      "山口由愛",
+      "善場麻美(茉城麻美)",
+      "松山みなみ",
+      "七美まみ"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "DOKS-691 的來源快照列出五位演員，簡介聚焦制服造型與玩具題材。",
+      "supports": "本作可按多人造型與題材辨識；簡介不足以推論實際呈現或影片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SQTE-717 的關聯作品快照以女友與溫泉旅館假日為設定。",
+      "supports": "偏好戀人約會前提的讀者可與本作做選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DOKS-693 的關聯作品快照以後輩同事與個室居酒屋為設定。",
+      "supports": "偏好職場人物關係與酒局場合的讀者可與本作做選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "官方發售日、配信開始日與各版本片長",
+    "官方日文原題、日文演員署名、導演、官方系列及前後作",
+    "FANZA 評分、評論、章節與影片實際呈現",
+    "由來源系列名稱推定官方系列或集數"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

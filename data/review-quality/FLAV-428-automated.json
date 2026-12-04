@@ -1,24 +1,30 @@
 {
   "schema_version": 2,
   "id": "FLAV-428",
-  "checked_at": "2026-09-23T06:27:41.117Z",
-  "review_sha256": "b32d5921dbe10cea7b5a146de8aefe5123f6bf79c5e5a89132fe17712426fb17",
+  "checked_at": "2026-12-04T05:54:00.835Z",
+  "review_sha256": "b7caad18f8c9cdcbaefe90cd889666f42c6a4923a4066d61a1f4d380c156a951",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
+    "invalid_title_signal_count",
+    "untraceable_title_signal",
     "body_lacks_source_adult_vocabulary",
-    "source_core_concept_not_developed",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "invalid_title_signal_count",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "untraceable_title_signal",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -27,7 +33,12 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "source_core_concept_not_developed",
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -37,16 +48,16 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 7,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
