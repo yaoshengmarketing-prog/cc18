@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "TOTK-025",
+  "review_sha256": "64c2d7845641da3b94571a791922b45b6ed173bb8a24cdbd873e6fab68f65e63",
+  "selected_thesis": "來源把本作包裝為以花宮ひめ為中心的紀錄式企劃；目前能用來選片的是文案明示的設定，不能由「紀錄片」一詞推定拍攝形式或成片品質。",
+  "title_basis": {
+    "performer": "花宮ひめ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花宮ひめ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "花宮姬紀錄片",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花宮ひめ",
+    "presentation_feature": "花宮姬紀錄片",
+    "editorial_judgment": "釐清紀錄式宣傳用語的證據範圍，並把可確認的題材設定與尚缺的版本資料分開。",
+    "source_keywords": [
+      "花宮ひめ",
+      "花宮姬紀錄片",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係記錄花宮ひめ，片商來源名稱為 mercury（マーキュリー）。",
+      "supports": "作品身分與演員主要名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題使用「紀錄片」，簡介以花宮ひめ及束縛、多人互動為重點。",
+      "supports": "可描述公開設定，但不能推定實際拍攝形式、情節順序或觀看品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-04 的核對紀錄沒有官方日期、片長、導演、系列、評價或章節資料；同演員已發布評析掃描結果為空。",
+      "supports": "逐項標示資料缺口，且不建立未核實的作品比較或站內連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "「紀錄片」代表真實紀錄或特定拍攝手法",
+    "來源檔日期就是官方發售日或配信開始日",
+    "由來源標籤推定影片分段、實際演出或觀眾口碑",
+    "未核實的同演員作品、官方系列與前後作"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}
