@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "DVAJ-548",
+  "generated_at": "2026-12-04T19:02:46.308Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DVAJ-548.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "AIKA",
+    "premise": "作品以「AIKA」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「AIKA」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "AIKA",
+      "辣妹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "學生妹",
+      "辣妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由 AIKA 演出，DVAJ-548 與本站其他已發布作品，在哪一種設定上最容易區分？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的發售日、配信開始日、配信版片長、演員、片商、導演與系列欄位。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=dvaj00548",
+      "supports": "已提供的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vvlZwZdTrg&cat=19",
+      "supports": "本站來源檔所記錄的標題、簡介、日期與設定；本次未重新開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從課堂與休息時間的校園風格設定，辨認本作與 AIKA 其他作品的差別。",
+    "分清官方發售、配信開始及來源檔日期，再按人物關係選片。",
+    "辣妹風格的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開文案以三次留級的辣妹角色、課堂與休息時間的持續糾纏為辨識點；想看婚姻祕密、親屬衝突或潛入任務，本站有設定不同的 AIKA 作品可選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "AIKA",
+      "source_field": "actress"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "辣妹風格",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "AIKA｜三次留級辣妹的校園風格設定",
+  "display_short_title": "AIKA與三次留級辣妹",
+  "title": "從課堂與休息時間的設定選片",
+  "seo_title": "DVAJ-548 AIKA｜校園風格設定選片評析",
+  "social_title": "AIKA 的課堂糾纏設定，和她其他作品怎麼選？",
+  "short_review": "公開文案把三次留級的辣妹角色、課堂與休息時間連成單一設定。想按這種校園風格關係挑選 AIKA 作品，可先看本作；偏好婚姻祕密或潛入任務，本站另有不同題材的評析。",
+  "editorial_angle": "以公開文案中的人物關係和場合，比較 AIKA 站內作品的選片方向，並分列三種日期紀錄。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄一名傳言留級三次的女子進入教室，並以課堂與休息時間的互動作為設定。",
+      "supports": "本作以校園風格角色關係及反覆出現的場合為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列出演員 AIKA、片商アリスJAPAN、導演真咲南朋及正式系列名稱。",
+      "supports": "作品身分與官方欄位可分別交代，無須由番號推算前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 AIKA 評析分別記錄婚姻祕密、借住後的親屬衝突、潛入任務及海外拍攝的印象寫真企劃。",
+      "supports": "同演員作品可依具體設定，而非共同演員身分，分出選片方向。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論角色或演員的實際年齡。",
+    "未將宣傳設定寫成已觀看的情節、演出或影片品質。",
+    "未推定官方系列的前作、後作或固定章節安排。",
+    "未補寫 FANZA 評分、評論數或女優官方社群帳號。"
+  ],
+  "decision_guide": {
+    "thesis": "想看三次留級辣妹角色在課堂與休息時間形成的校園風格設定，可選本作；想看婚姻、親屬或任務背景，可按本站其他 AIKA 評析另選。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開文案以角色設定與場合的延續作為主軸；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "偏好校園風格、主動接近對方的辣妹角色設定，並希望先從公開文案辨認題材的讀者。",
+      "想比較 AIKA 在不同作品中所處人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想看婚姻祕密與伴侶關係的讀者；本站 HMN-288 的公開設定更接近。",
+      "主要想看潛入任務與情報背景的讀者；本站 PPPE-292 的公開設定更接近。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "本作和本站其他 AIKA 作品如何選？",
+      "目前有沒有官方評分或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "本作的選片問題",
+      "body": "同樣由 AIKA 演出，本作和她在本站其他已發布作品的差別是什麼？DVAJ-548 的來源簡介以傳言留級三次的辣妹角色進入教室為起點，接著把課堂與休息時間寫成持續糾纏的場合。這是公開文案提供的校園風格設定，不是 AIKA 本人的經歷，也不能據此判斷角色年齡或成片品質。若選片時最在意人物如何建立關係，本作的線索是角色主動接近對方，以及同一場合在文案中反覆出現。來源標籤中的「辣妹」能提示角色類型，卻無法單獨說明這種課堂與休息時間相連的設定。"
+    },
+    {
+      "heading": "和 AIKA 其他作品怎麼選",
+      "body": "本站已發布的[HMN-288](/works/hmn-288/)從辣妹妻子的小帳影片引出婚姻祕密；想看伴侶關係與祕密曝光，可先查那部。[JUQ-501](/works/juq-501/)則以借住叔母家、發現祕密後展開報復作為來源簡介的衝突，親屬關係是選片關鍵。[PPPE-292](/works/pppe-292/)把 AIKA 放進蒐集情報的潛入任務，適合尋找任務背景的讀者。[REBD-1063](/works/rebd-1063/)的來源介紹則以泰國海外拍攝的印象寫真企劃為主。相較之下，本作可先按三次留級辣妹角色與校園風格場合來辨認。這些差異來自各作的公開簡介，不能用來比較實際演出。官方系列欄列有「3回留年してるヤリマンギャル」；本次資料沒有可核對的同系列前作或後作，前後作尚無紀錄。"
+    },
+    {
+      "heading": "版本、日期與正版連結",
+      "body": "FANZA 已核對資料列官方發售日為 2021 年 12 月 14 日，官方配信開始日為 2021 年 12 月 11 日。本站來源檔日期原值為 2021 年 12 月 14 日；來源檔日期類型尚未核實，即使與官方發售日同一天，也不能直接替它指定日期類型。FANZA 品番為 dvaj00548，官方演員署名為 AIKA，片商為アリスJAPAN，導演列真咲南朋。配信版片長為 150 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。\n正版配信連結：[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dvaj00548)。\n本次提供的正版外連只有這個配信頁；片商單品頁與 FANZA DVD 商品連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=vvlZwZdTrg&cat=19)僅供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "想看 AIKA 置於校園風格設定、並以課堂和休息時間作為文案主軸的讀者，可把本作列為候選。若更想看伴侶祕密、親屬衝突或情報任務，前述站內作品各有更直接的設定線索。官方章節表尚無紀錄，因此不能把文案提到的場合寫成影片分段；FANZA 評價分數與評論數也尚無紀錄，不能代替讀者預判口碑。女優官方 X 尚無紀錄。本次沒有觀看影片內容，這些取捨只根據公開資料。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "問：三個日期為什麼不同？答：官方發售日與官方配信開始日是兩種已標明的紀錄；本站來源檔日期另存原值，其日期類型尚未核實。問：和其他 AIKA 作品先選哪部？答：想看校園風格角色與課堂場合，先查本作；想看婚姻祕密可查 HMN-288，想看潛入任務可查 PPPE-292。問：能依評價或章節挑選嗎？答：FANZA 分數、評論數及官方章節表目前均尚無紀錄。官方欄位取自已核對的 FANZA 公開前端資料及配信商品頁，來源設定取自本站來源檔；本次核對日為 2026 年 12 月 5 日。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a2960e8a14160406392ac28d89d6f0f16f765d0043e6bf13296bd7d165105968",
+    "response_sha256": "9b7a35f2e9c1f42d81b15da7288e2322faf83b102e3e1193ce49257c7d4137e0",
+    "research_input_sha256": "3598b98192d3241b3694a9115369418b1006532c24ec6ef29401758ed723c263",
+    "official_facts_sha256": "65180f330e21cdae90c0bcea235b294a684645c53d34d1c17d52dc25ac25375a",
+    "official_listings_sha256": "a24a56498f85f19e92b5902c90abd9074babb28d59d3dfeb136a0bbd2e2d95f1",
+    "related_source_ids": [
+      "HMN-288",
+      "JUQ-501",
+      "PPPE-292",
+      "REBD-1063"
+    ]
+  }
+}
