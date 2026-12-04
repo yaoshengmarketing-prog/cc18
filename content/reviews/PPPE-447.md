@@ -71,7 +71,7 @@ OPPAI 官方作品頁列官方發售日為 2026 年 10 月 20 日；FANZA 公開
 
 ### 正版連結、評價與出處
 
-正版資料可從[OPPAI 官方作品頁](https://oppai-av.com/works/detail/PPPE447)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=pppe00447)查起。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pppe447/)的網址取自 OPPAI 官方作品頁購買連結，本次未開啟該 DVD 頁，因此不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=C_5H3lNz_aA&cat=19)供核對來源檔，並非片商官網。上述官方作品、人物及 FANZA 公開資料的本次核對日為 2026 年 12 月 3 日；來源頁的本文判讀依題供快照。本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。
+正版資料可從[OPPAI 官方作品頁](https://oppai-av.com/works/detail/PPPE447)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=pppe00447)查起。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pppe447/)的網址取自 OPPAI 官方作品頁購買連結，本次未開啟該 DVD 頁，因此不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=C_5H3lNz_aA&cat=19)供核對來源檔，並非片商官網。上述官方作品、人物及 FANZA 公開資料的本次核對日為 2026 年 12 月 3 日；來源頁的本文判讀依本站來源檔提供的快照。本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。
 
 ### 讀者常問
 

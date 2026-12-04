@@ -28,6 +28,22 @@ test('verified encyclopedias preserve their routes and lead picks', async () => 
   assert.throws(() => validatePerformerEncyclopedia(invalid), /must be a lead/u);
 });
 
+test('encyclopedias can omit a headshot, but supplied headshots must be complete', () => {
+  const record = {
+    schema_version: 'performer-encyclopedia-v1',
+    stable_performer_id: 'cc18.tv:actor:1',
+    route_segment: 'cc18-tv-actor-1',
+    identity: {zh_main: '測試演員'},
+    filmography: [],
+    picks: [],
+  };
+  const headshot = {src: '/test.jpg', alt: '測試演員頭像', credit: '測試來源', width: 240, height: 240};
+  assert.equal(validatePerformerEncyclopedia(record), record);
+  assert.deepEqual(validatePerformerEncyclopedia({...record, headshot}).headshot, headshot);
+  assert.throws(() => validatePerformerEncyclopedia({...record, headshot: {}}), /invalid headshot\.src/u);
+  assert.throws(() => validatePerformerEncyclopedia({...record, headshot: {...headshot, width: 0}}), /invalid headshot\.width/u);
+});
+
 test('encyclopedia index path leaves ordinary performer decisions intact', async () => {
   assert.deepEqual(performerIndexDecision(1), {decision: 'NOINDEX_THIN', reason: 'ONLY_ONE_PUBLIC_WORK'});
   assert.deepEqual(performerIndexDecision(2), {decision: 'INDEX_READY', reason: 'HAS_MULTIPLE_PUBLIC_WORKS'});
