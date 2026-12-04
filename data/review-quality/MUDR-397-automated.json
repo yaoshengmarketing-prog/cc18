@@ -1,53 +1,72 @@
 {
   "schema_version": 2,
   "id": "MUDR-397",
-  "checked_at": "2026-09-18T06:44:14.737Z",
-  "review_sha256": "3b7ab21962ccc233676459ec8f9787bb2808e516ea57bc0eab95ee650561cfdc",
+  "checked_at": "2026-12-04T02:43:07.475Z",
+  "review_sha256": "b39ef80da0d8df81d040d47366431613d4f1bbb272470ab3e6c27e66beaaacc7",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 3,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只看目前可追溯的公開資訊，這部作品最明確的辨識點不是人物背景，而是它把「發現大人的玩具了」當成核心企劃概念來推進。這種命名方式本身就很直接，重點放在刺激好奇心、啟動變化，讓作品的選片價值先建立在設定入口，而不是複雜劇情。再加上來源概念裡還出現「即刻修幹」、「深喉嚨口爆」、「戶"
-        },
-        {
-          "paragraph": 4,
-          "excerpt": "以現有資料判斷，重心明顯更接近企劃展示。公開來源沒有提供完整人物身份、穩定關係或明確世界觀，但有一條很清楚的推進線：從「把她帶到攝影棚，首先遞給她準備好的制服Cosplay服裝」到「我忍不住突然與她深情接吻」，再到「我再也忍不住，在拍攝前就立刻將她壓在身下進行播種」。這些描述顯示"
-        },
-        {
-          "paragraph": 6,
-          "excerpt": "雖然人物身份與關係仍然未知，但「發現大人的玩具了」這個核心概念，本身就暗示一種從好奇、接觸到被捲入的角色變化方向。再對照公開摘錄裡的攝影棚與制服Cosplay安排，可以理解作品很可能把外在企劃包裝，當成角色狀態改變的起點。這也是它值得被歸到「角色覺醒」視角的原因：不是因為已有完整"
-        }
-      ]
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 1,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
