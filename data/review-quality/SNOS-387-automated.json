@@ -1,49 +1,87 @@
 {
   "schema_version": 2,
   "id": "SNOS-387",
-  "checked_at": "2026-09-23T17:01:28.400Z",
-  "review_sha256": "7c8f38cb1c02de1566dbcb9d8a2010e8970a1540437bfb11ed086f51f26c5188",
+  "checked_at": "2026-12-04T13:19:10.042Z",
+  "review_sha256": "033da36c1b94f77e026b30400485b376aa6ebfa1dec399d6a9bd7c1c5dbbfe91",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "reader_facing_production_meta",
+    "reader_facing_production_meta",
+    "body_lacks_source_adult_vocabulary",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "formulaic_machine_voice",
+      "code": "reader_facing_production_meta",
       "scope": "PASS_WITH_NOTES",
-      "matches": 3,
+      "reason": "CONTENT_QUALITY_WARNING",
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "若只根據目前可追溯的公開資訊，這部片最明確的選片重點不是劇情設定，而是「村上悠華」本身被放在作品識別的核心位置。公開資料中的 core source concept 與來源摘錄都直接指向村上悠華，顯示本作的辨識方式偏向以演出者為中心，而非靠完整故事前提、角色關係或場景設定來吸引觀"
-        },
-        {
-          "paragraph": 8,
-          "excerpt": "以現有來源判斷，這部片較適合歸入展示型企劃的閱讀方式。原因不在於我們已知它有哪些具體段落，而是因為所有可確認的公開訊號幾乎都圍繞在演出者姓名與高強度性表現標籤，缺少故事背景、人物關係、空間設定等能支撐敘事型評論的基礎。換句話說，這類作品的選片關鍵通常不在「故事怎麼展開」，而在「你"
+          "field": "frontmatter"
         }
       ]
     },
     {
-      "code": "insufficient_sections",
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 2,
+          "excerpt": "村上悠華這部以「AI 讀取大量公開資訊後設計企劃」作為宣傳設定。"
+        },
+        {
+          "paragraph": 3,
+          "excerpt": "SNOS-387 由 S1 Style 收錄，宣傳焦點是片商聲稱以大量作品、村上悠華的社群貼文和過去訪談，交由 AI 推出針對她的企劃。想看演員本人被放在題材中心、再觀察這種科技宣傳如何構成故事前提，可以先從本片的公開簡介判斷是否合意。"
+        },
+        {
+          "paragraph": 6,
+          "excerpt": "官方日文原題同樣以「把大量作品交給 AI 學習」作為賣點；來源簡介則把蒐集演員公開資訊、由 AI 推出劇本的過程說得更明白。選片差異在於這是以演員公開形象與 AI 企劃包裝為主的宣傳前提，而非先建立固定的人物關係。官方章節表尚無紀錄，因此無法據此描述內容的段落安排。"
+        },
+        {
+          "paragraph": 9,
+          "excerpt": "適合想看村上悠華以本人身分領銜、並對「AI 為演員設計企劃」這個公開設定感興趣的讀者；也適合先按宣傳主題挑選，而不要求文案交代完整情節的人。若偏好有清楚角色關係與職場互動的故事，或希望先看到 AI 如何運作的可核對說明，本作現有公開資料不足以滿足這些需求。這項取捨只根據文案，不涉"
+        },
+        {
+          "paragraph": 16,
+          "excerpt": "本站已發布的同演員評析另有 [SNOS-475](/works/snos-475/)：該作公開簡介把她設定為愛捉弄後輩的打工前輩，本作則以 AI 為演員本人設計企劃作為宣傳前提。若想先看到前輩與後輩的關係設定，可選 SNOS-475；若在意演員主題與科技包裝，可先看本作。這是本站"
+        },
+        {
+          "paragraph": 23,
+          "excerpt": "本作的公開簡介把 AI 設計企劃放在中心；[SNOS-475](/works/snos-475/)則先給出打工前輩與後輩的角色關係。可依偏好的宣傳前提選擇，不能據此比較實際演出。"
+        }
+      ]
+    },
+    {
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 1,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
