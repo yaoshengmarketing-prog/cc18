@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "ECB-172",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=vBckbWdyR5f&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MAAN-1192",
+      "title": "MAAN-1192 橘いおり、谷村凪咲｜雙人旅行遇上泳池搭訕",
+      "path": "/works/maan-1192/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "MVG-177",
+      "title": "從三人團體關係讀懂懲罰設定",
+      "path": "/works/mvg-177/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "id": "URKK-124",
+      "title": "URKK-124 倉木詩織、山下紗和、日向由奈、桜ゆの｜後宮設定下的展示型企劃判斷",
+      "path": "/works/urkk-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-04"
+    }
+  ],
+  "japan_ip": {
+    "id": "ECB-172",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-04",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}

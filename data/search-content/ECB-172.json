@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "movie_id": "ECB-172",
+  "generated_at": "2026-12-04T04:48:41.284Z",
+  "source_snapshot_hash": "sha256:49879b8164214d1ca8b2efc8ec19ab01878b7d8746163673ab2f3f5146a445ce",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想依明確的控制刺激規則挑片，可先看本作；想依探病照顧、團體衝突或旅行偶遇挑片，可看對應的同演員站內作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以多人參與及中途減弱、停止刺激的規則介紹本作；官方章節表尚無紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好先了解企劃規則，再從多人作品中選片的讀者。",
+      "想比較同演員在不同公開情境中如何被安排的讀者。"
+    ],
+    "not_for": [
+      "主要想找探病照顧關係的讀者；URKK-124 的來源前提更貼近這項需求。",
+      "必須先核對官方發售日、配信版片長或 FANZA 評價才決定的讀者；本作這些資料尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MAAN-1192",
+      "relation_type": "same_performer",
+      "reason": "同樣由橘いおり出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "橘いおり"
+      ],
+      "contrast_signals": [
+        "プールナンパ",
+        "谷村凪咲"
+      ]
+    },
+    {
+      "movie_id": "URKK-124",
+      "relation_type": "same_performer",
+      "reason": "同樣由倉木詩織出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "倉木詩織"
+      ],
+      "contrast_signals": [
+        "山下紗和",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "MVG-177",
+      "relation_type": "same_performer",
+      "reason": "同樣由花鳥斗架出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "花鳥斗架"
+      ],
+      "contrast_signals": [
+        "偶像設定",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員站內作品的設定差在哪裡？",
+    "2026-09-27 是哪一類日期？",
+    "目前有哪些官方版本與評價資料可核對？"
+  ]
+}
