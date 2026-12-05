@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:c9c2921a6562b8cc3e778492b968224b975fb1ed2537eea7133f207fc580fef1",
-  "source_generated_at": "2026-12-05T05:13:13.720Z",
+  "source_revision": "sha256:f4bad930e9325fe752637769b4d4008482eb57c0b6356e4abc302c30791061d3",
+  "source_generated_at": "2026-12-05T05:49:11.334Z",
   "counts": {
-    "movies": 813,
-    "performers": 479,
+    "movies": 814,
+    "performers": 480,
     "excluded_formal_drafts": 1,
     "excluded_demos": 1
   },
@@ -1255,6 +1255,7 @@
       "related_movie_ids": [
         "cc18:BBAN-614",
         "cc18:MKMP-758",
+        "cc18:SKTH-007",
         "cc18:TPIN-103"
       ]
     },
@@ -3357,7 +3358,8 @@
       "source_name": "美咲音",
       "searchable_aliases": [],
       "related_movie_ids": [
-        "cc18:NAMH-074"
+        "cc18:NAMH-074",
+        "cc18:SKTH-007"
       ]
     },
     {
@@ -4682,6 +4684,17 @@
       "searchable_aliases": [],
       "related_movie_ids": [
         "cc18:MXGS-1453"
+      ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:54578",
+      "display_name": "森咲りの",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "森咲りの",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SKTH-007"
       ]
     },
     {
@@ -27052,6 +27065,61 @@
         "article_title": "排球與田徑，如何替雙人企劃分出兩種人物印象",
         "display_short_title": "排球隊與田徑隊的雙人企劃",
         "slug": "orecs-704"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:SKTH-007",
+        "source_cover": "https://cc18.tv/preview/80/b/enaXxhesZ2V-800.jpg?v=1791596966",
+        "title": "後輩的腋下提問",
+        "catalog_code": "SKTH-007",
+        "release_date": "2026-10-07",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-07",
+        "performers": [
+          "末廣純",
+          "美咲音",
+          "森咲りの"
+        ],
+        "canonical_topics": [
+          {
+            "id": "drama-series",
+            "label": "戲劇／連續劇"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "kissing",
+            "label": "親吻互動"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/skth-007/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:27365",
+        "cc18.tv:actor:28932",
+        "cc18.tv:actor:54578"
+      ],
+      "search": {
+        "source_title": "Sikota Holdings 株式會社 Wakita 你喜歡我的腋下嗎？ 同事的腋下太色情的案件（2）",
+        "source_tags": [
+          "其他癖好",
+          "戲劇、連續劇",
+          "親吻",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "從職場後輩到下班後相處，這部怎麼選？",
+        "display_short_title": "後輩的腋下提問",
+        "slug": "skth-007"
       }
     },
     {
