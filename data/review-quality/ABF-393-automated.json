@@ -1,28 +1,40 @@
 {
   "schema_version": 2,
   "id": "ABF-393",
-  "checked_at": "2026-11-03T21:39:50.270Z",
-  "review_sha256": "cd7546a5ea35ee08853491907292af2fd7b6155d09b32f2a189fc147e11b5163",
+  "checked_at": "2026-12-05T18:18:48.907Z",
+  "review_sha256": "baa0d4d8175f36e1780335af5194d71c569732816d54e218c5256e5f757395be",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
+    "untraceable_title_signal",
     "body_lacks_source_adult_vocabulary",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
     "source_core_concept_not_developed",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "untraceable_title_signal",
       "scope": "PASS_WITH_NOTES"
     },
     {
       "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -37,20 +49,20 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 6,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 1
+    "recommendations": 0
   }
 }

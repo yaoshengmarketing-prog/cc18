@@ -1,24 +1,41 @@
 {
   "schema_version": 1,
   "id": "ABF-393",
-  "checked_at": "2026-12-03",
-  "note": "日本 IP 開啟 MGS動画 商品頁核對配信開始日與收錄時間。評分 4.6（18 件）僅記錄在此附檔，未寫入 official-facts 欄位。",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
   "links": [
     {
-      "label": "MGS動画 商品頁",
-      "url": "https://www.mgstage.com/product/product_detail/ABF-393/",
-      "opened": true,
-      "via": "日本 IP 瀏覽器",
-      "checked_at": "2026-12-03"
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=o1ROJA1Uxec&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "mgs_delivery": {
-    "distribution_start": "2026-10-15",
-    "minutes": 125,
-    "rating": "4.6",
-    "rating_count": 18,
-    "checked_at": "2026-12-03",
-    "source_url": "https://www.mgstage.com/product/product_detail/ABF-393/",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "ABF-385",
+      "title": "ABF-385 河合明日菜｜甘とろ密着エステ：以企劃設定取勝的展示型作品",
+      "path": "/works/abf-385/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-06"
   }
 }
