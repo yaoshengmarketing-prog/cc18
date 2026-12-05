@@ -54,7 +54,19 @@ export function mergePerformerNames(preferred = [], incoming = []) {
   };
   for (const name of preferred) add(name);
   for (const name of incoming) add(name);
-  return list;
+  return dropConcatenatedPerformerNames(list);
+}
+
+// 2026-12-05：官方資料把兩位演員連在一起寫成一個「名字」（例如「要 結愛 相沢 澪」）會讓頁面出現對不上演員頁的連結（SDAB-358），這種項目一律丟掉。
+export function dropConcatenatedPerformerNames(list) {
+  const squash = (s) => String(s).replace(/\s+/g, '');
+  return list.filter((name, index) => {
+    if (!/\s/.test(name)) return true;
+    const others = list.filter((_, i) => i !== index).map(squash).filter(Boolean);
+    if (others.length < 2) return true;
+    const whole = squash(name);
+    return !(others.length === others.filter((o) => whole.includes(o)).length && others.join('').length === whole.length);
+  });
 }
 
 export function validateOfficialFacts(facts, id) {

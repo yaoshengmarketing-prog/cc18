@@ -1,24 +1,41 @@
 {
   "schema_version": 1,
   "id": "DFDM-078",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-05",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
   "links": [
     {
-      "label": "FANZA 配信版商品頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=2dfdm00078",
-      "checked_at": "2026-12-02",
-      "opened": true,
-      "via": "公開前端 GraphQL"
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=mJvmrJY3O7D&cat=19",
+      "checked_at": "2026-12-05",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "2dfdm00078",
-    "distribution_start": "2026-10-31",
-    "official_release": "2026-11-07",
-    "minutes": 122,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=2dfdm00078",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-05"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-05"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "PYM-577",
+      "title": "PYM-577 河合陽菜、一條美緒、本田桃、有加里野乃香、宮城理惠、西尾真里奈、柊みおり、藤川乃風、音羽ゆうあ、命永遠｜等10人｜騎乘位特化：明確展示型企劃的選片判斷",
+      "path": "/works/pym-577/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-05"
   }
 }
