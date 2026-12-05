@@ -3,6 +3,29 @@ import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 
 const clip = (value, maximum = 240) => String(value ?? '').trim().slice(0, maximum);
+export const presentationMaxLength = 70;
+
+function completePresentation(value) {
+  const text = String(value ?? '').trim();
+  // Earlier editorial runs may already have cut a draft at 40 UTF-16 units.
+  const length = [...text].length;
+  const looksClipped = length > 0 && (length % 40 === 0 || text.length % 40 === 0)
+    && !/[。；！？）」]$/u.test(text);
+  if (length <= presentationMaxLength && !looksClipped) return text;
+
+  let complete = '';
+  for (const ending of text.matchAll(/[。；！？][）」』】]*/gu)) {
+    const prefix = text.slice(0, ending.index + ending[0].length)
+      .replace(/；$/u, '。')
+      .replace(/([』】])$/u, '$1。');
+    if ([...prefix].length > presentationMaxLength) break;
+    const openingMarks = prefix.match(/[（「『【]/gu)?.length ?? 0;
+    const closingMarks = prefix.match(/[）」』】]/gu)?.length ?? 0;
+    if (openingMarks === closingMarks) complete = prefix;
+  }
+  return complete;
+}
+
 export const sourceSnapshotHash = (sourceRecordText) => (
   `sha256:${createHash('sha256').update(sourceRecordText).digest('hex')}`
 );
@@ -77,6 +100,10 @@ async function buildRecommendations({root, movieId, source, result, registry}) {
 export async function writeSearchContent({root, source, sourceRecordText, safeVideoAnalysis, result, analysis, registry}) {
   const guide = result.decision_guide ?? {};
   const signalValues = (result.title_signals ?? []).map(({value}) => value);
+  const presentation = (guide.presentation ?? signalValues).map(completePresentation).filter(Boolean);
+  if (!presentation.length && guide.presentation?.length) {
+    presentation.push(...signalValues.map(completePresentation).filter(Boolean));
+  }
   const recommendations = await buildRecommendations({root, movieId: source.id, source, result, registry});
   const output = {
     schema_version: 1,
@@ -91,7 +118,7 @@ export async function writeSearchContent({root, source, sourceRecordText, safeVi
       thesis: clip(guide.thesis ?? result.selected_thesis, 260),
       story_density: guide.story_density ?? 'unknown',
       pace: guide.pace ?? 'unknown',
-      presentation: (guide.presentation ?? signalValues).map((value) => clip(value, 40)).filter(Boolean).slice(0, 4),
+      presentation: presentation.slice(0, 4),
     },
     timeline_summary: timelineSummary(safeVideoAnalysis),
     audience_fit: {

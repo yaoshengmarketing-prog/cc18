@@ -4,7 +4,7 @@ import {resolve} from 'node:path';
 import {assertEditorialProviderReady, editorialApiKey, loadLocalEditorialEnvironment, requestStructuredEditorial} from './lib/openai-writer.mjs';
 import {buildSafePublicSource, buildSafeVideoAnalysis, safeCanonicalTagIds} from './lib/safe-editorial-payload.mjs';
 import {normalizeEditorialResult, parseFirstJsonObject, publicationProjectionForEvidence, sanitizePublicEditorialResult} from './lib/provider-normalization.mjs';
-import {writeSearchContent} from './lib/search-content.mjs';
+import {presentationMaxLength, writeSearchContent} from './lib/search-content.mjs';
 import {createDeterministicSourceBrief, createLocalSourceBrief} from './lib/local-source-brief.mjs';
 import {ensureAllPerformersInTitle, fillMissingEditorialTitle} from './lib/editorial-fallbacks.mjs';
 import {renderEditorialMarkdownBody} from './lib/markdown-headings.mjs';
@@ -108,7 +108,9 @@ const outputSchema = {
         thesis: {type: 'string', maxLength: 260},
         story_density: {type: 'string', enum: ['low', 'medium', 'high', 'unknown']},
         pace: {type: 'string', enum: ['slow', 'balanced', 'fast', 'varied', 'unknown']},
-        presentation: {type: 'array', maxItems: 4, uniqueItems: true, items: {type: 'string', maxLength: 40}},
+        presentation: {type: 'array', maxItems: 4, uniqueItems: true, items: {
+          type: 'string', maxLength: presentationMaxLength, description: '每項寫成有來源支持的完整短句，句尾用「。」。',
+        }},
         audience_for: {type: 'array', maxItems: 4, uniqueItems: true, items: {type: 'string', maxLength: 120}},
         audience_not_for: {type: 'array', maxItems: 4, uniqueItems: true, items: {type: 'string', maxLength: 120}},
         questions_answered: {type: 'array', maxItems: 6, uniqueItems: true, items: {type: 'string', maxLength: 120}},
