@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "XMOM-51",
+  "review_sha256": "0791d6b7d5c0c7af4b71f5b713b871ec27185f402ab3284624c0498e265eb164",
+  "selected_thesis": "本作目前只能依來源標題辨認舔舐主題；想找有明確人物處境或場景前提的讀者，可比較本站其他佐佐木明希評析。",
+  "title_basis": {
+    "performer": "佐佐木明希",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "佐佐木明希",
+        "source_field": "actress"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "佐佐木明希",
+    "presentation_feature": "人妻設定",
+    "editorial_judgment": "用可核對的標題線索與同演員作品設定，界定本作適合的選片需求及尚不能回答的問題。",
+    "source_keywords": [
+      "佐佐木明希",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照列出演員佐佐木明希、片商センタービレッジ，標題以舔舐為主題。",
+      "supports": "可辨認本作的基本身分與宣傳主題，不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUY-845 的來源簡介以舊戀人恢復記憶及婚約為轉折；MIKR-130 以替丈夫還債的家政婦處境為前提。",
+      "supports": "兩部同演員作品提供與本作標題主題不同的人物關係選項。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-135 的來源簡介明列高溫密室設定；本作提供的描述只有與標題相同的文字。",
+      "supports": "讀者可比較明確場景企劃與目前僅有標題線索的作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次官方資料摘要未記錄日期、片長、導演、系列、評價或章節；來源檔保留 2023-01-12。",
+      "supports": "這些欄位須分別標明尚無紀錄，來源檔日期不能改稱官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題當作已核對的官方簡介或實際觀看結果。",
+    "未推定官方日文署名、發售日、配信開始日、片長、導演、系列或前後作。",
+    "未依片商、番號或題材相近推定作品品質與官方評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
