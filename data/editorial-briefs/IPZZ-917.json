@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-917",
+  "generated_at": "2026-12-05T02:43:19.754Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPZZ-917.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "你還能忍得住嗎",
+    "premise": "作品以「你還能忍得住嗎」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「你還能忍得住嗎」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "你還能忍得住嗎",
+      "長濱蜜璃"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "アクメ・オーガズム"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "豪雨同房之外，公開資料還提供了什麼人物關係，足以幫讀者判斷這部是否符合自己的選片需求？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPZZ917",
+      "supports": "核對官方日文標題、演員署名、發售日、DVD 版片長、導演、系列與廠牌。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kjma77p9Ufi&cat=19",
+      "supports": "對照來源檔記錄的出差、豪雨、溫泉旅館、後輩與已婚同行者設定；本次未開啟此頁，未引用頁面其他內容。"
+    }
+  ],
+  "angle_candidates": [
+    "豪雨使出差同行者臨時同房，關係前提比單看職場標籤更具辨識力。",
+    "分清配信與 DVD 的日期、片長，避免把不同版本當成資料衝突。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片關鍵是出差受豪雨阻斷後，後輩與已有妻子的同行者臨時同房；這比「職場同事」標籤多了明確的住宿處境與關係界線。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "長濱蜜璃",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "你還能忍得住嗎",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "出張先が記録的豪雨で童貞部下と突然相部屋に…",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "長濱蜜璃｜豪雨出差後的同房設定",
+  "display_short_title": "豪雨出差與後輩同房",
+  "title": "從出差受阻到臨時同房：這部的關係前提怎麼選",
+  "seo_title": "IPZZ-917 長濱蜜璃｜豪雨出差與後輩同房選片評析",
+  "social_title": "長濱蜜璃的豪雨出差題材：先看同房的關係前提",
+  "short_review": "公開資料把出差、交通受阻與臨時同房連成明確起點，來源簡介再補上已婚同行者的視角。適合想找成人職場關係與突發住宿處境交會的讀者；若只想看沒有婚姻界線的同事題材，這部的設定未必合適。",
+  "editorial_angle": "以豪雨造成的住宿變化與既有婚姻關係，說明本作如何有別於籠統的職場同事分類；版本資料各按來源與類型分列。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方標題列出後輩社員、豪雨與相部屋。",
+      "supports": "本作以出差遇雨後的同房處境作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介記錄交通癱瘓、臨時入住溫泉旅館，並提到敘事者已有妻子。",
+      "supports": "住宿變化與婚姻界線共同構成人物關係上的具體取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開資料分別記錄 DVD、配信版的日期及片長。",
+      "supports": "兩個版本與三種日期應分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片的鏡位、聲音、節奏、表演或實際情節分段。",
+    "未把宣傳用語當成成片品質或演員經歷。",
+    "未推定同系列前後作，也未補列未經本站掃描確認的同演員作品。",
+    "未推測 FANZA 評分、評論或官方章節內容。"
+  ],
+  "decision_guide": {
+    "thesis": "想看突發豪雨如何把成人職場出差轉成臨時同房，且能接受已婚同行者的關係設定，可優先查這部。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開標題與簡介以出差、交通受阻、溫泉旅館及後輩關係建立前提；實際呈現方式尚無紀錄"
+    ],
+    "audience_for": [
+      "偏好有明確突發事件推動住宿安排的成人職場題材讀者。",
+      "選片時在意人物原有關係，想先確認婚姻界線與後輩身分的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找沒有既有婚姻關係介入的同事題材讀者。",
+      "需要官方章節表或已核實觀眾評價才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "豪雨同房之外，來源簡介還記錄了哪些人物關係？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "豪雨讓職場關係進入另一個處境",
+      "body": "IPZZ-917 由長濱蜜璃演出；片商官方日文署名為長浜みつり。寫作前要回答的問題是：豪雨同房之外，公開資料還提供了什麼人物關係，足以影響選片？[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ917)的標題點出後輩社員、突發豪雨與同房。本站來源檔簡介進一步記錄：兩人出差跑業務，交通因豪雨受阻，臨時入住地方溫泉旅館；敘事者已有妻子，並把對後輩的心動與背德感放進設定。只看「職場同事」無法知道他們為何住進同一房間，也看不出既有婚姻關係。想選有突發住宿安排與關係界線的題材，這些資訊比外觀標籤更有用；若只想看一般同事相處、避開婚姻關係介入，則可據此排除。本段比較的是公開設定，並非成片品質。"
+    },
+    {
+      "heading": "人物、系列與本站收錄範圍",
+      "body": "片商官方資料列片商為アイデアポケット，導演為 U吉，廠牌標籤為ティッシュ；官方系列名稱是「出張先が記録的豪雨で童貞部下と突然相部屋に…」。系列名稱提供題材線索，但官方第幾部及可核對的前後作尚無紀錄，不能從番號推算順序。經本站已發布評析掃描，目前本站沒有其他已發布的同演員評析頁，因此本篇沒有可連結的同演員作品可供逐部比較；可先用本作的已婚同行者與臨時同房前提，判斷是否符合需求。官方女優頁可供核對署名，官方女優 X 尚無紀錄。"
+    },
+    {
+      "heading": "三種日期與兩個片長版本",
+      "body": "片商[官方作品頁](https://ideapocket.com/works/detail/IPZZ917)記錄的官方發售日為 2026 年 10 月 6 日，DVD 品番為 IPZZ917，DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00917)對應的配信版為 119 分鐘；FANZA 品番是 ipzz00917，官方配信開始日為 2026 年 10 月 2 日，相關欄位由 FANZA 公開前端資料核對。兩版相差 1 分鐘，公開資料沒有說明差異原因，不能把其中一版的片長改寫成另一版。本站來源檔另記日期 2026 年 10 月 2 日；來源檔日期類型尚未核實。即使它與官方配信開始日同一天，兩筆日期仍各自保留。"
+    },
+    {
+      "heading": "適合的選片方向與尚無紀錄的資料",
+      "body": "本作適合想從成人職場出差切入，並在選片前確認豪雨、交通受阻與臨時住宿如何串起人物關係的讀者。來源簡介明寫敘事者已有妻子；若讀者想避開這類婚姻界線，這也是直接的取捨理由。來源標籤包含職場劇情與多汗等分類，但分類不能代替簡介中的事件與人物關係。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此不能據此評斷口碑或寫出影片分段。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩個片長？答：片商記錄的是 DVD 版，FANZA 公開資料記錄的是配信版；兩者相差 1 分鐘，原因尚無紀錄。\n問：10 月 2 日能直接稱為本片發售日嗎？答：不能。這天是已核對的官方配信開始日，也恰好是本站來源檔記錄的日期；來源檔日期類型尚未核實。片商記錄的官方發售日另為 10 月 6 日。\n問：能和本站其他長濱蜜璃作品比較，或先看評價與章節嗎？答：目前本站沒有其他已發布的同演員評析頁；FANZA 評價分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "正版資料可查[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ917)與[官方女優頁](https://ideapocket.com/actress/detail/835861)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipzz917/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，沒有引用其欄位。出差與人物關係的敘述對照本站[來源頁](https://cc18.tv/player.php?uuid=kjma77p9Ufi&cat=19)所保存的來源檔；該頁不是片商官網，本次也未開啟。官方作品頁、女優頁及 FANZA 公開前端資料的本次核對日為 2026 年 12 月 5 日。本篇沒有觀看影片內容；選片判斷僅限上述公開資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7dbc9774a647de788ef91ff30a3f35e1ddb2c2bffedd8597d102a8b9f4adc488",
+    "response_sha256": "77aae743bb26dab20fe7cecb57d77f277be50f49b7707b9df1c860f8c3d64e0d",
+    "research_input_sha256": "5c99c13cacd48ace0b7a2882614351b44cc3aca728ebf577fdcacda8b5663848",
+    "official_facts_sha256": "35e637f9038f3824423c67057a6602e58d4ac601baf26b883972e212799eb0b0",
+    "official_listings_sha256": "5606e784b41516ee4340fd64413af53945139b9ee3bbb4dfad2aa6ad97520a69",
+    "related_source_ids": []
+  }
+}
