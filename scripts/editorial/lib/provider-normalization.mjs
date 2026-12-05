@@ -226,7 +226,7 @@ function normalizedDecisionGuide(rawGuide, raw, brief, sourceSignals, angleCandi
     thesis: clip(thesis, 260),
     story_density: guide.story_density ?? 'unknown',
     pace: guide.pace ?? 'unknown',
-    presentation: presentation.map((value) => clip(value, 40)).filter(Boolean).slice(0, 4),
+    presentation: presentation.map((value) => String(value ?? '').trim()).filter(Boolean).slice(0, 4),
     audience_for: audienceFor.map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
     audience_not_for: audienceNotFor.map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
     questions_answered: arrayOr(guide.questions_answered, questions).map((value) => clip(value, 120)).filter(Boolean).slice(0, 6),
