@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-553",
+  "review_sha256": "a69d3c5eae651f4e13a5953d24afd787f479d4857e706745038d265f76eebded",
+  "selected_thesis": "本作的可辨識之處是家庭教師在雙親外出的一週內主導互動；選片時應依人物關係，與同演員的婚姻衝突或訪談企劃分開比較。",
+  "title_basis": {
+    "performer": "神宮寺奈緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "神宮寺奈緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "24小時",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "神宮寺奈緒",
+    "presentation_feature": "24小時",
+    "editorial_judgment": "比較同演員作品的人物關係，並把各類日期與版本片長分開標示。",
+    "source_keywords": [
+      "神宮寺奈緒",
+      "24小時",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列出演員神宮寺ナオ、導演トレンディ山口、發售日與 DVD 資料；系列欄未列。",
+      "supports": "作品身分、官方發售資料及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信開始日與配信版片長。",
+      "supports": "與 DVD 版分列的配信資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以家庭教師、雙親外出一週及她主導互動為設定；三部同演員已發布評析各有不同題材。",
+      "supports": "人物關係比較與適合讀者的判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的畫面、聲音、節奏、演出表現或章節安排。",
+    "未把來源檔日期改稱為官方日期，也未推定前作或後作。",
+    "未補寫 FANZA 評分、評論或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

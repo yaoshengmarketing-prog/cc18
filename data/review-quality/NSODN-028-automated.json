@@ -1,19 +1,35 @@
 {
   "schema_version": 2,
   "id": "NSODN-028",
-  "checked_at": "2026-11-10T12:46:48.507Z",
-  "review_sha256": "1b3af527450a294ba3841ad7d40f56fe293a4971e0e978ba3e51cef72eb5a6fc",
+  "checked_at": "2026-12-04T22:16:24.643Z",
+  "review_sha256": "563734fa029af5d7222a7ec8d52931fb54a9c17c53a5d9e85818e712835a5f03",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "untraceable_title_signal",
+    "sitewide_reused_sentences",
+    "insufficient_sections",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
-    "insufficient_search_intents"
+    "insufficient_audience_fit"
   ],
   "findings": [
+    {
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_sections",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
@@ -23,16 +39,16 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_search_intents",
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 0,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 2,
-    "recommendations": 1
+    "search_questions": 3,
+    "recommendations": 0
   }
 }

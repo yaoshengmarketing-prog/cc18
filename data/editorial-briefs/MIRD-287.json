@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "MIRD-287",
+  "generated_at": "2026-12-04T20:43:15.052Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIRD-287.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "小野六花",
+    "premise": "作品以「小野六花」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「小野六花」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "小野六花",
+      "三田真鈴",
+      "美少女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "騎乘位",
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由三田真鈴演出，本作與本站已發布的 SNOS-358，公開設定有什麼差別，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIRD287",
+      "supports": "本作的官方發售日、DVD 版片長、演員、導演、系列及廠牌資料"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本作的官方配信開始日及配信版片長；已由寫稿前流程以台灣 IP 核對"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=C0MZu6kP3X&cat=19",
+      "supports": "本作來源檔的中文標題、簡介、人物關係及日期原值"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=5NyrfiVuGg&cat=19",
+      "supports": "SNOS-358 來源簡介中的酒店紀錄企劃設定"
+    }
+  ],
+  "angle_candidates": [
+    "雙人共演的教師角色設定，與三田真鈴另一部酒店紀錄企劃如何取捨",
+    "官方發售、配信開始與來源檔三種日期，以及兩種版本片長如何辨別",
+    "放課後ラブホで何度も、何度も、セックスしてしまった…的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以小野六花、三田真鈴共同演出的教師角色與放學後校園風格劇情為選片線索；想看三田真鈴置於酒店工作紀錄企劃的讀者，可對照 SNOS-358。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "三田真鈴",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "小野六花",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "放課後ラブホで何度も、何度も、セックスしてしまった…",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "小野六花、三田真鈴｜放學後的教師角色劇情",
+  "display_short_title": "小野六花、三田真鈴共演",
+  "title": "雙人共演與酒店紀錄企劃，該怎麼選？",
+  "seo_title": "MIRD-287 小野六花、三田真鈴｜教師角色劇情選片評析",
+  "social_title": "小野六花與三田真鈴共演：從人物設定挑選本作",
+  "short_review": "MOODYZ 的 MIRD-287 由小野六花與三田真鈴共同演出，公開簡介以教師面對兩名角色的追求、離開校園後前往旅館為故事前提。若想比較三田真鈴的不同企劃，本站的 SNOS-358 則以酒店工作紀錄為宣傳設定；兩部的選片差別在人物關係與企劃形式。",
+  "editorial_angle": "用雙人共演的教師角色設定，對照同演員的酒店紀錄企劃，並釐清官方日期及版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出教師角色、兩名追求者，以及放學後前往旅館的設定。",
+      "supports": "本作適合按雙人共演及校園風格人物關係選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-358 的來源簡介以酒店工作及跟拍紀錄作為企劃說法。",
+      "supports": "兩部可按劇情人物關係與紀錄企劃的公開設定區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 2026-10-06 發售、DVD 版 150 分鐘、導演サッポロ太郎及官方系列。",
+      "supports": "實體版本及作品身分資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列 2026-10-02 配信開始、配信版 155 分鐘。",
+      "supports": "配信日期及版本資料須與 DVD 分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案中的讚語當作演出或成片品質評價。",
+    "未推定兩部作品的前後作關係、影片章節或實際觀看節奏。",
+    "未把來源檔日期改稱官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想看小野六花與三田真鈴共同置於教師角色劇情，可選本作；想看三田真鈴的酒店工作紀錄企劃設定，可比較 SNOS-358。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以教師角色和兩名追求者的關係推動設定；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想按小野六花、三田真鈴雙人共演，以及教師角色的校園風格劇情挑片的讀者。",
+      "想比較三田真鈴在不同人物關係與企劃形式中如何被設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好酒店工作紀錄企劃，而非教師角色劇情的讀者；可先看 SNOS-358 的公開設定。",
+      "需要官方章節表或實際觀看節奏才能決定的讀者；目前沒有這些資料。"
+    ],
+    "questions_answered": [
+      "本作和 SNOS-358 的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期是否相同類型？",
+      "DVD 與配信版片長及官方評價有哪些紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定開始選",
+      "body": "MIRD-287 是 MOODYZ 推出、由小野六花與三田真鈴共同演出的作品；片商官方日文署名同為小野六花、三田真鈴。公開簡介把敘事者設為教師，兩名角色向他表達追求，故事場景延伸到放學後的旅館。這是作品文案中的師生人物關係與校園風格設定，不能據此推論演員的真實身分，或把宣傳中的強烈形容當成觀看評價。若讀者要找的是兩名演員共同參與、以人物之間的選擇壓力為前提的劇情，本作的公開設定有明確指向；若偏好單一演員的職業企劃，則可先比較其他作品。"
+    },
+    {
+      "heading": "與三田真鈴的站內作品怎麼選",
+      "body": "本站目前掃描到的其他已發布同演員評析，是三田真鈴的 [SNOS-358](/works/snos-358/)。該作來源簡介以酒店工作、接待與跟拍紀錄作為宣傳企劃；本作則由教師角色與兩名追求者的關係起頭，並由小野六花、三田真鈴共同演出。想看酒店職業背景與紀錄企劃說法，可查 SNOS-358；想看雙人共演和教師角色的劇情前提，本作更貼近需求。這項比較依兩部公開簡介的設定作選片判斷，不表示紀錄企劃必然真實，也不評定兩部成片的表現。本站目前沒有其他已發布的小野六花評析頁可供同樣比較。"
+    },
+    {
+      "heading": "官方資料與版本",
+      "body": "MOODYZ 官方作品頁列出的官方發售日為 2026 年 10 月 6 日，導演為サッポロ太郎，廠牌為 MOODYZ REAL；官方系列欄列「放課後ラブホで何度も、何度も、セックスしてしまった…」。官方資料與本站已發布頁目前尚無可核對的前作或後作紀錄，因此不按番號推定順序。官方章節表尚無紀錄，不能把簡介敘述寫成影片分段。\nMOODYZ 官方作品頁列 DVD 版 150 分鐘。\nFANZA 公開前端資料列配信版 155 分鐘，見 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mird00287)。\n兩個版本的官方紀錄相差 5 分鐘；現有資料無法說明差異原因。官方配信開始日為 2026 年 10 月 2 日。本站來源檔日期原值也為 2026 年 10 月 2 日，但來源檔日期類型尚未核實，須與官方配信開始日各自保留。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "本作適合先以小野六花、三田真鈴的共同演出，以及教師角色面對兩名追求者的公開設定挑片的讀者。來源標籤中的制服可提示校園風格，卻無法單獨交代三名角色的關係；判斷題材仍應回到簡介。若想找酒店工作紀錄企劃，SNOS-358 的設定更直接。若選片一定要依賴章節、實際節奏或已發表的觀眾評價，目前資料也不足以回答；FANZA 評價分數與評論尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩種日期？答：2026 年 10 月 6 日是 MOODYZ 所列官方發售日；2026 年 10 月 2 日是 FANZA 資料所列官方配信開始日。本站來源檔也記 2026 年 10 月 2 日，但來源檔日期類型尚未核實，不能因日期相同便替它改名。\n問：片長應看哪個數字？答：MOODYZ 記錄 DVD 版 150 分鐘；FANZA 資料記錄配信版 155 分鐘。選購時應對照所看的版本，兩者差異原因尚無紀錄。\n問：有評價或章節可以參考嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；本文不以宣傳文案代替評價。"
+    },
+    {
+      "heading": "來源與正版連結",
+      "body": "官方資料於 2026 年 12 月 5 日核對：[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIRD287)提供作品、發售及 DVD 資料；[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713490)亦在本次核對範圍，女優官方 X 尚無紀錄。配信日期與片長由寫稿前已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)支持。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mird287/)的網址取自片商官方作品頁購買連結，本次未打開該商品頁，未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=C0MZu6kP3X&cat=19)用於核對原始簡介及來源檔日期，並非片商官網。本文沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ae4e80fa421e671202d6d37101671097eef46bd5b3963db3634936a34c8bee90",
+    "response_sha256": "d30d57923c1b3cc5d63bd476b768183afa8e4d4d42c39e89fdb31ee412acc647",
+    "research_input_sha256": "2fcf2da5f19d1c2258702a084a35e3cbb3514989bf931ca8cee9d3b6fd2a33da",
+    "official_facts_sha256": "12be4b824a7c52ff93eddc8f907948df8e5d60c4cafbc0f92cd0ecc4a4123c6c",
+    "official_listings_sha256": "907463cdeaa3562496f7d567a7bd034f33fb3f148f82014576faf0c04ccf2b97",
+    "related_source_ids": [
+      "SNOS-358"
+    ]
+  }
+}

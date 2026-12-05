@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-967",
+  "generated_at": "2026-12-05T04:42:56.851Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPZZ-967.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "堀北桃愛",
+    "premise": "作品以「堀北桃愛」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「堀北桃愛」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "堀北桃愛",
+      "堀北桃愛"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "騎乘位",
+      "淫語"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "這部作品的選片重點，是概念咖啡廳女友的戀人關係，還是單純的角色扮演服裝？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPZZ967",
+      "supports": "核對官方原題、發售日、DVD 版片長、導演、演員署名及系列欄；作品文案與來源簡介共同支持戀人關係及每日換裝的設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日及配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tKtCa8V_Q3T&cat=19",
+      "supports": "對照本站來源檔的日期、演員關係、片商、簡介與設定標籤；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從戀人擔心對方出軌的動機，理解每日換裝為何成為本作主軸。",
+    "分清 DVD 與配信版的片長及三種日期，避免選購時混用資料。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開簡介先建立概念咖啡廳店員與常客交往的關係，再以女友擔心對方出軌，帶出每日更換角色扮演服裝的安排；選片時應把人物動機與造型題材一起看。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "堀北桃愛",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "堀北桃愛｜概念咖啡廳女友的每日換裝設定",
+  "display_short_title": "堀北桃愛的每日換裝設定",
+  "title": "從戀人關係看每日換裝的選片重點",
+  "seo_title": "IPZZ-967 堀北桃愛｜概念咖啡廳女友的換裝設定評析",
+  "social_title": "堀北桃愛的概念咖啡廳女友設定，該怎麼選？",
+  "short_review": "本作把概念咖啡廳店員與常客交往、女友擔心對方出軌，連到每日更換角色扮演服裝的安排。適合想按戀人關係與造型變化挑片的讀者；若需要官方章節表或既有評價作決定，目前資料仍不足。",
+  "editorial_angle": "用簡介中的交往起點與女友動機，說明本作的換裝設定；另把發售、配信、來源檔日期及不同版本片長分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介交代概念咖啡廳店員與常客交往，女友因擔心對方出軌而決定每日換裝。",
+      "supports": "本作的角色扮演服裝有明確的人物關係與動機，可作為選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日、DVD 版片長、導演及演員，系列欄未列。",
+      "supports": "作品身分、實體版本資料與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "將配信資料與官方發售日、DVD 版片長分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析的同演員掃描結果為空。",
+      "supports": "目前本站沒有其他已發布的同演員評析頁，無從建立站內作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論服裝實際出現的順序、畫面呈現或演出表現。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未用品番推定前作、後作或官方系列。",
+    "未依宣傳文案推論成片品質或觀眾口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看有戀人動機串起每日角色扮演換裝的公開設定，可優先查本作；若選片需要章節或評價佐證，目前尚無紀錄。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方原題與來源標籤指向第一人稱視點和角色扮演；本文只據公開設定判斷，不描述實際影"
+    ],
+    "audience_for": [
+      "想看概念咖啡廳店員與常客成為戀人，再由交往關係帶出換裝安排的讀者。",
+      "會同時核對配信與 DVD 版本資料，再決定購買哪個版本的讀者。"
+    ],
+    "audience_not_for": [
+      "想依官方章節表確認服裝或情節出現順序的讀者；目前尚無章節表紀錄。",
+      "需要先參考 FANZA 分數或評論作決定的讀者；目前尚無相關紀錄。"
+    ],
+    "questions_answered": [
+      "每日換裝在公開簡介中由什麼人物關係帶出？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版的片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "戀人設定如何帶出換裝主軸",
+      "body": "IPZZ-967 由 IDEA POCKET 推出，演員為堀北桃愛；片商官方日文署名同為堀北桃愛。公開簡介的起點是概念咖啡廳店員與長期光顧的常客開始交往。男方在交往後對親密關係的需求增加，女友擔心他出軌，於是決定每天更換他喜歡的角色扮演服裝。這回答了本作最值得先問的選片問題：換裝並非簡介中孤立的服裝清單，而是接在兩人的交往關係與女友的顧慮之後。想按人物動機挑片的讀者，可先看這個前提；若只想找沒有戀人關係鋪陳的純造型企劃，這份簡介所強調的方向便未必合適。來源標籤另列第一人稱視點與角色扮演，可輔助辨認題材，但不能據此推定實際畫面或服裝順序。"
+    },
+    {
+      "heading": "站內比較與系列資料",
+      "body": "目前本站沒有其他已發布的同演員評析頁，因此沒有可供連結的堀北桃愛站內作品，也無法以本站文章比較她在不同作品中的設定。片商官方作品頁列導演為ドラゴン西川，レーベル為「ティッシュ」；系列欄官方頁未列。可核對的前作、後作尚無紀錄，不能把相近番號或相似題材當成續作。就目前材料而言，最具體的取捨仍在本作內部：讀者若同時想找戀人關係與每日換裝的設定，本作的公開簡介提供了兩者之間的理由；若主要想比較同演員其他作品或同系列安排，現有本站資料尚不能回答。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "本站來源檔日期為 2026 年 10 月 2 日，來源檔日期類型尚未核實。FANZA 公開前端資料另列官方配信開始日為 2026 年 10 月 2 日；即使兩者同日，也各自保留原有類型。IDEA POCKET 官方作品頁列官方發售日為 2026 年 10 月 6 日。這三筆資料不能合寫成單一發行日。\n[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ967)列 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00967)對應的配信版片長為 118 分鐘。\n兩版紀錄相差兩分鐘；現有資料沒有說明差異原因，也不能由片長推定內容增減。正版資料還可查[IDEA POCKET 官方女優頁](https://ideapocket.com/actress/detail/861666)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipzz967/)的網址取自片商官方作品頁購買連結，本次未打開該 DVD 頁，本文不引用該頁其他欄位。"
+    },
+    {
+      "heading": "選片常見問題",
+      "body": "問：來源檔日期與配信開始日同一天，可以當成同一筆資料嗎？答：不可以。來源檔日期類型尚未核實；官方配信開始日則由 FANZA 公開前端資料核對，兩者須分開記錄。\n問：兩種片長該看哪一個？答：依購買版本看對應資料。兩版相差兩分鐘，但差異原因尚無紀錄。\n問：能先看評價或章節安排嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此無法據此判斷口碑或服裝出現順序。"
+    },
+    {
+      "heading": "資料出處與判讀範圍",
+      "body": "官方資料於 2026 年 12 月 5 日核對自[IDEA POCKET 作品頁](https://ideapocket.com/works/detail/IPZZ967)、[IDEA POCKET 女優頁](https://ideapocket.com/actress/detail/861666)及 FANZA 公開前端資料；作品設定另對照[本站來源頁](https://cc18.tv/player.php?uuid=tKtCa8V_Q3T&cat=19)的來源檔。本次沒有觀看影片內容。上述判斷只處理公開簡介、標籤與版本資料，不作觀看品質評價。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "22772cb78d161c1bb1c01eaa4ce231ce7b4707e07aef0a84e89e41309623afa9",
+    "response_sha256": "bc5c3e54989b2beb72acc2cc24e90fbd5b2f3c72913e02893c3954b1f68a99c5",
+    "research_input_sha256": "24657a5f6210ad5e4520cb6d643cf92ce6d432972aa3f428b1de5fce76c4a403",
+    "official_facts_sha256": "3aa55e0aca6af90b0f5426b233751c187420f4b70ba5556867fba91c40875ff0",
+    "official_listings_sha256": "ac9b90361a0c2b483f11d57b7ef2af3b4351565940d8b479d3076bee9c21bc12",
+    "related_source_ids": []
+  }
+}

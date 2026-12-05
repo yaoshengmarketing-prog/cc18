@@ -283,6 +283,27 @@
 - **現在怎麼擋：** 已有程式擋。本 PR 刪掉 5509 寫死 0 的那行，改成只查下限；並對每一份已核實百科檢查：仍走百科索引決策（`INDEX_READY`／`HAS_VERIFIED_ENCYCLOPEDIA`），且 `public_work_count` 等於 `public_works.length`（數字和清單對不上才是程式 bug）。新增 `tests/encyclopedia-work-count-guard.test.mjs`，掃描百科測試原始碼，只要出現用 `equal`／`strictEqual`／`deepEqual` 把 `public_work_count` 或 `on_site_codes.length` 比對成確切數字就失敗；這個 guard 已加進 `npm run localization:test`（GitHub CI）與 `scripts/publish/process-d1-one.mjs` 的發布前檢查。
 - **還缺什麼：** guard 只看百科測試檔，其他測試檔若寫死作品數不會被它抓到。失敗後存下的 checkpoint 會保留「退回 draft」的狀態，補跑時靠 D1 已完成的 editorial 重新核可（`rehydrate-completed`）；補跑仍須照原本流程逐部派 Content pipeline（stage=end-to-end），且要等本修正合併後。
 
+### 36. 女優中文名查核不能只採信雙 AI，搜尋別名也不能升格成顯示名（2026-12-04）
+
+- **發生什麼：** 第 5 包查 30 位女優中文名時，Gemini 第一次因提示詞附了露骨的作品標題而拒答，改成只列日文藝名後才回答。GPT 與 Gemini 對同一批人物仍有出入，例如 Gemini 漏掉 JKFace 的「釋愛麗絲」，以及台灣達人秀／JUKSY 的「雛形美久琉」。另發現白石るな 在 FANZA 有兩個不同女優 ID：IPZZ-944＝1112139、BACJ-190＝1113740，本站卻是同一個人物 ID。
+- **根本原因：** AI 的回答可能因提示詞內容而拒答，也可能漏找來源；雙 AI 一致或不一致都不能取代來源頁查核。同名不保證同一人，且 display_name_zh_tw 會直接變成女優頁 H1。
+- **現在怎麼擋：** 查名提示只列日文藝名，雙 AI 答案只當線索；每個中文名都要自己打開來源頁，確認頁面同時出現中文名與日文名，再記錄來源網址。同名不同人的白石るな 不套用中文名。H1 凍結，第 5 包只補 VERIFIED_TW_MARKET_NAME 別名，不改 display_name_zh_tw；既有 localization 測試限制顯示名核准名單，另以修改前後全部女優的 primary_display_name 比對確認不變。
+- **還缺什麼：** 本站白石るな 的人物關係仍須另案釐清，未釐清前維持原樣。來源查核仍需人工逐頁確認，不能把兩個 AI 的答案直接當成已驗證資料。
+
+### 37. 新增已驗證別名後，Person Schema 固定白名單未同步（2026-12-04）
+
+- **發生什麼：** 第 5 包補上 14 個 VERIFIED_TW_MARKET_NAME 別名後，localization 測試中的兩項 catalog 檢查失敗，實際 Person Schema alternateName 比預期多出這 14 個名稱。
+- **根本原因：** 現有規則會把有來源的已驗證台灣市場別名投影為 Schema alternateName，但 scripts/postbuild-seo.mjs 的 APPROVED_SCHEMA_ALTERNATE_NAMES 是固定名單，新增資料不會自動更新它。
+- **現在怎麼擋：** 只把本包核准的 14 個名稱加入白名單，保留精確集合比對及禁止名稱檢查；重跑 localization:test 與完整 validate，確認別名投影和建置結果一致，並另比對全部人物 primary_display_name 不變。
+- **還缺什麼：** 名單仍須隨核准別名手動同步；後續補名時應一併檢查 Schema 白名單，不能為了讓測試通過而改成接受任意別名。
+
+### 38. 百科樣板假設每份資料都完整，新資料缺欄位就露出空白或 undefined；已發布正文殘留內部用語
+
+- **發生什麼：** 2026-12-04 第 6 包製作 5 位女優百科頁（糸井瑠花、彩月七緒、幸村泉希、根尾朱里、一色沙羅）時，百科元件假設每份百科都有頭像、假名、羅馬字、類型統計和「不列筆數」，標題固定寫「三部入門推薦」。另外，SEO postbuild 對百科頁一律不把別名算進全站已核准別名聯集，原本的一色沙羅頁改成百科頁後，已核准的「一色さら」從聯集消失。新資料缺這些欄位時，頁面會出現「·  ·」空分隔、「主要類型：。VR：0%」、「另有 undefined 筆」；postbuild-seo 則報 `Person alternateName union mismatch`。一色沙羅在本站只有 2 部單體作，第三部推薦只能選共演作 MBMH-097，被「推薦必須是 lead」的檢查擋住。幸村泉希的 SNOS-358 只有本站來源檔列她，S1 與 FANZA 官方女優欄只列三田真鈴，卻被算成她的單體主演。另有 5 份百科的路線統計說明複製了只屬於幸村的 SNOS-358 句子，年表放了以查核日 2026-12-04 當日期的名字說明。CEAD-276、PPPE-447 正文仍有內部用語「依題供」，CEAD-276 另有「題供材料」；發布時的 `selection-gate`／`qa-draft` 只檢查新稿，已發布頁沒有回頭掃描。
+- **根本原因：** 百科樣板是照既有 10 份資料完整的百科寫的，沒有處理缺欄位的情況。目錄規則沒寫明只有本站作品官方資料時的收錄口徑，也沒寫明官方女優欄沒列本人的作品不能算單體。內部用語清單只在寫稿及審稿階段檢查。
+- **現在怎麼擋：** 頭像改為可省略；有頭像時仍檢查 src、alt、credit、寬高。名字列只串有值的部分；類型與 VR 都沒有時不顯示那一行；沒有「不列筆數」時不顯示「另有 N 筆」。百科頁的別名仍由該頁自己核對，但其中已在核准清單內的別名會算進全站聯集。推薦標題依推薦數顯示「兩部／三部入門推薦」；推薦仍必須是 lead 作品，一色沙羅改列 2 部單體推薦。SNOS-358 保留在幸村目錄並標署名來源，改列共演、不計入單體主演，目錄說明寫明原因。新百科的 `filmography` 只列本站已發布、且本站來源列她為演員的作品，`listed_total` 與 `filmography` 筆數一致，`filmography_note` 寫明口徑。兩頁的「依題供」改成「本站來源檔提供的…」，CEAD-276 的「題供材料」改成「本站來源檔提供的材料」，審核雜湊同步更新。
+- **還缺什麼：** 已發布頁尚無內部用語自動檢查，MIDA-856、OREMO-642、PBD-530、PPPE-292 仍有「題供」待處理。糸井瑠花、彩月七緒沒有合適的官方臉部照，暫不放頭像。百科測試不可寫死作品數（見第 35 條）。本機主 repo 的 node_modules 裝的是 TypeScript 7.0.2，lockfile 指定 6.0.3，用它接到 worktree 會讓 `taxonomy:test` 因 `ts.ModuleKind` 不存在而失敗；本包改接 pkg5 worktree 內與 lockfile 一致的 node_modules。改了已發布正文（CEAD-276、PPPE-447）後，`lastmod:test` 會要求 `data/work-lastmod.json` 對上該正文最後一次 commit 的時間；先 commit 正文，再 `npm run lastmod:refresh`，再另開一個只改 lastmod 的 commit。若用 `commit --amend` 把 lastmod 併回正文 commit，commit 時間又變，lastmod 會再次過期。本條（38）與 #275（31）、#276（32、33）、#279（34）、#280（35）、#284（36、37）都在同一位置新增條目，依序合併時會衝突，解衝突時保留全部條目並照號碼排序。PPPE-447 正文與 #279 改的是不同段落，可乾淨合併；但兩邊都改了 `data/review-quality/PPPE-447.json` 的 `review_sha256`，合併後要依合併後的正文重算。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

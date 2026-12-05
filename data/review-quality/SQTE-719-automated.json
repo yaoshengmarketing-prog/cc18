@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SQTE-719",
-  "checked_at": "2026-09-16T11:38:19.458Z",
-  "review_sha256": "9a670dfb00af60f22ca1279ea24f878547d83a7ec5f9b81af91ca57066dd30a1",
+  "checked_at": "2026-12-05T00:21:29.453Z",
+  "review_sha256": "f7edb6805ebf06bad7cb66d470a76133dbf4fe656cf4fcc706e86c5a90748f7c",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,8 +10,11 @@
   "repair_issues": [],
   "notes": [
     "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "body_lacks_source_adult_vocabulary",
+    "source_core_concept_not_developed",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
@@ -19,27 +22,34 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只根據目前可追溯的公開資料來看，SQTE-719 最明確的選片重點不是完整劇情，而是由標題直接拋出的企劃口號「再用力拍我」。這種核心概念本身就很強，能快速界定作品想傳達的刺激方向，也比單純堆疊常見標籤更有辨識度。再加上片名線索中同時出現千葉優花，使作品的賣點集中在演出者與企劃"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 1,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }
