@@ -304,6 +304,29 @@
 - **現在怎麼擋：** 頭像改為可省略；有頭像時仍檢查 src、alt、credit、寬高。名字列只串有值的部分；類型與 VR 都沒有時不顯示那一行；沒有「不列筆數」時不顯示「另有 N 筆」。百科頁的別名仍由該頁自己核對，但其中已在核准清單內的別名會算進全站聯集。推薦標題依推薦數顯示「兩部／三部入門推薦」；推薦仍必須是 lead 作品，一色沙羅改列 2 部單體推薦。SNOS-358 保留在幸村目錄並標署名來源，改列共演、不計入單體主演，目錄說明寫明原因。新百科的 `filmography` 只列本站已發布、且本站來源列她為演員的作品，`listed_total` 與 `filmography` 筆數一致，`filmography_note` 寫明口徑。兩頁的「依題供」改成「本站來源檔提供的…」，CEAD-276 的「題供材料」改成「本站來源檔提供的材料」，審核雜湊同步更新。
 - **還缺什麼：** 已發布頁尚無內部用語自動檢查，MIDA-856、OREMO-642、PBD-530、PPPE-292 仍有「題供」待處理。糸井瑠花、彩月七緒沒有合適的官方臉部照，暫不放頭像。百科測試不可寫死作品數（見第 35 條）。本機主 repo 的 node_modules 裝的是 TypeScript 7.0.2，lockfile 指定 6.0.3，用它接到 worktree 會讓 `taxonomy:test` 因 `ts.ModuleKind` 不存在而失敗；本包改接 pkg5 worktree 內與 lockfile 一致的 node_modules。改了已發布正文（CEAD-276、PPPE-447）後，`lastmod:test` 會要求 `data/work-lastmod.json` 對上該正文最後一次 commit 的時間；先 commit 正文，再 `npm run lastmod:refresh`，再另開一個只改 lastmod 的 commit。若用 `commit --amend` 把 lastmod 併回正文 commit，commit 時間又變，lastmod 會再次過期。本條（38）與 #275（31）、#276（32、33）、#279（34）、#280（35）、#284（36、37）都在同一位置新增條目，依序合併時會衝突，解衝突時保留全部條目並照號碼排序。PPPE-447 正文與 #279 改的是不同段落，可乾淨合併；但兩邊都改了 `data/review-quality/PPPE-447.json` 的 `review_sha256`，合併後要依合併後的正文重算。
 
+### 39. main 上有一頁測試紅，OldFix 連續 11 輪寫好的頁（15 頁）全部出不了貨，且無人知道
+- **發生什麼：** 2026-12-05 04:30（台北時間 UTC+8）補跑的 MIDE-709 上線，正文把「DVD 與 Blu-ray 各 150 分鐘，FANZA 配信版 146 分鐘」寫在同一句；`tests/body-runtime-alignment.test.mjs` 以句號切句、同一句有 FANZA 字樣就拿所有未標版本的分鐘數對配信版，判成不符，`official-facts:test` 在 main 上變紅（13:00 後 MIDV-231 同樣中招）。從 05:13 起每一輪 OldFix 都照常寫好 1～2 頁，整批檢查被判「別頁紅」（kept_foreign_red，exit 4）而不開 PR；到 14:00 共 15 頁寫好卻停在舊 worktree，而且 exit 4 只寫一行檔案紀錄，沒有警示。站主看到的是「Codex 額度用得很少」。
+- **根本原因：** 一、上線前沒有擋下「同一句混寫 DVD 與 FANZA 分鐘」的句子（補跑與新稿的 pipeline 沒有把這條測試當成發布前條件）。二、`kept_foreign_red` 的頁沒有任何程式會在 main 修好後把它們撿回來（踩坑 30 的「還缺什麼」第一項），exit 4 也沒有明顯警報。
+- **現在怎麼擋：** 已修 MIDE-709、MIDV-231（PR #293，拆成兩句，字數不變）。本機 `C:\Users\User\cc18-ops\oldfix\`（2026-12-05）：新增 `recover-kept.mjs`，`run-oldfix.ps1` 每輪開頭若佇列有 `kept_foreign_red`，就把那些頁搬到新的 `oldfix/` 分支、重跑整批檢查、開 PR（只搬各頁自己的 5 個檔；main 上該檔已被改過、字數減少、或檔頭凍結欄位有變就不搬、該頁改回 pending）；檢查仍紅就寫 `C:\Users\User\cc18-ops\ALERTS\ALERT-OLDFIX-MAIN-RED.txt` 並暫停寫新頁；exit 4 寫 `ALERT-OLDFIX-FOREIGN-RED.txt`，其他非 0 非 3 寫 `ALERT-OLDFIX-ERROR.txt`，下一個 exit 0 清掉。12/5 已用它救回 15 頁（PR #294）。
+- **還缺什麼：** `ALERTS` 資料夾還沒有推到聊天或站主通知，要有人看。pipeline 發布前還沒有把 `official-facts:test` 放進必過條件，同類句子仍可能再上線。
+
+### 40. 磁碟滿了，整點發布與 OldFix 同時失敗，而且錯誤訊息看起來像別的問題
+- **發生什麼：** 2026-12-05 14:00 前後 MSI 的 C 槽剩 0 位元組（`cc18-ops\worktrees` 累積約 80 個舊 worktree、約 29 GB，每個約 360 MB）。14:13 OldFix 的 Codex 寫檔失敗（`磁碟的空間不足`），14:40 整點發布在 `git worktree add` 就失敗（`No space left on device`、END exit=1），OldFix 15:13 因「上一輪發布沒有 END exit=0」讓路。
+- **根本原因：** 做完的任務 worktree 沒人清；OldFix、發布、閘門都不檢查剩餘磁碟，磁碟滿的症狀分散在 Codex log、git 錯誤和 exit code 裡。
+- **現在怎麼擋：** 2026-12-05 已清掉乾淨且分支已合併的 worktree（約 29 GB，髒的、未合併的都保留）。`run-oldfix.ps1` 開輪前檢查 C 槽剩餘，少於 5 GB 就不開輪並寫 `ALERTS\ALERT-DISK-LOW.txt`；`sync-oldfix-prs.ps1` 少於 3 GB 不同步。
+- **還缺什麼：** 整點發布（hourly）與 backfill 腳本本身還沒有磁碟檢查；沒有自動清理舊 worktree 的排程，要定期（建議每週）人工清。
+
+### 41. 合併閘門只排在 :51 與 :01，剛好撞上整點發布與 backfill，11 小時一個空窗都沒有；且舊分支的綠燈沒對現在的 main
+- **發生什麼：** 2026-12-05 03:00 到 14:50，閘門 24 次執行全部因「Content pipeline 進行中」「editorial 鎖」或「backfill 鎖」讓路，oldfix PR #282、#283、#291、#292 一直沒合；#282、#283 還因 `data/work-lastmod.json` 衝突變成 DIRTY，閘門只會跳過。另外 12/5 00:01 合進去的 #281 是對舊 main 跑的 CI，沒過新加的 SOURCE_DATE_TYPE_INFERENCE 檢查，把壞句子帶進 main（踩坑 34）。
+- **根本原因：** 閘門時間窗（:51–:10）與整點發布（:40 起，常跑到 :50 之後）、backfill（:52 起）重疊；OldFix 自己的 :13–:30 才是常態空窗，閘門卻不在那裡跑。閘門只看 PR 當時的 mergeable 與 CI，不管 PR 起點之後 main 有沒有改程式或測試；衝突的 PR 沒人處理；沒有「閘門太久沒走到合併步驟」的警報。
+- **現在怎麼擋：** 本機 `C:\Users\User\cc18-ops\oldfix-merge\`（2026-12-05；排程時刻沒改）：`run-oldfix.ps1` 每輪結束放掉本輪鎖之後立刻呼叫 `run-merge-gate.ps1 -AfterOldfix`（略過時間窗，其他條件照舊）；閘門開頭先跑 `sync-oldfix-prs.ps1`：PR 衝突（只含 work-lastmod、search-index 時自動取 main 版再重算），或 main 自 PR 起點後改了 content／data／public／docs 以外的檔，就用 `sync-pr-branch.mjs` 把 main 併進 PR 分支並 push，讓 CI 用現在的 main 重跑，CI 綠才合；超過 4 小時沒走到「鎖與 pipeline 都空」且有開著的 oldfix PR，寫 `ALERTS\ALERT-GATE-STARVED.txt`；同步失敗寫 `ALERTS\ALERT-PR-SYNC-FAILED.txt`。
+- **還缺什麼：** 閘門與 OldFix 都沒檢查「main 本身是紅的」就合併（紅燈由 OldFix 的 recover 流程與 ALERT 發現）；一次只合一個、每個合完同步下一個，PR 多時要幾輪才清完；`ALERTS` 沒有推到站主。
+
+### 42. 寫稿前刷新把兩位演員連成一個「名字」，整批檢查全綠，建置後檢查才紅
+- **發生什麼：** 2026-12-05 救援 PR #294 的 CI 在 `movie-cards:postbuild` 紅：`Visible performer links disagree with typed relations for cc18:SDAB-358`。SDAB-358 的 `data/official-facts` 被刷新寫進 `performers_ja` 一筆「要 結愛 相沢 澪」（兩位演員連在一起），頁面因此多出一個對不上演員頁的連結。
+- **根本原因：** `mergePerformerNames` 只去掉重複與別名，不會擋「等於其他幾筆串起來」的項目；OldFix 本機整批檢查不跑 build 與 postbuild，所以本機全綠、到 CI 才發現。
+- **現在怎麼擋：** 已移除該筆（PR #294）。`mergePerformerNames` 新增 `dropConcatenatedPerformerNames`，並新增 `tests/official-facts-performer-concat.test.mjs`（掃全部 official-facts），接進 `official-facts:test`。
+- **還缺什麼：** OldFix 與救援流程的本機檢查仍不含 build／postbuild，這類頁面連結問題只能靠 CI 抓；合併閘門要求 CI 綠才合，所以不會上線，但會讓 PR 卡住。
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
