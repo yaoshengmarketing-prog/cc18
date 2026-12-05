@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-359",
+  "review_sha256": "24a4c2ed3a78797b96365bc7efe518f8d3e9672f96e95c2e9c79a694924ae164",
+  "selected_thesis": "本作的辨識點是女友短暫出差後，另一人進入原有同居關係；與 ROYD-350 的女上司職場權勢設定相比，讀者可以按自己想看的衝突起點選片。",
+  "title_basis": {
+    "performer": "木下日葵（花澤日葵）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "木下日葵（花澤日葵）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只要是打手槍就不算外遇吧",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "手コキなら浮気にならないよ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "木下日葵（花澤日葵）",
+    "presentation_feature": "只要是打手槍就不算外遇吧",
+    "editorial_judgment": "用人物原有關係與介入場合，區分本作和同演員的職場題材。",
+    "source_keywords": [
+      "木下日葵（花澤日葵）",
+      "只要是打手槍就不算外遇吧",
+      "手コキなら浮気にならないよ",
+      "辣妹風格"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介記錄女友出差三天、日葵進入同居住處，並提到家與公司。",
+      "supports": "本作以既有伴侶關係受到介入為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-350 來源簡介記錄日葵是對下屬施加職場權勢的女上司。",
+      "supports": "兩作雖同由木下日葵演出，人物關係與衝突起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "日期可按類型分列，片長可明確標為配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論影片實際畫面、聲音、台詞、節奏或演出品質。",
+    "不以番號接近推定 ROYD-350 是本作前作。",
+    "不推定來源檔日期的類型，也不補寫未核對的 DVD 或 Blu-ray 片長。",
+    "不補寫 FANZA 評分、評論、官方章節或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
