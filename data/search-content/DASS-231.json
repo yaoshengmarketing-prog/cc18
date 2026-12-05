@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "DASS-231",
+  "generated_at": "2026-12-05T17:09:02.342Z",
+  "source_snapshot_hash": "sha256:787910ee3445e23a742b2a440925244ccf204836344b47a7d3cf7f16306936c7",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "先依姊弟同居與非自願情境判斷是否接受本作，再與同演員的其他設定比較。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以姊弟同居及黑褲襪穿著建立居家情境。",
+      "來源簡介寫到姊姊睡著後遭襲擊，涉及非自願情境。",
+      "官方章節表尚無紀錄，無法據此判斷影片如何分段。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想找東條夏演出的居家姊弟關係題材，且能接受來源簡介所述非自願情境的讀者。",
+      "想先用人物關係和服裝設定，區分本作與她的護士角色扮演作品的讀者。"
+    ],
+    "not_for": [
+      "不接受趁人睡著時襲擊情節的讀者。",
+      "想找以住院治療角色扮演為核心的讀者；HMN-894 的公開設定更接近這項需求。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由東條夏出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "東條夏"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "HMN-894",
+      "relation_type": "same_performer",
+      "reason": "同樣由東條夏出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "東條夏"
+      ],
+      "contrast_signals": [
+        "立刻榨乾硬梆梆的肉棒",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "HMN-913",
+      "relation_type": "same_performer",
+      "reason": "同樣由東條夏出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "東條夏"
+      ],
+      "contrast_signals": [
+        "東條なつ",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員的工廠、護士題材差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "DVD 與配信版片長是否不同？"
+  ]
+}
