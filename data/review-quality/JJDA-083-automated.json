@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "JJDA-083",
-  "checked_at": "2026-11-04T01:42:12.404Z",
-  "review_sha256": "6550ce471f1305f46a99ab096e64b4fcf74860c774c69d5ebb38ad24c89d4d80",
+  "checked_at": "2026-12-05T05:19:49.250Z",
+  "review_sha256": "806423e0fb3f93d534a66ff858afcb2e5a071943cbd01af4a8d0f2cd731cfa99",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,8 +10,11 @@
   "repair_issues": [],
   "notes": [
     "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "body_lacks_source_adult_vocabulary",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
@@ -19,27 +22,34 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "是。以目前可追溯的公開資訊來看，《JJDA-083》最清楚的辨識點就是「故鄉的大嫂」這個核心概念。這種命名方式本身就比一般通用標籤更有記憶點，因為它不是單純停在身分類別，而是把人物稱呼與情境想像先拋到前面。再加上演出者是波多野結衣，選片時很容易形成一個明確入口：如果你本來就會優先"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 1,
     "evidence_items": 5,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 4,
-    "recommendations": 2
+    "search_questions": 2,
+    "recommendations": 0
   }
 }
