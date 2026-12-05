@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "MIDE-489",
+  "review_sha256": "ca7680161a1ee54403d390b8de385a4387dd6afd361408e900e04470fb462fbf",
+  "selected_thesis": "來源標籤只指出按摩與美容院題材；簡介進一步把高橋聖子設定為男性美容沙龍的治療師，並以帶有挑逗意味的接待方式作為企劃重點。想按角色與場所挑片，可依這項設定判斷；公開資料不足以評價實際呈現。",
+  "title_basis": {
+    "performer": "高橋聖子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "高橋聖子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "小惡魔偶像的頂級按摩",
+        "source_field": "title"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "癡女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高橋聖子",
+    "presentation_feature": "小惡魔偶像的頂級按摩",
+    "editorial_judgment": "比較題材標籤與簡介提供的資訊：前者標出按摩、美容院，後者交代治療師角色與沙龍企劃，讓讀者按設定選片。",
+    "source_keywords": [
+      "高橋聖子",
+      "小惡魔偶像的頂級按摩",
+      "AV女優片",
+      "癡女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔列高橋聖子、MOODYZ，標籤包含按摩、美容院與藝人；簡介描述男性美容沙龍及治療師角色。",
+      "supports": "作品身分、場所設定與選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列日文原題「小悪魔グラドルの超高級メンズエステサロン」、演員高橋しょう子、發售日與實體版本資料。",
+      "supports": "官方署名、作品設定線索及版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "將配信資料與官方發售日、來源檔日期分開說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員掃描結果為空；官方頁未列導演與系列。",
+      "supports": "不建立缺乏依據的站內比較、系列順序或導演資訊。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把沙龍宣傳語當成實際服務或成片品質的評價。",
+    "不推測影片章節、拍攝方式、演出感受或台詞。",
+    "不以番號推算官方前作、後作或系列。",
+    "不補寫 FANZA 評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}

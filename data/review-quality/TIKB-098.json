@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "TIKB-098",
+  "review_sha256": "b55acbbf6cd90aa4bc8da29e3c5841dab58295a0cd9080fe69ab6200f69693e0",
+  "selected_thesis": "本作的辨識點是來源文案中的藥物情境與黑辣妹設定；選片時應先確認自己是否接受這類涉及同意界線的題材，再與 AIKA 其他作品的婚姻、親屬或潛入任務設定比較。",
+  "title_basis": {
+    "performer": "AIKA",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "AIKA",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "成為腦袋空白公車妹",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "AIKA",
+    "presentation_feature": "成為腦袋空白公車妹",
+    "editorial_judgment": "依公開文案辨認藥物情境及其同意界線，並用同演員已發布評析比較人物關係。",
+    "source_keywords": [
+      "AIKA",
+      "成為腦袋空白公車妹",
+      "自拍形式",
+      "辣妹風格"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介記錄 AIKA、黑辣妹形象及給予藥物的設定。",
+      "supports": "本作的題材辨識與同意界線提醒。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對 FANZA 資料記錄官方發售日為 2020-12-19、官方配信開始日為 2020-12-18、配信版片長為 131 分鐘。",
+      "supports": "將日期類型及版本資料分別列明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的同演員來源快照分別記錄婚姻祕密、親屬衝突、潛入任務與海外拍攝展示型企劃。",
+      "supports": "比較不同設定對選片的意義。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論藥物情境在成片中的呈現方式或演出品質。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推定導演、官方系列、前後作、評分、評論或章節安排。",
+    "未補寫來源未提供的片商官網或 DVD 商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

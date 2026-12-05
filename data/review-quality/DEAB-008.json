@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "DEAB-008",
+  "review_sha256": "3bb1f0832a0c5fe26c292ff8b87f07b1e3d9cadef9ec77d208e17208fdc67cbb",
+  "selected_thesis": "本作以小谷アリサ的籃球經歷及轉任健身訓練師作為出道企劃的宣傳背景；選片時，面部經過處理的告知比運動經歷的讚語更需要先確認，而公開資料不足以評斷實際內容品質。",
+  "title_basis": {
+    "performer": "小谷アリサ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小谷アリサ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "小谷亞里沙",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小谷アリサ",
+    "presentation_feature": "小谷亞里沙",
+    "editorial_judgment": "用公開簡介區分過往運動經歷、目前職業與成人作品出道企劃，並交代面部處理、版本及日期差異；不將宣傳中的個人經歷或讚語寫成獨立查證的傳記與觀看評價。",
+    "source_keywords": [
+      "小谷アリサ",
+      "小谷亞里沙",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔演員關係記錄「小谷アリサ」；Fitch 官方資料也列此日文署名。",
+      "supports": "全文以小谷アリサ為主要名稱，不將來源中文標題中的譯名升為已核准顯示名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以過往籃球經歷、因膝傷退役及目前經營個人健身房作為宣傳背景。",
+      "supports": "可說明本作的出道企劃如何連接過往與現在，但不能據此獨立證實人物經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介註明為尊重出演者希望避免被特定，面部進行了與本人相似的 Deepfake 處理。",
+      "supports": "面部處理是讀者選片前可確認的呈現條件；不能推論處理效果或實際觀感。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Fitch 官方作品頁記錄 2026-10-06 為官方發售日、DVD 版 130 分鐘、導演伊豆秋之介；系列欄未列。",
+      "supports": "支持實體版本及製作資料，亦須與配信資料分開陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄 2026-10-02 為官方配信開始日、配信版 135 分鐘。",
+      "supports": "支持配信版本資料；來源檔同日日期仍須保留未核實的日期類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果沒有其他小谷アリサ作品；官方評分與章節表尚無紀錄。",
+      "supports": "不建立缺乏依據的同演員比較、評價或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源宣傳中的運動經歷、退役原因或個人動機寫成經獨立查證的人物傳記。",
+    "不描述未觀看的畫面、聲音、對白、演出效果或面部處理品質。",
+    "不推定官方系列、前後作、同演員其他站內作品、FANZA 評分或章節安排。",
+    "不將來源檔日期因與配信開始日相同，就改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

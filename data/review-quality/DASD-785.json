@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DASD-785",
+  "review_sha256": "e182ad77bd2a021dba4364f8d0a9e1a5591e2956d13999126629e898bb1e1b4a",
+  "selected_thesis": "本作的來源簡介以深田詠美主動表達慾望為選片線索；想找明確職場關係或虛構職業角色的讀者，可從她的其他站內作品比較。",
+  "title_basis": {
+    "performer": "深田詠美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "深田詠美",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "欲望剥き出しの汗と愛液が滴り落ちる濃密情交。",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "深田詠美",
+    "presentation_feature": "欲望剥き出しの汗と愛液が滴り落ちる濃密情交。",
+    "editorial_judgment": "用來源簡介中的互動前提，區分本作與同演員的職場邀約、虛構診所及粉絲互動題材；版本與日期各按官方欄位分列。",
+    "source_keywords": [
+      "深田詠美",
+      "欲望剥き出しの汗と愛液が滴り落ちる濃密情交。",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以深田詠美主動表達慾望為重點，沒有交代職場或診所人物關係。",
+      "supports": "本作可按直接的互動前提選片；不能據此推論成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDV-232 的來源簡介交代歡迎會後的邀約與已有伴侶的前提；FSDSS-789 的來源簡介建立虛構診所角色。",
+      "supports": "同演員作品有可供讀者取捨的具體設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日、DVD 與 Blu-ray 片長、導演及系列；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期類型與各版本片長須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介對感受與演出的宣傳形容當成觀看結論。",
+    "未推定系列前後作、影片章節、實際畫面或聲音。",
+    "未把來源檔日期改稱官方發售日或配信開始日，也未補寫 FANZA 評分。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

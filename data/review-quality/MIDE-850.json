@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "MIDE-850",
+  "review_sha256": "2a9d93b10b44532ffc220fd5d4159cc5a3823e191715c56754614c365f9068ba",
+  "selected_thesis": "「美容院」只指出場景類型；MOODYZ 原題與本站來源簡介進一步把按摩師角色和乳交特化列為本作主題。讀者可據此判斷是否符合自己的選片需求，但不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "高橋聖子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "高橋聖子",
+        "source_field": "actress"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "癡女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高橋聖子",
+    "presentation_feature": "AV女優片",
+    "editorial_judgment": "用官方原題與來源簡介補足「美容院」標籤未說明的具體企劃，再分清發售、配信及各版本片長。",
+    "source_keywords": [
+      "高橋聖子",
+      "AV女優片",
+      "癡女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方原題以按摩師角色和乳交特化為主題；本站來源簡介也稱本作為乳交特化作品。",
+      "supports": "美容院場景標籤之外，讀者可辨認更具體的角色與主題。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 列官方發售日 2020-12-01，FANZA 公開前端資料列配信開始日 2020-11-28。",
+      "supports": "兩個日期代表不同類型，來源檔的同日原值仍須獨立保留。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 列 DVD、Blu-ray 版各 120 分鐘；FANZA 公開前端資料列配信版 118 分鐘。",
+      "supports": "片長須按版本閱讀，不以其中一個數字取代其他版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 列導演ドラゴン西川與 MOODYZ DIVA 標籤，官方系列欄未列；本站掃描結果沒有其他已發布的同演員評析。",
+      "supports": "可說明製作資料與本站可比較範圍，但不足以建立系列或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介的「初次」推論為高橋聖子的個人生涯紀錄。",
+    "未推論影片章節、實際演出、成片品質或版本差異的成因。",
+    "未憑番號或共同片商指定前後作，也未虛構同演員本站作品或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "ATID-700",
+  "review_sha256": "fab63a110417facbe092c91f9c222d05a4ca962e405a91282692dc02b582158b",
+  "selected_thesis": "本作可辨識的重點，是專門處理離婚與不倫問題的律師，與遭伴侶背叛的委託人之間出現越界關係；婚姻困境與職務界線同時構成故事前提。",
+  "title_basis": {
+    "performer": "海老咲碧",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "海老咲碧",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "海老咲碧",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以律師處理不倫案件的職務，對照她與委託人之間的界線，說明本作比單看「不倫」標籤多了哪些選片條件。",
+    "source_keywords": [
+      "海老咲碧",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄蒼是離婚專業律師，因與丈夫的親密關係困擾，仍主張不允許通姦；大木是遭妻子背叛的委託人。",
+      "supports": "婚姻困境、職業立場與委託人關係共同構成故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品資料列發售日為 2026-10-06、DVD 版 150 分鐘、導演ビバ☆ゴンゾ，系列欄未列。",
+      "supports": "官方發售、實體版本片長與製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日為 2026-10-02、配信版 152 分鐘。",
+      "supports": "配信日期與片長須和官方發售日、DVD 版片長分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音、台詞或敘事節奏。",
+    "未把來源檔日期改稱配信開始日。",
+    "未推算系列、前作或後作，也未編造 FANZA 評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

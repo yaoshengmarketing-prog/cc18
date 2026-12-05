@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "ADN-810",
+  "generated_at": "2026-12-04T21:44:33.593Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ADN-810.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "天宮花南",
+    "premise": "作品以「天宮花南」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「天宮花南」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "天宮花南",
+      "口交"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "女大學生"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "「大人のドラマ」這個官方標籤之外，哪些已核對的故事設定能幫讀者判斷是否選擇 ADN-810？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ADN810",
+      "supports": "已核對的片商作品頁資料列出演員、導演、發售日、DVD 版片長及「大人のドラマ」標籤；官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開前端資料列出配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=CpAqZWp5l1C&cat=19",
+      "supports": "本站來源檔快照提供中文標題、人物關係、故事前提及來源檔日期；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://attackers.net/actress/detail/853705",
+      "supports": "已核對的片商女優頁；本次沒有取得可引用的官方 X 資料。"
+    }
+  ],
+  "angle_candidates": [
+    "以研究室裡原本疏遠的關係，對照畢業前形成的限時約定。",
+    "釐清發售、配信與來源檔三種日期，以及 DVD 和配信版片長。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作較有辨識力的選片線索，是來源簡介所寫的關係轉折：男主角原本單戀已有男友的學姊，後來兩人在她畢業前建立有限期的親密約定。官方標籤只能概括劇情類型，無法交代這層關係與時間限制。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "天宮花南",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "天宮花南｜畢業前的研究室學姊",
+  "display_short_title": "天宮花南的畢業前約定",
+  "title": "從單戀到限時約定，這部作品的選片線索",
+  "seo_title": "ADN-810 天宮花南｜畢業前的研究室學姊選片評析",
+  "social_title": "天宮花南與研究室學姊的畢業前約定",
+  "short_review": "ADN-810 以研究室裡的單戀、學姊已有男友，以及畢業前形成的親密約定作為故事前提。想按人物關係和時間限制挑選劇情題材，可先看這些公開設定；實際呈現方式尚無觀影紀錄可評。",
+  "editorial_angle": "用來源簡介回答官方「大人のドラマ」標籤沒有說清楚的問題：兩人的關係如何改變，以及畢業期限為何影響選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介寫明男主角在大學研究室感到孤單、喜歡上主動與他交談的天宮學姊，而她已有男友。",
+      "supports": "交代約定形成前的單戀與既有伴侶關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介將學姊求職結束後的邀約，以及畢業前建立的親密約定，作為後續故事前提。",
+      "supports": "時間限制與關係轉折比單一題材標籤更能區分本作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列出「大人のドラマ」、導演きとるね川口、官方發售日與 DVD 版資料；FANZA 公開前端另列配信開始日及配信版資料。",
+      "supports": "官方標籤與不同版本資料可核對，但不能據此推斷成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "把來源簡介中的對話當作已聽見的影片台詞",
+    "推測演員的真實經歷或私生活",
+    "依官方標籤推斷實際敘事節奏、演出或畫面",
+    "將沒有核對依據的作品稱為前作、後作或同系列"
+  ],
+  "decision_guide": {
+    "thesis": "想看已有伴侶、單戀與畢業期限交織的人物關係，可從本作的公開設定著手；若需要已核實的章節或觀眾評價才能選片，目前資料無法回答。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商以「大人のドラマ」標示類型；來源簡介進一步交代研究室關係、單戀與畢業前的約定"
+    ],
+    "audience_for": [
+      "想看研究室熟人由單戀轉為限時親密關係設定的讀者。",
+      "選片時在意人物已有伴侶，以及畢業期限如何構成故事前提的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好故事一開始就是穩定交往關係的讀者；本作來源簡介從單戀與既有男友寫起。",
+      "必須先有官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "官方類型標籤之外，本作有什麼具體人物設定？",
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "DVD 與配信版的片長是否相同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "畢業期限如何改變這段關係",
+      "body": "ADN-810 由天宮花南演出；片商核對到的官方日文署名同為天宮花南。來源簡介以大學研究室為背景：男主角原本孤單，因主動搭話的天宮學姊而產生好感，但她已有男友。後來她在求職結束後邀他外出，兩人的關係轉為畢業前的親密約定。這回答了本篇的背景問題：片商標籤「大人のドラマ」只指出大致類型，來源簡介則說清楚原本的單戀、已有伴侶的界線，以及畢業帶來的時間限制。若讀者要按人物關係挑片，這些設定比標籤更有用；公開文案本身不能證明成片如何呈現。"
+    },
+    {
+      "heading": "怎麼選，還能比較什麼",
+      "body": "想看研究室熟人之間，從單方面好感走向有限期約定的劇情前提，本作有明確線索。若偏好一開始便是穩定戀人的關係，來源簡介所寫的起點可能不合需求。差別在人物原有關係及約定的期限，並非對演出或故事品質的評斷。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，因此沒有可核對的站內同演員作品可供連結比較。片商官方系列欄未列，前作、後作尚無紀錄；不能只憑相近番號或題材建立順序。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "片商[官方作品頁](https://attackers.net/works/detail/ADN810)列官方發售日為 2026 年 10 月 6 日，DVD 品番 ADN810，導演為きとるね川口，標籤為「大人のドラマ」；系列為官方頁未列。FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 2 日，FANZA 品番 adn00810。本站來源檔日期另記為 2026 年 10 月 2 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也不能把兩筆紀錄合併。\nDVD 版 130 分鐘，依片商官方作品頁記錄。\n配信版 126 分鐘：[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00810)。\nDVD 版與配信版片長相差 4 分鐘，現有資料沒有說明差異原因。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "可從[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN810)、[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/853705)及上列 FANZA 配信版商品頁核對已提供的官方資料。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=adn810/)的網址取自片商作品頁的購買連結，本次未打開該 DVD 頁，故不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=CpAqZWp5l1C&cat=19)對應本文使用的來源檔快照，並非片商官網。官方女優 X 尚無紀錄；FANZA 評價分數與評論尚無紀錄；官方章節表尚無紀錄。本次官方資料核對日為 2026 年 12 月 5 日。本文依已核對的官方資料與來源快照寫成，本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個日期？答：官方發售日是 2026 年 10 月 6 日；官方配信開始日是 2026 年 10 月 2 日。本站來源檔也記 2026 年 10 月 2 日，但來源檔日期類型尚未核實，須獨立保留。\n問：為什麼兩個版本的片長不同？答：DVD 版記錄為 130 分鐘，配信版記錄為 126 分鐘；兩版相差 4 分鐘，原因尚無紀錄。\n問：能按章節或評價挑選嗎？答：官方章節表、FANZA 評價分數與評論目前都尚無紀錄；可先依公開簡介中的人物關係與畢業期限判斷題材是否合意。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4240e64e13123185c264cd4d19bc3c737194a490afa301a7ebf422903bf0a746",
+    "response_sha256": "22d411089267ba2413285d4573005925016250b1d95da2490db77f5f039efe15",
+    "research_input_sha256": "150ebab8bc2aee0d5bdbde705b986b719553b9469c1a2170e9da8baf03a3d6c7",
+    "official_facts_sha256": "7b20597eb9a4653bab1f1846fa56c61f047a9cb6f0eed2faad4f6e3be49ca8f6",
+    "official_listings_sha256": "1311064b405196f3e5e142b459a5b3bfaa6eab7556f05a1fa943718f3c956e12",
+    "related_source_ids": []
+  }
+}

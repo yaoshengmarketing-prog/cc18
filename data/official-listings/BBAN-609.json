@@ -1,24 +1,65 @@
 {
   "schema_version": 1,
   "id": "BBAN-609",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。",
+  "checked_at": "2026-12-04",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ビビアン",
+    "source_url": "https://bibian-av.com/works/detail/BBAN609",
+    "checked_at": "2026-12-04",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=bban00609",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-04",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "ビビアン 官方作品頁",
+      "url": "https://bibian-av.com/works/detail/BBAN609",
+      "checked_at": "2026-12-04",
+      "opened": true
+    },
+    {
+      "label": "ビビアン 官方女優頁",
+      "url": "https://bibian-av.com/actress/detail/866873",
+      "checked_at": "2026-12-04",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=bban609/",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "listed_on": "https://bibian-av.com/works/detail/BBAN609",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=DFohJtYht5A&cat=19",
+      "checked_at": "2026-12-04",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "bban00609",
-    "distribution_start": "2026-09-04",
-    "official_release": "2026-09-08",
-    "minutes": 165,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=bban00609",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-04"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-04"
+  },
+  "same_actress_on_site": [],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-04"
   }
 }

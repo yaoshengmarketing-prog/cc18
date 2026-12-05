@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-099",
+  "review_sha256": "832d470bfd51a698a2a88d194f26a9805b3a785d2ec359c85dca5be875fedb62",
+  "selected_thesis": "本作可依公開文案辨認為以高橋聖子引退為主題的單片企劃；選片時應把題材定位與各版本的日期、片長分開核對。",
+  "title_basis": {
+    "performer": "高橋聖子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "高橋聖子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "引退",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高橋聖子",
+    "presentation_feature": "引退",
+    "editorial_judgment": "以引退企劃的公開定位為選片起點，說清廠牌標籤、系列欄與版本資料各自能回答什麼。",
+    "source_keywords": [
+      "高橋聖子",
+      "引退",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方日文題名含「引退」，本站來源簡介也以引退作為宣傳主軸。",
+      "supports": "可將引退主題作為本作的選片線索，但不能據此評論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方頁列「MOODYZ DIVA」標籤，系列欄未列；導演署名為キョウセイ。",
+      "supports": "廠牌標籤不能當作官方系列，也沒有依據指定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方頁列 DVD、Blu-ray 版各 180 分鐘；FANZA 公開前端資料列配信版 176 分鐘。",
+      "supports": "實體版與配信版片長相差 4 分鐘，選購時應依版本辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方發售日為 2022 年 5 月 3 日，FANZA 配信開始日為 2022 年 4 月 29 日；本站來源檔日期原值為 2022 年 5 月 3 日。",
+      "supports": "三筆日期須各標類型，來源檔日期不自行改稱官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源對身形與演出投入的宣傳讚語寫成已核實的表現評價。",
+    "未將來源所稱的 4K 拍攝器材推論為所有販售版本的畫質規格。",
+    "未推定官方系列、前後作、影片章節、實際演出細節或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}

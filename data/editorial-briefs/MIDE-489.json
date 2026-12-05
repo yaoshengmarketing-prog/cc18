@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "MIDE-489",
+  "generated_at": "2026-12-03T20:57:29.327Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDE-489.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "小惡魔偶像的頂級按摩",
+    "premise": "作品以「小惡魔偶像的頂級按摩」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「小惡魔偶像的頂級按摩」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "小惡魔偶像的頂級按摩",
+      "高橋聖子",
+      "巨乳",
+      "按摩"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [
+      "美容院"
+    ],
+    "action": [],
+    "presentation": []
+  },
+  "research_question": "本作的「按摩」設定，除了題材標籤之外，還有哪些可核對的選片線索？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDE489",
+      "supports": "核對日文原題、演員署名、官方發售日、DVD 與 Blu-ray 版片長，以及導演和系列欄位狀態。"
+    },
+    {
+      "url": "https://moodyz.com/actress/detail/709110",
+      "supports": "核對片商的高橋しょう子人物頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=g2zmVLA4Ad7&cat=19",
+      "supports": "本站來源檔的日期、人物關係、題材標籤與簡介；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從美容院與按摩標籤，進一步辨認簡介中的男性美容沙龍與治療師角色設定。",
+    "分清發售、配信與來源檔三個日期，避免把它們當成同一天。",
+    "核對三種版本的片長與正版入口，再決定使用哪個版本。"
+  ],
+  "selected_thesis": "來源標籤只指出按摩與美容院題材；簡介進一步把高橋聖子設定為男性美容沙龍的治療師，並以帶有挑逗意味的接待方式作為企劃重點。想按角色與場所挑片，可依這項設定判斷；公開資料不足以評價實際呈現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "高橋聖子",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "小惡魔偶像的頂級按摩",
+      "source_field": "title"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "癡女",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "高橋聖子的男性美容沙龍按摩企劃",
+  "display_short_title": "高橋聖子・美容沙龍按摩",
+  "title": "從按摩標籤看男性美容沙龍設定",
+  "seo_title": "MIDE-489 高橋聖子｜男性美容沙龍設定選片評析",
+  "social_title": "高橋聖子的美容沙龍企劃，該從哪些資料挑片？",
+  "short_review": "本作以高橋聖子飾演男性美容沙龍治療師為核心。按摩與美容院標籤能指出場所，簡介則補上角色的接待方式；適合想依明確場所與人物設定挑片的讀者。",
+  "editorial_angle": "比較題材標籤與簡介提供的資訊：前者標出按摩、美容院，後者交代治療師角色與沙龍企劃，讓讀者按設定選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔列高橋聖子、MOODYZ，標籤包含按摩、美容院與藝人；簡介描述男性美容沙龍及治療師角色。",
+      "supports": "作品身分、場所設定與選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列日文原題「小悪魔グラドルの超高級メンズエステサロン」、演員高橋しょう子、發售日與實體版本資料。",
+      "supports": "官方署名、作品設定線索及版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "將配信資料與官方發售日、來源檔日期分開說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員掃描結果為空；官方頁未列導演與系列。",
+      "supports": "不建立缺乏依據的站內比較、系列順序或導演資訊。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把沙龍宣傳語當成實際服務或成片品質的評價。",
+    "不推測影片章節、拍攝方式、演出感受或台詞。",
+    "不以番號推算官方前作、後作或系列。",
+    "不補寫 FANZA 評分與評論。"
+  ],
+  "decision_guide": {
+    "thesis": "想找以男性美容沙龍治療師為中心的按摩題材，可先看本作；若需要可核對的章節安排或觀眾評價才能選片，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以沙龍場所、治療師角色與接待方式介紹企劃，未提供官方章節表。"
+    ],
+    "audience_for": [
+      "偏好按摩與美容院場所設定，且希望簡介明確交代人物角色的讀者。",
+      "想按高橋聖子的演員署名尋找單一演員作品的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先看到官方章節表，才能按段落內容挑片的讀者。",
+      "希望依已核對的 FANZA 評分或評論作決定的讀者。"
+    ],
+    "questions_answered": [
+      "按摩標籤以外，公開簡介還交代了什麼設定？",
+      "三個日期各代表什麼？",
+      "DVD、Blu-ray 與配信版的片長是否有已記錄的差異？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看沙龍設定，而不只看按摩標籤",
+      "body": "MIDE-489 收錄高橋聖子，片商為 MOODYZ。片商頁的日文原題是「小悪魔グラドルの超高級メンズエステサロン」，官方演員署名為高橋しょう子；本文依已核對的人物關係使用「高橋聖子」作主要名稱。來源標籤列有「按摩」「美容院」「藝人」，指出題材與場所，卻不足以說明人物在作品中扮演什麼角色。來源簡介進一步把她設定為男性美容沙龍的治療師，並以帶有挑逗意味的接待方式介紹企劃。這回答了選片時較實用的問題：若想找以沙龍接待者為中心、場所設定明確的按摩題材，本作比單看標籤更容易辨認；若期待複雜的人物關係，現有簡介沒有提供足夠線索。簡介中的讚語屬宣傳表述，不能據此評定實際呈現。"
+    },
+    {
+      "heading": "日期與版本要分開讀",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2017 年 12 月 1 日；FANZA 公開前端資料列官方配信開始日為 2017 年 11 月 23 日。本站來源檔日期原值為 2017 年 12 月 2 日，其日期類型尚無紀錄，因此不把它改稱發售日或配信開始日。三個日期各有出處，選擇實體版或配信版時應按對應的日期類型閱讀。\nMOODYZ 官方作品頁列 DVD 版 240 分鐘、Blu-ray 版 240 分鐘，兩種實體版本在已記錄片長上沒有差異。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mide00489)對應的配信版片長為 240 分鐘。三種版本的已記錄數字相同；這是版本資料的對照，不能推論各版本內容逐處相同。"
+    },
+    {
+      "heading": "演員、系列與選片界線",
+      "body": "目前本站沒有其他已發布的同演員評析頁，因而沒有可連結的站內作品供逐部比較。MOODYZ 官方作品頁的導演欄未列、系列欄未列；來源關係也沒有可核對的系列作品。官方前作與後作尚無紀錄，不能用番號順序補出。片商頁另列「MOODYZ DIVA」標籤／廠牌名稱，這不等同於本作的官方系列名稱。\n本作適合已確定要找高橋聖子、按摩與男性美容沙龍設定交集的讀者：標籤先指出題材，簡介再補足治療師角色。若選片重點是明確的章節安排，目前官方章節表尚無紀錄；若重點是其他觀眾的評價，FANZA 評價分數與評論尚無紀錄。這些空缺限制了可作的比較，並不表示作品本身好或壞。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到三個不同日期？答：2017 年 12 月 1 日是 MOODYZ 官方發售日，2017 年 11 月 23 日是 FANZA 官方配信開始日；2017 年 12 月 2 日只是本站來源檔保留的日期，類型尚無紀錄。\n問：實體版與配信版片長不同嗎？答：已核對資料中，DVD 版、Blu-ray 版與配信版各為 240 分鐘，未見片長數字差異。\n問：有評分或章節表可先看嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；目前只能依公開設定與版本資料作初步選擇。"
+    },
+    {
+      "heading": "官方資料與正版入口",
+      "body": "本次核對日為 2026 年 12 月 4 日。作品身分、日文原題、官方發售日、實體版本與欄位狀態核對自[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDE489)；官方演員署名另可見[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/709110)。配信日期與版本資料核對自 FANZA 公開前端資料；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mide00489)是對應的正版入口。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mide489/)與[另一實體版本的商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9mide489/)網址取自片商官方作品頁的購買連結，本次未打開這兩個頁面，因此不引用其頁面欄位。本站[來源作品頁](https://cc18.tv/player.php?uuid=g2zmVLA4Ad7&cat=19)用於追溯來源檔，並非片商官網。本文使用上述公開資料與已核對快照，本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "f9ac14a2d131bbfdc83936cd516d7624b505e09c0fe70d06ecdbf2927fa0c481",
+    "response_sha256": "758f43b7d0e676b26875468e25d72768a66db4a3cb62d92048db97d760b13db8",
+    "research_input_sha256": "61b53076bc33e7acacd5b16283c17cd6863ee562bf3649b8a84641d6d92d43d7",
+    "official_facts_sha256": "11eb1359107dd56df72ab99774bf31f03ddeada6bad62a62b7629bab31d30f98",
+    "official_listings_sha256": "fb5862ec7842405548df59968bbfaef27d3e99c9c991415abc8cd1590268884e",
+    "related_source_ids": []
+  }
+}
