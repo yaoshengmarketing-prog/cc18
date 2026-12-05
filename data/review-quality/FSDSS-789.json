@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FSDSS-789",
+  "review_sha256": "c5d9aaee8edc5662ea92e3fa92f7fbeffcc1c89e38e262283a2067aee928182c",
+  "selected_thesis": "來源簡介把免預約的泌尿器科診所與角色分工放在中心；想選診所情境的讀者可據此辨認本作，但不能把宣傳中的治療說法當成醫療資訊。",
+  "title_basis": {
+    "performer": "深田詠美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "深田詠美",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "深田詠美",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較來源標籤與簡介提供的資訊：前者指出女醫師、護士，後者交代為何兩種角色同在診所設定中；據此說明適合與不適合的選片需求。",
+    "source_keywords": [
+      "深田詠美",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以免預約診所及院長、護理師的治療設定為主軸",
+      "supports": "本作可依診所情境辨認；文案中的治療說法僅屬作品設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有女醫師與護士",
+      "supports": "職業標籤能提示角色，單看標籤無法得知免預約診所的企劃前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日、配信版片長及導演",
+      "supports": "版本與日期資料可分別列示，不能用來源檔日期替代官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的站內掃描結果沒有其他已發布的同演員評析",
+      "supports": "目前無法提供同演員站內作品的具體設定比較或作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把診所文案當成真實醫療療效。",
+    "未推論影片章節、實際呈現或演出品質。",
+    "未推定官方系列、前後作或同演員其他站內作品。",
+    "未補寫 FANZA 評分、評論或片商作品頁網址。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

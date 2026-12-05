@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DSJH-022",
+  "review_sha256": "8e771a88f08a11403763447f42342c7c90a146892092630d2de691db33e8868c",
+  "selected_thesis": "本作的辨識點是職場同事在工作場所之外意外碰面，隨後出現以揭露身分相威脅的非自願情境；選片時應先確認自己是否接受這種權力關係設定。",
+  "title_basis": {
+    "performer": "玉木久留美、皇柚子、清巳玲乃、那賀崎雪音、香坂たえ、花吹詩音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "玉木久留美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "停不下來的超級潮吹噴射",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "皇柚子",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "清巳玲乃",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "玉木久留美",
+    "presentation_feature": "停不下來的超級潮吹噴射",
+    "editorial_judgment": "以公開設定辨認威脅從何而來，並和同演員已發布評析中的家庭衝突、攝影棚企劃作具體比較。",
+    "source_keywords": [
+      "玉木久留美",
+      "停不下來的超級潮吹噴射",
+      "皇柚子",
+      "清巳玲乃"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照的標題與簡介寫明：男子叫外送服務，來者是職場女同事，並以可能讓公司知情作為威脅。",
+      "supports": "本作以職場熟人在私人場合碰面及身分曝光風險構成權力逆轉；可據此說明適合與不適合的題材取向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列官方發售日與配信開始日均為 2026 年 10 月 1 日、配信版片長 210 分鐘、導演 HAM.the MC；官方系列欄未列。",
+      "supports": "分開標示日期類型、片長版本及已知與未列的官方欄位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-530 的來源快照以女友初次登門、與男友母親發生衝突為起點；BIJN-290 的來源快照以攝影棚紀錄式企劃為主。",
+      "supports": "三作雖同有那賀崎雪音演出，人物關係與企劃起點不同，可作選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論任何片段、演出表現、聲音或影片節奏。",
+    "未將同演員作品稱為本作前後作或同系列。",
+    "未補造 DVD 版資料、FANZA 評價或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z"
+}

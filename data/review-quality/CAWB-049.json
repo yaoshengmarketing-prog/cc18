@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-049",
+  "review_sha256": "fd832b0ffcb69f655a7788c99cefd4d5b94b784ffc096c6ae47e8e4fb9c3309a",
+  "selected_thesis": "本作最有用的選片線索是公開簡介明示的拘束、調教與非自願情境，而非對外貌或表現的讚語；讀者應先依題材界線判斷，再核對所選版本。",
+  "title_basis": {
+    "performer": "花咲ゆら",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花咲ゆら",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "少女界史上最頂級的極品女",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花咲ゆら",
+    "presentation_feature": "少女界史上最頂級的極品女",
+    "editorial_judgment": "從官方標題與來源簡介辨認題材界線，並將三種日期及兩個版本的片長分開核對。",
+    "source_keywords": [
+      "花咲ゆら",
+      "少女界史上最頂級的極品女",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品標題列出拘束、調教與 SM；本站來源簡介進一步寫到拘束及非自願情境。",
+      "supports": "題材界線比外貌讚語更能影響選片；不能由宣傳文字推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁列官方發售日 2026-10-06、DVD 版 150 分鐘與導演苺原，系列欄未列。",
+      "supports": "分別標示官方發售資料、版本片長及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-10-02、配信版 154 分鐘。",
+      "supports": "配信資料須與 DVD 資料分列，並可核對兩版本相差 4 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-10-02；已發布評析掃描未找到其他同演員作品。",
+      "supports": "保留來源檔日期的未核實類型，並說明目前無站內同演員評析可比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的翻譯別名當作演員主要名稱。",
+    "未推定來源檔日期就是配信開始日。",
+    "未推定官方系列、前後作、章節、評價或演員經歷。",
+    "未描述未觀看的畫面、聲音、台詞或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

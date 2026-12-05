@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "ATID-700",
+  "generated_at": "2026-12-04T15:42:49.953Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ATID-700.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "海老咲碧",
+    "premise": "作品以「海老咲碧」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「海老咲碧」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "海老咲碧",
+      "不倫"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻・主婦"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "這部作品的「不倫」設定，除了婚姻關係，還有哪些會影響選片的具體條件？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ATID700",
+      "supports": "核對官方發售日、DVD 版片長、導演、廠牌及官方系列欄；官方題名指出律師與委託人不可越界的關係。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "提供的核對結果記錄官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=nVZStJkGcd&cat=19",
+      "supports": "提供的來源檔快照記錄演員、日期原值，以及離婚律師蒼與委託人大木的故事前提；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "處理不倫案件的人，自己面臨職務界線",
+    "從律師與委託人的關係辨別本作的選片重點",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可辨識的重點，是專門處理離婚與不倫問題的律師，與遭伴侶背叛的委託人之間出現越界關係；婚姻困境與職務界線同時構成故事前提。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "海老咲碧",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "海老咲碧｜人妻律師與委託人的界線",
+  "display_short_title": "人妻律師與委託人",
+  "title": "處理不倫案件的律師，如何面對自己的界線",
+  "seo_title": "ATID-700 海老咲碧｜人妻律師與委託人選片評析",
+  "social_title": "海老咲碧的律師設定：婚姻困境與職務界線",
+  "short_review": "來源簡介將離婚律師蒼的婚姻困擾，與委託人大木遭妻子背叛的處境連在一起。想找有明確職務關係與越界衝突的不倫題材，可從這個前提判斷；實際呈現與評價尚無紀錄。",
+  "editorial_angle": "以律師處理不倫案件的職務，對照她與委託人之間的界線，說明本作比單看「不倫」標籤多了哪些選片條件。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄蒼是離婚專業律師，因與丈夫的親密關係困擾，仍主張不允許通姦；大木是遭妻子背叛的委託人。",
+      "supports": "婚姻困境、職業立場與委託人關係共同構成故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品資料列發售日為 2026-10-06、DVD 版 150 分鐘、導演ビバ☆ゴンゾ，系列欄未列。",
+      "supports": "官方發售、實體版本片長與製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日為 2026-10-02、配信版 152 分鐘。",
+      "supports": "配信日期與片長須和官方發售日、DVD 版片長分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音、台詞或敘事節奏。",
+    "未把來源檔日期改稱配信開始日。",
+    "未推算系列、前作或後作，也未編造 FANZA 評分與評論。"
+  ],
+  "decision_guide": {
+    "thesis": "若想看不倫案件的處理者也面臨職務界線，本作的公開設定切合；若需要已確認的系列順序、章節或觀眾評價，現有資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以離婚律師、婚姻困擾及遭背叛的委託人建立人物關係；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "偏好有職業責任與私人立場衝突的不倫題材讀者。",
+      "想先確認律師與委託人的關係，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "想找已核實系列前後作順序的讀者；官方系列欄未列，前後作尚無紀錄。",
+      "須依官方章節表或觀眾評價選片的讀者；兩者目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "不倫設定的具體差異是什麼？",
+      "DVD 與配信版片長為何不同？",
+      "目前能否查到同演員站內評析及官方評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "不倫案件與委託人關係",
+      "body": "ATID-700 由 ATTACKERS 推出，演員主要名稱依來源人物關係使用海老咲碧；片商官方日文署名為海老咲あお。來源簡介稱她飾演離婚專業律師蒼：蒼雖因與丈夫的親密關係而困擾，仍堅持不允許通姦；她接觸的委託人大木則遭妻子背叛。片商官方題名也把「處理不倫問題的人妻律師」與「職務上不可越界的委託人」並列。這回答了選片時比「不倫」標籤更具體的問題：衝突同時牽涉蒼自己的婚姻立場，以及她與委託人之間的職務界線。這些是公開文案提出的設定，不能據此判定影片如何呈現。"
+    },
+    {
+      "heading": "怎麼按設定取捨",
+      "body": "若想看人物原本負責處理不倫案件，卻在自己的婚姻困境與委託人關係中面臨界線，本作的前提相當明確。來源的題材標籤能指出不倫與人妻設定，但單靠標籤看不出蒼的律師職務，也看不出大木是遭伴侶背叛的委託人；這兩項關係更適合用來判斷是否合乎偏好。若想按已確認的系列順序追片，官方系列欄未列，前作與後作也尚無紀錄。目前本站沒有其他已發布的同演員評析頁，因此尚無可連結的站內作品供同演員比較；也不能僅憑共同演員或片商推定另一部作品有相同設定。"
+    },
+    {
+      "heading": "日期、版本與製作資料",
+      "body": "ATTACKERS 官方作品頁列官方發售日為 2026 年 10 月 6 日；FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 2 日。本站來源檔日期原值另為 2026 年 10 月 2 日，來源檔日期類型尚未核實。後兩項日期雖同一天，仍各自保留其名稱，不互相代替。\nATTACKERS 官方作品頁列 DVD 版 150 分鐘。\nFANZA 公開前端資料列配信版 152 分鐘。兩版紀錄相差 2 分鐘；公開資料沒有說明差異原因，不宜把其中一個數字當成另一版本的片長。DVD 品番為 ATID700，FANZA 品番為 atid00700。官方片商名稱為アタッカーズ，導演署名ビバ☆ゴンゾ，標籤／廠牌記為「淫魔」；官方系列欄未列。官方章節表尚無紀錄，故無從按章節提供選片比較。"
+    },
+    {
+      "heading": "正版頁面、評價與核對範圍",
+      "body": "正版資料可查 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/ATID700)與[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/842209)。FANZA 配信版商品頁為 https://video.dmm.co.jp/av/content/?id=atid00700；配信版片長為 152 分鐘。FANZA DVD 商品頁 https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=atid700/ 是片商官方作品頁列出的購買網址，本次未開啟該 DVD 頁，因此不引用該頁的其他欄位。本站[來源頁](https://cc18.tv/player.php?uuid=nVZStJkGcd&cat=19)僅供對照來源檔，不是片商官網。FANZA 評價分數與評論尚無紀錄；女優官方 X 也尚無紀錄。以上官方作品、人物及 FANZA 公開前端資料的本次核對日為 2026 年 12 月 4 日。本文沒有觀看影片內容，判斷範圍限於提供的公開資料與來源檔快照。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何日期有兩個 10 月 2 日？答：FANZA 資料將其中一項標為官方配信開始日；另一項是本站來源檔日期原值，來源檔日期類型尚未核實，不能因同日就視為同一欄位。\n問：為何片長有兩個數字？答：ATTACKERS 記錄 DVD 版 150 分鐘，FANZA 資料記錄配信版 152 分鐘；兩版相差 2 分鐘，差異原因尚無紀錄。\n問：能參考同演員評析、章節或觀眾評價嗎？答：本站目前沒有其他已發布的同演員評析頁；官方章節表與 FANZA 評價分數、評論也都尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "919af5c211d57974077798761b2c2a5de5799ece8c3f7d7796276fb8261358c7",
+    "response_sha256": "bf9d999631d4670a467e87a4c9c03141d213b4b5d5be2c23a252d0d29fbf0aca",
+    "research_input_sha256": "75d6ddaaf5285940b9525f9ea21d2e3e7f950c68662425e1b5461552cf3f1564",
+    "official_facts_sha256": "0224789361afe732720156bbbd0be105f6d79e924b07b6c9c1b2655655c16777",
+    "official_listings_sha256": "f7fa9b744faeef60029462f1461d611cce770ab295eb1491046b2f3ab53660d9",
+    "related_source_ids": []
+  }
+}
