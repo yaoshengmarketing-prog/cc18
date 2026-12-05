@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-135",
+  "review_sha256": "2d9241cc29b067c170223012bcde0aee4968e5e45516953b27844fadf0b4120a",
+  "selected_thesis": "公開簡介把高溫密室與環境設定放在中心；想看明確人物關係衝突的讀者，可改從佐佐木明希的其他已發布評析選片。",
+  "title_basis": {
+    "performer": "佐佐木明希",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "佐佐木明希",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "色汗",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "佐佐木明希",
+    "presentation_feature": "色汗",
+    "editorial_judgment": "以公開簡介中的場景條件回答選片問題，並將宣傳描述與可核對的版本資料分開。",
+    "source_keywords": [
+      "佐佐木明希",
+      "色汗",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料與來源簡介均以高溫密室為核心設定。",
+      "supports": "本作可按環境企劃選片，但不能據文案判定成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-130 的來源簡介以替丈夫還債、擔任家政婦為故事前提；JUY-845 以舊戀人恢復記憶與婚約為轉折。",
+      "supports": "同演員作品可依場景企劃或人物關係劇情作出不同選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列發售日、DVD 版片長、導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須按來源、類型及版本分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的溫度或形容詞當作實測結果或觀看評語。",
+    "未依品番推定前作、後作或官方系列。",
+    "未推測影片章節、演出細節、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
