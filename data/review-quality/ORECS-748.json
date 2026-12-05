@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ORECS-748",
-  "review_sha256": "21c57c191cda8ba1cff45a0fffd9d6aa24ccc21571645456407a9c060951a816",
+  "review_sha256": "efbdecbf2c7215368c332a19be2a1c3764805032a2740416e4dd25a547a0e45b",
   "selected_thesis": "「護士」標籤只指出職業外觀；來源簡介更具體地把入浴、穿衣與整理床單等照護工作，接到高齡男性的成人需求。讀者應依是否接受這項設定選片，而非把它當成一般醫療職場故事。",
   "title_basis": {
     "performer": null,
@@ -52,8 +52,18 @@
     },
     {
       "basis": "public_source",
-      "signal": "2026-12-04 的官方資料核對紀錄未取得日期、各版本片長、導演、系列、評價或章節表。",
+      "signal": "原稿所用的官方資料核對紀錄未取得日期、導演、系列、評價或章節表。",
       "supports": "上述欄位不得由來源檔日期、標題或宣傳描述推算。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "field": "片長（配信版）",
+      "value": "89 分鐘",
+      "checked_at": "2026-12-04",
+      "signal": "配信版片長為 89 分鐘。",
+      "supports": "可核對正文所列的配信版片長。",
       "observation_refs": []
     }
   ],
