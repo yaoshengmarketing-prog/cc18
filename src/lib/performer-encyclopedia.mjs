@@ -18,6 +18,16 @@ export const validatePerformerEncyclopedia = (record) => {
   for (const key of ['frozen_page_name', 'aka']) {
     if (record.identity[key] !== undefined && (typeof record.identity[key] !== 'string' || !record.identity[key].trim())) throw new Error(`${record.stable_performer_id}: invalid identity.${key}`);
   }
+  const {headshot} = record;
+  if (headshot !== undefined) {
+    if (!headshot || typeof headshot !== 'object' || Array.isArray(headshot)) throw new Error(`${record.stable_performer_id}: invalid headshot`);
+    for (const key of ['src', 'alt', 'credit']) {
+      if (typeof headshot[key] !== 'string' || !headshot[key].trim()) throw new Error(`${record.stable_performer_id}: invalid headshot.${key}`);
+    }
+    for (const key of ['width', 'height']) {
+      if (!Number.isInteger(headshot[key]) || headshot[key] <= 0) throw new Error(`${record.stable_performer_id}: invalid headshot.${key}`);
+    }
+  }
   if (!Array.isArray(record.filmography) || !Array.isArray(record.picks)) throw new Error(`${record.stable_performer_id}: incomplete encyclopedia works`);
   const leads = new Set(record.filmography.filter((work) => work.kind === 'lead').map((work) => work.code));
   for (const pick of record.picks) {
