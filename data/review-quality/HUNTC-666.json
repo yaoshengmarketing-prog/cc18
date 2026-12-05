@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-666",
+  "review_sha256": "922784a26f559ab5e3ede625b99fcc9c1de5e5aa21a56965e7654543cc0d26ac",
+  "selected_thesis": "公開簡介把游泳教室當作媽媽們接近教練的共同場合；想找多人與教練互動設定的讀者，可據此選片，想看以游泳練習為主的故事則不宜只憑片名期待。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "性感身材簡直太色了",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ママさんスイミングスクール",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "性感身材簡直太色了",
+    "presentation_feature": "ママさんスイミングスクール",
+    "editorial_judgment": "以游泳課原本的練習目的，對照公開簡介中媽媽們接近教練的方向，說明這項設定如何影響選片。",
+    "source_keywords": [
+      "性感身材簡直太色了",
+      "ママさんスイミングスクール",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明成年女性為運動與減重參加游泳教室，並將注意力轉向教練。",
+      "supports": "游泳教室是人物相遇的場合，公開文案的選片重點是媽媽們與教練的關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列官方發售日 2026-10-13、DVD 版 150 分鐘、導演ロブスター及系列ママさんスイミングスクール。",
+      "supports": "可分別交代官方發售、DVD 規格及已列出的製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-10-09、配信版 146 分鐘。",
+      "supports": "配信日期與配信版片長須獨立於 DVD 資料呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期原值為 2026-10-09，日期類型尚未核實；演員關係未列姓名，站內掃描沒有其他已發布的同演員評析。",
+      "supports": "不能將來源檔日期改稱配信開始日，也不能建立未核對的同演員作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將公開文案的形容詞當成成片品質或演出評價。",
+    "未推定演員姓名、系列前後作、實際影片章節或觀看細節。",
+    "未將來源檔日期推定為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
