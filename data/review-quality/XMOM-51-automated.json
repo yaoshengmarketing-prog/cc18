@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "XMOM-51",
+  "checked_at": "2026-12-05T15:08:05.053Z",
+  "review_sha256": "43b0fb0c2f10d047fd2fd21b83a11fb26f2de26eff4735c1eacf09589920ce5a",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
