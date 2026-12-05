@@ -35,6 +35,20 @@ export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
   '涼森れむ',
   '一色さら',
   '八掛海',
+  '釋愛麗絲',
+  '神喜美亞',
+  '女神純',
+  '宮西光',
+  '百永紗里奈',
+  '雛形美久琉',
+  '月野霞',
+  '及川美櫻',
+  '蜜戀乃葉',
+  '佐佐倉日和',
+  '渡部穗乃',
+  '胡桃櫻',
+  '綾瀨琴音',
+  '初美菜乃花',
 ];
 
 export const FORBIDDEN_SCHEMA_ALTERNATE_NAMES = [
@@ -150,7 +164,8 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
       || !records.some((record) => record?.['@type'] === 'FAQPage')) {
       throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
     }
-    return {canonical: expectedCanonical, shouldIndex, alternateNames: []};
+    // Encyclopedia pages verify their own aliases above; still count any approved alias so the global union check holds.
+    return {canonical: expectedCanonical, shouldIndex, alternateNames: alternateNames.filter((name) => APPROVED_SCHEMA_ALTERNATE_NAMES.includes(name))};
   }
 
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();

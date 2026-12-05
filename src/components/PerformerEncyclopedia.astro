@@ -14,16 +14,18 @@ const formatDate = (date, precision) => precision === 'year' ? date.slice(0, 4) 
 const percent = (share) => `${(share * 100).toFixed(1).replace(/\.0$/, '')}%`;
 const sourceRefs = (ids = []) => ids.map((id) => sourceById.has(id) ? {id, number: data.sources.indexOf(sourceById.get(id)) + 1} : null).filter(Boolean);
 const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? person.name;
+const pickCountWord = {1: '一', 2: '兩', 3: '三', 4: '四', 5: '五'}[data.picks.length] ?? String(data.picks.length);
+const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.romaji].filter((value) => typeof value === 'string' && value.trim());
 ---
 
 <article class="encyclopedia performer-page" data-performer-id={performer.stable_performer_id}>
   <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a><span>／</span><a href="/actresses/">演員</a><span>／</span><b>{data.identity.zh_main}</b></nav>
-  <header class="encyclopedia-hero">
-    <figure><img src={data.headshot.src} alt={data.headshot.alt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>
+  <header class:list={['encyclopedia-hero', {'encyclopedia-hero--no-headshot': !data.headshot?.src}]}>
+    {data.headshot?.src && <figure><img src={data.headshot.src} alt={data.headshot.alt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>}
     <div>
       <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.frozen_page_name ?? data.identity.zh_main}</h1>
       {(data.identity.frozen_page_name || data.identity.aka) && <p class="encyclopedia-main-name" data-main-name={data.identity.zh_main}><strong>{data.identity.zh_main}</strong>{data.identity.aka && <>　<span data-aka>{data.identity.aka}</span></>}</p>}
-      <p><span lang="ja">{data.identity.name_ja}</span> · {data.identity.ruby} · {data.identity.romaji}</p>
+      <p>{nameParts.map((value, index) => <>{index > 0 && ' · '}{value === data.identity.name_ja ? <span lang="ja">{value}</span> : value}</>)}</p>
       <p>也寫作：{data.identity.aliases.map((alias, index) => <>{index > 0 && '、'}<span data-alias={alias.name}>{alias.name}</span> <small>（{alias.type}）</small></>)}</p>
       <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>
       <p>單體主演 {data.counts.lead_count} 部　·　已列出 {data.counts.listed_total} 部（含精選集與多人作）</p>
@@ -32,7 +34,7 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
     </div>
   </header>
 
-  <section><h2>三部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
+  <section><h2>{pickCountWord}部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
 
   <section class="filmography" data-filmography><h2>可搜尋的作品年表</h2>
     <p class="fine">這裡列出單體主演與本站收錄作品。完整目錄（含精選集、共演、多人作、再版、影像作品與日期未列，共 {data.counts.listed_total} 筆）見 <a href={`/actresses/${performer.route_segment}/works/`}>{data.identity.zh_main}完整作品目錄</a>。</p>
@@ -56,7 +58,7 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
     ].filter(Boolean).join(' · ')}{sourceById.has(data.about.profile.source_id) && <>（資料取自<a href={`#source-${data.about.profile.source_id}`}>{sourceById.get(data.about.profile.source_id).publisher}</a>）</>}。{data.about.profile.note}</p>}
     <h3>路線統計</h3><p>統計範圍：{data.routes.basis}；類型統計基數 {data.routes.genre_basis_count} 部。</p>
     <p>主要片商：{data.routes.top_makers.map((maker) => `${maker.name} ${maker.count} 部（${percent(maker.share)}）`).join('、')}</p>
-    <p>主要類型：{data.routes.top_genres.map((genre) => `${genre.name_zh} ${percent(genre.share)}`).join('、')}。VR：{percent(data.routes.vr.share)}。</p>
+    {(data.routes.top_genres.length > 0 || data.routes.vr.count > 0) && <p>{data.routes.top_genres.length > 0 && <>主要類型：{data.routes.top_genres.map((genre) => `${genre.name_zh} ${percent(genre.share)}`).join('、')}。</>}{data.routes.vr.count > 0 && <>VR：{percent(data.routes.vr.share)}。</>}</p>}
     {data.costars.length > 0 && <div><h3>常合作對象</h3><p class="fine">依非精選集的 2–4 人作品計算。</p><ul>{data.costars.map((person) => <li>{person.stable_performer_id && catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{person.name_zh}</a> : <span lang="ja">{person.name_ja}</span>}：{person.count} 部</li>)}</ul></div>}
     {data.similar.length > 0 && <div><h3>喜歡她還可以看誰</h3><ul>{data.similar.map((person) => <li>{catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{similarName(person)}</a> : similarName(person)}：{person.reason}</li>)}</ul></div>}
   </section>
@@ -75,5 +77,6 @@ const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? 
 </script>
 
 <style>
+  .encyclopedia-hero.encyclopedia-hero--no-headshot { grid-template-columns: minmax(0, 1fr); }
   .encyclopedia {display:grid;gap:2rem}.encyclopedia-hero{display:grid;grid-template-columns:240px minmax(0,1fr);gap:2rem;align-items:start}.encyclopedia-hero figure{margin:0}.encyclopedia-hero img{border-radius:16px;max-width:100%;height:auto}.encyclopedia-hero figcaption,.fine,small{font-size:.85rem;color:#666}.encyclopedia section{min-width:0}.encyclopedia li{margin:.45rem 0;overflow-wrap:anywhere}.encyclopedia .recommendations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding-left:1.4rem}.filmography input{display:block;width:min(100%,32rem);padding:.7rem;margin:.5rem 0 1rem}.filmography details{border-top:1px solid #ddd;padding:.6rem 0}.filmography li{font-size:.88rem}.filmography li[hidden]{display:none}.originals{display:block;color:#555;font-size:.8rem}.encyclopedia sup{margin-left:.15rem}@media(max-width:700px){.encyclopedia-hero{grid-template-columns:1fr}.encyclopedia .recommendations{grid-template-columns:1fr}}
 </style>

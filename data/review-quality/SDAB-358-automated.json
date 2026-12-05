@@ -1,15 +1,49 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "SDAB-358",
-  "checked_at": "2026-08-27T12:25:26.560Z",
+  "checked_at": "2026-12-05T03:19:10.166Z",
+  "review_sha256": "552e87ca6d1b16eac9af3990da75452c4298777d56727dcaad64084edbb26fec",
+  "status": "PASS_WITH_NOTES",
   "passed": true,
+  "publishable": true,
   "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "incomplete_localized_title_roles",
+    "untraceable_title_signal",
+    "sitewide_reused_sentences",
+    "insufficient_sections",
+    "insufficient_audience_fit"
+  ],
+  "findings": [
+    {
+      "code": "incomplete_localized_title_roles",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_sections",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
   "metrics": {
-    "sections": 7,
+    "sections": 0,
     "evidence_items": 6,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 1
+    "recommendations": 0
   }
 }
