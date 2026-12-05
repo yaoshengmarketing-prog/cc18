@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-231",
+  "review_sha256": "f77c64d10f46842133074a6072c90a7ce223db2b05c4189463371106cd30e3cf",
+  "selected_thesis": "本作的選片線索是結婚十年後疏遠的夫妻希望重新親近；同演員其他婚姻題材則分別從情婦關係、債務條件或職場脅迫展開。",
+  "title_basis": {
+    "performer": "神宮寺奈緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "神宮寺奈緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "果然還是喜歡著妻子",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "果然還是喜歡著妻子！",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "神宮寺奈緒",
+    "presentation_feature": "果然還是喜歡著妻子",
+    "editorial_judgment": "以夫妻原有關係是否仍是故事中心，對照神宮寺奈緒其他已發布評析，協助讀者按人物處境選片。",
+    "source_keywords": [
+      "神宮寺奈緒",
+      "果然還是喜歡著妻子",
+      "果然還是喜歡著妻子！",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄結婚十年的夫妻逐漸疏遠，丈夫仍希望重新親近妻子。",
+      "supports": "本作以既有婚姻關係的修復願望作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-853 的來源簡介以情婦和妻子的對照為中心；JUQ-980 與 JUR-554 分別涉及債務交換條件及丈夫上司施壓。",
+      "supports": "同演員作品可依人物關係與壓力來源作具體區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與已核對的 FANZA 公開資料分別記錄 DVD 版及配信版資訊。",
+      "supports": "發售日、配信開始日與兩個版本的片長須分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將公開文案中的夫妻和好願望寫成已發生的結局。",
+    "未推定系列前作、後作、影片分段或成片品質。",
+    "未補寫評分、評論、女優社群帳號或未核對的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
