@@ -328,9 +328,9 @@
 - **現在怎麼擋：** 已移除該筆（PR #294）。`mergePerformerNames` 新增 `dropConcatenatedPerformerNames`，並新增 `tests/official-facts-performer-concat.test.mjs`（掃全部 official-facts），接進 `official-facts:test`。
 - **還缺什麼：** OldFix 與救援流程的本機檢查仍不含 build／postbuild，這類頁面連結問題只能靠 CI 抓；合併閘門要求 CI 綠才合，所以不會上線，但會讓 PR 卡住。
 ### 43. 整點發布把「同一句混寫 DVD 與 FANZA 片長」的新頁直接推進 main，OldFix 又被別頁紅燈卡住
-- **發生什麼：** 2026-12-05 16:07（台北時間 UTC+8）整點發布把 MIKR-055 推上 main（正文同一句寫「DVD、Blu-ray 版各 170 分鐘，FANZA 記錄配信版 173 分鐘」）；17:09 又發布 JUY-845（「DVD 版片長為 120 分鐘；FANZA…117 分鐘」）。`tests/body-runtime-alignment.test.mjs` 以句號切句，同一句有 FANZA／商品頁字樣就把未標版本的分鐘數拿去對配信版，兩頁都紅。16:13 起 OldFix 連續數輪 exit 4（FOREIGN_RED），寫好的頁（含 NSFS-514）開不出 PR；#282、#283 同步到這份 main 後 CI 也跟著紅，閘門一直跳過。這是踩坑 39（MIDE-709／MIDV-231）同一條規則，換成新發布的頁。
+- **發生什麼：** 2026-12-05 16:07（台北時間 UTC+8）整點發布把 MIKR-055 推上 main（正文同一句寫「DVD、Blu-ray 版各 170 分鐘，FANZA 記錄配信版 173 分鐘」）；17:09 又發布 JUY-845（「DVD 版片長為 120 分鐘；FANZA…117 分鐘」）。`tests/body-runtime-alignment.test.mjs` 以句號切句，同一句有 FANZA／商品頁字樣就把未標版本的分鐘數拿去對配信版，兩頁都紅。16:13 起 OldFix 連續數輪 exit 4（FOREIGN_RED），寫好的頁（含 NSFS-514）開不出 PR；#282、#283 同步到這份 main 後 CI 也跟著紅，閘門一直跳過。這是踩坑 39（MIDE-709／MIDV-231）同一條規則，換成新發布的頁。同一時段發布的 NHDTC-256，「呈現方式」又被切在 40 字（「尚無官方章節表可」），讓 7B 包新加的程式檢查也紅。
 - **根本原因：** 整點發布（`scripts/publish/process-d1-one.mjs`）直接推 `main`，當時已跑部分 postbuild 與女優／搜尋測試，但沒跑 `official-facts:test`（含 body-runtime-alignment、SOURCE_DATE_TYPE_INFERENCE）。GitHub CI 是發布之後才跑，擋不住已經進 main 的紅燈。寫稿端把兩個版本的片長寫在同一句（用逗號或分號隔開），檢查只認句號。
-- **現在怎麼擋：** 已修 JUY-845、MIKR-055（把分號／逗號改成句號拆成兩句，正文漢字不變，title／H1 未動）。發布程式在 commit 前補跑 `official-facts:test` 全組（與 `npm run official-facts:test` 相同，含 body-runtime-alignment 與來源檔日期檢查），不過就拒絕推 main；`tests/publisher.test.mjs` 鎖住這一步必須在 `git add` 之前。OldFix 碰到別頁紅燈時已寫 `C:\Users\User\cc18-ops\ALERTS\ALERT-OLDFIX-FOREIGN-RED.txt` 與 `ALERT-OLDFIX-MAIN-RED.txt`（見踩坑 39）。
+- **現在怎麼擋：** 已修 JUY-845、MIKR-055（把分號／逗號改成句號拆成兩句，正文漢字不變，title／H1 未動），並補完 NHDTC-256 的呈現方式句子。發布程式在 commit 前補跑 `official-facts:test` 全組以及「呈現方式」不得斷在 40 字倍數的檢查，不過就拒絕推 main；`tests/publisher.test.mjs` 鎖住這一步必須在 `git add` 之前。OldFix 碰到別頁紅燈時已寫 `C:\Users\User\cc18-ops\ALERTS\ALERT-OLDFIX-FOREIGN-RED.txt` 與 `ALERT-OLDFIX-MAIN-RED.txt`（見踩坑 39）。
 - **還缺什麼：** 已在佇列、尚未發布的稿若有同樣寫法，要等發布前檢查擋下再改，不會進 main。`ALERTS` 仍沒有推到站主通知。
 ## 怎麼使用這份紀錄
 

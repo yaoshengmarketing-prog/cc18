@@ -102,6 +102,7 @@ try {
   await run(process.execPath, ['--test', resolve(root, 'tests/performer-localization.test.mjs'), resolve(root, 'tests/performer-catalog.test.mjs'), resolve(root, 'tests/performer-encyclopedia.test.mjs'), resolve(root, 'tests/encyclopedia-work-count-guard.test.mjs')]);
   // 2026-12-05：整點發布直接推 main，CI 是發布後才跑。JUY-845、MIKR-055 因同一句混寫 DVD 與 FANZA 片長，讓 official-facts:test 在 main 上變紅，OldFix 連續數輪出不了貨。發布前必須跑這組全站檢查（與 npm run official-facts:test 相同）。
   await run(process.execPath, ['--test', resolve(root, 'tests/official-facts.test.mjs'), resolve(root, 'tests/official-series.test.mjs'), resolve(root, 'tests/body-runtime-alignment.test.mjs'), resolve(root, 'tests/refresh-facts-decision.test.mjs'), resolve(root, 'tests/source-date-type-inference.test.mjs'), resolve(root, 'tests/fanza-cid-candidates.test.mjs'), resolve(root, 'tests/official-facts-performer-concat.test.mjs')]);
+  await run(process.execPath, ['--test', resolve(root, 'tests/search-content-presentation-complete.test.mjs')]);
 
   const heroPath = frontmatterValue(review, 'heroUrl');
   const videoPath = frontmatterValue(review, 'videoUrl');
