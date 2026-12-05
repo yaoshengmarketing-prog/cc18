@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDV-006",
+  "review_sha256": "e6c07d3198965d2a95985a5b773c135914a99b097e8ae54c9ef2b0c818e10938",
+  "selected_thesis": "本作以粉絲感謝企劃中的互動立場逆轉作為選片線索；同演員的另外兩部站內作品，分別以直播前提和診所角色建立情境。",
+  "title_basis": {
+    "performer": "深田詠美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "深田詠美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "已經高潮啦",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "深田詠美",
+    "presentation_feature": "已經高潮啦",
+    "editorial_judgment": "比較三部同演員作品各自的情境起點，並分清官方日期與版本片長。",
+    "source_keywords": [
+      "深田詠美",
+      "已經高潮啦",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述粉絲感謝企劃、接連到訪的粉絲，以及互動立場逆轉。",
+      "supports": "以粉絲關係，而非單看成人內容標籤，辨認本作的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FSDSS-686 以直播作為前提；FSDSS-789 以診所及治療角色作為前提。兩篇均經本站已發布評析掃描確認。",
+      "supports": "三部同演員作品可依直播、診所角色或粉絲互動的設定差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日 2021-11-16、DVD 版 160 分鐘、導演 TAKE-D；FANZA 公開前端資料列官方配信開始日 2021-11-12、配信版 164 分鐘。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源文案對演出與反應的形容當成已觀看的結論。",
+    "未由「專屬第二彈」宣傳語推定可核對的前作、後作或官方系列。",
+    "未補寫官方章節、FANZA 評分、評論數或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

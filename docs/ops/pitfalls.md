@@ -247,6 +247,42 @@
 - **現在怎麼擋：** 已有程式擋（本機 `C:\Users\User\cc18-ops\oldfix\`，2026-12-04）。`oldfix-run.mjs`：整批檢查失敗時，先把本輪變更暫存到 `round-snapshots\<stamp>`，把 worktree 還原成該輪起點（origin/main）再跑一次同一個檢查當基準，判斷完再把本輪變更放回。基準也紅、且本輪紅字點名的頁都在基準點名的頁裡，就判定為「別頁紅」：不還原本輪寫好的頁、不丟人工池，佇列標 `kept_foreign_red`，以 exit 4 結束，並追加 `logs\FOREIGN-RED-ALERT.txt`；此時不 commit、不開 PR。其他情況照舊還原並丟人工池（exit 3）。`run-oldfix.ps1`：exit 4 不計連續失敗、不寫 AUTO STOP；STOP 可寫 `EXPIRES=`／`有效至：`，到期就忽略並繼續，未到期但逾 6 小時就寫 `STOP_STALE_ALERT` 到當次 log 並追加 `logs\STOP-STALE.txt`（同合併閘門）；每輪覆寫 `logs\heartbeat.txt`。佇列 `control` 補齊對照組 30 頁；另加 `rescue_hold` 名單（10 頁舊稿救援中，暫不排入）；`--ids` 手動指定也不能繞過對照組、不碰與 `rescue_hold` 名單。本機模擬：基準綠、紅在本輪改的頁 → own；基準紅在 MIDA-771、本輪只改 START-658 → foreign，且本輪變更完整放回。
 - **還缺什麼：** 別頁紅時保留的頁不會自動開 PR，要等別頁修好後由人工從 worktree 或 `round-snapshots` 取回。`kept_foreign_red` 的頁不會自動回到待補。警示只寫在本機檔案，沒有另推到聊天或站主通知。排程時刻（:13）與每日上限本身不改。
 
+### 31. FANZA 候選缺廠商前綴，寫稿前刷新查不到商品
+
+- **發生什麼：** 2026-12-04，第 4 包（本 PR 分支 `codex/pkg4-fanza-prefix-20261204`）核對發現，REBD-1069、INSTV-742、ORECS-748 等新頁寫稿前刷新記成 `fanza_miss`，實際商品編號分別是 `h_346rebd01069`、`h_1472instv00742`、`h_1732orecs00748`。
+- **根本原因：** 寫稿前刷新與 canary 各自維護一份 CID 候選清單，兩份都只有八個通用前綴，漏了 `h_346`、`h_1472`、`h_1732` 等廠商前綴。
+- **現在怎麼擋：** 兩支程式共用 `fanza-cid-candidates.mjs`，先試 repo 資料中該 label 出現的額外廠商前綴，再依原順序試通用前綴。每個前綴都保留號碼原樣與補到五位的寫法，查到匹配商品即停止。只查該 label 的額外前綴，目前每部最多增加四次請求。TKG-003、TKG-004 與 GIGA 舊作撞號，共用模組會略過這兩筆錯配的 CID，API 即使回傳也會擋下。CI 透過 `official-facts:test` 驗證候選與撞號保護。
+- **還缺什麼：** 新廠商前綴需要有可核對的 CID 才能加入對照表。現有作品比對沒有年份比對，跨語言標題也可能無法判定，其他撞號仍需用來源核對。
+- **補充（2026-12-04 PR #275）：** 改了 `data/official-facts` 之後，`data/work-lastmod.json` 會過期，CI 的 lastmod:test 變紅（PR #275 第一次 CI 紅在 REBD-1069、INSTV-742、ORECS-748、STCV-610、STCVS-059 五頁）。資料 commit 之後要再跑  `npm run lastmod:refresh` 並一起 commit。補了官方發售日的作品，`data/search-index-v1.json` 的 `date_source` 也會從 `source_record` 變成 `official_release`，要跑 `npm run search-index:build` 一起更新（PR #275 第二次 CI 紅在這裡）。
+
+### 32. PowerShell 5.1 用管線把中文工單餵給 Codex，工單變「?」，Codex 直接 SKIP
+
+- **發生什麼：** 2026-12-04 13:28（台北時間 UTC+8）第 3 包第 1 批，用 PowerShell 腳本 `Get-Content -Raw -Encoding UTF8 prompt.txt | codex exec ... -` 派 3 頁（NHDTC-253、ROYD-361、FJIN-170）。三頁 Codex 都回 `SKIP …：訊息大量文字變成「?」`，沒改任何檔。
+- **根本原因：** Windows PowerShell 5.1 把字串送進外部程式的 stdin 時，用的是 `$OutputEncoding`（預設 ASCII／系統字碼頁），不是 UTF-8，中文在送出前就被換成 `?`。
+- **現在怎麼擋：** 人工規則：派 Codex 一律用 cmd 的檔案重導 `codex exec ... - < prompt.txt`（位元組原樣傳入），或由 Node `child.stdin.write(prompt)`（OldFix 的 oldfix-run.mjs 就是這樣）。本批改用 cmd 重導後 12 頁都正常寫完。派工後先看 Codex 回覆是不是 SKIP 與亂碼，再決定要不要重派。
+- **還缺什麼：** 沒有程式檢查 stdin 編碼；之後若做共用派工腳本，應固定用 Node 或 cmd 重導，並在 log 記下派工方式。
+
+### 33. 寫稿前刷新程式會改寫既有 official-listings 附檔，可能蓋掉先前核對紀錄
+
+- **發生什麼：** 2026-12-04 約 13:25（台北時間 UTC+8）第 3 包第 1 批，為了產生寫稿用的核對摘要，在獨立 worktree 對 12 頁跑 `C:\Users\User\cc18-ops\oldfix\refresh-page-facts.mjs`。它改了 10 個 `data/official-facts` 檔，改寫 5 個既有 `data/official-listings` 檔，並新增 7 個 listings 檔。其中 ABF-395 的 listings 原本記著 12/3 用日本 IP 開啟 MGS動画 商品頁核對的配信開始日、收錄時間與評分 4.8（15 件），被換成刷新程式自己的範本內容，MGS 那段紀錄整段消失。本批已把這些資料檔全部還原，沒有進 PR。
+- **根本原因：** 刷新程式寫 listings 時整份重寫，不是在既有內容上追加；「本次沒讀到」的舊核對紀錄不會保留。
+- **現在怎麼擋：** 人工規則：手動跑 refresh-page-facts 產生摘要時，`--root` 指到自己的暫存資料夾，跑完用 `git status` 看 data/official-facts、data/official-listings 有沒有變；有變就先比對差異，確認沒有丟掉舊紀錄才決定要不要保留，否則 `git checkout --` 還原。本批正文只用 brief 與倉庫裡原本的 official-facts。
+- **還缺什麼：** 刷新程式沒有「追加不覆寫」的保護，也沒有在覆寫前比對舊 listings 內容的檢查。修改刷新程式會碰到排程共用的程式，本 PR 不改，只列為建議。
+
+### 34. 寫稿提示詞允許「來源檔日期可理解為配信開始日」，和 web-sources 的規則相反
+
+- **發生什麼：** PR #270（2026-12-04 11:31 台北時間 UTC+8 合併）救回的 10 頁舊稿中，MUDR-397、MVSD-706、TIKB-226、HHF-111 四頁在「作品資料與出處」寫了「來源檔日期與官方配信開始日同一天，因此來源檔日期可理解為配信開始日」。Codex 審稿指出這是只因日期數值相同就推定來源檔日期的類型。合併後另開本修正 PR，把這四句改成「來源檔日期的類型尚未核實，不能據此改稱為配信開始日」，並為各官方日期標出來源（FANZA 商品頁／片商官方作品頁）。同批 FSFST-007 正文新增「標籤／レーベル：FALENO star（依 FANZA 公開前端資料）」，但 `data/review-quality/FSFST-007.json` 沒有對應的 evidence；本次以 FANZA 公開前端 GraphQL（2026-12-04 讀取，`label.name`＝「FALENO star」）補上來源網址、查證日期、欄位與值。
+- **根本原因：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs`（commit bdad9c2e，2026-12-02 16:31）正文第 2 項寫「若配信開始日與來源檔日期同一天，可說明來源檔日期可理解為配信開始日」，與 `seo/knowledge/web-sources.md`「來源檔日期是哪一種日期仍未核實，不可據此改稱配信日」互相矛盾。寫手照提示詞寫，逐頁硬檢查與 qa-draft 也沒有攔這句。另外，補強舊頁時新增的外部事實只寫進正文，沒有同步補 review-quality 的 evidence。
+- **現在怎麼擋：** 寫稿提示詞 `scripts/editorial/local-codex-run.mjs` 正文第 2 項已改成：來源檔日期即使與官方配信開始日同一天，也不能改稱為配信開始日；兩個日期要各自保留，並寫明「來源檔日期類型尚未核實」。程式檢查 `findSourceDateTypeInferences`（`scripts/editorial/lib/source-date-type-inference.mjs`）會在正文出現「來源檔日期」，又在附近把來源檔日期寫成「可理解為／視為配信開始日」或「可理解為與配信開始日相符」時變紅；「不能視為配信開始日」、以及只說「可理解為與配信開始日同日」的寫法不攔。此檢查已接進 `scripts/validate-content.mjs`（`SOURCE_DATE_TYPE_INFERENCE`）與 `npm run official-facts:test` 的 `tests/source-date-type-inference.test.mjs`。人工規則仍在：正文新增外部事實時，要在 `data/review-quality/<ID>.json` 的 evidence 補一筆：`source_url`、`checked_at`（UTC+8）、欄位與值。
+- **還缺什麼：** 還沒有自動檢查新增外部事實是否有 evidence。本機 OldFix 的 `oldfix-run.mjs` 本身沒有這句提示詞（它呼叫倉庫裡的 `local-codex-run.mjs`），所以沒改那個檔。
+
+### 35. 百科測試仍把高橋聖子的公開作品數寫死為 0，發布前檢查擋掉 6 部她的作品
+
+- **發生什麼：** 2026-12-03 深夜到 12-04 清晨（台北時間 UTC+8），Content pipeline 有 8 次發布失敗。其中 6 次（12-04 02:53 MIDV-099、03:01 MIDV-010、03:54 MIDE-850、04:01 MIDE-709、04:07 SSNI-356、05:53 MIDE-489）都卡在發布前檢查的 `tests/performer-encyclopedia.test.mjs` 第 31 個測試「encyclopedia index path leaves ordinary performer decisions intact」：`assert.equal(person.public_work_count, 0)`（高橋聖子 5509）得到 `1 !== 0`。這 6 部都是高橋聖子的作品，發布時她的公開作品數從 0 變 1，測試就紅，程式不推 main，並把該頁退回 draft 待修、存進 `refs/notes/cc18-checkpoints/<id>`。另外 2 次（04:45 MKMP-768、06:02 PRED-888）是已推上 main 之後，等待 Cloudflare 部署的檢查逾時（`page_http_404`），兩頁其實已在 main，正式站也回 200。
+- **根本原因：** 坑 25 修美谷朱音（30368）時，只把 30368 改成查下限，卻替 5509 留了一行「目前仍無已發布頁，查恰好 0 部」。發布前檢查是拿「main＋正在發布的那一部」來跑測試，所以只要佇列裡輪到高橋聖子的作品，這行必紅。不是產生作品或女優目錄的程式有 bug：模擬把這 6 部各自設為已發布後，5509 的 `public_work_count` 都是 1，且等於她的公開作品清單長度。
+- **現在怎麼擋：** 已有程式擋。本 PR 刪掉 5509 寫死 0 的那行，改成只查下限；並對每一份已核實百科檢查：仍走百科索引決策（`INDEX_READY`／`HAS_VERIFIED_ENCYCLOPEDIA`），且 `public_work_count` 等於 `public_works.length`（數字和清單對不上才是程式 bug）。新增 `tests/encyclopedia-work-count-guard.test.mjs`，掃描百科測試原始碼，只要出現用 `equal`／`strictEqual`／`deepEqual` 把 `public_work_count` 或 `on_site_codes.length` 比對成確切數字就失敗；這個 guard 已加進 `npm run localization:test`（GitHub CI）與 `scripts/publish/process-d1-one.mjs` 的發布前檢查。
+- **還缺什麼：** guard 只看百科測試檔，其他測試檔若寫死作品數不會被它抓到。失敗後存下的 checkpoint 會保留「退回 draft」的狀態，補跑時靠 D1 已完成的 editorial 重新核可（`rehydrate-completed`）；補跑仍須照原本流程逐部派 Content pipeline（stage=end-to-end），且要等本修正合併後。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

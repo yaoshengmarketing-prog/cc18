@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-805",
+  "review_sha256": "837d2ba7e3e7910b76f04e6d57543748dd876d4cf4c6bf6e52ba341f5301ec91",
+  "selected_thesis": "本作的選片線索是就職疲憊的大學生走進秘密按摩店後，公開簡介所設定的人物反差；MIDA-844 則以面向觀看者的主觀視角、五套造型與自慰支援為主軸。",
+  "title_basis": {
+    "performer": "井上もも",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "井上もも",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "井上桃",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "井上もも",
+    "presentation_feature": "井上桃",
+    "editorial_judgment": "用公開簡介比較同演員兩部作品的情境起點，並分清官方發售、配信與來源檔日期，以及 DVD 和配信版片長。",
+    "source_keywords": [
+      "井上もも",
+      "井上桃",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介設定一位因就職活動疲憊的大學生造訪秘密按摩店，宣傳重點是私下身分與情境反差。",
+      "supports": "本作以人物處境和按摩店情境作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-844 的已提供來源簡介主打主觀視角、五套造型與自慰支援；程式掃描確認本站已有其評析頁。",
+      "supports": "兩部同由井上もも演出，但可按故事情境或面向觀看者的造型企劃做選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 2026-10-06 發售、DVD 版 120 分鐘、導演きとるね川口；FANZA 公開前端資料列 2026-10-02 開始配信、配信版 125 分鐘。",
+      "supports": "日期須按類型、片長須按版本分列；兩版官方紀錄相差 5 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁未列系列；現有資料未提供可核對的前後作、FANZA 評價分數或官方章節表。",
+      "supports": "不建立系列順序，也不據此描述口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「井上桃」升為人物主要名稱，也未由「井上もも」推寫漢字名。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定 MIDA-844 是本作的前作或後作。",
+    "未依宣傳文案推論實際畫面、聲音、演出品質或觀眾評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

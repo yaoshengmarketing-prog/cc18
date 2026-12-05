@@ -1,0 +1,57 @@
+{
+  "schema_version": 2,
+  "id": "MIDV-231",
+  "checked_at": "2026-12-05T05:11:25.152Z",
+  "review_sha256": "70d0f20bcb7b8f2e5d14a3561db43c1d0ca52ea6118107490d303a30352bf2ce",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "title_lacks_source_core_concept",
+    "conditional_review_voice_observed",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals"
+  ],
+  "findings": [
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "conditional_review_voice_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "MIDV-231 由神宮寺奈緒演出，MOODYZ 官方署名為神宮寺ナオ。寫作前的問題是：同樣由她演出，本作與本站其他婚姻題材作品，差在夫妻關係的哪個起點？本作來源簡介的答案是結婚十年的夫妻逐漸疏遠，雖同住一處，彼此相處時間卻越來越少；文案也交代雙方各有婚外關係，丈夫仍希望有機會重"
+        }
+      ]
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

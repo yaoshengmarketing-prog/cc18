@@ -1,22 +1,30 @@
 {
   "schema_version": 2,
   "id": "DSOD-074",
-  "checked_at": "2026-09-21T17:16:44.787Z",
-  "review_sha256": "c5552c0405ebbc7f9b97f22bf188fa0c9ec2ee58ec226c96e20cd3f64f991225",
+  "checked_at": "2026-12-04T05:54:01.326Z",
+  "review_sha256": "a1609759ac13ebf5c2c5caef194cef3081bdf6a22a83e67a70b404aaf33e21a6",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "untraceable_title_signal",
     "missing_decision_value",
     "body_lacks_source_adult_vocabulary",
-    "source_core_concept_not_developed",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "missing_quick_decision",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
+    {
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "missing_decision_value",
       "scope": "PASS_WITH_NOTES"
@@ -27,7 +35,12 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "source_core_concept_not_developed",
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -37,20 +50,28 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "missing_quick_decision",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 8,
     "evidence_items": 9,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }

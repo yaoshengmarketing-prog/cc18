@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FSDSS-686",
+  "review_sha256": "8794a093125044b7faa8abc7f5e52d4ff4e4f63d6dd401698cef6152cd86e6c4",
+  "selected_thesis": "本作的可辨識線索是公開標題所寫的「開始前五秒仍在社群平台直播」；同演員的 FSDSS-789 則以診所接待與院長、護理師分工建立情境。兩者適合不同的設定偏好，公開文案不足以比較成片表現。",
+  "title_basis": {
+    "performer": "深田詠美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "深田詠美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "AV初的限界羞恥",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "深田詠美",
+    "presentation_feature": "AV初的限界羞恥",
+    "editorial_judgment": "從公開標題的直播截止時點切入，對照同演員診所企劃的人物分工；只比較事前可核對的設定，不推論實際呈現。",
+    "source_keywords": [
+      "深田詠美",
+      "AV初的限界羞恥",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開日文標題及提供的來源簡介均以社群直播延續至成人情節開始前五秒為企劃前提。",
+      "supports": "以直播截止時點作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FSDSS-789 的已發布評析及提供的來源簡介記載免預約診所、院長與護理師的角色設定。",
+      "supports": "比較兩部同演員作品的人物與情境前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日及配信開始日均為 2023-11-09，配信版片長為 120 分鐘，導演為梁井一；官方系列欄未列。",
+      "supports": "分別交代日期類型、版本片長及官方身分欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "來源文案提及的粉絲數與觀看者反應未另獲核對，不作人物經歷或觀眾評價。",
+    "不從宣傳形容推論實際畫面、演出效果或影片品質。",
+    "不以番號或同片商關係推定系列及前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

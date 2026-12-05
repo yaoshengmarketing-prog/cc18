@@ -38,14 +38,27 @@ test('encyclopedia index path leaves ordinary performer decisions intact', async
   assert.ok(Number.isInteger(mikami.public_work_count) && mikami.public_work_count >= 0);
   assert.equal(mikami.index_decision, 'INDEX_READY');
   assert.equal(mikami.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
-  // 美谷朱音（30368）已有本站發布頁（HMN-746、HMN-634、HMN-506 等），作品數會隨新發布增加，不可寫死。
-  // 高橋聖子（5509）目前仍無已發布頁。有已核實百科時，作品數量不論是 0 還是多部，索引決策都要維持 INDEX_READY。
+  // 已核實百科的女優，公開作品數會隨新發布增加（美谷朱音 30368 已有 HMN-746、HMN-634、HMN-506 等；
+  // 高橋聖子 5509 的 MIDV-099、MIDV-010、MIDE-850、MIDE-709、SSNI-356、MIDE-489 也在發布佇列中）。
+  // 作品數只能查下限，不可寫死確切數字；有已核實百科時，作品數量不論是 0 還是多部，索引決策都要維持 INDEX_READY。
   for (const [id, minCount] of [[30368, 2], [5509, 0]]) {
     const person = catalog.performers.find((item) => item.stable_performer_id === `cc18.tv:actor:${id}`);
     assert.ok(Number.isInteger(person.public_work_count) && person.public_work_count >= minCount, `actor ${id} public_work_count`);
-    if (id === 5509) assert.equal(person.public_work_count, 0);
     assert.equal(person.index_decision, 'INDEX_READY');
     assert.equal(person.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA');
+  }
+  // 每一份已核實百科都要走百科索引決策，且作品數必須等於該女優實際公開作品清單的長度
+  // （作品數若和清單對不上，才是產生目錄的程式有 bug）。
+  const encyclopedias = await loadPerformerEncyclopedias();
+  assert.ok(encyclopedias.length >= 10);
+  for (const record of encyclopedias) {
+    const person = catalog.performers.find((item) => item.stable_performer_id === record.stable_performer_id);
+    assert.ok(person, `${record.stable_performer_id} missing from performer catalog`);
+    assert.ok(person.encyclopedia, `${record.stable_performer_id} lost its verified encyclopedia`);
+    assert.equal(person.index_decision, 'INDEX_READY', record.stable_performer_id);
+    assert.equal(person.index_reason, 'HAS_VERIFIED_ENCYCLOPEDIA', record.stable_performer_id);
+    assert.ok(Number.isInteger(person.public_work_count) && person.public_work_count >= 0, record.stable_performer_id);
+    assert.equal(person.public_work_count, person.public_works.length, `${record.stable_performer_id}: public_work_count differs from public_works`);
   }
   for (const person of catalog.performers.filter((item) => !item.encyclopedia)) {
     assert.deepEqual({decision: person.index_decision, reason: person.index_reason}, performerIndexDecision(person.public_work_count));

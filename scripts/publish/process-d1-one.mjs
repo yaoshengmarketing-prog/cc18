@@ -99,7 +99,7 @@ try {
   await run(process.execPath, [resolve(root, 'scripts/validate-exclusions-postbuild.mjs')]);
   await run(process.execPath, [resolve(root, 'scripts/validate-performer-encyclopedia-postbuild.mjs')]);
   await run(process.execPath, ['--test', resolve(root, 'tests/catalog-search-v1.test.mjs')]);
-  await run(process.execPath, ['--test', resolve(root, 'tests/performer-localization.test.mjs'), resolve(root, 'tests/performer-catalog.test.mjs'), resolve(root, 'tests/performer-encyclopedia.test.mjs')]);
+  await run(process.execPath, ['--test', resolve(root, 'tests/performer-localization.test.mjs'), resolve(root, 'tests/performer-catalog.test.mjs'), resolve(root, 'tests/performer-encyclopedia.test.mjs'), resolve(root, 'tests/encyclopedia-work-count-guard.test.mjs')]);
 
   const heroPath = frontmatterValue(review, 'heroUrl');
   const videoPath = frontmatterValue(review, 'videoUrl');

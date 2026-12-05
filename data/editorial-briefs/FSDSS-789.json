@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "id": "FSDSS-789",
+  "generated_at": "2026-12-04T22:04:51.970Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FSDSS-789.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "深田詠美",
+    "premise": "作品以「深田詠美」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「深田詠美」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "深田詠美",
+      "深田詠美"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的選片線索只是女醫師與護理師造型，還是診所接待與治療設定？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=AITY9qitf8r&cat=19",
+      "supports": "來源檔記錄深田詠美、FALENO、女醫師與護士標籤，以及以免預約泌尿器科診所為中心的簡介；本次未開啟該頁，依已核對的來源快照引用。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 5 日已核對官方發售日、配信開始日、配信版片長、導演、廠牌及演員日文署名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1fsdss00789",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從診所接待設定辨認本作，而非只按職業標籤選片",
+    "釐清官方日期、來源檔日期與配信版片長",
+    "深田詠美的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介把免預約的泌尿器科診所與角色分工放在中心；想選診所情境的讀者可據此辨認本作，但不能把宣傳中的治療說法當成醫療資訊。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "深田詠美",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "深田詠美的免預約泌尿器科診所",
+  "display_short_title": "免預約泌尿器科診所",
+  "title": "從診所接待設定選片",
+  "seo_title": "FSDSS-789 深田詠美｜診所設定選片評析",
+  "social_title": "深田詠美的診所設定：FSDSS-789 怎麼選",
+  "short_review": "FSDSS-789 以深田詠美扮演診所院長、護理師參與的免預約診所設定為選片線索。來源標籤指出職業角色，簡介則補足接待與治療的企劃前提。",
+  "editorial_angle": "比較來源標籤與簡介提供的資訊：前者指出女醫師、護士，後者交代為何兩種角色同在診所設定中；據此說明適合與不適合的選片需求。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以免預約診所及院長、護理師的治療設定為主軸",
+      "supports": "本作可依診所情境辨認；文案中的治療說法僅屬作品設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有女醫師與護士",
+      "supports": "職業標籤能提示角色，單看標籤無法得知免預約診所的企劃前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日、配信版片長及導演",
+      "supports": "版本與日期資料可分別列示，不能用來源檔日期替代官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的站內掃描結果沒有其他已發布的同演員評析",
+      "supports": "目前無法提供同演員站內作品的具體設定比較或作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把診所文案當成真實醫療療效。",
+    "未推論影片章節、實際呈現或演出品質。",
+    "未推定官方系列、前後作或同演員其他站內作品。",
+    "未補寫 FANZA 評分、評論或片商作品頁網址。"
+  ],
+  "decision_guide": {
+    "thesis": "想找有明確診所接待前提、並由院長與護理師構成角色分工的題材，可考慮本作；若需要真實醫療資訊或已核實的章節與口碑資料，現有材料無法滿足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以免預約泌尿器科診所及角色分工介紹作品；實際呈現方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "偏好診所角色扮演，且想先確認設定前提的讀者。",
+      "想區分職業標籤與完整企劃設定後再選片的讀者。"
+    ],
+    "audience_not_for": [
+      "尋找真實勃起障礙治療資訊的讀者；作品文案不是醫療建議。",
+      "必須先看官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "女醫師與護士標籤之外，簡介還提供什麼設定？",
+      "官方日期與來源檔日期應如何區分？",
+      "目前有哪些可核對的版本及評價資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部作品的選片線索",
+      "body": "FSDSS-789 是 FALENO 推出的深田詠美作品；FANZA 核對到的日文演員署名為深田えいみ。來源簡介將「不需預約的深田泌尿器科診所」設為前提，由深田院長與護理師構成角色分工。這回答了選片時的一個問題：它的線索不止是女醫師、護士兩個職業標籤，還包括患者前往診所接受所謂治療的企劃設定。簡介使用的療效語句是作品宣傳說法，不能當成真實醫療資訊。"
+    },
+    {
+      "heading": "標籤能說明什麼",
+      "body": "來源標籤中的「女醫師」「護士」有助於辨認角色類型，卻沒有交代為何兩種角色同時出現；免預約診所及院長主導的前提要看來源簡介才能知道。若想找有診所接待理由與角色分工的題材，本作比單靠職業標籤更容易確認是否合意。若只想依章節挑選，官方章節表尚無紀錄，不能把簡介列出的治療項目寫成影片分段。片商官網本次未能讀取，官方簡介尚無可核對紀錄；上述設定來自本站來源檔的簡介快照。完整來源標籤見作品資料區。"
+    },
+    {
+      "heading": "日期、版本與作品關係",
+      "body": "FANZA 公開前端資料列官方發售日為 2024 年 8 月 22 日，官方配信開始日也為 2024 年 8 月 22 日；兩者雖同日，仍是不同日期類型。本站來源檔另記 2024 年 7 月 16 日，來源檔日期類型尚未核實，不能將它改稱官方發售日或配信開始日。配信版片長為 118 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄。FANZA 品番為 1fsdss00789，廠牌為 FALENO star，導演為 NABE。系列在官方頁未列；前後作尚無紀錄，不能依番號推算。經本站已發布評析掃描，目前本站沒有其他已發布的同演員評析頁，因此也沒有可據以比較設定的同演員站內作品連結。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "偏好醫療場所角色扮演，並希望作品先給出接待理由與院長、護理師分工的讀者，可從這部的公開設定開始判斷。若需要可信的醫療指引，作品宣傳中的治療說法不適合作為依據；若選片必須先掌握章節安排或既有觀眾口碑，官方章節表、FANZA 評價分數及評論目前都尚無紀錄。女優官方 X 也尚無紀錄。本次沒有觀看影片內容，無法評述實際呈現。"
+    },
+    {
+      "heading": "常見問題與出處",
+      "body": "**為何來源檔與官方日期不同？** 來源檔記的是 2024 年 7 月 16 日，但日期類型尚未核實；FANZA 分別記錄官方發售日與官方配信開始日，兩者均為 2024 年 8 月 22 日，不應互相覆蓋。\n\n**可以和深田詠美的其他站內評析比較嗎？** 目前本站沒有其他已發布的同演員評析頁，故尚無可核對的站內設定對照。\n\n**有章節或評價可參考嗎？** 官方章節表、FANZA 評價分數及評論均尚無紀錄。\n\n官方日期、配信版片長、導演、廠牌與日文署名依 2026 年 12 月 5 日核對的 FANZA 公開前端資料；正版連結：[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fsdss00789)。[本站來源頁](https://cc18.tv/player.php?uuid=AITY9qitf8r&cat=19)供核對來源檔，並非片商官網；本次未開啟該頁。片商作品頁本次未能讀取，故尚無可列出的已核對片商作品連結。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7c8b44809204612373948e91db111c7d1e5de7ed9ce743165ad92ec8c0e07ff2",
+    "response_sha256": "2a9047e6126744a3be507581542b0b628e6dc279eb39fb4354917a6d9398ff47",
+    "research_input_sha256": "ebb5fadbf7e7bc6053156cd09593a0ecaac36ae079b023b84db102d8bdecc03d",
+    "official_facts_sha256": "449d3448b6a25108d0104b25f5f842b1ce2fca1121404b321362152813080c81",
+    "official_listings_sha256": "725e8fa82ca055634e5e6c7e08108242bf6cbac1c6a9552ecb9d3b6bedef17ab",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "ADN-810",
+  "review_sha256": "e4a4f1102872112682b7dd79ffdd1422442dd0c6200590713cfa136aa8962fd1",
+  "selected_thesis": "本作較有辨識力的選片線索，是來源簡介所寫的關係轉折：男主角原本單戀已有男友的學姊，後來兩人在她畢業前建立有限期的親密約定。官方標籤只能概括劇情類型，無法交代這層關係與時間限制。",
+  "title_basis": {
+    "performer": "天宮花南",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天宮花南",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "天宮花南",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用來源簡介回答官方「大人のドラマ」標籤沒有說清楚的問題：兩人的關係如何改變，以及畢業期限為何影響選片。",
+    "source_keywords": [
+      "天宮花南",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介寫明男主角在大學研究室感到孤單、喜歡上主動與他交談的天宮學姊，而她已有男友。",
+      "supports": "交代約定形成前的單戀與既有伴侶關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介將學姊求職結束後的邀約，以及畢業前建立的親密約定，作為後續故事前提。",
+      "supports": "時間限制與關係轉折比單一題材標籤更能區分本作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列出「大人のドラマ」、導演きとるね川口、官方發售日與 DVD 版資料；FANZA 公開前端另列配信開始日及配信版資料。",
+      "supports": "官方標籤與不同版本資料可核對，但不能據此推斷成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "把來源簡介中的對話當作已聽見的影片台詞",
+    "推測演員的真實經歷或私生活",
+    "依官方標籤推斷實際敘事節奏、演出或畫面",
+    "將沒有核對依據的作品稱為前作、後作或同系列"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

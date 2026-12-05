@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-967",
+  "review_sha256": "612e79c53a0d4c883d8d77cc1b102416fccf7f527747eb350e3b3d839f05692c",
+  "selected_thesis": "公開簡介先建立概念咖啡廳店員與常客交往的關係，再以女友擔心對方出軌，帶出每日更換角色扮演服裝的安排；選片時應把人物動機與造型題材一起看。",
+  "title_basis": {
+    "performer": "堀北桃愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "堀北桃愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "堀北桃愛",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "用簡介中的交往起點與女友動機，說明本作的換裝設定；另把發售、配信、來源檔日期及不同版本片長分開核對。",
+    "source_keywords": [
+      "堀北桃愛",
+      "角色扮演",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介交代概念咖啡廳店員與常客交往，女友因擔心對方出軌而決定每日換裝。",
+      "supports": "本作的角色扮演服裝有明確的人物關係與動機，可作為選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日、DVD 版片長、導演及演員，系列欄未列。",
+      "supports": "作品身分、實體版本資料與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "將配信資料與官方發售日、DVD 版片長分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析的同演員掃描結果為空。",
+      "supports": "目前本站沒有其他已發布的同演員評析頁，無從建立站內作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論服裝實際出現的順序、畫面呈現或演出表現。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未用品番推定前作、後作或官方系列。",
+    "未依宣傳文案推論成片品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

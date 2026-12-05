@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "MIDE-709",
+  "review_sha256": "2e3c97dcf7cf54073e87b59c7ad812a2c1649baa7cbaa9bb3310bf74da9efcf5",
+  "selected_thesis": "本作的辨識點是職場上下級關係、錯過末班車、同房與女上司已有婚約這幾項條件同時成立；讀者可據此判斷是否想看帶有婚約衝突的外遇設定。",
+  "title_basis": {
+    "performer": "高橋聖子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "高橋聖子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "末班車",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高橋聖子",
+    "presentation_feature": "末班車",
+    "editorial_judgment": "以末班車造成的同房安排為入口，說清女上司身分與既有婚約各自帶來的選片差異，並分辨三種日期及不同版本片長。",
+    "source_keywords": [
+      "高橋聖子",
+      "末班車",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出女上司、錯過末班車、旅館同房與婚約。",
+      "supports": "職場關係只是人物起點；婚約與臨時同房共同構成本作的具體設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日為 2019 年 12 月 1 日，DVD 與 Blu-ray 版各 150 分鐘。",
+      "supports": "實體版本資料須與配信版分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日為 2019 年 11 月 23 日、配信版為 146 分鐘。",
+      "supports": "配信日期與片長不能代替官方發售日或實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁未列導演與系列；本站掃描結果沒有其他已發布的同演員評析。",
+      "supports": "不指定前後作，也不建立缺乏依據的同演員站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的畫面、聲音、台詞、節奏或演出品質。",
+    "未以相近番號或題材推定官方系列及前後作。",
+    "未補寫 FANZA 評分、評論、章節或其他同演員作品。",
+    "未將來源檔日期推定為發售日或配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
