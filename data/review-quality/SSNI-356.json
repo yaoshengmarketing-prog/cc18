@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "SSNI-356",
+  "review_sha256": "c338d5715825385134fa112285ec74f874db62dee0e129d1b2325890303f07a0",
+  "selected_thesis": "本作可確認的辨識點是高橋聖子出演、隸屬官方所列系列，以及標題標示的連續企劃形式；公開資料不足以支持劇情或實際節奏的比較。",
+  "title_basis": {
+    "performer": "高橋聖子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "高橋聖子",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "交わる体液、濃密セックス",
+        "source_field": "series"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高橋聖子",
+    "presentation_feature": "交わる体液、濃密セックス",
+    "editorial_judgment": "把官方系列、標題宣傳與版本資料分開讀，讓讀者知道哪些選片線索已核實、哪些仍無法判斷。",
+    "source_keywords": [
+      "高橋聖子",
+      "交わる体液、濃密セックス",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列高橋しょう子、導演紋℃及系列「交わる体液、濃密セックス」。",
+      "supports": "確認作品身分與系列歸屬，但不推定系列前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方原題標示十三連發特別企劃；本站來源簡介以感官宣傳語描述作品，未提供人物關係或故事起點。",
+      "supports": "按企劃形式選片有依據；劇情密度及影片分段無從確認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別提供 DVD、配信版的日期及片長。",
+      "supports": "各版本資料須分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果沒有其他同演員作品；FANZA 評分與官方章節表尚無紀錄。",
+      "supports": "不建立無根據的站內比較、口碑或章節判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把標題的「十三連發」當成已核實的官方章節數。",
+    "不從宣傳語推論演出品質、實際節奏或具體畫面。",
+    "不推定同系列前作、後作或同演員本站其他作品。",
+    "不編造 FANZA 分數、評論或人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-03T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}

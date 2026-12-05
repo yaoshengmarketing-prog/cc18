@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-046",
+  "review_sha256": "ca68c65596e1645188086ba32d835bba332fa4a350918110d9cc5e53d3155db3",
+  "selected_thesis": "本作的可辨識之處是兩位姊妹同時向同級生告白，以及公開簡介刻意安排的性格反差；選片時可依偏好的角色關係，與同演員其他作品區分。",
+  "title_basis": {
+    "performer": "椿莉香、白花にあ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椿莉香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "看起來純情的小憂鬱系妹妹",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "白花にあ",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椿莉香",
+    "presentation_feature": "看起來純情的小憂鬱系妹妹",
+    "editorial_judgment": "以姊妹各自的平日性格和共同告白，比較同演員作品的人物關係起點。",
+    "source_keywords": [
+      "椿莉香",
+      "看起來純情的小憂鬱系妹妹",
+      "白花にあ",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "兩位姊妹一位安靜、喜歡讀書，一位外向、擅長社交；兩人同時向同級生告白，文案以性格反差推進設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品資料",
+      "supports": "官方發售日為 2026-10-06，DVD 版片長為 120 分鐘，導演署名イナバール，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-10-02，配信版片長為 124 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的來源簡介與本站已發布評析",
+      "supports": "CAWB-032 的角色設定是女僕；HMN-931 從女裝入住女性合租屋開始，與本作的姊妹共同告白不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從宣傳文案推論影片品質、實際演出或觀看節奏。",
+    "不把來源標題中的翻譯別名升為演員主要名稱。",
+    "不依品番或同片商關係推定官方前作、後作或系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}

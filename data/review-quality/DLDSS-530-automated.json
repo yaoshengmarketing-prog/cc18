@@ -1,22 +1,59 @@
 {
   "schema_version": 2,
   "id": "DLDSS-530",
-  "checked_at": "2026-09-06T20:24:10.990Z",
-  "review_sha256": "506f43405e1b2febd6203119a07a43f7e3c3778a64c36acea196f24d9ab9e057",
+  "checked_at": "2026-12-04T05:54:02.081Z",
+  "review_sha256": "2fce18227ccad16d8be8760b4526fca55ee297d02d543913734f3acccb7c8fc0",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "untraceable_title_signal",
+    "formulaic_pivot_observed",
     "body_lacks_source_adult_vocabulary",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "missing_quick_decision",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "敘事起點不是陌生人衝突，而是兒子帶女友回家時的親屬關係失衡；來源的「熟女」標籤並沒有說出這層三方張力。"
+        }
+      ]
+    },
+    {
       "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -26,20 +63,28 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "missing_quick_decision",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 9,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 1
   }
 }

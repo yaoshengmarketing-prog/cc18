@@ -6,6 +6,13 @@
   "label": null,
   "links": [
     {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1472instv00742",
+      "checked_at": "2026-12-04",
+      "opened": true,
+      "via": "公開前端 GraphQL（台灣 IP）"
+    },
+    {
       "label": "本站來源頁",
       "url": "https://cc18.tv/player.php?uuid=7IA5nYfAZ3y&cat=19",
       "checked_at": "2026-12-04",
@@ -27,10 +34,23 @@
   "same_actress_on_site": [],
   "japan_ip": {
     "id": "INSTV-742",
-    "reason": "missing:dates,runtimes",
+    "reason": "resolved:dates,runtimes found via FANZA GraphQL (Taiwan IP) with vendor-prefix cid",
     "checked_at": "2026-12-04",
     "budget_known": true,
     "remaining_usd": 4.75,
-    "queued": true
+    "queued": false
+  },
+  "fanza_delivery": {
+    "cid": "h_1472instv00742",
+    "title_ja": "ワイのセフレちゃん 無口で無表情ちょっと不安になっちゃうマゾ地雷系女子といちゃラブSEX しおりちゃん22歳",
+    "distribution_start": "2026-11-25",
+    "official_release": "2026-11-25",
+    "duration_seconds": 4764,
+    "minutes": 79,
+    "checked_at": "2026-12-04",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=h_1472instv00742",
+    "via": "FANZA 公開前端 GraphQL（台灣 IP，第 4 包廠商前綴候選）",
+    "identity_check": "catalogCodeMatchesWork 與 factsAlignWithSiteWork 皆通過；FANZA 日期（日本時間）與本站來源檔日期相同",
+    "written_to_official_facts_runtime": true
   }
 }

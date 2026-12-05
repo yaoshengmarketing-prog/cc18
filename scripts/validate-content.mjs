@@ -6,6 +6,7 @@ import {buildPerformerLocalizationMap} from '../src/lib/performer-localization-p
 import {validatePerformerIdentity} from '../src/lib/performer-identity.mjs';
 import {autoExclusionDecision, jaccard, selectionIssues, selectionStart, shingles} from './editorial/lib/selection-gate.mjs';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
+import {bodyAfterFrontmatter, findSourceDateTypeInferences} from './editorial/lib/source-date-type-inference.mjs';
 
 const root = new URL('../', import.meta.url);
 const readJson = async (relative) => JSON.parse(await readFile(new URL(relative, root), 'utf8'));
@@ -63,6 +64,11 @@ for (const record of published) {
 
   if (scalar(yaml, 'id') !== record.id) throw new Error(`${record.id}: frontmatter ID mismatch`);
   if (scalar(yaml, 'sourceTitle') !== source.title) throw new Error(`${record.id}: sourceTitle must exactly match the source record`);
+
+  for (const issue of findSourceDateTypeInferences(bodyAfterFrontmatter(markdown))) {
+    blockers.push({id: record.id, code: 'SOURCE_DATE_TYPE_INFERENCE', detail: issue.excerpt});
+  }
+
 
   const seoTitle = scalar(yaml, 'seoTitle') ?? '';
   const displayTitle = scalar(yaml, 'title') ?? '';
