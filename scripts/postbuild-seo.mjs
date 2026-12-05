@@ -35,6 +35,20 @@ export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
   '涼森れむ',
   '一色さら',
   '八掛海',
+  '釋愛麗絲',
+  '神喜美亞',
+  '女神純',
+  '宮西光',
+  '百永紗里奈',
+  '雛形美久琉',
+  '月野霞',
+  '及川美櫻',
+  '蜜戀乃葉',
+  '佐佐倉日和',
+  '渡部穗乃',
+  '胡桃櫻',
+  '綾瀨琴音',
+  '初美菜乃花',
 ];
 
 export const FORBIDDEN_SCHEMA_ALTERNATE_NAMES = [
