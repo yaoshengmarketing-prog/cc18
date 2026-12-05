@@ -59,6 +59,8 @@ test('publisher builds exact first-publish projections before validation and com
   const encyclopedia = source.indexOf('validate-performer-encyclopedia-postbuild.mjs');
   const catalogTest = source.indexOf('tests/catalog-search-v1.test.mjs');
   const localizationTest = source.indexOf('tests/performer-encyclopedia.test.mjs');
+  const officialFacts = source.indexOf('tests/body-runtime-alignment.test.mjs');
+  const presentationTest = source.indexOf('tests/search-content-presentation-complete.test.mjs');
   const gitAdd = source.indexOf("await run('git', ['add'");
   assert.ok(masterWrite >= 0 && masterWrite < astroBuild);
   assert.ok(astroBuild < masterCheck && masterCheck < gitAdd);
@@ -67,6 +69,8 @@ test('publisher builds exact first-publish projections before validation and com
   assert.ok(encyclopedia > movieCards && encyclopedia < gitAdd);
   assert.ok(catalogTest > encyclopedia && catalogTest < gitAdd);
   assert.ok(localizationTest > catalogTest && localizationTest < gitAdd);
+  assert.ok(officialFacts > localizationTest && officialFacts < gitAdd);
+  assert.ok(presentationTest > officialFacts && presentationTest < gitAdd);
   assert.match(source, /job\?\.status === 'failed'[\s\S]*requeueFailedPublish/u);
   assert.match(source, /holdPublishForRepair/);
   assert.match(source, /publishedToMain/);
