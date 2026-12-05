@@ -78,4 +78,4 @@ FANZA [配信版商品頁](https://video.dmm.co.jp/av/content/?id=pppe00292)對�
 正版資料可查 [OPPAI 官方作品頁](https://oppai-av.com/works/detail/PPPE292)、[OPPAI 官方女優頁](https://oppai-av.com/actress/detail/471822)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=pppe00292)。
 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pppe292/)的網址取自 OPPAI 作品頁的購買連結，本次未打開該 DVD 頁，故不引用其其他欄位。
 本站[來源頁](https://cc18.tv/player.php?uuid=qksvqg6_t3v&cat=19)供核對原始紀錄，並非片商官網。
-官方欄位依 OPPAI 作品頁與 FANZA 公開前端資料核對，日期為 2026 年 12 月 4 日；本文也使用題供的來源資料快照，本次沒有觀看影片內容。
+官方欄位依 OPPAI 作品頁與 FANZA 公開前端資料核對，日期為 2026 年 12 月 4 日；本文也使用本站來源檔提供的來源資料快照，本次沒有觀看影片內容。
