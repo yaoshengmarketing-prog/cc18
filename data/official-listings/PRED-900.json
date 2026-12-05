@@ -1,24 +1,115 @@
 {
   "schema_version": 1,
   "id": "PRED-900",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-05",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "エレガンス",
+    "source_url": "https://premium-beauty.com/works/detail/PRED900",
+    "checked_at": "2026-12-05",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=pred00900",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-05",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "PREMIUM 官方作品頁",
+      "url": "https://premium-beauty.com/works/detail/PRED900",
+      "checked_at": "2026-12-05",
+      "opened": true
+    },
+    {
+      "label": "PREMIUM 官方女優頁",
+      "url": "https://premium-beauty.com/actress/detail/860975",
+      "checked_at": "2026-12-05",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pred900/",
+      "checked_at": "2026-12-05",
+      "opened": false,
+      "listed_on": "https://premium-beauty.com/works/detail/PRED900",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=eqfjG6kkQ2e&cat=19",
+      "checked_at": "2026-12-05",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "pred00900",
-    "distribution_start": "2026-10-16",
-    "official_release": "2026-10-20",
-    "minutes": 122,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=pred00900",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-05"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-05"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "GVH-895",
+      "title": "GVH-895｜同樣是失去掌控，這次衝突從校園權勢開始",
+      "path": "/works/gvh-895/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "NSODN-023",
+      "title": "NSODN-023 久和原聖羅等｜三姊妹的生計困境選片評析",
+      "path": "/works/nsodn-023/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "PRED-899",
+      "title": "PRED-899 幸村泉希｜同窗會選片評析",
+      "path": "/works/pred-899/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "PRED-909",
+      "title": "教學企劃與婚姻劇情，該怎麼選？",
+      "path": "/works/pred-909/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "SAME-230",
+      "title": "SAME-230｜被迫藏匿逃犯，紗季的困境從求救無門開始",
+      "path": "/works/same-230/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "SNOS-358",
+      "title": "SNOS-358 三田真鈴等｜酒店紀錄企劃選片評析",
+      "path": "/works/snos-358/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-05"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-05"
   }
 }
