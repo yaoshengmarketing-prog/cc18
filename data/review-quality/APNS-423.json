@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "APNS-423",
+  "review_sha256": "dab78ec5e6488db51d688b104afa401c1e4866c2de2876e2ff0aef6bc1b10a37",
+  "selected_thesis": "來源簡介以獨自在家、鄰居來訪及其後加入的其他鄰居建立人物關係；想看這類帶有侵犯情境的劇情設定，可據此辨識本作，無法接受該設定的讀者則應避開。",
+  "title_basis": {
+    "performer": "佐野葉月",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "佐野葉月",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "中年チ〇ポ偏愛女学生",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "佐野葉月",
+    "presentation_feature": "中年チ〇ポ偏愛女学生",
+    "editorial_judgment": "以來源簡介中的鄰居來訪及侵犯情境，說明本作的選片理由與避開理由，並分清官方日期和配信版片長。",
+    "source_keywords": [
+      "佐野葉月",
+      "中年チ〇ポ偏愛女学生",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以獨自在家、鄰居來訪及其他鄰居加入串起情節。",
+      "supports": "本作的辨識重點是人物關係的轉折，讀者可依自己能否接受侵犯情境選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料分列官方發售日 2026-10-13、官方配信開始日 2026-10-10，以及配信版 117 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演那須之浩與系列名稱；本站掃描未找到其他已發布的同演員評析。",
+      "supports": "可交代作品身分，但目前無從建立站內同演員比較或系列前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員真實經歷或角色年齡。",
+    "未把來源簡介當作已觀看的畫面、聲音、台詞或演出評價。",
+    "未推定系列前後作、DVD 片長、官方評分或章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
