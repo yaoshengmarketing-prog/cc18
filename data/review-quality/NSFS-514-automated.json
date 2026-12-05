@@ -1,28 +1,46 @@
 {
   "schema_version": 2,
   "id": "NSFS-514",
-  "checked_at": "2026-09-23T11:49:53.133Z",
-  "review_sha256": "61cb907100b89ccabb48e22b559f1e54a279a1d5cf58d02b259e9faa34b408e3",
+  "checked_at": "2026-12-05T08:15:13.536Z",
+  "review_sha256": "98d3c0cff754a93d1040ac2081e5b32ebc130cb747f8a14c0bfa27b8df4b561a",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
     "missing_decision_value",
     "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
     "source_core_concept_not_developed",
     "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
+    {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "missing_decision_value",
       "scope": "PASS_WITH_NOTES"
     },
     {
       "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -37,11 +55,19 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
@@ -50,7 +76,7 @@
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 2
+    "search_questions": 2,
+    "recommendations": 0
   }
 }
