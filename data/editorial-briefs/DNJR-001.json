@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "DNJR-001",
+  "generated_at": "2026-12-05T16:05:31.852Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DNJR-001.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "佐佐木明希",
+    "premise": "作品以「佐佐木明希」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「佐佐木明希」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "佐佐木明希",
+      "佐佐木明希"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由佐佐木明希演出，本作與本站其他作品的設定有什麼可核對的差異，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已提供的 2026-12-06 核對紀錄：官方發售日、配信開始日、配信版片長、導演、片商與日文演員名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=dnjr00001",
+      "supports": "已提供的 FANZA 配信版商品頁核對紀錄與正版連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=6XeG0tM16bx&cat=19",
+      "supports": "已提供的本站來源檔快照：中文標題、簡介、日期與人物關係；本次未另行開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從語言主導與體液題材辨認本作，再與同演員的關係劇情比較。",
+    "分清官方發售日、配信開始日與來源檔日期，避免把三者當成同一種日期。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開資料集中在語言主導、體液與受支配關係的題材；想看舊戀人、職場反差或密室條件所推動的設定，可按同演員其他評析另選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "佐佐木明希",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "佐佐木明希｜語言主導與體液題材",
+  "display_short_title": "佐佐木明希的語言主導題材",
+  "title": "從公開設定辨認這部作品，怎麼與她的劇情作品選？",
+  "seo_title": "DNJR-001 佐佐木明希｜語言主導題材選片評析",
+  "social_title": "佐佐木明希這部語言主導題材，與她的劇情作品差在哪？",
+  "short_review": "本作的來源簡介以言語挑逗與體液題材為中心，官方日文題名另點出主觀視角與受支配關係。這些資料適合用來辨認題材，不能據此評斷實際呈現。",
+  "editorial_angle": "以公開文案中的題材重心，對照佐佐木明希其他作品明確的人物關係與情境設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介與官方日文題名均以言語、體液及受支配關係作為題材線索。",
+      "supports": "本作的選片重點可先放在題材偏好，而非推測未提供的人物劇情或實際演出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUY-845 的來源簡介寫舊戀人恢復記憶，女方已有新男友並準備結婚。",
+      "supports": "偏好既有感情關係與婚約轉折的讀者，有不同於本作題材重心的選項。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-135 的來源簡介以高溫密室及汗水等體液作為情境條件。",
+      "supports": "兩作都提及體液，但一部以密室溫度建立情境，本作則以言語與受支配關係作為辨識線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 FANZA 核對紀錄分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期須分別標示類型；片長須標示配信版，不能推作其他版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "實際畫面、聲音、台詞、演出表現及影片節奏。",
+    "未獲核對的 DVD、Blu-ray 片長與片商獨立作品頁。",
+    "官方系列、前作、後作與章節安排。",
+    "FANZA 評分、評論及作品口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想按言語主導、體液與受支配關係挑片，可先查本作；想看明確的戀人、職場或密室設定，可比較同演員其他作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以言語挑逗及體液題材介紹本作。",
+      "官方日文題名列有主觀視角與受支配關係的題材線索。",
+      "官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先確認佐佐木明希作品中，哪一部以言語主導和體液題材作為公開賣點的讀者。",
+      "想比較同演員作品的題材重心，再決定是否選擇受支配關係設定的讀者。"
+    ],
+    "audience_not_for": [
+      "想看舊戀人恢復記憶與婚約衝突的讀者；JUY-845 的來源設定更符合這項需求。",
+      "想以高溫密室作為主要情境條件挑片的讀者；MIKR-135 的來源簡介有較直接的對應。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "本作與佐佐木明希其他已發布評析的設定差在哪？",
+      "目前有沒有可核對的評價與官方章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部作品的選片線索",
+      "body": "DNJR-001 由犬/妄想族推出，出演者的本站名稱為佐佐木明希，官方日文署名為佐々木あき。來源簡介把言語挑逗與體液題材放在中心；官方日文題名還列出主觀視角及受支配關係。這些是讀者事前能核對的題材線索，並非對成片表現的評語。來源標籤另列角色扮演與 SM，但沒有交代具體角色身分或完整故事，不能僅憑標籤補出人物經歷。若你要找的是一段有明確戀人或職場關係起點的故事，本作目前的公開文字沒有提供相同程度的人物前提。"
+    },
+    {
+      "heading": "與佐佐木明希其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[JUY-845](/works/juy-845/)的來源簡介從舊戀人恢復記憶、女方已有新男友且準備結婚的關係衝突展開。想按感情關係的轉折挑片，可先看那一部；本作的來源簡介則集中在言語與體液題材。[MIKR-135](/works/mikr-135/)同樣提到體液，但它以高溫密室作為明確的情境條件；若密室設定是你的首要線索，它比本作更直接。[MFYD-218](/works/mfyd-218/)的來源設定是女上司在白天與夜晚的身分反差，適合想看職場角色關係的讀者。另可查[MIKR-055](/works/mikr-055/)的回歸定位、[MIKR-130](/works/mikr-130/)的替丈夫還債設定，以及[XMOM-51](/works/xmom-51/)目前可由標題辨認的題材線索。以上只比較各作已提供的公開設定，不以文案推斷哪部拍得更好。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 核對紀錄列官方發售日為 2019 年 5 月 7 日，官方配信開始日為 2019 年 5 月 5 日。本站來源檔日期原值是 2019 年 5 月 7 日；來源檔日期類型尚未核實，即使與官方發售日同日，也不能將兩個欄位合併解讀。配信版片長為 141 分鐘。DVD 版片長尚無紀錄；Blu-ray 版片長尚無紀錄。官方資料列導演為肉糞亭ハラ美，系列欄官方頁未列。官方續作或前後作關係尚無紀錄，不能由番號或題材推算。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此本文不將公開簡介改寫成影片分段。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "如果你想按言語主導、體液與受支配關係等公開設定篩選佐佐木明希的作品，本作有清楚的題材線索。若你更在意戀人抉擇、女上司的職場反差，或高溫密室這類具體情境，可以先查看上方對應的同演員評析。正版外連目前提供 FANZA 配信版商品頁；片商獨立作品頁尚無紀錄，FANZA DVD 商品頁也尚無紀錄。本站來源頁可供對照來源檔，並非片商官網。本次資料核對日為 2026 年 12 月 6 日，依據已提供的 FANZA 公開前端資料與本站來源快照；本次沒有觀看影片內容。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dnjr00001)；[本站來源頁](https://cc18.tv/player.php?uuid=6XeG0tM16bx&cat=19)。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三個日期？\n2019 年 5 月 7 日是官方發售日，2019 年 5 月 5 日是官方配信開始日；本站來源檔另記 2019 年 5 月 7 日，來源檔日期類型尚未核實。三者各有欄位意義，不應互相代替。\n\n### 想看同演員的劇情設定，該先查哪部？\n想看舊戀人與婚約的衝突，可查 [JUY-845](/works/juy-845/)；想看女上司的晝夜身分反差，可查 [MFYD-218](/works/mfyd-218/)。本作的公開文字以題材線索為主。\n\n### 有評價或章節資料可參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄；目前無法依這兩項資料比較口碑或列出分段。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "69f531b7f82ee0155a2de07d40ea5d021a26a2f6794627bc52bbedd214b7e433",
+    "response_sha256": "38da72b77082fc2608e4c8a25f0a4b2a396e40cb0c8daad4013f205ab1157c99",
+    "research_input_sha256": "dca63f42b58a0ee0959398c143567a7097f2311877ccc46a4453c8390c10837c",
+    "official_facts_sha256": "07cde787f0d5f488385eb4b126c1867a706c07ebfb07e3e29bd187e15839ab23",
+    "official_listings_sha256": "5bcd9867394f68c722d517c5acf5e076668395edd933b144d087db445aa9bb13",
+    "related_source_ids": [
+      "XMOM-51",
+      "MIKR-135",
+      "JUY-845",
+      "MIKR-055",
+      "MFYD-218",
+      "MIKR-130"
+    ]
+  }
+}
