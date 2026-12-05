@@ -1,45 +1,62 @@
 {
   "schema_version": 2,
   "id": "MIDA-853",
-  "checked_at": "2026-11-04T01:48:43.566Z",
-  "review_sha256": "365b82542f07c9acd2418a4cba87ea49258240b87ace687c24d9308a218990c1",
+  "checked_at": "2026-12-05T17:18:50.024Z",
+  "review_sha256": "2d63d91e16545ccf5990658a65a2877bff3c3faeb604b0592f526ad4ac8f23a3",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
-      "locations": [
-        {
-          "paragraph": 4,
-          "excerpt": "已知演出者是神宮寺奈緒，而來源文字強調的不是單一元素，而是笑容、性格、身體、色情度與相性的整體組合。這讓本作的包裝方式很明確：不是只賣一個標籤，而是把她放進「能否讓人墮落」的角色概念裡來看。如果你本來就會把演出者與企劃契合度當成首要條件，這部的方向算是相當直白。"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 7,
     "evidence_items": 6,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 5,
+    "search_questions": 3,
     "recommendations": 0
   }
 }
