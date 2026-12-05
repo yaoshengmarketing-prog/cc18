@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "STSK-246",
+  "review_sha256": "bdd46c4dca916610432c391c8cb2b86f0feb0f29057f104e910ef16f21088c01",
+  "selected_thesis": "來源簡介把處理客訴、四名客房服務員與非自願情境連在一起；選片時，這些設定比單看飯店或制服標籤更有辨識力。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "制服",
+        "source_field": "description"
+      },
+      {
+        "type": "series",
+        "value": "ホテルウーマン集団わいせつ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "窈窕",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "制服",
+    "presentation_feature": "ホテルウーマン集団わいせつ",
+    "editorial_judgment": "用客訴與客房服務工作的關係解讀來源簡介，說明其選片意義，同時區分已核對的官方版本資料與尚無紀錄的欄位。",
+    "source_keywords": [
+      "制服",
+      "ホテルウーマン集団わいせつ",
+      "高畫質",
+      "窈窕"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明飯店職員因處理客訴被叫來，並提到四名女性客房服務員。",
+      "supports": "本作的辨識點是客訴觸發的職場情境與多名角色，而非只有飯店或制服標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明示非自願情境。",
+      "supports": "適合與不適合的建議須清楚交代題材界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期按類型保留，片長只歸於配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列有系列名稱；本次關聯作品與同演員已發布評析的掃描結果均為空。",
+      "supports": "可交代系列身分，但沒有依據指定前後作或建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「11」推算為已核對的系列順序或前十部作品。",
+    "未推測演員姓名、導演、DVD 版資料、官方章節或 FANZA 評價。",
+    "未將來源簡介當作已讀的片商官方簡介，也未推論成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
