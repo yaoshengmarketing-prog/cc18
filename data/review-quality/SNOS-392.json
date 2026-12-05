@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-392",
+  "review_sha256": "95616efa8d2412220fc4876dc389dcaf647e7852c0987e7b252452450f054fea",
+  "selected_thesis": "本作的辨識點是婚約者與前任之間的關係衝突，以及文案明寫的非自願情境；SNOS-342 則以 M 覺醒與受制設定為主。兩部適合依人物關係與題材界線選擇，不能由宣傳措辭判斷成片品質。",
+  "title_basis": {
+    "performer": "金松季歩",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "金松季歩",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "從同窗會開始的背叛NTR",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "偶像設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "金松季歩",
+    "presentation_feature": "從同窗會開始的背叛NTR",
+    "editorial_judgment": "從公開簡介中的人物關係與非自願情境切入，對照同演員已發布作品的設定差異，並釐清日期和片長版本。",
+    "source_keywords": [
+      "金松季歩",
+      "從同窗會開始的背叛NTR",
+      "偶像設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定婚約者、同窗會、前任重逢，並描述酒精與藥物介入的非自願情境。",
+      "supports": "本作適合按關係衝突挑選；不適合避開非自願題材的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-342 的來源簡介以 M 覺醒、受制情境和「不需要劇本」作為宣傳重點。",
+      "supports": "兩部同演員作品可按敘事前提區分，不能將宣傳語當作演出事實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日及 DVD、Blu-ray 版片長；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期須分辨類型，片長須分辨版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列導演與系列；現有資料沒有官方章節表及 FANZA 評價紀錄。",
+      "supports": "不建立前後作、影片分段或口碑結論。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源中文標題中的譯名當作演員主要名稱。",
+    "不推測導演、官方系列、前後作或章節安排。",
+    "不將宣傳文案中的感受描述當成演員經歷、實際演出或觀看評價。",
+    "不推測 FANZA 分數、評論或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-04T16:00:00.000Z"
+}
