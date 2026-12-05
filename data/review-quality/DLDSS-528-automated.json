@@ -1,41 +1,58 @@
 {
   "schema_version": 2,
   "id": "DLDSS-528",
-  "checked_at": "2026-09-06T20:35:15.860Z",
-  "review_sha256": "385dc50f4fcedbc4fe2cef092fdd61a569d603919def2c4aec488af3445e29c8",
+  "checked_at": "2026-12-05T19:15:24.628Z",
+  "review_sha256": "83d4958cc02be14a6ba5832a7f6f3e02decf20ae085c325bcb9a5bfa6e106797",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "untraceable_title_signal",
     "body_lacks_source_adult_vocabulary",
-    "sitewide_reused_sentences",
-    "insufficient_sections",
-    "missing_creative_reconstruction_audit"
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "missing_creative_reconstruction_audit",
+    "insufficient_audience_fit"
   ],
   "findings": [
+    {
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "sitewide_reused_sentences",
+      "code": "title_lacks_primary_source_adult_topic",
       "scope": "PASS_WITH_NOTES",
-      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 6,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
