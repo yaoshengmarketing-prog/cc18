@@ -380,6 +380,13 @@
 - **現在怎麼擋：** 本機驗證必須用符合 lock 的安裝：在該 worktree 執行 npm ci，或只借用「已經用同一份 package-lock 做過 npm ci」的 node_modules。scripts/astro-build.mjs 開頭會跑 scripts/ops/assert-lockfile-install.mjs（npm run ops:assert-install），比對 top-level 套件版本；不符就停下來，並提示在此 worktree 執行 npm ci，不要借用其他專案或過期目錄的 node_modules。測試見 tests/ops-lockfile-install.test.mjs，已接入 data:test 與 workflow:test。
 - **還缺什麼：** 沒有把 package.json 裡的 latest 改成鎖死版本，之後若有人在主目錄跑 npm install，仍可能再把那份安裝升上去；只要不把那樣的 node_modules 借來用，驗證腳本會擋下。
 
+### 52. 無掛名題單仍要求「官方署名證據」，GPT 整批只好答「找不到」
+
+- **發生什麼：** 2026-12-07 站主已定新規則：官方優先；官方沒有就用非官方網站，一家來源即可、不必證實真假、多數決、另有說法。但第 05–07 批（45 題無掛名歸戶）題單開頭仍要求「必須附官方署名證據」，每題也問「是否有獨立官方署名證據」。GPT 依題單作答，45 題全寫「找不到」，其實公開網站可能已有女優歸屬。
+- **根本原因：** 題單產生腳本（`scripts/data/data-completeness-audit.mjs` 的深挖清單）和批次開頭，還停在舊的「只接受官方署名」口徑，和當天已寫進完備標準的新規則不一致。匯入器也還規定未掛名歸屬要兩家或 A／B 才能當主值。
+- **現在怎麼擋：** 共用開頭與用詞改放在 `scripts/data/research-prompt-rules.mjs`；題單、queue 與 `scripts/data/render-research-batches.mjs` 都用同一套規則，答案表加「另有說法」欄。檢查（tests/research-prompt-rules.test.mjs，已接入 data:test）會在題單文字出現「必須官方」「官方署名證據」等衝突寫法時報錯。匯入器可讀「題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法」；一家來源也可當主值，標「網路公開資料整理」並記來源家數，多家衝突時多數決。資料收集規矩見 `docs/ops/data-collection-rules.md`。
+- **還缺什麼：** 第 05–07 批已另外追問重答，本包不匯入舊的全「找不到」答案；重答回來後再匯入。批次 08–19 若尚未重問，應改用新題單再發。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

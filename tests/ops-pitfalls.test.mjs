@@ -46,3 +46,11 @@ test('踩坑 49 記錄 OldFix 必須呼叫 repo 版 refresh 且不得覆蓋 offi
   assert.match(text, /CC18_OLDFIX_REFRESH_WRAPPER/);
   assert.match(text, /refresh-facts-retain\.test\.mjs/);
 });
+
+test('踩坑 52 記錄題單不可再要求官方署名證據，一家來源即可當主值', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  assert.match(text, /### 52\. /);
+  assert.match(text, /官方署名證據/);
+  assert.match(text, /research-prompt-rules/);
+  assert.match(text, /一家來源即可/);
+});
