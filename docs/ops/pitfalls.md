@@ -374,6 +374,12 @@
 - **現在怎麼擋：** 發問規則是「一次只問 3 位、題目寫短」；答案貼回 data/performer-profiles-extra 時用 scripts/data/merge-second-opinion.mjs 與第一組答案逐欄比對（一致記 agreement_count、附第二個來源；不一致時官方或較高等級當主值，另一個放「又譯／另有說法」；GPT 沒有而 Gemini 有的直接補進去），單位測試見 tests/merge-second-opinion.test.mjs。Gemini 的來源大多是維基百科，等級依來源網址判斷，維基最高 C。答案裡被替換成 [suspicious link removed] 的帳號連結，由 handle 重組為 https://x.com/<handle>，不寫進資料。
 - **還缺什麼：** Gemini 目前只有第 1 批 15 位有答案；第 2–4 批要改成每次 3 位的短題目再發問。維基百科（C 級）的值與 GPT 不一致時，仍只能放進又譯／另有說法，等官方來源出現才會升級。
 
+### 51. 共用別的目錄的 node_modules，版本會和 package-lock 對不上，本機 build 看起來像壞掉
+- **發生什麼：** 2026-12-07 第 13 包要在 worktree 做本機 build、檢查女優頁「公開演藝資料」時，把 node_modules 連結到另一份 checkout（Documents\Claude\Projects\cc18）。那份裝的是 Astro 7.4.4 和 TypeScript 7，但這個 repo 的 package-lock 鎖的是 Astro 7.2.6 和 TypeScript 6.0.3。結果先被 Node 22.15 擋下（Astro 7.4 要更新的 Node），改用 Node 26 之後，`astro check` 又報「does not currently support TypeScript 7.0」。其實程式沒壞，是安裝來源錯了。
+- **根本原因：** package.json 裡 astro、typescript 寫的是 latest，別人若對共用目錄跑 npm install 就會升到最新版；worktree 再去借用那份 node_modules，就和自己的 lock 不一致。
+- **現在怎麼擋：** 本機驗證必須用符合 lock 的安裝：在該 worktree 執行 npm ci，或只借用「已經用同一份 package-lock 做過 npm ci」的 node_modules。scripts/astro-build.mjs 開頭會跑 scripts/ops/assert-lockfile-install.mjs（npm run ops:assert-install），比對 top-level 套件版本；不符就停下來，並提示在此 worktree 執行 npm ci，不要借用其他專案或過期目錄的 node_modules。測試見 tests/ops-lockfile-install.test.mjs，已接入 data:test 與 workflow:test。
+- **還缺什麼：** 沒有把 package.json 裡的 latest 改成鎖死版本，之後若有人在主目錄跑 npm install，仍可能再把那份安裝升上去；只要不把那樣的 node_modules 借來用，驗證腳本會擋下。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

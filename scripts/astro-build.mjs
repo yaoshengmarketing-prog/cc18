@@ -1,6 +1,8 @@
 import {spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {assertLockfileInstall} from './ops/assert-lockfile-install.mjs';
 
+assertLockfileInstall(fileURLToPath(new URL('..', import.meta.url)));
 const cli = fileURLToPath(new URL('../node_modules/astro/bin/astro.mjs', import.meta.url));
 const env = {...process.env, ASTRO_TELEMETRY_DISABLED: '1'};
 

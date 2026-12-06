@@ -216,6 +216,10 @@ export function parseAnswerCell(cell) {
 }
 
 export function normalizeComparable(value) {
+  if (Array.isArray(value)) return `[${value.map(normalizeComparable).join(',')}]`;
+  if (value && typeof value === 'object') {
+    return `{${Object.keys(value).sort().map((key) => `${key}:${normalizeComparable(value[key])}`).join(',')}}`;
+  }
   if (typeof value === 'number' && Number.isFinite(value)) return String(value);
   const text = String(value ?? '').normalize('NFKC').replace(/\s+/g, '').replace(/厘米|公分/g, 'cm').trim();
   const measured = text.match(/^(\d+(?:\.\d+)?)(?:cm)?$/i);
@@ -315,20 +319,37 @@ export function ageUnder18(field, value, today = '2026-12-07') {
 
 const emptyStats = () => ({not_found: 0, no_source: 0, private_blocked: 0, minor_blocked: 0});
 
+export function parseQuestionHeader(raw) {
+  const text = String(raw ?? '').replace(/\*\*/g, '').trim();
+  const withId = text.match(/^(.*?)\s*[（(]([^）)]+)[）)]\s*$/u);
+  const title = (withId ? withId[1] : text).trim();
+  const inside = withId ? withId[2].trim() : '';
+  const actor = inside.match(/^(?:cc18[.-]?tv[.-]?actor[.:-]?)?(\d+)$/i)
+    ?? title.match(/cc18[.-]?tv[.-]?actor[.:-]?(\d+)/i);
+  if (actor) {
+    return {
+      kind: 'performer',
+      name: title.replace(/cc18[.-]?tv[.-]?actor[.:-]?\d+/ig, '').trim() || title,
+      source_actor_id: `cc18.tv:actor:${actor[1]}`,
+      id: `cc18-tv-actor-${actor[1]}`,
+    };
+  }
+  const catalog = /^[A-Za-z]{1,8}\d{0,3}-?\d{2,5}[A-Za-z]{0,3}$/u;
+  const code = [inside, title].map((value) => String(value).trim().toUpperCase().replace(/—/g, '-')).find((value) => catalog.test(value));
+  if (code) return {kind: 'work', name: title, id: code};
+  return null;
+}
+
 export function parseResearchAnswers(markdown) {
   const questions = [];
   let current = null;
-  const header = /^\s*(?:#+\s*)?(?:\*\*)?題\s*(\d+)\s*[｜|]\s*(.+?)[（(](\d+)[）)]\s*(?:\*\*)?\s*$/u;
+  const header = /^\s*(?:#+\s*)?(?:\*\*)?題\s*(\d+)\s*[｜|]\s*(.+?)\s*(?:\*\*)?\s*$/u;
   for (const line of String(markdown).split(/\r?\n/)) {
     const head = line.match(header);
     if (head) {
-      current = {
-        number: Number(head[1]),
-        name: head[2].replace(/\*\*/g, '').trim(),
-        source_actor_id: `cc18.tv:actor:${head[3]}`,
-        id: `cc18-tv-actor-${head[3]}`,
-        rows: [],
-      };
+      const parsed = parseQuestionHeader(head[2]);
+      if (!parsed) continue;
+      current = {number: Number(head[1]), ...parsed, rows: []};
       questions.push(current);
       continue;
     }
@@ -482,6 +503,7 @@ export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = fal
     variants: 0, skipped: 0, preserved_a: 0, written: 0, ...emptyStats(),
   };
   for (const question of questions) {
+    if ((question.kind ?? 'performer') !== 'performer') continue;
     const stats = emptyStats();
     const incoming = rowsToIncomingFacts(question, verifiedAt, stats);
     const path = performerPath(root, question.id);
@@ -511,22 +533,27 @@ export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = fal
 
 const isMain = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url;
 if (isMain) {
+  await (async () => {
   const answers = process.argv.filter((item) => item.startsWith('--answers=')).flatMap((item) => item.slice(10).split(',')).filter(Boolean);
   const root = resolve(arg('root', process.cwd()));
   const verifiedAt = arg('verified-at', '2026-12-07');
   const kind = arg('kind', 'performer');
   const dryRun = process.argv.includes('--dry-run');
   if (!answers.length) {
-    console.error('用法: node scripts/data/import-research-answers.mjs --answers=<答案檔>[,<答案檔>...] [--root=.] [--verified-at=YYYY-MM-DD] [--kind=performer] [--dry-run]');
+    console.error('用法: node scripts/data/import-research-answers.mjs --answers=<答案檔>[,<答案檔>...] [--root=.] [--verified-at=YYYY-MM-DD] [--kind=performer|work] [--dry-run]');
     process.exit(2);
   }
-  if (kind !== 'performer') {
-    console.error(`尚未支援 kind=${kind}，目前可匯入女優資料（--kind=performer）`);
+  if (kind !== 'performer' && kind !== 'work') {
+    console.error(`尚未支援 kind=${kind}，目前可匯入女優資料（--kind=performer）或作品資料（--kind=work）`);
     process.exit(2);
   }
+  const importAnswers = kind === 'work'
+    ? (await import('./import-work-answers.mjs')).importWorkAnswers
+    : importPerformerAnswers;
   const batches = answers.map((file) => ({
     file,
-    ...importPerformerAnswers({markdown: readFileSync(file, 'utf8'), root, verifiedAt, dryRun}),
+    ...importAnswers({markdown: readFileSync(file, 'utf8'), root, verifiedAt, dryRun}),
   }));
   console.log(JSON.stringify(answers.length === 1 ? batches[0] : {batches}, null, 2));
+  })();
 }
