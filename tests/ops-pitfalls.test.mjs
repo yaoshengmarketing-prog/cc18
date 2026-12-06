@@ -38,3 +38,11 @@ test('踩坑 47 記錄中文片名與女優別名改由資料決定', async () =
   assert.match(text, /work-display-titles\.mjs/);
   assert.match(text, /alternateName/);
 });
+
+test('踩坑 49 記錄 OldFix 必須呼叫 repo 版 refresh 且不得覆蓋 official-facts', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  assert.match(text, /### 49\. /);
+  assert.match(text, /assert-refresh-facts-source/);
+  assert.match(text, /CC18_OLDFIX_REFRESH_WRAPPER/);
+  assert.match(text, /refresh-facts-retain\.test\.mjs/);
+});

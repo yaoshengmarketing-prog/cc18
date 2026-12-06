@@ -360,7 +360,13 @@
 - **發生什麼：** 2026-12-06 站主要求「資料收集完備」。第 10 包盤點 857 部公開作品、494 位女優才發現：官方標籤、FANZA 品番、作品類型的已完備筆數原本都是 0，女優經紀公司 0、日文藝名只有 5 人；中文片名 861 筆全是來源站標題（source_title），沒有一筆官方中文名，卻一直被當成「中文片名」看待。另外 repo 裡的 scripts/editorial/refresh-page-facts.mjs 會直接覆蓋既有 official-facts，而 OldFix 排程實際跑的是 C:\Users\User\cc18-ops\oldfix\refresh-page-facts.mjs 這份 repo 外的副本。
 - **根本原因：** 過去只有「這頁能不能發布」的檢查，沒有「每個欄位有沒有值、有沒有來源」的量表；中文名沒有分「官方中文名／台灣市場名／本站翻譯／來源標題」；改 repo 的程式不等於改到排程。
 - **現在怎麼擋：** 第 10 包新增 reports/data/data-completeness-standard.md（欄位標準、來源等級 A–D、D 級不上網站、禁收真實姓名／私人帳號／感情／健康）、scripts/data/data-completeness-audit.mjs（npm run data:audit，產出前後覆蓋率）、tests/data-completeness.test.mjs（接進 workflow:test：每筆新資料要有 source_url、verified_at、source_grade，D 級與禁收欄位會報錯，不寫死數量）。新補的資料放在 data/official-facts-extra、data/performer-profiles-extra、data/corrections，refresh 程式不會寫這些目錄；repo 版 refresh-page-facts 改成保留既有 official-facts。
-- **還缺什麼：** OldFix 排程用的 repo 外副本沒有跟著改（新資料在獨立目錄所以不受影響，但 official-facts 本身仍可能被副本覆蓋）；版本日期、片長、精選集收錄關係、無掛名作品歸戶仍有大量缺口，列在 reports/data/deep-research-queue.md 等 GPT／Gemini 深挖並核對官方後才能寫入。
+- **還缺什麼：** 版本日期、片長、精選集收錄關係、無掛名作品歸戶仍有大量缺口，列在 reports/data/deep-research-queue.md 等 GPT／Gemini 深挖並核對官方後才能寫入。OldFix 排程副本會覆蓋 official-facts 的問題已在第 49 條處理。
+
+### 49. OldFix 排程跑的是 repo 外的 refresh 副本，官方資料保護沒套到
+- **發生什麼：** 2026-12-07 確認 \CC18-OldFix 寫稿前刷新呼叫的是 C:\Users\User\cc18-ops\oldfix\refresh-page-facts.mjs，不是本輪 worktree 的 scripts/editorial/refresh-page-facts.mjs。第 10 包（PR #327）已讓 repo 版改成不覆蓋既有 official-facts，但排程仍用舊副本，硬規則形同沒套到排程。
+- **根本原因：** 排程與 repo 各維護一份程式，改了一邊，另一邊還是舊的。
+- **現在怎麼擋：** oldfix-run.mjs 改為直接呼叫本輪 worktree 的 repo 版；cc18-ops\oldfix\refresh-page-facts.mjs 改成只轉呼叫的包裝檔（標記 CC18_OLDFIX_REFRESH_WRAPPER），內容必須與 repo 的 scripts/editorial/oldfix-refresh-page-facts-wrapper.mjs 一致。排程開跑前執行 scripts/editorial/lib/assert-refresh-facts-source.mjs：包裝檔若與 repo 不一致、或 repo 版少了 retain-official-facts 保護，就停下來寫 ALERTS\ALERT-OLDFIX-REFRESH-SOURCE.txt，不硬跑、不計連續失敗。tests/refresh-facts-retain.test.mjs 會實際跑 refresh-page-facts，確認既有 official-facts 位元組不變。
+- **還缺什麼：** 這次保護只針對 official-facts（以及 extra／corrections 不被 refresh 寫入）；official-listings 仍會依既有行為被刷新寫入。舊的完整副本已備份為 refresh-page-facts.mjs.bak-20261207-before-wrapper。
 
 ## 怎麼使用這份紀錄
 
