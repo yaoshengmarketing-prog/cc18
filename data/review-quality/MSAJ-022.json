@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MSAJ-022",
+  "review_sha256": "325868cfea42c9e5121cc9ef3c8870ef1343bc122872c4c3b77a074ed7b7774c",
+  "selected_thesis": "本作的辨識點是公開簡介把空服員的工作壓力與孤獨感連到應徵拍攝的動機；選片時還應留意簡介中的拒絕與避孕意願描寫，而不能只按職業標籤判斷。",
+  "title_basis": {
+    "performer": "永塚紗耶",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "永塚紗耶",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "sex依存症の女",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "空服員設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "永塚紗耶",
+    "presentation_feature": "sex依存症の女",
+    "editorial_judgment": "以角色動機和題材界線解讀空服員設定，並分列三種日期與已核對的配信版資料。",
+    "source_keywords": [
+      "永塚紗耶",
+      "sex依存症の女",
+      "空服員設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介把不規則生活、職場壓力與獨處時刻連到角色應徵拍攝的動機。",
+      "supports": "空服員身分在文案中不只是職業標籤，也承擔故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介含拒絕及避孕意願被挑戰的描寫。",
+      "supports": "適合與不適合的判斷須交代這項題材界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日與配信版片長；來源檔另有日期原值。",
+      "supports": "日期按類型分列，片長只標示已核對的版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描未找到同演員其他作品。",
+      "supports": "目前無法建立同演員站內作品比較或內部作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的年齡設定當成永塚紗耶的個人資料。",
+    "不推測官方系列的前作、後作或固定情節。",
+    "不推論影片的實際畫面、聲音、節奏、演出或觀看品質。",
+    "不補寫未核對的 DVD、Blu-ray 片長及 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
