@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SKTH-009",
+  "review_sha256": "bb7529757be4fb7101faeee851d51468aabf7eddde4bd20e7733f2af9555179a",
+  "selected_thesis": "本作來源簡介以後輩持續追求、遭拒後藉與他人親近引出嫉妒為主軸；想按職場關係與佔有欲衝突挑片的讀者，可與同演員的重逢或 AI 伴侶題材分開選。",
+  "title_basis": {
+    "performer": "紺野光、深月芽衣、一ノ瀬はずき",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "紺野光",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "株式会社ベロタ",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "深月芽衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "一ノ瀬はずき",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "紺野光",
+    "presentation_feature": "株式会社ベロタ",
+    "editorial_judgment": "以公開簡介中的職場關係與嫉妒安排，對照紺野光其他已發布評析的人物關係起點。",
+    "source_keywords": [
+      "紺野光",
+      "株式会社ベロタ",
+      "深月芽衣",
+      "一ノ瀬はずき"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述後輩持續追求，遭拒後與其他男性親近，藉此引出對方的嫉妒；來源人物關係列有三位演員。",
+      "supports": "本作的選片重點是公開設定中的同事關係與嫉妒衝突，不能將簡介中的單一角色指定給某位演員。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核資料列官方發售日與配信開始日均為 2026-11-04，配信版片長為 181 分鐘，導演為アキノリ，系列為株式会社ベロタ。",
+      "supports": "日期、片長版本與官方署名可分別列明；相同日期不表示來源檔日期類型已獲核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-205 的來源簡介是 AI 伴侶逐漸學習人類言行；OTIN-030 的來源簡介是已婚舊識重逢。",
+      "supports": "三部作品可按人物關係的起點區分選片需求，不據宣傳文案評斷成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介中的後輩角色指定給三位演員中的任何一人。",
+    "未推定同系列前作、後作、作品順序或未提供的實體版片長。",
+    "未將來源文案當作已觀看的畫面、聲音、台詞或演出評價。",
+    "未推定 FANZA 評分、評論內容或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
