@@ -1,8 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {buildPerformerLocalizationMap, resolvePerformerDisplayRecord, validatePerformerLocalizationRecord} from '../src/lib/performer-localization-policy.mjs';
+import {buildPerformerLocalizationMap, publicPerformerAliases, resolvePerformerDisplayRecord, validatePerformerLocalizationRecord} from '../src/lib/performer-localization-policy.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
+import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 
 const readJson = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), 'utf8'));
 const approvedDisplays = new Map([
@@ -46,6 +47,36 @@ const buildExpectedPerformerSearch = (performers) => {
   };
 };
 
+test('all validated public alias types require searchable names distinct from the primary display', () => {
+  const input = {
+    source_actor_id: 'cc18.tv:actor:1', source_name: '來源署名',
+    name_ja: '主名', display_name_zh_tw: 'ＡＢＣ', verification_status: 'VERIFIED_TW_MARKET',
+    source_references: [{}],
+  };
+  const alias = (name, type, verification_status, searchable = true) => ({
+    name, type, verification_status, searchable, source_references: ['fixture'],
+  });
+  const aliases = [
+    alias('主名', 'OFFICIAL_JA_NAME', 'VERIFIED_ORTHOGRAPHIC'),
+    alias('曾用名', 'VERIFIED_FORMER_STAGE_NAME', 'VERIFIED_TW_MARKET'),
+    alias('市場名', 'VERIFIED_TW_MARKET_NAME', 'VERIFIED_TW_MARKET'),
+    alias('有據異體', 'ATTESTED_VARIANT', 'SOURCE_ATTESTED'),
+    alias('來源片名寫法', 'SOURCE_TITLE_ALIAS', 'SOURCE_ATTESTED'),
+    alias('ABC', 'VERIFIED_TW_MARKET_NAME', 'VERIFIED_TW_MARKET'),
+    alias('僅供備查', 'OFFICIAL_JA_NAME', 'VERIFIED_ORTHOGRAPHIC', false),
+  ];
+  const result = validatePerformerLocalizationRecord({...input, aliases});
+  assert.deepEqual(result.aliases.map(({schema_eligible}) => schema_eligible), [true, true, true, true, true, false, false]);
+  assert.deepEqual(result.schema_alternate_names, ['主名', '曾用名', '市場名', '有據異體', '來源片名寫法']);
+  // Source-title spellings qualify as common variants when the original source is recorded.
+  assert.throws(() => validatePerformerLocalizationRecord({...input, aliases: [{...aliases[4], source_references: []}]}),
+    /attested, searchable, non-primary provenance/u);
+  assert.deepEqual(publicPerformerAliases(input.display_name_zh_tw, result.aliases,
+    {name_ja: '主名', name_romaji: 'Stage Name', name_source: {url: 'https://example.test/'}})
+    .map(({name}) => name), [...result.schema_alternate_names, 'Stage Name']);
+  assert.deepEqual(publicPerformerAliases('ＡＢＣ', [], {name_ja: '未附來源', name_romaji: 'ABC'}), []);
+});
+
 test('published performer relations accept optional localization without weakening stable IDs', async () => {
   const [localization, index] = await Promise.all([
     readJson('data/localization/performers-zh-tw.json'),
@@ -83,18 +114,21 @@ test('only legacy approvals, retained 花宮京子, and the five trial displays 
   assert.deepEqual(actual, new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]));
 });
 
-test('only the five pilot performers project the approved trial aliases to their pages and works', async () => {
+test('the original trial aliases remain public and work projections follow the full catalog', async () => {
   const catalog = await loadPerformerCatalog();
   const localizations = buildPerformerLocalizationMap(await readJson('data/localization/performers-zh-tw.json'));
   for (const [id, [name, aliases]] of pilotAliases) {
     const performer = catalog.performers.find(({stable_performer_id: stableId}) => id === stableId);
     assert.equal(performer.primary_display_name, name);
-    assert.deepEqual(performer.schema_alternate_names, aliases);
+    assert.ok(aliases.every((name) => performer.schema_alternate_names.includes(name)));
     assert.deepEqual(localizations.get(id).aliases.filter((alias) => alias.schema_eligible).map((alias) => alias.name), aliases);
   }
-  for (const {performers} of catalog.ordered_performers_by_work) {
+  const byId = new Map(catalog.performers.map((person) => [person.stable_performer_id, person]));
+  for (const {stable_movie_id: workId, performers} of catalog.ordered_performers_by_work) {
     for (const performer of performers) {
       assert.deepEqual(performer.pilot_alias_names, pilotAliases.get(performer.stable_performer_id)?.[1]);
+      assert.deepEqual(performer.public_alias_names, allowsWorkSeoNames(workId.slice(5))
+        ? byId.get(performer.stable_performer_id).schema_alternate_names : []);
     }
   }
   const nameChange = catalog.performers.find(({stable_performer_id: id}) => id === 'cc18.tv:actor:28382').profile.name_change;
@@ -105,7 +139,7 @@ test('only the five pilot performers project the approved trial aliases to their
 
   const nonPilot = localizations.get('cc18.tv:actor:13845');
   assert.ok(nonPilot.aliases.some((alias) => alias.name === '新村晶' && alias.searchable));
-  assert.deepEqual(nonPilot.schema_alternate_names, []);
+  assert.ok(nonPilot.schema_alternate_names.includes('新村晶'));
   const resolveSource = (sourceName) => resolvePerformerDisplayRecord({stablePerformerId: nonPilot.source_actor_id, sourceName, localizations});
   assert.equal(resolveSource('新村晶').primary_display_name, '新村晶');
   assert.throws(() => resolveSource('新村あかり'), /differs from the source relation/u);

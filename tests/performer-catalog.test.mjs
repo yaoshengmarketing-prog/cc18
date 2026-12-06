@@ -33,8 +33,6 @@ import {
 } from '../scripts/build-search-index.mjs';
 import {validateSearchIndexCollections, validateSearchPerformerIds} from '../scripts/validate-search-postbuild.mjs';
 import {
-  APPROVED_SCHEMA_ALTERNATE_NAMES,
-  FORBIDDEN_SCHEMA_ALTERNATE_NAMES,
   performerCanonical,
   validatePerformerHtmlFileSet,
   validatePerformerPageHtml,
@@ -64,6 +62,8 @@ const performerPageFixture = (performer, {robots, extraHead = '', structuredData
       ...(performer.schema_alternate_names.length ? {alternateName: performer.schema_alternate_names} : {}),
     },
   ];
+  const aliasLine = performer.schema_alternate_names.length
+    ? `<p class="performer-pilot-aliases">又譯／常見寫法：${performer.schema_alternate_names.join('、')}</p>` : '';
   const robotsValue = robots ?? (performer.index_decision === 'INDEX_READY'
     ? 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'
     : 'noindex,follow');
@@ -73,7 +73,7 @@ const performerPageFixture = (performer, {robots, extraHead = '', structuredData
     `<meta name="robots" content="${robotsValue}">`,
     `<link rel="canonical" href="${canonical}">`,
     extraHead,
-    `<article data-performer-id="${performer.stable_performer_id}"><h1>${performer.primary_display_name}</h1><code>${performer.stable_performer_id}</code></article>`,
+    `<article data-performer-id="${performer.stable_performer_id}"><h1>${performer.primary_display_name}</h1>${aliasLine}<code>${performer.stable_performer_id}</code></article>`,
     `<script type="application/ld+json">${JSON.stringify(records)}</script>`,
   ].join('');
 };
@@ -259,7 +259,7 @@ test('stable performer page SEO contract is derived from the catalog and fails c
       '@id': canonical,
       url: canonical,
       name: performer.primary_display_name,
-      alternateName: performer.schema_alternate_names,
+      ...(performer.schema_alternate_names.length ? {alternateName: performer.schema_alternate_names} : {}),
     },
   ];
   const html = (robots = 'noindex,follow', records = structured, extraHead = '') => performerPageFixture(performer, {
@@ -289,7 +289,13 @@ test('stable performer page SEO contract is derived from the catalog and fails c
   );
   const wrongAlternate = clone(structured);
   wrongAlternate[1].alternateName = ['星空音琉'];
-  assert.throws(() => validatePerformerPageHtml({performer, html: html('noindex,follow', wrongAlternate)}), /alternateName differs/u);
+  assert.throws(() => validatePerformerPageHtml({performer, html: html('noindex,follow', wrongAlternate)}), /alternateName must match/u);
+  const eligible = catalog.performers.find((person) => !person.encyclopedia && !person.profile?.name_change && person.schema_alternate_names.length);
+  assert.ok(eligible);
+  const eligibleHtml = performerPageFixture(eligible);
+  assert.doesNotThrow(() => validatePerformerPageHtml({performer: eligible, html: eligibleHtml}));
+  assert.throws(() => validatePerformerPageHtml({performer: eligible,
+    html: eligibleHtml.replace(/<p class="performer-pilot-aliases">.*?<\/p>/u, '')}), /alternateName must match/u);
   const withVideo = clone(structured);
   withVideo.push({'@context': 'https://schema.org', '@type': 'VideoObject'});
   assert.throws(() => validatePerformerPageHtml({performer, html: html('noindex,follow', withVideo)}), /must not emit VideoObject/u);
@@ -315,11 +321,19 @@ test('performer postbuild file set rejects flat or otherwise unapproved HTML out
   );
 });
 
-test('Person Schema alternate names remain the exact approved union', async () => {
+test('Person Schema alternate names use only validated aliases and sourced profile or encyclopedia names', async () => {
   const catalog = await loadPerformerCatalog();
-  const actual = [...new Set(catalog.performers.flatMap(({schema_alternate_names: names}) => names))].sort();
-  assert.deepEqual(actual, [...APPROVED_SCHEMA_ALTERNATE_NAMES].sort());
-  for (const forbidden of FORBIDDEN_SCHEMA_ALTERNATE_NAMES) assert.ok(!actual.includes(forbidden));
+  for (const performer of catalog.performers) {
+    const {profile, encyclopedia, searchable_aliases: aliases} = performer;
+    const candidates = [
+      ...aliases.map(({name}) => name),
+      ...(profile?.name_source ? [profile.name_ja, profile.name_romaji] : []),
+      ...(encyclopedia?.identity.aliases.map(({name}) => name) ?? []),
+    ].filter(Boolean);
+    const normalized = [performer.primary_display_name, ...candidates].map((name) => name.normalize('NFKC'));
+    assert.deepEqual(performer.schema_alternate_names,
+      candidates.filter((_, i) => normalized.indexOf(normalized[i + 1]) === i + 1));
+  }
 });
 
 test('primary display and alias channels preserve approved localization boundaries', async () => {
@@ -338,12 +352,12 @@ test('primary display and alias channels preserve approved localization boundari
     const performer = byId.get(id);
     assert.deepEqual(performer.source_title_aliases.map(({name}) => name), [alias]);
     assert.ok(performer.searchable_aliases.some(({name}) => name === alias));
-    assert.ok(!performer.schema_alternate_names.includes(alias));
+    assert.ok(performer.schema_alternate_names.includes(alias));
     assert.notEqual(performer.primary_display_name, alias);
   }
   const saika = byId.get('cc18.tv:actor:34284');
   assert.ok(saika.searchable_aliases.some(({name}) => name === '河北彩伽'));
-  assert.ok(!saika.schema_alternate_names.includes('河北彩伽'));
+  assert.ok(saika.schema_alternate_names.includes('河北彩伽'));
   assert.deepEqual(byId.get('cc18.tv:actor:30343').schema_alternate_names, ['相沢澪']);
 });
 
@@ -512,12 +526,6 @@ test('catalog cross-checks every approved display field', async () => {
 });
 
 test('localization policy enforces aliases, schema boundaries and all fallback layers', async () => {
-  const localization = await readJson('data/localization/performers-zh-tw.json');
-  const map = buildPerformerLocalizationMap(localization);
-  const schema = new Set([...map.values()].flatMap(({schema_alternate_names: names}) => names));
-  assert.deepEqual([...schema].sort(), [...APPROVED_SCHEMA_ALTERNATE_NAMES].sort());
-  for (const name of ['一之瀨蘭', '柚木蓮花', '柊紅葉', '星空音琉', '河北彩伽']) assert.ok(!schema.has(name), name);
-
   const base = {source_actor_id: 'cc18.tv:actor:3', source_name: '來源名', name_ja: null, display_name_zh_tw: null, aliases: [], verification_status: 'SOURCE_NAME_UNCHANGED', source_references: [{}]};
   assert.equal(buildPerformerLocalizationMap({performers: [base]}).get(base.source_actor_id).primary_display_name, '來源名');
   assert.equal(buildPerformerLocalizationMap({performers: [{...base, name_ja: '日文名'}]}).get(base.source_actor_id).primary_display_name, '日文名');

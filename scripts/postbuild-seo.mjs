@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {load} from 'cheerio';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
-import {isPerformerAliasSeoPilot} from '../src/lib/performer-localization-policy.mjs';
+import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
 import {WORK_ROUTE_PREFIX} from '../src/lib/work-url.mjs';
 import {loadSeriesCatalog} from '../src/lib/series-catalog.mjs';
@@ -14,51 +14,6 @@ import {PUBLIC_SITE_ORIGIN} from '../src/lib/site-origin.mjs';
 const root = resolve(import.meta.dirname, '..');
 const defaultDist = resolve(root, 'dist');
 const siteOrigin = PUBLIC_SITE_ORIGIN;
-
-export const APPROVED_SCHEMA_ALTERNATE_NAMES = [
-  '相沢澪',
-  '鷲尾めい',
-  '浅野こころ',
-  '七ツ森りり',
-  '美咲そのか',
-  '美咲園花',
-  '桜ゆの',
-  '櫻夕乃',
-  '虹村ゆみ',
-  '虹村優美',
-  '花宮きょうこ',
-  '木下ひまり',
-  '花沢ひまり',
-  '花澤日葵',
-  '小日向みゆう',
-  '清原みゆう',
-  '清原美優',
-  '涼森れむ',
-  '一色さら',
-  '八掛海',
-  '釋愛麗絲',
-  '神喜美亞',
-  '女神純',
-  '宮西光',
-  '百永紗里奈',
-  '雛形美久琉',
-  '月野霞',
-  '及川美櫻',
-  '蜜戀乃葉',
-  '佐佐倉日和',
-  '渡部穗乃',
-  '胡桃櫻',
-  '綾瀨琴音',
-  '初美菜乃花',
-];
-
-export const FORBIDDEN_SCHEMA_ALTERNATE_NAMES = [
-  '一之瀨蘭',
-  '柚木蓮花',
-  '柊紅葉',
-  '星空音琉',
-  '河北彩伽',
-];
 
 async function filesUnder(directory) {
   const entries = await readdir(directory, {withFileTypes: true});
@@ -89,6 +44,18 @@ const asNameArray = (value) => {
 const sameOrderedValues = (actual, expected) => (
   actual.length === expected.length && actual.every((value, index) => value === expected[index])
 );
+
+function validateVisiblePerformerAliases($, person, performer) {
+  const expected = performer.schema_alternate_names;
+  const line = $('.performer-pilot-aliases');
+  const matches = expected.length
+    ? line.length === 1 && $('h1').next().is(line) && line.text() === `又譯／常見寫法：${expected.join('、')}`
+    : line.length === 0 && !Object.hasOwn(person, 'alternateName');
+  if (!matches || (expected.length && !Array.isArray(person.alternateName))
+    || !sameOrderedValues(asNameArray(person.alternateName), expected)) {
+    throw new Error(`${performer.stable_performer_id}: Person alternateName must match the visible alias line after H1`);
+  }
+}
 
 export const performerCanonical = (performer) => new URL(performer.href, siteOrigin).href;
 export const seriesCanonical = (series) => new URL(series.href, siteOrigin).href;
@@ -154,7 +121,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     const $ = load(html);
     const records = recordsFromHtml(html, file);
     const person = records.find((record) => record?.['@type'] === 'Person');
-    const alternateNames = performer.encyclopedia.identity.aliases.map(({name}) => name);
+    const alternateNames = performer.schema_alternate_names;
     const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
     if ($('h1').text() !== performer.primary_display_name
       || $('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
@@ -165,8 +132,8 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
       || !records.some((record) => record?.['@type'] === 'FAQPage')) {
       throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
     }
-    // Encyclopedia pages verify their own aliases above; still count any approved alias so the global union check holds.
-    return {canonical: expectedCanonical, shouldIndex, alternateNames: alternateNames.filter((name) => APPROVED_SCHEMA_ALTERNATE_NAMES.includes(name))};
+    validateVisiblePerformerAliases($, person, performer);
+    return {canonical: expectedCanonical, shouldIndex, alternateNames};
   }
 
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
@@ -197,32 +164,18 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: Person identity differs from visible stable identity`);
   }
   if (Object.hasOwn(person, 'sameAs')) throw new Error(`${performer.stable_performer_id}: unapproved Person sameAs is not allowed`);
+  const $ = load(html);
+  validateVisiblePerformerAliases($, person, performer);
   const alternateNames = asNameArray(person.alternateName);
-  if (!sameOrderedValues(alternateNames, performer.schema_alternate_names)) {
-    throw new Error(`${performer.stable_performer_id}: Person alternateName differs from approved catalog projection`);
-  }
-  if (isPerformerAliasSeoPilot(performer.stable_performer_id)) {
-    const $ = load(html);
-    const line = $('.performer-pilot-aliases');
-    if (alternateNames.length === 0 || line.length !== 1
-      || !$('h1').next().is(line) || line.text() !== `又譯／網友常見寫法：${alternateNames.join('、')}`) {
-      throw new Error(`${performer.stable_performer_id}: Person alternateName must match the visible alias line after H1`);
+  const change = performer.profile?.name_change;
+  if (change) {
+    const timeline = $('[aria-labelledby="performer-name-timeline-title"]');
+    const sources = timeline.find('a').toArray().map((link) => $(link).attr('href'));
+    if (timeline.find('time').attr('datetime') !== change.date
+      || !timeline.text().includes(`由${change.from}改為${change.to}`)
+      || !sameOrderedValues(sources, change.sources.map(({url}) => url))) {
+      throw new Error(`${performer.stable_performer_id}: visible name timeline must match the dated sources`);
     }
-    if (records.some((record) => record?.['@type'] === 'ProfilePage')) {
-      throw new Error(`${performer.stable_performer_id}: alias trial must keep Person structured data`);
-    }
-    const change = performer.profile?.name_change;
-    if (change) {
-      const timeline = $('[aria-labelledby="performer-name-timeline-title"]');
-      const sources = timeline.find('a').toArray().map((link) => $(link).attr('href'));
-      if (timeline.find('time').attr('datetime') !== change.date
-        || !timeline.text().includes(`由${change.from}改為${change.to}`)
-        || !sameOrderedValues(sources, change.sources.map(({url}) => url))) {
-        throw new Error(`${performer.stable_performer_id}: visible name timeline must match the dated sources`);
-      }
-    }
-  } else if (html.includes('class="performer-pilot-aliases"')) {
-    throw new Error(`${performer.stable_performer_id}: trial alias line rendered outside the pilot`);
   }
   const breadcrumb = breadcrumbs[0];
   if (breadcrumb.itemListElement?.at(-1)?.item !== expectedCanonical) {
@@ -234,21 +187,40 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   return {canonical: expectedCanonical, shouldIndex, alternateNames};
 }
 
-const validateWorkPilotAliases = (html, file, performers) => {
-  const expected = performers.filter((performer) => performer.pilot_alias_names?.length);
-  const hasAliasLine = html.includes('class="work-performer-aliases"');
-  if (expected.length === 0 && !hasAliasLine) return;
+export function validateWorkSeoNames({html, file, id, performers}) {
   const $ = load(html);
-  const lines = $('.work-details[open] .fact-sheet .work-performer-aliases').toArray();
-  if (lines.length !== expected.length || $('.work-performer-aliases').length !== lines.length
-    || lines.some((line, index) => {
-      const performer = expected[index];
-      return $(line).attr('data-alias-performer-id') !== performer.stable_performer_id
-        || $(line).text() !== `（又譯：${performer.pilot_alias_names.join('、')}）`;
-    })) {
-    throw new Error(`${file}: trial performer aliases must appear once in the work facts`);
+  const article = recordsFromHtml(html, file).find((record) => record?.['@type'] === 'Article');
+  if (!article) throw new Error(`${file}: missing Article`);
+  const allowed = allowsWorkSeoNames(id);
+  const expected = allowed ? performers.filter(({public_alias_names}) => public_alias_names.length) : [];
+  const names = $('.zh-source-title');
+  const zhTitle = names.find('b').text();
+  const titleJa = $('.fact-sheet .identity-lines b[lang="ja"]').text().trim();
+  const alternateNames = allowed ? [...new Set([titleJa, zhTitle].filter(Boolean))] : [];
+  if (names.length > 1 || (names.length && (!allowed || !zhTitle || !names.is('p.work-name-line[lang="zh-Hant"]')
+      || !$('h1').next().is(names) || names.parents('details').length
+      || names.text() !== `中文片名：${zhTitle}`))
+    || (alternateNames.length
+      ? !Array.isArray(article.alternateName) || !sameOrderedValues(article.alternateName, alternateNames)
+      : Object.hasOwn(article, 'alternateName'))) {
+    throw new Error(`${file}: Article alternateName differs from the visible work titles`);
   }
-};
+
+  const lines = $('.work-details[open] .fact-sheet .work-performer-aliases').toArray();
+  const people = (article.about ?? []).filter((item) => item?.['@type'] === 'Person');
+  if (lines.length !== expected.length || $('.work-performer-aliases').length !== lines.length
+    || people.length !== expected.length || expected.some((performer, index) => {
+      const line = $(lines[index]);
+      const person = people[index];
+      return line.attr('data-alias-performer-id') !== performer.stable_performer_id
+        || line.prev('a').attr('data-performer-id') !== performer.stable_performer_id
+        || line.text() !== `（又譯：${performer.public_alias_names.join('、')}）`
+        || person.name !== performer.primary_display_name || person.url !== performerCanonical(performer)
+        || !Array.isArray(person.alternateName) || !sameOrderedValues(person.alternateName, performer.public_alias_names);
+    })) {
+    throw new Error(`${file}: Article performer alternateName differs from the visible work aliases`);
+  }
+}
 
 export function validateSeriesPageHtml({series, html, file = series.href}) {
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
@@ -405,7 +377,6 @@ export async function runPostbuildSeo({
     series: seriesCatalog.series,
   });
 
-  const alternateNameUnion = new Set();
   const performerResults = new Map();
   const expectedSeriesFiles = new Map(seriesCatalog.series.map((series) => [
     `series/${series.route_segment}/index.html`, series,
@@ -446,7 +417,8 @@ export async function runPostbuildSeo({
       const work = expectedWorkSeriesFiles.get(relative(dist, path).replaceAll('\\', '/'));
       if (!work) throw new Error(`Work page has no series catalog projection: ${canonical}`);
       validateWorkSeriesProjection({work, html, file: relative(dist, path).replaceAll('\\', '/')});
-      validateWorkPilotAliases(html, relativePath, performersByWork.get(work.stable_movie_id) ?? []);
+      validateWorkSeoNames({html, file: relativePath, id: work.stable_movie_id.slice('cc18:'.length),
+        performers: performersByWork.get(work.stable_movie_id) ?? []});
     }
     if (relativePath === 'actresses/index.html') {
       if (/name="robots" content="[^"]*noindex/i.test(html)) throw new Error('Performer index must remain indexable');
@@ -456,7 +428,6 @@ export async function runPostbuildSeo({
       parsePerformerRouteSegment(performer.route_segment);
       const result = validatePerformerPageHtml({performer, html, file: relativePath});
       performerResults.set(performer.stable_performer_id, result);
-      for (const name of result.alternateNames) alternateNameUnion.add(name);
     } else if (relativePath === 'series/index.html') {
       if (/name="robots" content="[^"]*noindex/i.test(html)) throw new Error('Series index must remain indexable');
       if (canonical !== `${siteOrigin}/series/`) throw new Error('Series index canonical is invalid');
@@ -468,14 +439,6 @@ export async function runPostbuildSeo({
     }
   }
 
-  const expectedAlternateNames = [...APPROVED_SCHEMA_ALTERNATE_NAMES].sort();
-  const actualAlternateNames = [...alternateNameUnion].sort();
-  if (!sameOrderedValues(actualAlternateNames, expectedAlternateNames)) {
-    throw new Error(`Person alternateName union mismatch: ${actualAlternateNames.join(',') || 'none'}`);
-  }
-  for (const forbidden of FORBIDDEN_SCHEMA_ALTERNATE_NAMES) {
-    if (alternateNameUnion.has(forbidden)) throw new Error(`Forbidden Person alternateName leaked: ${forbidden}`);
-  }
   if (performerResults.size !== catalog.performers.length) throw new Error('Not every catalog performer received an SEO validation result');
   if (seriesResults.size !== seriesCatalog.series.length) throw new Error('Not every catalog series received an SEO validation result');
 

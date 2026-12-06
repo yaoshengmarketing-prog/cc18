@@ -1,14 +1,5 @@
 import {parsePerformerStableId} from './performer-url.mjs';
 
-const ALIAS_SEO_PILOT_IDS = new Set([
-  'cc18.tv:actor:46711',
-  'cc18.tv:actor:44598',
-  'cc18.tv:actor:30283',
-  'cc18.tv:actor:30287',
-  'cc18.tv:actor:28382',
-]);
-export const isPerformerAliasSeoPilot = (id) => ALIAS_SEO_PILOT_IDS.has(id);
-
 const RECORD_STATUSES = new Set([
   'VERIFIED_TW_MARKET', 'VERIFIED_ORTHOGRAPHIC', 'SOURCE_NAME_UNCHANGED',
   'SOURCE_TITLE_ALIAS_ONLY', 'SOURCE_ATTESTED', 'UNVERIFIED', 'SOURCE_NAME_FALLBACK',
@@ -26,6 +17,26 @@ const text = (value, label, {nullable = false} = {}) => {
 const equivalentName = (left, right) => (
   typeof left === 'string' && typeof right === 'string' && left.normalize('NFKC') === right.normalize('NFKC')
 );
+
+export function publicPerformerAliases(primaryName, aliases, profile, encyclopediaAliases = []) {
+  const seen = new Set([primaryName.normalize('NFKC')]);
+  const sourcedProfileNames = profile?.name_source ? [
+    {name: profile.name_ja, type: 'PROFILE_JA_NAME'},
+    {name: profile.name_romaji, type: 'PROFILE_ROMAJI'},
+  ] : [];
+  return [
+    // Localization aliases have already passed the type, status and provenance checks.
+    ...aliases.filter(({searchable}) => searchable === true),
+    ...sourcedProfileNames,
+    ...encyclopediaAliases,
+  ].filter(({name}) => {
+    if (!name) return false;
+    const key = name.normalize('NFKC');
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  }).map(({name, type}) => ({name, type}));
+}
 
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/u;
@@ -171,7 +182,7 @@ export const validatePerformerLocalizationRecord = (record) => {
   if (sourceNameVariants.includes(sourceName) || new Set(sourceNameVariants).size !== sourceNameVariants.length) {
     throw new Error(`${id}: source_name_variants must be distinct from the canonical source name and each other`);
   }
-  const isPilot = isPerformerAliasSeoPilot(id);
+  const primaryDisplayName = displayNameZhTw ?? nameJa ?? sourceName;
   const aliasNames = new Map();
   const baseNames = [
     ['source_name', sourceName],
@@ -205,8 +216,8 @@ export const validatePerformerLocalizationRecord = (record) => {
         throw new Error(`${id}: alias ${name} conflicts with ${field}`);
       }
     }
-    let schemaEligible = false;
     if (type === 'SOURCE_TITLE_ALIAS') {
+      // Stored source-title spellings are public aliases only with attested provenance.
       if (alias.verification_status !== 'SOURCE_ATTESTED' || alias.searchable !== true
         || !hasProvenance) {
         throw new Error(`${id}: source-title alias requires attested, searchable, non-primary provenance`);
@@ -215,12 +226,10 @@ export const validatePerformerLocalizationRecord = (record) => {
       if (!['VERIFIED_ORTHOGRAPHIC', 'VERIFIED_TW_MARKET'].includes(alias.verification_status)) {
         throw new Error(`${id}: OFFICIAL_JA_NAME requires an approved verification status`);
       }
-      schemaEligible = true;
     } else if (type === 'VERIFIED_TW_MARKET_NAME') {
       if (alias.verification_status !== 'VERIFIED_TW_MARKET') {
         throw new Error(`${id}: VERIFIED_TW_MARKET_NAME requires VERIFIED_TW_MARKET`);
       }
-      schemaEligible = true;
     } else if (type === 'VERIFIED_FORMER_STAGE_NAME') {
       if (alias.verification_status !== 'VERIFIED_TW_MARKET' || alias.searchable !== true) {
         throw new Error(`${id}: former stage name must remain searchable and non-primary`);
@@ -230,19 +239,9 @@ export const validatePerformerLocalizationRecord = (record) => {
         throw new Error(`${id}: attested variant requires searchable, non-primary provenance`);
       }
     }
-    if (isPilot || trialAlias) schemaEligible = isPilot && trialAlias;
-    return {...alias, name, type, display_as_primary: displayAsPrimary, schema_eligible: schemaEligible};
+    return {...alias, name, type, display_as_primary: displayAsPrimary,
+      schema_eligible: alias.searchable === true && !equivalentName(name, primaryDisplayName)};
   });
-  const primaryDisplayName = displayNameZhTw ?? nameJa ?? sourceName;
-  const schemaNames = [];
-  const addSchemaName = (name) => {
-    if (name && name !== primaryDisplayName && !schemaNames.includes(name)) schemaNames.push(name);
-  };
-  if (!isPilot) {
-    addSchemaName(nameJa);
-    addSchemaName(sourceName);
-  }
-  for (const alias of aliases) if (alias.schema_eligible) addSchemaName(alias.name);
   return {
     ...record,
     source_name: sourceName,
@@ -251,7 +250,7 @@ export const validatePerformerLocalizationRecord = (record) => {
     aliases,
     source_name_variants: sourceNameVariants,
     primary_display_name: primaryDisplayName,
-    schema_alternate_names: schemaNames,
+    schema_alternate_names: publicPerformerAliases(primaryDisplayName, aliases).map(({name}) => name),
   };
 };
 

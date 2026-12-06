@@ -31,3 +31,10 @@ test('踩坑 45 記錄官方 J● 不可當錯誤率停排程', async () => {
   assert.match(text, /official-skip-check/);
   assert.match(text, /不寫 STOP/);
 });
+
+test('踩坑 47 記錄中文片名與女優別名改由資料決定', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  assert.match(text, /### 47\. /);
+  assert.match(text, /work-display-titles\.mjs/);
+  assert.match(text, /alternateName/);
+});
