@@ -28,7 +28,7 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
       {(data.identity.frozen_page_name || data.identity.aka) && <p class="encyclopedia-main-name" data-main-name={data.identity.zh_main}><strong>{data.identity.zh_main}</strong>{data.identity.aka && <>　<span data-aka>{data.identity.aka}</span></>}</p>}
       <p>{nameParts.map((value, index) => <>{index > 0 && ' · '}{value === data.identity.name_ja ? <span lang="ja">{value}</span> : value}</>)}</p>
       <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>
-      <p>單體主演 {data.counts.lead_count} 部　·　已列出 {data.counts.listed_total} 部（含精選集與多人作）</p>
+      <p>本站目錄列出 {data.counts.lead_count} 部單體主演作　·　刊載 {data.counts.listed_total} 筆資料（含精選集與多人作）</p>
       <p>最新主演作：{data.counts.latest_lead.code}（{data.counts.latest_lead.date}）</p>
       <p>第一次看她：{data.picks[0].code}　{data.picks[0].why}</p>
     </div>
@@ -37,7 +37,7 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
   <section><h2>{pickCountWord}部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
 
   <section class="filmography" data-filmography><h2>可搜尋的作品年表</h2>
-    <p class="fine">這裡列出單體主演與本站收錄作品。完整目錄（含精選集、共演、多人作、再版、影像作品與日期未列，共 {data.counts.listed_total} 筆）見 <a href={`/actresses/${performer.route_segment}/works/`}>{data.identity.zh_main}完整作品目錄</a>。</p>
+    <p class="fine">這裡列出單體主演與本站收錄作品。本站目錄刊載 {data.counts.listed_total} 筆資料（含精選集、共演、多人作、再版、影像作品與日期未列），詳見 <a href={`/actresses/${performer.route_segment}/works/`}>{data.identity.zh_main}完整作品目錄</a>。</p>
     <label>搜尋番號或日文標題 <input type="search" data-work-search placeholder="輸入番號或日文標題" /></label>
     {leadYears.map((year) => <details data-year><summary>{year} 年</summary><ol>{defaultWorks.filter((work) => work.date?.startsWith(year)).map((work) => <li>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> <time>{work.upcoming ? '預定 ' : ''}{work.date}</time>{work.vr ? ' VR' : ''}</li>)}</ol></details>)}
     {defaultWorks.some((work) => !work.date) && <details data-year><summary>日期未列</summary><ol>{defaultWorks.filter((work) => !work.date).map((work) => <li>{workHref(work.code) ? <a href={workHref(work.code)}>{work.code}</a> : work.code} <span lang="ja">{work.title_ja ?? work.title_withheld_note ?? '日文原題未列'}</span> 日期未列{work.vr ? ' VR' : ''}</li>)}</ol></details>}
