@@ -5,7 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import HomePerformerExplore from '../components/HomePerformerExplore.astro';
 import MovieCardV1 from '../components/MovieCardV1.astro';
 import CatalogPagination from '../components/CatalogPagination.astro';
-import {catalogPages} from '../lib/catalog-pagination.mjs';
+import {catalogPages, HOME_LATEST_LIMIT} from '../lib/catalog-pagination.mjs';
 import PromoVideoCard from '../components/PromoVideoCard.astro';
 import TagList from '../components/TagList.astro';
 import {officialFactsFor} from '../lib/official-facts';
@@ -15,6 +15,7 @@ import {loadLatestAddedMovieCardCatalog, loadLatestAddedPromoCatalog} from '../l
 import {loadPublishedTopicCatalog} from '../lib/topic-catalog.mjs';
 import {loadPerformerCatalog} from '../lib/performer-catalog.mjs';
 import {tagItems} from '../lib/taxonomy';
+import {loadAggregateCatalog} from '../lib/aggregate-catalog.mjs';
 import {SITE_NAME} from '../lib/site-brand.mjs';
 
 const catalog = await loadLatestAddedMovieCardCatalog();
@@ -24,7 +25,15 @@ if (!featured) throw new Error('Homepage latest published work has no published 
 const featuredHeading = featured.data.displayShortTitle
   ?? (featured.data.socialTitle.replace(new RegExp(`^${featured.data.id}\\s*[｜|:：—-]*\\s*`, 'i'), '').trim() || featured.data.title);
 const featuredLead = featured.data.shortReview;
-const firstPage = catalogPages(catalog.cards)[0];
+const latestCards = catalog.cards.slice(0, HOME_LATEST_LIMIT);
+const totalPages = catalogPages(catalog.cards).length;
+const aggregates = await loadAggregateCatalog();
+const indexable = (group: {index_decision: string}) => group.index_decision === 'INDEX_READY';
+const browseGroups = [
+  {title: '依月份找新片', href: '/months/', groups: aggregates.months.filter(indexable).sort((a, b) => b.key.localeCompare(a.key))},
+  {title: '依片商找作品', href: '/studios/', groups: aggregates.studios.filter(indexable).slice(0, 6)},
+  {title: '依番號前綴找作品', href: '/prefixes/', groups: aggregates.prefixes.filter(indexable).slice(0, 6)},
+];
 const promoCatalog = await loadLatestAddedPromoCatalog({limit: 3});
 const performerCatalog = await loadPerformerCatalog();
 const performerCount = performerCatalog.performers.length;
@@ -78,6 +87,17 @@ const structuredData = {
     </section>
   )}
 
+  <div class="browse-groups">
+    {browseGroups.map(({title, href, groups}) => groups.length > 0 && (
+      <section class="tag-panel">
+        <h2><a href={href}>{title}</a></h2>
+        <ul>{groups.map((group) => (
+          <li><a href={group.href}>{group.label} <span>{group.public_work_count} 部</span></a></li>
+        ))}</ul>
+      </section>
+    ))}
+  </div>
+
   <section class="reel-section">
     <div class="section-heading">
       <div><p class="eyebrow">LATEST ADDED</p><h2>最新收錄</h2></div>
@@ -85,9 +105,9 @@ const structuredData = {
       <a href="/latest/">查看全部 →</a>
     </div>
     <div class="card-grid" role="list">
-      {firstPage.cards.map((card) => <div role="listitem"><MovieCardV1 card={card} /></div>)}
+      {latestCards.map((card) => <div role="listitem"><MovieCardV1 card={card} /></div>)}
     </div>
-    <CatalogPagination current={1} total={firstPage.total} />
+    <CatalogPagination current={1} total={totalPages} />
   </section>
 
   <section class="promo-picks" data-promo-picks>
@@ -117,3 +137,8 @@ const structuredData = {
     </div>
   </section>
 </BaseLayout>
+<style is:global>
+  .browse-groups {display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin: 1.5rem 0;}
+  .browse-groups ul {display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; list-style: none; padding: 0;}
+  .browse-groups li span {white-space: nowrap;}
+</style>

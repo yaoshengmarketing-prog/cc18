@@ -2,7 +2,7 @@ import {access, readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {loadLatestAddedMovieCardCatalog, loadLatestAddedPromoCatalog} from '../src/lib/movie-master.mjs';
-import {CATALOG_PAGE_SIZE} from '../src/lib/catalog-pagination.mjs';
+import {CATALOG_PAGE_SIZE, HOME_LATEST_LIMIT} from '../src/lib/catalog-pagination.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 import {
   validateCanonicalMovieMasterIndexEntries,
@@ -196,7 +196,7 @@ if (renderedCards.length !== publicCount || new Set(renderedIds).size !== public
 if (latestCards.length !== publicCount || new Set(latestIds).size !== publicCount) {
   throw new Error(`Latest expected ${publicCount} unique cards, received ${latestCards.length}`);
 }
-const homeCount = Math.min(CATALOG_PAGE_SIZE, publicCount);
+const homeCount = Math.min(HOME_LATEST_LIMIT, publicCount);
 if (homeCards.length !== homeCount || new Set(homeIds).size !== homeCount) {
   throw new Error(`Homepage expected ${homeCount} unique cards, received ${homeCards.length}`);
 }

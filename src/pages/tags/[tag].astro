@@ -1,6 +1,7 @@
 ---
 import {getCollection} from 'astro:content';
 import {isExcluded} from '../../lib/exclusions.mjs';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ReviewCard from '../../components/ReviewCard.astro';
 import MovieCardV1 from '../../components/MovieCardV1.astro';
@@ -55,6 +56,7 @@ const count = kind === 'canonical' ? cards.length : reviews.length;
 const indexable = (kind === 'canonical' || kind === 'source') && count >= 3;
 ---
 <BaseLayout title={`#${label}`} description={`${label}作品與影評索引，目前收錄 ${count} 部作品。`} robots={indexable ? undefined : 'noindex,follow'} adult={true}>
+  <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '標籤索引', href: '/tags/'}, {label: `#${label}`, href: Astro.url.pathname}]} />
   <section class="page-intro"><p class="eyebrow">TAG COLLECTION</p><h1>#{label}</h1><p>{kind === 'source' ? `依 CC18 原始標籤「${label}」整理，目前收錄 ${count} 部本站作品。` : `${kind === 'canonical' ? '本站正式題材' : '本站保留的編輯或歷史標籤'}「${label}」，目前聚合 ${count} 部作品。正式題材收錄量達到可提供獨立比較價值後才開放搜尋索引。`}</p></section>
   <section class="card-grid" role="list">
     {kind === 'canonical'

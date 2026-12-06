@@ -22,6 +22,7 @@ import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
 import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
+import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 
 interface OrderedPerformerRecord {
@@ -45,10 +46,12 @@ export async function getStaticPaths() {
     loadPublishedWorkEvidenceCatalog(),
     loadAggregateCatalog(),
   ]);
+  const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   return reviews.map((review) => ({
     params: {id: review.data.id.toLowerCase()},
     props: {
       review,
+      reading: readingLinks.get(review.data.id) ?? [],
       performers: (performerCatalog.ordered_performers_by_work as Array<{
         stable_movie_id: string;
         performers: OrderedPerformerRecord[];
@@ -62,7 +65,7 @@ export async function getStaticPaths() {
     },
   }));
 }
-const {review, performers, series, evidence, aggregates} = Astro.props;
+const {review, performers, series, evidence, aggregates, reading} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -99,6 +102,7 @@ const showSourceName = visibleSourceTitle !== heading;
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
 const showPilotBlocks = !isControlWork(review.data.id);
+const showReading = showPilotBlocks && !['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004'].includes(review.data.id);
 const publicHref = publicWorkDataHref(officialFacts, review.data);
 const publicLabel = publicWorkDataLabel(officialFacts, review.data) ?? '官方或商品資料頁';
 const sourceName = sourceSiteDisplayName(review.data.sourceSite);
@@ -254,6 +258,15 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         </nav>}
       </div>
     </section>
+
+    {showReading && reading.length > 0 && <nav class="selection-analysis" aria-labelledby="work-reading-title">
+      <div class="selection-panel">
+        <h2 id="work-reading-title">接續閱讀</h2>
+        <ul>{reading.map((card: {href: string; catalog_code: string; title: string}) =>
+          <li><a href={card.href}>{card.title.startsWith(card.catalog_code) ? card.title : `${card.catalog_code}　${card.title}`}</a></li>
+        )}</ul>
+      </div>
+    </nav>}
 
     {hasPublishedVideo && <section class="work-video" aria-labelledby="work-video-title">
       <div><p class="eyebrow">SHORT VIDEO</p><h2 id="work-video-title">本站製作的 9 秒短片</h2></div>
