@@ -6,6 +6,7 @@ import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/stati
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
+import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {WORK_ROUTE_PREFIX} from '../src/lib/work-url.mjs';
 import {loadSeriesCatalog} from '../src/lib/series-catalog.mjs';
 import {parseSeriesRouteSegment} from '../src/lib/series-identity.mjs';
@@ -95,7 +96,26 @@ export function validateSeriesHtmlFileSet({allHtmlPaths, series}) {
   return true;
 }
 
-export function validatePerformerPageHtml({performer, html, file = performer.href}) {
+let publicProfiles = null;
+
+// sameAs / birthDate may only come from the public-data block (A-grade official accounts, A/B full birth dates).
+function validatePublicProfileSchema({person, html, performer, publicProfile}) {
+  const expectedSameAs = publicProfile?.jsonld?.sameAs ?? [];
+  const actualSameAs = Object.hasOwn(person, 'sameAs') ? asNameArray(person.sameAs) : [];
+  if (!sameOrderedValues(actualSameAs, expectedSameAs)) {
+    throw new Error(`${performer.stable_performer_id}: unapproved Person sameAs is not allowed`);
+  }
+  const expectedBirth = publicProfile?.jsonld?.birthDate ?? '';
+  if ((person.birthDate ?? '') !== expectedBirth) {
+    throw new Error(`${performer.stable_performer_id}: Person birthDate must match the public-data block`);
+  }
+  const hasBlock = html.includes('data-public-profile');
+  if (hasBlock !== Boolean(publicProfile?.rows?.length)) {
+    throw new Error(`${performer.stable_performer_id}: public-data block must render exactly when public profile data exists`);
+  }
+}
+
+export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null}) {
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
   if (canonicalTags.length !== 1) {
     throw new Error(`${performer.stable_performer_id}: performer page requires exactly one canonical link in ${file}`);
@@ -133,6 +153,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
       throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
     }
     validateVisiblePerformerAliases($, person, performer);
+    validatePublicProfileSchema({person, html, performer, publicProfile});
     return {canonical: expectedCanonical, shouldIndex, alternateNames};
   }
 
@@ -163,7 +184,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   if (person.name !== performer.primary_display_name || person.url !== expectedCanonical || person['@id'] !== expectedCanonical) {
     throw new Error(`${performer.stable_performer_id}: Person identity differs from visible stable identity`);
   }
-  if (Object.hasOwn(person, 'sameAs')) throw new Error(`${performer.stable_performer_id}: unapproved Person sameAs is not allowed`);
+  validatePublicProfileSchema({person, html, performer, publicProfile});
   const $ = load(html);
   validateVisiblePerformerAliases($, person, performer);
   const alternateNames = asNameArray(person.alternateName);
@@ -426,7 +447,8 @@ export async function runPostbuildSeo({
     } else if (expectedPerformerFiles.has(relativePath)) {
       const performer = expectedPerformerFiles.get(relativePath);
       parsePerformerRouteSegment(performer.route_segment);
-      const result = validatePerformerPageHtml({performer, html, file: relativePath});
+      publicProfiles ??= await loadPublicProfiles({root: process.cwd()});
+      const result = validatePerformerPageHtml({performer, html, file: relativePath, publicProfile: publicProfiles.get(performer.route_segment) ?? null});
       performerResults.set(performer.stable_performer_id, result);
     } else if (relativePath === 'series/index.html') {
       if (/name="robots" content="[^"]*noindex/i.test(html)) throw new Error('Series index must remain indexable');

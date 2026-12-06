@@ -1,0 +1,55 @@
+---
+// Renders the 「公開演藝資料」 block from data/performer-profiles-extra (see src/lib/performer-public-profile.mjs).
+import {EXTERNAL_LINK_REL, VARIANT_HEADING} from '../lib/performer-public-profile.mjs';
+
+interface Props {profile?: any}
+const {profile} = Astro.props;
+const rows = profile?.rows ?? [];
+---
+{rows.length > 0 && (
+  <section class="performer-relations performer-public-data" aria-labelledby="performer-public-data-title" data-public-profile>
+    <h2 id="performer-public-data-title">公開演藝資料</h2>
+    <dl class="pd-facts">
+      {rows.map((row: any) => (
+        <div data-field={row.key}>
+          <dt>{row.label}</dt>
+          <dd>
+            {row.items.map((item: any, index: number) => (
+              <>
+                {index > 0 && '／'}
+                {item.href
+                  ? <a href={item.href} rel={EXTERNAL_LINK_REL} target="_blank" lang={item.lang || undefined}>{item.text}</a>
+                  : <span lang={item.lang || undefined}>{item.text}</span>}
+                {!row.shared && (
+                  <small class="pd-source"><a href={item.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={item.source.title}>{item.source.label}</a>{item.source.note && <span>・{item.source.note}</span>}</small>
+                )}
+              </>
+            ))}
+            {row.shared && (
+              <small class="pd-source"><a href={row.sharedSource.url} rel={EXTERNAL_LINK_REL} target="_blank" title={row.sharedSource.title}>{row.sharedSource.label}</a>{row.sharedSource.note && <span>・{row.sharedSource.note}</span>}</small>
+            )}
+            {row.variants.length > 0 && (
+              <span class="pd-variants">{VARIANT_HEADING}：{row.variants.map((variant: any, index: number) => (
+                <>{index > 0 && '、'}{variant.text}<small class="pd-source"><a href={variant.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={variant.source.title}>{variant.source.label}</a></small></>
+              ))}</span>
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+    <p class="pd-note">標「官方資料」的項目取自經紀公司、片商或本人公開頁；標「網路公開資料整理」的項目整理自公開網站，點小字可開啟來源。沒有查到的項目不顯示。</p>
+  </section>
+)}
+
+<style>
+  .performer-public-data { display: grid; gap: 10px; }
+  .pd-facts { display: grid; gap: 10px; margin: 0; }
+  .pd-facts > div { display: grid; grid-template-columns: minmax(110px, .35fr) 1fr; gap: 16px; padding-block: 12px; border-top: 1px solid #d7d7dc; }
+  .pd-facts dt { color: #68686f; font-size: .82rem; font-weight: 800; }
+  .pd-facts dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+  .pd-source { margin-left: 6px; color: #68686f; font-size: .78rem; font-weight: 500; }
+  .pd-source a { color: inherit; text-decoration: underline; }
+  .pd-variants { display: block; margin-top: 4px; color: #4a4a52; font-size: .88rem; font-weight: 500; }
+  .pd-note { margin: 0; color: #68686f; font-size: .85rem; }
+  @media (max-width: 560px) { .pd-facts > div { grid-template-columns: 1fr; gap: 6px; } }
+</style>
