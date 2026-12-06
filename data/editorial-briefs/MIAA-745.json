@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "id": "MIAA-745",
+  "generated_at": "2026-12-06T07:01:27.389Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIAA-745.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "東條夏",
+    "premise": "作品以「東條夏」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「東條夏」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "東條夏",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "美少女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "親吻"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由東條夏演出，這部作品與本站已發布的護士角色扮演、婚姻題材評析，選片時最關鍵的設定差異是什麼？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIAA745",
+      "supports": "核對官方發售日、DVD 版片長、導演、系列欄、日文演員署名及廠牌作品連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=g40dn328Y2b&cat=19",
+      "supports": "來源標題與簡介以沿路接吻、公開場合的挑逗及約會作為本作設定；來源檔日期另保留原值。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kCsywYUs37p&cat=19",
+      "supports": "HMN-894 的來源簡介以病房及護士治療角色扮演為設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rowNLM1cO6h&cat=19",
+      "supports": "DASS-553 的來源簡介以妻子外遇及夫妻關係為設定。"
+    }
+  ],
+  "angle_candidates": [
+    "用沿路接吻的約會設定，對照同演員作品中的病房角色扮演與婚姻衝突。",
+    "分清官方發售日、配信開始日與來源檔日期，並核對兩種版本的片長。",
+    "從公開簡介判斷本作是否符合偏好主動挑逗與公開場合情境的讀者。"
+  ],
+  "selected_thesis": "本作的選片線索是以接吻作為約會中的挑逗條件，並把情境延伸到多種公開場所；偏好病房角色扮演或婚姻衝突的讀者，可從東條夏其他已發布評析另選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "東條夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "東條夏｜沿路接吻的挑逗約會",
+  "display_short_title": "東條夏的接吻約會",
+  "title": "從公開場合的接吻設定，辨認這部約會題材",
+  "seo_title": "MIAA-745 東條夏｜沿路接吻約會選片評析",
+  "social_title": "東條夏的接吻約會，和她的病房、婚姻題材怎麼選？",
+  "short_review": "MIAA-745 的來源簡介以公開場合的接吻挑逗推動約會設定。想看這種主動提出條件的互動前提，可先查本作；偏好病房角色扮演或夫妻關係衝突，可對照東條夏的其他已發布評析。",
+  "editorial_angle": "以來源簡介中的約會條件與場所，對照同演員作品的人物關係；官方日期與不同版本片長各按原有類型呈現。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出街上、店家、超商、居酒屋及十字路口，並以接吻作為約會中的挑逗條件。",
+      "supports": "本作的選片重點在公開場合與主動提出條件的約會設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-894 的來源簡介是病房中的護士治療角色扮演；DASS-553 的來源簡介從妻子的外遇與夫妻關係出發。",
+      "supports": "三部同演員作品可按人物關係和情境起點區分，不據此評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列發售日 2022-12-20、DVD 版 120 分鐘、導演さもあり，系列欄未列。",
+      "supports": "官方發售、實體版本、導演與系列狀態的記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2022-12-16、配信版 117 分鐘。",
+      "supports": "配信日期和片長與 DVD 資料分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2022-12-20，日期類型尚未核實；本站已發布六篇同演員評析。",
+      "supports": "保留來源檔日期原值，並只連結已發布的同演員頁面。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源文案中的挑逗描述寫成已觀看的畫面或演出評價。",
+    "未由相同演員或番號推定官方系列、前作或後作。",
+    "未將尚無紀錄的 FANZA 評分、評論或官方章節表補成推測內容。"
+  ],
+  "decision_guide": {
+    "thesis": "若想按公開簡介尋找以接吻條件推動、場景跨及多種公開場所的約會設定，本作比東條夏的病房角色扮演與婚姻題材更貼近需求。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以沿路接吻與多種公開場所構成約會設定。",
+      "來源簡介把東條夏主動提出的條件放在人物互動中心。",
+      "片商官方系列欄未列，無從確認固定系列安排。"
+    ],
+    "audience_for": [
+      "想按沿路接吻與公開場合的約會前提挑片的讀者。",
+      "想比較東條夏在約會、病房角色扮演及婚姻題材中不同人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以護士治療角色扮演為明確前提的讀者；HMN-894 的來源設定更相符。",
+      "想找以夫妻關係及外遇衝突為主軸的讀者；DASS-553 的來源設定更相符。"
+    ],
+    "questions_answered": [
+      "本作與東條夏的病房、婚姻題材作品差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版片長為何不同？",
+      "目前有沒有可核對的官方評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這場約會以什麼作為選片線索",
+      "body": "MIAA-745 是 MOODYZ 推出的東條夏作品；片商官方日文署名為東條なつ。本站尚無她的已核准繁中顯示名，因此沿用來源人物關係中的「東條夏」，不從日文假名另造漢字姓名。來源簡介把接吻設成約會中的挑逗條件，並點出街上、店家、超商、居酒屋與十字路口等場合。對選片者而言，關鍵是人物主動提出條件，以及親密互動被放進不同公開場合的設定。這些是文案提供的故事前提，不能據此判斷實際呈現效果。來源標籤中的「親吻」呼應主題，卻沒有說出條件與場合如何連在一起；要辨認本作，簡介比單看標籤更有用。"
+    },
+    {
+      "heading": "和東條夏其他作品怎麼選",
+      "body": "背景問題可以具體回答：同樣由東條夏演出，[HMN-894](/works/hmn-894/)的來源簡介將互動放在病房的護士治療角色扮演，本作則以沿路接吻的約會條件開場；想找病房角色設定可查前者，想找公開場合的約會前提可查本作。[DASS-553](/works/dass-553/)從妻子外遇與夫妻關係出發，選片重點是既有婚姻中的衝突，與本作的約會條件不同。本站另有已發布的同演員評析：[DASS-231](/works/dass-231/)談姊弟同居設定，[HMN-913](/works/hmn-913/)談工廠中的被迫情境，[MKMP-758](/works/mkmp-758/)是精選合輯題材，[SODAH-006](/works/sodah-006/)以讀書會與告白為關係起點。這些連結供按設定繼續挑選，不能因演員相同就視為同一系列或推定前後作；本作的官方系列欄未列，前作與後作尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及公開資料能回答到哪裡",
+      "body": "本作適合想找主動提出接吻條件、以多種公開場合構成約會前提的讀者，也適合想比較東條夏在不同人物關係中所處設定的讀者。若想找護士治療角色扮演，HMN-894 的公開設定更直接；若想找夫妻關係與外遇衝突，則可先看 DASS-553 的評析。MOODYZ 官方作品頁列導演為さもあり，系列欄未列；官方章節表尚無紀錄，因此無法按章節介紹內容。FANZA 評價分數與評論尚無紀錄，不能將宣傳文字當作口碑。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2022 年 12 月 20 日。FANZA 公開前端資料列官方配信開始日為 2022 年 12 月 16 日。本站來源檔日期原值為 2022 年 12 月 20 日；來源檔日期類型尚未核實，即使它與官方發售日相同，也須各自保留。DVD 品番為 MIAA745，FANZA 品番為 miaa00745；官方資料所列片商為ムーディーズ，標籤／廠牌為「みんなのキカタン」。\nMOODYZ 官方作品頁記錄的 DVD 版片長為 120 分鐘；[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIAA745)可核對。\nFANZA 公開前端資料記錄的配信版片長為 117 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=miaa00745)可查商品。\n兩個版本的官方紀錄相差 3 分鐘；現有資料沒有說明差異原因，不據此推論內容增減。[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/797604)提供人物資料入口。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=miaa745/)的網址取自片商官方作品頁購買連結，本次未打開該 DVD 頁，也未引用其欄位。本站[來源作品頁](https://cc18.tv/player.php?uuid=g40dn328Y2b&cat=19)供對照來源資料，並非片商官網。以上官方資料於 2026 年 12 月 6 日核對；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見疑問",
+      "body": "問：兩個片長為何不同？答：MOODYZ 記錄的是 DVD 版，FANZA 公開前端資料記錄的是配信版；兩者相差 3 分鐘，原因尚無紀錄。\n問：為什麼有三筆日期？答：官方發售日、官方配信開始日分屬不同類型；本站來源檔另有日期原值，其日期類型尚未核實，不能改稱配信開始日。\n問：能先看評價或章節再決定嗎？答：本次資料中 FANZA 評價分數、評論及官方章節表均尚無紀錄，可先依公開簡介與同演員作品的設定差異挑選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a851fb98925aba5d1075a049374ed3992941522db0aa64d7d1f852a7771cd497",
+    "response_sha256": "63c7ef01bfe7d73a1bb9f34ed5888a3d8e2559f5d11f7c05635fa0b49a2e630c",
+    "research_input_sha256": "949eb6524fa757f19d6c57d995f1e30f046a266129a64d9ea67e1f43fb085890",
+    "official_facts_sha256": "c559bc3313f91c69b54bc60279266888d4c09835adcd230a32c8a9f4fc598ebf",
+    "official_listings_sha256": "4bd30eb8b7fd231c6165289adc13d0d7fd65c182338fcafce83fa7fa1ece3c4a",
+    "related_source_ids": [
+      "SODAH-006",
+      "DASS-231",
+      "DASS-553",
+      "HMN-913",
+      "HMN-894",
+      "MKMP-758"
+    ]
+  }
+}

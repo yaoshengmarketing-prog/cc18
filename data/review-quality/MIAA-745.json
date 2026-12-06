@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIAA-745",
+  "review_sha256": "6735170ba703e910bf25ea54ed8edc0d657ec0a1fc3efa2fe34ec34e17648176",
+  "selected_thesis": "本作的選片線索是以接吻作為約會中的挑逗條件，並把情境延伸到多種公開場所；偏好病房角色扮演或婚姻衝突的讀者，可從東條夏其他已發布評析另選。",
+  "title_basis": {
+    "performer": "東條夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "東條夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "東條夏",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以來源簡介中的約會條件與場所，對照同演員作品的人物關係；官方日期與不同版本片長各按原有類型呈現。",
+    "source_keywords": [
+      "東條夏",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出街上、店家、超商、居酒屋及十字路口，並以接吻作為約會中的挑逗條件。",
+      "supports": "本作的選片重點在公開場合與主動提出條件的約會設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-894 的來源簡介是病房中的護士治療角色扮演；DASS-553 的來源簡介從妻子的外遇與夫妻關係出發。",
+      "supports": "三部同演員作品可按人物關係和情境起點區分，不據此評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列發售日 2022-12-20、DVD 版 120 分鐘、導演さもあり，系列欄未列。",
+      "supports": "官方發售、實體版本、導演與系列狀態的記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2022-12-16、配信版 117 分鐘。",
+      "supports": "配信日期和片長與 DVD 資料分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2022-12-20，日期類型尚未核實；本站已發布六篇同演員評析。",
+      "supports": "保留來源檔日期原值，並只連結已發布的同演員頁面。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案中的挑逗描述寫成已觀看的畫面或演出評價。",
+    "未由相同演員或番號推定官方系列、前作或後作。",
+    "未將尚無紀錄的 FANZA 評分、評論或官方章節表補成推測內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
