@@ -21,7 +21,7 @@ const rows = profile?.rows ?? [];
                   <>
                     {partIndex > 0 && '、'}
                     {part.href
-                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined}>{part.text}</a>
+                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined} data-work-id={part.stable_work_id || undefined}>{part.text}</a>
                       : part.text}
                   </>
                 ))}</span>
@@ -34,7 +34,7 @@ const rows = profile?.rows ?? [];
                   <>
                     {partIndex > 0 && '、'}
                     {part.href
-                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined}>{part.text}</a>
+                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined} data-work-id={part.stable_work_id || undefined}>{part.text}</a>
                       : part.text}
                   </>
                 ))}<small class="wd-source"><a href={variant.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={variant.source.title}>{variant.source.label}</a></small></>

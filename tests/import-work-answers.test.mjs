@@ -6,9 +6,9 @@ import {join} from 'node:path';
 import {parseResearchAnswers} from '../scripts/data/import-research-answers.mjs';
 import {
   STUDENT_AGE_REVIEW_WORKS, WORK_FIELD_LABELS, applyAttributionRule, canBeAttributionPrimary,
-  cleanAttributionName, extractPerformerName, importWorkAnswers, isExcludedByCollectionRule,
-  parseCreditAnswer, parseEditions, parseIncludedIn,
-  parseMinutes, parseWorkTypes, shapeWorkValue, workPath,
+  cleanAttributionName, extractPerformerName, hyphenateCatalogCode, importWorkAnswers,
+  isExcludedByCollectionRule, isFieldOmittedByInstruction, parseCreditAnswer, parseEditions,
+  parseIncludedIn, parseMinutes, parseWorkTypes, shapeWorkValue, workFieldFromLabel, workPath,
 } from '../scripts/data/import-work-answers.mjs';
 
 const date = '2026-12-07';
@@ -271,3 +271,75 @@ test('semicolon-separated attribution keeps the first name as the main value and
   assert.equal(facts.performers_zh[0].value, '藤川怜奈');
 });
 
+
+test('official studio pages are grade A even if the answer labelled them B, and DVD codes get a hyphen', () => {
+  assert.equal(hyphenateCatalogCode('DASS231'), 'DASS-231');
+  assert.equal(hyphenateCatalogCode('CAWB078'), 'CAWB-078');
+  const root = tmp();
+  const markdown = pipe('ADN-814', [
+    ['官方發售日', '2026-11-05', 'https://attackers.net/works/detail/ADN814（B）', '1'],
+    ['DVD 品番', 'ADN814', 'https://attackers.net/works/detail/ADN814（B）', '1'],
+    ['封面來源', '官方作品頁圖片', 'https://attackers.net/works/detail/ADN814（B）', '1'],
+  ]);
+  assert.equal(run(markdown, root).totals.written, 1);
+  const facts = load(root, 'ADN-814').facts;
+  assert.equal(facts.official_release[0].source_grade, 'A');
+  assert.equal(facts.official_release[0].attribution, undefined);
+  assert.equal(facts.dvd_code[0].value, 'ADN-814');
+  assert.equal(facts.cover[0].value, 'https://attackers.net/works/detail/ADN814');
+  assert.equal(facts.cover[0].source_grade, 'A');
+});
+
+test('versions without a medium are not imported, date-only DVD editions are, and field-level exclusion phrases skip only that field', () => {
+  assert.deepEqual(parseEditions('2026-10-15；片長記載為120，版本未明'), []);
+  assert.deepEqual(parseEditions('DVD 2026-11-05'), [{edition: 'dvd', date: '2026-11-05'}]);
+  assert.equal(isFieldOmittedByInstruction('依指定排除條件不列'), true);
+  assert.equal(isFieldOmittedByInstruction('未收錄，依題單內容限制排除'), true);
+  assert.equal(isExcludedByCollectionRule('依指定排除條件不列'), false);
+  const root = tmp();
+  const markdown = [
+    '題 1｜BBAN-612',
+    ['1-版本日期／片長', 'DVD 2026-10-01／119分', 'https://bibian-av.com/works/detail/BBAN612（A）', '1'].join('\t'),
+    ['1-作品類型', '依指定排除條件不列', '無', '無'].join('\t'),
+    '',
+    '題 2｜MUDR-406',
+    ['2-官方簡介', '未收錄，依題單內容限制排除', 'https://example.com/x（C）', '1'].join('\t'),
+    ['2-廠牌', 'Muku', 'https://example.com/x（C）', '1'].join('\t'),
+    '',
+  ].join('\n');
+  const result = run(markdown, root);
+  assert.equal(result.totals.written, 2);
+  assert.equal(result.totals.rule_excluded, 2);
+  const one = load(root, 'BBAN-612').facts;
+  assert.equal(one.editions[0].value[0].edition, 'dvd');
+  assert.ok(!one.work_types);
+  const two = load(root, 'MUDR-406').facts;
+  assert.ok(!two.synopsis);
+  assert.equal(two.label[0].value, 'Muku');
+  assert.equal(two.label[0].attribution, '網路公開資料整理');
+});
+
+test('grouped 第 N 題：CODE headers attach following rows to that work', () => {
+  const root = tmp();
+  const markdown = [
+    '第 6 題：CMN-265',
+    ['6-官方發售日', '2026-09-01', 'https://attackers.net/works/detail/CMN265（A）', '1'].join('\t'),
+    '',
+  ].join('\n');
+  assert.equal(run(markdown, root).totals.written, 1);
+  assert.equal(load(root, 'CMN-265').facts.official_release[0].value, '2026-09-01');
+});
+
+test('labels without spaces still map, and official plot synopses with 結婚 are imported', () => {
+  assert.equal(workFieldFromLabel('DVD品番'), 'dvd_code');
+  assert.equal(workFieldFromLabel('FANZA商品頁與核對日'), 'fanza_page');
+  const root = tmp();
+  const markdown = pipe('ACHJ-089', [
+    ['官方簡介', '以已婚女性與鄰居之間的互動為主軸。', 'https://madonna-av.com/works/detail/ACHJ089（A）', '1'],
+    ['DVD品番', 'ACHJ089', 'https://madonna-av.com/works/detail/ACHJ089（A）', '1'],
+  ]);
+  assert.equal(run(markdown, root).totals.written, 1);
+  const facts = load(root, 'ACHJ-089').facts;
+  assert.match(facts.synopsis[0].value, /已婚女性/);
+  assert.equal(facts.dvd_code[0].value, 'ACHJ-089');
+});
