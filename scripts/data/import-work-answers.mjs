@@ -116,6 +116,52 @@ const NAME_PATTERNS = [
 ];
 const BARE_NAME = /^[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}A-Za-z][\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}A-Za-z0-9・･.\s]{0,40}$/u;
 const UNCREDITED = /^(?:無|沒有)(?:獨立)?(?:官方)?署名|^無獨立官方署名|^沒有獨立官方署名|^官方未列演員|^未列演員/u;
+const ATTRIBUTION_SITE_TAIL = /(?:\s+|,|，)+((?:The\s+)?Idol\s+Base|日本女[優优](?:[資资]料[庫库]|数据库)|AV女優の名前特定wiki|품번SEARCH(?:\+\d+)?|\+\d+)(?:\s+.*)?$/giu;
+const NOT_A_NAME = /保留日文藝名|找不到獨立中文|沒有中文名|無獨立中文|其餘找不到|原名保留/u;
+
+// GPT rows marked 依規則排除 / 不列入 / 不收錄 (face comparison, unclear sources, excluded topics) must not be imported.
+export function isExcludedByCollectionRule(text) {
+  return /不列入|不收錄|依規則排除|依指定排除規則|依原批次排除|依指定題材排除|排除人臉|涉及原先指定排除|涉及匿名人物辨識/u.test(String(text ?? ''));
+}
+
+export function isAttributionNote(text) {
+  const raw = String(text ?? '').trim();
+  if (!raw) return false;
+  if (/(?:介紹文字|未獨立列名|但演員欄)/u.test(raw)) return true;
+  if (/(?:^|[/／\s])(?:[A-Za-z0-9]+\s*)?另列\s*\S/u.test(raw) && !/介紹文字|未獨立列名|但演員欄/.test(raw)) return false;
+  return /存在其他|辨識結果|未採用|未採計|人臉比對|刊載相同|同站|另有收錄|比對型|未計入|僅找到|羅馬拼音|部分一致|網站標為|未交代|認定依據|資料庫列出|其餘找不到|名單可能|不完整|其餘保留|官方使用此名|演員欄|兩人共演|記為未特定|尚不能確認|出演名單|加問號|來源為|出演者確定|屬部分|列出\d+人/u.test(raw);
+}
+
+export function looksLikePerformerName(text) {
+  const raw = String(text ?? '').trim();
+  if (!raw || isNotFound(raw) || isExcludedByCollectionRule(raw) || NOT_A_NAME.test(raw) || isAttributionNote(raw)) return false;
+  if (/[0-9]/.test(raw) || /https?:|www\.|\.com/i.test(raw)) return false;
+  if (/^[A-Z][A-Za-z.]+(?:\s+[A-Z][A-Za-z.]+){0,2}$/u.test(raw)) return true;
+  if (/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(raw) && BARE_NAME.test(raw) && raw.length <= 20) return true;
+  if (/^[\p{Script=Han}]{2,5}$/u.test(raw)) return true;
+  return false;
+}
+
+
+export function isQuestionExcludedByRule(question) {
+  return (question.rows ?? []).some((row) => [row.answer, row.variants].some((cell) => isExcludedByCollectionRule(cell)));
+}
+
+export function cleanAttributionName(text) {
+  let raw = String(text ?? '').replace(/\s+/g, ' ').trim();
+  if (!raw || isNotFound(raw) || isExcludedByCollectionRule(raw) || NOT_A_NAME.test(raw)) return '';
+  for (let i = 0; i < 3; i += 1) {
+    const next = raw.replace(ATTRIBUTION_SITE_TAIL, '').trim();
+    if (next === raw) break;
+    raw = next;
+  }
+  const listed = raw.match(/(?:另列|又名|又作|中文另譯|另譯)[：:\s]*([^\s（(].*)$/u) ?? raw.match(/(?:中文資料)?另有\s*([^的，,；;]{2,12})的寫法/u);
+  if (listed) raw = listed[1].trim();
+  raw = raw.replace(/[（(][^）)]*[）)]/gu, '').trim().replace(/[，,；;]+$/u, '').trim();
+  const names = raw.split(/[、，,]/u).map((item) => item.trim()).filter(Boolean);
+  const ok = names.filter((item) => looksLikePerformerName(item) && !UNCREDITED.test(item));
+  return ok.join('、');
+}
 
 export function extractPerformerName(text) {
   const raw = String(text ?? '').replace(/\s+/g, ' ').trim();
@@ -198,6 +244,10 @@ export function shapeWorkValue(field, rawText) {
     const code = text.match(/[A-Za-z0-9][A-Za-z0-9_-]{2,}/u)?.[0] ?? text;
     return {value: field === 'fanza_code' ? code : normalizeWorkId(code) === normalizeWorkId(text) ? normalizeWorkId(text) : code, note: ''};
   }
+  if (field === 'performers_ja' || field === 'performers_zh') {
+    const cleaned = cleanAttributionName(text);
+    return {value: cleaned, note: cleaned ? '' : text};
+  }
   return shapeValue(field, text);
 }
 
@@ -253,8 +303,8 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     if (!sources.length) { stats.no_source += 1; continue; }
     const agreement = Number.isFinite(Number(row.agreement)) ? Number(row.agreement) : 0;
     const applyAgreement = (entry) => {
-      const count = Math.max(agreement || 0, entry.agreement_count ?? 0, sources.length, 1);
-      entry.agreement_count = count;
+      // Prefer the researcher-reported 一致家數; do not inflate it to the URL count.
+      entry.agreement_count = agreement > 0 ? agreement : Math.max(entry.agreement_count ?? 0, sources.length, 1);
       return entry;
     };
     const blocked = (value, note = '') => {
@@ -286,15 +336,41 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
       }
       continue;
     }
-    const shaped = shapeWorkValue(field, parsed.primary.text);
+    let shaped = shapeWorkValue(field, parsed.primary.text);
+    const aliasChunks = [];
+    if (ATTRIBUTION_FIELDS.has(field) && !hasContent(shaped.value)) {
+      const chunks = String(parsed.primary.text).split(/[；;]/u).map((item) => item.trim()).filter((item) => item && !isNotFound(item));
+      const named = chunks.map((item) => shapeWorkValue(field, item)).filter((item) => hasContent(item.value));
+      if (named.length) {
+        shaped = named[0];
+        aliasChunks.push(...named.slice(1));
+      }
+    }
     if (!hasContent(shaped.value)) { stats.not_found += 1; continue; }
     if (blocked(shaped.value, shaped.note)) continue;
     const entry = applyAgreement(toWorkEntry(field, shaped, parsed.primary.notes, sources, verifiedAt));
     const variants = [];
-    const variantTexts = [...parsed.variants, ...String(row.variants ?? '').split(/[、，,；;]/u).map((item) => ({text: item.trim(), notes: []})).filter((item) => item.text && item.text !== '無')];
+    for (const item of aliasChunks) {
+      if (blocked(item.value, item.note) || item.value === shaped.value) continue;
+      const source = sources.at(-1);
+      variants.push(toWorkVariant(field, item, item.note ? [item.note] : [], source.grade, source, verifiedAt));
+    }
+    const variantTexts = [...parsed.variants];
+    const rawVariant = String(row.variants ?? '').trim();
+    if (rawVariant && rawVariant !== '無') {
+      for (const piece of rawVariant.split(/[、，,；;]/u).map((item) => item.trim()).filter((item) => item)) {
+        if (ATTRIBUTION_FIELDS.has(field) && isAttributionNote(piece)) entry.note = joinNotes(entry.note, piece);
+        else variantTexts.push({text: piece, notes: []});
+      }
+    }
     for (const item of variantTexts) {
       const itemShape = shapeWorkValue(field, item.text);
-      if (!hasContent(itemShape.value) || blocked(itemShape.value, itemShape.note)) continue;
+      if (!hasContent(itemShape.value) || blocked(itemShape.value, itemShape.note)) {
+        if (ATTRIBUTION_FIELDS.has(field) && item.text && !isNotFound(item.text) && !isExcludedByCollectionRule(item.text)) {
+          entry.note = joinNotes(entry.note, item.text);
+        }
+        continue;
+      }
       const source = sources.at(-1);
       variants.push(toWorkVariant(field, itemShape, item.notes, source.grade, source, verifiedAt));
     }
@@ -350,7 +426,7 @@ export function mergeWorkFacts(existingFacts, incomingFacts) {
   return {facts, summary};
 }
 
-const emptyStats = () => ({not_found: 0, no_source: 0, private_blocked: 0, minor_blocked: 0, pending_review: 0, protected_skipped: 0});
+const emptyStats = () => ({not_found: 0, no_source: 0, private_blocked: 0, minor_blocked: 0, pending_review: 0, protected_skipped: 0, rule_excluded: 0});
 
 export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) {
   const questions = parseResearchAnswers(markdown).filter((question) => question.kind === 'work');
@@ -362,6 +438,12 @@ export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) 
   for (const question of questions) {
     const stats = emptyStats();
     const id = normalizeWorkId(question.id);
+    if (isQuestionExcludedByRule(question)) {
+      stats.rule_excluded += 1;
+      for (const key of Object.keys(stats)) totals[key] += stats[key];
+      reports.push({id, name: question.name, changed: false, skipped: 'rule_excluded', ...stats});
+      continue;
+    }
     if (protectedWork(id)) {
       stats.protected_skipped += 1;
       for (const key of Object.keys(stats)) totals[key] += stats[key];

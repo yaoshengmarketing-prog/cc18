@@ -21,6 +21,7 @@ import {
   isPublicMovieCardMaster,
   LEGACY_PERFORMER_REDIRECTS,
   LEGACY_SERIES_REDIRECTS,
+  officialWorkPageHtml,
   visiblePerformerLinksMatch,
 } from '../scripts/validate-movie-master-preview.mjs';
 import {normalizeWorkSlug, resolveInternalWorkHref, workCanonicalUrl, workPath} from '../src/lib/work-url.mjs';
@@ -704,6 +705,17 @@ test('preview and formal search keep the neutral catalog while home and Latest s
   assert.doesNotMatch(searchBuilder, /loadLatestAddedMovieCardCatalog|loadMovieMasterCardPreview|preview\/movie-master-cards|preview\./);
 });
 
+
+
+test('actress links inside 作品公開資料 are not treated as official typed relations', () => {
+  const official = '<a href="/actresses/cc18-tv-actor-23717/" data-performer-id="cc18.tv:actor:23717">蕾</a>';
+  const extra = '<section data-work-public-profile><a href="/actresses/cc18-tv-actor-46711/" data-performer-id="cc18.tv:actor:46711">花子</a></section>';
+  const html = official + official + extra;
+  const remu = {href: '/actresses/cc18-tv-actor-23717/', stable_performer_id: 'cc18.tv:actor:23717'};
+  const collect = (page) => [...page.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)].map((match) => ({href: match[1], stablePerformerId: match[2]}));
+  assert.equal(visiblePerformerLinksMatch(collect(html), [remu]), false);
+  assert.equal(visiblePerformerLinksMatch(collect(officialWorkPageHtml(html)), [remu]), true);
+});
 
 test('work-page performer links may appear more than twice if they stay on the typed set', () => {
   const remu = {href: '/actresses/cc18-tv-actor-23717/', stable_performer_id: 'cc18.tv:actor:23717'};

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  buildWorkPublicProfile, chooseWorkPrimary, formatEditions, formatWorkTypes, hiddenReasonForWork,
+  attachWorkPerformerLinks, buildWorkPublicProfile, chooseWorkPrimary, findPerformerPage,
+  formatEditions, formatWorkTypes, hiddenReasonForWork,
   OFFICIAL_SOURCE_LABEL, PUBLIC_WEB_SOURCE_LABEL,
 } from '../src/lib/work-public-profile.mjs';
 import {STUDENT_AGE_REVIEW_WORKS} from '../scripts/data/import-work-answers.mjs';
@@ -66,3 +67,28 @@ test('student-age review works, protected works and the control group get no blo
   assert.equal(hiddenReasonForWork(controlId), 'control');
   assert.equal(buildWorkPublicProfile({id: controlId, facts: {label: [entry('X', 'A')]}}).rows.length, 0);
 });
+
+test('attribution names link to an on-site actress page when the catalog has exactly one match', () => {
+  const profile = buildWorkPublicProfile({id: 'ZZ-301', facts: {
+    performers_ja: [entry('美園和花、花子', 'C', {agreement_count: 2})],
+    performers_zh: [entry('美園和花', 'C', {agreement_count: 2})],
+  }});
+  const ja = profile.rows.find((row) => row.key === 'performers_ja');
+  assert.equal(ja.label, '女優歸屬');
+  assert.equal(ja.items[0].source.label, '網路公開資料整理・2 家');
+  const catalog = [
+    {primary_display_name: '美園和花', name_ja: '美園和花', href: '/performers/cc18-tv-actor-1/', stable_performer_id: 'cc18.tv:actor:1'},
+    {primary_display_name: '另一人', name_ja: '別の人', href: '/performers/cc18-tv-actor-2/', stable_performer_id: 'cc18.tv:actor:2'},
+  ];
+  const linked = attachWorkPerformerLinks(profile, catalog);
+  const parts = linked.rows.find((row) => row.key === 'performers_ja').items[0].parts;
+  assert.equal(parts[0].href, '/performers/cc18-tv-actor-1/');
+  assert.equal(parts[1].href, '');
+  assert.equal(findPerformerPage('花子', catalog), null);
+  const ambiguous = attachWorkPerformerLinks(profile, [
+    ...catalog,
+    {primary_display_name: '美園和花', name_ja: '美園和花', href: '/performers/cc18-tv-actor-9/', stable_performer_id: 'cc18.tv:actor:9'},
+  ]);
+  assert.equal(ambiguous.rows.find((row) => row.key === 'performers_ja').items[0].parts[0].href, '');
+});
+

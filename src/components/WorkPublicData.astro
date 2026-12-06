@@ -17,13 +17,27 @@ const rows = profile?.rows ?? [];
             {row.items.map((item: any, index: number) => (
               <>
                 {index > 0 && '／'}
-                <span lang={item.lang || undefined}>{item.text}</span>
+                <span lang={item.lang || undefined}>{(item.parts?.length ? item.parts : [{text: item.text, href: item.href}]).map((part: any, partIndex: number) => (
+                  <>
+                    {partIndex > 0 && '、'}
+                    {part.href
+                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined}>{part.text}</a>
+                      : part.text}
+                  </>
+                ))}</span>
                 <small class="wd-source"><a href={item.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={item.source.title}>{item.source.label}</a>{item.source.note && <span>・{item.source.note}</span>}</small>
               </>
             ))}
             {row.variants.length > 0 && (
               <span class="wd-variants">{VARIANT_HEADING}：{row.variants.map((variant: any, index: number) => (
-                <>{index > 0 && '、'}{variant.text}<small class="wd-source"><a href={variant.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={variant.source.title}>{variant.source.label}</a></small></>
+                <>{index > 0 && '、'}{(variant.parts?.length ? variant.parts : [{text: variant.text, href: ''}]).map((part: any, partIndex: number) => (
+                  <>
+                    {partIndex > 0 && '、'}
+                    {part.href
+                      ? <a href={part.href} data-performer-id={part.stable_performer_id || undefined}>{part.text}</a>
+                      : part.text}
+                  </>
+                ))}<small class="wd-source"><a href={variant.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={variant.source.title}>{variant.source.label}</a></small></>
               ))}</span>
             )}
           </dd>

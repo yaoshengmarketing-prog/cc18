@@ -26,7 +26,7 @@ import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
-import {loadPublicWorkProfiles} from '../../lib/work-public-profile.mjs';
+import {attachWorkPerformerLinks, loadPublicWorkProfiles} from '../../lib/work-public-profile.mjs';
 
 interface OrderedPerformerRecord {
   stable_performer_id: string;
@@ -67,7 +67,7 @@ export async function getStaticPaths() {
       }>).find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.series ?? [],
       evidence: evidenceCatalog.records.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`),
       aggregates: aggregateCatalog.ordered_by_work.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.links ?? [],
-      workPublicProfile: workPublicProfiles.get(review.data.id) ?? null,
+      workPublicProfile: attachWorkPerformerLinks(workPublicProfiles.get(review.data.id) ?? null, performerCatalog.performers),
     },
   }));
 }

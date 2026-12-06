@@ -6,7 +6,8 @@ import {join} from 'node:path';
 import {parseResearchAnswers} from '../scripts/data/import-research-answers.mjs';
 import {
   STUDENT_AGE_REVIEW_WORKS, WORK_FIELD_LABELS, applyAttributionRule, canBeAttributionPrimary,
-  extractPerformerName, importWorkAnswers, parseCreditAnswer, parseEditions, parseIncludedIn,
+  cleanAttributionName, extractPerformerName, importWorkAnswers, isExcludedByCollectionRule,
+  parseCreditAnswer, parseEditions, parseIncludedIn,
   parseMinutes, parseWorkTypes, shapeWorkValue, workPath,
 } from '../scripts/data/import-work-answers.mjs';
 
@@ -219,3 +220,54 @@ test('the wide attribution table and 另有說法 column import one-source names
   assert.equal(facts.performers_zh[0].value, '小花');
   assert.ok(!facts.credit_status);
 });
+
+test('rule-excluded answers are not imported, site-name suffixes are cleaned, and agreement_count follows 一致家數', () => {
+  assert.equal(isExcludedByCollectionRule('不列入／涉及匿名人物辨識及隱私疑慮'), true);
+  assert.equal(isExcludedByCollectionRule('不收錄／依指定排除規則處理'), true);
+  assert.equal(cleanAttributionName('唯奈美月  日本女优资料库'), '唯奈美月');
+  assert.equal(cleanAttributionName('結城るみな  The Idol Base 日本女优数据库'), '結城るみな');
+  assert.equal(cleanAttributionName('找不到獨立中文用例'), '');
+  assert.equal(cleanAttributionName('保留日文藝名'), '');
+  assert.equal(cleanAttributionName('AVBase 另列星空のあ（1 家）'), '星空のあ');
+  const root = tmp();
+  const markdown = [
+    '題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法',
+    '1｜ZZ-601｜花子｜小花  日本女优资料库｜https://example.com/a?utm_source=chatgpt.com https://example.com/b｜1｜存在其他辨識結果，未採用',
+    '2｜ZZ-602｜不列入｜｜https://example.com/x｜1｜依指定題材排除規則處理',
+    '3｜ZZ-603｜找不到｜找不到｜無｜無｜排除人臉比對來源',
+    '4｜ZZ-604｜華子｜保留日文藝名｜https://example.com/c（C）｜2｜',
+    '',
+  ].join('\n');
+  const result = run(markdown, root);
+  assert.equal(result.totals.written, 2);
+  assert.equal(result.totals.rule_excluded, 2);
+  assert.ok(!existsSync(workPath(root, 'ZZ-602')));
+  assert.ok(!existsSync(workPath(root, 'ZZ-603')));
+  const one = load(root, 'ZZ-601').facts;
+  assert.equal(one.performers_ja[0].value, '花子');
+  assert.equal(one.performers_ja[0].agreement_count, 1);
+  assert.equal(one.performers_ja[0].attribution, '網路公開資料整理');
+  assert.ok(!one.performers_ja[0].variants);
+  assert.match(one.performers_ja[0].note, /存在其他辨識結果/);
+  assert.equal(one.performers_zh[0].value, '小花');
+  assert.equal(one.performers_ja[0].source_url, 'https://example.com/a');
+  const two = load(root, 'ZZ-604').facts;
+  assert.equal(two.performers_ja[0].value, '華子');
+  assert.equal(two.performers_ja[0].agreement_count, 2);
+  assert.ok(!two.performers_zh);
+});
+
+test('semicolon-separated attribution keeps the first name as the main value and the rest as 另有說法', () => {
+  const root = tmp();
+  const markdown = [
+    '題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法',
+    '1｜ZZ-701｜藤川れいな；Haru Ogawa（日文寫法未取得）｜藤川怜奈；找不到｜https://example.com/goji（C）｜1｜',
+    '',
+  ].join('\n');
+  assert.equal(run(markdown, root).totals.written, 1);
+  const facts = load(root, 'ZZ-701').facts;
+  assert.equal(facts.performers_ja[0].value, '藤川れいな');
+  assert.equal(facts.performers_ja[0].variants[0].value, 'Haru Ogawa');
+  assert.equal(facts.performers_zh[0].value, '藤川怜奈');
+});
+
