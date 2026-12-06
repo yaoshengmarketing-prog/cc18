@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SIRO-5758",
+  "review_sha256": "3deb359a21bdd47a2a0950df1303d60389dbf830e1c285248345a9e2cd96602d",
+  "selected_thesis": "本作的選片線索是來源簡介所寫的婚姻背景與嘗試新經歷的動機；同一來源系列分類下，SIRO-5734 著重單身者因觀看成人影片而報名，SIRO-5780 則著重社交經驗與特定體驗意願。這些差異能幫讀者按人物前提挑選，不能用來判斷成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "【初撮り】ネットでAV応募→AV体験撮影",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "【初撮り】ネットでAV応募→AV体験撮影",
+    "editorial_judgment": "從應徵者為何報名切入，比較婚姻背景、單身狀態與社交經驗如何形成不同的選片方向。",
+    "source_keywords": [
+      "獨家",
+      "【初撮り】ネットでAV応募→AV体験撮影",
+      "素人企劃",
+      "人妻設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱應徵者為「蘭小姐」，設定為結婚兩年，因想體驗不同經歷而報名。",
+      "supports": "可把婚姻背景及報名動機作為本作的主要選片線索；「蘭小姐」不能據此升為已核實的演員署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SIRO-5734 的來源簡介設定應徵者沒有男友，並稱她因觀看成人影片而想報名出演。",
+      "supports": "兩作共享報名體驗的起點，但婚姻狀態與簡介所述動機不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SIRO-5780 的來源簡介著重應徵者透過遊戲與交友管道認識他人的經驗，以及她想嘗試特定玩法的意願。",
+      "supports": "可與本作以婚後生活為背景的設定比較，供偏好不同人物前提的讀者挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方核對摘要未取得日期、片長、導演、官方系列、評價或章節資料；同演員已發布評析掃描結果為空。",
+      "supports": "相關欄位須明寫尚無紀錄，也不能建立官方前後作或同演員站內連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介中的「蘭小姐」及其年齡設定當作已核實的演員身分資料。",
+    "未將來源系列分類當成已核實的官方系列，也未用品番推定前後作。",
+    "未推定官方發售日、配信開始日、任何版本片長、觀眾評價或影片章節。",
+    "未由宣傳簡介推論實際演出、影像或聲音品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
