@@ -10,7 +10,7 @@
 
 - 排程與 Codex 不得自行排除、刪除或下架任何作品頁。被標「不碰／待審」的頁維持原樣，只是這輪不改稿。
 - 不准改 `functions/exclusion-ids.js`，不准動 slothub。
-- 合併只用 merge commit，不用 squash 或 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制：四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以合。
+- 合併只用 merge commit，不用 squash 或 rebase，一次一包（一張一張依序合，不是別張開著就不能合；排程自己的 PR 由排程合併流程處理，不要代為合併）。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制：四把鎖全空、沒有進行中或排隊中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以合。
 - 正文漢字只增不減；title、seoTitle、socialTitle、H1 凍結。
 - 日本 IP 額度上限 US$4.75。官方資料對不上時，保留已驗證的資料，不要把錯誤結果寫進去。
 
@@ -93,7 +93,7 @@
 - **根本原因：** lastmod 目前跟 git 時間綁在一起；站內又有固定的整點作業。
 - **現在怎麼擋：**
   - 已有程式擋（本機自動合併）：`C:\Users\User\cc18-ops\oldfix-merge\run-merge-gate.ps1` 每小時 :51 與 :01 各檢查一次，只合併 `oldfix/` 開頭的已開 PR，一次一份，而且必須在 :51–:59 或 :00–:10、四把鎖都空、沒有進行中或排隊中的 Content pipeline、CI 全綠、可合併，才用 merge commit 合併。
-  - 人工規則（所有 PR，含非 oldfix）：見 `AGENTS.md`「合併方式」。用 `gh pr merge <N> --merge`，不要 squash、不要 rebase，一次一包。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制；四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，就可以合。PR 內先跑 `npm run lastmod:refresh` 並提交。
+  - 人工規則（所有 PR，含非 oldfix）：見 `AGENTS.md`「合併方式」。用 `gh pr merge <N> --merge`，不要 squash、不要 rebase，一次一包（一張一張依序合、不要同時合多張；不是別張開著就不能合）。舊頁排程（`oldfix/`）的 PR 由 `oldfix-merge` 處理，人工不要去動或代為合併，也不必等它關上才能合其他已通過條件的 PR。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制；四把鎖全空、沒有進行中或排隊中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，就可以合。PR 內先跑 `npm run lastmod:refresh` 並提交。
 - **還缺什麼：** GitHub 端沒有強制禁止 squash 的規則，人工合併時仍可能按錯。建議在 repo 設定「只允許 merge commit」（這要站主在 GitHub 開，本檔不擅自改設定）。本機 `oldfix-merge` 自動閘門目前仍只在 :51 與 :01 檢查，排程時刻不擅自改。長期方案是改用內容日期產生 lastmod，另案處理。
 
 ---
@@ -216,7 +216,7 @@
 
 - **發生什麼：** 2026-12-03 清晨，:50–:59 與 :00–:10 的合併窗口連續錯過。backfill 從每小時 :52 開跑，常常到下一個小時 :09 左右才放鎖；窗口裡又常有新的 content publish（例如 05:00 窗口的 HMN-506、05:50 窗口的 PRED-907、HMN-300）讓 PR 必須先更新、再等 CI，來不及在窗口內合。
 - **根本原因：** 人工合併時段剛好疊在 backfill（:52 起，約 17 分鐘）與發布後的 Content pipeline 上。規則愈嚴，能合的空隙愈小。
-- **現在怎麼擋：** 站主於 2026-12-03 08:47（台北時間 UTC+8）改規則：取消 :50–:10 時段限制。四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以用 merge commit 合，一次一包。見 `AGENTS.md`「合併方式」。
+- **現在怎麼擋：** 站主於 2026-12-03 08:47（台北時間 UTC+8）改規則：取消 :50–:10 時段限制。四把鎖全空、沒有進行中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以用 merge commit 合，一次一包（依序合，不是別張開著就不能合；見第 53 條與 `AGENTS.md`「合併方式」）。
 - **還缺什麼：** 本機 `oldfix-merge` 自動閘門仍只在 :51 與 :01 檢查，排程時刻不擅自改，需站主決定要不要跟著調整。
 
 ### 27. 長時間等待合併的背景工作會被中斷，錯過本來可合的空檔
@@ -386,6 +386,14 @@
 - **根本原因：** 題單產生腳本（`scripts/data/data-completeness-audit.mjs` 的深挖清單）和批次開頭，還停在舊的「只接受官方署名」口徑，和當天已寫進完備標準的新規則不一致。匯入器也還規定未掛名歸屬要兩家或 A／B 才能當主值。
 - **現在怎麼擋：** 共用開頭與用詞改放在 `scripts/data/research-prompt-rules.mjs`；題單、queue 與 `scripts/data/render-research-batches.mjs` 都用同一套規則，答案表加「另有說法」欄。檢查（tests/research-prompt-rules.test.mjs，已接入 data:test）會在題單文字出現「必須官方」「官方署名證據」等衝突寫法時報錯。匯入器可讀「題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法」；一家來源也可當主值，標「網路公開資料整理」並記來源家數，多家衝突時多數決。資料收集規矩見 `docs/ops/data-collection-rules.md`。
 - **還缺什麼：** 第 05–07 批已另外追問重答，本包不匯入舊的全「找不到」答案；重答回來後再匯入。批次 08–19 若尚未重問，應改用新題單再發。
+
+
+### 53. 「一次一張 PR」被誤解成別張開著就不能合
+
+- **發生什麼：** 2026-12-07 合 [#338](https://github.com/yaoshengmarketing-prog/cc18/pull/338)（batch-05–11 未掛名作品女優歸屬匯入）時，[#332](https://github.com/yaoshengmarketing-prog/cc18/pull/332)（舊頁補強排程：FNS-272、MXGS-1452）仍開著。執行端把「一次一張 PR」理解成「只要另有已開 PR 就不能合」，因此在四把鎖已空、Content pipeline 未在跑或排隊、#338 CI 已綠時沒有合併，延誤上線確認。
+- **根本原因：** `AGENTS.md` 與本檔只寫「一次一包」，沒有寫清這是「一張一張依序合、不要同時合多張」，也沒有寫清排程自己的 PR（如 `oldfix/`）由排程合併流程處理，人工不要去動，也不必等它關上。
+- **現在怎麼擋：** `AGENTS.md`「合併方式」與本檔站主底線、第 10 條已改寫這個意思。舊頁排程 PR 交給 `oldfix-merge`，不要代為合併。本項由 `tests/ops-pitfalls.test.mjs` 檢查關鍵用語仍在。
+- **還缺什麼：** 沒有在合併腳本裡自動阻止「同時合兩張」或「誤手動合排程 PR」。人工仍要自己不要並行執行 `gh pr merge`，也不要去動 `oldfix/` 等排程 PR。
 
 ## 怎麼使用這份紀錄
 
