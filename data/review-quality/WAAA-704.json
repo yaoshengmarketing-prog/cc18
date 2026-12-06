@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-704",
+  "review_sha256": "c4281afed26b821330264999141287b028b50fd07ad47816b7fd4ce0555198f6",
+  "selected_thesis": "本作公開設定的辨識點，是新井里真與釈アリス共同置於女上司的職場權力關係中；想看服務企劃或舊識重逢的讀者，可依站內同演員作品的不同前提選擇。",
+  "title_basis": {
+    "performer": "新井里真、釈アリス",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "釈アリス",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "新井里真",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "釈アリス",
+    "presentation_feature": "新井里真",
+    "editorial_judgment": "用人物權力關係比較同演員作品，並分清官方發售、配信與來源檔日期，以及兩種版本片長。",
+    "source_keywords": [
+      "釈アリス",
+      "新井里真",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁與本次提供的來源簡介",
+      "supports": "本作由新井里真、釈アリス演出；公開設定圍繞兩位女上司、部下的工作失誤、懲罰式要求與黑褲襪足部題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁及 FANZA 公開前端資料，2026-12-06 核對",
+      "supports": "官方發售日為 2026-11-03，DVD 版 170 分鐘；官方配信開始日為 2026-10-30，配信版 168 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照與已發布評析掃描結果",
+      "supports": "來源檔日期原值為 2026-10-30，類型尚未核實；CJOD-548 與 CJOD-549 均有本站已發布評析，可比較不同人物關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為配信開始日。",
+    "未由宣傳文案推論影片品質、實際演出或章節安排。",
+    "未推定官方系列、前後作、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

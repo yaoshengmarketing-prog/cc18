@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-704",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "WANZ",
+    "source_url": "https://wanz-factory.com/works/detail/WAAA704",
+    "checked_at": "2026-12-06",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=waaa00704",
+      "checked_at": "2026-12-06",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "WANZ 官方作品頁",
+      "url": "https://wanz-factory.com/works/detail/WAAA704",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "WANZ 官方女優頁",
+      "url": "https://wanz-factory.com/actress/detail/810112",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=waaa704/",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "listed_on": "https://wanz-factory.com/works/detail/WAAA704",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=9hK11Hcm39A&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CJOD-547",
+      "title": "耳邊低語，讓這場偷情設定靠得更近",
+      "path": "/works/cjod-547/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "CJOD-548",
+      "title": "CJOD-548｜釈アリス的男士美容企劃選片評析",
+      "path": "/works/cjod-548/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "CJOD-549",
+      "title": "相隔五年的重逢，與男士美容企劃怎麼選",
+      "path": "/works/cjod-549/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "DVMM-457",
+      "title": "DVMM-457 釈アリス｜舊識重逢的報復設定",
+      "path": "/works/dvmm-457/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MVSH-006",
+      "title": "MVSH-006｜釈アリス的對窗鄰居誘惑",
+      "path": "/works/mvsh-006/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-06"
+  }
+}
