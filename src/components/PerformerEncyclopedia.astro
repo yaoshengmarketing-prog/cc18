@@ -24,9 +24,9 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
     {data.headshot?.src && <figure><img src={data.headshot.src} alt={data.headshot.alt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>}
     <div>
       <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.frozen_page_name ?? data.identity.zh_main}</h1>
+      {performer.schema_alternate_names.length > 0 && <p class="performer-pilot-aliases">又譯／常見寫法：{performer.schema_alternate_names.map((name, index) => <>{index > 0 && '、'}<span data-alias={name}>{name}</span></>)}</p>}
       {(data.identity.frozen_page_name || data.identity.aka) && <p class="encyclopedia-main-name" data-main-name={data.identity.zh_main}><strong>{data.identity.zh_main}</strong>{data.identity.aka && <>　<span data-aka>{data.identity.aka}</span></>}</p>}
       <p>{nameParts.map((value, index) => <>{index > 0 && ' · '}{value === data.identity.name_ja ? <span lang="ja">{value}</span> : value}</>)}</p>
-      <p>也寫作：{data.identity.aliases.map((alias, index) => <>{index > 0 && '、'}<span data-alias={alias.name}>{alias.name}</span> <small>（{alias.type}）</small></>)}</p>
       <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>
       <p>單體主演 {data.counts.lead_count} 部　·　已列出 {data.counts.listed_total} 部（含精選集與多人作）</p>
       <p>最新主演作：{data.counts.latest_lead.code}（{data.counts.latest_lead.date}）</p>

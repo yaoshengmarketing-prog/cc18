@@ -9,7 +9,7 @@ import {
   performerStableIdFromSourceId,
 } from './performer-url.mjs';
 import {
-  buildPerformerLocalizationMap, buildPerformerProfileMap, isPerformerAliasSeoPilot, resolvePerformerDisplayRecord,
+  buildPerformerLocalizationMap, buildPerformerProfileMap, publicPerformerAliases, resolvePerformerDisplayRecord,
 } from './performer-localization-policy.mjs';
 import {
   validateCanonicalMovieIdentity,
@@ -18,10 +18,18 @@ import {
   validateMovieMasterAgainstIndexEntry,
 } from './movie-master-identity.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
+import {allowsWorkSeoNames} from './work-display-titles.mjs';
 import {encyclopediaIndexDecision, loadPerformerEncyclopedias, validatePerformerEncyclopedia} from './performer-encyclopedia.mjs';
 
 const root = resolveProjectRoot();
 const readJson = async (path) => JSON.parse(await readFile(resolve(root, path), 'utf8'));
+
+// These existing credit rows suppress trial spellings already shown with the work.
+// Public alias eligibility is calculated independently for every performer.
+const legacyCreditAliasIds = new Set([
+  'cc18.tv:actor:46711', 'cc18.tv:actor:44598', 'cc18.tv:actor:30283',
+  'cc18.tv:actor:30287', 'cc18.tv:actor:28382',
+]);
 
 const requireText = (value, label) => {
   if (typeof value !== 'string' || value.trim() === '') throw new Error(`${label} must be a non-empty string`);
@@ -257,22 +265,26 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       throw new Error(`${id}: Search related works differ from typed performer relations`);
     }
     const sourceTitleAliases = searchableAliases.filter(({type}) => type === 'SOURCE_TITLE_ALIAS');
-    const schemaAlternateNames = localized.schema_alternate_names;
     const encyclopedia = encyclopediaById.get(id) ?? null;
+    // The frozen page name may differ from the catalog's main display name.
+    const pageName = encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName;
+    const profile = profileById.get(id) ?? null;
+    const publicAliases = publicPerformerAliases(pageName, localized.aliases, profile, encyclopedia?.identity.aliases);
     const index = encyclopedia ? encyclopediaIndexDecision(encyclopedia) : performerIndexDecision(publicWorks.length);
     performers.push({
       stable_performer_id: id,
       route_segment: performerRouteSegment(id),
       href: performerHref(id),
       // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
-      primary_display_name: encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName,
+      primary_display_name: pageName,
       display_name_zh_tw: localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,
       searchable_aliases: searchableAliases,
       source_title_aliases: sourceTitleAliases,
-      schema_alternate_names: schemaAlternateNames,
-      profile: profileById.get(id) ?? null,
+      public_aliases: publicAliases,
+      schema_alternate_names: publicAliases.map(({name}) => name),
+      profile,
       encyclopedia,
       public_work_count: publicWorks.length,
       public_works: publicWorks,
@@ -284,6 +296,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
   for (const [id, encyclopedia] of encyclopediaById) {
     if (performers.some((performer) => performer.stable_performer_id === id)) continue;
     const index = encyclopediaIndexDecision(encyclopedia);
+    const publicAliases = publicPerformerAliases(encyclopedia.identity.zh_main, [], null, encyclopedia.identity.aliases);
     performers.push({
       stable_performer_id: id,
       route_segment: performerRouteSegment(id),
@@ -292,7 +305,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       display_name_zh_tw: encyclopedia.identity.zh_main,
       name_ja: encyclopedia.identity.name_ja,
       source_name: encyclopedia.identity.name_ja,
-      searchable_aliases: [], source_title_aliases: [], schema_alternate_names: [],
+      searchable_aliases: [], source_title_aliases: [],
+      public_aliases: publicAliases, schema_alternate_names: publicAliases.map(({name}) => name),
       profile: null, encyclopedia, public_work_count: 0, public_works: [],
       index_decision: index.decision, index_reason: index.reason,
     });
@@ -346,7 +360,12 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
         stable_performer_id: performer.stable_performer_id,
         primary_display_name: performer.primary_display_name,
         href: performer.href,
-        ...(isPerformerAliasSeoPilot(id) ? {pilot_alias_names: performer.schema_alternate_names} : {}),
+        // Preserve the existing credit reconciliation driven by the original trial data.
+        ...(legacyCreditAliasIds.has(id) ? {
+          pilot_alias_names: performer.searchable_aliases.filter(({alias_seo_trial}) => alias_seo_trial).map(({name}) => name),
+        } : {}),
+        public_alias_names: allowsWorkSeoNames(master.stable_movie_id.slice('cc18:'.length))
+          ? performer.schema_alternate_names : [],
       };
     }),
   }));

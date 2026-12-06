@@ -4,7 +4,6 @@ import MovieCardV1 from '../../components/MovieCardV1.astro';
 import WorkFactComparison from '../../components/WorkFactComparison.astro';
 import PerformerEncyclopedia from '../../components/PerformerEncyclopedia.astro';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
-import {isPerformerAliasSeoPilot} from '../../lib/performer-localization-policy.mjs';
 
 interface SearchableAlias {name: string; type: string; alias_seo_trial?: boolean;}
 interface CoPerformer {stable_performer_id: string; name: string; href: string; count: number;}
@@ -75,7 +74,6 @@ export async function getStaticPaths() {
 }
 
 const {performer, catalogNames} = Astro.props as {performer: PerformerPageRecord; catalogNames: Map<string, string>};
-const isAliasPilot = isPerformerAliasSeoPilot(performer.stable_performer_id);
 const canonical = new URL(performer.href, Astro.site ?? Astro.url.origin).href;
 const aliasLabels = new Map([
   ['OFFICIAL_JA_NAME', '官方日文藝名'],
@@ -98,12 +96,12 @@ const personSchema: Record<string, unknown> = {
   url: canonical,
   name: performer.primary_display_name,
 };
-const alternateNames = performer.encyclopedia?.identity.aliases.map((alias: {name: string}) => alias.name) ?? performer.schema_alternate_names;
+const alternateNames = performer.schema_alternate_names;
 if (alternateNames.length > 0) {
   personSchema.alternateName = alternateNames;
 }
 const profile = performer.profile;
-const nameChange = isAliasPilot ? profile?.name_change : undefined;
+const nameChange = profile?.name_change;
 const dateTypeLabel: Record<string, string> = {
   dvd_release: '日本 DVD 發售日',
   distribution_start: '配信開始日',
@@ -164,8 +162,8 @@ const structuredData = [
     <header class="page-intro performer-intro">
       <p class="eyebrow">ACTRESS PROFILE</p>
       <h1>{performer.primary_display_name}</h1>
-      {isAliasPilot && performer.schema_alternate_names.length > 0 && (
-        <p class="performer-pilot-aliases">又譯／網友常見寫法：{performer.schema_alternate_names.join('、')}</p>
+      {alternateNames.length > 0 && (
+        <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">

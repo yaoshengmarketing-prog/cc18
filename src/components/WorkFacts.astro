@@ -14,14 +14,15 @@ interface PerformerLink {
   primary_display_name: string;
   href: string;
   pilot_alias_names?: string[];
+  public_alias_names: string[];
 }
 interface SeriesLink {
   stable_series_id: string;
   display_name: string;
   href: string;
 }
-interface Props {review: Review; source?: SourceRecord; search?: SearchContent; performers?: PerformerLink[]; series?: SeriesLink[];}
-const {review, source, search, performers = [], series = []} = Astro.props;
+interface Props {review: Review; source?: SourceRecord; search?: SearchContent; performers?: PerformerLink[]; series?: SeriesLink[]; hideTranslatedTitle?: boolean;}
+const {review, source, search, performers = [], series = [], hideTranslatedTitle = false} = Astro.props;
 const verifiedAt = source?.fetched_at ? new Date(source.fetched_at) : review.data.publishedAt;
 const quality = source?.source_tags?.find((tag) => /^(?:4k|hd|720p)$/i.test(tag));
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
@@ -123,7 +124,7 @@ const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.
     {hasPerformerNames && <div>
       <dt>演員</dt>
       <dd>{performers.length
-        ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a>{performer.pilot_alias_names?.length ? <span class="work-performer-aliases" data-alias-performer-id={performer.stable_performer_id}>（又譯：{performer.pilot_alias_names.join('、')}）</span> : null}</>)
+        ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a>{performer.public_alias_names.length ? <span class="work-performer-aliases" data-alias-performer-id={performer.stable_performer_id}>（又譯：{performer.public_alias_names.join('、')}）</span> : null}</>)
         : review.data.actress.join('、')}{performerSuffix && `（${performerSuffix}）`}</dd>
     </div>}
     {performerJaFromOfficial && <div><dt>演員日文名</dt><dd lang="ja">{performerJaFromOfficial}</dd></div>}
@@ -139,10 +140,10 @@ const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.
     <div><dt>資料驗證</dt><dd>{formatDate(verifiedAt)}</dd></div>
     {showPilotBlocks && catalogRows.map((row) => <div><dt>{row.label}</dt><dd class="mono-value">{row.value}</dd></div>)}
   </dl>
-  {(titleJa || review.data.translatedTitleZhTw) && (
+  {(titleJa || (!hideTranslatedTitle && review.data.translatedTitleZhTw)) && (
     <div class="identity-lines">
       {titleJa && <p><span>日文正式片名</span><b lang="ja">{titleJa}</b></p>}
-      {review.data.translatedTitleZhTw && <p><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
+      {!hideTranslatedTitle && review.data.translatedTitleZhTw && <p><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
     </div>
   )}
   {officialSourceItems.length > 0 && (
