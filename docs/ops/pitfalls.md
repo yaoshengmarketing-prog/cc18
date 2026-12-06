@@ -356,6 +356,12 @@
 - **現在怎麼擋：** src/lib/work-display-titles.mjs 以程式決定哪些頁顯示「中文片名」並輸出 Article.alternateName（只用已存 sourceTitle，不翻譯；含學生字樣、沒有漢字、與 H1/title/seoTitle 相同、對照組 30 頁與保留頁都不顯示）。女優別名改由資料資格決定（已查核 type、searchable、與主名不同、去重），演員頁與作品頁的可見文字與 JSON-LD 由 scripts/postbuild-seo.mjs 檢查一致；測試見 tests/work-display-titles.test.mjs、tests/performer-localization.test.mjs、tests/performer-catalog.test.mjs。H1/title/seoTitle/socialTitle 與女優主顯示名沒有改。
 - **還缺什麼：** 約 10 頁中文片名含學生字樣，只列入待審、不顯示（沒有下架）；約 13 個有別名的演員頁仍是薄頁 noindex，要等內容補厚才會被收錄。另外 worktree 共用主 repo 的 node_modules 連結時，Astro／TypeScript 版本可能與 package-lock 不符，build 要用鎖檔版本驗證，否則會誤判。成效要等 Google 重新收錄後，看 Search Console 的片名與女優別名搜尋曝光。
 
+### 48. 資料到底齊不齊沒有程式量得出來；中文名來源混成一種；排程用的 refresh 程式是 repo 外的副本
+- **發生什麼：** 2026-12-06 站主要求「資料收集完備」。第 10 包盤點 857 部公開作品、494 位女優才發現：官方標籤、FANZA 品番、作品類型的已完備筆數原本都是 0，女優經紀公司 0、日文藝名只有 5 人；中文片名 861 筆全是來源站標題（source_title），沒有一筆官方中文名，卻一直被當成「中文片名」看待。另外 repo 裡的 scripts/editorial/refresh-page-facts.mjs 會直接覆蓋既有 official-facts，而 OldFix 排程實際跑的是 C:\Users\User\cc18-ops\oldfix\refresh-page-facts.mjs 這份 repo 外的副本。
+- **根本原因：** 過去只有「這頁能不能發布」的檢查，沒有「每個欄位有沒有值、有沒有來源」的量表；中文名沒有分「官方中文名／台灣市場名／本站翻譯／來源標題」；改 repo 的程式不等於改到排程。
+- **現在怎麼擋：** 第 10 包新增 reports/data/data-completeness-standard.md（欄位標準、來源等級 A–D、D 級不上網站、禁收真實姓名／私人帳號／感情／健康）、scripts/data/data-completeness-audit.mjs（npm run data:audit，產出前後覆蓋率）、tests/data-completeness.test.mjs（接進 workflow:test：每筆新資料要有 source_url、verified_at、source_grade，D 級與禁收欄位會報錯，不寫死數量）。新補的資料放在 data/official-facts-extra、data/performer-profiles-extra、data/corrections，refresh 程式不會寫這些目錄；repo 版 refresh-page-facts 改成保留既有 official-facts。
+- **還缺什麼：** OldFix 排程用的 repo 外副本沒有跟著改（新資料在獨立目錄所以不受影響，但 official-facts 本身仍可能被副本覆蓋）；版本日期、片長、精選集收錄關係、無掛名作品歸戶仍有大量缺口，列在 reports/data/deep-research-queue.md 等 GPT／Gemini 深挖並核對官方後才能寫入。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
