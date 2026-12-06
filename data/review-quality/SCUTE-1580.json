@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SCUTE-1580",
+  "review_sha256": "c9bab758d671e5a29101e45aed3017a29edb66426c9cc4a2f1b212c388b27835",
+  "selected_thesis": "本作可依簡介中的約會轉往飯店房間設定挑選；人物署名與其他版本資料仍不足以支持同演員或系列比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以簡介中的約會起點說明選片取捨，同時分列已核對的配信資料與尚缺的人物、系列資訊。",
+    "source_keywords": [
+      "獨家",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "題供的來源檔簡介寫到約會後先前往飯店房間。",
+      "supports": "可將約會轉往私人空間的情境作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供的 FANZA 已核對摘要列出 S-CUTE、官方配信開始日 2026-09-25、配信版 44 分鐘。",
+      "supports": "可分別標示片商、配信日期與配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-10-17，日期類型尚未核實；人物關係與同演員已發布評析掃描結果均為空。",
+      "supports": "須保留來源檔日期原值，且無法建立有根據的同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「玲愛」當作已核對的演員主要名稱，也未將括號中的數字當作人物年齡。",
+    "未推定官方發售日、DVD 版片長、導演、前後作或官方章節。",
+    "未由宣傳簡介推論影片的演出、節奏或品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

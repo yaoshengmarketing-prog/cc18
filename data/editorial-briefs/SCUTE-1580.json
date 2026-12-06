@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "id": "SCUTE-1580",
+  "generated_at": "2026-12-06T04:42:48.520Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SCUTE-1580.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "美少女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "公開資料能確認本作的約會設定與哪些版本資訊？這些資料足以讓讀者如何選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=pvixJerPqdW&cat=19",
+      "supports": "題供的來源檔快照記載約會後先去飯店房間的設定及來源檔日期；本次未開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "題供的已核對摘要記載 S-CUTE、官方配信開始日及配信版片長。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=scute1580",
+      "supports": "題供資料已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "以約會後直接前往飯店房間的設定作為選片線索",
+    "分清官方配信資訊與日期類型未明的來源檔紀錄",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可依簡介中的約會轉往飯店房間設定挑選；人物署名與其他版本資料仍不足以支持同演員或系列比較。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "約會先到房間的相處設定",
+  "display_short_title": "約會先到房間",
+  "title": "從約會起點判斷這部作品是否合適",
+  "seo_title": "SCUTE-1580｜約會先到房間的設定與配信資料",
+  "social_title": "約會後先到房間：這部作品能確認哪些選片資訊",
+  "short_review": "來源簡介以約會後先去飯店房間作為起點，適合想按明確相處情境挑片的讀者。官方已核對配信日期與片長；演員署名、官方章節及評價尚無紀錄。",
+  "editorial_angle": "以簡介中的約會起點說明選片取捨，同時分列已核對的配信資料與尚缺的人物、系列資訊。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "題供的來源檔簡介寫到約會後先前往飯店房間。",
+      "supports": "可將約會轉往私人空間的情境作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "題供的 FANZA 已核對摘要列出 S-CUTE、官方配信開始日 2026-09-25、配信版 44 分鐘。",
+      "supports": "可分別標示片商、配信日期與配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-10-17，日期類型尚未核實；人物關係與同演員已發布評析掃描結果均為空。",
+      "supports": "須保留來源檔日期原值，且無法建立有根據的同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「玲愛」當作已核對的演員主要名稱，也未將括號中的數字當作人物年齡。",
+    "未推定官方發售日、DVD 版片長、導演、前後作或官方章節。",
+    "未由宣傳簡介推論影片的演出、節奏或品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想按約會後先去飯店房間的情境挑片，可從本作查起；若需要先確認演員、系列或觀眾評價，現有資料尚不足夠。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以約會後先去飯店房間作為情境起點。",
+      "來源標籤列有獨家限定與配信專用，不能據此推定影片呈現方式。"
+    ],
+    "audience_for": [
+      "想找約會後迅速轉往飯店房間這類明確相處設定的讀者。",
+      "會先依官方配信日期與版本片長篩選作品的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先確認演員身分或比較其站內其他作品才決定的讀者。",
+      "需要官方章節表或 FANZA 評價作為選片依據的讀者。"
+    ],
+    "questions_answered": [
+      "來源檔日期與官方配信開始日是否相同？",
+      "目前能確認哪個版本的片長？",
+      "能否依同演員作品或官方評價比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "約會設定能回答什麼選片問題",
+      "body": "SCUTE-1580 的來源簡介以約會後先去飯店房間作為起點，重點是兩人很快從約會轉入私人相處情境。這能回答一個具體問題：讀者想找的是有明確約會起點的作品，還是需要先知道更完整的人物背景？前一種需求可從本作的公開設定判斷；簡介並未交代兩人的長期關係，片商官方簡介尚無紀錄，因此無法替後一種需求補出背景。來源標籤另列「獨家限定」與「配信專用」，可供辨認來源分類，不能用來推論成片品質或章節安排。"
+    },
+    {
+      "heading": "人物、系列與比較範圍",
+      "body": "已核對資料列片商為 S-CUTE，但演員官方署名尚無紀錄，來源人物關係也未列出演員。來源標題中的「玲愛」只是標題文字，不能據此升為人物主要名稱，更不能由其中的括號數字推定年齡。目前本站沒有其他已發布的同演員評析頁，因此沒有足夠材料比較同一演員在不同作品中的設定。導演尚無紀錄；官方頁未列系列；可核對的前後作尚無紀錄。現有材料也沒有一部可核對設定差異的同系列或同片商對照作品，故不以番號或片商相同硬作比較。"
+    },
+    {
+      "heading": "日期與片長要分開讀",
+      "body": "FANZA 公開前端資料記載官方配信開始日為 2026 年 9 月 25 日。本站來源檔日期為 2026 年 10 月 17 日；來源檔日期類型尚未核實，不能把它改稱官方配信開始日。官方發售日尚無紀錄。\nFANZA 記載配信版片長為 44 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=scute1580)可供查詢。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，既有官方頁資料的其他版本片長也尚無紀錄，因此目前無法計算版本差距。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "若想以「約會後先到飯店房間」這個簡介設定挑片，本作有直接的辨認線索。若選片前必須知道已核對的演員署名、官方章節表或其他版本資訊，現有資料尚不足以回答。片商 S-CUTE 的作品頁連結尚無紀錄；目前提供的正版商品外連只有 FANZA 配信版商品頁，FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=pvixJerPqdW&cat=19)僅供對照來源檔，並非片商官網或正版購買連結。FANZA 評價分數及評論尚無紀錄，官方章節表尚無紀錄，不能據此宣稱已有口碑或描述影片分段。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "問：兩個日期為何不同？答：2026 年 9 月 25 日是已核對的官方配信開始日；2026 年 10 月 17 日是本站來源檔日期，來源檔日期類型尚未核實。\n問：可以拿哪個片長作比較？答：目前只有配信版 44 分鐘的紀錄，其他版本片長尚無紀錄，不能比較差距。\n問：能與同演員作品或評價對照嗎？答：目前本站沒有其他已發布的同演員評析頁，FANZA 評價分數及評論也尚無紀錄。\n本文依題供的來源檔快照，以及 2026 年 12 月 6 日核對的 [FANZA 配信版商品資料](https://video.dmm.co.jp/av/content/?id=scute1580)與公開前端資料整理；來源頁本次未開啟。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "80a42f408c0f71f4d1cedf429f5d6bf18fde00d6f861cf5132faf23222c16e92",
+    "response_sha256": "f8a8237fefc305863b1710b6c26a4a8e4b046976413c13cd1427ec0004c2bcf7",
+    "research_input_sha256": "701d3dbfeeca056b3bcdacbc249b33b91b2baa88b094272bb526ae0a650944ad",
+    "official_facts_sha256": "992d7ae696b425d42a33730c0300cefe694204b1e3fe0d5b3afa067baba4f7b0",
+    "official_listings_sha256": "65b213f43ae8ad9312d59823c5a04dfd6baa79d997456916478776fee94e3e30",
+    "related_source_ids": []
+  }
+}
