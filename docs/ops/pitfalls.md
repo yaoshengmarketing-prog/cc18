@@ -344,6 +344,12 @@
 - **現在怎麼擋：** 2026-12-06 14:28（台北時間）已用台灣 IP 核對本中官網 https://honnaka.jp/works/detail/HMN752 與 FANZA https://video.dmm.co.jp/av/content/?id=hmn00752 ，原句相同，未用日本 IP。HMN-752 列入 `C:\Users\User\cc18-ops\backfill\skip-defer.json`（跳過／暫緩清單，不是排除名單），已從候選 picks 拿掉；D1 工作保留，站上該頁本來就未發布。STOP 已改名為 `STOP.resolved-20261206-hmn752-official-jk-deferred`。本機新增 `official-skip-check.mjs`（含 `--self-test`），選片與拿到官方資料後都要跑；命中則只待審並跳過、不計錯誤率、不寫 STOP。
 - **還缺什麼：** 跳過檢查腳本本身仍在本機 ops（尚未搬進 repo）。repo 以 tests/ops-pitfalls.test.mjs 鎖定本條紀錄。CJOD-222 官方簡介的「少年」年齡不明，仍待站主判斷，未列入跳過清單。
 
+### 46. 站內連結沒問題，但約 1000 個 noindex 頁分走連結；正文有指向不存在頁面的連結
+- **發生什麼：** 2026-12-06（台北時間 UTC+8）盤點 Google 收錄偏低的原因。從首頁爬，850 部作品全部 2 次點擊內到得了，所以不是「找不到」。實際問題有三個：(1) 站內有 8 個壞連結（正文連到 /works/、/tags/compilation/、/tags/swimsuit/，這三個網址是 404）；(2) 全站約 1,031 個頁面是 noindex（系列 302、女優 288、番號前綴 209、標籤 115、片商 90、月份 24、搜尋 1），作品頁連出去的連結有 10.85% 是進這些頁；(3) 作品頁彼此連結比例只有 4.70%。
+- **根本原因：** noindex 規則是「公開作品少於 3 部」「女優只有 1 部」「題材標籤規則」，這些是品質門檻而不是 bug，但站內連結不分可不可收錄一律連過去。正文是舊稿寫死的連結，連到後來沒有建出來的頁面。
+- **現在怎麼擋：** 第 8 包新增 `scripts/seo/internal-link-audit.mjs` 與 `npm run internal-links:test`（已納入 validate）：站內不可有壞連結、網站地圖不可含 noindex／非 canonical／404／被排除作品、每部可收錄作品首頁起 ≤3 次點擊且至少 2 個可收錄來源頁連入（皆用資料算，不寫死作品數）。壞連結在 `scripts/postbuild-seo.mjs` 渲染後只拿掉連結、保留文字，不動 md。作品頁新增「接續閱讀」把連結導向作品頁。noindex 盤點在 `reports/seo/noindex-inventory.md`。
+- **還缺什麼：** 本包不改任何 noindex 開關；是否放寬門檻由站主決定。另外 `CC18_VALIDATE_REUSE_DIST=1` 驗證時共用 node_modules 的 Vite 快取不可寫，已改用 worktree 內快取。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
