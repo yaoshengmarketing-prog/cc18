@@ -54,3 +54,17 @@ test('踩坑 52 記錄題單不可再要求官方署名證據，一家來源即�
   assert.match(text, /research-prompt-rules/);
   assert.match(text, /一家來源即可/);
 });
+
+test('踩坑 53 記錄一次一張是依序合，不是別張開著就不能合', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  const agents = await readFile(path.join(ROOT, 'AGENTS.md'), 'utf8');
+  assert.match(text, /### 53\. /);
+  assert.match(text, /一張一張依序合/);
+  assert.match(text, /不是「別張 PR 開著就不能合」|不是別張開著就不能合/);
+  assert.match(text, /oldfix-merge/);
+  assert.match(text, /不要代為合併/);
+  assert.match(agents, /一張一張依序合/);
+  assert.match(agents, /不要去動、不要代為合併/);
+  assert.match(agents, /oldfix-merge/);
+});
+
