@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "INSTV-742",
-  "review_sha256": "37ec34911fb50730fd116898d52c7966d7a9780982d0249052ee360923907497",
+  "review_sha256": "ffcc46b338d27c9e77545abb725eaa24fc54e47f75815c3431d1853a8f9e583d",
   "selected_thesis": "來源標籤只能提供素人、自拍等分類線索；本作較具體的選片依據，是簡介所寫的少言寡語、相處時的不安感，以及旅館中的親密關係設定。",
   "title_basis": {
     "performer": null,
@@ -58,8 +58,18 @@
     },
     {
       "basis": "public_source",
-      "signal": "官方資料核對摘要記載日期、片長、導演、系列及評價均尚無紀錄；同演員已發布評析掃描結果為空。",
+      "signal": "原稿所用的官方資料核對摘要未記錄日期、導演、系列及評價；同演員已發布評析掃描結果為空。",
       "supports": "相關欄位須明寫尚無紀錄，不建立前後作或同演員比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "field": "片長（配信版）",
+      "value": "79 分鐘",
+      "checked_at": "2026-12-04",
+      "signal": "配信版片長為 79 分鐘。",
+      "supports": "可核對正文所列的配信版片長。",
       "observation_refs": []
     }
   ],

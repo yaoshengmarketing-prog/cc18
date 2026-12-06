@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "REBD-1069",
-  "review_sha256": "fe1448dd2342f29c66f3ab7d9f74fbecef2159e29f5a3e9a7da8fc68550c6011",
+  "review_sha256": "58084e955c521d1baa31504921654a2b4b6908802cc06c6a573311c3293f822f",
   "selected_thesis": "REBD-1069 的來源簡介以柏木雫首次參與 rebecca 作品、服裝體驗及訪談為重點；FNS-272 則以女友外出後與其妹妹獨處的人物關係推動故事。兩者的選片差異在公開設定，而非可據此判斷的成片品質。",
   "title_basis": {
     "performer": "柏木雫",
@@ -52,8 +52,18 @@
     },
     {
       "basis": "public_source",
-      "signal": "本次官方資料摘要未記錄官方日期、片長、導演、官方系列、評價或章節表。",
+      "signal": "原稿所用的官方資料摘要未記錄官方日期、導演、官方系列、評價或章節表。",
       "supports": "正文須分別標明缺項，不能將來源檔日期或來源系列名稱改稱官方資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "field": "片長（配信版）",
+      "value": "80 分鐘",
+      "checked_at": "2026-12-04",
+      "signal": "配信版片長為 80 分鐘。",
+      "supports": "可核對正文所列的配信版片長。",
       "observation_refs": []
     }
   ],
