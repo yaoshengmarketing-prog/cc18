@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "REBD-930",
-  "review_sha256": "4657bf224d6e4a030b8b48cab511d880fb0622df4901ca1285fff3096f406917",
+  "review_sha256": "a2b2d0d3590b8acb6c8a685c880bf86faa1b1e2538c1238169db44e7b65414a7",
   "selected_thesis": "本作來源簡介把度假地點與服裝造型放在選片前景；想看明確人物關係的讀者，可依本站其他君島美緒作品的公開設定另作選擇。",
   "title_basis": {
     "performer": "君島美緒",
@@ -55,6 +55,14 @@
       "signal": "已核對資料僅保留 2025-04-17 作為來源檔日期；官方日期、片長及評價沒有可用紀錄。",
       "supports": "日期不得改稱官方發售日或配信開始日，也不能推測版本片長與口碑。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2025-04-17，配信開始日 2025-04-17，配信版 70 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

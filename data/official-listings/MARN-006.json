@@ -3,7 +3,12 @@
   "id": "MARN-006",
   "checked_at": "2026-12-04",
   "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
-  "label": null,
+  "label": {
+    "value": "アニュー",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=5050marn00006",
+    "checked_at": "2026-12-06"
+  },
   "links": [
     {
       "label": "本站來源頁",
@@ -11,6 +16,13 @@
       "checked_at": "2026-12-04",
       "opened": false,
       "note": "供核對來源檔，不是片商官網"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=5050marn00006",
+      "checked_at": "2026-12-06",
+      "opened": true,
+      "via": "公開前端 GraphQL"
     }
   ],
   "actress_official_x": null,
@@ -145,5 +157,14 @@
     "budget_known": true,
     "remaining_usd": 4.75,
     "queued": true
+  },
+  "fanza_delivery": {
+    "cid": "5050marn00006",
+    "distribution_start": "2026-09-29",
+    "minutes": 108,
+    "checked_at": "2026-12-06",
+    "source_url": "https://video.dmm.co.jp/av/content/?id=5050marn00006",
+    "written_to_official_facts_runtime": true,
+    "official_release": "2026-09-29"
   }
 }
