@@ -15,6 +15,7 @@
 ## 合併方式（2026-11-30 站主決定；合併時機於 2026-12-03 改過）
 
 - 所有 PR 一律用 **merge commit** 合併（`gh pr merge <N> --merge`），**不要用 squash**，也不要用 rebase。一次一包。
+- 「一次一包／一次一張 PR」是指**一張一張依序合、不要同時合多張**，避免兩次合併搶同一個 main。這不是「別張 PR 開著就不能合」。舊頁補強等排程自己開的 PR（例如 `oldfix/`）由該排程的合併流程（`oldfix-merge`）處理；人工合併其他已通過條件的 PR 時，不必等那些排程 PR 關上，也**不要去動、不要代為合併**它們。
 - 原因：sitemap lastmod 取自 review／official-facts 檔案的 git committer 時間；squash 會產生新時間的 commit，使 main 的 `lastmod:test` 變紅。PR 內先跑 `npm run lastmod:refresh` 並提交，用 merge commit 合併後 main 會維持一致。
 - 長期方案（改用內容日期產生 lastmod）另案處理。
 - 合併時機（2026-12-03 08:47 台北時間 UTC+8 起）：取消 :50–:10 時段限制。只要四把鎖全空（hourly、backfill、oldfix、editorial）、沒有進行中的 Content pipeline、PR 已是最新 main，且該 head 的 CI 綠，任何時間都可以用 merge commit 合。
