@@ -23,7 +23,7 @@ for (const record of records) {
   const person = schemas.find((item) => item['@type'] === 'Person');
   const faq = schemas.find((item) => item['@type'] === 'FAQPage');
   const visible = $('[data-alias]').map((_, node) => $(node).text()).get();
-  if (JSON.stringify(person.alternateName) !== JSON.stringify(visible)) throw new Error(`${route}: alternateName differs from visible aliases`);
+  if (JSON.stringify(person.alternateName ?? []) !== JSON.stringify(visible)) throw new Error(`${route}: alternateName differs from visible aliases`);
   if (faq?.mainEntity.length !== record.faq.length) throw new Error(`${route}: FAQ schema differs`);
   $('a[href]').each((_, node) => {
     const href = $(node).attr('href');

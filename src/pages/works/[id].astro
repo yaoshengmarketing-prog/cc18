@@ -24,12 +24,14 @@ import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
 import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
+import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
 
 interface OrderedPerformerRecord {
   stable_performer_id: string;
   primary_display_name: string;
   href: string;
   pilot_alias_names?: string[];
+  public_alias_names: string[];
 }
 interface OrderedSeriesRecord {
   stable_series_id: string;
@@ -98,7 +100,16 @@ const heading = displayOverride?.heading ?? (isSelectionAnalysis ? review.data.w
   ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
-const showSourceName = visibleSourceTitle !== heading;
+const {zhTitle, alternateNames} = workDisplayTitles({
+  id: review.data.id,
+  sourceTitle: displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle,
+  heading,
+  title: review.data.title,
+  seoTitle: titleSubject,
+  titleJa,
+});
+const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSourceTitle(review.data.id, value) === zhTitle);
+const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
 const showPilotBlocks = !isControlWork(review.data.id);
@@ -153,6 +164,7 @@ const structuredData: Array<Record<string, unknown>> = [
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: isSelectionAnalysis ? heading : review.data.title,
+    ...(alternateNames.length ? {alternateName: alternateNames} : {}),
     description: lead,
     image: imageUrl.href,
     datePublished: review.data.publishedAt.toISOString(),
@@ -164,6 +176,13 @@ const structuredData: Array<Record<string, unknown>> = [
     about: [
       review.data.id,
       ...review.data.actress,
+      ...performers.filter((item: OrderedPerformerRecord) => item.public_alias_names.length)
+        .map((item: OrderedPerformerRecord) => ({
+          '@type': 'Person',
+          name: item.primary_display_name,
+          url: new URL(item.href, pageUrl).href,
+          alternateName: item.public_alias_names,
+        })),
       ...series.map((item: OrderedSeriesRecord) => ({
         '@type': 'Thing',
         name: item.display_name,
@@ -194,8 +213,9 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <div class="work-hero-copy">
         <p class="work-identity"><span class="mono-value">{review.data.id}</span>{isBestAnswerTrial && <span class="mono-value">／ {review.data.id.replace('-', '')}</span>}<span class="work-material-label">{articleLabel}</span></p>
         <h1>{heading}</h1>
+        {zhTitle && <p class="work-name-line zh-source-title" lang="zh-Hant"><span>中文片名：</span><b>{zhTitle}</b></p>}
         {!isBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
-        {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
+        {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
@@ -273,9 +293,9 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
-    <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial}>
+    <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
-      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} />
+      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} />
     </details>
     <EvidenceNotice evidence={evidence} />
     {review.data.heroUrl && (
