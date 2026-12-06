@@ -1,5 +1,10 @@
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
+import {
+  ATTRIBUTION_FIELD_LABEL, ATTRIBUTION_NOTE, ATTRIBUTION_STANDARD,
+  FIELD_TABLE_COLUMNS, PERFORMER_STANDARD, RESEARCH_RULES_BULLETS, WORK_STANDARD,
+  assertResearchPromptText,
+} from './research-prompt-rules.mjs';
 import {loadPublishedMovieCardCatalog} from '../../src/lib/movie-master.mjs';
 import {loadPerformerCatalog} from '../../src/lib/performer-catalog.mjs';
 import {
@@ -316,7 +321,12 @@ function markdown(result, before) {
 
 function researchQueue(result, outcomes) {
   const lines = ['# 深挖清單', '',
-    '每題可獨立貼給網路研究工具。回覆逐欄附原始來源網址、查核日期、A／B／C／D 等級及支持該值的欄位或短引文；找不到可核對證據時留白。C、D 級只當線索，身分未確認時留待人工，禁止調查私人資訊。', ''];
+    '每題可獨立貼給網路研究工具。這是資料蒐集，不是要你評斷網站正版或盜版。',
+    '',
+    '規則：',
+    ...RESEARCH_RULES_BULLETS.map((item) => `- ${item}`),
+    '',
+    '無掛名歸戶請用表格：題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法。其他題請用：' + FIELD_TABLE_COLUMNS + '。找不到就寫找不到，查不到就留空，不要編造。禁止調查真實姓名、住址或私人帳號。', ''];
   let count = 0;
   const links = (urls) => [...new Set(urls)].filter(Boolean).map((url) => `<${url}>`).join('、') || '本包未開啟可核對的官方網址';
   const question = (id, name, fields, known, checked, standard, note = '') => {
@@ -325,7 +335,7 @@ function researchQueue(result, outcomes) {
       `請查核 ${name}（${id}）的${fields}。`, '',
       `- 已知官方資料　${known}。`,
       `- 已核查或有留存紀錄的網址　${links(checked)}。`,
-      `- 合格證據　${standard}。逐欄附來源網址、核對日與來源等級。`,
+      `- 查核依據　${standard}。逐欄附來源網址、核對日與來源等級。`,
       ...(note ? [`- 查核紀錄　${note}。`] : []), '');
   };
   lines.push('## 熱門女優', '');
@@ -339,7 +349,7 @@ function researchQueue(result, outcomes) {
       : person.id === 'cc18.tv:actor:44598' ? ['https://jkface.net/profile/6040236'] : [];
     question(person.id, person.name, keys.map((key) => performerFields[key]).join('、'),
       known.length ? `已具逐欄證據的欄位為${known.map((key) => performerFields[key]).join('、')}` : '現有官方證據未能逐欄核對',
-      [...official, ...extra], '事務所人物頁或本人可核實的公開帳號；出道作須有片商官方商品頁與品番，活動狀態須有明示及日期，中文名須有中文官方用例或 B 級台灣來源',
+      [...official, ...extra], PERFORMER_STANDARD,
       person.id === 'cc18.tv:actor:22084' ? '出道日期資料互有出入，請比對本人公開說法與片商正確版本及日期類型'
         : newlyChecked ? '本次已直連核對部分欄位，其餘未錄' : '歷史來源是否仍有效待重核');
   }
@@ -359,21 +369,23 @@ function researchQueue(result, outcomes) {
     const geo = status.includes('沒有核對到精確品番') ? '可能需日本 IP，先確認 CID 前綴與商品是否在 FANZA 影片區' : '';
     question(work.id, work.id, keys.map((key) => workFields[key]).join('、') || '官方來源矛盾欄位',
       found ? `可追溯欄位為${found}` : '待取得逐欄官方證據', checked,
-      '片商或 FANZA／DMM 的官方商品，品番須與作品相同。版本資料分配信、DVD、藍光，分別列日與分鐘；收錄關係須有原作番號或唯一識別的官方明示',
+      WORK_STANDARD,
       [status, geo, work.protected ? '保留／對照作品，僅盤點' : '',
         work.minor ? '含學生／年齡相關用語，只交人工待審' : ''].filter(Boolean).join('；'));
   }
   lines.push('## 無掛名作品', '');
   for (const {id, sources} of result.classifications.uncredited) {
     const tried = outcomes[id];
-    question(id, id, '是否有獨立官方署名證據', '現有官方資料成功讀取並記為未列演員，暫無歸戶',
+    question(id, id, ATTRIBUTION_FIELD_LABEL, '現有官方資料成功讀取並記為未列演員，暫無歸戶',
       [...sources.filter((url) => legacyGrade(url) === 'A'), ...(tried?.checked ?? []).map(({url}) => url)],
-      '經紀公司作品名單、本人官方貼文或片商文案，須明示同一人和該番號；只接受可公開核對的證據',
+      ATTRIBUTION_STANDARD,
       [tried?.result, tried?.result.includes('沒有核對到精確品番') ? '可能需日本 IP，先確認 CID' : '',
-        '只查來源與身份，避免以照片、外貌或來源站留言推定'].filter(Boolean).join('；'));
+        ATTRIBUTION_NOTE].filter(Boolean).join('；'));
   }
   lines.splice(2, 0, `共 ${count} 題，每題以一位女優或一部作品為單位。`, '');
-  return lines.join('\n');
+  const text = lines.join('\n');
+  assertResearchPromptText(text, 'deep-research-queue.md');
+  return text;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

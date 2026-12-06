@@ -46,14 +46,14 @@ test('work and performer headers parse side by side, and every work question lab
   for (const label of expected) assert.ok(WORK_FIELD_LABELS[label], `missing mapping for ${label}`);
 });
 
-test('uncredited attribution becomes a primary value only with A/B or agreement of at least 2', () => {
+test('uncredited attribution from one public site is a primary value, labelled 網路公開資料整理, and official credit still wins', () => {
   assert.equal(extractPerformerName('有，經紀公司作品名單明示同一人為花子'), '花子');
   assert.equal(parseCreditAnswer('找不到').kind, 'not_found');
   assert.equal(parseCreditAnswer('無獨立官方署名證據').kind, 'uncredited');
   const weak = applyAttributionRule({value: '花子', source_grade: 'C', agreement_count: 1, source_url: 'https://example.com/c', verified_at: date, attribution: '網路公開資料整理'});
-  assert.equal(weak.as_primary, false);
-  assert.equal(canBeAttributionPrimary({source_grade: 'A', agreement_count: 1}), true);
-  assert.equal(canBeAttributionPrimary({source_grade: 'C', agreement_count: 2}), true);
+  assert.equal(weak.as_primary, undefined);
+  assert.equal(canBeAttributionPrimary({value: '花子', source_url: 'https://example.com/c', source_grade: 'C', agreement_count: 1}), true);
+  assert.equal(canBeAttributionPrimary({value: '花子', source_url: 'https://t-powers.co.jp/x', source_grade: 'A', agreement_count: 1}), true);
 
   const root = tmp();
   const agency = 'https://t-powers.co.jp/talent/sample/works';
@@ -61,9 +61,10 @@ test('uncredited attribution becomes a primary value only with A/B or agreement 
   run(pipe('ZZ-101', [['是否有獨立官方署名證據', '有，經紀公司作品名單明示同一人為花子', `${wiki}（C）`, '1']]), root);
   const first = load(root, 'ZZ-101');
   assert.equal(first.facts.performers_ja[0].value, '花子');
-  assert.equal(first.facts.performers_ja[0].as_primary, false);
+  assert.equal(first.facts.performers_ja[0].as_primary, undefined);
   assert.equal(first.facts.performers_ja[0].source_grade, 'C');
   assert.equal(first.facts.performers_ja[0].attribution, '網路公開資料整理');
+  assert.equal(first.facts.performers_ja[0].agreement_count, 1);
   assert.ok(!first.facts.credit_status);
 
   run(pipe('ZZ-101', [['是否有獨立官方署名證據', '有，事務所名單明示同一人為花子', `${agency}（A）`, '1']]), root);
@@ -198,4 +199,23 @@ test('an existing official A value is kept, the other writing goes to 又譯／�
   assert.equal(facts.label[0].variants[0].value, 'WebsiteLabel');
   assert.equal(facts.label[0].variants[0].label, '又譯／另有說法');
   assert.equal(run(markdown, root).totals.written, 0);
+});
+
+test('the wide attribution table and 另有說法 column import one-source names as the main value', () => {
+  const root = tmp();
+  const markdown = [
+    '題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法',
+    '1｜ZZ-501｜花子｜小花｜https://example.com/db（C）｜1｜華子',
+    '',
+  ].join('\n');
+  assert.equal(run(markdown, root).totals.written, 1);
+  const facts = load(root, 'ZZ-501').facts;
+  assert.equal(facts.performers_ja[0].value, '花子');
+  assert.equal(facts.performers_ja[0].as_primary, undefined);
+  assert.equal(facts.performers_ja[0].attribution, '網路公開資料整理');
+  assert.equal(facts.performers_ja[0].agreement_count, 1);
+  assert.equal(facts.performers_ja[0].variants[0].value, '華子');
+  assert.equal(facts.performers_ja[0].variants[0].label, '又譯／另有說法');
+  assert.equal(facts.performers_zh[0].value, '小花');
+  assert.ok(!facts.credit_status);
 });

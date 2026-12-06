@@ -340,10 +340,58 @@ export function parseQuestionHeader(raw) {
   return null;
 }
 
+export function splitAnswerCells(line) {
+  const text = String(line ?? '');
+  if (/^\s*\|/.test(text)) return text.trim().replace(/^\|/, '').replace(/\|$/, '').split(/(?<!\\)\|/).map((cell) => cell.trim());
+  if (text.includes('\t')) return text.split('\t').map((cell) => cell.trim());
+  if (text.includes('｜')) return text.split('｜').map((cell) => cell.trim());
+  return null;
+}
+
+const WIDE_COLUMNS = {
+  '題號': 'number', '番號': 'catalog', '女優日文名': 'nameJa', '女優中文名': 'nameZh',
+  '來源網址': 'sources', '一致家數': 'agreement', '另有說法': 'variants', '答案': 'answer',
+};
+
+function isTableRule(cells) {
+  return cells.every((cell) => !cell || /^[-:─\s]+$/u.test(cell));
+}
+
+function wideColumnKeys(cells) {
+  const keys = cells.map((cell) => WIDE_COLUMNS[cell.replace(/\s+/g, '')] ?? null);
+  return keys.includes('nameJa') && (keys.includes('catalog') || keys.includes('nameZh')) ? keys : null;
+}
+
+function isWideDataRow(cells) {
+  if (cells.length < 5 || /^(?:題號|答案|來源網址)$/u.test(cells[0])) return false;
+  const catalog = String(cells[1] ?? '').trim().toUpperCase().replace(/—/g, '-');
+  return /^\d+$/u.test(String(cells[0]).trim()) && /^[A-Za-z]{1,8}\d{0,3}-?\d{2,5}[A-Za-z]{0,3}$/u.test(catalog);
+}
+
 export function parseResearchAnswers(markdown) {
   const questions = [];
   let current = null;
+  let wideKeys = null;
   const header = /^\s*(?:#+\s*)?(?:\*\*)?題\s*(\d+)\s*[｜|]\s*(.+?)\s*(?:\*\*)?\s*$/u;
+  const flushWide = (cells, keys) => {
+    const pick = (name) => {
+      const index = keys.indexOf(name);
+      return index >= 0 ? (cells[index] ?? '') : '';
+    };
+    const catalog = String(pick('catalog') || '').trim().toUpperCase().replace(/—/g, '-');
+    const parsed = parseQuestionHeader(catalog || pick('number'));
+    if (!parsed || parsed.kind !== 'work') return;
+    const number = Number(pick('number')) || (current?.number ?? questions.length + 1);
+    current = {number, ...parsed, rows: []};
+    questions.push(current);
+    const sources = pick('sources');
+    const agreement = pick('agreement');
+    const variants = pick('variants');
+    const ja = pick('nameJa');
+    const zh = pick('nameZh');
+    if (ja) current.rows.push({number, label: '女優日文名', answer: ja, sources, agreement, variants});
+    if (zh) current.rows.push({number, label: '女優中文名', answer: zh, sources, agreement, variants});
+  };
   for (const line of String(markdown).split(/\r?\n/)) {
     const head = line.match(header);
     if (head) {
@@ -351,13 +399,25 @@ export function parseResearchAnswers(markdown) {
       if (!parsed) continue;
       current = {number: Number(head[1]), ...parsed, rows: []};
       questions.push(current);
+      wideKeys = null;
+      continue;
+    }
+    const cells = splitAnswerCells(line);
+    if (!cells || cells.length < 3 || isTableRule(cells)) continue;
+    const keys = wideColumnKeys(cells);
+    if (keys) {
+      wideKeys = keys;
+      continue;
+    }
+    if (wideKeys && (isWideDataRow(cells) || (wideKeys.includes('nameJa') && cells.length >= wideKeys.length - 1))) {
+      flushWide(cells, wideKeys);
+      continue;
+    }
+    if (isWideDataRow(cells)) {
+      flushWide(cells, ['number', 'catalog', 'nameJa', 'nameZh', 'sources', 'agreement', 'variants']);
       continue;
     }
     if (!current) continue;
-    let cells = null;
-    if (/^\s*\|/.test(line)) cells = line.trim().replace(/^\|/, '').replace(/\|$/, '').split(/(?<!\\)\|/).map((cell) => cell.trim());
-    else if (line.includes('\t')) cells = line.split('\t').map((cell) => cell.trim());
-    if (!cells || cells.length < 3) continue;
     const label = cells[0].match(/^(\d+)-(.+)$/u);
     if (!label) continue;
     current.rows.push({
@@ -366,6 +426,7 @@ export function parseResearchAnswers(markdown) {
       answer: cells[1],
       sources: cells[2],
       agreement: cells[3] ?? '',
+      variants: cells[4] ?? '',
     });
   }
   return questions;
