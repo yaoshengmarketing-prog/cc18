@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FLAV-429",
+  "review_sha256": "58f9e3a84fedfafe4023f1a3e1dd0eff95c758efcc5c4c6737cc1f0824591e96",
+  "selected_thesis": "來源簡介提供了主人與女僕的互動設定，比身形或服裝標籤更適合用來判斷題材；它不能證明影片有九個章節或特定呈現品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "女僕",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "誘惑奉仕超下流女僕是發情被虐痴女婊子",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "女僕",
+    "presentation_feature": "誘惑奉仕超下流女僕是發情被虐痴女婊子",
+    "editorial_judgment": "比較來源標題、簡介與標籤各自提供的資訊，說清楚角色設定對選片的幫助及資料界線。",
+    "source_keywords": [
+      "女僕",
+      "誘惑奉仕超下流女僕是發情被虐痴女婊子",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介反覆以女僕與主人稱呼角色，並提到奉仕、拘束與處罰設定。",
+      "supports": "本作可按主人與女僕的角色關係選片；這些是宣傳設定，不能推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有女僕、絲襪及身形類別；來源簡介另提供角色關係。",
+      "supports": "標籤有助辨認造型與題材，但未單獨說明人物如何互動。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日與配信版片長；來源檔另有未核實類型的日期。",
+      "supports": "日期須按類型分列，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介的九則宣傳句寫成官方章節或影片分段。",
+    "未推測演員姓名、人物經歷、前後作或同系列其他作品。",
+    "未推測 DVD 與 Blu-ray 片長、FANZA 評分、實際畫面或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

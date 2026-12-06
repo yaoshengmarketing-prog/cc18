@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ANKB-046",
+  "review_sha256": "7e89f7d36f003ee6568ce5901971983fc1d209fbdfe30b2d28587e51288c068c",
+  "selected_thesis": "「溫泉」標籤只指出場景；來源簡介進一步把母女共同出場、在露天溫泉與其他角色互動設為主軸。這是本次資料能支持的選片差異。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "溫泉",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "溫泉",
+    "presentation_feature": "溫泉場景",
+    "editorial_judgment": "以來源簡介補足場景標籤未交代的人物關係，同時分清三種日期與已核對的配信版資料。",
+    "source_keywords": [
+      "溫泉",
+      "溫泉場景",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述母女在露天溫泉共同出場，並與其他角色互動；來源標籤列有「溫泉」。",
+      "supports": "本作的選片線索同時包含場景與雙人關係，不能只靠場景標籤概括。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-10-13、官方配信開始日 2026-10-10、配信版 180 分鐘、導演竹ちゃん。",
+      "supports": "日期、版本片長及導演資料可分別標明；來源檔日期仍須保留原有類型狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料未列演員姓名、官方系列、章節表或 FANZA 評價；本站同演員已發布評析掃描結果為空。",
+      "supports": "不建立同演員、同系列或前後作比較，也不推論評價與影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名及人物經歷",
+    "同演員、同系列與前後作關係",
+    "影片畫面、聲音、節奏與演出評語",
+    "未提供的官方章節及 FANZA 評價"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

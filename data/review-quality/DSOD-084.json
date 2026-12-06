@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-084",
+  "review_sha256": "5da0daebd1e695297b6657ea9a826a3b76bb71695dfd535b3a93cf1ead3f93f5",
+  "selected_thesis": "本作的選片關鍵是：流川春香飾演的角色離開原職場後，在度假村打工時再次遇到曾霸凌她的部長；公開設定的衝突來自職場權力延續，而非秘密約會或既有親密關係。",
+  "title_basis": {
+    "performer": "流川春香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "流川春香",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "流川春香",
+    "presentation_feature": "溫泉場景",
+    "editorial_judgment": "從度假村重逢與職場權力延續切入，對照流川春香其他已發布評析的人物關係，並清楚分列日期與版本資料。",
+    "source_keywords": [
+      "流川春香",
+      "溫泉場景",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫流川春香飾演的角色因部長職場霸凌辭職，到度假村打工後再次遇到部長。",
+      "supports": "本作以舊職場權力關係在新地點重現作為故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MADM-223 的來源簡介以婚姻冷淡與秘密約會為前提；RLMP-030 的來源簡介則是另一種人妻與非自願情境。",
+      "supports": "同演員作品可按人物關係與衝突起點區分，不能只按演員或成人內容標籤選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ダスッ！官方作品頁列官方發售日 2026-10-13、DVD 版 130 分鐘、導演 U吉，系列欄未列；FANZA 公開前端資料列配信開始日 2026-10-09、配信版 130 分鐘。",
+      "supports": "日期須按類型分列；兩種版本的片長紀錄相同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期推定為配信開始日。",
+    "不推定官方系列、前作或後作。",
+    "不依宣傳文案推論成片品質、表演或實際段落。",
+    "不補寫 FANZA 評價、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

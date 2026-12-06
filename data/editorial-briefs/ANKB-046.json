@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "ANKB-046",
+  "generated_at": "2026-12-05T17:43:25.613Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ANKB-046.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "溫泉",
+    "premise": "作品以「溫泉」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「溫泉」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "溫泉",
+      "溫泉"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "妄想族"
+    ]
+  },
+  "research_question": "公開資料能否說明，本作除了「溫泉」標籤，還有什麼具體設定可供選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=1Z3P0uBpVff&cat=19",
+      "supports": "已提供的來源檔記錄片名、片商、日期、標籤與簡介；該頁本次未另行開啟。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方資料摘要記錄發售日、配信開始日、配信版片長、導演及品番；核對日為 2026-12-06。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=ankb00046",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從露天溫泉與母女共同出場的設定判斷是否符合選片需求",
+    "釐清官方日期與來源檔日期，以及配信版資料",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「溫泉」標籤只指出場景；來源簡介進一步把母女共同出場、在露天溫泉與其他角色互動設為主軸。這是本次資料能支持的選片差異。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "溫泉",
+      "source_field": "title"
+    },
+    {
+      "type": "setting",
+      "value": "溫泉場景",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "母女溫泉旅行｜露天浴場的雙人設定",
+  "display_short_title": "母女溫泉旅行",
+  "title": "溫泉場景之外，還要看雙人關係設定",
+  "seo_title": "ANKB-046 母女溫泉旅行｜設定與配信資料",
+  "social_title": "母女溫泉旅行：公開資料能確認什麼？",
+  "short_review": "來源簡介以母女共同出場的露天溫泉旅行為主軸，比單看「溫泉」標籤更能判斷題材。演員姓名與官方章節表尚無紀錄。",
+  "editorial_angle": "以來源簡介補足場景標籤未交代的人物關係，同時分清三種日期與已核對的配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述母女在露天溫泉共同出場，並與其他角色互動；來源標籤列有「溫泉」。",
+      "supports": "本作的選片線索同時包含場景與雙人關係，不能只靠場景標籤概括。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-10-13、官方配信開始日 2026-10-10、配信版 180 分鐘、導演竹ちゃん。",
+      "supports": "日期、版本片長及導演資料可分別標明；來源檔日期仍須保留原有類型狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料未列演員姓名、官方系列、章節表或 FANZA 評價；本站同演員已發布評析掃描結果為空。",
+      "supports": "不建立同演員、同系列或前後作比較，也不推論評價與影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名及人物經歷",
+    "同演員、同系列與前後作關係",
+    "影片畫面、聲音、節奏與演出評語",
+    "未提供的官方章節及 FANZA 評價"
+  ],
+  "decision_guide": {
+    "thesis": "想找露天溫泉場景與母女共同出場設定的讀者，可依來源簡介辨識本作；若選片需要演員名單、章節或評價，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以露天溫泉旅行和母女共同出場作為設定。",
+      "「溫泉」標籤指出場景，簡介另交代兩人的角色關係。"
+    ],
+    "audience_for": [
+      "偏好露天溫泉場景，且希望作品有明確雙人關係設定的讀者。",
+      "想先核對配信日期與版本資料，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先確認演員姓名才選片的讀者；目前姓名尚無紀錄。",
+      "需要官方章節表或 FANZA 評價作依據的讀者；兩者目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作的公開設定比「溫泉」標籤多交代了什麼？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "目前有哪些版本及評價資料可核對？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "露天溫泉之外的選片線索",
+      "body": "ANKB-046 的來源簡介以母女共同出現在露天溫泉、並與其他角色互動為設定。單看來源標籤「溫泉」，只能知道場景；讀到簡介，才知道雙人關係也是企劃重點。若想找的是帶有這種人物組合的溫泉題材，本作比只憑場景標籤挑片更容易辨識；若想找單一演員的溫泉作品，現有資料不能把本作歸入那一類。這是對公開設定的判讀，不能由宣傳措辭推論成片品質。演員姓名尚無紀錄，母女是來源描述的角色關係，不能據此推定演員身分。官方作品簡介的獨立文本尚無紀錄；上述設定依已提供的來源簡介整理。"
+    },
+    {
+      "heading": "日期、片長與作品身分",
+      "body": "官方資料記錄片商為 LOVEま○こ/妄想族、導演為竹ちゃん，FANZA 品番為 ank b00046 所對應的原值「ankb00046」。官方系列欄未列；官方標籤與廠牌子分類尚無紀錄。官方發售日是 2026 年 10 月 13 日，官方配信開始日是 2026 年 10 月 10 日。本站來源檔日期原值也是 2026 年 10 月 10 日，但來源檔日期類型尚未核實，不能因為同一天就把它改稱為配信開始日。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ankb00046)所對應的配信版片長為 180 分鐘。DVD 與 Blu-ray 版本片長尚無紀錄。上述官方欄位來自 2026 年 12 月 6 日核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。"
+    },
+    {
+      "heading": "能比較的範圍與適合誰",
+      "body": "目前本站沒有其他已發布的同演員評析頁；由於本作演員姓名也尚無紀錄，不能另補同演員番號。官方頁未列系列，前後作尚無紀錄，因此也沒有足夠依據寫同系列時間軸。現階段最具體的取捨，是看讀者要不要「母女共同出場的露天溫泉」這個組合：想按場景和人物關係一起挑片的讀者，可以從本作的來源簡介判斷；若更在意已確認的演員名單、系列承接或官方章節，現有資料還不能回答。來源中的身形讚語屬宣傳寫法，本文不把它當作實際演出的評價。"
+    },
+    {
+      "heading": "正版連結、評價與資料範圍",
+      "body": "本次已提供的正版外連只有 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ankb00046)；片商作品頁連結尚無紀錄，DVD 商品頁連結也尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=1Z3P0uBpVff&cat=19)用於核對來源檔，並非片商官網，本次未另行開啟。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄。資料範圍為已提供的來源檔、官方資料摘要及其來源快照，官方欄位核對日為 2026 年 12 月 6 日；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有兩個官方日期？** 2026 年 10 月 13 日標為官方發售日，2026 年 10 月 10 日標為官方配信開始日；來源檔也記 10 月 10 日，但其日期類型尚未核實，三筆資料應分開讀。\n\n**能和本站同演員作品比較嗎？** 目前本站沒有其他已發布的同演員評析頁，且本作演員姓名尚無紀錄，因此不能建立可靠的同演員對照。\n\n**有評價或章節可先看嗎？** FANZA 評價分數、評論與官方章節表都尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0010ed296699f29eb786f8643e1ef514a75e4b045e4de9f1fb1f5b48fd8f8a41",
+    "response_sha256": "2299b52a5515abf48533dadae8ee2b66d974a1ebd80fdb378dbfc9dbb542fd19",
+    "research_input_sha256": "57747499c9556897006986bea0120ae35efccb0b47bd1464c210f68a370f0f6e",
+    "official_facts_sha256": "7425d2222b317cadd256c08d887c96db715a04fe358a712e79c3d78485fd7e95",
+    "official_listings_sha256": "ef47e504b7f3ea8e85d1d53b33cab92b4c9ecfea4170370cd1f110b1875f47c9",
+    "related_source_ids": []
+  }
+}

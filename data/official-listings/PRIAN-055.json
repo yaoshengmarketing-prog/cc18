@@ -1,24 +1,41 @@
 {
   "schema_version": 1,
   "id": "PRIAN-055",
-  "checked_at": "2026-12-03",
-  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長後寫入 official-facts。不改正文、不改來源檔日期。",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
   "links": [
     {
-      "label": "FANZA 配信版商品頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=5389prian00055",
-      "checked_at": "2026-12-03",
-      "opened": true,
-      "via": "公開前端 GraphQL"
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=vCBMkSmC23v&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "5389prian00055",
-    "distribution_start": "2026-08-25",
-    "minutes": 115,
-    "checked_at": "2026-12-03",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=5389prian00055",
-    "written_to_official_facts_runtime": true,
-    "official_release": "2026-06-25"
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "EBWH-373",
+      "title": "EBWH-373 清宮仁愛｜酒店小姐角色扮演：人設辨識度高於劇情承諾",
+      "path": "/works/ebwh-373/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-06"
   }
 }

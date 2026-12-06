@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "id": "DASS-231",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ダスッ！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dass00231",
+    "checked_at": "2026-12-06"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dass00231",
+      "checked_at": "2026-12-06",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "ダスッ！官方作品頁",
+      "url": "https://dasdas.jp/works/detail/dass231",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "ダスッ！官方女優頁",
+      "url": "https://dasdas.jp/actress/detail/797142",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass231/",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "listed_on": "https://dasdas.jp/works/detail/dass231",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=8yyjGHG91y&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HMN-894",
+      "title": "HMN-894 東條夏｜護士治療角色扮演選片評析",
+      "path": "/works/hmn-894/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "HMN-913",
+      "title": "同是東條夏，工廠與病房把主導權放在誰手上？",
+      "path": "/works/hmn-913/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-06"
+  }
+}

@@ -1,15 +1,49 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "PRIAN-054",
-  "checked_at": "2026-08-27T14:47:01.877Z",
+  "checked_at": "2026-12-05T22:16:19.250Z",
+  "review_sha256": "ffc83e63f624ce52eca0357c1f154c843f09f2c26d8411f030f7ec18f43aac1a",
+  "status": "PASS_WITH_NOTES",
   "passed": true,
+  "publishable": true,
   "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "incomplete_localized_title_roles",
+    "sitewide_reused_sentences",
+    "insufficient_sections",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
+  ],
+  "findings": [
+    {
+      "code": "incomplete_localized_title_roles",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_sections",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
   "metrics": {
-    "sections": 7,
+    "sections": 0,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 3
+    "recommendations": 1
   }
 }

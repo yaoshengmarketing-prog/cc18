@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "URMT-009",
+  "review_sha256": "958a1ff910aa72bb4feb4cd612834ddd3844302ae6ef9684cdf2bf6d677b8ffd",
+  "selected_thesis": "本作公開設定把日向由奈的兄妹角色互動繫於五天、每日限定一次的約定；與同演員的多人懲罰遊戲或四人探病企劃相比，讀者可先按人物配置與事件起點選片。",
+  "title_basis": {
+    "performer": "日向由奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "日向由奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "日向由奈",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以五天期限和每日限定一次的約定為核心，對照同演員作品的人物配置與事件起點。",
+    "source_keywords": [
+      "日向由奈",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介寫明五天、每日限定一次，以及日向由奈的兄妹角色設定。",
+      "supports": "本作以有期限的單人約定作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MKON-148 的來源快照以妹妹與朋友發起的懲罰遊戲為起點。",
+      "supports": "兩作雖有兄妹角色關係，事件起點與參與人物不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "URKK-124 的來源快照以四人探病為起點。",
+      "supports": "偏好多人照顧情境的讀者有另一種同演員選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 官方資料列出發售日、配信開始日、配信版片長、導演及廠牌；來源檔另有日期原值。",
+      "supports": "作品資料須分別標示日期類型與片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為官方配信開始日。",
+    "未推測 DVD 或 Blu-ray 片長、官方系列及前後作。",
+    "未根據宣傳文案評斷成片品質，也未描述未觀看的畫面、聲音或表演。",
+    "未將其他作品來源標題中的稱呼當成日向由奈的另一個正式姓名。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-124",
+  "generated_at": "2026-12-05T16:00:03.789Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIKR-124.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "深夜將患者逆強姦",
+    "premise": "作品以「深夜將患者逆強姦」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「深夜將患者逆強姦」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "深夜將患者逆強姦",
+      "佐佐木明希"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由佐佐木明希演出、也以日夜反差為起點，MIKR-124 與 MFYD-218 的設定差在哪裡？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIKR124",
+      "supports": "已核對的官方作品資料列出發售日、DVD 版片長、導演、廠牌標籤與官方系列欄狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料列出配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1LJYPRUuv3u&cat=19",
+      "supports": "本站來源快照提供本作的診療場所、護士與患者的公開設定；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=Dvm2tn_d86r&cat=19",
+      "supports": "已提供的 MFYD-218 來源快照描述女上司在白天與夜晚的角色反差；本次未另開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "比較診療場所與職場裡的日夜反差，幫助讀者按人物關係選片。",
+    "分清官方發售日、配信開始日與來源檔日期，以及 DVD 和配信版的紀錄。",
+    "深夜將患者逆強姦的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作把日夜反差放在護士與患者的診療關係中，且公開簡介涉及藥物與非自願情境；MFYD-218 則以女上司和部下的職場關係起步。選片差異在人物關係與情境界線，不能由文案推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "佐佐木明希",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "深夜將患者逆強姦",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "佐佐木明希｜深夜診療的另一面",
+  "display_short_title": "深夜診療的另一面",
+  "title": "診療關係與日夜反差，該怎麼選？",
+  "seo_title": "MIKR-124 佐佐木明希｜深夜診療設定選片評析",
+  "social_title": "佐佐木明希的深夜診療設定，與女上司題材差在哪？",
+  "short_review": "MIKR-124 以護士與患者的診療關係建立深夜反差，公開簡介涉及藥物與非自願情境。若想比較佐佐木明希的角色設定，可與職場女上司題材 MFYD-218 對照。",
+  "editorial_angle": "用診療關係和職場上下級關係的差別，說明兩種日夜反差題材各適合哪類讀者。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照描述護士明希、住院檢查與深夜對患者施加藥物的設定。",
+      "supports": "可將本作辨識為診療關係中的日夜反差，並提醒讀者留意非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MFYD-218 來源快照描述白天嚴格指導部下、夜晚轉變的女上司。",
+      "supports": "可與本作比較人物關係：職場上下級對照護士與患者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料列發售日 2026-10-06、DVD 版 170 分鐘、導演真咲南朋；系列欄未列。",
+      "supports": "支持官方發售、DVD 版本與製作資料的分項說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列配信開始日 2026-10-02、配信版 174 分鐘。",
+      "supports": "支持配信日期與片長，並與 DVD 版分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為配信開始日。",
+    "未依相近番號推定官方系列或前後作。",
+    "未由公開簡介推論畫面、表演、節奏或作品口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看診療關係與深夜角色反差，可考慮本作；偏好職場上下級關係，可先比較 MFYD-218。兩者公開設定都涉及越界情境，選片時應留意。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以護士、患者與住院檢查建立本作的診療情境。",
+      "MFYD-218 的來源簡介以女上司和部下建立職場關係。",
+      "本作公開設定涉及藥物與非自願情境。"
+    ],
+    "audience_for": [
+      "想按佐佐木明希所飾角色與對方的關係，區分診療題材和職場題材的讀者。",
+      "能接受公開設定涉及藥物與非自願情境，並希望先核對題材界線的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開藥物或非自願情境的讀者；本作來源簡介明確包含這些設定。",
+      "主要想看女上司與部下的職場關係的讀者；那是 MFYD-218 的公開設定。"
+    ],
+    "questions_answered": [
+      "本作與同演員的女上司題材差在哪裡？",
+      "官方發售日、配信開始日和來源檔日期各指什麼？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定選這部",
+      "body": "MIKR-124 由佐佐木明希演出，MOODYZ 官方日文署名為「佐々木あき」。本站來源簡介以肛門科診察、住院檢查和護士明希深夜的另一面作為起點，並寫到她對患者施加藥物及非自願接觸。這些是公開文案中的情境與界線，不能據此描述實際畫面或表演。本作適合想先辨認診療場所、護士與患者關係，再決定是否接受這類題材的讀者；想避開藥物或非自願情境的人，則可直接排除。來源標籤只有畫質資訊，無法代替簡介說明人物關係。"
+    },
+    {
+      "heading": "與佐佐木明希其他作品怎麼選",
+      "body": "同樣由佐佐木明希演出的[MFYD-218](/works/mfyd-218/)，來源簡介把日夜反差放在女上司與部下之間；本作則放在護士與患者之間。若想看職場上下級關係，可先查 MFYD-218；若要找診療角色與住院前提，本作的設定更直接。兩部文案均涉及越界情境，這項比較只說明人物關係，並不評斷成片品質。[MIKR-130](/works/mikr-130/)另以妻子替丈夫處理債務、成為家政婦為起點，適合想看家庭與債務壓力設定的讀者。[JUY-845](/works/juy-845/)的轉折是舊戀人恢復記憶與婚約衝突；[MIKR-135](/works/mikr-135/)以高溫密室為企劃條件。[MIKR-055](/works/mikr-055/)的文案著重回歸定位；[XMOM-51](/works/xmom-51/)目前提供的關聯快照只有標題線索，不足以比較更細的情節。以上連結均為本站已發布的同演員評析，並非官方系列或本作前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2026-10-06、導演為真咲南朋，官方系列欄未列；廠牌標籤為「きれいなお姉さんは好きですか」，不能當作作品原題或官方系列。官方前作、後作尚無紀錄。本站來源檔日期原值為 2026-10-02，來源檔日期類型尚未核實。\nFANZA 公開資料列官方配信開始日為 2026-10-02。兩項日期即使同日，也各自保留原來的類型。\nDVD 版片長為 170 分鐘，依 MOODYZ 官方作品頁記錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mikr00124)對應的配信版片長為 174 分鐘。\n兩版紀錄相差 4 分鐘；現有資料不能說明差異的原因。DVD 品番為 MIKR124，FANZA 品番為 mikr00124。官方章節表尚無紀錄，因此不據文案劃分影片段落。"
+    },
+    {
+      "heading": "正版連結與核對範圍",
+      "body": "正版資料可查[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIKR124)、[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/859976)及上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mikr124/)網址取自 MOODYZ 官方作品頁的購買連結；本次未開啟該 DVD 頁，本文未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=1LJYPRUuv3u&cat=19)供核對原始標題與簡介，不是片商官網。官方資料與來源快照的本次核對日為 2026-12-05。官方女優 X 帳號尚無紀錄；FANZA 評價分數與評論尚無紀錄。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見疑問",
+      "body": "問：為什麼會看到兩個片長？答：資料分別記錄 DVD 版與配信版，應按版本閱讀；目前尚無兩者差異原因的紀錄。\n問：來源檔日期與官方配信開始日相同，能視為同一欄位嗎？答：不能。來源檔日期類型尚未核實；官方配信開始日則有 FANZA 公開資料支持。\n問：能否先看評分或章節挑片？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄；可先依公開簡介的人物關係與題材界線篩選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "edcc34bd1f80ab58f1d5fa77e4aa21fcf3accc62b738fe95b8eafb104224fb12",
+    "response_sha256": "b8ac2c5201ccf3659ff1318ebd1962eb53af92a1bb7b370b16375c55c24deaeb",
+    "research_input_sha256": "0553e7447e848ee60daf4aa8eff69f9a00538e3f25d507f9f739e483ce786714",
+    "official_facts_sha256": "fba26fdb81033c592ddabd4db225c9f39aa3e724e2f55ef2f7e8815cca3a7af3",
+    "official_listings_sha256": "9d4d4908e11e3de927760ebe3471efeefbbc542bd0133754f764408ba72df867",
+    "related_source_ids": [
+      "XMOM-51",
+      "MIKR-135",
+      "JUY-845",
+      "MIKR-055",
+      "MFYD-218",
+      "MIKR-130"
+    ]
+  }
+}

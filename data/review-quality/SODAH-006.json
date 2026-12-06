@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SODAH-006",
+  "review_sha256": "d557d17ead3126263d0cf81d5d0c83eb65178d72ddb04cf0ebaed6177278d733",
+  "selected_thesis": "本作的可辨識設定，是原本曖昧的兩人在過夜讀書會中獨處，並以線香花火與隔日早晨延續關係；選片時可與東條夏其他作品的婚姻衝突、職業角色及非自願情境區分。",
+  "title_basis": {
+    "performer": "東條夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "東條夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "お泊り勉強会",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "東條夏",
+    "presentation_feature": "お泊り勉強会",
+    "editorial_judgment": "以人物原本的關係及讀書會後的獨處設定，對照東條夏其他已發布評析；只比較公開簡介能確認的故事前提。",
+    "source_keywords": [
+      "東條夏",
+      "お泊り勉強会",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "過夜讀書會由四人變成兩人獨處，兩人原本處於朋友與戀人之間的曖昧關係。",
+      "supports": "本作的關係起點與主要選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到線香花火、告白、共食與隔日早晨。",
+      "supports": "公開文案以相處事件延續關係；不能據此判斷實際呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "將不同日期類型和版本資料分開記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布四篇同演員評析，設定分別涉及婚姻、護士角色、工廠困境與精選合輯。",
+      "supports": "提供有具體設定差異的站內選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定本作在官方系列中的前作、後作或集數。",
+    "未推定 FANZA 評分、評論、官方章節或影片實際呈現方式。",
+    "未將來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
