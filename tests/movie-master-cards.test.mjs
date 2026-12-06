@@ -606,7 +606,7 @@ test('homepage Hero uses the latest published catalog work and shares latest_add
   assert.match(homePage, /publicWorkDataHref\(officialFactsFor\(featured\.data\.id\), featured\.data\)/);
   assert.doesNotMatch(homePage, /featured\.data\.sourceUrl/);
   assert.match(homePage, /loadLatestAddedMovieCardCatalog\(\)/);
-  assert.match(homePage, /firstPage\.cards\.map\(\(card\) =>/);
+  assert.match(homePage, /latestCards\.map\(\(card\) =>/);
   assert.match(homePage, /<MovieCardV1 card=\{card\} \/>/);
   assert.match(homePage, /依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。/);
   assert.match(latestPage, /依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。/);

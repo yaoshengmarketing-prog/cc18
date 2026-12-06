@@ -1,9 +1,11 @@
 ---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="站內搜尋" description="以番號、作品名稱、演員繁中名、日文原名與正式題材搜尋 CC18 已發布作品。" robots="noindex,follow" adult={true}>
   <section class="search-page" data-catalog-search-v1>
+    <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '站內搜尋', href: '/search/'}]} />
     <header class="page-intro search-intro">
       <p class="eyebrow">CATALOG SEARCH</p>
       <h1>從一段名字，找到同一部作品</h1>

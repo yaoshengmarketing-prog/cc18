@@ -29,7 +29,10 @@ export default defineConfig({
   output: 'static',
   // Local validation can reuse an existing output directory when the sandbox
   // disallows Astro's recursive cleanup; production builds retain the default.
-  vite: process.env.CC18_VALIDATE_REUSE_DIST === '1' ? {build: {emptyOutDir: false}} : {},
+  ...(process.env.CC18_VALIDATE_REUSE_DIST === '1' ? {
+    cacheDir: './.astro/cache',
+    vite: {cacheDir: './.astro/vite-cache', build: {emptyOutDir: false}},
+  } : {}),
   integrations: [sitemap({filter: (url) => !thinAggregatePaths.has(new URL(url).pathname) && !thinPerformerPaths.has(new URL(url).pathname) && !isExcluded(/^\/works\/([^/]+)/u.exec(new URL(url).pathname)?.[1]), serialize(item) {
     const lastmod = workLastmod.get(new URL(item.url).pathname);
     return lastmod ? {...item, lastmod} : item;

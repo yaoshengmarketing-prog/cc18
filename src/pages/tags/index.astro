@@ -1,6 +1,7 @@
 ---
 import {getCollection} from 'astro:content';
 import {isExcluded} from '../../lib/exclusions.mjs';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {sourceTagItems, taxonomyTag} from '../../lib/taxonomy';
 import {sourceRecordFor} from '../../lib/source-records';
@@ -26,6 +27,7 @@ for (const review of reviews) {
 }
 ---
 <BaseLayout title="標籤索引" description="JAV 影格站內正式標籤索引，區分來源題材與影評切角。" adult={true}>
+  <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '標籤索引', href: '/tags/'}]} />
   <section class="page-intro"><p class="eyebrow">TAG TAXONOMY</p><h1>標籤索引</h1><p>正式題材依公開作品的 Movie Master 整理；編輯切角另外列出。</p></section>
   <section class="tag-cloud" aria-label="正式題材">
     {topics.map(({id, cards}) => { const tag = taxonomyTag(id); return tag && <a href={`/tags/${id}/`}><strong>#{tag.label}</strong><span>{cards.length}</span></a>; })}

@@ -1,0 +1,22 @@
+---
+interface Props { items: Array<{label: string; href: string}>; }
+const {items} = Astro.props;
+const base = Astro.site ?? Astro.url.origin;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(({label, href}, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    name: label,
+    item: new URL(href, base).href,
+  })),
+};
+---
+<script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')} />
+<nav class="breadcrumbs" aria-label="麵包屑">
+  {items.map(({label, href}, index) => <>
+    {index > 0 && <span aria-hidden="true">／</span>}
+    {index === items.length - 1 ? <b aria-current="page">{label}</b> : <a href={href}>{label}</a>}
+  </>)}
+</nav>
