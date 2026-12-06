@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "HEYZO-3966",
+  "review_sha256": "59161d93c5d9644a6009dfeb4d9404604e1047f83c4c6571073b156fe6aac480",
+  "selected_thesis": "來源簡介以情侶從電梯大廳、咖啡廳移往達也家中的場所變化為主線；想按公開場所與家中情境的差異選片，可從這項設定判斷，但目前無法按官方版本、評價或同演員作品比較。",
+  "title_basis": {
+    "performer": "梨音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "梨音",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "騎乘位",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "梨音",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開簡介中的場所轉移回答選片問題，區分電梯大廳、咖啡廳及家中的情境；所有判斷限於文字設定。",
+    "source_keywords": [
+      "梨音",
+      "高畫質",
+      "中出",
+      "騎乘位"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係記錄演員名稱為梨音；官方日文署名尚無紀錄。",
+      "supports": "正文以梨音作為主要人物名稱，不採用簡介中的稱呼另立譯名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介依序提到電梯大廳、咖啡廳及達也家中，並寫到家中有父親在場。",
+      "supports": "可以比較公開場所與家中情境的設定差異，供讀者按題材取捨；不能據此評定成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-10-18；已核對的官方資料沒有日期或片長。",
+      "supports": "來源檔日期須保留原值與未核實的類型，官方發售日、配信開始日及各版片長均寫尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布同演員評析的掃描結果為空；官方系列、導演、章節及 FANZA 評價尚無紀錄。",
+      "supports": "不建立同演員作品連結、前後作關係或觀眾口碑結論。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將標題中的「美女收藏Vol.143」認定為已核實的官方系列或集數關係。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未推測配信版、DVD 版或 Blu-ray 版片長。",
+    "未描述實際畫面、聲音、台詞、演出表現或影片節奏。",
+    "未將來源文案對演員外貌的讚語當成品質評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

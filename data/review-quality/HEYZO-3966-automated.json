@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "HEYZO-3966",
+  "checked_at": "2026-12-06T05:47:39.793Z",
+  "review_sha256": "59161d93c5d9644a6009dfeb4d9404604e1047f83c4c6571073b156fe6aac480",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}
