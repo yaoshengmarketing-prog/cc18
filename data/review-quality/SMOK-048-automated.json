@@ -1,50 +1,49 @@
 {
   "schema_version": 2,
   "id": "SMOK-048",
-  "checked_at": "2026-11-05T12:31:43.082Z",
-  "review_sha256": "dbcef886701a2b65ecd852af278e44a6cd1560cbe0896c7e249c1016c01c3109",
+  "checked_at": "2026-12-06T10:18:02.813Z",
+  "review_sha256": "2f2c945719f612676fca64cfc5d121afd10e9a6c3a69a46a1012a48be36bab54",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections",
-    "insufficient_evidence"
+    "untraceable_title_signal",
+    "sitewide_reused_sentences",
+    "insufficient_evidence",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "untraceable_title_signal",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
+      "code": "sitewide_reused_sentences",
       "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "第一賣點很明確，就是宍戶里帆本人。公開來源把她放在最核心的位置，同時又用 OL 作為主要身份標籤，讓這部作品從一開始就不是靠複雜前提吸引人，而是靠演出者辨識度與角色想像快速成立選片理由。對熟悉她的觀眾來說，這種包裝方式很直接，也很容易判斷是否對味。"
-        }
-      ]
-    },
-    {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "insufficient_evidence",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 0
+    "search_questions": 2,
+    "recommendations": 1
   }
 }
