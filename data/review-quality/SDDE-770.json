@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SDDE-770",
+  "review_sha256": "a51f7e26a88999583c050a1ed426b4a4510f176b39f8a06e7f7cd5256925d024",
+  "selected_thesis": "本作從公司裡的舊有關係與遊戲終端機展開；SDDE-773 則以公寓結界和惡靈力量為前提。讀者可依偏好的場景與幻想機制選片，不能據此推論成片表現。",
+  "title_basis": {
+    "performer": "夏川步美、北岡果林、笹倉彩",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "夏川步美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "妄想模擬器",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "北岡果林",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "笹倉彩",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "夏川步美",
+    "presentation_feature": "妄想模擬器",
+    "editorial_judgment": "以可核對的故事起點比較同演員作品，並分清官方日期、來源檔日期與配信版資料。",
+    "source_keywords": [
+      "夏川步美",
+      "妄想模擬器",
+      "北岡果林",
+      "笹倉彩"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄男性社員取得能操作現實的遊戲終端機，並以公司裡曾蔑視他的女性為對象。",
+      "supports": "本作的職場舊關係與終端機設定，以及依此提出的選片方向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDDE-773 的關聯作品快照記錄惡靈、結界及公寓住戶設定，並標示與本作有共同演員。",
+      "supports": "兩作故事起點與場景的具體比較；不支持宣稱兩作屬同一官方系列或互為前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-06 的官方核對摘要列出發售日 2026-11-05、配信開始日 2026-10-13，以及配信版片長 120 分鐘。",
+      "supports": "將三種日期紀錄分開說明，並為片長標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方核對摘要列出導演小松セブンティーン，官方頁未列系列；同演員已發布評析清單由本站掃描提供。",
+      "supports": "導演、系列狀態及站內延伸連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定 DVD 版片長、官方章節、FANZA 評分或評論。",
+    "未把相近番號或共同演員寫成官方系列、前作或後作。",
+    "未描述未觀看的畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
