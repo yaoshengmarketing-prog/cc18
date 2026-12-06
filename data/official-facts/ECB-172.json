@@ -1,31 +1,65 @@
 {
   "schema_version": 1,
   "id": "ECB-172",
-  "checked_at": "2026-12-04",
-  "title_ja": null,
-  "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "checked_at": "2026-12-06",
+  "title_ja": "早漏！暴発！ザー汁お漏らしルーインドオーガズム",
+  "performers_ja": [
+    "倉木しおり",
+    "花鳥斗架",
+    "高山エミリ",
+    "真野祈(真北祈)",
+    "依本しおり",
+    "福原みな",
+    "橘いおり",
+    "響つかさ"
+  ],
+  "dates": [
+    {
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-10-04",
+      "source": 1
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-09-27",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 143,
+      "source": 1
+    }
+  ],
   "director": null,
   "director_status": "pending",
-  "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
+  "series": "早漏！暴発！ザー汁お漏らしルーインドオーガズム",
+  "series_status": "listed",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "2ecb00172"
+    }
+  ],
   "sources": [
     {
-      "label": "本次未能讀取官方頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=ecb172",
-      "checked_at": "2026-12-04"
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=2ecb00172",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "pending": [
-    "title_ja",
-    "performers_ja",
-    "dates",
-    "runtimes",
-    "director",
-    "series"
+    "director"
   ],
-  "fetch_status": "unreadable",
-  "unreadable_reason": "review_not_yet_written; studio_unmapped; fanza_miss"
+  "fetch_status": "read",
+  "maker": "ワープエンタテインメント",
+  "performers_status": "listed"
 }

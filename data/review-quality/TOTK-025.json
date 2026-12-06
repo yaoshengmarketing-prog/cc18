@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "TOTK-025",
-  "review_sha256": "64c2d7845641da3b94571a791922b45b6ed173bb8a24cdbd873e6fab68f65e63",
+  "review_sha256": "ea028a80f38d0f3145a04bd803fa476c84f9e0e6b615a38c7b584810219bf964",
   "selected_thesis": "來源把本作包裝為以花宮ひめ為中心的紀錄式企劃；目前能用來選片的是文案明示的設定，不能由「紀錄片」一詞推定拍攝形式或成片品質。",
   "title_basis": {
     "performer": "花宮ひめ",
@@ -55,6 +55,14 @@
       "signal": "2026-12-04 的核對紀錄沒有官方日期、片長、導演、系列、評價或章節資料；同演員已發布評析掃描結果為空。",
       "supports": "逐項標示資料缺口，且不建立未核實的作品比較或站內連結。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-09-27，配信開始日 2026-09-27，配信版 123 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

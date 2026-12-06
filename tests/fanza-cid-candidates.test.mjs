@@ -19,6 +19,11 @@ test('label-specific FANZA vendors are tried before common vendors in the origin
   for (const [id, short, padded] of [
     ['INSTV-742', 'h_1472instv742', 'h_1472instv00742'],
     ['ORECS-748', 'h_1732orecs748', 'h_1732orecs00748'],
+    ['ECB-172', '2ecb172', '2ecb00172'],
+    ['GNS-163', 'h_1596gns163', 'h_1596gns00163'],
+    ['QBD-104', '24qbd104', '24qbd00104'],
+    ['SMRA-005', '2smra005', '2smra00005'],
+    ['TOTK-025', 'h_1133totk025', 'h_1133totk00025'],
   ]) {
     assert.deepEqual(fanzaCids(id).slice(0, 2), [short, padded]);
     assert.equal(catalogCodeMatchesWork(id, padded), true);

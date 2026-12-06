@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SMRA-005",
-  "review_sha256": "24a0cbd3606305577bef6995b20a9496c9efa7090c1d9f29ac47ca264c866f7d",
+  "review_sha256": "6883c49edf451782b35ef0743ba0e2388e0cce2438cbd2329468208bae60180d",
   "selected_thesis": "本作的可辨識之處，是來源簡介讓笹倉彩飾演的人物主動尋找伴侶；同演員的婚活顧問、健身課程與診所作品，則各有不同的角色職責或情境。這些公開設定能幫助選片，不能據此判斷成片表現。",
   "title_basis": {
     "performer": "笹倉彩",
@@ -61,6 +61,14 @@
       "signal": "已提供的官方資料核對結果未取得本作的官方日期、版本片長、導演、系列、評分或章節表。",
       "supports": "相關欄位須明列尚無紀錄，來源檔日期不能改稱官方發售日或配信開始日。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-10-04，配信開始日 2026-09-27，配信版 117 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [
