@@ -72,6 +72,10 @@ export const assertUniqueStableMovieIds = (masters) => {
 };
 
 
+export function officialWorkPageHtml(html) {
+  return String(html ?? '').replace(/<section[^>]*data-work-public-profile[\s\S]*?<\/section>/gi, '');
+}
+
 export const visiblePerformerLinksMatch = (actualPerformerLinks, expectedPerformers) => {
   const expectedIds = expectedPerformers.map((performer) => performer.stable_performer_id);
   const uniqueExpected = [...new Set(expectedIds)].sort();
@@ -308,6 +312,7 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
   if (!await pathExists(workHtmlPath)) throw new Error(`Published work page is missing: ${expectedPathname}`);
   if (await pathExists(legacyHtmlPath)) throw new Error(`Legacy review page still renders content: /reviews/${master.slug}/`);
   const workHtml = await readFile(workHtmlPath, 'utf8');
+  const officialWorkHtml = officialWorkPageHtml(workHtml);
   const approved = approvedWorkCopy[master.source.catalog_code];
   if (approved) {
     if (master.titles.article_title !== approved.articleHeading || master.editorial.one_line_summary !== approved.lead) {
@@ -332,7 +337,7 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
     if (!performer) throw new Error(`Typed performer is absent from catalog for ${stableMovieId}: ${stablePerformerId}`);
     return performer;
   });
-  const actualPerformerLinks = [...workHtml.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)]
+  const actualPerformerLinks = [...officialWorkHtml.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)]
     .map((match) => ({href: match[1], stablePerformerId: match[2]}));
   if (!visiblePerformerLinksMatch(actualPerformerLinks, expectedPerformers)) {
     throw new Error(`Visible performer links disagree with typed relations for ${stableMovieId}`);
