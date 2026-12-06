@@ -1,24 +1,122 @@
 {
   "schema_version": 1,
   "id": "MNGS-070",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-07",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "MOODYZ ニュージーニアス",
+    "source_url": "https://moodyz.com/works/detail/MNGS070",
+    "checked_at": "2026-12-07",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=mngs00070",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-07",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "MOODYZ 官方作品頁",
+      "url": "https://moodyz.com/works/detail/MNGS070",
+      "checked_at": "2026-12-07",
+      "opened": true
+    },
+    {
+      "label": "MOODYZ 官方女優頁",
+      "url": "https://moodyz.com/actress/detail/867863",
+      "checked_at": "2026-12-07",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mngs070/",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "listed_on": "https://moodyz.com/works/detail/MNGS070",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=eCtAI24Tg3J&cat=19",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "mngs00070",
-    "distribution_start": "2026-10-02",
-    "official_release": "2026-10-06",
-    "minutes": 120,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=mngs00070",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-07"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-07"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CAWB-040",
+      "title": "CAWB-040 彩月七緒｜租屋衝突如何被寫成施暴藉口",
+      "path": "/works/cawb-040/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "DSOD-060",
+      "title": "DSOD-060 彩月七緒｜同居情侶遇上男友前輩",
+      "path": "/works/dsod-060/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "JUR-897",
+      "title": "丈夫的工作出了事，為什麼是妻子付代價？",
+      "path": "/works/jur-897/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "MNGS-079",
+      "title": "MNGS-079｜彩月七緒的攝影棚代班",
+      "path": "/works/mngs-079/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "NSODN-025",
+      "title": "NSODN-025 彩月七緒｜婚姻視角選片評析",
+      "path": "/works/nsodn-025/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "PPPE-449",
+      "title": "PPPE-449 彩月七緒｜女友姐姐選片評析",
+      "path": "/works/pppe-449/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "PRED-907",
+      "title": "從搜查官與敵對組織的關係，看這部作品怎麼選",
+      "path": "/works/pred-907/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "SODAH-012",
+      "title": "錯過末班車，讓同學關係有了轉折",
+      "path": "/works/sodah-012/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-07"
   }
 }

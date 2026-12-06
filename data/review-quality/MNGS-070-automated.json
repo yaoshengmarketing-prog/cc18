@@ -1,30 +1,43 @@
 {
   "schema_version": 2,
   "id": "MNGS-070",
-  "checked_at": "2026-11-05T22:51:59.745Z",
-  "review_sha256": "e9f0ab24db831188fd2ca9d7f5e33fcd362f0794634b5b304a4ae6215b11be4d",
+  "checked_at": "2026-12-06T20:20:48.808Z",
+  "review_sha256": "9df349c54d64248272b95bc8debe3b066320852cdfaac809c1d3876e72424862",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "body_lacks_source_adult_vocabulary",
+    "untraceable_title_signal",
+    "formulaic_machine_voice",
+    "title_lacks_primary_source_adult_topic",
     "title_lacks_source_core_concept",
-    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
     "insufficient_sections",
-    "insufficient_evidence",
     "missing_creative_reconstruction_audit",
+    "missing_quick_decision",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "untraceable_title_signal",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "body_lacks_source_adult_vocabulary",
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "關鍵不是單純的「姐姐系」標籤，而是兩人已認識、重逢地點又牽涉對女友保密。簡介後段還寫到關係延伸至住家，不能把它只當單次偶遇。"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -34,20 +47,24 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "source_core_concept_not_developed",
+      "code": "sitewide_reused_sentences",
       "scope": "PASS_WITH_NOTES",
-      "reason": "COVERAGE_WARNING"
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "insufficient_sections",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_evidence",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
+      "code": "missing_quick_decision",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -56,11 +73,11 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 0,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 2,
-    "recommendations": 3
+    "recommendations": 1
   }
 }
