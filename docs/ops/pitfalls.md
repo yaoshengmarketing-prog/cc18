@@ -338,6 +338,12 @@
 - **現在怎麼擋：** PR #315 補上 qbd／ecb／smra／totk／gns 前綴，並在 `tests/fanza-cid-candidates.test.mjs` 鎖住（含 TKG-003／TKG-004 撞號保護）。新增 `scripts/editorial/scan-fanza-cid.mjs`：進日本 IP 之前先用台灣 IP 掃 1–2100 與 h_1–h_2100 的常見前綴，只有官方品番（makerContentId）與站內番號完全一致才算命中。第三方資料庫（av-analysis、shutsuen、av-tokutei 等）只當找 CID 的線索，一定要再用 FANZA GraphQL 對一次才能寫進 official-facts。FANZA genres 明列「女子校生」的作品（DOKS-691、QBD-104）依站主規則不寫入，列為待審。
 - **還缺什麼：** 清單（`oldfix\needs-japan-ip.txt`）仍靠人工清；建議刷新程式在寫入 needs-japan-ip 之前自動呼叫掃描腳本一次。XMOM-51、MGNL-209、SCOH-270、SKEJ-100、OTIM-707 掃過 1–2100 前綴仍無命中，可能不在 FANZA 影片區；日本 IP 的 FANZA／MGS 搜尋也沒找到，需要找片商官網或其他正規販售頁。
 
+### 45. 官方簡介用「J●」遮蔽 JK，Editorial 拒絕被算成錯誤率，補舊作品排程整段停住
+- **發生什麼：** 2026-12-06 02:05（台北時間 UTC+8）補舊作品排程在收東條夏 HMN-752 時，Editorial 因官方簡介「マッチングアプリで出会った女の子はどう見てもJ●。」拒絕產稿。本輪 2 部中 1 部失敗（50% 超過 20% 門檻），寫了 `C:\Users\User\cc18-ops\backfill\STOP`，之後每小時 :52 只看到 STOP 就結束，排程從 02:05 一直停到站主指示複核。
+- **根本原因：** 選片時的 `pending_minor` 只認「國中／小學／中學生／未滿 18」，沒認 JK、J●、J〇、女子校生、女子高生、高校生、高中。官方日文簡介的 J●（JK 的遮蔽寫法）要等到寫稿才被擋下，又被算進單輪錯誤率，整段排程停擺。站主規則本應跳過這類作品、只待審，不得刪除、下架或排除。
+- **現在怎麼擋：** 2026-12-06 14:28（台北時間）已用台灣 IP 核對本中官網 https://honnaka.jp/works/detail/HMN752 與 FANZA https://video.dmm.co.jp/av/content/?id=hmn00752 ，原句相同，未用日本 IP。HMN-752 列入 `C:\Users\User\cc18-ops\backfill\skip-defer.json`（跳過／暫緩清單，不是排除名單），已從候選 picks 拿掉；D1 工作保留，站上該頁本來就未發布。STOP 已改名為 `STOP.resolved-20261206-hmn752-official-jk-deferred`。本機新增 `official-skip-check.mjs`（含 `--self-test`），選片與拿到官方資料後都要跑；命中則只待審並跳過、不計錯誤率、不寫 STOP。
+- **還缺什麼：** 跳過檢查腳本本身仍在本機 ops（尚未搬進 repo）。repo 以 tests/ops-pitfalls.test.mjs 鎖定本條紀錄。CJOD-222 官方簡介的「少年」年齡不明，仍待站主判斷，未列入跳過清單。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
