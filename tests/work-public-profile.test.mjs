@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  attachWorkPerformerLinks, buildWorkPublicProfile, chooseWorkPrimary, findPerformerPage,
+  attachWorkCatalogLinks, attachWorkPerformerLinks, buildWorkPublicProfile, chooseWorkPrimary, findPerformerPage, findWorkPage,
   formatEditions, formatWorkTypes, hiddenReasonForWork,
   OFFICIAL_SOURCE_LABEL, PUBLIC_WEB_SOURCE_LABEL,
 } from '../src/lib/work-public-profile.mjs';
@@ -92,3 +92,25 @@ test('attribution names link to an on-site actress page when the catalog has exa
   assert.equal(ambiguous.rows.find((row) => row.key === 'performers_ja').items[0].parts[0].href, '');
 });
 
+test('included compilations link to an on-site work page when exactly one published page matches', () => {
+  const profile = buildWorkPublicProfile({id: 'ZZ-401', facts: {
+    included_in: [entry(['PBD-530', 'S1-999'], 'A')],
+    editions: [entry([{edition: 'dvd', date: '2024-04-01', minutes: 119}], 'A')],
+  }});
+  assert.match(profile.rows.find((row) => row.key === 'editions').items[0].text, /DVD 2024年4月1日 119 分鐘/);
+  const works = [
+    {id: 'PBD-530', href: '/works/pbd-530/'},
+    {id: 'FNS-271', href: '/works/fns-271/'},
+  ];
+  const linked = attachWorkCatalogLinks(profile, works);
+  const parts = linked.rows.find((row) => row.key === 'included_in').items[0].parts;
+  assert.equal(parts[0].href, '/works/pbd-530/');
+  assert.equal(parts[0].stable_work_id, 'PBD-530');
+  assert.equal(parts[1].href, '');
+  assert.equal(findWorkPage('PBD-530', works).href, '/works/pbd-530/');
+  const ambiguous = attachWorkCatalogLinks(profile, [
+    ...works,
+    {id: 'PBD-530', href: '/works/pbd-530-alt/'},
+  ]);
+  assert.equal(ambiguous.rows.find((row) => row.key === 'included_in').items[0].parts[0].href, '');
+});

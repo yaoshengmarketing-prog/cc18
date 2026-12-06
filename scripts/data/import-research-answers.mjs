@@ -373,6 +373,7 @@ export function parseResearchAnswers(markdown) {
   let current = null;
   let wideKeys = null;
   const header = /^\s*(?:#+\s*)?(?:\*\*)?題\s*(\d+)\s*[｜|]\s*(.+?)\s*(?:\*\*)?\s*$/u;
+  const groupedHeader = /^\s*(?:第\s*)?(\d+)\s*題\s*[：:]\s*(.+?)\s*$/u;
   const flushWide = (cells, keys) => {
     const pick = (name) => {
       const index = keys.indexOf(name);
@@ -393,7 +394,7 @@ export function parseResearchAnswers(markdown) {
     if (zh) current.rows.push({number, label: '女優中文名', answer: zh, sources, agreement, variants});
   };
   for (const line of String(markdown).split(/\r?\n/)) {
-    const head = line.match(header);
+    const head = line.match(header) || line.match(groupedHeader);
     if (head) {
       const parsed = parseQuestionHeader(head[2]);
       if (!parsed) continue;
