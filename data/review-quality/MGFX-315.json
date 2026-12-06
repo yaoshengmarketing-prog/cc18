@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MGFX-315",
+  "review_sha256": "178a38b2b20a8f6a92cd0398a262d1acfe146c926998b8250ccc8803ed11f0f5",
+  "selected_thesis": "本作可依來源簡介辨識為成人制服角色扮演題材；「第三彈」是文案說法，現有官方資料不足以建立系列或前後作關係。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "把簡介中可確認的服裝設定，與尚未核實的系列關係分開，讓讀者知道能依什麼選片。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明說由成人穿著制服進行角色扮演，並稱本作為「第三彈」。",
+      "supports": "制服角色扮演是可供選片的具體設定；「第三彈」只能歸於來源文案。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 19 日、配信版片長為 33 分鐘，片商為陳飛龍。",
+      "supports": "配信日期、版本片長與片商身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列未列；導演、評價分數與章節表尚無紀錄。",
+      "supports": "不能據「第三彈」建立官方前後作，也不能提供口碑或章節判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題的「全小姐」當作已核准的演員顯示名。",
+    "未由「第三彈」推定官方系列、前作或後作。",
+    "未推論影片的畫面、聲音、演出或品質。",
+    "未把來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

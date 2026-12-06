@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "MGFX-315",
+  "generated_at": "2026-12-06T07:42:51.216Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MGFX-315.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "韓國人全小姐3",
+      "角色扮演"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "來源簡介稱本作是「第三彈」；已核對資料能否確認它的系列關係，以及讀者選片時能掌握哪些設定？",
+  "research_sources": [
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mgfx315",
+      "supports": "FANZA 配信版商品資料；本次透過公開前端資料核對配信開始日、版本片長、品番與片商。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 6 日以台灣 IP 核對官方配信資料；官方系列未列，導演及評價尚無紀錄。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hd9ykEKezeH&cat=19",
+      "supports": "已提供的本站來源檔快照記載日期、標題、簡介與標籤；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從制服角色扮演的具體設定判斷是否符合選片需求",
+    "釐清「第三彈」文案與官方系列資料之間的界線",
+    "分清官方配信開始日與類型未核實的來源檔日期"
+  ],
+  "selected_thesis": "本作可依來源簡介辨識為成人制服角色扮演題材；「第三彈」是文案說法，現有官方資料不足以建立系列或前後作關係。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "description"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "チョン 3｜制服角色扮演選片評析",
+  "display_short_title": "チョン 3｜制服角色扮演",
+  "title": "「第三彈」能確認什麼？從公開設定與配信資料選片",
+  "seo_title": "MGFX-315 チョン 3｜制服角色扮演選片評析",
+  "social_title": "チョン 3：公開設定與配信資料怎麼讀",
+  "short_review": "來源簡介以成人制服角色扮演及「第三彈」介紹本作。想按這項服裝設定挑片，可先看本作；若要按已確認的系列順序挑選，目前資料不足。",
+  "editorial_angle": "把簡介中可確認的服裝設定，與尚未核實的系列關係分開，讓讀者知道能依什麼選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明說由成人穿著制服進行角色扮演，並稱本作為「第三彈」。",
+      "supports": "制服角色扮演是可供選片的具體設定；「第三彈」只能歸於來源文案。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 19 日、配信版片長為 33 分鐘，片商為陳飛龍。",
+      "supports": "配信日期、版本片長與片商身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列未列；導演、評價分數與章節表尚無紀錄。",
+      "supports": "不能據「第三彈」建立官方前後作，也不能提供口碑或章節判斷。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源標題的「全小姐」當作已核准的演員顯示名。",
+    "未由「第三彈」推定官方系列、前作或後作。",
+    "未推論影片的畫面、聲音、演出或品質。",
+    "未把來源檔日期改稱為官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "偏好成人制服角色扮演設定的讀者，可依來源簡介考慮本作；需要已確認系列順序、官方評價或章節資料的讀者，目前無法據此篩選。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介明說本作由成人穿著制服進行角色扮演。",
+      "來源標籤列有角色扮演與配信專用。",
+      "官方資料未列系列，不能確認文案所稱「第三彈」的前後作。"
+    ],
+    "audience_for": [
+      "想依制服角色扮演這項明確服裝設定挑片的讀者。",
+      "想先核對配信版資料，再決定是否查看正版商品頁的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先確認官方系列順序或前後作才會挑片的讀者。",
+      "需要官方評分、評論或章節表作為選片依據的讀者。"
+    ],
+    "questions_answered": [
+      "「第三彈」是否等於已確認的官方系列？",
+      "同一天的兩個日期各代表什麼？",
+      "目前能否依官方評價或章節表挑選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先從公開設定認識本作",
+      "body": "MGFX-315 的 FANZA 品番為 mgfx315，官方資料所列片商是陳飛龍，商品題名為《チョン 3》。官方演員署名尚無紀錄；本站來源人物關係也未列演員，因此不把來源中文標題中的譯名當作演員名稱。來源簡介稱人物為「チョン（20）」，並明說出演者均為成人、作品讓成人穿著制服進行角色扮演。這些是文案記載的設定，不是對演員個人經歷的認定。"
+    },
+    {
+      "heading": "「第三彈」與選片差異",
+      "body": "寫稿前要回答的問題是：文案稱「第三彈」，是否足以讓讀者按系列順序挑片？答案是尚不足夠。來源簡介以「第三彈」、制服角色扮演及使用新玩具作為介紹重點；相較於只寫「角色扮演」的來源標籤，簡介至少交代了服裝設定，讓想找此類題材的讀者有更具體的選擇依據。但官方頁未列系列，已核對資料也沒有能對上的前作或後作紀錄，因此不能將文案的集數稱呼升為官方系列關係。導演尚無紀錄。本站目前沒有其他已發布的同演員評析頁，也沒有可核對設定差異的關聯作品可供延伸比較。"
+    },
+    {
+      "heading": "適合誰，哪些問題仍答不了",
+      "body": "若你想依成人制服角色扮演的公開設定選片，本作的簡介比泛稱「角色扮演」的標籤更有用。若你想循已確認的系列順序看作品，或要先比較同演員的其他本站評析，目前沒有足夠資料。官方章節表尚無紀錄，不能據文案安排影片分段；FANZA 評價分數與評論尚無紀錄，也無從據此判斷口碑。這些資料缺口不代表作品內容或品質的高低。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 19 日，配信版片長為 33 分鐘。官方發售日尚無紀錄，DVD 與 Blu-ray 版本片長也尚無紀錄。本站來源檔日期原值同為 2026 年 10 月 19 日，但來源檔日期類型尚未核實，須與官方配信開始日分開看，不能因日期相同就替它改名。正版外連目前提供 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mgfx315)。[本站來源頁](https://cc18.tv/player.php?uuid=hd9ykEKezeH&cat=19)供對照來源檔，並非片商官網；本次未另開啟該頁。片商作品頁及 FANZA DVD 商品連結尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**來源檔日期和配信開始日是同一回事嗎？**兩者記錄的日期相同，但只有後者已核實為官方配信開始日；來源檔日期類型尚未核實。\n\n**能從第三彈開始，或先找前兩作嗎？**文案確實稱「第三彈」，但官方頁未列系列，前後作尚無紀錄，不能據此提供已核實的觀看順序。\n\n**有評價或章節可先參考嗎？**FANZA 評價分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "資料出處",
+      "body": "官方配信資料取自 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mgfx315)及其公開前端資料，於 2026 年 12 月 6 日以台灣 IP 核對；設定、來源檔日期與標籤依已提供的本站來源快照整理。本文沒有觀看影片內容，選片判斷只涉及公開設定與已核對的商品資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4ef3be62c678e7bb0fa6a550cf3055eca03314f4e12de09acaeb9f0a4deea07c",
+    "response_sha256": "3176d876f02b4ce62e05f359307d384282c1d4cfe37410e48273cd64dcb5f619",
+    "research_input_sha256": "91b02203bb2bcabe435b76b1712fd7dd0f752c52cc69fedf2acb7220a9efcabb",
+    "official_facts_sha256": "101c5ab67c138cc0aab14860eac579fabfb7cb5ad4b741ee206fb1a302f0c37a",
+    "official_listings_sha256": "63a8cc4b1f65497b2ef65c348f25a862766387a9f8e4f0b34b26a62485045e0b",
+    "related_source_ids": []
+  }
+}
