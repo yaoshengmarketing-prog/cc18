@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "SPSF-71",
+  "checked_at": "2026-12-06T06:49:24.534Z",
+  "review_sha256": "4c7be205f9fd3c87f9ad0fcb98b80f7aff90c62d32f351bb279a96bf1e98385c",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 2
+  }
+}

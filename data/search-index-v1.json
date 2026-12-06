@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:e7994116661b261a5d2a9356caeaeaacff17b56d1730b486cbfddafc35891c87",
-  "source_generated_at": "2026-12-06T05:47:49.857Z",
+  "source_revision": "sha256:51dda889ea7df0d54fe97fa53c8f6b4b3131e3914f922fd1304460918dd34ac9",
+  "source_generated_at": "2026-12-06T06:49:37.312Z",
   "counts": {
-    "movies": 847,
-    "performers": 490,
+    "movies": 848,
+    "performers": 491,
     "excluded_formal_drafts": 1,
     "excluded_demos": 1
   },
@@ -1820,7 +1820,8 @@
       "searchable_aliases": [],
       "related_movie_ids": [
         "cc18:BBAN-613",
-        "cc18:NACT-185"
+        "cc18:NACT-185",
+        "cc18:SPSF-71"
       ]
     },
     {
@@ -5017,6 +5018,17 @@
       "searchable_aliases": [],
       "related_movie_ids": [
         "cc18:EMBM-055"
+      ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:5493",
+      "display_name": "愛",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "愛",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SPSF-71"
       ]
     },
     {
@@ -23674,6 +23686,46 @@
         "article_title": "PRED-900 幸村泉希｜替身懷孕肉便器：設定辨識度先行的企劃片",
         "display_short_title": null,
         "slug": "pred-900"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:SPSF-71",
+        "source_cover": "https://cc18.tv/preview/80/b/1IckKz4_QcM-800.jpg?v=1793115135",
+        "title": "聖心特裝隊 DELTA6",
+        "catalog_code": "SPSF-71",
+        "release_date": "2026-10-19",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-19",
+        "performers": [
+          "愛",
+          "有村希"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": false,
+        "href": "/works/spsf-71/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:5493",
+        "cc18.tv:actor:21993"
+      ],
+      "search": {
+        "source_title": "聖心特裝隊 Saint Force DELTA6 最後的抵抗，被考驗的羈絆",
+        "source_tags": [
+          "動作遊戲‧格鬥",
+          "樣品動畫",
+          "ACT(動作)",
+          "特攝",
+          "720p"
+        ],
+        "article_title": "戰隊同伴受制後，抵抗還能如何延續？",
+        "display_short_title": "聖心特裝隊 DELTA6",
+        "slug": "spsf-71"
       }
     },
     {

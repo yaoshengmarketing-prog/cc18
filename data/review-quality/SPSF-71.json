@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SPSF-71",
+  "review_sha256": "4c7be205f9fd3c87f9ad0fcb98b80f7aff90c62d32f351bb279a96bf1e98385c",
+  "selected_thesis": "本作的辨識點是藍色與粉色戰隊員在受制後仍試圖抵抗，而紅色戰隊員遭到威脅；想看戰隊羈絆受考驗的設定可選本作，偏好聯誼或單人赴約前提則可看同演員其他作品。",
+  "title_basis": {
+    "performer": "愛、有村希",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "聖心特裝隊",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "有村希",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "聖心特装隊セイントフォース",
+        "source_field": "series"
+      }
+    ],
+    "primary_theme": "愛",
+    "presentation_feature": "聖心特裝隊",
+    "editorial_judgment": "依公開設定比較同演員作品的人物處境，並將非自願與懲罰情節列為選片時應先確認的題材界線。",
+    "source_keywords": [
+      "愛",
+      "聖心特裝隊",
+      "有村希",
+      "聖心特装隊セイントフォース"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄藍色與粉色戰隊員受制後仍試圖抵抗，紅色戰隊員則被用來威脅同伴。",
+      "supports": "本作的主要衝突圍繞戰隊同伴與抵抗，適合據此判斷題材取向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品快照將 BBAN-613 與 NACT-185 標為同演員作品；兩作分別以聯誼及人妻赴約為前提。",
+      "supports": "可比較三部作品已公開的人物處境，不能據此推論演出或成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-06 的核對資料未取得官方日期、版本片長、導演、官方系列、章節或 FANZA 評價。",
+      "supports": "相關欄位須標為尚無紀錄，來源檔日期也不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為官方發售日或配信開始日。",
+    "未推定官方系列順序、前後作、版本片長或 FANZA 口碑。",
+    "未依宣傳文案描述實際畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
