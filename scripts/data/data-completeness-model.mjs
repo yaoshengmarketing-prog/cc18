@@ -56,8 +56,20 @@ export const fact = (value, source) => ({
   verified_at: source?.verified_at ?? source?.checked_at,
   source_grade: source?.source_grade ?? legacyGrade(source?.source_url ?? source?.url),
 });
+export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
+export const VARIANT_LABEL = '又譯／另有說法';
+export const allowedGrades = ['A', 'B', 'C', 'D'];
+export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
-  && validDate(entry.verified_at) && ['A', 'B', 'C'].includes(entry.source_grade);
+  && validDate(entry.verified_at) && allowedGrades.includes(entry.source_grade)
+  && (!needsPublicWebAttribution(entry.source_grade) || entry.attribution === PUBLIC_WEB_ATTRIBUTION);
+export const validVariants = (entry) => {
+  if (entry?.variants === undefined) return true;
+  return Array.isArray(entry.variants) && entry.variants.every((variant) => hasValue(variant?.value)
+    && Boolean(urlHost(variant.source_url)) && variant.label === VARIANT_LABEL
+    && (variant.verified_at === undefined || validDate(variant.verified_at))
+    && (variant.source_grade === undefined || allowedGrades.includes(variant.source_grade)));
+};
 
 const privateKey = /^(?:realname|birthname|legalname|privatename|privateaccounts?|privatesocialmedia|relationship(?:status|history)?|health(?:status|information|history)?|medical(?:history|information)?|address|homeaddress|residentialaddress|phone(?:number)?|personalphone|personalemail|真實姓名|私人帳號|感情|健康|住址)$/iu;
 export function prohibitedFields(record, path = '') {
@@ -65,7 +77,7 @@ export function prohibitedFields(record, path = '') {
   return Object.entries(record).flatMap(([key, value]) => {
     const field = path ? `${path}.${key}` : key;
     return [
-      ...(privateKey.test(key.replace(/[_ -]/g, '')) || (key === 'source_grade' && /^d$/i.test(value)) ? [field] : []),
+      ...(privateKey.test(key.replace(/[_ -]/g, '')) ? [field] : []),
       ...prohibitedFields(value, field),
     ];
   });
@@ -77,12 +89,16 @@ export function validateSupplement(record, id, fields) {
     Array.isArray(record.facts) || typeof record.facts !== 'object' || !Object.keys(record.facts).length) errors.push('record');
   for (const [key, entries] of Object.entries(record.facts ?? {})) {
     if (!Object.hasOwn(fields, key) || !Array.isArray(entries) || !entries.length
-      || entries.some((entry) => !complete(entry) || !['A', 'B'].includes(entry.source_grade)
+      || entries.some((entry) => !complete(entry) || !validVariants(entry)
         || (entry.source_product_url !== undefined && !urlHost(entry.source_product_url)))) errors.push(key);
     if (['birth_date', 'height_cm', 'bust_cm', 'waist_cm', 'hip_cm'].includes(key)
-      && Array.isArray(entries) && entries.some((entry) => entry?.source_grade !== 'A'
-        || (!agencyDomains.test(urlHost(entry.source_url))
-          && !(entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)))))) errors.push(key);
+      && Array.isArray(entries) && entries.some((entry) => {
+        if (entry?.source_grade === 'A') {
+          return !agencyDomains.test(urlHost(entry.source_url))
+            && !(entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
+        }
+        return !complete(entry);
+      })) errors.push(key);
   }
   return errors;
 }
@@ -95,7 +111,9 @@ export function validateCorrection(record, id, fields) {
     if (!entry || !Object.hasOwn(fields, entry.field) || !Object.hasOwn(entry, 'old_value')
       || !Object.hasOwn(entry, 'new_value') || JSON.stringify(entry.old_value) === JSON.stringify(entry.new_value)
       || !validDate(entry.corrected_at) || !validDate(entry.verified_at)
-      || !['A', 'B'].includes(entry.source_grade) || !urlHost(entry.source_url)
+      || !allowedGrades.includes(entry.source_grade)
+      || (needsPublicWebAttribution(entry.source_grade) && entry.attribution !== PUBLIC_WEB_ATTRIBUTION)
+      || !urlHost(entry.source_url)
       || !/^[a-f0-9]{40}$/.test(entry.commit) || typeof entry.reason !== 'string' || !entry.reason.trim()) errors.push(index);
   });
   return errors;

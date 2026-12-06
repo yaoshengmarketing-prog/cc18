@@ -7,7 +7,8 @@ import test from 'node:test';
 import {createOrReadOfficialFacts} from '../scripts/editorial/lib/retain-official-facts.mjs';
 import {officialTypes, validateData} from '../scripts/data/data-completeness-audit.mjs';
 import {
-  performerFields, prohibitedFields, today, validDate, validateCorrection, validateSupplement, workFields,
+  PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, performerFields, prohibitedFields, today, validDate,
+  validateCorrection, validateSupplement, workFields,
 } from '../scripts/data/data-completeness-model.mjs';
 import {removeTempTree} from '../scripts/lib/remove-temp-tree.mjs';
 
@@ -29,11 +30,35 @@ test('requires every provenance key and rejects invalid and future dates', () =>
   assert.equal(validDate('2024-02-29'), true);
 });
 
-test('rejects D grades, private keys and sensitive measurements from retailer pages', () => {
-  const values = {facts: {outer: [{real_name: 'x', private_account: 'x', relationship: 'x', health: 'x', value: 'x', source_grade: 'D'}]}};
-  assert.equal(prohibitedFields(values).length, 5);
-  assert.ok(validateSupplement({...work, facts: {label: [{...entry, source_grade: 'D'}]}}, work.id, workFields).length);
+test('rejects private keys and official-looking measurements taken from retailer pages', () => {
+  const values = {facts: {outer: [{real_name: 'x', private_account: 'x', relationship: 'x', health: 'x', value: 'x', source_grade: 'D', attribution: PUBLIC_WEB_ATTRIBUTION}]}};
+  assert.equal(prohibitedFields(values).length, 4);
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
+});
+
+test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
+  const web = {
+    value: '甲寫法',
+    source_url: 'https://example.com/a',
+    verified_at: today(),
+    source_grade: 'D',
+    attribution: PUBLIC_WEB_ATTRIBUTION,
+    variants: [{
+      value: '乙寫法',
+      source_url: 'https://example.com/b',
+      verified_at: today(),
+      source_grade: 'D',
+      label: VARIANT_LABEL,
+    }],
+  };
+  assert.deepEqual(validateSupplement({...work, facts: {label: [web]}}, work.id, workFields), []);
+  assert.ok(validateSupplement({...work, facts: {label: [{...web, attribution: undefined}]}}, work.id, workFields).length);
+  assert.ok(validateSupplement({...work, facts: {label: [{...entry, source_grade: 'D'}]}}, work.id, workFields).length);
+  assert.deepEqual(validateSupplement({
+    schema_version: 1,
+    id: work.id,
+    facts: {height_cm: [{value: 160, source_url: 'https://example.com/height', verified_at: today(), source_grade: 'D', attribution: PUBLIC_WEB_ATTRIBUTION}]},
+  }, work.id, performerFields), []);
 });
 
 test('correction requires exact evidence, both values, a reason and a git commit', () => {
@@ -45,6 +70,9 @@ test('correction requires exact evidence, both values, a reason and a git commit
     delete partial[key];
     assert.ok(validateCorrection({...correction, correction_history: [partial]}, work.id, workFields).length, key);
   }
+  const webChange = {...change, source_url: 'https://example.com/fix', source_grade: 'D', attribution: PUBLIC_WEB_ATTRIBUTION};
+  assert.deepEqual(validateCorrection({...correction, correction_history: [webChange]}, work.id, workFields), []);
+  assert.ok(validateCorrection({...correction, correction_history: [{...webChange, attribution: undefined}]}, work.id, workFields).length);
 });
 
 test('official types require exact labels and allow overlapping flags', () => {
