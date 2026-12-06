@@ -368,6 +368,12 @@
 - **現在怎麼擋：** oldfix-run.mjs 改為直接呼叫本輪 worktree 的 repo 版；cc18-ops\oldfix\refresh-page-facts.mjs 改成只轉呼叫的包裝檔（標記 CC18_OLDFIX_REFRESH_WRAPPER），內容必須與 repo 的 scripts/editorial/oldfix-refresh-page-facts-wrapper.mjs 一致。排程開跑前執行 scripts/editorial/lib/assert-refresh-facts-source.mjs：包裝檔若與 repo 不一致、或 repo 版少了 retain-official-facts 保護，就停下來寫 ALERTS\ALERT-OLDFIX-REFRESH-SOURCE.txt，不硬跑、不計連續失敗。tests/refresh-facts-retain.test.mjs 會實際跑 refresh-page-facts，確認既有 official-facts 位元組不變。
 - **還缺什麼：** 這次保護只針對 official-facts（以及 extra／corrections 不被 refresh 寫入）；official-listings 仍會依既有行為被刷新寫入。舊的完整副本已備份為 refresh-page-facts.mjs.bak-20261207-before-wrapper。
 
+### 50. Gemini 只有最低檔（4 Hydrogen）肯回答成人題；一次貼整批長清單，它會停止上網、全部回「找不到」
+- **發生什麼：** 2026-12-07 第 12 包用 Gemini 當第二意見，只有 4 Hydrogen 這個最低檔會回答成人演員的問題。把一整批 15 位、每位 11 個欄位的長清單一次貼過去時，它不再上網查，整批都回「找不到」。
+- **根本原因：** 低檔模型對長題目會省略搜尋；而且成人題在較高檔會被拒答，所以只能用最低檔，沒有別的選擇。
+- **現在怎麼擋：** 發問規則是「一次只問 3 位、題目寫短」；答案貼回 data/performer-profiles-extra 時用 scripts/data/merge-second-opinion.mjs 與第一組答案逐欄比對（一致記 agreement_count、附第二個來源；不一致時官方或較高等級當主值，另一個放「又譯／另有說法」；GPT 沒有而 Gemini 有的直接補進去），單位測試見 tests/merge-second-opinion.test.mjs。Gemini 的來源大多是維基百科，等級依來源網址判斷，維基最高 C。答案裡被替換成 [suspicious link removed] 的帳號連結，由 handle 重組為 https://x.com/<handle>，不寫進資料。
+- **還缺什麼：** Gemini 目前只有第 1 批 15 位有答案；第 2–4 批要改成每次 3 位的短題目再發問。維基百科（C 級）的值與 GPT 不一致時，仍只能放進又譯／另有說法，等官方來源出現才會升級。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

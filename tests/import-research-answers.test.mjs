@@ -7,7 +7,8 @@ import test from 'node:test';
 import {PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL} from '../scripts/data/data-completeness-model.mjs';
 import {removeTempTree} from '../scripts/lib/remove-temp-tree.mjs';
 import {
-  cleanUrl, importPerformerAnswers, isNotFound, mergeFacts, parseResearchAnswers, parseSources, sameValue,
+  cleanUrl, importPerformerAnswers, isNotFound, mergeFacts, parseAnswerCell, parseDateHead, parseResearchAnswers, parseSources,
+  rowsToIncomingFacts, sameValue, shapeValue,
 } from '../scripts/data/import-research-answers.mjs';
 
 const fixture = `# **CC18 深挖批次**
@@ -94,4 +95,77 @@ test('downgrades publisher-marked A measurements that are not agency sources', a
   } finally {
     await removeTempTree(dir);
   }
+});
+
+const markdownBatch = `## **題 1｜測試甲（11）**
+
+| 題號 | 答案 | 來源網址 | 一致家數 |
+| --- | --- | --- | --- |
+| 1-日文藝名 | 測試すみれ（A、C） | [https://agency.example/a](https://agency.example/a?utm_source=chatgpt.com) ; [https://zh.wikipedia.org/wiki/X](https://zh.wikipedia.org/wiki/X?utm_source=chatgpt.com) | 2 |
+| 1-台灣市場中文主名 | 倉本堇；又譯：倉本菫（B、C） | [https://jkface.net/e/1](https://jkface.net/e/1?utm_source=chatgpt.com) ; [https://pinkav.tw/a](https://pinkav.tw/a) | 1 |
+| 1-羅馬拼音 | Yuna Hinata；姓氏在前為 Hinata Yuna（A） | [https://t-powers.co.jp/p](https://t-powers.co.jp/p) | 1 |
+| 1-出道日 | 2024-06-11（商品發售）；2024-06-07（先行配信）（C） | [https://example.com/d](https://example.com/d) | 1 |
+| 1-生日 | 11-30，出生年份找不到（A） | [https://t-powers.co.jp/p](https://t-powers.co.jp/p) | 1 |
+| 1-專屬片商 | 歷史專屬：MOODYZ；現行契約找不到 | [https://news.example/m](https://news.example/m)（B） | 1 |
+| 1-別名 | 本名山田花子 | [https://news.example/m](https://news.example/m)（B） | 1 |
+| 1-出道作 | MOODYZ 新人出道作品（D） | [https://example.com/w](https://example.com/w) | 1 |
+| 1-身高 | 163 cm | [https://www.t-powers.co.jp/talent/x](https://www.t-powers.co.jp/talent/x)（S） | 1 |
+`;
+
+const tabBatch = [
+  '題 1｜測試乙（22）',
+  '題號\t答案\t來源網址\t一致家數',
+  "1-官方 X\t'@naminami_act（公開職業帳號，C級轉載證據）\thttps://www.sotwe.com/info_actent；https://japhub.com/?c=1  Sotwe+1\t2",
+  '1-胸圍\t93 cm／G罩杯（A級）\thttps://actenter.com/talent-list/nami-nami/  AV女優プロダクションACT\t1',
+  '1-活動狀態\t現役（A級，事務所仍有活動公告）\thttps://www.t-powers.co.jp/talent/小野坂-ゆいか/  t-powers.co.jp\t1',
+].join('\n');
+
+test('reads markdown links, multi-grade markers and paren-aware variants', () => {
+  const [question] = parseResearchAnswers(markdownBatch);
+  const stats = {not_found: 0, no_source: 0, private_blocked: 0, minor_blocked: 0};
+  const facts = rowsToIncomingFacts(question, '2026-12-07', stats);
+  assert.equal(facts.name_ja[0].source_grade, 'A');
+  assert.equal(facts.name_ja[0].source_url, 'https://agency.example/a');
+  assert.equal(facts.name_ja[0].agreement_count, 2);
+  assert.equal(facts.name_tw_market[0].value, '倉本堇');
+  assert.equal(facts.name_tw_market[0].source_grade, 'B');
+  assert.equal(facts.name_tw_market[0].variants.length, 1);
+  assert.equal(facts.name_tw_market[0].variants[0].value, '倉本菫');
+  assert.equal(facts.name_romaji[0].value, 'Yuna Hinata');
+  assert.match(facts.name_romaji[0].note, /姓氏在前/);
+  assert.equal(facts.debut[0].value, '2024-06-11');
+  assert.equal(facts.debut[0].source_grade, 'C');
+  assert.equal(facts.debut[0].attribution, PUBLIC_WEB_ATTRIBUTION);
+  assert.equal(facts.birth_date[0].value, '11月30日');
+  assert.equal(facts.exclusive_studio[0].value, '歷史專屬：MOODYZ');
+  assert.equal(facts.aliases, undefined);
+  assert.equal(facts.debut_work, undefined);
+  assert.equal(facts.height_cm, undefined);
+  assert.equal(stats.private_blocked, 1);
+});
+
+test('reads tab separated answers with site-name suffixes and note-only parentheses', () => {
+  const [question] = parseResearchAnswers(tabBatch);
+  assert.equal(question.id, 'cc18-tv-actor-22');
+  const facts = rowsToIncomingFacts(question, '2026-12-07');
+  assert.equal(facts.official_x[0].value, '@naminami_act');
+  assert.equal(facts.official_x[0].source_grade, 'C');
+  assert.equal(facts.official_x[0].source_url, 'https://www.sotwe.com/info_actent');
+  assert.equal(facts.bust_cm[0].value, 93);
+  assert.equal(facts.bust_cm[0].note, 'G罩杯');
+  assert.equal(facts.bust_cm[0].source_grade, 'A');
+  assert.equal(facts.status[0].value, '現役');
+  assert.equal(facts.status[0].source_grade, 'A');
+  assert.match(facts.status[0].source_url, /t-powers\.co\.jp/);
+});
+
+test('caps a non-official host labelled A and shapes dates', () => {
+  const rows = [{number: 1, label: '出道日', answer: '2018-02-08（A）', sources: 'https://zh.wikipedia.org/wiki/X（A）', agreement: '1'}];
+  const facts = rowsToIncomingFacts({rows}, '2026-12-07');
+  assert.equal(facts.debut[0].source_grade, 'C');
+  assert.equal(facts.debut[0].attribution, PUBLIC_WEB_ATTRIBUTION);
+  assert.deepEqual(parseDateHead('2008 年 6 月，確切日期未確認'), {value: '2008-06', rest: '確切日期未確認'});
+  assert.equal(shapeValue('height_cm', '約 160 cm').value, 160);
+  assert.equal(parseAnswerCell('找不到'), null);
+  assert.equal(parseAnswerCell('現任專屬找不到'), null);
 });

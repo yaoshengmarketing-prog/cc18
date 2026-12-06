@@ -1,8 +1,9 @@
 ---
 // @ts-nocheck
 import MovieCardV1 from './MovieCardV1.astro';
+import PerformerPublicData from './PerformerPublicData.astro';
 
-const {performer, catalogNames} = Astro.props;
+const {performer, catalogNames, publicProfile = null} = Astro.props;
 const data = performer.encyclopedia;
 const onSite = new Set(data.on_site_codes);
 const sourceById = new Map(data.sources.map((source) => [source.id, source]));
@@ -62,6 +63,7 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
     {data.costars.length > 0 && <div><h3>常合作對象</h3><p class="fine">依非精選集的 2–4 人作品計算。</p><ul>{data.costars.map((person) => <li>{person.stable_performer_id && catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{person.name_zh}</a> : <span lang="ja">{person.name_ja}</span>}：{person.count} 部</li>)}</ul></div>}
     {data.similar.length > 0 && <div><h3>喜歡她還可以看誰</h3><ul>{data.similar.map((person) => <li>{catalogNames.has(person.stable_performer_id) ? <a href={`/actresses/${person.stable_performer_id.replace('cc18.tv:actor:', 'cc18-tv-actor-')}/`}>{similarName(person)}</a> : similarName(person)}：{person.reason}</li>)}</ul></div>}
   </section>
+  <PerformerPublicData profile={publicProfile} />
   <section><h2>資料來源</h2><ol>{data.sources.map((source) => <li id={`source-${source.id}`}><a href={source.url} rel="sponsored noopener noreferrer" target="_blank">{source.label}</a> · {source.publisher}{source.published_at ? ` · 發布 ${source.published_at}` : ''} · 查核 {source.checked_at}</li>)}</ol></section>
 </article>
 

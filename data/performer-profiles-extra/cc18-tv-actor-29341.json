@@ -4,11 +4,23 @@
   "facts": {
     "name_ja": [
       {
-        "value": "北岡果林（きたおか かりん）",
+        "value": "北岡果林",
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "note": "きたおか かりん",
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+            "source_grade": "C",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "name_romaji": [
@@ -36,26 +48,62 @@
         "verified_at": "2026-12-07",
         "source_grade": "B",
         "attribution": "網路公開資料整理",
-        "agreement_count": 2
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+            "source_grade": "C",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "debut": [
       {
-        "value": "2024-04-05（第三方資料）",
-        "source_url": "https://eroge-maso.com/av/198/",
+        "value": "2024-04-09",
+        "source_url": "https://ideapocket.com/works/list/date/2024-04-09",
         "verified_at": "2026-12-07",
-        "source_grade": "C",
-        "attribution": "網路公開資料整理",
-        "agreement_count": 1
+        "source_grade": "A",
+        "note": "2024年4月5日網路配信先行公開",
+        "models": [
+          "gemini"
+        ],
+        "variants": [
+          {
+            "value": "2024-04-05",
+            "source_url": "https://eroge-maso.com/av/198/",
+            "verified_at": "2026-12-07",
+            "source_grade": "C",
+            "label": "又譯／另有說法",
+            "attribution": "網路公開資料整理",
+            "note": "第三方資料"
+          }
+        ]
       }
     ],
     "agency": [
       {
-        "value": "Mine'S（マインズ）",
+        "value": "Mine'S",
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "note": "マインズ",
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://mines-pro.jp/model/10970",
+            "source_grade": "A",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "official_x": [
@@ -64,17 +112,39 @@
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+            "source_grade": "C",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "official_ig": [
       {
-        "value": "@karin_kitaoka_（第三方公開資料）",
+        "value": "@karin_kitaoka_",
         "source_url": "https://ameblo.jp/20250505s/entry-12950456961.html",
         "verified_at": "2026-12-07",
         "source_grade": "C",
         "attribution": "網路公開資料整理",
-        "agreement_count": 1
+        "note": "第三方公開資料",
+        "agreement_count": 1,
+        "variants": [
+          {
+            "value": "@karin_kitaoka_0",
+            "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+            "verified_at": "2026-12-07",
+            "source_grade": "C",
+            "label": "又譯／另有說法",
+            "attribution": "網路公開資料整理"
+          }
+        ]
       }
     ],
     "birth_date": [
@@ -83,7 +153,18 @@
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://mines-pro.jp/model/10970",
+            "source_grade": "A",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "height_cm": [
@@ -92,7 +173,18 @@
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://mines-pro.jp/model/10970",
+            "source_grade": "A",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "bust_cm": [
@@ -124,21 +216,58 @@
     ],
     "status": [
       {
-        "value": "活動中（現有經紀公司人物頁及2026年公開資料）",
+        "value": "活動中",
         "source_url": "https://mines-pro.jp/model/10970",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "agreement_count": 2
+        "note": "現有經紀公司人物頁及2026年公開資料",
+        "agreement_count": 3,
+        "also_sources": [
+          {
+            "source_url": "https://mines-pro.jp/model/10970",
+            "source_grade": "A",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
       }
     ],
     "exclusive_studio": [
       {
-        "value": "歷史：IDEAPOCKET（2024 年）",
+        "value": "歷史：IDEAPOCKET",
         "source_url": "https://uchuwiki.com/w/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
         "verified_at": "2026-12-07",
         "source_grade": "C",
         "attribution": "網路公開資料整理",
-        "agreement_count": 1
+        "note": "2024 年",
+        "agreement_count": 2,
+        "also_sources": [
+          {
+            "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+            "source_grade": "C",
+            "verified_at": "2026-12-07"
+          }
+        ],
+        "models": [
+          "gpt",
+          "gemini"
+        ]
+      }
+    ],
+    "debut_work": [
+      {
+        "value": "IPZZ-281，新人 FIRST IMPRESSION 171-恋心- 北岡果林",
+        "source_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%A1%E6%9E%9C%E6%9E%97",
+        "verified_at": "2026-12-07",
+        "source_grade": "C",
+        "attribution": "網路公開資料整理",
+        "note": "Idea Pocket，番號：IPZZ-281",
+        "models": [
+          "gemini"
+        ]
       }
     ]
   }
