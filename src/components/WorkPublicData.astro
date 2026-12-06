@@ -1,0 +1,48 @@
+---
+// Renders the 「作品公開資料」 block from data/official-facts-extra (see src/lib/work-public-profile.mjs).
+import {EXTERNAL_LINK_REL, VARIANT_HEADING} from '../lib/work-public-profile.mjs';
+
+interface Props {profile?: any}
+const {profile} = Astro.props;
+const rows = profile?.rows ?? [];
+---
+{rows.length > 0 && (
+  <section class="work-public-data" aria-labelledby="work-public-data-title" data-work-public-profile>
+    <h2 id="work-public-data-title">作品公開資料</h2>
+    <dl class="wd-facts">
+      {rows.map((row: any) => (
+        <div data-field={row.key}>
+          <dt>{row.label}</dt>
+          <dd>
+            {row.items.map((item: any, index: number) => (
+              <>
+                {index > 0 && '／'}
+                <span lang={item.lang || undefined}>{item.text}</span>
+                <small class="wd-source"><a href={item.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={item.source.title}>{item.source.label}</a>{item.source.note && <span>・{item.source.note}</span>}</small>
+              </>
+            ))}
+            {row.variants.length > 0 && (
+              <span class="wd-variants">{VARIANT_HEADING}：{row.variants.map((variant: any, index: number) => (
+                <>{index > 0 && '、'}{variant.text}<small class="wd-source"><a href={variant.source.url} rel={EXTERNAL_LINK_REL} target="_blank" title={variant.source.title}>{variant.source.label}</a></small></>
+              ))}</span>
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
+<style is:inline>
+      .work-public-data { display: grid; gap: 10px; margin-block: 24px; }
+      .wd-facts { display: grid; gap: 10px; margin: 0; }
+      .wd-facts > div { display: grid; grid-template-columns: minmax(110px, .35fr) 1fr; gap: 16px; padding-block: 12px; border-top: 1px solid #d7d7dc; }
+      .wd-facts dt { color: #68686f; font-size: .82rem; font-weight: 800; }
+      .wd-facts dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+      .wd-source { margin-left: 6px; color: #68686f; font-size: .78rem; font-weight: 500; }
+      .wd-source a { color: inherit; text-decoration: underline; }
+      .wd-variants { display: block; margin-top: 4px; color: #4a4a52; font-size: .88rem; font-weight: 500; }
+      .wd-note { margin: 0; color: #68686f; font-size: .85rem; }
+      @media (max-width: 560px) { .wd-facts > div { grid-template-columns: 1fr; gap: 6px; } }
+    </style>
+    <p class="wd-note">標「官方資料」的項目取自片商或 FANZA／DMM 官方商品頁；標「網路公開資料整理」的項目整理自公開網站，點小字可開啟來源。沒有查到的項目不顯示。</p>
+  </section>
+)}
+

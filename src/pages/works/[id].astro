@@ -6,6 +6,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
+import WorkPublicData from '../../components/WorkPublicData.astro';
 import {officialFactsFor} from '../../lib/official-facts';
 import {isControlWork} from '../../lib/control-group.mjs';
 import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../../lib/public-outbound.mjs';
@@ -25,6 +26,7 @@ import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
+import {loadPublicWorkProfiles} from '../../lib/work-public-profile.mjs';
 
 interface OrderedPerformerRecord {
   stable_performer_id: string;
@@ -41,12 +43,13 @@ interface OrderedSeriesRecord {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
     loadPublishedWorkEvidenceCatalog(),
     loadAggregateCatalog(),
+    loadPublicWorkProfiles(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   return reviews.map((review) => ({
@@ -64,10 +67,11 @@ export async function getStaticPaths() {
       }>).find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.series ?? [],
       evidence: evidenceCatalog.records.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`),
       aggregates: aggregateCatalog.ordered_by_work.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.links ?? [],
+      workPublicProfile: workPublicProfiles.get(review.data.id) ?? null,
     },
   }));
 }
-const {review, performers, series, evidence, aggregates, reading} = Astro.props;
+const {review, performers, series, evidence, aggregates, reading, workPublicProfile} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -292,6 +296,8 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <div><p class="eyebrow">SHORT VIDEO</p><h2 id="work-video-title">本站製作的 9 秒短片</h2></div>
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
+
+    {workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
 
     <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
