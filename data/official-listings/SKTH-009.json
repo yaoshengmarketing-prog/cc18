@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "SKTH-009",
+  "checked_at": "2026-12-07",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "シコタホールディングス",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1skth00009",
+    "checked_at": "2026-12-07"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1skth00009",
+      "checked_at": "2026-12-07",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=3yrvdpHKnbB&cat=19",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-07"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-07"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "NACT-176",
+      "title": "NACT-176 紺野光｜照護家庭中的義父與媳婦",
+      "path": "/works/nact-176/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "NACT-205",
+      "title": "NACT-205｜會學習的女友，能填補失去舊伴侶的空缺嗎？",
+      "path": "/works/nact-205/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "OTIN-030",
+      "title": "舊識重逢，已婚身分如何改變選片方向",
+      "path": "/works/otin-030/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "SKTH-010",
+      "title": "昔日高嶺之花成了主治醫生，重逢為何特別尷尬？",
+      "path": "/works/skth-010/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-07"
+  }
+}

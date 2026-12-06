@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "SKTH-009",
+  "checked_at": "2026-12-06T16:51:42.345Z",
+  "review_sha256": "bb7529757be4fb7101faeee851d51468aabf7eddde4bd20e7733f2af9555179a",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "reader_facing_production_meta",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "背景問題是：同樣由紺野光演出，這部和她的其他站內作品，人物關係從哪裡開始？本作來源簡介從同事間的追求與拒絕切入，衝突落在嫉妒與是否表態。[OTIN-030](/works/otin-030/)則從已婚舊識重逢開始，關鍵是既有婚姻身分；[NACT-205](/works/nact-"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
