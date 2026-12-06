@@ -350,6 +350,12 @@
 - **現在怎麼擋：** 第 8 包新增 `scripts/seo/internal-link-audit.mjs` 與 `npm run internal-links:test`（已納入 validate）：站內不可有壞連結、網站地圖不可含 noindex／非 canonical／404／被排除作品、每部可收錄作品首頁起 ≤3 次點擊且至少 2 個可收錄來源頁連入（皆用資料算，不寫死作品數）。壞連結在 `scripts/postbuild-seo.mjs` 渲染後只拿掉連結、保留文字，不動 md。作品頁新增「接續閱讀」把連結導向作品頁。noindex 盤點在 `reports/seo/noindex-inventory.md`。
 - **還缺什麼：** 本包不改任何 noindex 開關；是否放寬門檻由站主決定。另外 `CC18_VALIDATE_REUSE_DIST=1` 驗證時共用 node_modules 的 Vite 快取不可寫，已改用 worktree 內快取。
 
+### 47. 中文片名藏在收合區、女優別名只開放 5 人，台灣人搜中文譯名時找不到我們
+- **發生什麼：** 2026-12-06 查 Search Console，「片名」類搜尋近 90 天曝光為 0。作品頁的繁中片名（frontmatter sourceTitle）只放在 WorkFacts 最下面收合的 <details data-nosnippet> 裡，JSON-LD 也沒有；女優別名只有 PR #204 的 5 個試驗 ID 會顯示。
+- **根本原因：** 把來源片名當成「內部資料」，沒有當成搜尋字詞；別名開放範圍用寫死的 5 人白名單控制，而不是用資料的查核狀態決定。
+- **現在怎麼擋：** src/lib/work-display-titles.mjs 以程式決定哪些頁顯示「中文片名」並輸出 Article.alternateName（只用已存 sourceTitle，不翻譯；含學生字樣、沒有漢字、與 H1/title/seoTitle 相同、對照組 30 頁與保留頁都不顯示）。女優別名改由資料資格決定（已查核 type、searchable、與主名不同、去重），演員頁與作品頁的可見文字與 JSON-LD 由 scripts/postbuild-seo.mjs 檢查一致；測試見 tests/work-display-titles.test.mjs、tests/performer-localization.test.mjs、tests/performer-catalog.test.mjs。H1/title/seoTitle/socialTitle 與女優主顯示名沒有改。
+- **還缺什麼：** 約 10 頁中文片名含學生字樣，只列入待審、不顯示（沒有下架）；約 13 個有別名的演員頁仍是薄頁 noindex，要等內容補厚才會被收錄。另外 worktree 共用主 repo 的 node_modules 連結時，Astro／TypeScript 版本可能與 package-lock 不符，build 要用鎖檔版本驗證，否則會誤判。成效要等 Google 重新收錄後，看 Search Console 的片名與女優別名搜尋曝光。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
