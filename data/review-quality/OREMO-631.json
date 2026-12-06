@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "OREMO-631",
+  "review_sha256": "19a7becd653ed27b65b351f5bb5aa9d7106ad099d83d8063d07ad24e868aa31c",
+  "selected_thesis": "《Eさん》目前最具辨識力的選片線索是來源文案中的展場女郎造型設定；公開資料不足以確認演員身分、職業經歷或影片如何呈現這項設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "E桑",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "E桑",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "區分來源文案提出的造型設定與已核對的官方配信資料，讓讀者知道哪些線索足以選片、哪些問題尚無紀錄。",
+    "source_keywords": [
+      "E桑",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源文案提及 E小姐、展場女郎、賽車女郎與絲襪，來源標籤另列賽車女郎。",
+      "supports": "可將展場造型視為本作的公開選片線索，不能據此認定演員本人曾從事相關工作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄官方配信開始日為 2026-10-20，配信版片長為 47 分鐘。",
+      "supports": "可明確標示配信日期與配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-10-20，日期類型尚未核實。",
+      "supports": "來源檔日期須與官方配信開始日分開保留。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料未列演員、導演、官方章節表或 FANZA 評價；官方系列欄未列。",
+      "supports": "不建立同演員比較、系列順序、章節描述或口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「E小姐」寫成已核實的演員姓名或職業經歷。",
+    "不把來源標籤當成已觀看的場景或影片分段。",
+    "不推定官方發售日、導演、系列前後作或觀眾評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
