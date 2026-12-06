@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "MDBK-429",
+  "checked_at": "2026-12-07",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "BAZOOKA（バズーカ）",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mdbk00429",
+    "checked_at": "2026-12-07"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mdbk00429",
+      "checked_at": "2026-12-07",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=iBdwUWHXMat&cat=19",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-07"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-07"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DOKS-689",
+      "title": "DOKS-689｜人事部長濫用職權的群像企劃選片評析",
+      "path": "/works/doks-689/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "DVAJ-756",
+      "title": "DVAJ-756 桜ゆの｜抱起來最舒服：以企劃概念取勝的展示型選片",
+      "path": "/works/dvaj-756/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "DVMM-445",
+      "title": "DVMM-445 天馬唯｜家事代行再次到訪的人妻選片評析",
+      "path": "/works/dvmm-445/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "FJIN-171",
+      "title": "FJIN-171 天馬唯｜天馬唯與清潔代行的舊識重逢",
+      "path": "/works/fjin-171/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "MUDR-406",
+      "title": "MUDR-406｜南日菜乃與養父關係失序",
+      "path": "/works/mudr-406/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "URKK-124",
+      "title": "URKK-124 倉木詩織、山下紗和、日向由奈、桜ゆの｜後宮設定下的展示型企劃判斷",
+      "path": "/works/urkk-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-07"
+  }
+}
