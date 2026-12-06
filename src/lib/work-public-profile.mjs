@@ -4,6 +4,7 @@ import {join} from 'node:path';
 import {protectedWork} from '../../scripts/data/data-completeness-model.mjs';
 import {STUDENT_AGE_REVIEW_WORKS} from '../../scripts/data/import-work-answers.mjs';
 import {isControlWork} from './control-group.mjs';
+import {namesMatch} from './official-facts-match.mjs';
 import {
   EXTERNAL_LINK_REL, OFFICIAL_SOURCE_LABEL, PUBLIC_WEB_SOURCE_LABEL, VARIANT_HEADING,
   formatDateValue, sourceInfo,
@@ -93,6 +94,62 @@ export function hiddenReasonForWork(id) {
   if (protectedWork(id)) return 'protected';
   if (STUDENT_AGE_REVIEW_WORKS.has(id)) return 'pending_review';
   return '';
+}
+
+
+const foldPerformerName = (value) => String(value ?? '').normalize('NFKC').replace(/\s+/gu, '').replace(/[・·．。．'’\-_/]/gu, '').toLowerCase();
+
+export function splitPerformerNames(value) {
+  return String(value ?? '').split(/[、，,]/u).map((item) => item.trim()).filter(Boolean);
+}
+
+export function performerLookupNames(person = {}) {
+  return [
+    person.name_ja,
+    person.primary_display_name,
+    person.display_name_zh_tw,
+    person.source_name,
+    ...(person.schema_alternate_names ?? []),
+    ...(person.public_alias_names ?? []),
+    ...(person.public_aliases ?? []).map((item) => item?.name ?? item),
+    ...(person.searchable_aliases ?? []).map((item) => item?.name ?? item),
+  ].flat().map((item) => String(item ?? '').trim()).filter(Boolean);
+}
+
+export function findPerformerPage(name, performers = []) {
+  const target = foldPerformerName(name);
+  if (!target) return null;
+  const exact = [];
+  const loose = [];
+  for (const person of performers) {
+    if (!person?.href) continue;
+    const names = performerLookupNames(person);
+    if (names.some((item) => foldPerformerName(item) === target)) exact.push(person);
+    else if (names.some((item) => namesMatch(item, name))) loose.push(person);
+  }
+  const hits = exact.length ? exact : loose;
+  if (hits.length !== 1) return null;
+  return {href: hits[0].href, stable_performer_id: hits[0].stable_performer_id ?? ''};
+}
+
+export function performerNameParts(value, performers = []) {
+  return splitPerformerNames(value).map((item) => {
+    const hit = findPerformerPage(item, performers);
+    return {text: item, href: hit?.href ?? '', stable_performer_id: hit?.stable_performer_id ?? ''};
+  });
+}
+
+export function attachWorkPerformerLinks(profile, performers = []) {
+  if (!profile?.rows?.length) return profile;
+  const linkRow = (row) => {
+    if (row.key !== 'performers_ja' && row.key !== 'performers_zh') return row;
+    return {
+      ...row,
+      items: (row.items ?? []).map((item) => ({...item, parts: performerNameParts(item.text, performers)})),
+      variants: (row.variants ?? []).map((item) => ({...item, parts: performerNameParts(item.text, performers)})),
+    };
+  };
+  return {...profile, rows: profile.rows.map(linkRow)};
 }
 
 const ROW_SPECS = [
