@@ -332,6 +332,12 @@
 - **根本原因：** 整點發布（`scripts/publish/process-d1-one.mjs`）直接推 `main`，當時已跑部分 postbuild 與女優／搜尋測試，但沒跑 `official-facts:test`（含 body-runtime-alignment、SOURCE_DATE_TYPE_INFERENCE）。GitHub CI 是發布之後才跑，擋不住已經進 main 的紅燈。寫稿端把兩個版本的片長寫在同一句（用逗號或分號隔開），檢查只認句號。
 - **現在怎麼擋：** 已修 JUY-845、MIKR-055（把分號／逗號改成句號拆成兩句，正文漢字不變，title／H1 未動），並補完 NHDTC-256 的呈現方式句子。發布程式在 commit 前補跑 `official-facts:test` 全組以及「呈現方式」不得斷在 40 字倍數的檢查，不過就拒絕推 main；`tests/publisher.test.mjs` 鎖住這一步必須在 `git add` 之前。OldFix 碰到別頁紅燈時已寫 `C:\Users\User\cc18-ops\ALERTS\ALERT-OLDFIX-FOREIGN-RED.txt` 與 `ALERT-OLDFIX-MAIN-RED.txt`（見踩坑 39）。
 - **還缺什麼：** 已在佇列、尚未發布的稿若有同樣寫法，要等發布前檢查擋下再改，不會進 main。`ALERTS` 仍沒有推到站主通知。
+### 44. 「要日本 IP 才查得到」的清單裡，一半其實是程式少了 FANZA 前綴，台灣 IP 就查得到
+- **發生什麼：** 2026-12-06 站主要求清查 `oldfix\needs-japan-ip.txt`。清單裡的 QBD-104、ECB-172、SMRA-005、TOTK-025、GNS-163（以及已刷新後才命中的 REBD-1082、REBD-930、MARN-006、DOKS-691）被標成「FANZA 對不到、需要日本 IP」，實際上 FANZA 公開 GraphQL 用台灣 IP 就查得到，只是 CID 前綴不在候選清單：QBD 用 `24`、ECB／SMRA 用 `2`、TOTK 用 `h_1133`、GNS 用 `h_1596`。同一輪還發現：日本 IP 瀏覽器上 FANZA 的關鍵字搜尋頁（`video.dmm.co.jp/av/list/?key=番號`）連已知存在的 GNS-163 都回「找不到」，搜尋頁不能拿來證明「FANZA 沒有這部」；HEYZO 官網 3964、3994 在日本 IP 也是 404，且 HEYZO 作品頁本來就沒有片長欄；MGS 對不存在的商品會轉回首頁，不是錯誤頁。
+- **根本原因：** `fanza-cid-candidates.mjs` 的片商前綴表只收錄已見過的片商；新片商的前綴沒人補，刷新程式就把「對不到」直接歸成「需要日本 IP」，額度有限的日本 IP 因此被排在不必要的工作前面。清單也沒有自動把已補齊的番號移出。
+- **現在怎麼擋：** PR #315 補上 qbd／ecb／smra／totk／gns 前綴，並在 `tests/fanza-cid-candidates.test.mjs` 鎖住（含 TKG-003／TKG-004 撞號保護）。新增 `scripts/editorial/scan-fanza-cid.mjs`：進日本 IP 之前先用台灣 IP 掃 1–2100 與 h_1–h_2100 的常見前綴，只有官方品番（makerContentId）與站內番號完全一致才算命中。第三方資料庫（av-analysis、shutsuen、av-tokutei 等）只當找 CID 的線索，一定要再用 FANZA GraphQL 對一次才能寫進 official-facts。FANZA genres 明列「女子校生」的作品（DOKS-691、QBD-104）依站主規則不寫入，列為待審。
+- **還缺什麼：** 清單（`oldfix\needs-japan-ip.txt`）仍靠人工清；建議刷新程式在寫入 needs-japan-ip 之前自動呼叫掃描腳本一次。XMOM-51、MGNL-209、SCOH-270、SKEJ-100、OTIM-707 掃過 1–2100 前綴仍無命中，可能不在 FANZA 影片區；日本 IP 的 FANZA／MGS 搜尋也沒找到，需要找片商官網或其他正規販售頁。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
