@@ -8,6 +8,7 @@ import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {WORK_ROUTE_PREFIX} from '../src/lib/work-url.mjs';
+import {loadPublicWorkProfiles} from '../src/lib/work-public-profile.mjs';
 import {loadSeriesCatalog} from '../src/lib/series-catalog.mjs';
 import {parseSeriesRouteSegment} from '../src/lib/series-identity.mjs';
 import {PUBLIC_SITE_ORIGIN} from '../src/lib/site-origin.mjs';
@@ -97,6 +98,7 @@ export function validateSeriesHtmlFileSet({allHtmlPaths, series}) {
 }
 
 let publicProfiles = null;
+let workPublicProfiles = null;
 
 // sameAs / birthDate may only come from the public-data block (A-grade official accounts, A/B full birth dates).
 function validatePublicProfileSchema({person, html, performer, publicProfile}) {
@@ -206,6 +208,13 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: performer Breadcrumb name mismatch`);
   }
   return {canonical: expectedCanonical, shouldIndex, alternateNames};
+}
+
+export function validateWorkPublicProfile({html, id, publicProfile}) {
+  const hasBlock = html.includes('data-work-public-profile');
+  if (hasBlock !== Boolean(publicProfile?.rows?.length)) {
+    throw new Error(`${id}: work public-data block must render exactly when official-facts-extra data is shown`);
+  }
 }
 
 export function validateWorkSeoNames({html, file, id, performers}) {
@@ -438,7 +447,10 @@ export async function runPostbuildSeo({
       const work = expectedWorkSeriesFiles.get(relative(dist, path).replaceAll('\\', '/'));
       if (!work) throw new Error(`Work page has no series catalog projection: ${canonical}`);
       validateWorkSeriesProjection({work, html, file: relative(dist, path).replaceAll('\\', '/')});
-      validateWorkSeoNames({html, file: relativePath, id: work.stable_movie_id.slice('cc18:'.length),
+      workPublicProfiles ??= await loadPublicWorkProfiles({root: process.cwd()});
+      const workId = work.stable_movie_id.slice('cc18:'.length);
+      validateWorkPublicProfile({html, id: workId, publicProfile: workPublicProfiles.get(workId) ?? null});
+      validateWorkSeoNames({html, file: relativePath, id: workId,
         performers: performersByWork.get(work.stable_movie_id) ?? []});
     }
     if (relativePath === 'actresses/index.html') {
