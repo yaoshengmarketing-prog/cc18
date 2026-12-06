@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "LOCK-019",
+  "review_sha256": "42f34c300f2d460ad82e79416493ede371ce5f718b8be973b386da114bbdb6a9",
+  "selected_thesis": "本作的可辨識之處，是出差者主動聯繫外送陪酒服務，並在簡介後段邀請同事加入；選片時應以這個服務情境和人物加入方式，區別於同演員其他作品的舊識重逢或家庭衝突。",
+  "title_basis": {
+    "performer": "三木環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三木環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "LOCK-ON",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三木環奈",
+    "presentation_feature": "LOCK-ON",
+    "editorial_judgment": "比較同演員作品的故事前提：本作是出差期間的服務預約，DVMM-461 是按摩師與初戀對象重逢，PPPE-440 則涉及家庭脅迫。",
+    "source_keywords": [
+      "三木環奈",
+      "LOCK-ON",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫出差期間聯繫外送陪酒服務，並在最後一天邀請同事。",
+      "supports": "以服務預約及同事加入作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-461 的來源簡介以按摩師與初戀對象重逢為起點。",
+      "supports": "與本作的初次服務預約形成具體的人物關係差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPPE-440 的來源簡介描述繼父與繼女同住，以及威脅和非自願情境。",
+      "supports": "說明尋找家庭衝突題材的讀者，與尋找本作服務情境的讀者有不同選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對摘要只保留 2026-10-27 為來源檔日期；官方日期、片長、導演及評價均無紀錄。",
+      "supports": "將日期類型分開標示，並明確指出尚無紀錄的欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期稱作官方發售日或配信開始日。",
+    "未將來源系列 LOCK-ON 當成已核實的官方系列，亦未推定前後作。",
+    "未補寫版本片長、導演、官方評價、章節或觀看所得細節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}

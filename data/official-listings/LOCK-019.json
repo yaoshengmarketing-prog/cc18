@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "LOCK-019",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=2Ul4ms19tax&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DVMM-461",
+      "title": "按摩師與初戀對象重逢，如何選這部作品",
+      "path": "/works/dvmm-461/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MARN-007",
+      "title": "MARN-007｜三木環奈的自然感，為什麼要與成熟氣質擺在一起？",
+      "path": "/works/marn-007/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "PPPE-440",
+      "title": "PPPE-440｜繼父與繼女同住的家庭衝突",
+      "path": "/works/pppe-440/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "id": "LOCK-019",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-06",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}
