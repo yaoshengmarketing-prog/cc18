@@ -152,6 +152,48 @@ export function attachWorkPerformerLinks(profile, performers = []) {
   return {...profile, rows: profile.rows.map(linkRow)};
 }
 
+
+export function splitCatalogCodes(value) {
+  return String(value ?? '').split(/[、，,；;]/u).map((item) => item.trim()).filter(Boolean);
+}
+
+export function normalizeCatalogId(value) {
+  return String(value ?? '').trim().toUpperCase().replace(/—/g, '-');
+}
+
+export function findWorkPage(code, works = []) {
+  const id = normalizeCatalogId(code);
+  if (!id) return null;
+  const hits = works.filter((work) => {
+    const workId = normalizeCatalogId(work.id ?? work.catalog ?? '');
+    const slug = String(work.slug ?? work.href ?? '').replace(/\/+$/u, '').split('/').pop().toUpperCase();
+    return workId === id || slug === id;
+  });
+  if (hits.length !== 1) return null;
+  const href = hits[0].href || `/works/${normalizeCatalogId(hits[0].id).toLowerCase()}/`;
+  return {href, id: normalizeCatalogId(hits[0].id)};
+}
+
+export function catalogCodeParts(value, works = []) {
+  return splitCatalogCodes(value).map((item) => {
+    const hit = findWorkPage(item, works);
+    return {text: item, href: hit?.href ?? '', stable_work_id: hit?.id ?? ''};
+  });
+}
+
+export function attachWorkCatalogLinks(profile, works = []) {
+  if (!profile?.rows?.length) return profile;
+  const linkRow = (row) => {
+    if (row.key !== 'included_in') return row;
+    return {
+      ...row,
+      items: (row.items ?? []).map((item) => ({...item, parts: catalogCodeParts(item.text, works)})),
+      variants: (row.variants ?? []).map((item) => ({...item, parts: catalogCodeParts(item.text, works)})),
+    };
+  };
+  return {...profile, rows: profile.rows.map(linkRow)};
+}
+
 const ROW_SPECS = [
   ['performers_ja', '女優歸屬', {lang: 'ja'}],
   ['performers_zh', '演員中文名'],

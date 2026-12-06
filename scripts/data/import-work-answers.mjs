@@ -3,7 +3,7 @@
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {
-  PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, allowedGrades, minorTerms, protectedWork, workFields,
+  PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, allowedGrades, legacyGrade, minorTerms, protectedWork, workFields,
   validateSupplement,
 } from './data-completeness-model.mjs';
 import {
@@ -32,9 +32,25 @@ export const WORK_FIELD_LABELS = {
   '片商': 'maker',
 };
 
+const foldWorkLabel = (value) => String(value ?? '').replace(/\s+/g, '');
+const WORK_FIELD_LABELS_FOLDED = Object.fromEntries(
+  Object.entries(WORK_FIELD_LABELS).map(([label, key]) => [foldWorkLabel(label), key]),
+);
+export function workFieldFromLabel(label) {
+  return WORK_FIELD_LABELS[label] ?? WORK_FIELD_LABELS_FOLDED[foldWorkLabel(label)] ?? '';
+}
+
+
 export const CATALOG_CODE = /^[A-Za-z]{1,8}\d{0,3}-?\d{2,5}[A-Za-z]{0,3}$/u;
 export const normalizeWorkId = (value) => String(value ?? '').trim().toUpperCase().replace(/—/g, '-');
 export const isCatalogCode = (value) => CATALOG_CODE.test(normalizeWorkId(value));
+export function hyphenateCatalogCode(value) {
+  const raw = normalizeWorkId(value);
+  if (!raw) return '';
+  if (raw.includes('-')) return raw;
+  const hyphenated = raw.replace(/([A-Z]+)(\d)/u, '$1-$2');
+  return isCatalogCode(hyphenated) ? hyphenated : raw;
+}
 export const workPath = (root, id) => join(root, 'data', 'official-facts-extra', `${id}.json`);
 
 const firstUrl = (text) => (String(text).match(/https?:\/\/[^\s）)\]>（(,，,；;]+/iu) ?? [])[0]?.replace(/[.,;。]+$/u, '') ?? '';
@@ -122,6 +138,17 @@ const NOT_A_NAME = /保留日文藝名|找不到獨立中文|沒有中文名|無
 // GPT rows marked 依規則排除 / 不列入 / 不收錄 (face comparison, unclear sources, excluded topics) must not be imported.
 export function isExcludedByCollectionRule(text) {
   return /不列入|不收錄|依規則排除|依指定排除規則|依原批次排除|依指定題材排除|排除人臉|涉及原先指定排除|涉及匿名人物辨識/u.test(String(text ?? ''));
+}
+
+// Field-level omissions (do not skip the whole work): 依指定排除條件不列, 依題單內容限制排除.
+export function isFieldOmittedByInstruction(text) {
+  return /依指定排除條件不列|依題單內容限制排除|未收錄[，,].*限制排除/u.test(String(text ?? ''));
+}
+
+export function promoteOfficialSource(source) {
+  const next = {...source, grade: resolveSourceGrade(source)};
+  if (legacyGrade(next.url) === 'A') next.grade = 'A';
+  return next;
 }
 
 export function isAttributionNote(text) {
@@ -242,7 +269,8 @@ export function shapeWorkValue(field, rawText) {
   }
   if (field === 'dvd_code' || field === 'fanza_code' || field === 'catalog_code') {
     const code = text.match(/[A-Za-z0-9][A-Za-z0-9_-]{2,}/u)?.[0] ?? text;
-    return {value: field === 'fanza_code' ? code : normalizeWorkId(code) === normalizeWorkId(text) ? normalizeWorkId(text) : code, note: ''};
+    if (field === 'fanza_code') return {value: code, note: ''};
+    return {value: hyphenateCatalogCode(code), note: ''};
   }
   if (field === 'performers_ja' || field === 'performers_zh') {
     const cleaned = cleanAttributionName(text);
@@ -295,11 +323,15 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     facts[field].push(ATTRIBUTION_FIELDS.has(field) ? applyAttributionRule(entry) : entry);
   };
   for (const row of question.rows) {
-    const field = WORK_FIELD_LABELS[row.label];
+    const field = workFieldFromLabel(row.label);
     if (!field) continue;
     const parsed = parseAnswerCell(row.answer);
     if (!parsed) { stats.not_found += 1; continue; }
-    const sources = parseSources(row.sources, parsed.primary.grades).map((source) => ({...source, grade: resolveSourceGrade(source)}));
+    if (isFieldOmittedByInstruction(parsed.primary.text) || isFieldOmittedByInstruction(row.answer)) {
+      stats.rule_excluded += 1;
+      continue;
+    }
+    const sources = parseSources(row.sources, parsed.primary.grades).map(promoteOfficialSource);
     if (!sources.length) { stats.no_source += 1; continue; }
     const agreement = Number.isFinite(Number(row.agreement)) ? Number(row.agreement) : 0;
     const applyAgreement = (entry) => {
@@ -309,7 +341,11 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     };
     const blocked = (value, note = '') => {
       const text = `${typeof value === 'string' ? value : JSON.stringify(value)} ${note}`;
-      if (PRIVATE_TEXT.test(text)) { stats.private_blocked += 1; return true; }
+      // Plot words such as 結婚／感情 in an official synopsis are not private-life facts.
+      const privateHit = ATTRIBUTION_FIELDS.has(field) || field === 'credit_evidence'
+        ? PRIVATE_TEXT.test(text)
+        : /本名|真名|真實姓名|實名|戶籍|住址|住所|電話|手機號|私人(?:帳號|IG|LINE)/u.test(text);
+      if (privateHit) { stats.private_blocked += 1; return true; }
       if (minorTerms.test(text)) { stats.pending_review += 1; return true; }
       return false;
     };
@@ -337,6 +373,10 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
       continue;
     }
     let shaped = shapeWorkValue(field, parsed.primary.text);
+    if ((field === 'official_page' || field === 'fanza_page' || field === 'cover') && !hasContent(shaped.value)) {
+      const fallback = cleanUrl(sources[0]?.url ?? '');
+      if (fallback) shaped = {...shaped, value: fallback};
+    }
     const aliasChunks = [];
     if (ATTRIBUTION_FIELDS.has(field) && !hasContent(shaped.value)) {
       const chunks = String(parsed.primary.text).split(/[；;]/u).map((item) => item.trim()).filter((item) => item && !isNotFound(item));
