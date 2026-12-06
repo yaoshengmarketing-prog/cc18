@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "MKON-069",
+  "generated_at": "2026-12-06T07:07:45.200Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MKON-069.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "東條夏",
+    "premise": "作品以「東條夏」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「東條夏」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "東條夏",
+      "東條夏"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "妄想族"
+    ]
+  },
+  "research_question": "同樣由東條夏演出，本作的地下帳號曝光設定，與她其他涉及秘密關係或威脅的作品有什麼選片差異？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、導演、片商、標籤及日文演員名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mkon00069",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=y8Dz7gtDN3J&cat=19",
+      "supports": "本站來源標題與簡介提供地下帳號、戀人及遭威脅的故事前提；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rowNLM1cO6h&cat=19",
+      "supports": "關聯作品 DASS-553 的來源簡介提供婚姻與外遇設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=AUousK4YV8g&cat=19",
+      "supports": "關聯作品 HMN-913 的來源簡介提供工廠、指控與威脅設定。"
+    }
+  ],
+  "angle_candidates": [
+    "地下帳號曝光如何使戀人關係轉向受威脅的情境",
+    "同演員作品中，秘密關係與威脅各由什麼事件引起",
+    "東條夏的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片關鍵是地下帳號被發現後的威脅設定；它與主角自行決定外遇的婚姻題材，以及因工作場所指控而受威脅的題材，起因和人物處境不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "東條夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "東條夏｜地下帳號曝光與戀人關係",
+  "display_short_title": "地下帳號曝光的戀人設定",
+  "title": "地下帳號被發現後，故事走向哪種關係衝突？",
+  "seo_title": "MKON-069 東條夏｜地下帳號曝光與威脅設定選片評析",
+  "social_title": "東條夏的地下帳號曝光題材，和其他秘密關係作品怎麼選？",
+  "short_review": "MKON-069 以尚未接吻的戀人、私下經營的地下帳號，以及帳號被發現後的威脅作為故事前提。偏好秘密曝光引發關係衝突的讀者，可以先看這項設定；若不想接觸威脅題材，則不宜只憑戀人設定選片。",
+  "editorial_angle": "比較東條夏站內作品中秘密被揭露或遭人威脅的不同起因，幫讀者依人物處境挑選。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源標題寫地下帳號被班上另一名男性發現並遭威脅；簡介寫戀人尚未接吻，以及女方私下開設帳號。",
+      "supports": "本作以秘密曝光和威脅改變原有戀人關係，是可由文字確認的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-553 的來源簡介寫妻子因婚姻中的不滿而決定外遇；HMN-913 的來源簡介寫工廠同事以會計造假指控設下陷阱。",
+      "supports": "三作都涉及關係壓力，但秘密或威脅的起因不同，可據此選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2021-12-21、官方配信開始日 2021-12-18、配信版片長 125 分鐘，並列導演夢咲イチロー。",
+      "supports": "日期、版本片長及導演可分別標明；來源檔日期須另列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期推定為官方發售日或配信開始日。",
+    "不推定官方系列、前後作、DVD 或 Blu-ray 片長。",
+    "不以宣傳設定推論影片的演出、節奏或品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想看秘密帳號曝光後牽動戀人關係的威脅題材，可考慮本作；若偏好主角自行決定外遇的婚姻題材，可對照 DASS-553。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題把地下帳號被發現及遭威脅列為故事轉折。",
+      "來源簡介交代戀人尚未接吻，以及女方私下開設帳號。"
+    ],
+    "audience_for": [
+      "想以秘密帳號曝光作為選片主線，並能接受威脅題材的讀者。",
+      "想比較東條夏在戀人、婚姻及職場設定中不同人物處境的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸以威脅推動故事的讀者。",
+      "想找主角自行決定外遇、以婚姻關係為中心的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "目前核對到哪個版本的片長？",
+      "本作與同演員其他已發布評析頁的設定差在哪裡？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "地下帳號是怎麼改變關係的？",
+      "body": "MKON-069 由東條夏演出，FANZA 核對到的官方日文署名為東條なつ。本站來源簡介先交代她與冬木交往，兩人尚未接吻；她認為對方眼中的自己與私下的欲望不同，因此開設地下帳號。來源標題接著把帳號被班上另一名男性發現、遭到威脅，列為關係轉折。選片時值得先辨認的，是秘密曝光後的人物處境，而不只是「戀人」或「制服」標籤。這裡的班級與制服資訊只用來辨識作品設定，不據此推定人物年齡。片商為かぐや姫Pt/妄想族，官方資料另列標籤「ミコン」；片商官網的單品頁及其官方簡介，本次尚無紀錄，因此上述情節只按本站來源標題與簡介表述。"
+    },
+    {
+      "heading": "與東條夏其他作品怎麼選？",
+      "body": "背景問題是：同樣涉及秘密或威脅，衝突究竟從哪裡開始？[DASS-553](/works/dass-553/)的來源簡介寫妻子因婚姻中的不滿而決定外遇，重點是既有婚姻與她的選擇；本作則從戀人之間尚未接吻、私下帳號被第三人發現開始。若想看婚姻內的背叛決定，可先查 DASS-553；若想看秘密曝光引出的威脅，本作的前提更直接。[HMN-913](/works/hmn-913/)同樣有受威脅設定，但來源寫的是工廠同事以會計造假指控設下陷阱，壓力來自工作場所，不是網路帳號。[DASS-231](/works/dass-231/)以姊弟同居為起點，[HMN-894](/works/hmn-894/)是護士治療角色扮演，[SODAH-006](/works/sodah-006/)以讀書會與告白為主線；想避開本作的威脅前提，可按這些不同關係設定再查。[MKMP-758](/works/mkmp-758/)則是精選合輯，選片方式與單部故事作品不同。這些連結均為本站已發布的同演員評析，並不表示作品屬於同一官方系列。"
+    },
+    {
+      "heading": "適合的讀者與資料界線",
+      "body": "本作適合想看戀人之間存在秘密、且秘密遭第三人利用的題材讀者；來源明列威脅，若不想接觸這類情境，便不適合只憑「清純女友」的來源標題選片。官方導演署名為夢咲イチロー；官方系列欄未列，前作與後作尚無紀錄，不能按番號推算。官方章節表尚無紀錄，無從列出影片分段。FANZA 評價分數與評論尚無紀錄，也就沒有可引用的官方口碑。以上判斷只關乎公開文字提供的設定與取捨，不評斷成片品質。"
+    },
+    {
+      "heading": "版本、日期與正版連結",
+      "body": "官方發售日為 2021 年 12 月 21 日；官方配信開始日為 2021 年 12 月 18 日。本站來源檔另記 2021 年 12 月 21 日，來源檔日期類型尚未核實，即使與官方發售日同日，仍須分開看。FANZA 已核對的配信版片長為 125 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，既有官方頁資料的其他版本片長也尚無紀錄，因此目前無法比較版本差距。\n正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mkon00069)，其配信版片長為 125 分鐘。\n片商官網作品頁及 FANZA DVD 商品頁尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=y8Dz7gtDN3J&cat=19)僅供對照來源檔，並非片商官網。本段官方欄位依 2026 年 12 月 6 日核對的 FANZA 公開前端資料整理；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見疑問",
+      "body": "問：為什麼有三個日期？答：2021 年 12 月 21 日是官方發售日，2021 年 12 月 18 日是官方配信開始日；本站來源檔也記 2021 年 12 月 21 日，但來源檔日期類型尚未核實。問：配信版與 DVD 版片長相同嗎？答：已核對的只有配信版 125 分鐘；DVD 版片長尚無紀錄，無法比較。問：能依評價或章節挑選嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄，目前只能依公開設定與已核對的作品資料判斷。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b5144719bf26a2ae9d0dcef2ca91f0a4b7914b06f143e8fb2bb20f2fa8e88fcf",
+    "response_sha256": "cb50b0065a4d002b8db6128598ddf4aae050f124cab8a6dad5986d55052dd7d8",
+    "research_input_sha256": "8eb8747b06171bf9f24eb4e9f94e6c759ec1c847155f11aaf6b17ceeea011f1d",
+    "official_facts_sha256": "eb39ef4da71c61d7a6eeb9086f748bfb64a603692b2d3e54c55cb93523d7fa46",
+    "official_listings_sha256": "de16287668c8a56164657cec46754e4abd9da034608b75553fa1eb5632157b5a",
+    "related_source_ids": [
+      "SODAH-006",
+      "DASS-231",
+      "DASS-553",
+      "HMN-913",
+      "HMN-894",
+      "MKMP-758"
+    ]
+  }
+}

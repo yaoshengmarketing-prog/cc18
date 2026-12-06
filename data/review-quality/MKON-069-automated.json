@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "MKON-069",
+  "checked_at": "2026-12-06T07:35:37.613Z",
+  "review_sha256": "21871e1cdbe236035a074789b15e624c5f7e93846c31998fc9544e4eab0777c9",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

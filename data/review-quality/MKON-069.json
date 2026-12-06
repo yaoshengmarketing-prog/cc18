@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MKON-069",
+  "review_sha256": "21871e1cdbe236035a074789b15e624c5f7e93846c31998fc9544e4eab0777c9",
+  "selected_thesis": "本作的選片關鍵是地下帳號被發現後的威脅設定；它與主角自行決定外遇的婚姻題材，以及因工作場所指控而受威脅的題材，起因和人物處境不同。",
+  "title_basis": {
+    "performer": "東條夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "東條夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "東條夏",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較東條夏站內作品中秘密被揭露或遭人威脅的不同起因，幫讀者依人物處境挑選。",
+    "source_keywords": [
+      "東條夏",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源標題寫地下帳號被班上另一名男性發現並遭威脅；簡介寫戀人尚未接吻，以及女方私下開設帳號。",
+      "supports": "本作以秘密曝光和威脅改變原有戀人關係，是可由文字確認的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-553 的來源簡介寫妻子因婚姻中的不滿而決定外遇；HMN-913 的來源簡介寫工廠同事以會計造假指控設下陷阱。",
+      "supports": "三作都涉及關係壓力，但秘密或威脅的起因不同，可據此選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2021-12-21、官方配信開始日 2021-12-18、配信版片長 125 分鐘，並列導演夢咲イチロー。",
+      "supports": "日期、版本片長及導演可分別標明；來源檔日期須另列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期推定為官方發售日或配信開始日。",
+    "不推定官方系列、前後作、DVD 或 Blu-ray 片長。",
+    "不以宣傳設定推論影片的演出、節奏或品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
