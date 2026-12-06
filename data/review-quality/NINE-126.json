@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "NINE-126",
+  "review_sha256": "212a0ece6c3d0de53d86688a55c66a03a8ea5d2d6ce75e2533fca18c790d7afe",
+  "selected_thesis": "現有資料能確認本作以北海道小樽旅拍及當地參與者為企劃起點；演員姓名與官方系列資料不足，選片時應以這項設定判斷。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "出發前往小樽",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "出發前往小樽",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "從小樽旅拍設定切入，交代來源文案能支持的選片取捨，以及官方版本資料的界線。",
+    "source_keywords": [
+      "出發前往小樽",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介以北海道、小樽及當地參與者構成企劃設定。",
+      "supports": "適合以旅拍地點和企劃前提挑片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料記錄官方發售日、官方配信開始日與配信版片長。",
+      "supports": "三種日期紀錄應分列，片長應標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列，演員姓名、導演及評價尚無紀錄；本站掃描未找到其他已發布的同演員評析。",
+      "supports": "目前無法建立同演員時間軸、系列順序或口碑比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、個人經歷、導演或前後作。",
+    "未把來源宣傳語當作成片品質或實際觀看感受。",
+    "未推定 DVD、Blu-ray 片長、官方評分或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
