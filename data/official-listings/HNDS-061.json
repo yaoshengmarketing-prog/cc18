@@ -1,24 +1,185 @@
 {
   "schema_version": 1,
   "id": "HNDS-061",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-06",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "本中",
+    "source_url": "https://honnaka.jp/works/detail/HNDS061",
+    "checked_at": "2026-12-06",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=hnds00061",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-06",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本中 官方作品頁",
+      "url": "https://honnaka.jp/works/detail/HNDS061",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "本中 官方女優頁",
+      "url": "https://honnaka.jp/actress/detail/597116",
+      "checked_at": "2026-12-06",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hnds061/",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "listed_on": "https://honnaka.jp/works/detail/HNDS061",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=kLnwide02P&cat=19",
+      "checked_at": "2026-12-06",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "hnds00061",
-    "distribution_start": "2019-02-23",
-    "official_release": "2019-02-25",
-    "minutes": 187,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=hnds00061",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-06"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-06"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "AARM-366",
+      "title": "AARM-366｜五位演員的單一主題企劃",
+      "path": "/works/aarm-366/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "AVSA-462",
+      "title": "AVSA-462 波多野結衣｜高筒襪四種情境選片評析",
+      "path": "/works/avsa-462/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "CJOD-484",
+      "title": "旅行中的主動越界，與職場權力翻轉怎麼選",
+      "path": "/works/cjod-484/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "CJOD-543",
+      "title": "旅館接待與婚外旅行，差在人物關係",
+      "path": "/works/cjod-543/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "GUPP-025",
+      "title": "先看人物如何接近，再與同演員劇情題材比較",
+      "path": "/works/gupp-025/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "GVG-362",
+      "title": "員工為何找上寡婦？工廠債務是這次的衝突起點",
+      "path": "/works/gvg-362/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "GVH-885",
+      "title": "GVH-885｜波多野結衣的五種主導情境選片評析",
+      "path": "/works/gvh-885/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "JJDA-083",
+      "title": "JJDA-083 波多野結衣｜故鄉的大嫂：人妻題材先看設定辨識度",
+      "path": "/works/jjda-083/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MARN-006",
+      "title": "從演員形象與人物關係選片",
+      "path": "/works/marn-006/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MFYD-075",
+      "title": "隔壁人妻與泳裝簡介，選片前先核對哪個設定？",
+      "path": "/works/mfyd-075/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MKON-149",
+      "title": "MKON-149 波多野結衣｜AV女優 ○○とは：以展示型企劃為主的系列判斷",
+      "path": "/works/mkon-149/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "MYBA-053",
+      "title": "從夫妻衝突看這部人妻題材",
+      "path": "/works/myba-053/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "NGOD-241",
+      "title": "父親返鄉後，家庭探訪如何改變",
+      "path": "/works/ngod-241/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "NGOD-361",
+      "title": "NGOD-361｜櫃檯與主管之間，改變的是誰先接近誰",
+      "path": "/works/ngod-361/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "NNOD-002",
+      "title": "NNOD-002 波多野結衣｜在會議室挽留辭職部下",
+      "path": "/works/nnod-002/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "RLMP-028",
+      "title": "RLMP-028 波多野結衣｜女上司被發現弱點後的權力翻轉",
+      "path": "/works/rlmp-028/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "WAAA-691",
+      "title": "兩對伴侶交換，與旅館接待題材怎麼選",
+      "path": "/works/waaa-691/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-06"
   }
 }
