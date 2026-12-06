@@ -24,6 +24,10 @@ export const WORK_FIELD_LABELS = {
   ...Object.fromEntries(Object.entries(workFields).map(([key, label]) => [label, key])),
   '演員日文官方署名': 'performers_ja',
   '是否有獨立官方署名證據': 'credit_evidence',
+  '女優歸屬／掛名狀態': 'credit_evidence',
+  '女優歸屬': 'credit_evidence',
+  '女優日文名': 'performers_ja',
+  '女優中文名': 'performers_zh',
   '官方發售日': 'official_release',
   '片商': 'maker',
 };
@@ -143,7 +147,12 @@ export function parseCreditAnswer(text) {
 }
 
 export function canBeAttributionPrimary(entry) {
-  return ['A', 'B'].includes(entry?.source_grade) || (entry?.agreement_count ?? 1) >= 2;
+  // One public source is enough for the name to be the main value (2026-12-07 owner rule).
+  return Boolean(entry?.value) && Boolean(entry?.source_url);
+}
+
+export function hasOfficialCreditEvidence(entry) {
+  return ['A', 'B'].includes(entry?.source_grade);
 }
 
 export function applyAttributionRule(entry) {
@@ -212,7 +221,7 @@ function toWorkEntry(field, shaped, notes, sources, verifiedAt) {
     source_grade: grade,
   };
   if (grade !== 'A') entry.attribution = PUBLIC_WEB_ATTRIBUTION;
-  if (sources.length > 1) entry.agreement_count = sources.length;
+  entry.agreement_count = Math.max(sources.length, 1);
   const note = joinNotes(shaped.note, notes, sources.length === 1 ? source.note : '');
   if (note) entry.note = note;
   return downgradeUnofficialPrivateFact(field, entry);
@@ -244,8 +253,8 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     if (!sources.length) { stats.no_source += 1; continue; }
     const agreement = Number.isFinite(Number(row.agreement)) ? Number(row.agreement) : 0;
     const applyAgreement = (entry) => {
-      if (agreement > 0 && !entry.agreement_count) entry.agreement_count = agreement;
-      else if (agreement > (entry.agreement_count ?? 1)) entry.agreement_count = agreement;
+      const count = Math.max(agreement || 0, entry.agreement_count ?? 0, sources.length, 1);
+      entry.agreement_count = count;
       return entry;
     };
     const blocked = (value, note = '') => {
@@ -264,7 +273,7 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
       }
       if (blocked(credit.name, credit.note)) continue;
       const entry = applyAgreement(toWorkEntry('performers_ja', {value: credit.name, note: credit.note}, parsed.primary.notes, sources, verifiedAt));
-      const extra = [...(credit.variants ?? []), ...parsed.variants.map((item) => extractPerformerName(item.text) || item.text.trim())];
+      const extra = [...(credit.variants ?? []), ...parsed.variants.map((item) => extractPerformerName(item.text) || item.text.trim()), ...String(row.variants ?? '').split(/[、，,；;]/u).map((item) => extractPerformerName(item) || item.trim()).filter((item) => item && item !== '無')];
       for (const other of extra) {
         if (!other || blocked(other) || other === credit.name) continue;
         const source = sources.at(-1);
@@ -272,7 +281,7 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
         entry.variants = [...(entry.variants ?? []), variant];
       }
       add('performers_ja', entry);
-      if (canBeAttributionPrimary(entry)) {
+      if (hasOfficialCreditEvidence(entry)) {
         add('credit_status', applyAgreement(toWorkEntry('credit_status', {value: 'credited', note: ''}, [], sources, verifiedAt)));
       }
       continue;
@@ -282,7 +291,8 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     if (blocked(shaped.value, shaped.note)) continue;
     const entry = applyAgreement(toWorkEntry(field, shaped, parsed.primary.notes, sources, verifiedAt));
     const variants = [];
-    for (const item of parsed.variants) {
+    const variantTexts = [...parsed.variants, ...String(row.variants ?? '').split(/[、，,；;]/u).map((item) => ({text: item.trim(), notes: []})).filter((item) => item.text && item.text !== '無')];
+    for (const item of variantTexts) {
       const itemShape = shapeWorkValue(field, item.text);
       if (!hasContent(itemShape.value) || blocked(itemShape.value, itemShape.note)) continue;
       const source = sources.at(-1);

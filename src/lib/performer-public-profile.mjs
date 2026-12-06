@@ -37,7 +37,7 @@ export const sourceInfo = (entry) => {
   const official = entry.source_grade === 'A';
   const verified = entry.verified_at ? `核對日 ${entry.verified_at}` : '';
   return {
-    label: official ? OFFICIAL_SOURCE_LABEL : PUBLIC_WEB_SOURCE_LABEL,
+    label: [official ? OFFICIAL_SOURCE_LABEL : PUBLIC_WEB_SOURCE_LABEL, Number(entry.agreement_count) > 0 ? `${Number(entry.agreement_count)} 家` : ''].filter(Boolean).join('・'),
     official,
     url: entry.source_url,
     title: [hostOf(entry.source_url), verified].filter(Boolean).join('・'),
