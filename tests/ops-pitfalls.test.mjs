@@ -22,3 +22,12 @@ test('踩坑紀錄存在且每條都有四段固定欄位', async () => {
   const sections = [...text.matchAll(/^### \d+\. .+$/gm)];
   assert.ok(sections.length >= 10, `expected at least 10 numbered pitfalls, got ${sections.length}`);
 });
+
+test('踩坑 45 記錄官方 J● 不可當錯誤率停排程', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  assert.match(text, /### 45\. /);
+  assert.match(text, /HMN-752/);
+  assert.match(text, /skip-defer\.json/);
+  assert.match(text, /official-skip-check/);
+  assert.match(text, /不寫 STOP/);
+});
