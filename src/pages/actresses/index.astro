@@ -21,7 +21,7 @@ const catalog = await loadPerformerCatalog();
     {(catalog.performers as PerformerIndexRecord[]).map((performer) => (
       <a href={performer.href} data-performer-id={performer.stable_performer_id}>
         <strong>{performer.primary_display_name}</strong>
-        <span>{performer.public_work_count} 部作品</span>
+        <span>本站收錄 {performer.public_work_count} 部作品</span>
       </a>
     ))}
   </section>

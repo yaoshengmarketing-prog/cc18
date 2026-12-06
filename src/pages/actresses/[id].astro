@@ -88,7 +88,7 @@ const aliasGroups = [...aliasLabels].map(([type, label]) => ({
 })).filter(({aliases}) => aliases.length > 0);
 const description = performer.encyclopedia
   ? `整理${performer.primary_display_name}的經歷、入門推薦與作品年表。`
-  : `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，目前收錄 ${performer.public_work_count} 部。`;
+  : `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，本站收錄 ${performer.public_work_count} 部。`;
 const personSchema: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -277,7 +277,7 @@ const structuredData = [
     <section class="performer-works" aria-labelledby="performer-works-title">
       <div class="section-heading">
         <div><p class="eyebrow">PUBLISHED WORKS</p><h2 id="performer-works-title">已發布作品</h2></div>
-        <p>依 CC18 來源檔日期新到舊整理，共 {performer.public_work_count} 部。</p>
+        <p>依 CC18 來源檔日期新到舊整理，本站收錄 {performer.public_work_count} 部。</p>
       </div>
       <div class="card-grid movie-card-grid">
         {performer.public_works.map((card: PublicWorkCard) => <MovieCardV1 card={card} />)}

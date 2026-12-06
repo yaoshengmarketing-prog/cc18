@@ -144,7 +144,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   }
 
   const expectedTitle = `${performer.metadata_identity_label}作品與人物資料｜JAV 影格`;
-  const expectedDescription = `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，目前收錄 ${performer.public_work_count} 部。`;
+  const expectedDescription = `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，本站收錄 ${performer.public_work_count} 部。`;
   if (!html.includes(`<title>${expectedTitle}</title>`)) throw new Error(`${performer.stable_performer_id}: performer title is not neutral and deterministic`);
   if (!html.includes(`<meta name="description" content="${expectedDescription}">`)) {
     throw new Error(`${performer.stable_performer_id}: performer description is not neutral and deterministic`);

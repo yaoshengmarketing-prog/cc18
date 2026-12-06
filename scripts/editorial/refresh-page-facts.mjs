@@ -3,11 +3,12 @@
 // 缺必要欄（官方日期與片長都拿不到）且額度檔顯示剩餘 >= US$0.30 時，只把番號寫入 needs-japan-ip.txt，不自行開啟付費日本 IP。
 // 新稿尚無 content/reviews/<ID>.md 時，改用 source-records 的演員名與片商資料，不中止。
 import {readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, appendFileSync} from 'node:fs';
-import {join, dirname} from 'node:path';
+import {join, dirname, isAbsolute, relative, resolve, sep} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {fileURLToPath} from 'node:url';
 import {mergePerformerNames} from '../../src/lib/official-facts-policy.mjs';
 import {fanzaCids, isKnownDifferentFanzaProduct} from './lib/fanza-cid-candidates.mjs';
+import {createOrReadOfficialFacts} from './lib/retain-official-facts.mjs';
 
 const arg = (k, d = null) => process.argv.find((a) => a.startsWith(`--${k}=`))?.slice(k.length + 3) ?? d;
 const WT = arg('worktree');
@@ -16,6 +17,14 @@ const ROOT = arg('root', dirname(fileURLToPath(import.meta.url)));
 const OUT = arg('out', '');
 if (!WT || !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/u.test(ID)) {
   console.error('usage: node refresh-page-facts.mjs --worktree=<repo> --id=<ID> [--root=<oldfix>] [--out=<brief.json>]');
+  process.exit(2);
+}
+const retainedDirectories = ['official-facts', 'official-facts-extra', 'performer-profiles-extra', 'corrections'];
+if (OUT && retainedDirectories.some((directory) => {
+  const path = relative(resolve(WT, 'data', directory), resolve(OUT));
+  return path !== '..' && !path.startsWith(`..${sep}`) && !isAbsolute(path);
+})) {
+  console.error('--out must use a separate path from retained facts, profiles and corrections');
   process.exit(2);
 }
 
@@ -522,15 +531,18 @@ function frontmatterScalar(md, key) {
 
   facts = decision.facts;
   validateOfficialFacts(facts, ID);
-  mkdirSync(dirname(factsPath), {recursive: true});
-  writeFileSync(factsPath, `${JSON.stringify(facts, null, 2)}\n`, 'utf8');
+  const stored = createOrReadOfficialFacts(factsPath, facts);
+  facts = stored.facts;
+  validateOfficialFacts(facts, ID);
+  if (!stored.created) notes.push('existing_official_facts_preserved');
+  const usable = resolveRefreshWrite({incoming: facts}).usable;
   mkdirSync(dirname(listingsPath), {recursive: true});
   writeFileSync(listingsPath, `${JSON.stringify(listings, null, 2)}\n`, 'utf8');
 
   const brief = renderBrief({id: ID, facts, listings, notes, checkedAt, source});
   if (OUT) {
     mkdirSync(dirname(OUT), {recursive: true});
-    writeFileSync(OUT, JSON.stringify({id: ID, notes, usable: decision.usable, brief, facts_path: factsPath, listings_path: listingsPath}, null, 2) + '\n', 'utf8');
+    writeFileSync(OUT, JSON.stringify({id: ID, notes, usable, brief, facts_path: factsPath, listings_path: listingsPath}, null, 2) + '\n', 'utf8');
   }
   const result = {
     event: 'oldfix_refresh_facts',
@@ -540,7 +552,7 @@ function frontmatterScalar(md, key) {
     dates: facts.dates.length,
     runtimes: facts.runtimes.length,
     same_actress: listings.same_actress_on_site.length,
-    usable: decision.usable,
+    usable,
     brief,
   };
   console.log(JSON.stringify(result));
