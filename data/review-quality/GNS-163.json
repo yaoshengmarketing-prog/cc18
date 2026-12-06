@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "GNS-163",
-  "review_sha256": "0d427935c7023d1c52a32fdb6bc578f38a6af11fe3f59bd305a2a2bb92350e24",
+  "review_sha256": "4dfc6672ea1154f196557fe2c483295ea6ba7c95e383d4ad5d0acc208ff36d06",
   "selected_thesis": "來源標籤提供角色分類，簡介則明確指出廁所埋伏與非自願侵害的設定；後者是判斷是否避開本作的關鍵，官方系列與版本資料目前仍無法確認。",
   "title_basis": {
     "performer": null,
@@ -55,6 +55,14 @@
       "signal": "日期與官方資料狀態",
       "supports": "來源檔保留 2026-10-10；本次提供的官方核對結果沒有發售日、配信開始日、各版本片長、導演或出演者姓名。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-10-10，配信開始日 2026-10-10，配信版 249 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ECB-172",
-  "review_sha256": "d895a14092eea76377ae9478678631cf53167b014a17b1c8c206000fe9fea761",
+  "review_sha256": "45f32f384467d576506cd0eff50c708e731ba52a116e6bc1dba92163474fdf03",
   "selected_thesis": "本作的可辨識之處是簡介先說明控制刺激的規則；同演員的站內作品則分別以探病、團體衝突或旅行偶遇建立情境。這些公開前提足以幫助選片，尚不足以評斷成片品質。",
   "title_basis": {
     "performer": "倉木詩織、依本詩織、真北祈、花鳥斗架、福原みな、橘いおり、響つかさ、高山エミリ",
@@ -61,6 +61,14 @@
       "signal": "已核對摘要只記錄 2026-09-27 為來源檔日期；官方日期、片長、導演、官方系列、評分與章節均無紀錄。",
       "supports": "日期及版本資料必須保留各自狀態，不以來源檔日期或來源系列名稱補成官方欄位。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-10-04，配信開始日 2026-09-27，配信版 143 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

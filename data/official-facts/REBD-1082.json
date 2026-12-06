@@ -1,31 +1,56 @@
 {
   "schema_version": 1,
   "id": "REBD-1082",
-  "checked_at": "2026-12-04",
-  "title_ja": null,
-  "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
-  "director": null,
-  "director_status": "pending",
-  "series": null,
-  "series_status": "pending",
-  "catalog_codes": [],
-  "sources": [
+  "checked_at": "2026-12-06",
+  "title_ja": "Mio8 Endless Desire・君島みお",
+  "performers_ja": [
+    "君島みお"
+  ],
+  "dates": [
     {
-      "label": "本次未能讀取官方頁",
-      "url": "https://video.dmm.co.jp/av/content/?id=rebd1082",
-      "checked_at": "2026-12-04"
+      "type": "official_release",
+      "label": "官方發售日",
+      "value": "2026-11-19",
+      "source": 1
+    },
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-19",
+      "source": 1
     }
   ],
-  "pending": [
-    "title_ja",
-    "performers_ja",
-    "dates",
-    "runtimes",
-    "director",
-    "series"
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 75,
+      "source": 1
+    }
   ],
-  "fetch_status": "unreadable",
-  "unreadable_reason": "review_not_yet_written; studio_unmapped; fanza_miss"
+  "director": "ザック荒井",
+  "director_status": "listed",
+  "series": "Mio（君島みお）",
+  "series_status": "listed",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "h_346rebd01082"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=h_346rebd01082",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "pending": [],
+  "fetch_status": "read",
+  "maker": "REbecca",
+  "performers_status": "listed"
 }

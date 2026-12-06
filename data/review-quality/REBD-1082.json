@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "REBD-1082",
-  "review_sha256": "7b638ad2b5c681345471af406bc36614a6d8d4495f4836d62fa5bc6991f8138c",
+  "review_sha256": "750f2a351c4255ae3f316346bb7754ae8ed44afd57389b02332db4c97a9d7862",
   "selected_thesis": "來源簡介把中國風內衣與勾勒身形的服飾放在選片重點；想按造型挑選君島美緒作品的讀者，可將本作與本站已有明確人物關係設定的作品分開比較。",
   "title_basis": {
     "performer": "君島美緒",
@@ -55,6 +55,14 @@
       "signal": "2026-12-04 的核對資料未取得官方日期、片長、導演、系列、評價及章節表",
       "supports": "這些欄位只能標示尚無紀錄，不能由來源檔日期或宣傳文案推算。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-11-19，配信開始日 2026-11-19，配信版 75 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

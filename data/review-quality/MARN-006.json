@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MARN-006",
-  "review_sha256": "c8cded09c11bde8b2b2ae4ac46f28970886d505ff91c541296dbf2f2b7afc6b0",
+  "review_sha256": "bb7fbe54c6032472a4ed80b869a9755ac120eb43e88165c0cd34462ad505679a",
   "selected_thesis": "MARN-006 的來源簡介著重波多野結衣加入「Anew」的企劃宣傳，沒有交代旅館接待或夫妻衝突那樣的人物關係；選片時可先按想看演員形象企劃，還是明確情境故事來區分。",
   "title_basis": {
     "performer": "波多野結衣",
@@ -55,6 +55,14 @@
       "signal": "2026-12-04 官方資料核對摘要",
       "supports": "官方日期、各版本片長、導演、官方系列、評價分數及章節表均尚無紀錄；本站來源檔日期為 2026-09-29，日期類型未核實。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日 2026-09-29，配信開始日 2026-09-29，配信版 108 分鐘。",
+      "supports": "核對官方發售日、配信開始日與配信版片長。",
+      "observation_refs": [],
+      "source_url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [

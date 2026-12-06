@@ -1,11 +1,24 @@
 {
   "schema_version": 1,
   "id": "ABF-392",
-  "checked_at": "2026-12-05",
+  "checked_at": "2026-12-06",
   "title_ja": null,
   "performers_ja": [],
-  "dates": [],
-  "runtimes": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-10-08",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 130,
+      "source": 1
+    }
+  ],
   "director": null,
   "director_status": "pending",
   "series": null,
@@ -16,16 +29,18 @@
       "label": "本次未能讀取官方頁",
       "url": "https://www.prestige-av.com/goods?searchText=ABF-392",
       "checked_at": "2026-12-05"
+    },
+    {
+      "label": "MGS動画 商品頁",
+      "url": "https://www.mgstage.com/product/product_detail/ABF-392/",
+      "checked_at": "2026-12-06"
     }
   ],
   "pending": [
     "title_ja",
     "performers_ja",
-    "dates",
-    "runtimes",
     "director",
     "series"
   ],
-  "fetch_status": "unreadable",
-  "unreadable_reason": "review_not_yet_written; studio_geo_blocked:prestige; fanza_miss"
+  "fetch_status": "read"
 }
