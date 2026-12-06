@@ -63,9 +63,21 @@ const head = (value) => String(value).split(/[（(]/u)[0].trim();
 const inside = (value) => (String(value).match(/[（(]([^）)]*)[）)]?/u) ?? [])[1]?.trim() ?? '';
 
 // Turn one Gemini answer into {field, value, note, variants} candidates; returns [] when there is nothing to write.
+function exclusiveStudioFromNotFound(text) {
+  if (!/^(?:無|找不到)/u.test(text)) return null;
+  const note = inside(text) || text.replace(/^(?:無|找不到)\s*/u, '').trim();
+  if (note && !NOT_FOUND.test(note) && note !== text) return `目前無專屬片商：${note}`;
+  return null;
+}
+
 export function geminiCandidates(row) {
   const text = String(row.answer ?? '').replace(/\[suspicious link removed\]/g, '').replace(/\s+/g, ' ').trim();
-  if (!text || NOT_FOUND.test(text)) return [];
+  if (!text) return [];
+  if (row.field === 'exclusive_studio') {
+    const explained = exclusiveStudioFromNotFound(text);
+    if (explained) return [{field: 'exclusive_studio', value: explained, note: '', variants: []}];
+  }
+  if (NOT_FOUND.test(text)) return [];
   const out = [];
   const add = (field, value, note = '', variants = []) => {
     if (value === '' || value === undefined || value === null) return;
@@ -95,12 +107,12 @@ export function geminiCandidates(row) {
       break;
     }
     case 'agency': add('agency', head(text).split(/[，,]/u)[0].trim(), inside(text) || text.slice(head(text).length).replace(/^[，,\s]+/u, '')); break;
-    case 'exclusive_studio':
-      if (/^無/u.test(text)) {
-        const note = inside(text);
-        if (note) add('exclusive_studio', `目前無專屬片商：${note}`);
-      } else add('exclusive_studio', text);
+    case 'exclusive_studio': {
+      const explained = exclusiveStudioFromNotFound(text);
+      if (explained) add('exclusive_studio', explained);
+      else if (!/^(?:無|找不到)/u.test(text)) add('exclusive_studio', text);
       break;
+    }
     case 'official_x':
     case 'official_ig': {
       const handle = text.match(/@([A-Za-z0-9._]+)/u);
