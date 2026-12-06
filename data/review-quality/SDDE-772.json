@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SDDE-772",
+  "review_sha256": "4e821626b360e71713ebe25f2f1ee969d08441d4a7a2c4a33acbead7790a7cd6",
+  "selected_thesis": "本作的辨識點是男子因接客不滿而支配多種職業角色；若想看照顧關係或由女性主導的企劃，同演員的本站作品提供了不同選擇。",
+  "title_basis": {
+    "performer": "友田彩也香、倉木詩織、橘内ひなた",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "友田彩也香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "家庭餐廳洗腦",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "倉木詩織",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "橘内ひなた",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "友田彩也香",
+    "presentation_feature": "家庭餐廳洗腦",
+    "editorial_judgment": "以人物關係中的主導權，區分本作與同演員的照顧型、快感管理型群像企劃。",
+    "source_keywords": [
+      "友田彩也香",
+      "家庭餐廳洗腦",
+      "倉木詩織",
+      "橘内ひなた"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明男子因接客態度憤怒，使用超常力量支配店員、經營者與按摩師。",
+      "supports": "本作以服務關係被改寫及非自願支配為核心設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ECB-172 來源簡介以女性對男性進行快感管理為企劃起點。",
+      "supports": "兩作的控制方向不同，能提供具體選片取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "URKK-124 來源簡介以四人探病、照顧男子為中心。",
+      "supports": "兩作雖都有多人互動，人物關係的前提不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別記錄作品欄位及配信欄位。",
+      "supports": "日期須依類型分列，片長須依版本標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介的宣傳語寫成已觀看的情節、演出或成片品質。",
+    "未將同演員作品稱為官方同系列或本作前後作。",
+    "未推測 FANZA 評分、評論、章節安排、DVD 版片長或演員經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-05T16:00:00.000Z"
+}
