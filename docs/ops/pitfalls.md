@@ -395,6 +395,13 @@
 - **現在怎麼擋：** `AGENTS.md`「合併方式」與本檔站主底線、第 10 條已改寫這個意思。舊頁排程 PR 交給 `oldfix-merge`，不要代為合併。本項由 `tests/ops-pitfalls.test.mjs` 檢查關鍵用語仍在。
 - **還缺什麼：** 沒有在合併腳本裡自動阻止「同時合兩張」或「誤手動合排程 PR」。人工仍要自己不要並行執行 `gh pr merge`，也不要去動 `oldfix/` 等排程 PR。
 
+### 54. 發布檢查把經紀公司資料來源當成付費連結，4 篇排程全數沒上線
+
+- **發生什麼：** 2026-12-07 07:21（台北）[排程](https://github.com/yaoshengmarketing-prog/cc18/actions/runs/47715700237/job/146291310625)跑 4 篇，沒有一篇上線。發布前的 `scripts/validate-performer-encyclopedia-postbuild.mjs` 回報 `/actresses/cc18-tv-actor-189/: external link without sponsored: https://www.t-powers.co.jp/talent/…`（經紀公司藝人頁，是「公開演藝資料」區塊的資料來源），發布以 PUBLISH_VALIDATION_FAILED 中止。同一次排程另有獨立問題：生圖服務 aitokenking 回 402「Insufficient credit」（餘額約 0.007，單張 0.04），這個與連結檢查互不相干，光加值也過不了連結檢查。
+- **根本原因：** 這個檢查原本假設女優頁與作品目錄頁上的外部連結都是「導流推廣」連結，一律要求 `rel="sponsored"`。後來新增的「公開演藝資料」「作品公開資料」等區塊，連的是經紀公司、片商、官方、媒體等資料來源，不是付費連結，卻也被要求 sponsored。另外 CI 沒有跑 `encyclopedia:postbuild`，這類問題只有在發布當下才會爆，PR 綠燈抓不到。
+- **現在怎麼擋：** 判斷改放在 `src/lib/outbound-link-policy.mjs`：只有付費／推廣連結才必須 sponsored，判斷依據是網域清單（cc18.tv 推廣目的站、DMM 聯盟轉址、A8、AccessTrade、ValueCommerce 等）、網址上的聯盟參數（af_id、a8mat 等），或標籤 `data-link-role="affiliate|promo|paid"`。經紀公司、片商、官方、媒體等資料來源連結不必 sponsored。連結掛上 `data-link-role="source"` 也不能讓付費網域或帶聯盟參數的連結免檢。檢查不是關掉，是分類。測試 `tests/outbound-link-policy.test.mjs`（`npm run outbound-links:test`，已接入 validate 與 CI）涵蓋：誤判的經紀公司連結要過、真正付費但沒 sponsored 的要擋、改標成 source 也要擋。CI 也新增 `npm run encyclopedia:postbuild` 步驟。
+- **還缺什麼：** 付費網域清單是人工維護；新增聯盟或推廣夥伴時，要把網域加進 `outbound-link-policy.mjs`，或在連結上標 `data-link-role="affiliate"`。生圖餘額不足不在這個修法範圍，站主決定是否加值。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

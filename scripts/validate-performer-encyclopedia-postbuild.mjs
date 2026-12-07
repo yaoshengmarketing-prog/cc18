@@ -2,6 +2,7 @@ import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {load} from 'cheerio';
 import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
+import {sponsoredViolation} from '../src/lib/outbound-link-policy.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const sitemap = await readFile(resolve(root, 'dist/sitemap-0.xml'), 'utf8');
@@ -26,10 +27,8 @@ for (const record of records) {
   if (JSON.stringify(person.alternateName ?? []) !== JSON.stringify(visible)) throw new Error(`${route}: alternateName differs from visible aliases`);
   if (faq?.mainEntity.length !== record.faq.length) throw new Error(`${route}: FAQ schema differs`);
   $('a[href]').each((_, node) => {
-    const href = $(node).attr('href');
-    if (/^https?:\/\//u.test(href) && !$(node).attr('rel')?.split(/\s+/u).includes('sponsored')) {
-      throw new Error(`${route}: external link without sponsored: ${href}`);
-    }
+    const problem = sponsoredViolation({href: $(node).attr('href'), rel: $(node).attr('rel'), role: $(node).attr('data-link-role')});
+    if (problem) throw new Error(`${route}: ${problem}`);
   });
   const worksHtml = await readFile(resolve(root, `dist${worksRoute}index.html`), 'utf8');
   const works = load(worksHtml);
@@ -37,10 +36,8 @@ for (const record of records) {
   if (works('link[rel="canonical"]').attr('href') !== `https://jav.com.tw${worksRoute}`) throw new Error(`${worksRoute}: wrong canonical`);
   if (!sitemap.includes(worksRoute)) throw new Error(`${worksRoute}: absent from sitemap`);
   works('a[href]').each((_, node) => {
-    const href = works(node).attr('href');
-    if (/^https?:\/\//u.test(href) && !works(node).attr('rel')?.split(/\s+/u).includes('sponsored')) {
-      throw new Error(`${worksRoute}: external link without sponsored: ${href}`);
-    }
+    const problem = sponsoredViolation({href: works(node).attr('href'), rel: works(node).attr('rel'), role: works(node).attr('data-link-role')});
+    if (problem) throw new Error(`${worksRoute}: ${problem}`);
   });
   for (const withheld of record.filmography.filter((work) => work.title_ja === null)) {
     if (!withheld.title_withheld_note) throw new Error(`${route}: ${withheld.code} has no review note`);
