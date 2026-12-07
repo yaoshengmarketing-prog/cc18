@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "T-3800075",
+  "review_sha256": "473e1afc4db799dfd6871204ea68ba92dcb62ca589b42e81145eddddf9866eb9",
+  "selected_thesis": "本作來源簡介以一名角色主動到訪、願意接受對方要求作為前提；想避開站內其他作品所寫的家庭權力或責罰關係，可以先從這項設定差異選片，但不能據此推論成片如何呈現。",
+  "title_basis": {
+    "performer": "青井藍、しらこ、真宮しおり",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "青井藍",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只要呼喚就隨時會來",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "しらこ",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "真宮しおり",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "青井藍",
+    "presentation_feature": "只要呼喚就隨時會來",
+    "editorial_judgment": "以公開簡介中的到訪動機與人物關係，比較同演員作品；日期和片長則按各自類型、版本分開核對。",
+    "source_keywords": [
+      "青井藍",
+      "只要呼喚就隨時會來",
+      "しらこ",
+      "真宮しおり"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介把地雷系角色到訪主角家、接受對方要求，寫作本作的故事前提。",
+      "supports": "可用「主動到訪」辨識本作設定，但不能推論實際演出或段落安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "USBA-092 的來源簡介以拘束、屈辱與責罰需求為核心；T-3800071 的來源簡介則以再婚家庭中的繼父權力與非自願情境為核心。",
+      "supports": "三部雖有同演員關係，人物處境與選片時應留意的題材不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日 2026-11-27、官方配信開始日 2026-11-04、配信版片長 179 分鐘。",
+      "supports": "日期須標明類型，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-04，日期類型未核實；已核對資料未提供導演、官方評價或章節表。",
+      "supports": "保留來源檔日期原值，並明示目前不能回答的問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源簡介中的單一角色描述分配給任何一位列名演員。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不推定導演、同系列前後作、DVD 版本、官方評價或影片章節。",
+    "不從宣傳文案推論成片品質、演出細節或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
