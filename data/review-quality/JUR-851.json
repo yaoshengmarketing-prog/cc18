@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "JUR-851",
+  "review_sha256": "147040489813f7b6c1e862b67bab307ba3fe0d7ce4ee96b4d1b0069262350ab4",
+  "selected_thesis": "片商題名與來源簡介都把美和母親的介入放在中心；選片時應先看自己是否接受這段帶有非自願情境的家庭關係衝突。",
+  "title_basis": {
+    "performer": "白石茉莉奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白石茉莉奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只要能發洩性慾",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白石茉莉奈",
+    "presentation_feature": "只要能發洩性慾",
+    "editorial_judgment": "以官方題名和來源簡介回答人物關係的選片問題，並釐清三種日期紀錄及 DVD、配信版的規格差異。",
+    "source_keywords": [
+      "白石茉莉奈",
+      "只要能發洩性慾",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品題名與系列欄均以戀人母親介入為核心。",
+      "supports": "本作的辨識重點是母親介入後的人物衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載北山與美和交往、美和母親茉莉奈介入，並包含非自願情境。",
+      "supports": "適合與不適合的判斷可依人物關係及題材界線提出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開資料分別記錄不同日期類型和版本片長。",
+      "supports": "發售日、配信開始日、來源檔日期，以及 DVD 與配信版片長須分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音或故事節奏。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未從系列名稱推定前作、後作或固定情節。",
+    "未編造 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}

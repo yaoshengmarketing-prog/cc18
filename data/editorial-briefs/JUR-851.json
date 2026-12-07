@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "JUR-851",
+  "generated_at": "2026-12-07T15:44:41.788Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/JUR-851.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "只要能發洩性慾",
+    "premise": "作品以「只要能發洩性慾」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「只要能發洩性慾」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "只要能發洩性慾",
+      "怎樣都好對吧",
+      "白石茉莉奈"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻・主婦"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的選片重點是北山與美和的戀愛關係，還是美和母親介入後的權力衝突？",
+  "research_sources": [
+    {
+      "url": "https://madonna-av.com/works/detail/JUR851",
+      "supports": "官方作品題名、演員、片商、導演、系列、發售日與 DVD 版片長；頁面也提供 DVD 購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://madonna-av.com/actress/detail/222116",
+      "supports": "白石茉莉奈的片商官方人物頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kN5dDeZ7p3j&cat=19",
+      "supports": "本站來源檔所保存的故事簡介、人物關係及來源檔日期；本次未另開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從戀人母親介入，辨認本作的主要人物衝突。",
+    "分清發售、配信與來源檔日期，以及兩種版本的片長。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "片商題名與來源簡介都把美和母親的介入放在中心；選片時應先看自己是否接受這段帶有非自願情境的家庭關係衝突。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白石茉莉奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "只要能發洩性慾",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白石茉莉奈｜戀人母親介入的關係設定",
+  "display_short_title": "戀人母親的介入",
+  "title": "從家教戀情轉向母親介入的衝突",
+  "seo_title": "JUR-851 白石茉莉奈｜戀人母親介入設定評析",
+  "social_title": "白石茉莉奈新作：先看懂戀人母親介入的設定",
+  "short_review": "北山原與家教對象美和交往，來源簡介卻將焦點轉向美和的母親茉莉奈如何介入兩人關係。適合想按家庭關係衝突挑片的讀者；避開非自願情境的讀者宜留意。",
+  "editorial_angle": "以官方題名和來源簡介回答人物關係的選片問題，並釐清三種日期紀錄及 DVD、配信版的規格差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品題名與系列欄均以戀人母親介入為核心。",
+      "supports": "本作的辨識重點是母親介入後的人物衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載北山與美和交往、美和母親茉莉奈介入，並包含非自願情境。",
+      "supports": "適合與不適合的判斷可依人物關係及題材界線提出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開資料分別記錄不同日期類型和版本片長。",
+      "supports": "發售日、配信開始日、來源檔日期，以及 DVD 與配信版片長須分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音或故事節奏。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未從系列名稱推定前作、後作或固定情節。",
+    "未編造 FANZA 評分、評論或官方章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看家教戀情遭戀人母親介入的設定，可先查本作；在意非自願情境者應先留意公開簡介。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商題名聚焦戀人的母親介入，來源簡介補充北山、美和與茉莉奈的關係。",
+      "公開簡介包含非自願情境，適合用來判斷題材界線。"
+    ],
+    "audience_for": [
+      "想看原有戀愛關係受到家人介入，並以人物衝突作為選片依據的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "想避開非自願情境，或只想看北山與美和之間戀愛設定的讀者。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "本作的人物衝突從哪裡開始？",
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "DVD 與配信版片長是否相同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從戀情轉向母親介入",
+      "body": "JUR-851 由瑪丹娜推出，演員主要名稱為白石茉莉奈，片商官方日文署名同為「白石茉莉奈」。寫作前要回答的問題是：這部的選片重點是北山與美和的戀愛，還是美和母親介入後的衝突？片商官方題名把「戀人的母親」放在中心；本站來源簡介則交代北山原與家教對象美和交往，之後美和的母親茉莉奈介入。兩份資料合看，戀愛關係是衝突的起點，母親介入才是本作更具辨識度的設定。這是公開設定的判讀，不據此推測成片如何呈現。"
+    },
+    {
+      "heading": "設定如何影響選片",
+      "body": "來源簡介寫出茉莉奈反對北山與美和的關係，並描述帶有強迫、非自願性質的情境。因此，想看既有戀情受到家人干預、人物關係逐步改變的讀者，可以從這個前提判斷是否符合興趣；若希望故事只圍繞北山與美和的戀愛，或想避開非自願情境，本作的公開設定可能不合適。來源標籤中的「熟女」與「人妻・主婦」能提示角色類型，卻不能代替這段三人關係的說明。片商官方章節表尚無紀錄，不能把簡介中的事件寫成影片分段。"
+    },
+    {
+      "heading": "演員、系列與可比較範圍",
+      "body": "片商官方頁列導演為木村浩之，系列原名為「彼女の母に性癖破壊されて沼っていく俺」。本次材料沒有可核對的同系列作品資料，官方前作、後作均尚無紀錄，不能按番號推定順序。程式掃描的結果也顯示，目前本站沒有其他已發布的同演員評析頁，因此沒有可附的同演員作品內部連結。就現有材料而言，最具體的取捨是在本作設定內比較：想看原有戀情受到母親干預，可查本作；想找沒有這類干預的戀愛題材，不能只憑白石茉莉奈的演員署名選它。官方女優頁可核對演員身分；官方女優 X 帳號尚無紀錄。"
+    },
+    {
+      "heading": "日期與兩種版本",
+      "body": "Madonna 官方作品頁列官方發售日為 2026 年 11 月 10 日；FANZA 公開資料列官方配信開始日為 2026 年 11 月 6 日。本站來源檔日期原值也是 2026 年 11 月 6 日，但來源檔日期類型尚未核實，即使與配信開始日同一天，也須作為獨立紀錄保留。片商頁的 DVD 版片長為 160 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=jur00851)對應的配信版片長為 156 分鐘。\n兩個版本相差 4 分鐘；現有資料只能確認規格差異，無法說明差異來自哪些內容。DVD 品番為 JUR851，FANZA 配信品番為 jur00851。"
+    },
+    {
+      "heading": "正版資料與評價",
+      "body": "可查閱[Madonna 官方作品頁](https://madonna-av.com/works/detail/JUR851)及[Madonna 官方女優頁](https://madonna-av.com/actress/detail/222116)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=jur851/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，因此不引用其中其他欄位。FANZA 評價分數與評論尚無紀錄，不能把宣傳文案當成口碑。本站來源檔所對應的[來源作品頁](https://cc18.tv/player.php?uuid=kN5dDeZ7p3j&cat=19)供追溯簡介，並非片商官網。上述官方欄位與連結於 2026 年 12 月 7 日核對；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到兩個不同日期？答：2026 年 11 月 10 日是片商列出的官方發售日，2026 年 11 月 6 日是官方配信開始日；來源檔另有同為 11 月 6 日的日期紀錄，但來源檔日期類型尚未核實。問：兩種版本為何片長不同？答：官方資料確認 DVD 版與配信版相差 4 分鐘，差異原因尚無紀錄。問：能先看評分或章節再決定嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄；可先依公開的人物關係與題材界線判斷。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c9e800a230cf90dda8d7e30ddc87ff32deb4ccc665678199c6bb5deb6af4b7df",
+    "response_sha256": "c29217113a49a4c47cd243b9aea2f15256e132e457a7af709fbbb6c6ead63c5b",
+    "research_input_sha256": "8c4300d9c951485f957f12c16f1090e0165af5773275a5c974ad37faa6d4f816",
+    "official_facts_sha256": "863892b8bc9ca98910d3cc4c284b3d6773e2352e24a874539c14e2c27416d427",
+    "official_listings_sha256": "120ed4af9a59341185010eed801233488e026edc4d54c8252461016016c0191c",
+    "related_source_ids": []
+  }
+}
