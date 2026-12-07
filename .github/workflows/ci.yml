@@ -32,6 +32,8 @@ jobs:
       - name: Run Evidence notice tests
         run: npm run evidence:test
       - run: npm run localization:test
+      - name: Run outbound link policy tests
+        run: npm run outbound-links:test
       - run: npm run official-facts:test
       - run: npm run lastmod:test
       - run: npm run catalog-search:test
@@ -59,3 +61,5 @@ jobs:
         run: npm run movie-cards:postbuild
       - name: Validate excluded works stay out of dist
         run: npm run exclusions:postbuild
+      - name: Validate performer encyclopedia output
+        run: npm run encyclopedia:postbuild

@@ -68,3 +68,14 @@ test('踩坑 53 記錄一次一張是依序合，不是別張開著就不能合'
   assert.match(agents, /oldfix-merge/);
 });
 
+
+test('踩坑 54 記錄資料來源連結不必 sponsored、付費連結仍要，且 CI 跑 encyclopedia:postbuild', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  const ci = await readFile(path.join(ROOT, '.github/workflows/ci.yml'), 'utf8');
+  assert.match(text, /### 54\. /);
+  assert.match(text, /outbound-link-policy/);
+  assert.match(text, /經紀公司/);
+  assert.match(text, /真正付費但沒 sponsored 的要擋/);
+  assert.match(ci, /npm run encyclopedia:postbuild/);
+  assert.match(ci, /npm run outbound-links:test/);
+});
