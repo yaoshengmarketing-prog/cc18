@@ -79,3 +79,15 @@ test('踩坑 54 記錄資料來源連結不必 sponsored、付費連結仍要，
   assert.match(ci, /npm run encyclopedia:postbuild/);
   assert.match(ci, /npm run outbound-links:test/);
 });
+
+test('踩坑 55 記錄題供從 brief 進入首次發布，CI 與發布前皆擋', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  const ci = await readFile(path.join(ROOT, '.github/workflows/ci.yml'), 'utf8');
+  const validator = await readFile(path.join(ROOT, 'scripts/validate-content.mjs'), 'utf8');
+  assert.match(text, /### 55\. /);
+  assert.match(text, /FWAY-107/);
+  assert.match(text, /f858eb3c/);
+  assert.match(text, /typo-tigong\.test\.mjs/);
+  assert.match(ci, /node --test tests\/typo-tigong\.test\.mjs/);
+  assert.match(validator, /INTERNAL_TIGONG_COPY/);
+});

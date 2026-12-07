@@ -53,10 +53,39 @@ test('DVD page maps only DVD runtime and date', () => {
   assert.equal(facts.editions[0].value.edition, 'dvd');
 });
 
-test('pending review does not add title, synopsis, tags, or product links', () => {
-  const {facts, review} = mapPage('ABF-398', parseSavedPage(saved('ABF-398', '找到', 'ジャンル: 女教師\n')));
-  assert.equal(review, true);
-  for (const field of ['title_ja', 'synopsis', 'tags', 'official_page', 'fanza_page']) assert.equal(facts[field], undefined);
+test('saved MGS synopsis excludes the promotional footer', () => {
+  const page = parseSavedPage(`${saved('ABF-398')}\n【期間限定！購入特典】`);
+  assert.equal(page.synopsis, '作品紹介。');
+});
+
+test('adult uniform cosplay does not trigger school-age review', () => {
+  for (const id of ['ABF-398', 'ABF-382']) {
+    const page = parseSavedPage(saved(id, '找到', 'ジャンル: 女教師 コスプレ 制服\n').replace('作品紹介。', '成人に制服のコスプレをさせています。出演者は全て19歳以上の成人です。'));
+    const {facts, review} = mapPage(id, page);
+    assert.equal(review, false);
+    assert.ok(facts.synopsis);
+  }
+});
+
+test('imported ABF-398 official synopsis remains publishable and complete', () => {
+  const record = JSON.parse(readFileSync(new URL('../data/official-facts-extra/ABF-398.json', import.meta.url), 'utf8'));
+  const official = record.facts.synopsis[0];
+  assert.match(official.value, /成人に制服のコスプレ/u);
+  assert.match(official.value, /出演者は全て19歳以上の成人/u);
+  assert.doesNotMatch(official.value, /期間限定/u);
+  assert.equal(official.source_grade, 'A');
+  assert.equal(official.source_url, 'https://www.mgstage.com/product/product_detail/ABF-398/');
+  const page = parseSavedPage(`${saved('ABF-398')}\n${official.value}`);
+  assert.equal(mapPage('ABF-398', page).review, false);
+  assert.deepEqual(record.facts.editions.flatMap(({value}) => Array.isArray(value) ? value : [value]).map(({edition}) => edition), ['dvd', 'streaming']);
+});
+
+test('only explicit school-age or under-18 text triggers review', () => {
+  for (const wording of ['中学生', '未滿18']) {
+    const {facts, review} = mapPage('ABF-382', parseSavedPage(saved('ABF-382').replace('作品紹介。', wording)));
+    assert.equal(review, true);
+    for (const field of ['title_ja', 'synopsis', 'tags']) assert.equal(facts[field], undefined);
+  }
 });
 
 test('same existing value is not duplicated, including a streaming edition inside an array', () => {

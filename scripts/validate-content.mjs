@@ -200,6 +200,16 @@ for (let index = 0; index < approvedReviews.length; index += 1) {
 
 const reviewDirectory = new URL('content/reviews/', root);
 const reviewFiles = (await readdir(reviewDirectory)).filter((name) => name.endsWith('.md'));
+for (const [directory, files] of [
+  ['content/reviews/', reviewFiles],
+  ['data/search-content/', (await readdir(new URL('data/search-content/', root))).filter((name) => name.endsWith('.json'))],
+]) {
+  for (const file of files) {
+    if ((await readFile(new URL(`${directory}${file}`, root), 'utf8')).includes('題供')) {
+      blockers.push({id: file.replace(/\.(?:md|json)$/u, ''), code: 'INTERNAL_TIGONG_COPY', detail: `${directory}${file}`});
+    }
+  }
+}
 const searchIndex = JSON.parse(await readFile(new URL('data/search-index-v1.json', root), 'utf8'));
 for (const movie of searchIndex.movies ?? []) {
   if (excludedIds().has(movie.card?.catalog_code?.toUpperCase())) blockers.push({id: movie.card.catalog_code, code: 'EXCLUDED_SEARCH_INDEX'});
