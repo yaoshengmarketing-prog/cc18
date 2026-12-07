@@ -21,6 +21,8 @@ series: ""
 sourceUrl: https://cc18.tv/player.php?uuid=oSdpvxjGzfm&cat=19
 sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/oSdpvxjGzfm-800.jpg?v=1794055049
+heroUrl: /media/works/2026/11/FWAY-107/hero-v2.jpg
+videoUrl: /media/works/2026/11/FWAY-107/vertical-v1.mp4
 shortReview: "FWAY-107 的來源簡介以蒼井すず的清純形象和外觀吸引力介紹作品；本站收錄的 SPONE-001 則從出道及長野到東京的背景切入。兩者適合不同的選片需求，公開資料不足以比較實際呈現。"
 editorialAngle: "以同演員兩部作品的公開簡介，區分外觀形象企劃與出道敘事；同時釐清三種日期紀錄和配信版片長。"
 sourceTags:
@@ -43,7 +45,8 @@ canonicalTagIds:
 editorialTagIds:
   - story
 status: published
-videoStatus: pending
+imageStatus: rendered
+videoStatus: rendered
 featured: false
 ---
 
