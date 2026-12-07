@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-366",
+  "review_sha256": "22a458c8ad8d91cfd7f47d9f81c8a355946af9b571e185e8e781be5ebe1b30ef",
+  "selected_thesis": "本作的公開設定從夫妻經營的小美髮店遭常客投訴開始，妻子因擔心負面評論危及店面而前往道歉，並面對無理的性要求。這與 DVMM-461 的舊識重逢、LOCK-019 的服務預約不同；選片關鍵是讀者是否接受投訴與經營壓力構成的脅迫情境。",
+  "title_basis": {
+    "performer": "三木環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三木環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三木環奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從小店面對常客投訴的經營壓力切入，對照三木環奈其他作品的人物關係起點，說明脅迫題材的選片取捨。",
+    "source_keywords": [
+      "三木環奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明夫妻經營社區美髮店，常客因髮型提出投訴，妻子擔心負面評論而前往道歉。",
+      "supports": "本作的衝突起點是店家經營壓力與顧客投訴。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題寫明妻子被迫接受無理的性要求。",
+      "supports": "選片時應明確提示非自願與脅迫設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-461 的來源快照以按摩師和初戀對象重逢為前提；LOCK-019 以出差期間預約外送陪酒服務為前提。",
+      "supports": "同演員作品可依人物原本的關係與相遇原因區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-11-10、官方配信開始日 2026-11-06、配信版 121 分鐘。",
+      "supports": "日期類型與片長版本須分別標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論妻子的實際反應、演出效果或影片段落。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不依番號推定系列順序或前後作。",
+    "不以宣傳文案推論成片品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}

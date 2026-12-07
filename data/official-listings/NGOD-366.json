@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-366",
+  "checked_at": "2026-12-07",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "卍GROUP",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=ngod00366",
+    "checked_at": "2026-12-07"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ngod00366",
+      "checked_at": "2026-12-07",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=gYJLh5YrK2s&cat=19",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-07"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-07"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DVMM-461",
+      "title": "按摩師與初戀對象重逢，如何選這部作品",
+      "path": "/works/dvmm-461/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "LOCK-019",
+      "title": "從預約服務到同事加入：這部作品怎麼選？",
+      "path": "/works/lock-019/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "MARN-007",
+      "title": "MARN-007｜三木環奈的自然感，為什麼要與成熟氣質擺在一起？",
+      "path": "/works/marn-007/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "PPPE-440",
+      "title": "PPPE-440｜繼父與繼女同住的家庭衝突",
+      "path": "/works/pppe-440/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-07"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-07"
+  }
+}
