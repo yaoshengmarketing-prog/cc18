@@ -402,6 +402,13 @@
 - **現在怎麼擋：** 判斷改放在 `src/lib/outbound-link-policy.mjs`：只有付費／推廣連結才必須 sponsored，判斷依據是網域清單（cc18.tv 推廣目的站、DMM 聯盟轉址、A8、AccessTrade、ValueCommerce 等）、網址上的聯盟參數（af_id、a8mat 等），或標籤 `data-link-role="affiliate|promo|paid"`。經紀公司、片商、官方、媒體等資料來源連結不必 sponsored。連結掛上 `data-link-role="source"` 也不能讓付費網域或帶聯盟參數的連結免檢。檢查不是關掉，是分類。測試 `tests/outbound-link-policy.test.mjs`（`npm run outbound-links:test`，已接入 validate 與 CI）涵蓋：誤判的經紀公司連結要過、真正付費但沒 sponsored 的要擋、改標成 source 也要擋。CI 也新增 `npm run encyclopedia:postbuild` 步驟。
 - **還缺什麼：** 付費網域清單是人工維護；新增聯盟或推廣夥伴時，要把網域加進 `outbound-link-policy.mjs`，或在連結上標 `data-link-role="affiliate"`。生圖餘額不足不在這個修法範圍，站主決定是否加值。
 
+### 55. 「題供」漏過寫稿禁詞，FWAY-107 首次發布即帶錯字
+
+- **發生什麼：** 2026-12-07 FWAY-107 的第一次發布 commit `f858eb3c`，正文已寫「題供的來源檔」；同次保存的 `data/editorial-briefs/FWAY-107.json` 也有同句。後來 retry-media commit `a26e5a9d` 只加媒體欄並更新 hash，沒有重寫或恢復這句。全站搜尋只在 FWAY-107 的已發布正文發現此字；briefs 另有約 24 份含此字。
+- **根本原因：** 寫稿提示與 `selection-gate.mjs` 只禁「依題供」，沒有禁單獨的「題供」。現有 `tests/typo-tigong.test.mjs` 只在 `workflow:test` 執行；CI 與發布前 `content:validate` 均未跑它，讓 editorial brief 中的字面進入首次發布正文。
+- **現在怎麼擋：** `local-codex-run.mjs` 與 `selection-gate.mjs` 加入單獨「題供」；`scripts/validate-content.mjs` 對所有 review markdown 和 search-content JSON 加 `INTERNAL_TIGONG_COPY` blocker，發布前與 CI 的 `content:validate` 都會擋。CI 另直接跑 `tests/typo-tigong.test.mjs`，`tests/ops-pitfalls.test.mjs` 鎖定本條與接線。FWAY-107 正文只把「題」改成「提」，同步更新審核 hash。
+- **還缺什麼：** `data/editorial-briefs/` 的歷史檔及少數 `data/review-quality/` 內部 signal 仍有「題供」；本包不批次改寫歷史編輯資料，後續若重用 brief，仍須由寫稿閘門及發布前檢查把關。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
