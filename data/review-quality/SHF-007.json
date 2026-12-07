@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SHF-007",
+  "review_sha256": "679fc55f13067debe5e920509e1b7199ffaa198658df0f81a78bb441dcd17999",
+  "selected_thesis": "來源標題偏重外貌形容；真正能幫助選片的是簡介寫明的秘密關係與久別重逢。現有資料不足以比較同演員或同系列作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "78",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "最高の愛人と、最高の中出し性交。",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "78",
+    "presentation_feature": "最高の愛人と、最高の中出し性交。",
+    "editorial_judgment": "以來源簡介中的人物關係回答選片問題，並清楚標出官方資料與比較材料的缺口。",
+    "source_keywords": [
+      "78",
+      "最高の愛人と、最高の中出し性交。",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱七實在美容沙龍櫃檯工作，與年長已婚男性有秘密關係，兩人久別重逢後在旅館見面。",
+      "supports": "本作可依職業背景、秘密關係及重逢前提辨認題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題著重外貌與氣質形容，簡介另提供人物關係。",
+      "supports": "選片時可優先看簡介的具體設定，不由宣傳形容推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-11-05；官方發售日、配信開始日與各版本片長尚無紀錄。",
+      "supports": "日期類型與版本資訊須分開標示，不能互相代用。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將簡介中的角色名七實當作已核對的演員署名。",
+    "未把來源檔日期稱為官方發售日或配信開始日。",
+    "未推定片商、導演、官方系列、前後作、片長、評價或影片章節。",
+    "未依來源標題的形容判斷實際演出或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
