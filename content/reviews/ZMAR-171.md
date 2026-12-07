@@ -21,6 +21,8 @@ series: "まるっと！"
 sourceUrl: https://cc18.tv/player.php?uuid=XRCulAug15&cat=19
 sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/XRCulAug15-800.jpg?v=1793932686
+heroUrl: /media/works/2026/11/ZMAR-171/hero-v4.jpg
+videoUrl: /media/works/2026/11/ZMAR-171/vertical-v1.mp4
 shortReview: "來源簡介稱本作完整收錄兩部作品，設定分別涉及繼父與褲襪，以及為沒有性經驗的男性提供引導。想集中看單一女僕角色或五種情境企劃，可對照本站同演員評析。"
 editorialAngle: "以兩部作品的具體設定和本站同演員作品對照，說明這部合輯適合哪種選片需求。"
 sourceTags:
@@ -50,7 +52,8 @@ canonicalTagIds:
 editorialTagIds:
   - story
 status: published
-videoStatus: pending
+imageStatus: rendered
+videoStatus: rendered
 featured: false
 ---
 
