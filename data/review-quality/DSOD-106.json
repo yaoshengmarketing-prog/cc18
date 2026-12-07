@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-106",
+  "review_sha256": "90b95a06275bb63c388353fdc419110b2bd4f4251f875f9221be006fa1e2edb1",
+  "selected_thesis": "本作可辨識的選片重點是：港區女性的體面形象被放進垃圾房間，來源簡介再以付費者的貶抑與支配語氣推動情境。偏好這類不對等設定的讀者有明確線索；想避開羞辱或強迫意味的讀者也能據此排除。",
+  "title_basis": {
+    "performer": "栗山莉緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "栗山莉緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "栗山莉緒",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以場景反差和付費關係中的權力不對等，說明本作的題材界線與版本資料。",
+    "source_keywords": [
+      "栗山莉緒",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方題名與本站來源簡介都以垃圾房間作為場景，來源簡介另寫出付費者的貶抑語氣。",
+      "supports": "選片判斷應聚焦場景反差及不對等人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列發售日、DVD 版片長及導演；系列欄未列。",
+      "supports": "可分別交代官方發售資料、導演及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "可區分配信資料與 DVD 版資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他已發布的同演員評析頁。",
+      "supports": "目前無法建立有根據的同演員站內作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不以宣傳文案判斷成片品質或演出表現。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不推定官方系列、前後作或影片章節。",
+    "不引用尚無紀錄的 FANZA 評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
