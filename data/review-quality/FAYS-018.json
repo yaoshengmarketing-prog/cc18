@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FAYS-018",
+  "review_sha256": "de001c2d57daef1c07d6f873b7f1eabf342cc91314825c7b81b45d9d75ec8016",
+  "selected_thesis": "來源簡介把芭蕾舞訓練與追求美感連到成人作品出道，提供了比「出道作」標籤更具體的企劃起點；這仍是宣傳設定，不能證實人物經歷或成片表現。",
+  "title_basis": {
+    "performer": "樹ノ宮怜衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "樹ノ宮怜衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "美之探求者",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "樹ノ宮怜衣",
+    "presentation_feature": "美之探求者",
+    "editorial_judgment": "區分來源宣傳中的芭蕾舞者身分、出道標籤與已核實的作品資料，讓讀者知道這項設定能支持哪些選片判斷。",
+    "source_keywords": [
+      "樹ノ宮怜衣",
+      "美之探求者",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題及簡介以芭蕾舞者、訓練與美感追求作為出道企劃的起點。",
+      "supports": "可將芭蕾舞設定作為選片線索，但不能當作已核實的人物經歷或影片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「出道作」，來源簡介另外描述芭蕾舞者身分。",
+      "supports": "簡介提供的企劃背景比單一出道標籤具體；標籤本身無法證明官方出道紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-07 的官方資料核對紀錄沒有取得日期、片長、導演、系列、評價或章節資料；同演員已發布評析掃描結果為空。",
+      "supports": "相關欄位須明寫尚無紀錄，且不能建立同演員作品或前後作比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "樹ノ宮怜衣的實際獲獎、職業與出道經歷",
+    "影片中的舞蹈、畫面、聲音、台詞與演出效果",
+    "官方發售日、配信開始日及任何版本片長",
+    "導演、官方系列、前後作、FANZA 評價與章節安排"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
