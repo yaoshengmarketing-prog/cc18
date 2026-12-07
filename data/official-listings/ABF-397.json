@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "id": "ABF-397",
+  "checked_at": "2026-12-07",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=zzqNWwh3S1t&cat=19",
+      "checked_at": "2026-12-07",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-07"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-07"
+  },
+  "same_actress_on_site": [],
+  "japan_ip": {
+    "id": "ABF-397",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-07",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}
