@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FWAY-107",
+  "review_sha256": "cd6b936d48166fff2afdeeac2dba7ba8385b6aa9fe89b49f5d9a20e53ce83b8a",
+  "selected_thesis": "想按蒼井すず的外觀企劃與公開形象挑片，可先看本作；想看以出道與赴東京為敘述起點的作品，可對照 SPONE-001。這是簡介設定的差別，不能據此判斷成片表現。",
+  "title_basis": {
+    "performer": "蒼井すず",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "蒼井すず",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "清純是種才能",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "蒼井すず",
+    "presentation_feature": "清純是種才能",
+    "editorial_judgment": "以同演員兩部作品的公開簡介，區分外觀形象企劃與出道敘事；同時釐清三種日期紀錄和配信版片長。",
+    "source_keywords": [
+      "蒼井すず",
+      "清純是種才能",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以「清純」與外觀吸引力作為介紹重點，來源標籤含泳裝、性感內衣及印象寫真。",
+      "supports": "本作適合優先按形象與服裝線索挑片的讀者；標籤不能證明實際畫面安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SPONE-001 的來源簡介以出道、從長野到東京及首次拍攝為敘述起點；本站已有其已發布評析。",
+      "supports": "兩部同演員作品可比較公開設定，並提供站內選片連結。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-11-10、官方配信開始日 2026-11-06、配信版片長 103 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未依來源宣傳語斷言蒼井すず日後的職涯或本作的成片品質。",
+    "未推定導演、官方系列、前後作、影片章節或實際演出細節。",
+    "未把來源標題中的「蒼井鈴」升為人物主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}

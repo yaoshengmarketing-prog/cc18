@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "movie_id": "FWAY-107",
+  "generated_at": "2026-12-07T07:44:14.340Z",
+  "source_snapshot_hash": "sha256:247f70f766ab0e91cd0aed237dc8e9c8183f782c22a123dfebaa49db58a78965",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看以清純形象、泳裝與內衣為公開線索的作品，可選本作；想看以出道及赴東京背景起筆的介紹，可對照 SPONE-001。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作來源簡介著重蒼井すず的清純形象與外觀吸引力。",
+      "來源標籤列有泳裝、性感內衣與印象寫真。",
+      "SPONE-001 的來源簡介以出道及從長野到東京為起點。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先按蒼井すず的形象與服裝線索篩選作品的讀者。",
+      "想比較同演員作品如何用不同公開設定介紹她的讀者。"
+    ],
+    "not_for": [
+      "主要想讀出道經過設定的讀者；SPONE-001 的來源簡介更直接。",
+      "必須先有官方章節表或可核對評價才決定的讀者；本作這兩項尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SPONE-001",
+      "relation_type": "same_performer",
+      "reason": "同樣由蒼井すず出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "蒼井すず"
+      ],
+      "contrast_signals": [
+        "新人NO.1 STYLE",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與站內同演員出道作的公開設定有何差別？",
+    "為何資料中有兩個相同日期及另一個發售日？",
+    "目前能核對哪個版本的片長與哪些正版連結？"
+  ]
+}
