@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-370",
+  "review_sha256": "c4c85dc90840a290cafc665ba00ef525d7f362b9f71bf4a3ffe43ad10db34ff0",
+  "selected_thesis": "本作的選片線索是招募室友時發生差錯，讓原本不相識的男女開始共住；同演員的 ROYD-359 則以既有同居關係受到外人介入為前提。",
+  "title_basis": {
+    "performer": "木下日葵（花澤日葵）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "木下日葵（花澤日葵）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "室友竟然是女生",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ルームメイトはまさかの…（ROYAL）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "木下日葵（花澤日葵）",
+    "presentation_feature": "室友竟然是女生",
+    "editorial_judgment": "以人物原有關係為選片分界：本作從室友招募失誤開始，ROYD-359 從已有同居女友的住處遭人闖入開始。",
+    "source_keywords": [
+      "木下日葵（花澤日葵）",
+      "室友竟然是女生",
+      "ルームメイトはまさかの…（ROYAL）",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明網路招募室友出錯，招來女性室友，兩人開始共住。",
+      "supports": "本作的人物關係起點是新室友入住。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-359 的來源快照寫明男主角已有同居女友，女友出差期間另一人闖入住處。",
+      "supports": "兩作都涉及共居空間，但原有伴侶關係不同，可據此選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日 2026-11-10、官方配信開始日 2026-11-06，以及配信版片長 139 分鐘。",
+      "supports": "日期須按類型區分，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的官方資料列導演こういちダビッドソン、系列ルームメイトはまさかの…（ROYAL），但未提供官方前後作順序、評分或章節表。",
+      "supports": "可交代製作資料與尚無紀錄的欄位，不推定系列順序或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源宣傳詞當成實際演出或成片品質。",
+    "未推定系列前後作、DVD 或 Blu-ray 片長、FANZA 評分與影片章節。",
+    "未從官方日文署名推造新的中文姓名。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-06T16:00:00.000Z"
+}
