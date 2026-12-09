@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "TSDS-43126",
+  "review_sha256": "54440083b56bdf35766bc5d59163d6cceb62e9ec4b167d2d07779b5b7c336a1e",
+  "selected_thesis": "來源題名指向「美尻之國」，標籤另列「巨乳」「印象寫真」與「720p」；這些足以供題材初篩，尚不足以判斷人物關係、情節或影片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "栗原紅葉",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "巨乳",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "印象寫真",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "栗原紅葉",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "分辨題名所指的外觀主題、來源標籤所指的類型與規格，以及目前無法核實的作品內容。",
+    "source_keywords": [
+      "栗原紅葉",
+      "高畫質",
+      "巨乳",
+      "印象寫真"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔題名為「栗原紅葉 美尻之國」，描述與題名相同。",
+      "supports": "可辨認「美尻之國」這個題名線索；描述沒有提供可另行核對的情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔標籤為「巨乳」「印象寫真」「720p」。",
+      "supports": "可按外觀主題、作品類型及畫質標籤初步篩選，不能由標籤推斷影片呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料僅保留來源檔日期 2026-11-08；官方日期、片長及演員署名均無可用紀錄。",
+      "supports": "日期須保留來源檔類型，版本與人物比較暫無依據。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把題名中的「栗原紅葉」升為已核准的演員主要名稱。",
+    "不把來源檔日期稱為官方發售日或配信開始日。",
+    "不推測影片情節、分段、演出、片長或評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
