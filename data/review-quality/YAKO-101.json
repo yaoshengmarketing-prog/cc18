@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "YAKO-101",
+  "review_sha256": "52ffdbb08d5308f61e3d293b8beb13f13f539da18419a96c3e4c22fee4e750d6",
+  "selected_thesis": "標題提供交友軟體相識的起點，但簡介主要介紹素人與體態題材；想找這類企劃的讀者有明確線索，想先確認完整交往故事的讀者則缺乏足夠資料。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "與在APP上相遇",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "與在APP上相遇",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "分開閱讀標題中的相識起點與簡介中的企劃重點，協助讀者判斷自己要找的是人物關係，還是素人題材。",
+    "source_keywords": [
+      "與在APP上相遇",
+      "素人企劃",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔標題與簡介快照",
+      "supports": "標題提出交友軟體相識；簡介集中描述素人、纖細體態與四場成人內容的宣傳安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料摘要",
+      "supports": "官方發售日與官方配信開始日均為 2026-11-12，配信版片長為 199 分鐘，片商為 MERCURY（マーキュリー），廠牌為新宿UNDERGROUND。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方欄位與本站已發布評析掃描結果",
+      "supports": "導演尚無紀錄、官方系列欄未列；沒有可核對的演員署名，也沒有找到其他已發布的同演員評析頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的稱呼當作已核實的人物年齡或演員身分。",
+    "不把簡介所稱的四場內容寫成官方章節表或實際觀看紀錄。",
+    "不推論作品品質、演員經歷、前後作或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
