@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-461",
+  "review_sha256": "5fb11badd01759f45db167a97dd88ae2adfdbd9ba01c7296252b2fb0f1266976",
+  "selected_thesis": "SNOS-461 的公開文案以瀨戶環奈在多種工作行程間遭遇突襲拍攝為企劃前提；SNOS-313 則以訪談和多主題安排為重點。讀者可依想看的企劃設定選擇，不能據文案判斷實際呈現品質。",
+  "title_basis": {
+    "performer": "瀨戶環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "瀨戶環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "YouTube拍攝",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "瀨戶環奈",
+    "presentation_feature": "YouTube拍攝",
+    "editorial_judgment": "比較同演員兩部作品的企劃起點，並釐清三種日期與各版本片長。",
+    "source_keywords": [
+      "瀨戶環奈",
+      "YouTube拍攝",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "SNOS-461 來源標題、簡介與已核對的片商資料",
+      "supports": "瀨戶環奈是本作演員；公開文案以 YouTube 拍攝、粉絲活動和寫真外拍之間的突襲拍攝為設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-313 來源簡介與本站已發布評析掃描結果",
+      "supports": "SNOS-313 同樣由瀨戶環奈演出，來源重點是訪談及多主題企劃，且本站已有可連結的評析頁。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁及 FANZA 公開前端資料",
+      "supports": "官方發售日、配信開始日及 DVD、Blu-ray、配信版片長分屬不同欄位，應各按類型和版本標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方作品與商品資料核對紀錄",
+      "supports": "導演列為 TAKE-D，官方頁未列系列；FANZA 評價分數與官方章節表尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳文案中的反應描述寫成已觀看的畫面或演出評價。",
+    "不從番號、同演員或同片商關係推定官方系列及前後作。",
+    "不推測 FANZA 評分、評論、章節安排或演員私人經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
