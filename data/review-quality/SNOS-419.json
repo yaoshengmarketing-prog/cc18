@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-419",
+  "review_sha256": "d7ea571d29ceb64e6f23d915b1c31ed2af437cd14db7d29e2346895f9f7e52a5",
+  "selected_thesis": "本作的選片線索是已婚導師、兼顧演藝工作的教え子，以及學校、事務所和婚姻之間的關係衝突；制服標籤不足以說明這個前提。",
+  "title_basis": {
+    "performer": "紫堂留衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "紫堂留衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "對學校",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "偶像設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "紫堂留衣",
+    "presentation_feature": "對學校",
+    "editorial_judgment": "以三種關係的具體設定解讀作品，再把不同日期與版本資料分開核對。",
+    "source_keywords": [
+      "紫堂留衣",
+      "對學校",
+      "學生設定",
+      "偶像設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文標題明列學校、事務所與妻子；來源簡介交代已婚導師與兼顧演藝工作的教え子。",
+      "supports": "三重關係是比單一制服標籤更具體的選片依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 已核對資料分別記錄實體版和配信版資訊。",
+      "supports": "日期與片長須依類型和版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；本站已發布評析掃描未找到其他同演員作品。",
+      "supports": "目前無法建立同系列或站內同演員作品的具體對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論演員真實經歷、角色年齡或成片表現。",
+    "不依番號推定前後作，也不建立未列出的官方系列。",
+    "不編造 FANZA 評分、評論、章節或觀看細節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

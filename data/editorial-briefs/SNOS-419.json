@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-419",
+  "generated_at": "2026-12-09T03:22:17.785Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-419.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "對學校",
+    "premise": "作品以「對學校」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「對學校」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "對學校",
+      "事務所與妻子的三重背德",
+      "兼顧辣妹偶像與學業的學生",
+      "紫堂留衣"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "學生妹"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作所說的「三重背德」具體牽涉哪些關係，為何比「制服」標籤更能幫助選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS419",
+      "supports": "官方日文標題列出學校、事務所與妻子三重關係；作品頁列出演員、導演、發售日及實體版本片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=iwQNwQErTd4&cat=19",
+      "supports": "本站來源檔的中文標題、簡介、標籤及日期原值；簡介以已婚導師與兼顧演藝工作的教え子作為人物設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料列出配信開始日、配信版片長與廠牌標籤。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/860136",
+      "supports": "片商官方人物頁可核對日文演員署名。"
+    }
+  ],
+  "angle_candidates": [
+    "從學校、演藝事務所與婚姻三種關係，辨認本作的劇情前提。",
+    "分清發售、配信與來源檔日期，以及實體版和配信版的片長。",
+    "偶像設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是已婚導師、兼顧演藝工作的教え子，以及學校、事務所和婚姻之間的關係衝突；制服標籤不足以說明這個前提。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "紫堂留衣",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "對學校",
+      "source_field": "title"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "偶像設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "紫堂留衣｜校園與演藝身分交錯的關係設定",
+  "display_short_title": "紫堂留衣的三重關係設定",
+  "title": "從三重關係讀懂這部作品的選片重點",
+  "seo_title": "SNOS-419 紫堂留衣｜校園、事務所與婚姻關係選片評析",
+  "social_title": "紫堂留衣這部作品，重點是三種關係如何交錯",
+  "short_review": "公開標題與簡介將已婚導師、兼顧演藝工作的教え子，以及學校、事務所和婚姻關係放在同一設定中。想按人物身分與關係衝突選片，可先看本作；若只想依制服造型或實際片段挑選，現有文字資料無法回答。",
+  "editorial_angle": "以三種關係的具體設定解讀作品，再把不同日期與版本資料分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文標題明列學校、事務所與妻子；來源簡介交代已婚導師與兼顧演藝工作的教え子。",
+      "supports": "三重關係是比單一制服標籤更具體的選片依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 已核對資料分別記錄實體版和配信版資訊。",
+      "supports": "日期與片長須依類型和版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；本站已發布評析掃描未找到其他同演員作品。",
+      "supports": "目前無法建立同系列或站內同演員作品的具體對照。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推論演員真實經歷、角色年齡或成片表現。",
+    "不依番號推定前後作，也不建立未列出的官方系列。",
+    "不編造 FANZA 評分、評論、章節或觀看細節。"
+  ],
+  "decision_guide": {
+    "thesis": "若想看校園風格中的師生關係如何與演藝工作、既有婚姻形成衝突，本作的公開設定有明確線索。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方標題以學校、事務所和妻子概括三種關係。",
+      "來源簡介設定一方是已婚導師，另一方兼顧演藝工作與學業。",
+      "來源標籤列有制服，但沒有交代上述關係如何展開。"
+    ],
+    "audience_for": [
+      "偏好先看人物身分與關係衝突，再決定是否選片的讀者。",
+      "想找兼具校園風格、演藝工作與婚姻界線設定的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸師生權力關係或婚外情題材的讀者。",
+      "需要官方章節表或已核對評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "三重關係各指什麼？",
+      "三種日期與不同版本片長應如何區分？",
+      "本站是否有其他同演員評析、官方評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看人物關係，再看標籤",
+      "body": "SNOS-419 由 S1 Style 推出，本站核准的繁中顯示名為紫堂留衣；片商官方日文署名是紫堂るい。S1 官方日文標題把學校、事務所與妻子並列為三重關係。本站來源簡介進一步設定：敘事者是已婚導師，另一名角色兼顧演藝工作與學業。兩人的身分牽動校園、工作與婚姻界線，這是讀者事前能辨認的劇情前提。來源標籤雖列「制服」「偶像‧藝人」「不倫」，單看制服並不能說明已婚身分或演藝工作的作用。這些文字提供的是選片方向，不能據此判斷成片品質。"
+    },
+    {
+      "heading": "三重設定帶來什麼選擇",
+      "body": "背景問題是：這部作品與只標示制服的校園風格題材有何可核對的差別？答案在公開標題與來源簡介所交代的人物關係。校園風格只是場景線索；本作另把演藝事務所與既有婚姻放進關係衝突。想看多重身分帶來的界線問題，這些設定比服裝標籤更有參考價值；不想接觸師生權力關係或婚外情題材的讀者，也能據此避開。官方章節表尚無紀錄，因此無法把這三種關係寫成影片的固定分段。"
+    },
+    {
+      "heading": "日期、版本與作品關係",
+      "body": "S1 官方發售日為 2026 年 11 月 10 日。FANZA 官方配信開始日為 2026 年 11 月 6 日。本站來源檔日期原值為 2026 年 11 月 6 日，來源檔日期類型尚未核實；即使與配信開始日同日，仍是兩筆不同性質的紀錄。\nS1 官方作品頁記錄 DVD 版 140 分鐘。\nS1 官方作品頁記錄 Blu-ray 版 140 分鐘。\nFANZA 配信版為 141 分鐘，見[配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00419)。\n配信版與兩種實體版的紀錄相差 1 分鐘；現有資料未說明差異原因。DVD 品番為 SNOS419、Blu-ray 品番為 9SNOS419，FANZA 品番為 snos00419。官方導演欄列イナバール，官方系列欄未列；可核對的前作與後作尚無紀錄。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可據以建立的站內同演員選片比較。"
+    },
+    {
+      "heading": "正版資料與核對範圍",
+      "body": "正版資訊可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS419)、[S1 官方女優頁](https://s1s1s1.com/actress/detail/860136)及前述 FANZA 配信版商品頁。S1 作品頁另提供兩個 FANZA 實體商品連結：[DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos419/)與[Blu-ray 品番對應商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos419/)；本次未打開這兩個商品頁，不引用其頁面欄位。本站[來源頁](https://cc18.tv/player.php?uuid=iwQNwQErTd4&cat=19)供核對來源檔，不是片商官網。片商資料與 FANZA 公開資料於 2026 年 12 月 9 日核對；FANZA 評價分數及評論尚無紀錄。本次沒有觀看影片內容，以上判斷僅依已核對的公開資料。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個日期？答：2026 年 11 月 10 日是 S1 官方發售日，2026 年 11 月 6 日是 FANZA 官方配信開始日；本站來源檔也記 2026 年 11 月 6 日，但來源檔日期類型尚未核實。\n問：不同版本的片長為何不一樣？答：S1 記錄 DVD 版 140 分鐘，Blu-ray 版也是 140 分鐘。FANZA 記錄配信版 141 分鐘，差異原因尚無紀錄。\n問：能先參考同演員評析、官方評價或章節表嗎？答：本站目前沒有其他已發布的同演員評析頁；FANZA 評價分數、評論及官方章節表也尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "f6b587eafe09a52d5e91fb50588281c0cd060235e09971e0c0e609b77547d13f",
+    "response_sha256": "c93a1d5cec6a6cb92c06ce9ceecf41326a1d6db46a87ad700c0fd902c0cc2970",
+    "research_input_sha256": "bd04fb564ed1da322de7922f25830357aca8402f72ca7af63e0a9099afb509ea",
+    "official_facts_sha256": "88b98191dfb7f579d164bc6e252843facb3a51221d100cfc8ff350138c02455c",
+    "official_listings_sha256": "3990fa7c3aa2593e705c208f9c85ca2f2a9ecd5e0e6680e61ae3e3bc509e8f51",
+    "related_source_ids": []
+  }
+}
