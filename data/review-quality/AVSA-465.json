@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "AVSA-465",
+  "review_sha256": "f723162c22728510fc1011162313d6e02742134efdb53cf7d24bcb792c098b79",
+  "selected_thesis": "本作以咖啡廳場景、主觀視角與言語引導作為公開設定；AVSA-456 則以公寓房間及多名男性受管控的情境為核心。兩者適合依想看的場景與人物關係區分。",
+  "title_basis": {
+    "performer": "北野未奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北野未奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用場景與控制關係的具體差異，協助讀者在北野未奈的站內作品之間選片。",
+    "source_keywords": [
+      "北野未奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄咖啡廳、主觀視角及言語引導設定。",
+      "supports": "本作適合想按這組場景與企劃線索挑片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "AVSA-456 的已提供來源簡介記錄公寓房間與多名男性受管控的設定。",
+      "supports": "兩部同演員作品可按場景及人物關係作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 官方資料分列發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型保留，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推定官方系列、前後作、章節或 FANZA 評價。",
+    "未根據公開文案推論實際畫面、聲音、演出或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
