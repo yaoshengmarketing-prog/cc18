@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "id": "OFTR-020",
+  "generated_at": "2026-12-09T09:45:25.870Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/OFTR-020.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "絕對領域學園",
+    "premise": "作品以「絕對領域學園」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「絕對領域學園」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "絕對領域學園",
+      "轉學後內褲邊緣",
+      "制服",
+      "處男",
+      "露內褲"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "只看「過膝襪」標籤，會漏掉本作哪些影響選片的設定？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=e_gS6zOrD3D&cat=19",
+      "supports": "所提供的來源快照記錄了轉入校園風格場域、唯一男性角色、五位女性角色與多個場景的宣傳設定；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方摘要記錄發售日、配信開始日、配信版片長、片商、導演及系列欄狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1oftr00020",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "從服裝標籤之外，辨認轉入設定與五人群像。",
+    "分清官方發售日、配信開始日與來源檔日期。",
+    "720p的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是「唯一男性角色轉入後面對五人群像」的校園風格設定；過膝襪標籤只涵蓋造型，無法說明人物配置與場景範圍。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "絕對領域學園",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "HD",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "絕對領域校園風格群像",
+  "display_short_title": "絕對領域群像",
+  "title": "過膝襪標籤之外，還要看五人群像設定",
+  "seo_title": "OFTR-020 選片評析｜絕對領域與五人群像",
+  "social_title": "絕對領域校園風格作品：從人物配置挑片",
+  "short_review": "來源簡介以健太轉入校園風格場域、成為唯一男性角色為起點，並列出五位女性角色。想找多人角色與多個場景的設定，可比只看過膝襪標籤更準確地辨認本作。",
+  "editorial_angle": "用來源簡介補足造型標籤未說明的人物配置，並分列三種日期與配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有制服、校園物語與過膝襪；簡介另寫健太轉入後是唯一男性角色，並提到五位女性角色。",
+      "supports": "服裝標籤不足以概括本作的人物配置，選片時應一併看群像設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期應按類型分開，片長應標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演しすてま，系列欄未列；評價分數與章節表尚無紀錄。",
+      "supports": "可以提供已核對的製作資料，但不能推定系列、口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷",
+    "與其他作品的官方系列或前後作關係",
+    "未核對的實體版本片長、評分、評論與章節",
+    "觀看後的畫面、聲音、節奏及表演判斷"
+  ],
+  "decision_guide": {
+    "thesis": "想按人物配置挑片，可看本作的唯一男性角色與五人群像設定；若只想找單一人物關係，現有簡介不足以把本作歸入那一類。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以健太轉入校園風格場域作為故事起點。",
+      "來源簡介列出五位女性角色，並提及多個場景。",
+      "過膝襪與制服標籤說明造型方向，未涵蓋人物配置。"
+    ],
+    "audience_for": [
+      "想找校園風格、制服造型與多人角色設定交會的讀者。",
+      "選片時重視人物配置，想知道造型標籤以外還有哪些公開設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好事前能確認單一固定人物關係的讀者；來源簡介把重點放在五人群像。",
+      "需要官方章節表或既有評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "過膝襪標籤之外，來源簡介還提供什麼設定？",
+      "三種日期各代表什麼？",
+      "目前能核對哪個版本的片長與正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "標籤之外的人物配置",
+      "body": "OFTR-020 的來源簡介以健太轉入校園風格場域、成為其中唯一男性角色為起點，並列出五位女性角色。來源標籤「制服」「校園物語」「過膝襪」能指出服裝與題材方向，卻沒有說明這種人物配置。簡介還提及多個場景；這是公開文案的設定範圍，並非已核對的影片章節。若你想按多人角色與造型共同挑片，本作有明確線索；若要找集中於單一固定關係的作品，不能只憑相同服裝標籤認定本作符合。演員的官方署名與已核准繁中顯示名均尚無紀錄，因此不從標題推定演員身分。目前本站沒有其他已發布的同演員評析頁可供連結比較。"
+    },
+    {
+      "heading": "日期、版本與製作資料",
+      "body": "已核對資料列官方發售日為 2026 年 11 月 19 日，官方配信開始日為 2026 年 11 月 12 日。本站來源檔日期也記為 2026 年 11 月 12 日，但來源檔日期類型尚未核實；相同日期仍須各自保留，不能互相改稱。配信版片長為 177 分鐘。DVD 版與 Blu-ray 版片長尚無紀錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1oftr00020)對應的 FANZA 品番為 1oftr00020。官方資料列片商為オフサイドトラップ、導演為しすてま；官方系列欄未列，標籤／廠牌尚無紀錄，可核對的前後作也尚無紀錄。官方公開簡介與官方章節表尚無紀錄；上述題材判讀依所提供的來源簡介，不將其當成已讀的片商官網文案。"
+    },
+    {
+      "heading": "適合誰，以及正版資料從哪裡看",
+      "body": "本作較適合先用校園風格、制服與多人角色設定篩選的讀者。來源簡介同時給出造型和人物配置，能回答「這是否為五人群像」；它不能回答各角色實際占比或成片節奏。若你需要先看到官方章節安排，或想依既有觀眾口碑選片，目前資料無法支持這種判斷。FANZA 評價分數與評論尚無紀錄。\n目前提供且已核對的正版外連是上方的 FANZA 配信版商品頁；片商作品頁及 FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=e_gS6zOrD3D&cat=19)用於對照來源檔，並非片商官網。本段官方欄位依 FANZA 公開前端資料核對，核對日為 2026 年 12 月 9 日；題材依所提供的來源快照整理。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼 11 月 12 日與 11 月 19 日都出現？**11 月 12 日是官方配信開始日，也恰好是本站來源檔記錄的日期，但來源檔日期類型尚未核實；11 月 19 日另為官方發售日。\n\n**有其他同演員作品可以比較嗎？**演員署名尚無紀錄，程式掃描目前也沒有找到其他已發布的同演員評析頁，不能憑作品標題補列番號。\n\n**能按評價或章節挑選嗎？**FANZA 分數、評論與官方章節表目前均尚無紀錄；可先依來源簡介確認五人群像與造型設定。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ecfb63a70d02f03b0b193c3b2f9208b1e604a14f956d1bf231274c3dc5c4651f",
+    "response_sha256": "7f9b339eee2be011c73ee08d194ab7277e7df366f186b645e6c891af1f82df2d",
+    "research_input_sha256": "79356c013e121570e4f136cc7a4119ce093d30ec39d8daaeef175cf22a3d076e",
+    "official_facts_sha256": "8b60450d9abe3d4bf399050543bc13049863e9599837cb2720f6fb3115edfefc",
+    "official_listings_sha256": "42360c659751dbfcd21c4b078c4b7f7874b0e0b3e6bd3bd72956e67298c7d398",
+    "related_source_ids": []
+  }
+}

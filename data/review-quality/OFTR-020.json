@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "OFTR-020",
+  "review_sha256": "68204812aa179067adfd3367abe29ea27213348450aa9e361cb98d64540b5951",
+  "selected_thesis": "本作的選片線索是「唯一男性角色轉入後面對五人群像」的校園風格設定；過膝襪標籤只涵蓋造型，無法說明人物配置與場景範圍。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "絕對領域學園",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "HD",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "絕對領域學園",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用來源簡介補足造型標籤未說明的人物配置，並分列三種日期與配信版資料。",
+    "source_keywords": [
+      "絕對領域學園",
+      "高畫質",
+      "720p",
+      "HD"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有制服、校園物語與過膝襪；簡介另寫健太轉入後是唯一男性角色，並提到五位女性角色。",
+      "supports": "服裝標籤不足以概括本作的人物配置，選片時應一併看群像設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期應按類型分開，片長應標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演しすてま，系列欄未列；評價分數與章節表尚無紀錄。",
+      "supports": "可以提供已核對的製作資料，但不能推定系列、口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷",
+    "與其他作品的官方系列或前後作關係",
+    "未核對的實體版本片長、評分、評論與章節",
+    "觀看後的畫面、聲音、節奏及表演判斷"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
