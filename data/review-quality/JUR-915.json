@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "JUR-915",
+  "review_sha256": "d78f488ea89160fbed003b7a4adff5ba3034c62eebc90164341ebee1cfa6d68d",
+  "selected_thesis": "本作的選片線索是左慈先憧憬單車外送員環奈、邀約後才得知她已婚，關係再因她的婚姻處境而轉變；「不倫」標籤本身沒有交代這個起點。",
+  "title_basis": {
+    "performer": "藤環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "藤環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "我已經結婚了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "藤環奈",
+    "presentation_feature": "我已經結婚了",
+    "editorial_judgment": "以工作場合的相識、已婚身分的揭露及後續關係轉變，說明本作比單看題材標籤更具體的選片依據。",
+    "source_keywords": [
+      "藤環奈",
+      "我已經結婚了",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介記載左慈經營餐車，憧憬單車外送員環奈，邀約時得知她已婚。",
+      "supports": "人物原先的工作場合關係，以及已婚身分在邀約後揭露的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁列出藤かんな、KC武田、2026-11-10 發售及 DVD 版 120 分鐘，系列欄未列。",
+      "supports": "演員署名、導演、官方發售日、DVD 版本資料及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出 2026-11-06 配信開始及配信版 124 分鐘。",
+      "supports": "配信日期與配信版資料，並可與 DVD 版分開核對。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為官方配信開始日。",
+    "未推定官方系列、前作、後作或章節安排。",
+    "未推論演員表現、影片品質、觀看節奏或實際畫面。",
+    "未補寫 FANZA 評分、評論及其他同演員作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
