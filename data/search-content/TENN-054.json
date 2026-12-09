@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "movie_id": "TENN-054",
+  "generated_at": "2026-12-09T05:30:00.099Z",
+  "source_snapshot_hash": "sha256:cb83be12d15aa1f5a9f26d41778ab4fc51fd358b56e68224a87fe42d1549c2e8",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按老師命令與服從關係選片，可先看本作公開設定；想找多人參與的展示企劃，可對照 SDMM-239。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以老師下達命令及角色逐漸服從為故事前提。",
+      "SDMM-239 的來源簡介以多人參與的保健體育展示企劃為前提。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依明確的老師與服從關係挑選月待青花作品的讀者。",
+      "想比較同演員在單一人物關係與多人企劃中不同設定的讀者。"
+    ],
+    "not_for": [
+      "不想接觸命令與服從題材的讀者。",
+      "偏好多人展示企劃，而非以單一權力關係為主軸的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SDMM-239",
+      "relation_type": "same_performer",
+      "reason": "同樣由月待青花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "月待青花"
+      ],
+      "contrast_signals": [
+        "谷梓",
+        "初めての杭打ち騎乗位"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 SDMM-239 的公開設定差在哪裡？",
+    "相同的三個日期各代表什麼？",
+    "目前能核對哪個版本的片長，以及是否已有評價或章節表？"
+  ]
+}
