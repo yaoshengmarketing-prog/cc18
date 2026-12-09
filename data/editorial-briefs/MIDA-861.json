@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-861",
+  "generated_at": "2026-12-09T11:45:31.141Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-861.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "泉百華",
+    "premise": "作品以「泉百華」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「泉百華」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "泉百華",
+      "MIDA-861-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由泉ももか演出的本站作品，本作與 MIDA-786 在人物關係和選片時須留意的設定上有何差異？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-09 已核對本作的發售日、配信開始日、配信版片長、導演、片商及演員署名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mida00861",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=8cXXlTYUY3K&cat=19",
+      "supports": "本次提供的來源檔快照記錄了繼父藉醫療身分與生理用品教導侵犯繼女的設定；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=7A0MoAOKebs&cat=19",
+      "supports": "本次提供的 MIDA-786 來源快照以家中手足關係和夏日為設定；本次未重新開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "醫療身分與家庭權力如何構成本作的設定界線",
+    "與同演員 MIDA-786 的人物關係差異",
+    "泉百華的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開設定的辨識點是繼父利用醫生身分取得信任並侵犯繼女；MIDA-786 的來源設定則是家中手足關係與夏日。兩者不能只因演員相同就視為相近題材，尤其本作涉及明確的權力濫用。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "泉ももか",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "泉百華",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "泉ももか｜繼父與醫療藉口",
+  "display_short_title": "泉ももか｜醫療藉口",
+  "title": "醫療身分如何改變這部作品的題材界線",
+  "seo_title": "MIDA-861 泉ももか選片評析｜繼父與醫療藉口",
+  "social_title": "泉ももか作品比較：繼父設定與家中祕密有何不同",
+  "short_review": "MIDA-861 的公開設定涉及繼父藉醫療身分與教導生理用品使用侵犯繼女。若要避開家庭權力濫用及非自願情境，這是選片前應先確認的界線。",
+  "editorial_angle": "以公開簡介辨認醫療權威、家庭關係及非自願情境，並與同演員已發布作品比較。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作日文原題與來源簡介都以醫生繼父、檢查及生理用品教導作為設定。",
+      "supports": "可辨認醫療身分與家庭權力濫用是本作的題材核心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-786 的來源快照以家中手足關係和夏日為設定。",
+      "supports": "兩部同演員作品的人物關係及選片界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日、配信版片長與導演；官方系列欄未列。",
+      "supports": "版本資料可分別陳述，不能由番號推定前後作或系列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定角色年齡或演員私人經歷。",
+    "未描述實際畫面、聲音、台詞、演出效果或影片分段。",
+    "未推定 DVD 版片長、官方系列、前後作或 FANZA 評價。"
+  ],
+  "decision_guide": {
+    "thesis": "先確認自己是否接受繼父利用醫療身分侵犯繼女的非自願設定；若是在同演員作品間比較，MIDA-786 的公開前提是另一種家中關係。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以醫生繼父及醫療藉口建立家庭權力濫用的設定。",
+      "本站已發布的 MIDA-786 以家中手足關係和夏日為前提。",
+      "官方章節表尚無紀錄，不能據此判斷影片如何分段。"
+    ],
+    "audience_for": [
+      "需要先辨認作品是否涉及醫療權威、家庭關係與非自願情境，再決定是否避開的讀者。",
+      "想核對泉ももか兩部站內作品在人物關係上有何差異的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受繼父濫用醫療身分或非自願情境的讀者。",
+      "需要官方章節表或已核實觀眾評價才作決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 MIDA-786 的設定差在哪裡？",
+      "官方發售日、配信開始日和來源檔日期各是什麼？",
+      "目前能核對哪個版本的片長及哪些正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從公開設定辨認題材",
+      "body": "MIDA-861 由泉ももか演出，官方日文署名亦為泉ももか；來源標題中的中文譯名不作為主要人物名稱。已核對的片商為ムーディーズ，標籤／レーベル為 MOODYZ DIVA。日文原題及本站來源簡介都把醫生繼父以教導生理用品使用和檢查為藉口、侵犯繼女的關係放在中心。這是涉及家庭與醫療權力濫用的非自願設定。公開材料能說明題材界線，不能據此推論成片品質或實際呈現。"
+    },
+    {
+      "heading": "與同演員作品怎麼分辨",
+      "body": "本站目前另有一篇已發布的同演員評析：[MIDA-786](/works/mida-786/)。其來源快照以家中手足關係和夏日為前提；本作則以繼父的醫生身分及所謂檢查作為事件起點。選片時，想避開醫療權威被濫用的設定，不能只按共同演員把兩部視為同類。MIDA-786 的來源措辭另有年齡歧義，本文不替其角色推定年齡。兩部的共同演員關係不表示它們同屬官方系列，也不足以稱為前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 資料記錄本作官方配信開始日為 2026-11-13，官方發售日為 2026-11-17。本站來源檔另記 2026-11-18；來源檔日期類型尚未核實，故三個日期各自保留。已核對的配信版片長為 179 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。導演列為肉尊；系列為官方頁未列，官方指定的前後作尚無紀錄。FANZA 品番為 mida00861。"
+    },
+    {
+      "heading": "適合與不適合",
+      "body": "若讀者要先確認作品是否包含家庭權力濫用、醫療藉口和非自願情境，公開設定足以提供明確的避選依據。若不接受這些設定，本作便不適合。若選片必須依靠官方章節安排或觀眾口碑，目前也無法從已核對資料得到答案：官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄。這些資料缺口不代表影片實際內容有或沒有特定段落，也不能用來判斷品質。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期為何不同？答：2026-11-13 是官方配信開始日，2026-11-17 是官方發售日；2026-11-18 是本站來源檔原值，來源檔日期類型尚未核實。\n問：能用片長區分版本嗎？答：目前僅核對配信版片長為 179 分鐘；DVD 與 Blu-ray 版片長尚無紀錄，不能推算版本差距。\n問：有官方評價或章節表嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "正版外連目前已提供 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00861)。片商作品頁及 FANZA DVD 商品連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=8cXXlTYUY3K&cat=19)用於辨認來源檔，並非片商官網；本次使用的是已提供的來源快照，未重新開啟該頁。官方欄位依已核對的 FANZA 公開前端資料整理，核對日為 2026-12-09。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "d6ded631db940c84ad7a83b27661e8739e54434edf028928b0be5b53dad63830",
+    "response_sha256": "ccc19b746486978fa5c34ed73215c812590e8136ddcf2039428d16c8727e5d71",
+    "research_input_sha256": "01c903dfc676e221340a03d616fe3c630721bbf2767a80729c2c47834f9e2374",
+    "official_facts_sha256": "c30d27492a7809e7444c8a8600634c7a2f9363d4bea9beb815f9cff8f7ad6057",
+    "official_listings_sha256": "46502f62b52bdbdb11bd2dc168e0b612f8e6c6e7dae0289a2fab1ed7618bb278",
+    "related_source_ids": [
+      "MIDA-786"
+    ]
+  }
+}
