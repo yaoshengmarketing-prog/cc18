@@ -8,6 +8,7 @@ import {classifyCanaryStageOutcome, isAdmittedCanaryWork, registryDraftIds} from
 import {buildR2WranglerEnvironment} from '../r2/wrangler-auth.mjs';
 import {allowedPublishPaths} from '../publish/lib/publisher.mjs';
 import {assertRestoredCheckpointAuthorization, protectedIsolatedUntrackedPaths} from './isolation.mjs';
+import {assertSavedDraftClean} from './saved-draft-preflight.mjs';
 
 const root = resolve(import.meta.dirname, '..', '..');
 if (process.env.CC18_CANARY_ISOLATED_WORKSPACE !== 'YES') {
@@ -111,6 +112,8 @@ for (const movieId of candidates) {
     let sourcePreflightPassed = false;
     for (const {stage, script, args, required} of stages) {
       if (!sourcePreflightPassed && ['image', 'video', 'publish'].includes(stage)) {
+        await assertSavedDraftClean({root, movieId});
+        work.stages.push({stage: 'saved_draft_preflight', status: 'passed'});
         const preflight = await run('scripts/publish/source-preflight.mjs', [movieId, '--repair-source']);
         if (preflight.code !== 0) throw new Error(`${movieId}: source publication preflight failed before media generation`);
         sourcePreflightPassed = true;
