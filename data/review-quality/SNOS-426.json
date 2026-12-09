@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-426",
+  "review_sha256": "b1560f6b611a66c62d28face85452937eaa9ca74c71c060848b6c5370b259f98",
+  "selected_thesis": "本作以主播在公開節目中接受命令與制裁作為宣傳設定；想看三田真鈴的職業情境作品，應先依這個人物位置，與酒店紀錄企劃或雙人共演作品區分。",
+  "title_basis": {
+    "performer": "三田真鈴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "三田真鈴",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "三田真鈴",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以主播在公開節目中的角色設定為中心，比較三田真鈴其他已發布評析的人物關係，並釐清三種日期紀錄與兩種版本片長。",
+    "source_keywords": [
+      "三田真鈴",
+      "高畫質",
+      "獨家配信",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以公開節目、命令與制裁描述本作；來源標籤列有女主播與 SM。",
+      "supports": "可將公開節目中的主播角色當作選片線索，但不能據此推論實際演出或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料列三田真鈴、導演イナバール、2026-11-10 官方發售日與 DVD 版 120 分鐘，系列欄未列。",
+      "supports": "可核對身分、導演、發售日及 DVD 版本；不能建立官方系列或前後作關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列 2026-11-06 官方配信開始日與配信版 124 分鐘。",
+      "supports": "配信資訊須與 DVD 資訊分列；兩版紀錄相差 4 分鐘，不據此推論內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SNOS-358 來源設定為酒店工作紀錄企劃；MIRD-287 為雙人共演與教師人物關係。",
+      "supports": "可按公開設定比較三種人物情境，不能據宣傳文字比較成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論三田真鈴的真實職業或個人經歷。",
+    "未推論兩種版本相差的內容、影片章節或實際呈現方式。",
+    "未將相近番號或同演員作品稱為官方前後作。",
+    "未編造 FANZA 評分、評論或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

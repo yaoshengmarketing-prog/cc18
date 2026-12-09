@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "SNOS-426",
+  "generated_at": "2026-12-09T05:02:32.473Z",
+  "source_snapshot_hash": "sha256:dd640a186e7086f0b8f941e7e848cc01135b29dd8823497bf6abe10618d653bb",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想選公開節目中的主播與命令設定，可先查本作；偏好酒店工作紀錄情境，可對照 SNOS-358。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源以主播在公開節目中接受命令與制裁，作為本作的宣傳設定。",
+      "SNOS-358 的來源重點是酒店工作紀錄企劃，人物所處情境與本作不同。",
+      "MIRD-287 的來源重點是雙人共演及教師人物關係。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想沿著三田真鈴的不同角色設定挑片，且對主播與公開節目題材有興趣的讀者。",
+      "想在選片前分清 DVD 與配信版資料的讀者。"
+    ],
+    "not_for": [
+      "主要想找酒店接客紀錄情境的讀者，可先比較 SNOS-358。",
+      "主要想找雙人共演與教師人物關係的讀者，可先比較 MIRD-287。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SNOS-358",
+      "relation_type": "same_performer",
+      "reason": "同樣由三田真鈴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三田真鈴"
+      ],
+      "contrast_signals": [
+        "久和原聖羅",
+        "幸村泉希"
+      ]
+    },
+    {
+      "movie_id": "MIRD-287",
+      "relation_type": "same_performer",
+      "reason": "同樣由三田真鈴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "三田真鈴"
+      ],
+      "contrast_signals": [
+        "小野六花",
+        "放課後ラブホで何度も、何度も、セックスしてしまった…"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員的酒店紀錄企劃有何設定差異？",
+    "為何有三種日期紀錄及兩種片長？",
+    "目前能否查到官方評價或章節表？"
+  ]
+}
