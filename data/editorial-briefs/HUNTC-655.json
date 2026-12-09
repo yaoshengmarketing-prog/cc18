@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-655",
+  "generated_at": "2026-12-09T04:59:34.798Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HUNTC-655.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": null,
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交",
+      "騎乘位",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "本作的選片重點是一般文化祭場景，還是男裝角色扮演的攤位設定？",
+  "research_sources": [
+    {
+      "url": "https://hhh-av.com/works/detail/HUNTC655",
+      "supports": "Hunter 官方作品頁核對日文原題、官方發售日、DVD 版片長、導演、系列及 DVD 購買連結；核對日為 2026-12-09。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方配信開始日、配信版片長與廠牌標示；核對日為 2026-12-09。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vACnB3hqk8C&cat=19",
+      "supports": "使用已提供的來源檔快照核對中文標題、簡介、來源檔日期與片商；本次未另開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從文化祭攤位與男裝角色扮演的結合，判斷本作是否符合讀者想找的題材。",
+    "分清發售、配信與來源檔日期，以及 DVD 和配信版的片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識之處是文化祭攤位中的男裝角色扮演；公開資料足以幫讀者按設定選片，但不足以判斷成片呈現。",
+  "title_signals": [
+    {
+      "type": "series",
+      "value": "3年○組の文化祭の模擬店は…",
+      "source_field": "series"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "文化祭的男裝主題攤位",
+  "display_short_title": "文化祭男裝攤位",
+  "title": "從攤位設定挑選男裝角色扮演題材",
+  "seo_title": "HUNTC-655｜文化祭男裝主題攤位選片評析",
+  "social_title": "文化祭攤位與男裝角色扮演，這部怎麼選？",
+  "short_review": "Hunter 將文化祭模擬攤位與男裝角色扮演放在同一個設定中。想按這兩項元素挑片，公開標題與來源簡介提供了明確線索；演員署名與實際呈現仍無法由現有資料回答。",
+  "editorial_angle": "以文化祭攤位為場景、以男裝角色扮演為人物設定，說明讀者能據此做出的選片取捨，並釐清兩種官方片長及三種日期。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方日文原題與來源簡介都指向文化祭模擬攤位及男裝角色扮演。",
+      "supports": "本作的選片線索比單看校園風格標籤更具體。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列導演まさのり及系列「3年○組の文化祭の模擬店は…」。",
+      "supports": "可以核實導演與系列名稱，但不能據此指定前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 與 FANZA 的已核對資料分別列出 DVD 版及配信版片長，日期欄位也各有類型。",
+      "supports": "版本片長與日期須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與官方事實資料均未提供演員署名，本站掃描結果亦無同演員已發布評析。",
+      "supports": "不補寫人物名稱或站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷",
+    "同系列前作、後作及固定情節",
+    "影片畫面、聲音、台詞、節奏與演出評價",
+    "FANZA 評分、評論及影片章節"
+  ],
+  "decision_guide": {
+    "thesis": "想找文化祭攤位與男裝角色扮演相結合的設定，可優先查看本作；若需要具名演員、章節或觀眾評價作為選片依據，現有資料尚不足夠。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "Hunter 官方原題點出文化祭模擬攤位，來源簡介補充男裝角色扮演設定。",
+      "來源標籤能指出校園風格，攤位與角色安排仍須看標題及簡介。"
+    ],
+    "audience_for": [
+      "想以文化祭攤位和男裝角色扮演兩項明確設定挑片的讀者。",
+      "希望先核對官方日期與不同版本片長，再選擇商品版本的讀者。"
+    ],
+    "audience_not_for": [
+      "需要先確認演員署名或同演員作品脈絡才決定的讀者；目前尚無相關紀錄。",
+      "需要章節表或 FANZA 評價作參考的讀者；目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看這部的設定",
+      "body": "HUNTC-655 是 Hunter 的文化祭攤位題材作品。Hunter 官方日文原題為「3年C組の文化祭の模擬店は巨乳ボクっ娘おっぱいパブ」；本站來源簡介把模擬攤位、換上男裝的角色扮演，以及攤位接待安排連在一起。這回答了選片時最有用的問題：本作不只有文化祭場景，人物的裝扮與攤位主題也是設定核心。若只按「校園風格」尋找作品，標籤無法交代這項差異；讀者應以標題和簡介判斷題材是否合意。來源文案對人物外觀及互動的形容屬宣傳敘述，不能據此判斷實際成片品質。"
+    },
+    {
+      "heading": "人物、系列與可比較範圍",
+      "body": "現有來源人物關係未列演員，官方資料中的演員署名也尚無紀錄，因此本文不補人物名稱。導演方面，Hunter 官方作品頁列為まさのり；官方系列列為「3年○組の文化祭の模擬店は…」。系列名稱能確認本作的歸屬，卻不足以指定前作、後作或推論其他作品沿用何種攤位安排；可核對的前後作尚無紀錄。經程式掃描，目前本站沒有其他已發布的同演員評析頁，也沒有可據此建立的站內比較連結。"
+    },
+    {
+      "heading": "日期與版本怎麼讀",
+      "body": "Hunter 官方作品頁列官方發售日為 2026-11-10。FANZA 公開前端資料列官方配信開始日為 2026-11-06。本站來源檔另記 2026-11-06；來源檔日期類型尚未核實，故保留原值，不能因它與官方配信開始日相同，就將來源檔欄位改稱為配信開始日。\nHunter 官方作品頁記錄 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00655)對應的配信版片長為 119 分鐘。\nDVD 版與配信版片長相差 1 分鐘；現有資料沒有說明造成差異的原因。DVD 品番為 HUNTC655，FANZA 品番為 huntc00655，挑選版本時宜按各自商品資料核對。"
+    },
+    {
+      "heading": "誰適合先查這部",
+      "body": "若你想找文化祭模擬攤位，又在意男裝角色扮演是否明確寫進作品設定，本作的官方原題與來源簡介都提供了可辨認的線索。若你主要按具名演員、同演員作品脈絡或已公布的章節挑片，這次資料還不能支持那種比較：演員署名與官方章節表均尚無紀錄。FANZA 評價分數及評論也尚無紀錄，不能把宣傳文案當作觀眾口碑。"
+    },
+    {
+      "heading": "常見資料問題",
+      "body": "問：兩個 2026-11-06 是否都代表配信開始？答：不是。FANZA 核對的是官方配信開始日；來源檔雖記同一天，日期類型尚未核實。\n問：片長應看哪個數字？答：依購買版本區分，DVD 版 120 分鐘，配信版 119 分鐘；不可互換。\n問：有同系列前後作、章節或評價可用來比較嗎？答：系列名稱已核對，但可確認的前後作、官方章節表與 FANZA 評價尚無紀錄。"
+    },
+    {
+      "heading": "官方資料與出處",
+      "body": "本次核對日為 2026-12-09。日文原題、官方發售日、DVD 版片長、導演與系列依[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC655)；官方配信開始日與配信版片長依已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00655)可供核對配信商品。Hunter 官網另提供[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=huntc655/)網址，本次未開啟該 DVD 頁，故不引用其額外欄位。中文標題、簡介與來源檔日期依本站[來源作品頁](https://cc18.tv/player.php?uuid=vACnB3hqk8C&cat=19)的已提供快照；該頁並非片商官網。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a8cfe907643304226d2fb7f7c35465a05710757f6a2afb96f3423cd14f0f7270",
+    "response_sha256": "4acef149f34d7f730892636b40f657a8b1e097d81ac509b7cbaaa528d6fe70c2",
+    "research_input_sha256": "392596e7ca2e3076f3749fb6157730cc004327b4a4083811de4bc12baa743869",
+    "official_facts_sha256": "0517177f7b1acef02fbe563110ad352edf33ab1feec920bcf42d6e9246b8fa1d",
+    "official_listings_sha256": "1ba42e1ef9b1d224c9b852ffe62e405c73ef7e4a7c461b8f1a7427f13263bb06",
+    "related_source_ids": []
+  }
+}
