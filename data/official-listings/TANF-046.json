@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "TANF-046",
+  "checked_at": "2026-12-09",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ふらわー",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=tanf00046",
+    "checked_at": "2026-12-09"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=tanf00046",
+      "checked_at": "2026-12-09",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=hl2EcaE9Bc7&cat=19",
+      "checked_at": "2026-12-09",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-09"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-09"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HALT-093",
+      "title": "HALT-093 日向由奈｜讓體質冰冷：以角色變化撐起企劃辨識度",
+      "path": "/works/halt-093/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "MKON-148",
+      "title": "MKON-148｜妹妹與朋友把哥哥當作懲罰對象",
+      "path": "/works/mkon-148/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "NSODN-023",
+      "title": "NSODN-023 久和原聖羅等｜三姊妹的生計困境選片評析",
+      "path": "/works/nsodn-023/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "PRED-894",
+      "title": "PRED-894 日向由奈｜母親為留住伴侶施壓女兒",
+      "path": "/works/pred-894/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "URKK-124",
+      "title": "URKK-124 倉木詩織、山下紗和、日向由奈、桜ゆの｜後宮設定下的展示型企劃判斷",
+      "path": "/works/urkk-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "URMT-009",
+      "title": "五天的約定如何區分同演員的兄妹題材",
+      "path": "/works/urmt-009/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-09"
+  }
+}
