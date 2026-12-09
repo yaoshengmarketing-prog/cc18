@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-476",
+  "generated_at": "2026-12-07T11:43:38.174Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-476.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "把媽媽的身體隨便使用吧",
+    "premise": "作品以「把媽媽的身體隨便使用吧」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「把媽媽的身體隨便使用吧」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "把媽媽的身體隨便使用吧",
+      "奧田咲"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻・主婦"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的母親角色只是「媽媽系」標籤，還是有可核對的故事起點？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS476",
+      "supports": "已核對的官方作品資料包含日文原題、發售日、DVD 版片長、導演與未列系列的狀態；原題明示母親因兒子初次交到女友而提出擔任練習對象。核對日為 2026-12-07。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的公開前端資料列出配信開始日、配信版片長、FANZA 品番與廠牌標示。核對日為 2026-12-07。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=zh3ttmRrj4I&cat=19",
+      "supports": "使用提供的來源檔快照核對中文簡介、標籤與日期原值；本次未開啟來源頁全文。"
+    }
+  ],
+  "angle_candidates": [
+    "母親主動回應兒子的戀愛挫折，比「媽媽系」標籤提供更具體的選片線索",
+    "分清發售、配信與來源檔日期，以及 DVD 和配信版的片長",
+    "在缺少同演員站內評析時，以本作公開設定判斷是否合意"
+  ],
+  "selected_thesis": "官方原題與來源簡介都將母親主動提出練習、回應兒子初次交往受挫，放在故事起點；讀者應依這項家庭關係設定選片，而非只憑題材標籤。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "奧田咲",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "把媽媽的身體隨便使用吧",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "奧田咲｜從戀愛挫折開始的家庭關係設定",
+  "display_short_title": "戀愛挫折後的家庭關係",
+  "title": "「媽媽系」標籤之外，這部作品的起點是什麼",
+  "seo_title": "SNOS-476 奧田咲｜家庭關係設定選片評析",
+  "social_title": "奧田咲這部作品，該從哪個設定判斷",
+  "short_review": "本作由奧田咲演出。官方原題與來源簡介把兒子初次交往受挫、母親主動提出擔任練習對象，設為關係起點。這比「媽媽系」標籤更能幫助讀者判斷是否接受其家庭題材；DVD 與配信資料則須按版本分開看。",
+  "editorial_angle": "用官方原題與來源簡介釐清家庭關係的具體起點，再交代不同日期及版本紀錄，協助讀者按題材與版本選擇。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁及已核對的官方原題",
+      "supports": "官方日文署名為奥田咲；原題將母親為初次交到女友的兒子擔任練習對象列為作品前提。官方頁列發售日、DVD 版片長及導演，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的作品來源檔快照",
+      "supports": "中文簡介交代兒子在與女友的初次親密經驗受挫後返家，由母親提出練習；來源標籤列有「媽媽系」與「人妻・主婦」，日期原值為 2026-11-06。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-11-06，配信版片長為 135 分鐘；這些資料不改變來源檔日期的未核實類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的本站已發布評析掃描結果",
+      "supports": "目前沒有其他已發布的同演員評析頁可供站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把宣傳設定寫成實際觀看感受或成片品質評價。",
+    "未推定兒子的年齡、演員私人經歷、影片章節或實際情節進展。",
+    "未依品番推算前後作，也未將題材相近視為官方系列。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "decision_guide": {
+    "thesis": "想看由兒子初次交往受挫、母親主動回應所展開的家庭關係設定，可考慮本作；不接受親屬間親密關係題材的讀者可避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方原題以母親提出擔任練習對象，說明本作的家庭關係前提。",
+      "來源簡介將兒子的戀愛挫折放在母親提議之前。",
+      "來源標籤指出母親題材，但沒有交代上述事件起點。"
+    ],
+    "audience_for": [
+      "偏好先由明確的人物動機與家庭關係前提挑選作品的讀者。",
+      "需要分辨 DVD 與配信版公開資料，再決定查詢哪個正版頁面的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受親屬間親密關係題材的讀者。",
+      "需要已核實章節表或官方評價才決定是否選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作的故事起點比「媽媽系」標籤多說明了什麼？",
+      "兩個日期各是什麼類型？",
+      "DVD 與配信版片長為何不同？",
+      "目前有沒有可參照的同演員站內評析或官方評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從故事起點判斷題材",
+      "body": "SNOS-476 由奧田咲演出，片商官方日文署名為奥田咲。S1 官方原題將「母親為初次交到女友的兒子擔任練習對象」寫成作品前提；本站來源簡介進一步交代，兒子在與女友的初次親密經驗受挫後返家，母親才提出這項安排。這是公開文案中的角色關係與事件順序，不是對影片內容的觀看描述。來源標籤「媽媽系」能提示題材，「人妻・主婦」提示角色身分，卻沒有說出戀愛受挫與母親提議之間的因果。想依人物動機挑片，簡介比單看標籤更有用。"
+    },
+    {
+      "heading": "適合誰，誰可以避開",
+      "body": "本作的可辨識設定是家庭成員之間跨越親屬界線，並以兒子的交往挫折作為母親提議的起點。願意閱讀這類成人虛構家庭關係、且在意事件如何開始的讀者，可以據此判斷題材是否合意。不接受親屬間親密關係題材的讀者，從官方原題與來源簡介就有充分理由避開。來源文案沒有提供足以判斷實際敘事密度或呈現速度的資料；本文也不由宣傳用語推論演出效果。"
+    },
+    {
+      "heading": "日期與版本要分開讀",
+      "body": "S1 官方作品頁列官方發售日為 2026-11-10。FANZA 公開前端資料列官方配信開始日為 2026-11-06。本站來源檔另記日期原值 2026-11-06；來源檔日期類型尚未核實，即使它與官方配信開始日同一天，也不能把兩筆紀錄合併。S1 官方作品頁列 DVD 版 130 分鐘。\nFANZA 配信版商品頁為 https://video.dmm.co.jp/av/content/?id=snos00476 ，公開前端資料列配信版 135 分鐘。\n兩種版本的官方片長紀錄相差 5 分鐘；現有資料不能說明差異來自哪些內容，也不能用其中一版的數字代替另一版。選擇商品頁時，先對照自己要查的是 DVD 還是配信版。"
+    },
+    {
+      "heading": "演員、導演與系列資料",
+      "body": "來源人物關係記錄的名稱是奧田咲，與片商官方日文署名奥田咲並列即可；不從來源標題另造人物名稱。片商來源名稱為 S1 Style，官方片商資料列「エスワン ナンバーワンスタイル」，FANZA 廠牌標示「S1 NO.1 STYLE」。S1 官方作品頁列導演トレンディ山口；官方系列欄未列。可核對的前作或後作尚無紀錄，不能按品番推算。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可負責任地加入的同演員作品內部連結。"
+    },
+    {
+      "heading": "正版頁面與資料範圍",
+      "body": "本次官方資料核對日為 2026-12-07。作品與 DVD 資料見 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS476)；[S1 官方女優頁](https://s1s1s1.com/actress/detail/16033)列有奧田咲的[官方 X 帳號](https://x.com/okusakinyan)，本文沒有引用貼文。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00476)可供查找配信商品。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos476/)的網址取自 S1 官方作品頁購買連結，本次未開啟該 DVD 頁，也未引用其其他欄位。中文簡介與標籤依[本站來源頁](https://cc18.tv/player.php?uuid=zh3ttmRrj4I&cat=19)的提供快照整理，該頁不是片商官網。FANZA 官方評價分數與評論尚無紀錄；官方章節表尚無紀錄。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：2026-11-06 和 2026-11-10 哪個才是發售日？答：S1 列出的官方發售日是 2026-11-10；FANZA 列出的官方配信開始日是 2026-11-06。本站來源檔也記 2026-11-06，但來源檔日期類型尚未核實。\n問：為什麼看到兩種片長？答：S1 記錄 DVD 版 130 分鐘，FANZA 公開前端資料記錄配信版 135 分鐘。差異所對應的具體內容尚無紀錄。\n問：能依評價或章節挑選嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；目前較可靠的選片依據是官方原題與來源簡介交代的家庭關係前提。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a1e82380c1630ddd08655af960af196e9a4f0c11445c00bf21a7e6d67c5af22f",
+    "response_sha256": "07b274ea3c8c178b2dde6998f72081344c3bc4b319790e4a45080e59ef9428e8",
+    "research_input_sha256": "bbba5cd36af0bf8c3e4e7cc7ebdb4ef461563844cd62f2f7f170476ca66e52d9",
+    "official_facts_sha256": "30f8e7b2f9d0d4b7bdc85f0f1b00106fcf6ea5576783923082618268d54b603b",
+    "official_listings_sha256": "60553ca0956394bfdc1be764e6ff3a31f4c39aa13d879a72ea8e601fc13df24a",
+    "related_source_ids": []
+  }
+}

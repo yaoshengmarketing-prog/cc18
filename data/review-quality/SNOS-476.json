@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-476",
+  "review_sha256": "3782c2b1f6dce94f52fe9d36e92575f18e37e2e486487d9a6e91918de5654680",
+  "selected_thesis": "官方原題與來源簡介都將母親主動提出練習、回應兒子初次交往受挫，放在故事起點；讀者應依這項家庭關係設定選片，而非只憑題材標籤。",
+  "title_basis": {
+    "performer": "奧田咲",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "奧田咲",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "把媽媽的身體隨便使用吧",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "奧田咲",
+    "presentation_feature": "把媽媽的身體隨便使用吧",
+    "editorial_judgment": "用官方原題與來源簡介釐清家庭關係的具體起點，再交代不同日期及版本紀錄，協助讀者按題材與版本選擇。",
+    "source_keywords": [
+      "奧田咲",
+      "把媽媽的身體隨便使用吧",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁及已核對的官方原題",
+      "supports": "官方日文署名為奥田咲；原題將母親為初次交到女友的兒子擔任練習對象列為作品前提。官方頁列發售日、DVD 版片長及導演，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的作品來源檔快照",
+      "supports": "中文簡介交代兒子在與女友的初次親密經驗受挫後返家，由母親提出練習；來源標籤列有「媽媽系」與「人妻・主婦」，日期原值為 2026-11-06。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-11-06，配信版片長為 135 分鐘；這些資料不改變來源檔日期的未核實類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的本站已發布評析掃描結果",
+      "supports": "目前沒有其他已發布的同演員評析頁可供站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳設定寫成實際觀看感受或成片品質評價。",
+    "未推定兒子的年齡、演員私人經歷、影片章節或實際情節進展。",
+    "未依品番推算前後作，也未將題材相近視為官方系列。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
