@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-990",
+  "checked_at": "2026-12-09",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ティッシュ",
+    "source_url": "https://ideapocket.com/works/detail/IPZZ990",
+    "checked_at": "2026-12-09",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ipzz00990",
+      "checked_at": "2026-12-09",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "IDEA POCKET 官方作品頁",
+      "url": "https://ideapocket.com/works/detail/IPZZ990",
+      "checked_at": "2026-12-09",
+      "opened": true
+    },
+    {
+      "label": "IDEA POCKET 官方女優頁",
+      "url": "https://ideapocket.com/actress/detail/857909",
+      "checked_at": "2026-12-09",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipzz990/",
+      "checked_at": "2026-12-09",
+      "opened": false,
+      "listed_on": "https://ideapocket.com/works/detail/IPZZ990",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=oxcAIemOY37&cat=19",
+      "checked_at": "2026-12-09",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-09"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-09"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "IPZZ-960",
+      "title": "IPZZ-960 ひなの花音｜全員穿角色扮演服的公司選片評析",
+      "path": "/works/ipzz-960/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-09"
+  }
+}

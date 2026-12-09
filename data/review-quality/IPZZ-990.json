@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-990",
+  "review_sha256": "cf4d65ac9f5b8427a25397b4d884bb575eee132723371077c63f41afecfc8a89",
+  "selected_thesis": "本作的選片線索是兩位社長共同接待重大專案領導者；同演員的 IPZZ-960 則以公司服裝規定和社長照顧員工為起點。兩者的職場設定相近，人物配置與事件起點不同。",
+  "title_basis": {
+    "performer": "篠原伊代、ひなの花音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "篠原伊代",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "雛乃花音",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "ひなの花音",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "篠原伊代",
+    "presentation_feature": "雛乃花音",
+    "editorial_judgment": "以接待對象、社長人數及職場安排三項具體設定，比較同演員的兩部公司題材作品。",
+    "source_keywords": [
+      "篠原伊代",
+      "雛乃花音",
+      "ひなの花音",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方日文題名列出重大專案領導者、兩位社長及相房接待；本作來源簡介也以專案和雙人接待為起點。",
+      "supports": "本作的核心選片設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-960 來源快照描述公司上班服裝規定及社長照顧員工，並列ひなの花音為共同演員。",
+      "supports": "同演員作品在人物配置和職場安排上的差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列 2026-11-10 發售、DVD 版 120 分鐘、導演豆沢豆太郎，系列欄未列。",
+      "supports": "官方發售、實體版本與製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列 2026-11-06 配信開始、配信版 119 分鐘。",
+      "supports": "配信日期與配信版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-06，尚未核實日期類型；FANZA 評價與官方章節表尚無紀錄。",
+      "supports": "保留日期區別與資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源中文標題中的「雛乃花音」當作已核准的主要顯示名，也不由假名推寫漢字。",
+    "不把兩部同片商、同演員的公司題材作品稱為同系列或前後作。",
+    "不由公開宣傳文案推論影片的實際品質、演出、節奏或章節安排。",
+    "不填寫尚無紀錄的 FANZA 評分、評論或官方女優社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
