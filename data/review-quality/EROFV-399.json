@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "EROFV-399",
+  "review_sha256": "5bb7358b2f9ecb290d1ba4824ac95efa2fcb01cc16152fdaf0a3510d42ef8744",
+  "selected_thesis": "來源簡介明確設定了活動派遣工作場合與午休偶遇；「自拍」「女大學生」等標籤不能替代這項人物與場合設定，也不能據此推斷拍攝形式。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以來源簡介中的派遣工作與午休偶遇為核心，說明它比單看人物類型、畫質或自拍標籤更能幫助讀者辨認題材。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將故事放在東京都內的活動工作人員派遣公司，並以連假期間的工作與午休重疊帶出偶遇。",
+      "supports": "本作可按工作場合中的短暫相遇選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「自拍」「女大學生」與畫質分類，但未提供可核對的拍攝形式或影片章節表。",
+      "supports": "標籤只能輔助篩選，不能替代簡介中的具體設定，也不能證明成片形式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分別記錄官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期類型與片長版本須分開陳述。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的人物稱呼當作已核實的演員姓名。",
+    "未由「自拍」標籤推斷拍攝手法，亦未由宣傳文案推論演出或成片品質。",
+    "未推定導演、官方系列、前後作、評分、評論或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
