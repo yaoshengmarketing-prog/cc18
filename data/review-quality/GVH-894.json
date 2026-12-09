@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "GVH-894",
+  "review_sha256": "f314652964145bf8bb84d17c5fdb37b9616817a5208ea8eda556937dcb5b55c8",
+  "selected_thesis": "本作以母親、兒子及班導師之間的升學壓力和越界關係為選片線索；同演員另兩部作品則分別從丈夫遭指控及顧客安排出發。",
+  "title_basis": {
+    "performer": "妃光莉",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "妃光莉",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "母子姦",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "妃光莉",
+    "presentation_feature": "母子姦",
+    "editorial_judgment": "以壓力來源和人物關係作比較，說明本作與同演員站內作品各適合哪種選片需求。",
+    "source_keywords": [
+      "妃光莉",
+      "母子姦",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到母親、兒子、班導師，以及由升學和成績交換引出的關係衝突。",
+      "supports": "本作的選片重點是家庭越界與升學壓力。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATID-690 的來源簡介以丈夫遭指控、妻子面對和解條件開場。",
+      "supports": "它與本作同由妃光莉演出，但人物面對的壓力來自伴侶遭指控。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "BONY-207 的來源簡介以顧客可安排與光莉相處的一天為前提。",
+      "supports": "它提供較偏向顧客安排的選片方向，與本作的家庭衝突不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期須分別標示類型，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定兒子的年齡、學制或演員的真實經歷。",
+    "未依宣傳簡介推論影片畫面、演出品質或敘事節奏。",
+    "未依番號或系列名稱推定官方前後作。",
+    "未補寫 FANZA 評分、評論或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
