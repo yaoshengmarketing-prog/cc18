@@ -8,10 +8,19 @@ import {
   editorialContentAssessment,
   editorialContentIssues,
   hasReaderFacingProductionMeta,
+  hasUnsupportedPerformerIdentity,
   sitewideOriginalityAssessment,
   sitewideOriginalityIssues,
   sourceOnlyGroundingIssues,
 } from '../scripts/editorial/lib/qa-rules.mjs';
+
+test('performer identity QA distinguishes unknown identity from a claimed name', () => {
+  assert.equal(hasUnsupportedPerformerIdentity('演員姓名尚無紀錄；官方女優社群帳號亦尚無紀錄。'), false);
+  assert.equal(hasUnsupportedPerformerIdentity('演員：尚無紀錄。'), false);
+  assert.equal(hasUnsupportedPerformerIdentity('演員：測試姓名。'), true);
+  assert.equal(hasUnsupportedPerformerIdentity('演員：未央。'), true);
+  assert.equal(hasUnsupportedPerformerIdentity('女優：測試姓名。'), true);
+});
 
 test('source-only QA records a missing source-specific title concept', () => {
   const issues = sourceOnlyGroundingIssues({
