@@ -1,6 +1,6 @@
 # F25 同系列比較修補回報（2026-12-11）
 
-草稿 PR：[#414](https://github.com/yaoshengmarketing-prog/cc18/pull/414)；分支 `codex/next-f-series-batch25-20261211`；僅供審查，不合併。本包修改 MILK-308、PRIAN-055、TPIN-102 三篇。
+草稿 PR：[#414](https://github.com/yaoshengmarketing-prog/cc18/pull/414)；分支 `codex/next-f-series-batch25-20261211`，堆疊於 H [#368](https://github.com/yaoshengmarketing-prog/cc18/pull/368)；僅供審查，不合併。本包修改 MILK-308、PRIAN-055、TPIN-102 三篇。
 
 ## 逐頁結果
 
@@ -10,7 +10,7 @@
 | PRIAN-055 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1544prian055btk/) 快照，系列仍待核 | 保留比較段；移除 EBWH-373 同演員跨系列推薦，等待片商系列資料 | 1114→1165 |
 | TPIN-102 | 既有 [FANZA 配信頁](https://video.dmm.co.jp/av/content/?id=tpin00102) 快照，系列欄未列 | 保留比較段；移除 TPIN-103 同片商跨系列推薦，聚焦本作家庭設定 | 1040→1057 |
 
-系列值與待核狀態以 repo 內 `data/official-facts/<番號>.json` 既有快照為依據；本次未重新取得 FANZA 商品頁內容，不宣稱當天即時核實。三篇均沒有可由官方系列原文證實的已發布站內 sibling。PRIAN-055 系列仍待核，不把欄位空白當成「片商確認無系列」。
+系列值與待核狀態以 repo 內 `data/official-facts/<番號>.json` 既有快照為依據；本次未重新取得 FANZA 商品頁內容，不宣稱當天即時核實。三篇均沒有可由官方系列原文證實的已發布站內 sibling。MILK-308 與 H 正文重疊，已保留 H 將無效 API 連結改為配信商品頁的修正，並依合併後正文重算 QA hash。PRIAN-055 系列仍待核，不把欄位空白當成「片商確認無系列」。
 
 ## 三遍差異與五項反向檢查
 
