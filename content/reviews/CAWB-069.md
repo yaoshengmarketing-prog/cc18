@@ -77,4 +77,4 @@ kawaii 的 CAWB-069 由清野咲出演。標題直接標示片商 20 週年紀�
 
 ### 作品資料與出處
 
-番號 CAWB-069（CAWB069、cawb-069）、演員清野咲、片商 kawaii；來源檔日期原值 2026-10-30（日期類型未核實）；官方發售日 2026-11-03；DVD片長 150 分鐘；導演 苺原。[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB069)列有上述官方資料。來源有畫質和配信標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=fGCc6mOPs1y&cat=19)提供本篇設定依據，[本站方法](/method/)說明資料處理；[本站作品索引](/works/)可繼續找其他清野咲作品。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 CAWB-069（CAWB069、cawb-069）、演員清野咲、片商 kawaii；來源檔日期原值 2026-10-30（日期類型未核實）；官方發售日 2026-11-03；DVD片長 150 分鐘；導演 苺原。[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB069)列有上述官方資料。來源有畫質和配信標籤，完整來源標籤見作品資料區。[原始作品頁](https://cc18.tv/player.php?uuid=fGCc6mOPs1y&cat=19)提供本篇設定依據，[本站方法](/method/)說明資料處理；[本站作品索引](/latest/)可繼續找其他清野咲作品。四項選片資料評分依公開資料評估，不代表觀看品質。

@@ -2,7 +2,8 @@ import {mkdir, readdir, readFile, writeFile} from 'node:fs/promises';
 import {dirname, resolve} from 'node:path';
 import {parseArgs} from 'node:util';
 import {load} from 'cheerio';
-import {decodePath, internalUrl, matchRedirect, readRedirects} from './static-links.mjs';
+import {decodePath, isInternalWebUrl, matchRedirect, readRedirects} from './static-links.mjs';
+import {classifyHref, hasFragmentTarget, resolveLinkTarget} from './html-link-targets.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {PUBLIC_SITE_ORIGIN as origin} from '../../src/lib/site-origin.mjs';
 import {loadPublishedMovieCardCatalog} from '../../src/lib/movie-master.mjs';
@@ -40,14 +41,17 @@ async function audit(dist) {
   const byPath = new Map();
   for (const file of [...files].sort()) {
     if (!file.endsWith('.html')) continue;
-    const path = file.replace(/index\.html$/u, '');
+    const path = file.replace(/(?<=\/)index\.html$/u, '');
     const $ = load(await readFile(resolve(dist, file.slice(1)), 'utf8'));
     const canonical = $('head link[rel~="canonical"]').map((_, node) => $(node).attr('href')).get();
     const noindex = $('head meta[name="robots" i], head meta[name="googlebot" i]')
       .toArray().some((node) => /(?:^|[\s,])(?:noindex|none)(?=$|[\s,])/iu.test($(node).attr('content') ?? ''));
     const refresh = $('head meta[http-equiv="refresh" i]').attr('content')?.match(/;\s*url\s*=\s*(.+)$/iu)?.[1];
-    const hrefs = $('a[href]').map((_, node) => $(node).attr('href')).get();
-    byPath.set(path, {canonical, noindex, refresh, hrefs});
+    const documentUrl = new URL(path, origin);
+    const base = URL.parse($('base[href]').first().attr('href') ?? '', documentUrl) ?? documentUrl;
+    const hrefs = $('a[href], area[href]').map((_, node) => $(node).attr('href')).get();
+    const anchors = new Set($('[id], a[name]').toArray().flatMap((node) => [node.attribs.id, node.name === 'a' ? node.attribs.name : undefined].filter(Boolean)));
+    byPath.set(path, {canonical, noindex, refresh, hrefs, anchors, base, documentUrl});
   }
 
   const statusOf = (url) => {
@@ -91,23 +95,45 @@ async function audit(dist) {
 
   const broken = [];
   const redirectLinks = [];
+  const malformedLinks = [];
+  const externalLinks = new Map();
+  const linkCounts = {internal: 0, fragments: 0, external: 0, other: 0, malformed: 0};
   const edges = new Map();
   const outbound = {works: 0, indexableAggregates: 0, noindex: 0, other: 0, redirects: 0, broken: 0};
-  for (const [source, {hrefs}] of byPath) {
+  for (const [source, {hrefs, base, documentUrl}] of byPath) {
     const edgesFromSource = new Set();
     edges.set(source, edgesFromSource);
     const sourceIndexable = indexablePaths.has(source);
     for (const [href, count] of Map.groupBy(hrefs, (href) => href).entries()) {
-      const url = internalUrl(href, source);
-      if (!url) continue;
-      const {path, status, target} = statusOf(url);
       const occurrences = count.length;
+      const {type: kind, url} = classifyHref(href, base);
+      linkCounts[kind] += occurrences;
+      if (kind === 'malformed') malformedLinks.push({source, href, occurrences});
+      if (kind === 'external') {
+        const external = externalLinks.get(url.href) ?? {url: url.href, occurrences: 0, sources: []};
+        external.occurrences += occurrences;
+        external.sources.push({source, href, occurrences});
+        externalLinks.set(url.href, external);
+      }
+      // The browser may repair a malformed href into a usable same-site link.
+      if (kind !== 'internal' && !(kind === 'malformed' && url && isInternalWebUrl(url))) continue;
+
+      // An in-page jump works on an already displayed error page as well.
+      const sameDocument = url.hash && url.href.split('#', 1)[0] === documentUrl.href;
+      const initial = sameDocument ? {path: source, status: 200} : statusOf(url);
+      const {path, status, target} = initial;
+      const final = status >= 300 && status < 400 ? resolveLinkTarget(url, statusOf) : {...initial, url};
+      const finalPage = byPath.get(final.path);
+      const hash = final.url?.hash ?? url.hash;
+      if (hash) linkCounts.fragments += occurrences;
+      const issue = final.issue ?? (final.status >= 400 ? 'missingPage'
+        : finalPage && hash && !hasFragmentTarget(hash, finalPage.anchors) ? 'missingFragment' : null);
       let type = 'other';
-      if (status >= 400) {
-        broken.push({source, href, status, occurrences});
+      if (issue) {
+        broken.push({source, href, issue, status: final.status, target: final.url?.href ?? final.target, occurrences});
         type = 'broken';
       } else if (status >= 300) {
-        redirectLinks.push({source, href, status, target, occurrences});
+        redirectLinks.push({source, href, status, target, externalTarget: final.externalTarget, occurrences});
         type = 'redirects';
       } else if (path !== source) {
         const first = !edgesFromSource.has(path);
@@ -209,6 +235,9 @@ async function audit(dist) {
     workOutbound: {total, counts: outbound, percent: outboundPercent},
     broken,
     redirectLinks,
+    linkCounts,
+    malformedLinks,
+    externalLinks: [...externalLinks.values()].sort((a, b) => a.url.localeCompare(b.url)),
     sitemap,
     noindexInventory,
     works: workDetails,
@@ -232,10 +261,13 @@ console.log(JSON.stringify({
   workOutbound: report.workOutbound,
   brokenLinks: report.broken.reduce((sum, link) => sum + link.occurrences, 0),
   redirectLinks: report.redirectLinks.reduce((sum, link) => sum + link.occurrences, 0),
+  linkCounts: report.linkCounts,
+  uniqueExternalLinks: report.externalLinks.length,
   sitemap: report.sitemap,
   worksBelowThreshold: shortfall.length,
   noindexInventory: report.noindexInventory,
 }, null, 2));
+if (report.malformedLinks.length) console.warn('Malformed link URLs:', report.malformedLinks);
 if (values.check && (report.broken.length || report.sitemap.issues.length || shortfall.length)) {
   if (report.broken.length) console.error('Broken links:', report.broken);
   if (shortfall.length) console.error('Works failing indexability, depth or distinct indexable inbound page requirements:', shortfall);

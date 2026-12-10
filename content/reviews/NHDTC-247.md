@@ -69,7 +69,7 @@ NHDTC-247 的選片重點：市民泳池與曬痕是表層題材，簡介還明�
 
 [Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-247/)（查核日 2026-11-29）列官方發售日 2026-09-03、官方頁片長 165 分鐘；導演：櫻井バニラ。
 
-番號 NHDTC-247，亦可寫成 NHDTC247、nhdtc-247、nhdtc247。演員：來源未列演員；片商：Natural High；來源日期：2026-09-03（來源檔日期類型未核實）；系列原文見作品資料區。完整原題與來源標籤見作品資料區；[來源頁](https://cc18.tv/player.php?uuid=vEluCBedw9B&cat=19)可核對。延伸可查[相關題材](/tags/swimsuit/)，資料判斷見[編輯方法](/method/)。
+番號 NHDTC-247，亦可寫成 NHDTC247、nhdtc-247、nhdtc247。演員：來源未列演員；片商：Natural High；來源日期：2026-09-03（來源檔日期類型未核實）；系列原文見作品資料區。完整原題與來源標籤見作品資料區；[來源頁](https://cc18.tv/player.php?uuid=vEluCBedw9B&cat=19)可核對。延伸可查[相關題材](/tags/source-27/)，資料判斷見[編輯方法](/method/)。
 
 ## 適合與不適合
 

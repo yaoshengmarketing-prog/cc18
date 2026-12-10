@@ -352,7 +352,7 @@ export function validateWorkSeriesProjection({work, html, file = work.href}) {
 
 // Validate editorial anchors against actual prerendered routes. Edit only the
 // opening and closing tags so the review text and nested formatting survive.
-function unlinkMissingReviewTargets(html, pagePath, files, redirects) {
+function unlinkMissingReviewTargets(html, pagePath, files, redirects, checkReviewLinks) {
   const $ = load(html, {sourceCodeLocationInfo: true});
   const tags = [];
   for (const node of $('.article-body a[href]')) {
@@ -360,6 +360,7 @@ function unlinkMissingReviewTargets(html, pagePath, files, redirects) {
     if (!url || url.origin !== siteOrigin) continue;
     const path = decodePath(url.pathname);
     if (files.has(path) || files.has(path.replace(/\/?$/u, '/index.html')) || matchRedirect(redirects, path)) continue;
+    if (checkReviewLinks) throw new Error(`${pagePath}: review link points to missing target ${$(node).attr('href')}`);
     const location = node.sourceCodeLocation;
     if (location?.startTag && location.endTag) tags.push(location.startTag, location.endTag);
   }
@@ -373,6 +374,7 @@ export async function runPostbuildSeo({
   dist = defaultDist,
   loadCatalog = loadPerformerCatalog,
   loadSeries = loadSeriesCatalog,
+  checkReviewLinks = process.env.CC18_CHECK_REVIEW_LINKS === '1',
 } = {}) {
   const files = await filesUnder(dist);
   const publicFiles = new Set(files.map((path) => '/' + relative(dist, path).replaceAll('\\', '/')));
@@ -439,7 +441,7 @@ export async function runPostbuildSeo({
     const canonicalPathname = new URL(canonical).pathname;
     if (canonicalPathname.startsWith('/reviews/')) throw new Error(`Legacy review canonical remains after work URL migration: ${canonical}`);
     if (canonicalPathname.startsWith(WORK_ROUTE_PREFIX)) {
-      const rendered = unlinkMissingReviewTargets(html, canonicalPathname, publicFiles, redirects);
+      const rendered = unlinkMissingReviewTargets(html, canonicalPathname, publicFiles, redirects, checkReviewLinks);
       if (rendered !== html) await writeFile(path, rendered);
       for (const required of ['name="rating" content="adult"', 'BreadcrumbList', '"@type":"Article"']) {
         if (!html.includes(required)) throw new Error(`Work SEO contract missing ${required}: ${canonical}`);
