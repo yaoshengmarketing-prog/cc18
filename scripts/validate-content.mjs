@@ -113,8 +113,10 @@ for (const record of published) {
     if (!translatedTitleZhTw || !official.title_ja?.trim()) {
       throw new Error(`${record.id}: layout pilot requires an editorial translation and an official Japanese title`);
     }
-    if (!scalar(yaml, 'workTitle')?.startsWith(`${record.id}｜`) || displayTitle !== seoTitle) {
-      throw new Error(`${record.id}: layout pilot requires its approved H1 and matching title/seoTitle`);
+    const workTitle = scalar(yaml, 'workTitle');
+    const usesCastlessTitle = official.performers_ja?.length === 0 && seoTitle === workTitle;
+    if (!workTitle?.startsWith(`${record.id}｜`) || (!seoTitle.startsWith(`${record.id} `) && !usesCastlessTitle)) {
+      throw new Error(`${record.id}: layout pilot requires the catalog number at the start of seoTitle and workTitle`);
     }
   } else {
     if (translatedTitleZhTw && translatedTitleZhTw !== source.translated_title_zh_tw) throw new Error(`${record.id}: translatedTitleZhTw must match source record`);

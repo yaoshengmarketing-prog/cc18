@@ -6,7 +6,7 @@
 
 在站主訂出全站顯示名規則前，不得改作品頁或女優頁的 `title`、`seoTitle`、`socialTitle` 或 H1。顯示名先維持現況。
 
-`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 title／seoTitle／H1；名單外仍凍結，socialTitle 全站沿用既有規則。
+`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 seoTitle／H1；卡片用的 frontmatter `title` 維持原值，名單外仍凍結，socialTitle 全站沿用既有規則。
 
 ## 官方公開的人物資料（2026-11-29 21:13 定案，覆蓋先前「不寫年齡三圍」）
 

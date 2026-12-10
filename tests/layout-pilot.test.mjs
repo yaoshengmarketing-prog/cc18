@@ -36,6 +36,7 @@ for (const id of layoutPilotIds) {
     const frontmatter = markdown.split(/^---\s*$/m)[1];
     const seoTitle = scalar(frontmatter, 'seoTitle');
     const translation = scalar(frontmatter, 'translatedTitleZhTw');
+    const facts = JSON.parse(factsText);
     const heading = $('h1').text();
     const shortTitle = heading.slice(id.length + 1);
     const title = $('title').text();
@@ -48,16 +49,19 @@ for (const id of layoutPilotIds) {
     assert.ok(heading.startsWith(`${id}｜`));
     assert.equal(heading, scalar(frontmatter, 'workTitle'));
     assert.ok(displayWidth(heading) <= 32);
-    assert.ok(seoTitle.startsWith(id));
+    if (facts.performers_ja.length === 0) {
+      assert.equal(seoTitle, heading);
+    } else {
+      assert.ok(seoTitle.startsWith(`${id} `));
+    }
     assert.ok(seoTitle.endsWith(`｜${shortTitle}`));
     assert.ok(displayWidth(seoTitle) <= 26);
-    assert.equal(scalar(frontmatter, 'title'), seoTitle);
     assert.equal(title, seoTitle + suffix);
     assert.equal(title.split(suffix).length, 2);
     assert.equal(article.headline, heading);
     assert.ok(article.alternateName.includes(translation));
     assert.equal($('h1').next('.zh-source-title').text(), `中文片名（本站譯）：${translation}`);
-    assert.equal($('.identity-lines b[lang="ja"]').text(), JSON.parse(factsText).title_ja);
+    assert.equal($('.identity-lines b[lang="ja"]').text(), facts.title_ja);
     assert.equal($('link[rel="canonical"]').attr('href'), new URL(pagePath(id), PUBLIC_SITE_ORIGIN).href);
     assert.doesNotMatch($('meta[name="robots"]').attr('content') ?? '', /noindex/);
     assert.ok($('.work-identity').text().includes(id.replace('-', '')));
@@ -75,4 +79,10 @@ test('名單外作品依原有來源名稱規則輸出 H1，並沿用原版面',
   assert.equal($('h1').text(), scalar(frontmatter, 'sourceTitle'));
   assert.equal($('.work-quick-links').length, 0);
   assert.ok(!$('.work-hero-copy').text().includes('中文片名（本站譯）'));
+});
+
+test('名單外作品的延伸選片沿用 MMPB-144 原有卡片標題', async () => {
+  const $ = await loadPage('AVSA-228');
+  const links = $('a[href="/works/mmpb-144/"]');
+  assert.ok(links.text().includes('MMPB-144｜十人概念咖啡廳與指名競爭'));
 });

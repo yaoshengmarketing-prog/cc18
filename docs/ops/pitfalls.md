@@ -412,8 +412,8 @@
 ### 56. 作品頁試改標題會碰到來源直譯與正文 H2 的舊驗證
 
 - **發生什麼：** 2026-12-10 第 23 包試改使用官方日文原題的本站譯，並更新頁首與搜尋標題，同時保留已核准的 Markdown 正文。
-- **根本原因：** `content:validate` 原本只接受來源檔的直譯，且有 `workTitle` 時要求第一個正文 H2 等於 frontmatter 的 `title`。標題重算核准雜湊的工具也原本不接受改 `workTitle` 或 `translatedTitleZhTw`。
-- **現在怎麼擋：** `data/experiments/layout-pilot-20261210.json` 限定例外。驗證要求官方日文原題、本站譯與試改標題欄位，核准工具仍比對正文與其他欄位。`tests/layout-pilot.test.mjs` 驗證實際頁面及名單外輸出；`tests/content-fail-soft.test.mjs` 的暫存儲存庫也複製名單、讀取模組和五份官方資料，以原有案例驗證名單外的處理。
+- **根本原因：** `content:validate` 原本只接受來源檔的直譯，且有 `workTitle` 時要求第一個正文 H2 等於 frontmatter 的 `title`。標題重算核准雜湊的工具也原本不接受改 `workTitle` 或 `translatedTitleZhTw`。其他頁面的卡片與連結引用作品 frontmatter 的 `title`，因此同步改這個欄位會連帶改到試改名單外的網頁。
+- **現在怎麼擋：** `data/experiments/layout-pilot-20261210.json` 限定例外。試改標題只更新 `seoTitle` 與 `workTitle`，卡片用的 `title` 沿用 main 的原值。驗證要求官方日文原題、本站譯及試改標題以番號開頭，核准工具仍比對正文與其他欄位。`tests/layout-pilot.test.mjs` 驗證實際頁面及名單外輸出；`tests/content-fail-soft.test.mjs` 的暫存儲存庫也複製名單、讀取模組和五份官方資料，以原有案例驗證名單外的處理。
 - **還缺什麼：** 2027-01-07 驗收五頁；其餘頁面依現行標題規則。
 
 ### 57. Canary 測試暫存儲存庫漏放草稿預檢檔案

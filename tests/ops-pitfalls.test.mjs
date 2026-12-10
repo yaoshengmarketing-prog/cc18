@@ -29,6 +29,18 @@ test('AGENTS.md 開工必讀指向踩坑紀錄', async () => {
   assert.match(agents, /開工前必讀/);
 });
 
+test('AGENTS.md 開工必讀要求交付前逐項自查並回報', async () => {
+  const [agents, checklist] = await Promise.all([
+    readFile(path.join(ROOT, 'AGENTS.md'), 'utf8'),
+    readFile(path.join(ROOT, 'docs/ops/review-checklist.md'), 'utf8'),
+  ]);
+  const requiredReading = agents.split('## 一、開工前必讀')[1]?.split(/^## /m)[0] ?? '';
+  assert.match(requiredReading, /docs\/ops\/review-checklist\.md.*必須逐項自查.*回報/);
+  for (const section of ['讀 3 遍', '反向檢查', '手機', '桌機', '上線後', '無出處']) {
+    assert.ok(checklist.includes(section), section);
+  }
+});
+
 test('踩坑紀錄存在且每條都有四段固定欄位', async () => {
   const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
   assert.match(text, /^# 踩坑紀錄/m);
