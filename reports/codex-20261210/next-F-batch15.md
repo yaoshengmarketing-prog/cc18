@@ -1,6 +1,6 @@
 # F 第十五批：五篇比較段落的官方系列核對
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch15-20261211`；未合併）。
+- 草稿 PR：[＃404](https://github.com/yaoshengmarketing-prog/cc18/pull/404)（分支 `codex/next-f-series-batch15-20261211`；未合併）。
 - 修正 FWAY-103、HMN-894、HND-926、IPZZ-984、MIDA-824 五篇。各篇 `data/official-facts` 的系列為未列；保留原比較段落及問答，移除同演員、同片商或相鄰番號的跨系列對照，並清除前台摘要與 QA 中已不適用的說明。
 - 原段落分別改以純白形象企劃、護士角色扮演、職場身分揭露、第 1000 天紀念企劃、公寓鄰居關係作選片線索。沒有推定新系列或補寫觀看觀察。
 
@@ -29,6 +29,6 @@
 
 - `npm run content:validate`：0 blocker；`git diff --check`：通過。
 - `npm run validate`：本地完整通過，2622 頁建置、站內連結 0 壞連結。
-- 提交後須 `npm run lastmod:refresh`、`npm run lastmod:test`，並提交 lastmod。
+- `npm run lastmod:refresh`、`npm run lastmod:test` 已完成，10 項測試通過並提交 lastmod。
 - F3 後 337 頁候選，扣 F4–F15 共 124 頁，尚有 213 頁候選；其中 9 頁已審為原本合規、17 頁校園／年齡線索待查。候選數不等於必然待改頁數。
 - 390／1200 寬全頁截圖與上線後複查待審查端執行；本批不合併。
