@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import {mkdirSync, mkdtempSync, readFileSync, writeFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -7,9 +8,137 @@ import test from 'node:test';
 import {PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL} from '../scripts/data/data-completeness-model.mjs';
 import {removeTempTree} from '../scripts/lib/remove-temp-tree.mjs';
 import {
-  cleanUrl, importPerformerAnswers, isNotFound, mergeFacts, parseAnswerCell, parseDateHead, parseResearchAnswers, parseSources,
+  cleanUrl, importPerformerAnswers, isNotFound, mergeFacts, parseAnswerCell, parseDateHead, parseQuestionHeader, parseResearchAnswers, parseSources,
   rowsToIncomingFacts, sameValue, shapeValue,
 } from '../scripts/data/import-research-answers.mjs';
+
+const newHeader = '題號｜番號或女優日文名｜中文名｜答案｜來源網址｜一致家數｜另有說法';
+const importer = fileURLToPath(new URL('../scripts/data/import-research-answers.mjs', import.meta.url));
+
+test('accepts an unparenthesized actor ID in a legacy question header', () => {
+  assert.deepEqual(parseQuestionHeader('cc18.tv:actor:189 測試名'), {
+    kind: 'performer', name: '測試名', source_actor_id: 'cc18.tv:actor:189', id: 'cc18-tv-actor-189',
+  });
+});
+
+test('new-table conflicts without an official answer use the larger agreement count', () => {
+  const entry = (value, agreement_count) => ({value, agreement_count, source_grade: 'C',
+    source_url: 'https://example.com/test', verified_at: '2026-12-07', attribution: PUBLIC_WEB_ATTRIBUTION});
+  const previous = {director: [entry('TEST-FIRST', 1)]};
+  const incoming = {director: [entry('TEST-MAJORITY', 3)]};
+  const {facts} = mergeFacts(previous, incoming, {newTable: true});
+  assert.equal(facts.director.length, 1);
+  assert.equal(facts.director[0].value, 'TEST-MAJORITY');
+  assert.deepEqual(facts.director[0].variants, [{...previous.director[0], label: VARIANT_LABEL}]);
+  assert.deepEqual(mergeFacts(facts, previous, {newTable: true}).facts, facts);
+});
+
+test('imports batches 20–23 with one command and keeps protected, unresolved and placeholder rows out', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'cc18-pkg24-'));
+  const save = (file, content) => {
+    const path = join(root, file);
+    mkdirSync(dirname(path), {recursive: true});
+    writeFileSync(path, typeof content === 'string' ? content : JSON.stringify(content));
+    return path;
+  };
+  const read = (file) => readFileSync(join(root, file), 'utf8');
+  const table = (file, lines) => save(file, [newHeader, ...lines].join('\n'));
+  const performer = 'data/performer-profiles-extra/cc18-tv-actor-101.json';
+  const work = 'data/official-facts-extra/TEST-101.json';
+  const source = 'https://example.com/test（C）';
+  try {
+    const map = save('map.json', {questions: {1: {id: 'cc18-tv-actor-999'}, 2: {id: 'cc18-tv-actor-102'}}});
+    save('data/search-index-v1.json', {performers: [
+      {stable_actor_id: 'cc18.tv:actor:103', name_ja: 'TEST-SEARCH'},
+      {stable_actor_id: 'cc18.tv:actor:104', name_ja: 'TEST-AMBIGUOUS'},
+    ]});
+    const seed = (id, field, value) => ({schema_version: 1, id, facts: {
+      [field]: [{value, source_url: 'https://example.com/official', source_grade: 'A', verified_at: '2026-12-06'}],
+    }});
+    save(performer, seed('cc18-tv-actor-101', 'debut_work', 'TEST-100'));
+    save(work, seed('TEST-101', 'series', 'TEST-OFFICIAL-SERIES'));
+    save('data/performer-profiles-extra/cc18-tv-actor-105.json', seed('cc18-tv-actor-105', 'name_ja', 'TEST-AMBIGUOUS'));
+    save('data/performer-profiles-extra/cc18-tv-actor-106.json', seed('cc18-tv-actor-106', 'name_ja', 'TEST-EXTRA'));
+    const debut = table('synth-20.md', [
+      `1-出道作｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜TEST-101｜${source}｜2｜TEST-102`,
+      `1-出道日｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜2024-09-20｜${source}｜1｜無`,
+      `2-出道作｜TEST-MAP｜TEST-ZH｜TEST-103｜${source}｜1｜無`,
+      `3-出道作｜TEST-SEARCH｜TEST-ZH｜TEST-104｜${source}｜1｜無`,
+      `4-出道作｜TEST-AMBIGUOUS｜TEST-ZH｜TEST-105｜${source}｜1｜無`,
+      `5-出道作｜TEST-MISSING｜TEST-ZH｜TEST-106｜${source}｜1｜無`,
+      `6-出道作｜TEST-EXTRA｜TEST-ZH｜TEST-107｜${source}｜1｜無`,
+      `7-出道作｜TEST-NAME（cc18.tv:actor:107）｜TEST-ZH｜找不到｜${source}｜1｜無`,
+    ]);
+    const timeline = table('synth-21.md', [
+      `1-改名紀錄｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜TEST-OLD → TEST-NAME｜${source}｜1｜無`,
+      `1-專屬片商變遷｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜2024-09 TEST-STUDIO 專屬；2026-08 結束專屬｜${source}｜1｜無`,
+      `1-引退／復出｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜2026-08-18 TEST-STATUS｜${source}｜1｜無`,
+      `2-引退／復出｜TEST-MAP｜TEST-ZH｜TEST-STATUS（2026-08-18）｜${source}｜1｜無`,
+      `3-改名紀錄｜TEST-SEARCH｜TEST-ZH｜無｜${source}｜1｜無`,
+      `3-引退／復出｜TEST-SEARCH｜TEST-ZH｜TEST-STATUS（私人帳號）｜${source}｜1｜無`,
+    ]);
+    const series = table('synth-22.md', [
+      `1｜TEST-101｜TEST-ZH（cc18.tv:actor:101）｜TEST-SERIES（前作 TEST-100）｜${source}｜3｜TEST-SERIES-ALT`,
+      `1｜TEST-102｜TEST-ZH｜無系列｜${source}｜1｜無`,
+      `1｜WAAA699｜TEST-ZH｜TEST-SERIES｜${source}｜1｜無`,
+      `1｜APNS-423｜TEST-ZH｜TEST-SERIES｜${source}｜1｜無`,
+      `1｜TEST-103｜TEST-ZH｜TEST-SERIES（ＪＫ）｜${source}｜1｜無`,
+    ]);
+    const director = table('generic.md', [
+      `1-導演｜TEST-101｜TEST-ZH｜TEST-DIRECTOR｜${source}｜1｜找不到`,
+      `1-導演｜TEST-104｜TEST-ZH｜TEST-DIRECTOR（本名）｜${source}｜1｜無`,
+      `1-出道作｜TEST-NAME（cc18.tv:actor:101）｜TEST-ZH｜TEST-100｜${source}｜1｜TEST-108`,
+    ]);
+    const run = (files, ...flags) => JSON.parse(execFileSync(process.execPath, [importer, `--answers=${files}`,
+      `--root=${root}`, `--map=${map}`, '--verified-at=2026-12-07', ...flags], {encoding: 'utf8'}));
+    const files = [debut, timeline, series, director].join(',');
+    const before = read(work);
+    assert.equal(run(files, '--dry-run').batches[2].work.totals.written, 1);
+    assert.equal(read(work), before);
+    assert.equal(existsSync(join(root, 'data/performer-profiles-extra/cc18-tv-actor-102.json')), false);
+
+    const result = run(files);
+    assert.deepEqual(result.batches[0].unresolved.map(({number, reason}) => [number, reason]), [[4, 'performer_id'], [5, 'performer_id']]);
+    assert.equal(result.batches[1].totals.private_blocked, 1);
+    assert.equal(result.batches[2].work.totals.protected_skipped, 1);
+    assert.equal(result.batches[2].work.totals.pending_review, 2);
+    assert.equal(result.batches[3].work.totals.private_blocked, 1);
+    const facts = JSON.parse(read(performer)).facts;
+    assert.deepEqual(Object.fromEntries(Object.entries(facts).map(([field, entries]) => [field, entries[0].value])), {
+      debut_work: 'TEST-100', debut: '2024-09-20', name_change: 'TEST-OLD → TEST-NAME',
+      exclusive_studio: '2024-09 TEST-STUDIO 專屬；2026-08 結束專屬', status: 'TEST-STATUS', status_date: '2026-08-18',
+    });
+    assert.deepEqual(facts.debut_work[0].variants.map((variant) => variant.value), ['TEST-101', 'TEST-102', 'TEST-108']);
+    assert.equal(facts.debut_work[0].variants[0].agreement_count, 2);
+    for (const [id, value] of [[102, 'TEST-103'], [103, 'TEST-104'], [106, 'TEST-107']]) {
+      const record = JSON.parse(read(`data/performer-profiles-extra/cc18-tv-actor-${id}.json`));
+      assert.equal(record.facts.debut_work[0].value, value);
+      if (id === 102) assert.equal(record.facts.status_date[0].value, '2026-08-18');
+    }
+    for (const id of [104, 107, 999]) assert.equal(existsSync(join(root, `data/performer-profiles-extra/cc18-tv-actor-${id}.json`)), false);
+    const workFacts = JSON.parse(read(work)).facts;
+    assert.equal(workFacts.series[0].value, 'TEST-OFFICIAL-SERIES');
+    assert.deepEqual(workFacts.series[0].variants.map((variant) => variant.value), ['TEST-SERIES', 'TEST-SERIES-ALT']);
+    assert.equal(workFacts.series[0].variants[0].note, '前作 TEST-100');
+    assert.equal(workFacts.series[0].variants[0].label, VARIANT_LABEL);
+    assert.equal(workFacts.series[0].variants[0].agreement_count, 3);
+    assert.equal(workFacts.director[0].value, 'TEST-DIRECTOR');
+    assert.equal(workFacts.director[0].attribution, PUBLIC_WEB_ATTRIBUTION);
+    assert.equal(workFacts.director[0].variants, undefined);
+    for (const id of ['TEST-102', 'TEST-103', 'TEST-104', 'WAAA-699', 'APNS-423']) {
+      assert.equal(existsSync(join(root, `data/official-facts-extra/${id}.json`)), false);
+    }
+    assert.equal(existsSync(join(root, 'data/official-facts')), false);
+    const repeated = run(files).batches;
+    assert.deepEqual(repeated.flatMap((batch) => batch.work ? [batch.performer.totals.written, batch.work.totals.written] : [batch.totals.written]), [0, 0, 0, 0, 0, 0]);
+    assert.deepEqual(JSON.parse(read(work)).facts, workFacts);
+
+    const explicit = table('generic.md', [`1｜TEST-101｜TEST-ZH｜TEST-DIRECTOR｜${source}｜1｜無`]);
+    assert.equal(run(explicit, '--question-type=director', '--dry-run').work.totals.written, 0);
+  } finally {
+    await removeTempTree(root);
+  }
+});
 
 const fixture = `# **CC18 深挖批次**
 
