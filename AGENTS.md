@@ -11,6 +11,7 @@
 2. 再讀 `seo/knowledge/upgrade-standard.md`、`seo/knowledge/common-mistakes.md`、`seo/knowledge/good-examples.md`、`seo/knowledge/web-sources.md`。若檔案尚未合併，合併後按此順序閱讀。
 3. 再讀 `docs/ops/data-collection-rules.md`（資料收集規矩：官方優先、一家即可、多數決、底線與 AI 查法）。新作品與舊頁修補都要照它補欄位。
 4. 再讀 `docs/ops/pitfalls.md`（踩過的坑、現有擋法與還缺什麼）。每次開工都要讀；能用程式擋的不要只寫在文件裡。
+5. 讀 `docs/ops/standing-rules.md`（站主 2026-12-10 固定規則）。
 
 ## 合併方式（2026-11-30 站主決定；合併時機於 2026-12-03 改過）
 
