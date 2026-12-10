@@ -32,4 +32,4 @@
 - 逐頁對照原文、檢查 Markdown 差異、再以正文 SHA／漢字數／保護欄位稽核作第三遍核對。`npm run lastmod:refresh` 已更新 10 篇日期；`npm run lastmod:test` 10/10 通過。
 - 五項逆查：原段落仍在、標題與內文相符、跨系列連結已移除、保護頁未改、官方日期與片長未改。
 
-其餘 F 候選留待後續逐頁核對；沒有可證實 sibling 的頁面不硬填。草稿 PR：待建立，不合併。
+其餘 F 候選留待後續逐頁核對；沒有可證實 sibling 的頁面不硬填。草稿 PR：[#397](https://github.com/yaoshengmarketing-prog/cc18/pull/397)，不合併。
