@@ -97,4 +97,4 @@ HUBLK-081 是 Hunter「ハンターブラック」系列收錄的作品。來源
 
 ### HUBLK-081 的配信版有多長？
 
-HUBLK-081 的配信版為 137 分鐘。片長採[官方配信商品頁](https://api.video.dmm.co.jp/graphql)所列的配信版資料。
+HUBLK-081 的配信版為 137 分鐘。片長採[官方配信商品頁](https://video.dmm.co.jp/av/content/?id=hublk00081)所列的配信版資料。

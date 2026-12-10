@@ -92,4 +92,4 @@ MUDR-406 由無垢收錄南日菜乃。來源簡介先寫她幼年喪母、在�
 
 ### MUDR-406 的配信版有多長？
 
-MUDR-406 的配信版為 116 分鐘。片長採[官方配信商品頁](https://api.video.dmm.co.jp/graphql)所列的配信版資料。
+MUDR-406 的配信版為 116 分鐘。片長採[官方配信商品頁](https://video.dmm.co.jp/av/content/?id=mudr00406)所列的配信版資料。

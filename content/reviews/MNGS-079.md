@@ -112,4 +112,4 @@ MNGS-079 是 MOODYZ 收錄彩月七緒的作品。來源簡介說，主角陪妻
 
 ### MNGS-079 的配信版有多長？
 
-MNGS-079 的配信版為 160 分鐘。片長採[官方配信商品頁](https://api.video.dmm.co.jp/graphql)所列的配信版資料。
+MNGS-079 的配信版為 160 分鐘。片長採[官方配信商品頁](https://video.dmm.co.jp/av/content/?id=mngs00079)所列的配信版資料。
