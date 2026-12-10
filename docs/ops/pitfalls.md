@@ -409,6 +409,13 @@
 - **現在怎麼擋：** `local-codex-run.mjs` 與 `selection-gate.mjs` 加入單獨「題供」；`scripts/validate-content.mjs` 對所有 review markdown 和 search-content JSON 加 `INTERNAL_TIGONG_COPY` blocker，發布前與 CI 的 `content:validate` 都會擋。CI 另直接跑 `tests/typo-tigong.test.mjs`，`tests/ops-pitfalls.test.mjs` 鎖定本條與接線。FWAY-107 正文只把「題」改成「提」，同步更新審核 hash。
 - **還缺什麼：** `data/editorial-briefs/` 的歷史檔及少數 `data/review-quality/` 內部 signal 仍有「題供」；本包不批次改寫歷史編輯資料，後續若重用 brief，仍須由寫稿閘門及發布前檢查把關。
 
+### 56. 人物資料的推估值可能流入 JSON-LD
+
+- **發生什麼：** 2026-12-10 站主定案，人物資料完全找不到來源時，頁面可在數字後標「（推估）」，結構化資料（JSON-LD）不得包含推估值。當時只有文字規則，建置流程沒有檢查。
+- **根本原因：** 頁面可見文字和 JSON-LD 都可能使用同一筆人物資料，原有建置後檢查也沒有掃描 JSON-LD 裡的「推估」標記。
+- **現在怎麼擋：** `npm run validate` 在建置後執行 `scripts/validate-estimated-jsonld-postbuild.mjs`，掃描 `dist/` 內所有 HTML 的 JSON-LD 原文與解析後的字串（含巢狀物件與陣列）。命中「推估」或 JSON 解析失敗時列出檔案和該段內容並回傳失敗。`tests/estimated-jsonld.test.mjs` 涵蓋可見文字放行、巢狀與 Unicode 跳脫的推估值，以及無效 JSON。
+- **還缺什麼：** 未標「推估」的數字仍須由資料查核確認來源。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
