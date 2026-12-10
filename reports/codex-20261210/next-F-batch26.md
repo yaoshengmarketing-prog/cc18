@@ -24,6 +24,6 @@ DAHLIA、MOODYZ、Fitch 官網本次可讀；FANZA 與 OPPAI 商品頁本次未�
 
 ## 驗證與待審
 
-`npm run content:validate`：950 已發布、952 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 通過（建置後內部壞鏈 0）；提交後 `lastmod:test`、PR CI 待填。未合併。
+`npm run content:validate`：950 已發布、952 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 通過（建置後內部壞鏈 0）；`lastmod:test` 10/10 通過；PR CI 待填。未合併。
 
 審查端須在預覽及上線後，以手機 390px、桌機 1200px 各截全頁並查看五頁比較段、目錄、主要按鈕、圖片、外連與橫向捲動。本站尚未上線，無正式站截圖路徑。
