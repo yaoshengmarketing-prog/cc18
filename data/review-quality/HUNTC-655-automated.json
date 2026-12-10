@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "id": "HUNTC-655",
+  "checked_at": "2026-12-09T05:33:26.850Z",
+  "review_sha256": "8a18802092b268efa73ebe3c77b648f616d830b9d6bde72cd198b3b38d5068a7",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "title_lacks_primary_source_adult_topic",
+    "sitewide_reused_sentences",
+    "repeated_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "repeated_sentences",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 1,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

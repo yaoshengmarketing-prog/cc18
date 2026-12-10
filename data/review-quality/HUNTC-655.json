@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-655",
+  "review_sha256": "8a18802092b268efa73ebe3c77b648f616d830b9d6bde72cd198b3b38d5068a7",
+  "selected_thesis": "本作的可辨識之處是文化祭攤位中的男裝角色扮演；公開資料足以幫讀者按設定選片，但不足以判斷成片呈現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "3年○組の文化祭の模擬店は…",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "3年○組の文化祭の模擬店は…",
+    "presentation_feature": "學生設定",
+    "editorial_judgment": "以文化祭攤位為場景、以男裝角色扮演為人物設定，說明讀者能據此做出的選片取捨，並釐清兩種官方片長及三種日期。",
+    "source_keywords": [
+      "3年○組の文化祭の模擬店は…",
+      "學生設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方日文原題與來源簡介都指向文化祭模擬攤位及男裝角色扮演。",
+      "supports": "本作的選片線索比單看校園風格標籤更具體。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列導演まさのり及系列「3年○組の文化祭の模擬店は…」。",
+      "supports": "可以核實導演與系列名稱，但不能據此指定前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 與 FANZA 的已核對資料分別列出 DVD 版及配信版片長，日期欄位也各有類型。",
+      "supports": "版本片長與日期須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與官方事實資料均未提供演員署名，本站掃描結果亦無同演員已發布評析。",
+      "supports": "不補寫人物名稱或站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷",
+    "同系列前作、後作及固定情節",
+    "影片畫面、聲音、台詞、節奏與演出評價",
+    "FANZA 評分、評論及影片章節"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

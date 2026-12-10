@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "AVSA-465",
+  "checked_at": "2026-12-09",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "AVSCollector’s",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=avsa00465",
+    "checked_at": "2026-12-09"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=avsa00465",
+      "checked_at": "2026-12-09",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=19fC0x4_A3D&cat=19",
+      "checked_at": "2026-12-09",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-09"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-09"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "AVSA-456",
+      "title": "AVSA-456｜北野未奈掌控公寓房間",
+      "path": "/works/avsa-456/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "FJIN-173",
+      "title": "FJIN-173 北野未奈｜備孕夫妻與模特兒邀約選片評析",
+      "path": "/works/fjin-173/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "MIAB-681",
+      "title": "同是裸體攝影，這次的秘密藏在休息空檔",
+      "path": "/works/miab-681/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-09"
+  }
+}

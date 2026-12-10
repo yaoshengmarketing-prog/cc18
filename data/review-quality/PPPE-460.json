@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "PPPE-460",
+  "review_sha256": "9b6ca316b82c9347fe962167d238aa4248522e69644bbbc3751b822ade629646",
+  "selected_thesis": "本作可確認的選片重點是診察名義下的非自願情境；入社前檢查與感冒初診之間的具體關係，現有材料尚不能釐清。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "PPPE-460-LTX",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "PPPE-460-LTX",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以標題和來源簡介各自能支持的設定為界，整理非自願題材、日期類型與配信版資料。",
+    "source_keywords": [
+      "PPPE-460-LTX",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題寫入社前健康檢查，來源簡介寫因感冒首次就醫。",
+      "supports": "兩種公開表述都可指出，但不能自行補出它們之間的經過。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將診察、麻醉與非自願情境連在一起。",
+      "supports": "選片時應明確標示醫療權力失衡與非自願題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果沒有其他同演員已發布評析。",
+      "supports": "目前不能建立同演員作品比較或內部作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把簡介中的角色姓名當成已核實的演員署名。",
+    "不推定入社前檢查與感冒初診的先後經過。",
+    "不推定導演、系列、前後作、官方評價或影片章節。",
+    "不由宣傳設定推論成片品質或實際演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "TANF-046",
+  "review_sha256": "f0935ce6d06b3a6409597ba35020be2058f6ce53094567558ca3e4bacf8f87e7",
+  "selected_thesis": "本作公開簡介的關鍵是有人藉偶像夢想接近角色，並以欺騙、藥物及酒精推動非自願情境；選片時應先確認自己是否接受這個前提。",
+  "title_basis": {
+    "performer": "日向由奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "日向由奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "潮吹滿面",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "アイドルを夢見るコスプレイヤーをダマしてキメセクAV堕ち",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "日向由奈",
+    "presentation_feature": "潮吹滿面",
+    "editorial_judgment": "以公開簡介中的人物動機與同演員作品的處境差異，判斷讀者是否適合這部含藥物操控的作品。",
+    "source_keywords": [
+      "日向由奈",
+      "潮吹滿面",
+      "アイドルを夢見るコスプレイヤーをダマしてキメセクAV堕ち",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明在 Cosplayer 活動相識、約在 KTV 再見，並以欺騙、藥物及酒精推動後續情境。",
+      "supports": "本作以偶像夢想遭利用和非自願情境為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分別記錄官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "URMT-009 來源快照以五天約定與兄妹角色為前提；PRED-894 來源快照以母親施壓女兒為前提。",
+      "supports": "三部同演員作品可依人物關係及壓力來源作具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案中的次數或形容詞當成觀看後的品質評價。",
+    "未推定導演、同系列前後作、DVD 版片長或官方章節安排。",
+    "未推定演員經歷，也未描述實際畫面、聲音或台詞。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

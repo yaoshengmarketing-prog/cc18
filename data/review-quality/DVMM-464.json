@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DVMM-464",
+  "review_sha256": "28ed77394bdeb4fe51230ff90f95a922a5214a6fbd283cb21c4826c378902e5f",
+  "selected_thesis": "片商題名與來源簡介都指向保育士角色設定；身形和畫質標籤可供篩選，卻無法取代角色設定。選片時還應分清日期及片長所屬版本。",
+  "title_basis": {
+    "performer": "神坂朋子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "神坂朋子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "4K】L罩杯爆乳",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "どすけべ○○（ディープス）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "神坂朋子",
+    "presentation_feature": "4K】L罩杯爆乳",
+    "editorial_judgment": "用角色設定回答選片問題，並釐清日期與片長的不同記錄。",
+    "source_keywords": [
+      "神坂朋子",
+      "4K】L罩杯爆乳",
+      "どすけべ○○（ディープス）",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方日文題名與本站來源簡介都提出保母、保育士角色設定。",
+      "supports": "本作可以按角色題材辨認；來源標籤中的身形與畫質分類沒有完整表達這項設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方發售日為 2026-11-17，FANZA 官方配信開始日為 2026-11-13，本站來源檔日期為 2026-11-13。",
+      "supports": "三筆日期須分別標示，來源檔日期類型尚未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "既有官方頁資料記錄的版本片長為 165 分鐘，FANZA 配信版片長為 169 分鐘。",
+      "supports": "兩筆片長相差 4 分鐘，但不能據此推論內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄列「どすけべ○○」，導演未列；本站程式掃描沒有找到其他已發布的同演員評析。",
+      "supports": "可確認本作系列名稱，尚無可核對的站內同演員比較或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未由宣傳文字推論影片品質、實際演出或章節安排。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未由番號或系列名稱推算前作、後作。",
+    "未替尚無紀錄的 FANZA 評價、導演或同演員作品補值。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}

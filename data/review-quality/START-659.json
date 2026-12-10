@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "START-659",
+  "review_sha256": "959220b77d246b52db5269a62a757d63e61288f90d4539b2a1cc4023a985ab9a",
+  "selected_thesis": "本作以舞者追求試鏡機會時，與支持她的戀人因壓力和誤會發生爭執為起點；相較於渚戀生另一部站內作品的假採訪設局，選片差別在於讀者想看既有情侶關係，還是事先安排的惡作劇情境。",
+  "title_basis": {
+    "performer": "渚戀生",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "渚戀生",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "和好性愛是最舒服的",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "偶像設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "渚戀生",
+    "presentation_feature": "和好性愛是最舒服的",
+    "editorial_judgment": "用舞者的試鏡壓力與戀人誤會，區分本作和同演員另一部假採訪題材作品。",
+    "source_keywords": [
+      "渚戀生",
+      "和好性愛是最舒服的",
+      "偶像設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔快照描述戀生為試鏡努力，戀人優君支持她，兩人因壓力與誤會爭執。",
+      "supports": "本作的選片重點是既有情侶關係中的衝突與和好設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-632 的關聯作品來源快照描述偽裝成密著紀錄片的假採訪與事先設計的情境。",
+      "supports": "兩部同演員作品的衝突起點不同，可據此比較選片需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品資料列導演セブン、官方出品日與版本片長；FANZA 公開前端資料另列發售日、配信開始日與配信版片長。",
+      "supports": "日期應按類型分列，片長應標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為官方配信開始日。",
+    "未依宣傳文案推論實際演出、畫面、聲音或成片品質。",
+    "未將同演員作品稱為官方系列或前後作。",
+    "未補寫尚無紀錄的 FANZA 評分、評論、官方章節表或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "PPPE-459",
+  "review_sha256": "af11651239b517d9626c54f5eff968d5997d9b6801bc076e88c3d68da7c5f54f",
+  "selected_thesis": "公開標題與來源簡介都把在職接待背景連到出道企劃；職業情境比單一「出道作」標籤更能幫讀者判斷是否符合偏好。",
+  "title_basis": {
+    "performer": "西条ありさ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "西条ありさ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "超有名優良店在籍",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "西条ありさ",
+    "presentation_feature": "超有名優良店在籍",
+    "editorial_judgment": "以官方標題和來源簡介核對職業前提，區分具體設定與泛稱出道的標籤，並釐清日期及版本資料。",
+    "source_keywords": [
+      "西条ありさ",
+      "超有名優良店在籍",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "OPPAI 官方日文標題寫明現役成人陪酒店從業者及出道，來源簡介也提及店內接待。",
+      "supports": "職業背景是本作可核對的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OPPAI 官方作品頁列發售日為 2026-11-17、DVD 版片長為 120 分鐘；FANZA 公開前端資料列配信開始日為 2026-11-13、配信版片長為 120 分鐘。",
+      "supports": "兩種日期須分列；兩個版本的官方片長紀錄相同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁未列導演與系列；本次資料沒有官方章節表或 FANZA 評價分數。",
+      "supports": "不能補寫系列順序、影片分段或口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的中文譯名當作已核准的演員顯示名。",
+    "未將宣傳語當作演員個人經歷的獨立證明。",
+    "未推論影片畫面、表演、節奏或觀眾評價。",
+    "未依番號推定前作或後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

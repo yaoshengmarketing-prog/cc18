@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "PPPE-460",
+  "generated_at": "2026-12-09T15:45:11.995Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/PPPE-460.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "PPPE-460-LTX",
+    "premise": "作品以「PPPE-460-LTX」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「PPPE-460-LTX」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "PPPE-460-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "標題寫「入社前健康檢查」，來源簡介卻寫因感冒首次就醫；選片時能確認的故事前提是什麼？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-09 已核對官方發售日、配信開始日、配信版片長、品番及片商。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=pppe00460",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eonBAwxc16l&cat=19",
+      "supports": "來源檔保存的標題、簡介與日期；本次未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "分辨標題的入社前檢查與簡介的感冒初診，避免替兩者補出未記載的經過。",
+    "從醫療場所的權力失衡與非自願設定，說明題材取捨。",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可確認的選片重點是診察名義下的非自願情境；入社前檢查與感冒初診之間的具體關係，現有材料尚不能釐清。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "PPPE-460-LTX",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "入社前健康檢查：診察名義下的非自願情境",
+  "display_short_title": "入社前健康檢查",
+  "title": "標題與簡介的就醫起點，該怎麼讀？",
+  "seo_title": "PPPE-460 入社前健康檢查｜公開設定與版本資料",
+  "social_title": "入社前健康檢查：先看清就醫設定與題材界線",
+  "short_review": "官方標題指向入社前健康檢查，來源簡介另以因感冒初診開場。兩者如何銜接尚無紀錄；可以確認的是醫療場所中的非自願設定，適合與否應先按這項題材界線判斷。",
+  "editorial_angle": "以標題和來源簡介各自能支持的設定為界，整理非自願題材、日期類型與配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題寫入社前健康檢查，來源簡介寫因感冒首次就醫。",
+      "supports": "兩種公開表述都可指出，但不能自行補出它們之間的經過。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將診察、麻醉與非自願情境連在一起。",
+      "supports": "選片時應明確標示醫療權力失衡與非自願題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果沒有其他同演員已發布評析。",
+      "supports": "目前不能建立同演員作品比較或內部作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把簡介中的角色姓名當成已核實的演員署名。",
+    "不推定入社前檢查與感冒初診的先後經過。",
+    "不推定導演、系列、前後作、官方評價或影片章節。",
+    "不由宣傳設定推論成片品質或實際演出。"
+  ],
+  "decision_guide": {
+    "thesis": "想找醫療場所與非自願情境的讀者，可依公開設定辨識本作；若不接受這類題材，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方標題指向入社前健康檢查，來源簡介另寫因感冒首次就醫。",
+      "來源簡介以診察名義下的侵害與麻醉後的非自願情境為重點。",
+      "兩種就醫表述的具體銜接方式尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先辨認醫療場所、診察權力失衡與非自願設定，再決定是否選片的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "不接受麻醉或非自願情境的讀者。",
+      "需要確認演員、章節或既有觀眾評價後才選片的讀者；這些資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "標題與簡介各自交代了什麼就醫起點？",
+      "三個日期分別是什麼類型？",
+      "目前能核對哪個版本的片長與哪些正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看故事前提",
+      "body": "PPPE-460 的官方日文標題指向「入社前健康檢查」，本站保存的來源簡介則說，角色日葵因感冒到首次就診的醫院。現有材料沒有交代這次就醫與入社前檢查如何銜接，因此不能替作品補出一條確定的時間線。兩種表述共同指向醫療場所；簡介進一步把診察名義下的侵害、麻醉與非自願情境列為重點。這是閱讀公開設定的依據，不是對影片畫面的描述。本次材料沒有可逐句核對的片商官方簡介全文，相關情節僅依來源簡介表述。"
+    },
+    {
+      "heading": "題材取捨與人物資料",
+      "body": "這部適合想在選片前確認醫療權力失衡題材界線的讀者；不接受麻醉或非自願情境的讀者，則可直接避開。標題中的入社前檢查與簡介中的感冒初診，是目前最值得區分的設定差異，但不足以判斷哪一種佔據更多內容。演員官方署名與已核准的繁中顯示名尚無紀錄；「日葵」只是來源簡介中的角色名稱，不作為演員姓名。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，因而尚無可核對的同演員作品比較。導演尚無紀錄，官方頁未列系列；可確認的前作、後作亦尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開資料列官方配信開始日為 2026-11-13，官方發售日為 2026-11-17。本站來源檔另記 2026-11-18；來源檔日期類型尚未核實，不能把它改稱為官方發售日或配信開始日。FANZA 品番為 pppe00460，官方資料所列片商及標籤名稱為 OPPAI。配信版片長為 121 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄。已提供的正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=pppe00460)。本次資料未提供可列出的片商作品頁或 FANZA DVD 商品頁。[本站來源頁](https://cc18.tv/player.php?uuid=eonBAwxc16l&cat=19)僅供追溯來源檔，並非片商官網。"
+    },
+    {
+      "heading": "評價、章節與資料範圍",
+      "body": "FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此無從列出影片分段或概括觀眾口碑。以上官方日期、品番、片商與配信版片長，依 2026-12-09 核對的 FANZA 公開前端資料整理；標題與故事前提另參照本站保存的來源檔。本次沒有觀看影片內容，公開文案亦不足以判斷實際節奏或演出品質。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到三個不同日期？答：2026-11-13 是官方配信開始日，2026-11-17 是官方發售日，2026-11-18 是來源檔原值；來源檔日期類型尚未核實。問：標題的健康檢查與簡介的感冒初診，哪個才是完整劇情？答：目前只能分別確認兩種公開表述，尚無資料能說明它們如何銜接。問：能按評價或章節選片嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄；目前較可靠的取捨依據是公開設定中的非自願題材。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a000f1a22e3c72a4e7411b1e2824f00731f82c4329729e0982e7032a811de71f",
+    "response_sha256": "feb68d86b4ffbd21d0d07f2d720a757174a12c32b2678ab18d9a152a889bf6fb",
+    "research_input_sha256": "b7e84cc42b73de19cf61ed8fd1c9605459dac3de549c481d6840e8a845132495",
+    "official_facts_sha256": "df02116bfb2cffc182a1b9281a9605e48b14407edac0115850abc10bff6a101f",
+    "official_listings_sha256": "bb5471507d438000cba8c1883ef39a9ad7ffc1d31d9a60a87b8c734d8094cbb8",
+    "related_source_ids": []
+  }
+}

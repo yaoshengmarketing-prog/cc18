@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-809",
+  "generated_at": "2026-12-09T16:43:56.191Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SKMJ-809.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "徹底驗證",
+    "premise": "作品以「徹底驗證」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「徹底驗證」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "徹底驗證",
+      "真的是天使",
+      "白衣天使竟然有神展開w",
+      "在無法出聲的情況下"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "企劃片",
+      "720p",
+      "HD",
+      "全高清 (FHD)"
+    ]
+  },
+  "research_question": "這部作品與只以「護理師」標籤找片相比，公開資料多提供了哪些可用來選片的設定？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=nYYMZ8zjJ4z&cat=19",
+      "supports": "來源檔的標題、簡介與標籤記錄了大學醫院、早晨巡房、以窗簾隔開的大病房，以及不便出聲的情境；來源頁本次未重新開啟。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對官方發售日、官方配信開始日、配信版片長、片商、導演與系列欄狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1324skmj00809",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從巡房與大病房的公開設定，判斷這是否符合讀者想找的護理師題材。",
+    "分清同日記錄的三種日期，以及配信版的版本資料。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是早晨巡房與一簾之隔的大病房，而不只是「護理師」標籤；公開資料不足以判斷實際呈現，也沒有可核對的同演員或同系列作品可作片對片比較。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "徹底驗證",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "企劃片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "大學醫院早晨巡房的病房企劃",
+  "display_short_title": "早晨巡房病房企劃",
+  "title": "一簾之隔如何界定這部護理師題材",
+  "seo_title": "SKMJ-809 選片評析｜早晨巡房與大病房設定",
+  "social_title": "早晨巡房與大病房：這部護理師題材怎麼選",
+  "short_review": "公開文案把情境限定在大學醫院的早晨巡房，以及僅以窗簾相隔、旁邊還有其他病人的大病房。想依這個特定場所與處境挑片，可先看本作；若需要演員名單、章節或觀眾評價才能決定，目前資料尚不足。",
+  "editorial_angle": "以巡房、窗簾隔間和不便出聲三項公開設定，說明本作比籠統的護理師標籤多了什麼選片線索。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介將早晨巡房與大病房的窗簾隔間放在同一情境。",
+      "supports": "可依場所和處境辨識本作的宣傳設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「護士」「看護婦」，但沒有交代巡房及病房隔間。",
+      "supports": "單看職業標籤不足以回答本作與一般護理師題材的選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期可按類型分列，片長可明確標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演ワントップ，系列欄未列；演員署名及評價資料尚無紀錄。",
+      "supports": "不能補出人物身分、系列前後作或觀眾口碑。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把文案中的「現職護理師」當作已核實的人物經歷。",
+    "未推論影片章節、實際表演、聲音或拍攝方式。",
+    "未依番號或題材推定官方系列與前後作。",
+    "未補寫演員姓名、FANZA 評分或 DVD 版資料。"
+  ],
+  "decision_guide": {
+    "thesis": "想找以早晨巡房和大病房隔間為明確前提的護理師題材，可從本作的公開簡介判斷；想按演員或觀眾評價選片，現有資料尚不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以大學醫院的早晨巡房作為情境起點。",
+      "來源簡介設定病房僅以窗簾相隔，且人物不便出聲。"
+    ],
+    "audience_for": [
+      "想找有巡房與大病房隔間設定的護理師題材讀者。",
+      "希望先核對官方日期及配信版資料，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先確認演員姓名或比較同演員作品才選片的讀者；目前缺少可核對的演員資料。",
+      "希望先參考官方章節表或 FANZA 觀眾評價的讀者；兩者目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作的護理師題材具體設定是什麼？",
+      "三筆同日日期分別代表什麼？",
+      "目前有哪些版本、演員及評價資料可核對？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從病房設定挑片",
+      "body": "SKMJ-809 是赤面女子的作品。來源標題與簡介以大學醫院的早晨巡房為起點：病人在巡房時向護理師展示私密狀態，情境設在只用窗簾隔開、旁邊還有其他病人的大病房，文案也強調不便出聲。這些是公開宣傳提出的情境，不能據此確認參與者的真實職業，或推論影片如何呈現互動。對選片較有用的差異是場所與處境：來源標籤雖列「護士」「看護婦」，但單靠職業標籤看不出巡房、窗簾隔間及其他病人在場的設定。想找這一組前提的讀者，可以把本作列入候選；若只想看不涉及病房中其他人的護理師題材，這份簡介所述的情境可能不合需求。"
+    },
+    {
+      "heading": "人物與系列能確認到哪裡",
+      "body": "來源人物關係未列演員姓名，已核對的官方資料也沒有可用的演員署名，因此演員身分尚無紀錄，不能從來源標題另取別名。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，故沒有可核對的同演員作品可供連結或比較。官方資料列出的導演為ワントップ；官方系列欄未列，前作與後作也尚無紀錄。現有材料同樣沒有另一部雙方設定皆可核對的作品，因此不能把相近題材說成同系列，也不能做片對片的品質比較。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 11 月 13 日、官方配信開始日亦為 2026 年 11 月 13 日。本站來源檔另記 2026 年 11 月 13 日；來源檔日期類型尚未核實，即使日期相同，也須與前兩項分開保留。\n配信版片長為 167 分鐘。DVD 版及 Blu-ray 版片長尚無紀錄；本次也沒有可列的 DVD 商品頁。可核對的正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1324skmj00809)。廠牌獨立作品頁尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=nYYMZ8zjJ4z&cat=19)用於核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "選片取捨與尚缺資料",
+      "body": "這部適合想按「早晨巡房加大病房隔間」挑護理師題材的讀者，因為來源簡介提供了比職業標籤更明確的處境。若選片時需要知道演員是誰、是否屬於某個系列，或先看觀眾反應，現有資料無法補足：演員署名尚無紀錄、官方頁未列系列，FANZA 評價分數與評論尚無紀錄。官方章節表也尚無紀錄，不能把文案的敘述拆寫成影片分段。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期相同，能合稱配信日嗎？答：不能。官方發售日與官方配信開始日各有明確類型；來源檔日期保留原值，來源檔日期類型尚未核實。\n問：能與本站其他同演員作品怎麼選？答：目前本站沒有其他已發布的同演員評析頁，而且本作演員姓名尚無紀錄，無法建立可靠的同演員比較。\n問：有評價或章節可參考嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄；可先依公開的巡房與病房設定判斷是否符合偏好。"
+    },
+    {
+      "heading": "資料出處",
+      "body": "官方日期、配信版資料、片商、導演與系列欄狀態取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及其[配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1324skmj00809)，本次核對日為 2026 年 12 月 10 日。情境、來源檔日期與標籤依本站保存的[來源頁資料](https://cc18.tv/player.php?uuid=nYYMZ8zjJ4z&cat=19)整理；來源頁本次未重新開啟。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1cdff4704d77d6d8c2ed4e42ba39ede4543206c28b2411e4d118136eeafdbfc9",
+    "response_sha256": "eea603c5d7d2a750ffbf89383a3c4ee68b5067a32124d075adcbfdcbd9dbadd4",
+    "research_input_sha256": "cda0099359a304768a9e7dc043203363adfcba198257521608b2152cb4b4176f",
+    "official_facts_sha256": "afeb944cdfff0acaa71e5c7f5639dbd99b7dc49b8537355d4d6d1e2618c86b1a",
+    "official_listings_sha256": "ec94d8366b7ab56c7be7702f97bcce5a83b624107b5947da06cc02308c7acd9d",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-586",
+  "checked_at": "2026-12-10",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "無垢",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mukd00586",
+    "checked_at": "2026-12-10"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mukd00586",
+      "checked_at": "2026-12-10",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=GtbwmLyKfi&cat=19",
+      "checked_at": "2026-12-10",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-10"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-10"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CAWB-040",
+      "title": "CAWB-040 彩月七緒｜租屋衝突如何被寫成施暴藉口",
+      "path": "/works/cawb-040/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "DSOD-060",
+      "title": "DSOD-060 彩月七緒｜同居情侶遇上男友前輩",
+      "path": "/works/dsod-060/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "JUR-897",
+      "title": "丈夫的工作出了事，為什麼是妻子付代價？",
+      "path": "/works/jur-897/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MNGS-070",
+      "title": "MNGS-070 彩月七緒｜按摩店意外重遇女友姊姊",
+      "path": "/works/mngs-070/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MNGS-079",
+      "title": "MNGS-079｜彩月七緒的攝影棚代班",
+      "path": "/works/mngs-079/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "NSODN-025",
+      "title": "NSODN-025 彩月七緒｜婚姻視角選片評析",
+      "path": "/works/nsodn-025/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "PPPE-449",
+      "title": "PPPE-449 彩月七緒｜女友姐姐選片評析",
+      "path": "/works/pppe-449/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "PRED-907",
+      "title": "從搜查官與敵對組織的關係，看這部作品怎麼選",
+      "path": "/works/pred-907/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "SODAH-012",
+      "title": "錯過末班車，讓同學關係有了轉折",
+      "path": "/works/sodah-012/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-10"
+  }
+}

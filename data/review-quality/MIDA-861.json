@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-861",
+  "review_sha256": "d9dd8ab489063db780984a4f41c5cdad501ac47c7aefb34faab089a893377f92",
+  "selected_thesis": "本作公開設定的辨識點是繼父利用醫生身分取得信任並侵犯繼女；MIDA-786 的來源設定則是家中手足關係與夏日。兩者不能只因演員相同就視為相近題材，尤其本作涉及明確的權力濫用。",
+  "title_basis": {
+    "performer": "泉ももか",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "泉ももか",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "泉百華",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "泉ももか",
+    "presentation_feature": "泉百華",
+    "editorial_judgment": "以公開簡介辨認醫療權威、家庭關係及非自願情境，並與同演員已發布作品比較。",
+    "source_keywords": [
+      "泉ももか",
+      "泉百華",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作日文原題與來源簡介都以醫生繼父、檢查及生理用品教導作為設定。",
+      "supports": "可辨認醫療身分與家庭權力濫用是本作的題材核心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-786 的來源快照以家中手足關係和夏日為設定。",
+      "supports": "兩部同演員作品的人物關係及選片界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日、配信版片長與導演；官方系列欄未列。",
+      "supports": "版本資料可分別陳述，不能由番號推定前後作或系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定角色年齡或演員私人經歷。",
+    "未描述實際畫面、聲音、台詞、演出效果或影片分段。",
+    "未推定 DVD 版片長、官方系列、前後作或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}

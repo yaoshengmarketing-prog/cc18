@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-809",
+  "review_sha256": "89f4b6abb1fb3fbed8f3507bccf8fa2111064856d5a8e016de36180d671c9dbe",
+  "selected_thesis": "本作的選片線索是早晨巡房與一簾之隔的大病房，而不只是「護理師」標籤；公開資料不足以判斷實際呈現，也沒有可核對的同演員或同系列作品可作片對片比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "徹底驗證",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "徹底驗證",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以巡房、窗簾隔間和不便出聲三項公開設定，說明本作比籠統的護理師標籤多了什麼選片線索。",
+    "source_keywords": [
+      "徹底驗證",
+      "素人企劃",
+      "企劃片",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介將早晨巡房與大病房的窗簾隔間放在同一情境。",
+      "supports": "可依場所和處境辨識本作的宣傳設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「護士」「看護婦」，但沒有交代巡房及病房隔間。",
+      "supports": "單看職業標籤不足以回答本作與一般護理師題材的選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期可按類型分列，片長可明確標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演ワントップ，系列欄未列；演員署名及評價資料尚無紀錄。",
+      "supports": "不能補出人物身分、系列前後作或觀眾口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把文案中的「現職護理師」當作已核實的人物經歷。",
+    "未推論影片章節、實際表演、聲音或拍攝方式。",
+    "未依番號或題材推定官方系列與前後作。",
+    "未補寫演員姓名、FANZA 評分或 DVD 版資料。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}

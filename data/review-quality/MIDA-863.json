@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-863",
+  "review_sha256": "ec513ac9a6f44d6cdcc1a6a4481818400a1ebd40995556ad0ca11204588f4675",
+  "selected_thesis": "本作的辨識點是家政婦在家務失手後被安排成專屬女僕的權力關係；想看這種角色轉變可選本作，偏好交友軟體相識設定則可查 MIDA-788。",
+  "title_basis": {
+    "performer": "恋川こもも",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "恋川こもも",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "將只有大奶這項優點",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "恋川こもも",
+    "presentation_feature": "將只有大奶這項優點",
+    "editorial_judgment": "用人物關係的起點比較兩部同演員作品，並將版本資料與來源檔日期分開說明。",
+    "source_keywords": [
+      "恋川こもも",
+      "將只有大奶這項優點",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以派遣家政婦、家務失手與專屬女僕安排建立情境。",
+      "supports": "可將家務雇用關係及身分轉變作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-788 的已提供來源簡介以交友軟體相識、受呼喚到場建立關係。",
+      "supports": "兩部同演員作品可比較人物如何相識，以及關係由何種安排推動。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄 DVD、配信版本及其日期和片長。",
+      "supports": "版本資訊須各按來源與類型列示，不能混為同一筆資料。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「戀川小桃」升為人物主要名稱。",
+    "未推測演員經歷、影片段落、實際演出或觀看品質。",
+    "未把 MOODYZ DIVA 標籤當成官方系列，也未推定前後作。",
+    "未引用未開啟的 FANZA DVD 頁面欄位或編造評分。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-08T16:00:00.000Z"
+}
