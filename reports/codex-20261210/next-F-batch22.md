@@ -1,6 +1,6 @@
 # F22 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch22-20261211`；僅供審查，不合併。本包修改 7 篇：GVG-362、GVH-891、NACT-205、NLD-034、REBD-1076、REBD-1085、ROE-522。
+草稿 PR：[#411](https://github.com/yaoshengmarketing-prog/cc18/pull/411)；分支 `codex/next-f-series-batch22-20261211`；僅供審查，不合併。本包修改 7 篇：GVG-362、GVH-891、NACT-205、NLD-034、REBD-1076、REBD-1085、ROE-522。
 
 ## 逐頁結果
 
