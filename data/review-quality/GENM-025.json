@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "GENM-025",
-  "review_sha256": "71997c1ca6e401bfc8a6ff21505275484ac122168e03a0689afe9503618eeef1",
-  "selected_thesis": "GENM-025 的選片線索是野外與車內情境，以及簡介所寫的主動誘惑設定；它與歡迎會後的私人邀約、診所角色企劃有明確差別。",
+  "review_sha256": "76e7a5b540b920fe53ecbe111329b073707789e4b331d658a7b73e95035f37f2",
+  "selected_thesis": "GENM-025 的選片線索是野外與車內情境，以及簡介所寫的主動誘惑設定；比較作品須另有官方同系列依據。",
   "title_basis": {
     "performer": "深田詠美",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "深田詠美",
     "presentation_feature": "露出誘惑的究極美少女",
-    "editorial_judgment": "比較同演員作品的場景與人物關係，並分列三種日期及已核對的配信版資料。",
+    "editorial_judgment": "依山中與車內場景辨識本作，核對官方系列狀態，並分列三種日期及已核對的配信版資料。",
     "source_keywords": [
       "深田詠美",
       "露出誘惑的究極美少女",
@@ -51,15 +51,16 @@
       "observation_refs": []
     },
     {
-      "basis": "public_source",
-      "signal": "同演員作品來源快照",
-      "supports": "MIDV-232 的起點是歡迎會後的邀約，FSDSS-789 則以診所角色為前提，可與本作的場景設定比較。",
-      "observation_refs": []
+      "basis": "official_facts",
+      "signal": "FANZA 已核對資料的 GENM-025 系列欄未列。",
+      "supports": "沒有可證實同系列的站內作品時，保留比較段而不列其他番號。",
+      "source_url": "https://video.dmm.co.jp/av/content/?id=genm00025",
+      "checked_at": "2026-12-05"
     },
     {
       "basis": "public_source",
-      "signal": "本站已發布評析掃描結果",
-      "supports": "本站另有 FSDSS-686、FSDSS-789、MIDV-006、MIDV-232 四篇同演員評析。",
+      "signal": "本作來源簡介另列山中與車內情境。",
+      "supports": "場景是本作選片線索，不能替代官方系列名稱或建立前後作關係。",
       "observation_refs": []
     }
   ],

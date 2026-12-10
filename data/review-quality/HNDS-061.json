@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HNDS-061",
-  "review_sha256": "37dde3660535544ec9af145e1da272cce09206e807c50df6c66e7bc33f1f326e",
-  "selected_thesis": "本作的辨識點是以一萬片為目標、結合三泊四日行程與粉絲參與的十週年企劃；想按明確服裝主題挑片，AVSA-462 的公開設定更直接。",
+  "review_sha256": "d960b2b320cd1e95f1aa92cbe374d1c11abb6acc7e5a30136f2f981f73c50a33",
+  "selected_thesis": "本作的辨識點是一萬片目標、三泊四日行程與粉絲參與；本站暫無可核實同系列作品。",
   "title_basis": {
     "performer": "波多野結衣",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "波多野結衣",
     "presentation_feature": "10週年紀念作",
-    "editorial_judgment": "以官方頁的銷售目標與行程設定，對照同演員作品的服裝情境主題，幫助讀者區分紀念企劃與題材選片。",
+    "editorial_judgment": "以官方頁的銷售目標與行程設定辨識紀念企劃，並核對官方系列欄後再找延伸作品。",
     "source_keywords": [
       "波多野結衣",
       "10週年紀念作",
@@ -51,10 +51,11 @@
       "observation_refs": []
     },
     {
-      "basis": "public_source",
-      "signal": "AVSA-462 的來源簡介以高筒襪及四種情境為主題。",
-      "supports": "偏好先按服裝與情境數量挑片的讀者，可優先比較 AVSA-462。",
-      "observation_refs": []
+      "basis": "official_facts",
+      "signal": "本中官方 HNDS-061 作品頁的系列欄未列名稱。",
+      "supports": "沒有可證實同系列的站內作品時，不以同演員題材替代系列比較。",
+      "source_url": "https://honnaka.jp/works/detail/HNDS061",
+      "checked_at": "2026-12-06"
     }
   ],
   "unsupported_claims_excluded": [
