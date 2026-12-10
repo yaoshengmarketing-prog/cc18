@@ -2,7 +2,9 @@
 id: MMPB-144
 sourceTitle: "心機可愛的コンカフェ娘（概念咖啡廳女僕）的過激內射枕營業"
 title: "MMPB-144｜十人概念咖啡廳與指名競爭"
-seoTitle: "MMPB-144 美園和花選片評析｜概念咖啡廳十人企劃"
+seoTitle: "MMPB-144 櫻由乃、糸井瑠花等10人｜概念咖啡廳女店員"
+workTitle: "MMPB-144｜概念咖啡廳女店員"
+translatedTitleZhTw: "心機可愛的概念咖啡廳女店員，以激烈內射陪睡拉客"
 socialTitle: "MMPB-144｜美園和花、一條美緒等的美少女角色扮演企劃"
 titleSignals:
   - "美園和花"

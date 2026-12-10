@@ -7,6 +7,8 @@ import {durationLabel} from '../lib/search-content';
 import type {SourceRecord} from '../lib/source-records';
 import {officialFactsFor} from '../lib/official-facts';
 import {isControlWork} from '../lib/control-group.mjs';
+import {allowsWorkSeoNames} from '../lib/work-display-titles.mjs';
+import {displayOfficialRuntimes} from '../lib/display-official-runtimes.mjs';
 import {officialPublicSources} from '../lib/public-outbound.mjs';
 
 interface PerformerLink {
@@ -86,7 +88,9 @@ const directorText = review.data.directorName
 const officialRuntime = official?.runtimes.length
   ? official.runtimes.map((item) => `${item.version === '官方頁' ? '' : `${item.version} `}${item.minutes}分`).join('、')
   : '';
-const officialDurationLabel = review.data.officialDvdDurationMinutes ? `DVD ${review.data.officialDvdDurationMinutes}分` : officialRuntime;
+const officialDurationLabel = allowsWorkSeoNames(review.data.id) && official?.runtimes.length
+  ? displayOfficialRuntimes(official.runtimes, review.data.officialDvdDurationMinutes)
+  : review.data.officialDvdDurationMinutes ? `DVD ${review.data.officialDvdDurationMinutes}分` : officialRuntime;
 const durationText = officialDurationLabel
   || (official && fetchStatus === 'read' && !official.runtimes.length ? '官方頁未列' : officialMissingLabel);
 const seriesFallback = review.data.officialSeriesUnlisted
