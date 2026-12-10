@@ -56,7 +56,12 @@ test('isolated canary accepts an authorized checkpoint and enters the existing e
     const dependencies = join(temporary, 'dependencies');
     await mkdir(fixture);
     await mkdir(dependencies);
-    for (const path of ['scripts/canary/run.mjs', 'scripts/canary/isolation.mjs', 'scripts/lib/remove-temp-tree.mjs']) {
+    for (const path of [
+      'scripts/canary/run.mjs',
+      'scripts/canary/isolation.mjs',
+      'scripts/canary/saved-draft-preflight.mjs',
+      'scripts/lib/remove-temp-tree.mjs',
+    ]) {
       await mkdir(join(fixture, ...path.split('/').slice(0, -1)), {recursive: true});
       await copyFile(new URL(`../${path}`, import.meta.url), join(fixture, ...path.split('/')));
     }
@@ -79,10 +84,15 @@ test('isolated canary accepts an authorized checkpoint and enters the existing e
     await symlink(dependencies, join(fixture, 'node_modules'), process.platform === 'win32' ? 'junction' : 'dir');
     await put(fixture, 'data/movie-registry.json', '{"records":[{"id":"TEST-001","review_status":"draft"}]}\n');
     await put(fixture, 'data/source-records/TEST-001.json', '{"id":"TEST-001"}\n');
+    await put(fixture, 'content/reviews/TEST-001.md', '已保存的測試草稿\n');
+    await put(fixture, 'data/search-content/TEST-001.json', '{"movie_id":"TEST-001"}\n');
     const restoredAuthorization = await createRestoredCheckpointAuthorization({
       workspaceRoot: fixture,
       movieId: 'TEST-001',
-      restoredPaths: ['data/movie-registry.json', 'data/source-records/TEST-001.json'],
+      restoredPaths: [
+        'data/movie-registry.json', 'data/source-records/TEST-001.json',
+        'content/reviews/TEST-001.md', 'data/search-content/TEST-001.json',
+      ],
     });
     const result = spawnSync(process.execPath, [join(fixture, 'scripts/canary/run.mjs'), '--max=1', '--ids=TEST-001'], {
       cwd: fixture,
