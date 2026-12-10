@@ -29,4 +29,4 @@
 - `npm run lastmod:refresh` 已更新 12 篇日期；`npm run lastmod:test` 10/10 通過。
 - 五項逆查：原段落仍在、標題與內容一致、跨系列連結已移除、保護頁未改、官方日期及片長未改。
 
-其餘候選留待後續逐頁核對；沒有可證實 sibling 的頁面不硬填。草稿 PR：待建立，不合併。
+其餘候選留待後續逐頁核對；沒有可證實 sibling 的頁面不硬填。草稿 PR：[#398](https://github.com/yaoshengmarketing-prog/cc18/pull/398)，不合併。
