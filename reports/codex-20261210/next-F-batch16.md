@@ -1,6 +1,6 @@
 # F 第十六批：十篇 S1 作品的比較段落
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch16-20261211`；未合併）。
+- 草稿 PR：[＃405](https://github.com/yaoshengmarketing-prog/cc18/pull/405)（分支 `codex/next-f-series-batch16-20261211`；未合併）。
 - 修正 SNOS-360、366、387、400、405、409、411、434、447、484 十篇。各篇官方系列欄未列；保留原比較段落與問答，將同演員、同片商與相鄰番號的跨系列作品連結改成各篇公開設定及「暫無可證實同系列站內作品」的說明。
 - 同步修正前台摘要、QA 引用及 `review_sha256`。沒有新增系列、刪段落、改官方日期片長、改主標或改網址。
 
@@ -38,6 +38,6 @@
 
 - `npm run content:validate`：0 blocker；`git diff --check`：通過。
 - `npm run validate`：本地完整通過，2622 頁建置、站內連結 0 壞連結。
-- 提交後須 `npm run lastmod:refresh`、`npm run lastmod:test`，並提交 lastmod。
+- `npm run lastmod:refresh`、`npm run lastmod:test` 已完成，10 項測試通過並提交 lastmod。
 - F3 後 337 頁候選，扣 F4–F16 共 134 頁，尚有 203 頁候選；其中 9 頁已審為原本合規，至少 19 頁有校園／年齡線索待查（含本批新暫緩 SNOS-339、SNOS-420）。候選數不等於必然待改頁數。
 - 390／1200 寬全頁截圖與上線後複查待審查端執行；本批不合併。
