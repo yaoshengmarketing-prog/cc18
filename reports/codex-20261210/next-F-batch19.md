@@ -27,6 +27,6 @@
 
 ## 驗證與待審
 
-`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 成功，含建置與站內連結稽核（0 broken links）。提交後 `lastmod:test` 與 PR 最新 head CI 待填。未合併。
+`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 成功，含建置與站內連結稽核（0 broken links）。提交後 `npm run lastmod:refresh`、`npm run lastmod:test` 成功（10/10）；PR 最新 head CI 待查。未合併。
 
 手機 390px 與桌機 1200px 的全頁預覽及上線後截圖由審查端操作、查看：檢查八頁比較段、EKDV 互連、目錄、主要按鈕、圖片、外連與橫向捲動。本站尚未上線，無正式站截圖路徑。
