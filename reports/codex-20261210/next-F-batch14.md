@@ -1,6 +1,6 @@
 # F 第十四批：七篇無官方系列頁的比較修正
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch14-20261211`；未合併）。
+- 草稿 PR：[＃403](https://github.com/yaoshengmarketing-prog/cc18/pull/403)（分支 `codex/next-f-series-batch14-20261211`；未合併）。
 - 修正 DSOD-010、DSOD-080、DSOD-136、DVAJ-756、DVAJ-757、DVMM-444、FNS-244 七篇比較段落及相應 FAQ／資料說明；原段落、小標位置保留，跨系列作品內鏈均已移除。各篇既有 `data/official-facts` 均為 `series: null`、`series_status: unlisted`。
 - 依每篇原有公開前提分別說明四人夜間泳池、旅館女將客訴、職場衝突延伸至上司家庭、單一演員企劃、大學友人留宿、隔壁已婚住戶、職場後輩借宿的選片界線；沒有把同演員、同片商或相鄰番號當官方系列。
 
@@ -33,6 +33,6 @@
 
 - `npm run content:validate`：0 blocker；`git diff --check`：通過。
 - `npm run validate`：本地完整通過，2622 頁建置與站內連結檢查通過，0 壞連結。
-- 提交後須 `npm run lastmod:refresh`、`npm run lastmod:test`，並提交 lastmod。
+- `npm run lastmod:refresh`、`npm run lastmod:test` 已完成，10 項測試通過並提交 lastmod。
 - F3 後 337 頁候選，扣 F4–F14 共 119 頁，尚有 218 頁候選；其中 9 頁已審為原本合規、17 頁校園／年齡線索待查。候選數不等於必然待改頁數。
 - 390／1200 寬全頁截圖與上線後複查須由審查端親自執行；本批不合併。
