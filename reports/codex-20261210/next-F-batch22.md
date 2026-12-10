@@ -11,7 +11,7 @@
 | NACT-205 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_237nact205/) 快照 | 無 sibling；移除 NACT-176、OTIN-030、SKTH-010 同演員比較 | 1047→1131 |
 | NLD-034 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=24nld034x/) 快照 | 無 sibling；移除 PRIAN-058、ROYD-348 跨系列推薦，保留演員來源寫法 | 883→1006 |
 | REBD-1076 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_346rebd1076/) 快照 | 官方系列「Haruka（莉々はるか）」；站內缺來源提及的前兩作頁，移除 REBD-1085 跨系列連結 | 1016→1147 |
-| REBD-1085 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_346rebd1085/) 快照 | 官方系列「Ui（天神羽衣）」；無 sibling，移除 START-650 同演員跨系列推薦 | 1065→1243 |
+| REBD-1085 | 既有 [FANZA DVD 頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_346rebd1085/) 快照 | 官方系列「Ui（天神羽衣）」；無 sibling，移除 START-650 同演員跨系列推薦 | 1065→1242 |
 | ROE-522 | 可直接讀取 [マドンナ 官網作品頁](https://madonna-av.com/works/detail/ROE522) | 官網系列「MONROE新人デビュー」；站內無可核實同系列另一篇，移除 JUR-850 同片商推薦 | 794→947 |
 
 ROE-522 的片商系列欄本次可讀；其餘 FANZA 商品頁在目前工具無法重讀，以 repo 內既有已核對 `data/official-facts` 快照為依據，不宣稱今天重新核實。全站官方快照的系列精確值未找到本包七頁的已發布 sibling；因此保留比較位置、明說無可列站內作品。GVH-891 原適合段稱缺片長，但同頁已有 DVD 120 分鐘與配信 124 分鐘，本包把該句改為「版本差異原因尚無紀錄」，避免自相矛盾，未改原版片長。
