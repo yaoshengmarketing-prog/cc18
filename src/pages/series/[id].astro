@@ -4,6 +4,8 @@ import MovieCardV1 from '../../components/MovieCardV1.astro';
 import WorkFactComparison from '../../components/WorkFactComparison.astro';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {officialSeriesFor} from '../../lib/official-series';
+import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
+import {indexableCrossLinks} from '../../lib/indexable-cross-links.mjs';
 
 interface PublicWorkCard {
   stable_movie_id: string;
@@ -29,14 +31,21 @@ interface SeriesPageRecord {
 }
 
 export async function getStaticPaths() {
-  const catalog = await loadSeriesCatalog();
-  return (catalog.series as SeriesPageRecord[]).map((series) => ({
-    params: {id: series.route_segment},
-    props: {series},
-  }));
+  const [catalog, performerCatalog] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog()]);
+  const peopleById = new Map(performerCatalog.performers.map((person: {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string}) => [person.stable_performer_id, person]));
+  const peopleByWork = new Map(performerCatalog.ordered_performers_by_work.map(record => [record.stable_movie_id, record.performers]));
+  return (catalog.series as SeriesPageRecord[]).map((series) => {
+    const relatedPerformers = series.public_works
+      .flatMap(card => peopleByWork.get(card.stable_movie_id) ?? [])
+      .map((person: {stable_performer_id: string}) => peopleById.get(person.stable_performer_id));
+    return {
+      params: {id: series.route_segment},
+      props: {series, performerLinks: indexableCrossLinks(series.href, relatedPerformers)},
+    };
+  });
 }
 
-const {series} = Astro.props as {series: SeriesPageRecord};
+const {series, performerLinks} = Astro.props as {series: SeriesPageRecord; performerLinks: Array<{href: string; primary_display_name: string}>};
 const canonical = new URL(series.href, Astro.site ?? Astro.url.origin).href;
 const official = officialSeriesFor(series.stable_series_id);
 const slashDate = (value: string) => value.replaceAll('-', '/');
@@ -91,6 +100,7 @@ const structuredData = [
       <p class="series-stable-id"><span>Stable series ID</span><code>{series.stable_series_id}</code></p>
       <p>依 CC18 來源系列身分整理本站已發布作品，目前收錄 {series.public_work_count} 部；卡片依本站來源檔日期新到舊；若與官方發售日不同，以各作品頁分列為準。本頁不代表來源市場的完整系列或官方集數順序。</p>
     </header>
+    {performerLinks.length > 0 && <section aria-label="系列演員"><h2>系列演員</h2><ul>{performerLinks.map(link => <li><a href={link.href}>{link.primary_display_name}</a></li>)}</ul></section>}
     <WorkFactComparison works={series.public_works} heading="本站作品的官方資料對照" />
     {official && (
       <section class="official-series" aria-labelledby="official-series-title">
