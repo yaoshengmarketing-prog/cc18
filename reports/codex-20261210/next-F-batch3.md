@@ -1,6 +1,6 @@
 # F 第三批｜比較段落同系列核對
 
-狀態：草稿 PR 待開，未合併。依 #358 候選，這批改 3 篇已發布作品頁；其餘候選仍待逐篇查證。
+狀態：[草稿 PR #386](https://github.com/yaoshengmarketing-prog/cc18/pull/386)，未合併。依 #358 候選，這批改 3 篇已發布作品頁；其餘 337 頁仍待逐篇查證。
 
 - PPPE-453：保留「本站收錄時間軸與比較」段落，將跨系列的 DSOD-136 對照改為同系列 PPPE-442 的官方文案比較。OPPAI [PPPE-442](https://oppai-av.com/works/detail/PPPE442)與 [PPPE-453](https://oppai-av.com/works/detail/PPPE453)官方頁均在「シリーズ」列「スペンス乳腺開発クリニック」（同一 `/works/list/series/2846`），在「レーベル」列 OPPAI（同一 `/works/list/label/7559`）。PPPE-442 的官方事實檔補上已明列的片商 OPPAI。
 - BANK-248：既有官方事實檔列「巨乳人妻温泉デート」與「ま○こ銀行」，但本站無另一篇可用官方系列與片商同時證實的已發布作品。保留比較段落，明說暫無可列作品，移除跨系列 DANDYA-050 連結。
