@@ -1,6 +1,6 @@
 # F29 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch29-20261211`；僅供審查，不合併。本包修改 FNS-253、MUKD-590、SDAM-179 三篇。
+草稿 PR：[#418](https://github.com/yaoshengmarketing-prog/cc18/pull/418)；分支 `codex/next-f-series-batch29-20261211`；僅供審查，不合併。本包修改 FNS-253、MUKD-590、SDAM-179 三篇。
 
 ## 逐頁結果
 
