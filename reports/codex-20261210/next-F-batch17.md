@@ -1,6 +1,6 @@
 # F 第十七批：八篇官方系列與站內 sibling 核對
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch17-20261211`；未合併）。
+- 草稿 PR：[＃406](https://github.com/yaoshengmarketing-prog/cc18/pull/406)（分支 `codex/next-f-series-batch17-20261211`；未合併）。
 - 修正 START-602、659、665、YUJ-075、ROYD-350、380、MVSD-706、FTHTD-225 八篇比較及延伸選片段落；同步調整前台摘要、FAQ、QA 與 SHA。原段落保留，跨系列站內作品連結均已移除。
 - START 三篇的官方系列未列；其餘五篇有官方系列名稱，但本站無可由相同系列及片商證明的已發布 sibling，因此暫不列比較作品。各篇改以本篇公開人物關係或企劃形式說明選片線索。
 
@@ -34,6 +34,6 @@
 
 - `npm run content:validate`：0 blocker（全站既有警告仍有 6730 項）；`git diff --check`：通過。
 - `npm run validate`：本地完整通過，2622 頁建置、站內連結 0 壞連結。
-- 提交後須 `npm run lastmod:refresh`、`npm run lastmod:test`，並提交 lastmod。
+- `npm run lastmod:refresh`、`npm run lastmod:test` 已完成，10 項測試通過並提交 lastmod。
 - F3 後 337 頁候選，扣 F4–F17 共 142 頁，尚有 195 頁候選；其中 9 頁已審為原本合規，至少 20 頁有校園／年齡線索待查（含 SONE-004）。候選數不等於必然待改頁數。
 - 390／1200 寬全頁截圖與上線後複查待審查端執行；本批不合併。
