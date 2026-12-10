@@ -1,6 +1,6 @@
 # F31 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch31-20261211`；僅供審查，不合併。本包修改 GENM-025、HNDS-061、NGOD-355、NSODN-025、USAG-100、OREMO-606、RLMP-013 七篇。
+草稿 PR：[F31 #420](https://github.com/yaoshengmarketing-prog/cc18/pull/420)；分支 `codex/next-f-series-batch31-20261211`；僅供審查，不合併。本包修改 GENM-025、HNDS-061、NGOD-355、NSODN-025、USAG-100、OREMO-606、RLMP-013 七篇。
 
 ## 逐頁結果
 
