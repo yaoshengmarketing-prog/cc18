@@ -16,7 +16,9 @@ const percent = (share) => `${(share * 100).toFixed(1).replace(/\.0$/, '')}%`;
 const sourceRefs = (ids = []) => ids.map((id) => sourceById.has(id) ? {id, number: data.sources.indexOf(sourceById.get(id)) + 1} : null).filter(Boolean);
 const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? person.name;
 const pickCountWord = {1: '一', 2: '兩', 3: '三', 4: '四', 5: '五'}[data.picks.length] ?? String(data.picks.length);
-const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.romaji].filter((value) => typeof value === 'string' && value.trim());
+const japaneseName = data.identity.name_ja || performer.name_ja || performer.profile?.name_ja;
+const formerNames = [...new Set([performer.profile?.name_change?.from, ...performer.searchable_aliases.filter(alias => alias.type === 'VERIFIED_FORMER_STAGE_NAME').map(alias => alias.name)].filter(name => name && name !== japaneseName && name !== data.identity.aka && !performer.schema_alternate_names.includes(name)))];
+const nameParts = [japaneseName, data.identity.ruby, data.identity.romaji].filter((value) => typeof value === 'string' && value.trim());
 ---
 
 <article class="encyclopedia performer-page" data-performer-id={performer.stable_performer_id}>
@@ -27,7 +29,8 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
       <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.frozen_page_name ?? data.identity.zh_main}</h1>
       {performer.schema_alternate_names.length > 0 && <p class="performer-pilot-aliases">又譯／常見寫法：{performer.schema_alternate_names.map((name, index) => <>{index > 0 && '、'}<span data-alias={name}>{name}</span></>)}</p>}
       {(data.identity.frozen_page_name || data.identity.aka) && <p class="encyclopedia-main-name" data-main-name={data.identity.zh_main}><strong>{data.identity.zh_main}</strong>{data.identity.aka && <>　<span data-aka>{data.identity.aka}</span></>}</p>}
-      <p>{nameParts.map((value, index) => <>{index > 0 && ' · '}{value === data.identity.name_ja ? <span lang="ja">{value}</span> : value}</>)}</p>
+      <p>{nameParts.map((value, index) => <>{index > 0 && ' · '}{value === japaneseName ? <span lang="ja" data-original-performer-name>{value}</span> : value}</>)}</p>
+      {formerNames.length > 0 && <p>曾用藝名：{formerNames.join('、')}</p>}
       <h2>還在拍嗎</h2><p><strong>{data.status.label}</strong>　{data.status.summary}</p>
       <p>本站目錄列出 {data.counts.lead_count} 部單體主演作　·　刊載 {data.counts.listed_total} 筆資料（含精選集與多人作）</p>
       <p>最新主演作：{data.counts.latest_lead.code}（{data.counts.latest_lead.date}）</p>

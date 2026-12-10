@@ -173,7 +173,7 @@ const structuredData = [
       )}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">
-        {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja">{performer.name_ja ?? profile?.name_ja}</dd></div>}
+        {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja" data-original-performer-name>{performer.name_ja ?? profile?.name_ja}</dd></div>}
         {profile?.name_romaji && <div><dt>羅馬字</dt><dd>{profile.name_romaji}</dd></div>}
         {performer.display_name_zh_tw && <div><dt>繁中名稱</dt><dd>{performer.display_name_zh_tw}</dd></div>}
         <div><dt>來源名稱</dt><dd>{performer.source_name}</dd></div>
