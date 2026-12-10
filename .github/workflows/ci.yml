@@ -58,6 +58,7 @@ jobs:
       - run: npm run build
         env:
           CC18_CHECK_REVIEW_LINKS: '1'
+      - run: node --test tests/layout-pilot.test.mjs
       - name: Validate Evidence notice output
         run: npm run evidence:postbuild
       - name: Validate Movie Master preview surfaces

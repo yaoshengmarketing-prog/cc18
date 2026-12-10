@@ -1,5 +1,6 @@
 import {autoExclusionTerms} from '../../scripts/editorial/lib/selection-gate.mjs';
 import {isControlWork} from './control-group.mjs';
+import {layoutPilotIds} from './layout-pilot.mjs';
 
 const preservedIds = new Set(['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004']);
 
@@ -21,8 +22,11 @@ export function cleanWorkSourceTitle(id, value) {
   return title;
 }
 
-export function workDisplayTitles({id, sourceTitle, heading, title, seoTitle, titleJa}) {
+export function workDisplayTitles({id, sourceTitle, heading, title, seoTitle, titleJa, translatedTitleZhTw}) {
   if (!allowsWorkSeoNames(id)) return {zhTitle: '', alternateNames: [], reason: 'preserved'};
+  if (layoutPilotIds.has(id) && translatedTitleZhTw) {
+    return {zhTitle: translatedTitleZhTw, alternateNames: [...new Set([titleJa?.trim(), translatedTitleZhTw].filter(Boolean))]};
+  }
   const cleaned = cleanWorkSourceTitle(id, sourceTitle);
   const normalized = cleaned.normalize('NFKC');
   let reason;

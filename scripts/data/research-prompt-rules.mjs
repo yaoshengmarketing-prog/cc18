@@ -1,11 +1,13 @@
 // Shared wording for deep-research question lists (batches 05–19 and the queue generator).
 // Official sources come first; if official pages have nothing, one public website is enough.
 
+export const MISSING_RESEARCH_DATA_RULE = '找不到就寫「找不到」，不要編造、不要猜測，也不要填沒有標示的推估。';
+
 export const RESEARCH_RULES_BULLETS = [
   '官方資料優先；官方沒寫時，可用非官方公開網站資料。一家來源即可，多家寫法一致更好，不必自行證實真假。',
   '多家寫法不同時：答案寫最多家使用的寫法，其他寫法放「另有說法」欄（或在答案裡加「又譯／另有說法：…」）。',
-  '找不到就寫「找不到」，不要編造、不要猜測。查不到就留空，不要填假資料。',
-  '不要寫未成年或學生相關內容；不要提供真實姓名、住址或私人帳號。',
+  MISSING_RESEARCH_DATA_RULE,
+  '不要寫未成年內容；不要提供真實姓名、住址或私人帳號。只有官方原文明寫國小、國中、中學生、高校生（含 JK／JC／JS）或未滿 18 歲的作品不寫；「學生」「大學生」「校園風格」「制服」這類成年設定照常。',
   '非官方來源須標「網路公開資料整理」。官方後來公布同一欄時，改以官方為主，網站寫法改列又譯／另有說法。',
 ];
 

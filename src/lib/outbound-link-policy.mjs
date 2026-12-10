@@ -26,7 +26,8 @@ const hostMatches = (host, entry) => host === entry || host.endsWith(`.${entry}`
 
 export function parseExternalUrl(href) {
   try {
-    const url = new URL(String(href ?? ''));
+    const value = String(href ?? '').trim();
+    const url = new URL(value.startsWith('//') ? `https:${value}` : value);
     return url.protocol === 'https:' || url.protocol === 'http:' ? url : null;
   } catch {
     return null;
@@ -46,7 +47,7 @@ export function classifyExternalLink({href, role = ''} = {}) {
   return {external: true, paid: false, reason: 'data-source'};
 }
 
-export const hasSponsoredRel = (rel) => String(rel ?? '').split(/\s+/u).includes('sponsored');
+export const hasSponsoredRel = (rel) => String(rel ?? '').toLowerCase().split(/[\t\n\f\r ]+/u).includes('sponsored');
 
 // Returns an error message when a paid link lacks rel="sponsored", otherwise null.
 export function sponsoredViolation({href, rel, role} = {}) {

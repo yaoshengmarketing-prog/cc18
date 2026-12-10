@@ -2,6 +2,8 @@ import {spawn} from 'node:child_process';
 import {resolve} from 'node:path';
 import {D1RestQueueStore} from '../../queue/store.mjs';
 
+const WRANGLER_D1_TIMEOUT_MS = 5 * 60_000;
+
 const quote = (value) => {
   if (value === null || value === undefined) return 'NULL';
   if (typeof value === 'number' && Number.isFinite(value)) return String(value);
@@ -22,11 +24,12 @@ export function bindSql(sql, params = []) {
 }
 
 export class WranglerQueueStore extends D1RestQueueStore {
-  constructor({root, database = 'cc18-db', spawnImpl = spawn} = {}) {
+  constructor({root, database = 'cc18-db', spawnImpl = spawn, timeoutMs = WRANGLER_D1_TIMEOUT_MS} = {}) {
     super({accountId: 'local-wrangler', databaseId: 'local-wrangler', apiToken: 'not-used'});
     this.root = resolve(root);
     this.database = database;
     this.spawnImpl = spawnImpl;
+    this.timeoutMs = timeoutMs;
   }
 
   async query(statements) {
@@ -35,8 +38,10 @@ export class WranglerQueueStore extends D1RestQueueStore {
     }
     const statement = Array.isArray(statements) ? statements[0] : statements;
     const sql = bindSql(statement.sql, statement.params);
-    const cli = resolve(this.root, 'node_modules/wrangler/bin/wrangler.js');
-    const args = [cli, 'd1', 'execute', this.database, '--remote', '--json', '--command', sql];
+    // The bin wrapper spawns a second Node process. Launch the CLI directly so a timeout kills it on Windows.
+    const cli = resolve(this.root, 'node_modules/wrangler/wrangler-dist/cli.js');
+    const args = ['--no-warnings', cli, 'd1', 'execute', this.database, '--remote', '--json', '--command', sql];
+    const timeoutError = new Error(`Wrangler D1 execute timed out after ${this.timeoutMs} ms (database: ${this.database})`);
     const runCli = () => new Promise((resolveRun, rejectRun) => {
       const child = this.spawnImpl(process.execPath, args, {
         cwd: this.root, env: process.env, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'],
@@ -45,10 +50,21 @@ export class WranglerQueueStore extends D1RestQueueStore {
       let stderr = '';
       child.stdout.on('data', (chunk) => { stdout += chunk; });
       child.stderr.on('data', (chunk) => { stderr += chunk; });
-      child.once('error', rejectRun);
-      child.once('close', (code) => code === 0
-        ? resolveRun(stdout)
-        : rejectRun(new Error(`Wrangler D1 exited with ${code}: ${(stderr || stdout).slice(-500)}`)));
+      const timer = setTimeout(() => {
+        rejectRun(timeoutError);
+        child.kill('SIGKILL');
+        child.stdout.destroy();
+        child.stderr.destroy();
+      }, this.timeoutMs);
+      child.once('error', (error) => {
+        clearTimeout(timer);
+        rejectRun(error);
+      });
+      child.once('close', (code) => {
+        clearTimeout(timer);
+        if (code === 0) resolveRun(stdout);
+        else rejectRun(new Error(`Wrangler D1 exited with ${code}: ${(stderr || stdout).slice(-500)}`));
+      });
     });
     let output;
     try {
@@ -56,7 +72,7 @@ export class WranglerQueueStore extends D1RestQueueStore {
     } catch (error) {
       // A candidate SELECT is safe to retry after a transient Wrangler/transport exit.
       // Never replay claims or other writes, whose outcome could be unknown.
-      if (!/^\s*SELECT\b/iu.test(sql)) throw error;
+      if (error === timeoutError || !/^\s*SELECT\b/iu.test(sql)) throw error;
       await new Promise((resolveDelay) => setTimeout(resolveDelay, 1000));
       output = await runCli();
     }
