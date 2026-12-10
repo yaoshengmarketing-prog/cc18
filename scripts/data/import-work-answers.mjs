@@ -342,7 +342,7 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     const blocked = (value, note = '') => {
       const text = `${typeof value === 'string' ? value : JSON.stringify(value)} ${note}`;
       // Plot words such as 結婚／感情 in an official synopsis are not private-life facts.
-      const privateHit = ATTRIBUTION_FIELDS.has(field) || field === 'credit_evidence'
+      const privateHit = row.newTable || ATTRIBUTION_FIELDS.has(field) || field === 'credit_evidence'
         ? PRIVATE_TEXT.test(text)
         : /本名|真名|真實姓名|實名|戶籍|住址|住所|電話|手機號|私人(?:帳號|IG|LINE)/u.test(text);
       if (privateHit) { stats.private_blocked += 1; return true; }
@@ -387,7 +387,8 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
       }
     }
     if (!hasContent(shaped.value)) { stats.not_found += 1; continue; }
-    if (blocked(shaped.value, shaped.note)) continue;
+    const noteToCheck = row.newTable ? joinNotes(shaped.note, parsed.primary.notes, sources.map((source) => source.note)) : shaped.note;
+    if (blocked(shaped.value, noteToCheck)) continue;
     const entry = applyAgreement(toWorkEntry(field, shaped, parsed.primary.notes, sources, verifiedAt));
     const variants = [];
     for (const item of aliasChunks) {
@@ -405,7 +406,9 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
     }
     for (const item of variantTexts) {
       const itemShape = shapeWorkValue(field, item.text);
-      if (!hasContent(itemShape.value) || blocked(itemShape.value, itemShape.note)) {
+      if (row.newTable && isNotFound(itemShape.value)) continue;
+      const variantNote = row.newTable ? joinNotes(itemShape.note, item.notes) : itemShape.note;
+      if (!hasContent(itemShape.value) || blocked(itemShape.value, variantNote)) {
         if (ATTRIBUTION_FIELDS.has(field) && item.text && !isNotFound(item.text) && !isExcludedByCollectionRule(item.text)) {
           entry.note = joinNotes(entry.note, item.text);
         }
@@ -420,7 +423,7 @@ export function rowsToWorkFacts(question, verifiedAt, stats) {
   return facts;
 }
 
-export function mergeWorkFacts(existingFacts, incomingFacts) {
+export function mergeWorkFacts(existingFacts, incomingFacts, options) {
   const existing = structuredClone(existingFacts ?? {});
   const incoming = structuredClone(incomingFacts ?? {});
   for (const field of ATTRIBUTION_FIELDS) {
@@ -455,7 +458,7 @@ export function mergeWorkFacts(existingFacts, incomingFacts) {
     else delete incoming[field];
     if (current.length) existing[field] = current;
   }
-  const {facts, summary} = mergeFacts(existing, incoming);
+  const {facts, summary} = mergeFacts(existing, incoming, options);
   for (const field of ATTRIBUTION_FIELDS) {
     for (const entry of facts[field] ?? []) {
       const next = applyAttributionRule(entry);
@@ -468,16 +471,17 @@ export function mergeWorkFacts(existingFacts, incomingFacts) {
 
 const emptyStats = () => ({not_found: 0, no_source: 0, private_blocked: 0, minor_blocked: 0, pending_review: 0, protected_skipped: 0, rule_excluded: 0});
 
-export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) {
-  const questions = parseResearchAnswers(markdown).filter((question) => question.kind === 'work');
+export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false, questionType, questionMap,
+  unresolved = [], questions = parseResearchAnswers(markdown, {root, questionType, questionMap, unresolved})}) {
+  const workQuestions = questions.filter((question) => question.kind === 'work');
   const reports = [];
   const totals = {
     added: {A: 0, B: 0, C: 0, D: 0}, variant_added: {A: 0, B: 0, C: 0, D: 0},
     variants: 0, skipped: 0, preserved_a: 0, written: 0, ...emptyStats(),
   };
-  for (const question of questions) {
+  for (const question of workQuestions) {
     const stats = emptyStats();
-    const id = normalizeWorkId(question.id);
+    const id = question.newTable ? hyphenateCatalogCode(question.id) : normalizeWorkId(question.id);
     if (isQuestionExcludedByRule(question)) {
       stats.rule_excluded += 1;
       for (const key of Object.keys(stats)) totals[key] += stats[key];
@@ -490,7 +494,9 @@ export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) 
       reports.push({id, name: question.name, changed: false, skipped: 'protected', ...stats});
       continue;
     }
-    if (STUDENT_AGE_REVIEW_WORKS.has(id)) {
+    if (STUDENT_AGE_REVIEW_WORKS.has(id) || (question.newTable && question.rows.some((row) =>
+      [row.answer, row.variants, ...parseSources(row.sources).map((source) => source.note)]
+        .some((value) => minorTerms.test(value.normalize('NFKC')))))) {
       stats.pending_review += 1;
       for (const key of Object.keys(stats)) totals[key] += stats[key];
       reports.push({id, name: question.name, changed: false, skipped: 'pending_review', ...stats});
@@ -499,7 +505,7 @@ export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) 
     const incoming = rowsToWorkFacts({...question, id}, verifiedAt, stats);
     const path = workPath(root, id);
     const existing = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {schema_version: 1, id, facts: {}};
-    const merged = mergeWorkFacts(existing.facts, incoming);
+    const merged = mergeWorkFacts(existing.facts, incoming, {newTable: question.newTable});
     const record = {schema_version: 1, id, facts: merged.facts};
     const changed = JSON.stringify(existing) !== JSON.stringify(record);
     if (Object.keys(record.facts).length) {
@@ -519,7 +525,7 @@ export function importWorkAnswers({markdown, root, verifiedAt, dryRun = false}) 
     if (changed && Object.keys(record.facts).length) totals.written += 1;
     reports.push({id, name: question.name, path, changed, ...merged.summary, ...stats});
   }
-  return {questions: questions.length, totals, reports};
+  return {questions: workQuestions.length, totals, reports, ...(unresolved.length ? {unresolved} : {})};
 }
 
 export {normalizeComparable, sameValue, PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL};

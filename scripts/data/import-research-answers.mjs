@@ -1,9 +1,9 @@
-import {mkdirSync, readFileSync, writeFileSync, existsSync} from 'node:fs';
-import {dirname, join, resolve} from 'node:path';
+import {mkdirSync, readFileSync, readdirSync, writeFileSync, existsSync} from 'node:fs';
+import {basename, dirname, join, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {
   PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, allowedGrades, legacyGrade, minorTerms,
-  performerFields, isOfficialPrivateFactSource, urlHost, validateSupplement,
+  performerFields, isOfficialPrivateFactSource, today, urlHost, validateSupplement,
 } from './data-completeness-model.mjs';
 
 export const PERFORMER_FIELD_LABELS = {
@@ -25,8 +25,10 @@ export const PERFORMER_FIELD_LABELS = {
   '腰圍': 'waist_cm',
   '臀圍': 'hip_cm',
   '活動狀態': 'status',
+  '引退／復出': 'status',
   '狀態日期': 'status_date',
   '專屬片商': 'exclusive_studio',
+  '專屬片商變遷': 'exclusive_studio',
   '改名紀錄': 'name_change',
 };
 
@@ -324,12 +326,12 @@ export function parseQuestionHeader(raw) {
   const withId = text.match(/^(.*?)\s*[（(]([^）)]+)[）)]\s*$/u);
   const title = (withId ? withId[1] : text).trim();
   const inside = withId ? withId[2].trim() : '';
-  const actor = inside.match(/^(?:cc18[.-]?tv[.-]?actor[.:-]?)?(\d+)$/i)
-    ?? title.match(/cc18[.-]?tv[.-]?actor[.:-]?(\d+)/i);
+  const actor = inside.match(/^(?:cc18[.:-]?tv[.:-]?actor[.:-]?)?(\d+)$/i)
+    ?? title.match(/cc18[.:-]?tv[.:-]?actor[.:-]?(\d+)\b/i);
   if (actor) {
     return {
       kind: 'performer',
-      name: title.replace(/cc18[.-]?tv[.-]?actor[.:-]?\d+/ig, '').trim() || title,
+      name: title.replace(/cc18[.:-]?tv[.:-]?actor[.:-]?\d+\b/ig, '').trim() || title,
       source_actor_id: `cc18.tv:actor:${actor[1]}`,
       id: `cc18-tv-actor-${actor[1]}`,
     };
@@ -351,15 +353,54 @@ export function splitAnswerCells(line) {
 const WIDE_COLUMNS = {
   '題號': 'number', '番號': 'catalog', '女優日文名': 'nameJa', '女優中文名': 'nameZh',
   '來源網址': 'sources', '一致家數': 'agreement', '另有說法': 'variants', '答案': 'answer',
+  '番號或女優日文名': 'subject', '中文名': 'displayName',
 };
+const WORK_QUESTION_LABELS = new Map([['series', '系列'], ['director', '導演']]);
+const QUESTION_TYPES = ['debut', 'timeline', 'series', 'director'];
+
+function inferQuestionType(file) {
+  const stem = basename(file);
+  const match = stem.match(/(?:^|[^a-z0-9])(?:batch|synth)[-_ ]?(2[0-3])(?=[^0-9]|$)/i);
+  return match ? QUESTION_TYPES[Number(match[1]) - 20]
+    : QUESTION_TYPES.find((type) => new RegExp(`(?:^|[-_.])${type}(?:[-_.]|$)`, 'i').test(stem));
+}
+
+function readOptionalJson(path) {
+  return existsSync(path) ? JSON.parse(readFileSync(path, 'utf8').replace(/^\uFEFF/u, '')) : {};
+}
+
+function performerNameLookup(root) {
+  const index = new Map();
+  const keyOf = (name) => name.normalize('NFC').replace(/\s+/gu, '');
+  const add = (id, names) => {
+    if (!/^cc18-tv-actor-\d+$/.test(id)) return;
+    for (const name of names.flat()) {
+      if (typeof name !== 'string' || isNotFound(name)) continue;
+      const key = keyOf(name);
+      if (!index.has(key)) index.set(key, new Set());
+      index.get(key).add(id);
+    }
+  };
+  for (const entry of readOptionalJson(join(root, 'data', 'search-index-v1.json')).performers ?? []) {
+    add(parseQuestionHeader(entry.stable_actor_id)?.id, [entry.name_ja, entry.source_name, entry.display_name,
+      entry.display_name_zh_tw, entry.searchable_aliases ?? []]);
+  }
+  const dir = dirname(performerPath(root, '_'));
+  const fields = ['name_ja', 'name_official_zh', 'name_tw_market', 'name_site_translation', 'aliases'];
+  if (existsSync(dir)) {
+    for (const file of readdirSync(dir).filter((file) => /^cc18-tv-actor-\d+\.json$/.test(file))) {
+      const {facts} = readOptionalJson(join(dir, file));
+      add(basename(file, '.json'), fields.flatMap((field) => (facts?.[field] ?? []).map((entry) => entry.value)));
+    }
+  }
+  return (...names) => {
+    const hits = new Set(names.flatMap((name) => [...(index.get(keyOf(name)) ?? [])]));
+    return hits.size === 1 ? [...hits][0] : undefined;
+  };
+}
 
 function isTableRule(cells) {
   return cells.every((cell) => !cell || /^[-:─\s]+$/u.test(cell));
-}
-
-function wideColumnKeys(cells) {
-  const keys = cells.map((cell) => WIDE_COLUMNS[cell.replace(/\s+/g, '')] ?? null);
-  return keys.includes('nameJa') && (keys.includes('catalog') || keys.includes('nameZh')) ? keys : null;
 }
 
 function isWideDataRow(cells) {
@@ -368,12 +409,47 @@ function isWideDataRow(cells) {
   return /^\d+$/u.test(String(cells[0]).trim()) && /^[A-Za-z]{1,8}\d{0,3}-?\d{2,5}[A-Za-z]{0,3}$/u.test(catalog);
 }
 
-export function parseResearchAnswers(markdown) {
+export function parseResearchAnswers(markdown, {root = process.cwd(), questionType, questionMap, unresolved = []} = {}) {
   const questions = [];
+  const newQuestions = new Map();
+  let findPerformer;
   let current = null;
   let wideKeys = null;
+  let newKeys = null;
   const header = /^\s*(?:#+\s*)?(?:\*\*)?題\s*(\d+)\s*[｜|]\s*(.+?)\s*(?:\*\*)?\s*$/u;
   const groupedHeader = /^\s*(?:第\s*)?(\d+)\s*題\s*[：:]\s*(.+?)\s*$/u;
+  const flushNew = (cells) => {
+    const pick = (name) => (cells[newKeys.indexOf(name)] ?? '').replace(/\*\*/g, '').trim();
+    const numbered = pick('number').match(/^(\d+)(?:\s*[-－]\s*(.+))?$/u);
+    if (!numbered) return;
+    const number = Number(numbered[1]);
+    const subject = pick('subject');
+    const nameZh = pick('displayName');
+    const parsed = parseQuestionHeader(subject);
+    const kind = parsed?.kind === 'work' ? 'work' : 'performer';
+    const label = numbered[2]?.trim().replace(/\//g, '／') || (kind === 'work' ? WORK_QUESTION_LABELS.get(questionType) : undefined);
+    const mapped = questionMap?.questions?.[number]?.id;
+    let id = parsed?.id;
+    if (!id) {
+      id = /^cc18-tv-actor-\d+$/.test(mapped) ? mapped : undefined;
+      if (!id) {
+        findPerformer ??= performerNameLookup(root);
+        id = findPerformer(subject, nameZh);
+      }
+    }
+    if (!id || !label || !(kind === 'work' ? ['系列', '導演'].includes(label) : Object.hasOwn(PERFORMER_FIELD_LABELS, label))) {
+      unresolved.push({number, subject, nameZh, label, reason: id ? 'unknown_field' : 'performer_id'});
+      return;
+    }
+    const key = `${kind}:${id}`;
+    if (!newQuestions.has(key)) {
+      const question = {number, kind, id, name: parsed?.name || subject, rows: [], newTable: true};
+      newQuestions.set(key, question);
+      questions.push(question);
+    }
+    newQuestions.get(key).rows.push({number, label, answer: pick('answer'), sources: pick('sources'),
+      agreement: pick('agreement'), variants: pick('variants'), newTable: true});
+  };
   const flushWide = (cells, keys) => {
     const pick = (name) => {
       const index = keys.indexOf(name);
@@ -401,13 +477,24 @@ export function parseResearchAnswers(markdown) {
       current = {number: Number(head[1]), ...parsed, rows: []};
       questions.push(current);
       wideKeys = null;
+      newKeys = null;
       continue;
     }
     const cells = splitAnswerCells(line);
     if (!cells || cells.length < 3 || isTableRule(cells)) continue;
-    const keys = wideColumnKeys(cells);
-    if (keys) {
+    const keys = cells.map((cell) => WIDE_COLUMNS[cell.replace(/[\s*]/g, '')] ?? null);
+    if (['number', 'subject', 'displayName', 'answer'].every((key) => keys.includes(key))) {
+      newKeys = keys;
+      wideKeys = null;
+      continue;
+    }
+    if (keys.includes('nameJa') && (keys.includes('catalog') || keys.includes('nameZh'))) {
       wideKeys = keys;
+      newKeys = null;
+      continue;
+    }
+    if (newKeys) {
+      flushNew(cells);
       continue;
     }
     if (wideKeys && (isWideDataRow(cells) || (wideKeys.includes('nameJa') && cells.length >= wideKeys.length - 1))) {
@@ -440,6 +527,10 @@ export function rowsToIncomingFacts(question, verifiedAt, stats = emptyStats()) 
     if (!field) continue;
     const parsed = parseAnswerCell(row.answer);
     if (!parsed) { stats.not_found += 1; continue; }
+    if (row.newTable && !isNotFound(row.variants)) {
+      const other = parseAnswerCell(row.variants);
+      if (other) parsed.variants.push(other.primary, ...other.variants);
+    }
     const sources = parseSources(row.sources, parsed.primary.grades).map((source) => ({...source, grade: resolveSourceGrade(source)}));
     if (!sources.length) { stats.no_source += 1; continue; }
     const variantLike = (source) => /舊值|異說|舊資料/.test(source.note || '');
@@ -458,23 +549,49 @@ export function rowsToIncomingFacts(question, verifiedAt, stats = emptyStats()) 
     if (field === 'debut_work' && VAGUE_DEBUT_WORK.test(shaped.value)) { stats.not_found += 1; continue; }
     if (extraNotes.length) shaped.note = joinNotes(shaped.note, extraNotes);
     const textToCheck = `${shaped.value} ${shaped.note} ${parsed.primary.notes.join(' ')}`;
-    if (PRIVATE_TEXT.test(textToCheck)) { stats.private_blocked += 1; continue; }
-    if (minorTerms.test(textToCheck) || ageUnder18(field, shaped.value)) { stats.minor_blocked += 1; continue; }
-    const entry = toEntry(field, shaped, parsed.primary.notes, primarySources, verifiedAt);
-    if (Number.isFinite(Number(row.agreement)) && Number(row.agreement) > 0 && !entry.agreement_count) {
-      entry.agreement_count = Number(row.agreement);
+    const checkedText = row.newTable ? `${textToCheck} ${primarySources.map((source) => source.note).join(' ')}` : textToCheck;
+    if (PRIVATE_TEXT.test(checkedText)) { stats.private_blocked += 1; continue; }
+    if (minorTerms.test(checkedText.normalize('NFKC')) || ageUnder18(field, shaped.value)) { stats.minor_blocked += 1; continue; }
+    let statusDate;
+    if (row.newTable && row.label === '引退／復出') {
+      const leading = parseDateHead(primaryText);
+      const trailing = parseDateHead(shaped.note);
+      if (leading?.rest) {
+        statusDate = leading.value;
+        shaped.value = leading.rest;
+        shaped.note = '';
+      } else if (trailing && !trailing.rest) {
+        statusDate = trailing.value;
+        shaped.note = '';
+      }
     }
+    const buildEntry = (key, value) => {
+      const entry = toEntry(key, value, parsed.primary.notes, primarySources, verifiedAt);
+      const agreement = Number(row.agreement);
+      if (Number.isInteger(agreement) && agreement > 0 && (row.newTable || !entry.agreement_count)) entry.agreement_count = agreement;
+      return entry;
+    };
+    const entry = buildEntry(field, shaped);
     const variants = [];
     parsed.variants.forEach((item, index) => {
       const source = variantSources[index] || variantSources[0] || primarySources.at(-1);
       const itemShape = shapeValue(field, item.text.replace(/^舊資料\s*/u, ''));
-      if (PRIVATE_TEXT.test(`${itemShape.value} ${itemShape.note}`) || minorTerms.test(itemShape.value)) { stats.private_blocked += 1; return; }
+      const itemText = row.newTable ? `${itemShape.value} ${itemShape.note} ${item.notes.join(' ')}` : itemShape.value;
+      if (PRIVATE_TEXT.test(`${itemText} ${itemShape.note}`)) { stats.private_blocked += 1; return; }
+      if (minorTerms.test(row.newTable ? itemText.normalize('NFKC') : itemText)) {
+        stats[row.newTable ? 'minor_blocked' : 'private_blocked'] += 1;
+        return;
+      }
       const grade = allowedGrades.includes(item.grade) && !(item.grade === 'A' && NON_OFFICIAL_HOSTS.test(urlHost(source.url))) ? item.grade : source.grade;
       variants.push(toVariant(field, itemShape, item.notes, grade, source, verifiedAt));
     });
     if (variants.length) entry.variants = uniqueVariants(variants);
     facts[field] ??= [];
     facts[field].push(entry);
+    if (statusDate) {
+      facts.status_date ??= [];
+      facts.status_date.push(buildEntry('status_date', {value: statusDate, note: ''}));
+    }
   }
   return facts;
 }
@@ -494,14 +611,28 @@ function existingA(entries) {
 }
 
 function pushUniqueVariant(entry, variant) {
-  entry.variants ??= [];
   if (sameValue(entry.value, variant.value)) return 'skipped_same';
-  if (entry.variants.some((item) => sameValue(item.value, variant.value))) return 'skipped_same';
+  if (entry.variants?.some((item) => sameValue(item.value, variant.value))) return 'skipped_same';
+  entry.variants ??= [];
   entry.variants.push(variant);
   return 'variant';
 }
 
-export function mergeFacts(existingFacts, incomingFacts) {
+function factAsVariant({value, source_url, verified_at, source_grade, note, agreement_count}, keepAgreement) {
+  return {value, source_url, verified_at, source_grade, label: VARIANT_LABEL,
+    ...(source_grade !== 'A' ? {attribution: PUBLIC_WEB_ATTRIBUTION} : {}),
+    ...(note ? {note} : {}),
+    ...(keepAgreement && agreement_count ? {agreement_count} : {}),
+  };
+}
+
+function comparePrimary(left, right) {
+  return Number(right.source_grade === 'A') - Number(left.source_grade === 'A')
+    || (right.agreement_count ?? 1) - (left.agreement_count ?? 1)
+    || allowedGrades.indexOf(left.source_grade) - allowedGrades.indexOf(right.source_grade);
+}
+
+export function mergeFacts(existingFacts, incomingFacts, {newTable = false} = {}) {
   const facts = structuredClone(existingFacts ?? {});
   const summary = {added: {A: 0, B: 0, C: 0, D: 0}, variant_added: {A: 0, B: 0, C: 0, D: 0}, variants: 0, skipped: 0, preserved_a: 0};
   for (const [field, incomingList] of Object.entries(incomingFacts)) {
@@ -509,36 +640,37 @@ export function mergeFacts(existingFacts, incomingFacts) {
     for (const incoming of incomingList) {
       const current = facts[field];
       const official = existingA(current);
-      if (official.some((entry) => sameValue(entry.value, incoming.value))) {
+      const matching = official.find((entry) => sameValue(entry.value, incoming.value))
+        ?? (!official.length ? current.find((entry) => sameValue(entry.value, incoming.value) && entry.source_grade === incoming.source_grade) : undefined);
+      if (matching && !newTable) {
         summary.skipped += 1;
         continue;
       }
-      if (official.length) {
-        const target = official[0];
-        const result = pushUniqueVariant(target, {
-          value: incoming.value,
-          source_url: incoming.source_url,
-          verified_at: incoming.verified_at,
-          source_grade: incoming.source_grade,
-          label: VARIANT_LABEL,
-          ...(incoming.source_grade !== 'A' ? {attribution: PUBLIC_WEB_ATTRIBUTION} : {}),
-          ...(incoming.note ? {note: incoming.note} : {}),
-        });
-        if (result === 'variant') {
-          summary.variants += 1;
-          summary.variant_added[incoming.source_grade] += 1;
-          summary.preserved_a += 1;
-        } else summary.skipped += 1;
-        for (const variant of incoming.variants ?? []) {
-          if (pushUniqueVariant(target, variant) === 'variant') {
-            summary.variants += 1;
-            summary.variant_added[variant.source_grade] += 1;
-          }
+      const addVariant = (target, variant) => {
+        if (pushUniqueVariant(target, variant) !== 'variant') return false;
+        summary.variants += 1;
+        summary.variant_added[variant.source_grade] += 1;
+        return true;
+      };
+      if (newTable && !official.length && current.length && !matching) {
+        const primary = [...current, incoming].sort(comparePrimary)[0];
+        for (const other of [...current, incoming]) {
+          if (other === primary) continue;
+          addVariant(primary, factAsVariant(other, true));
+          for (const variant of other.variants ?? []) addVariant(primary, variant);
         }
+        if (primary === incoming) summary.added[incoming.source_grade] += 1;
+        facts[field] = [primary];
         continue;
       }
-      if (current.some((entry) => sameValue(entry.value, incoming.value) && entry.source_grade === incoming.source_grade)) {
-        summary.skipped += 1;
+      const target = matching ?? official[0];
+      if (target) {
+        if (matching) summary.skipped += 1;
+        else {
+          if (addVariant(target, factAsVariant(incoming, newTable))) summary.preserved_a += 1;
+          else summary.skipped += 1;
+        }
+        for (const variant of incoming.variants ?? []) addVariant(target, variant);
         continue;
       }
       current.push(incoming);
@@ -557,8 +689,8 @@ export function performerPath(root, id) {
   return join(root, 'data', 'performer-profiles-extra', `${id}.json`);
 }
 
-export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = false}) {
-  const questions = parseResearchAnswers(markdown);
+export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = false, questionType, questionMap,
+  unresolved = [], questions = parseResearchAnswers(markdown, {root, questionType, questionMap, unresolved})}) {
   const reports = [];
   const totals = {
     added: {A: 0, B: 0, C: 0, D: 0}, variant_added: {A: 0, B: 0, C: 0, D: 0},
@@ -570,7 +702,7 @@ export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = fal
     const incoming = rowsToIncomingFacts(question, verifiedAt, stats);
     const path = performerPath(root, question.id);
     const existing = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {schema_version: 1, id: question.id, facts: {}};
-    const merged = mergeFacts(existing.facts, incoming);
+    const merged = mergeFacts(existing.facts, incoming, {newTable: question.newTable});
     const record = {schema_version: 1, id: question.id, facts: merged.facts};
     const changed = JSON.stringify(existing) !== JSON.stringify(record);
     if (Object.keys(record.facts).length) {
@@ -590,32 +722,56 @@ export function importPerformerAnswers({markdown, root, verifiedAt, dryRun = fal
     if (changed && Object.keys(record.facts).length) totals.written += 1;
     reports.push({id: question.id, name: question.name, path, changed, ...merged.summary, ...stats});
   }
-  return {questions: questions.length, totals, reports};
+  return {questions: questions.length, totals, reports, ...(unresolved.length ? {unresolved} : {})};
 }
 
-const isMain = process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url;
-if (isMain) {
-  await (async () => {
+async function runCli() {
   const answers = process.argv.filter((item) => item.startsWith('--answers=')).flatMap((item) => item.slice(10).split(',')).filter(Boolean);
   const root = resolve(arg('root', process.cwd()));
-  const verifiedAt = arg('verified-at', '2026-12-07');
-  const kind = arg('kind', 'performer');
+  const verifiedAt = arg('verified-at');
+  const kind = arg('kind');
+  const explicitType = arg('question-type');
+  const mapFile = arg('map');
   const dryRun = process.argv.includes('--dry-run');
   if (!answers.length) {
-    console.error('用法: node scripts/data/import-research-answers.mjs --answers=<答案檔>[,<答案檔>...] [--root=.] [--verified-at=YYYY-MM-DD] [--kind=performer|work] [--dry-run]');
+    console.error('用法: node scripts/data/import-research-answers.mjs --answers=<答案檔>[,<答案檔>...] [--root=.] [--verified-at=YYYY-MM-DD] [--kind=performer|work] [--question-type=debut|timeline|series|director] [--map=<對照檔>] [--dry-run]');
     process.exit(2);
   }
-  if (kind !== 'performer' && kind !== 'work') {
+  if (kind !== null && kind !== 'performer' && kind !== 'work') {
     console.error(`尚未支援 kind=${kind}，目前可匯入女優資料（--kind=performer）或作品資料（--kind=work）`);
     process.exit(2);
   }
-  const importAnswers = kind === 'work'
-    ? (await import('./import-work-answers.mjs')).importWorkAnswers
-    : importPerformerAnswers;
-  const batches = answers.map((file) => ({
-    file,
-    ...importAnswers({markdown: readFileSync(file, 'utf8'), root, verifiedAt, dryRun}),
-  }));
+  if (explicitType !== null && !QUESTION_TYPES.includes(explicitType)) {
+    console.error(`尚未支援 question-type=${explicitType}`);
+    process.exit(2);
+  }
+  const questionMap = mapFile === null ? undefined : JSON.parse(readFileSync(mapFile, 'utf8').replace(/^\uFEFF/u, ''));
+  const batches = [];
+  for (const file of answers) {
+    const questionType = explicitType ?? inferQuestionType(file);
+    const unresolved = [];
+    const questions = parseResearchAnswers(readFileSync(file, 'utf8'), {root, questionType, questionMap, unresolved});
+    const options = {questions, root, verifiedAt: verifiedAt ?? (questions.some((question) => question.newTable) ? today() : '2026-12-07'), dryRun};
+    if (kind === 'work' || (!kind && questions.some((question) => question.kind === 'work' && question.newTable))) {
+      const {importWorkAnswers} = await import('./import-work-answers.mjs');
+      if (kind === 'work') {
+        batches.push({file, ...importWorkAnswers(options), ...(unresolved.length ? {unresolved} : {})});
+        continue;
+      }
+      batches.push({file,
+        performer: importPerformerAnswers({...options, questions: questions.filter((question) => question.kind === 'performer')}),
+        work: importWorkAnswers(options), unresolved,
+      });
+      continue;
+    }
+    batches.push({file, ...importPerformerAnswers({...options, unresolved})});
+  }
   console.log(JSON.stringify(answers.length === 1 ? batches[0] : {batches}, null, 2));
-  })();
+}
+
+if (process.argv[1] && pathToFileURL(process.argv[1]).href === import.meta.url) {
+  runCli().catch((error) => {
+    console.error(error);
+    process.exitCode = 1;
+  });
 }
