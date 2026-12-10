@@ -36,7 +36,7 @@ test('AGENTS.md 開工必讀要求交付前逐項自查並回報', async () => {
   ]);
   const requiredReading = agents.split('## 一、開工前必讀')[1]?.split(/^## /m)[0] ?? '';
   assert.match(requiredReading, /docs\/ops\/review-checklist\.md.*必須逐項自查.*回報/);
-  for (const section of ['讀 3 遍', '反向檢查', '手機', '桌機', '上線後', '無出處']) {
+  for (const section of ['讀 3 遍', '反向檢查', '手機', '桌機', '上線後', '無出處', '390', '1200', 'gpt-6.2-sol', 'gpt-6.1-sol', '正式站']) {
     assert.ok(checklist.includes(section), section);
   }
 });
