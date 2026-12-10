@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "UBUG-020",
+  "review_sha256": "3f17815f825ae8c0648c3ae328dfc31d8c455955f5b6a939fa251c227d1cd2db",
+  "selected_thesis": "目前能確認的選片線索是來源簡介所寫的態度反差；官方身分、版本與評價資料不足，不能據此推論成片表現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "關於那個態度強硬的辣妹",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "關於那個態度強硬的辣妹",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以來源簡介可核對的態度反差作為選片依據，並清楚標出尚缺的官方資料。",
+    "source_keywords": [
+      "關於那個態度強硬的辣妹",
+      "素人企劃",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫出主角說關西腔、喜歡帥哥，起初態度強硬，並把敏感反應與態度變化作為主軸。",
+      "supports": "可將態度反差列為題材判斷依據；不能由宣傳描述推論實際演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期為 2026-11-13，演員、片商與系列欄沒有可用紀錄。",
+      "supports": "須保留來源檔日期的未核實類型，也無法建立同演員或同系列作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-10 的官方資料核對摘要記錄官方頁未能讀取，日期、片長、導演、系列、評價與章節均無可核實數值。",
+      "supports": "各缺項須明寫尚無紀錄；不能把來源檔日期改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、片商名稱及官方日文原題",
+    "官方發售日、配信開始日與任何版本片長",
+    "導演、官方系列、前後作及同演員作品比較",
+    "FANZA 評分、評論、官方章節與實際觀看感受"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}

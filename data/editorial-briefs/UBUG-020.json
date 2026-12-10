@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "id": "UBUG-020",
+  "generated_at": "2026-12-10T07:06:30.854Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/UBUG-020.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "關於那個態度強硬的辣妹",
+    "premise": "作品以「關於那個態度強硬的辣妹」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「關於那個態度強硬的辣妹」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "關於那個態度強硬的辣妹",
+      "關於那個態度強硬的辣妹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "目前可核對的資料，能否確認本作的選片重點是「強硬態度與敏感反應的反差」，而非特定演員或系列？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=Ao6d83xYH2n&cat=19",
+      "supports": "提供的來源檔快照記錄番號、中文標題、簡介、標籤及日期；本次未重新開啟該頁。簡介支持態度反差的設定，演員與系列欄則沒有紀錄。"
+    }
+  ],
+  "angle_candidates": [
+    "從來源簡介中的態度反差判斷題材",
+    "釐清來源檔日期與尚缺的官方版本資料",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "目前能確認的選片線索是來源簡介所寫的態度反差；官方身分、版本與評價資料不足，不能據此推論成片表現。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "關於那個態度強硬的辣妹",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "態度強硬的辣妹與敏感反差",
+  "display_short_title": "辣妹態度反差",
+  "title": "強硬態度為何是本作的選片線索",
+  "seo_title": "UBUG-020｜辣妹態度反差選片評析",
+  "social_title": "態度強硬的辣妹：從公開設定看選片取捨",
+  "short_review": "來源簡介以一位說關西腔、起初態度強硬的辣妹為主角，重點放在她遇到身體敏感點刺激後的反應反差。適合想按這個明確設定挑片的讀者；演員、片商、官方日期與各版本片長目前尚無紀錄。",
+  "editorial_angle": "以來源簡介可核對的態度反差作為選片依據，並清楚標出尚缺的官方資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫出主角說關西腔、喜歡帥哥，起初態度強硬，並把敏感反應與態度變化作為主軸。",
+      "supports": "可將態度反差列為題材判斷依據；不能由宣傳描述推論實際演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期為 2026-11-13，演員、片商與系列欄沒有可用紀錄。",
+      "supports": "須保留來源檔日期的未核實類型，也無法建立同演員或同系列作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-10 的官方資料核對摘要記錄官方頁未能讀取，日期、片長、導演、系列、評價與章節均無可核實數值。",
+      "supports": "各缺項須明寫尚無紀錄；不能把來源檔日期改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名、片商名稱及官方日文原題",
+    "官方發售日、配信開始日與任何版本片長",
+    "導演、官方系列、前後作及同演員作品比較",
+    "FANZA 評分、評論、官方章節與實際觀看感受"
+  ],
+  "decision_guide": {
+    "thesis": "想按強硬態度與敏感反應的反差挑片，可參考來源簡介；若選片需要官方版本資料或演員身分，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以一位說關西腔、起初態度強硬的辣妹作為設定中心。",
+      "來源文案強調態度與敏感反應的反差，未提供可核對的章節表。"
+    ],
+    "audience_for": [
+      "想找態度反差設定，並能依來源簡介先篩選題材的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "需要先確認演員、片商、官方片長或評價才決定的讀者；這些資料尚無紀錄。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "本作目前能確認的題材重點是什麼？",
+      "2026-11-13 是官方發售日或配信開始日嗎？",
+      "能否依片長、章節或官方評價選片？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從什麼設定認識本作",
+      "body": "UBUG-020 的來源簡介寫一位說關西腔、喜歡帥哥的辣妹自願應徵，起初態度強硬；文案接著把她對身體敏感點的反應，與原先態度形成反差。這回答了本作目前最實際的背景問題：讀者能從資料辨認的重點，是人物態度如何被宣傳文案設定成前後對照，而非某位已核實演員或某個官方系列。這是來源簡介的說法，不能據此判斷影片中的表現。來源標籤另列「素人」「美少女」及畫質項目，沒有補足人物姓名或更完整的故事安排；官方簡介尚無紀錄。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "來源檔未列演員，人物關係中也沒有可用原名，因此演員主要名稱尚無紀錄，官方日文署名亦尚無紀錄；片商、日文原題同樣尚無紀錄。來源檔日期原值為 2026-11-13，來源檔日期類型尚未核實。官方發售日尚無紀錄，官方配信開始日尚無紀錄，兩者不能由來源檔日期代填。配信版片長尚無紀錄，DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，既有官方頁資料的版本片長亦尚無紀錄。官方頁本次未能讀取，導演與官方系列尚無紀錄，前作及後作也尚無可核對資料。"
+    },
+    {
+      "heading": "適合怎麼選",
+      "body": "若你想找以強硬態度和敏感反應形成反差的設定，本作的來源簡介提供了直接線索。若你要按演員、系列或不同版本片長比較，現有資料無法支持這種選法。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁；由於本作演員身分也未核實，本文不建立同演員比較或加入其他作品連結。沒有官方章節表，便無法按章節挑選，更不能從文案推定影片如何分段。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：2026-11-13 是發售日或配信開始日嗎？答：目前只能稱為來源檔日期；來源檔日期類型尚未核實，官方發售日與官方配信開始日均尚無紀錄。\n問：配信版與 DVD 版片長差多少？答：兩個版本的片長都尚無紀錄，無法計算差距。\n問：有官方評價或章節可參考嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "本文依據提供的[本站來源頁快照](https://cc18.tv/player.php?uuid=Ao6d83xYH2n&cat=19)及 2026-12-10 的官方資料核對摘要撰寫；本站來源頁不是片商官網。核對摘要記錄 FANZA 配信頁未能讀取，因此本文不把該網址列為已核實的正版商品連結。可列出的廠牌作品頁、FANZA 配信商品頁與 DVD 商品頁目前均尚無紀錄，FANZA 分數與評論亦尚無紀錄。本次沒有觀看影片內容；文中的題材判斷只涉及來源簡介，沒有評定成片品質。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4f5292e3c0de29114731ccc4d1c071f673912dc4857145c7f452b63de1d78d81",
+    "response_sha256": "33538145bb485151fcf5990a883017dc23054f84d91ac64177444f645b1f5340",
+    "research_input_sha256": "4521c3d0e24ff8b83ac0aa3319d2d99492e5639beaadee4e0bca52022111bb15",
+    "official_facts_sha256": "3286d63cc9653801ee05bfc27fdced083023354ec9c138d09843bf77afaa0ad9",
+    "official_listings_sha256": "6d550528b8cacb3fdc9f9b50f6653a4fa9d8a9b98e851f3a8fbdbf3b90a120b9",
+    "related_source_ids": []
+  }
+}
