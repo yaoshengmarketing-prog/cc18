@@ -1,6 +1,6 @@
 # F20 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch20-20261211`；僅供審查，不合併。本包修改 7 篇：EKDV-826、HEZ-933、MAAN-1192、MIAB-682、NACT-182、NACT-185、PPPE-455。
+草稿 PR：[ #409](https://github.com/yaoshengmarketing-prog/cc18/pull/409)；分支 `codex/next-f-series-batch20-20261211`；僅供審查，不合併。本包修改 7 篇：EKDV-826、HEZ-933、MAAN-1192、MIAB-682、NACT-182、NACT-185、PPPE-455。
 
 ## 逐頁結果
 
