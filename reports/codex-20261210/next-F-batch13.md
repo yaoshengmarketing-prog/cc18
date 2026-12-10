@@ -1,6 +1,6 @@
 # F 第十三批：六篇無官方系列的比較段落
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch13-20261211`；未合併）。
+- 草稿 PR：[#402](https://github.com/yaoshengmarketing-prog/cc18/pull/402)（分支 `codex/next-f-series-batch13-20261211`；未合併）。
 - 修正 DSOD-072、DSOD-074、DSOD-096、FNS-261、FNS-273、FNS-275 六篇舊作品頁。六篇的既有 `data/official-facts` 都記錄 `series: null`、`series_status: unlisted`，本站暫無同系列已發布頁可核實。
 - 原比較段落及 FAQ 位置保留，按各頁原有公開設定說明選片界線，移除跨系列同演員作品連結；相應小標改成「同系列作品核對」或符合內容的名稱。六篇 QA 文章 SHA-256 同步，FNS-273／FNS-275 的舊跨系列 QA 判斷也改正。
 
