@@ -1,6 +1,6 @@
 # I 第 26 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 13 人、補 73 格；仍缺 137 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
+狀態：30 題共 210 格，主線原缺 210 格。本包核實 16 人、補 91 格；仍缺 119 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
 
 - 百田光希（28929）：[LIGHT 官方人物頁](https://lightpro.jp/talent/momotamitsuki.html)列生日 2002-08-25、身高 166、B100/W57/H89、J 罩杯。
 - 河北彩花（34284）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/kawakitasaika/)列生日 1999-04-24、身高 169、B87/W57/H86、E 罩杯。
@@ -8,6 +8,9 @@
 - 山口由愛（34524）：[Mine's 官方人物頁](https://mines-pro.jp/model/10957)列生日 1997-09-19、身高 150、B83/W64/H93、D 罩杯。
 - 角奈保（47210）：[Mine's 官方人物頁](https://mines-pro.jp/model/10971)列身高 158、B80/W54/H85、H 罩杯；生日明載「非公開」，故留空。罩杯與胸圍看似不尋常，但逐格保留官方原文，未推算更改。
 - 八蜜凛（27657）：[SO MODEL AGENT 官方人物頁](https://so-agent.jp/model/hachimitsu_rin/)列身高 166、B95/W55/H90、H 罩杯；只列年齡，未推算生日。
+- 新井里真／官方原文「新井リマ」（26428）：[LIGHT 官方人物頁](https://lightpro.jp/talent/arairima.html)列生日 2000-10-03、身高 157、B88/W56/H84、F 罩杯；保留 JSON 原人物 ID，未以中文顯示名覆寫日文原文。
+- 宮西ひかる（27054）：[LIGHT 官方人物頁](https://lightpro.jp/talent/miyanishihikaru.html)列生日 1999-08-22、身高 161、B88/W61/H86、E 罩杯。
+- 南日菜乃（39862）：[LIGHT 官方人物頁](https://lightpro.jp/talent/minamihinano.html)列生日 2005-03-18、身高 146、B82/W60/H85、E 罩杯。
 - 三田真鈴（28866）：[LIGHT 官方人物頁](https://lightpro.jp/talent/mitamarin.html)列生日 2002-06-28、身高 157、B77/W55/H89、F 罩杯。另有非官方頁寫 2003-06-28，官方原頁採 2002 年；只寫出道日期、未列作品番號，出道作欄留空。
 - 安達夕莉（27703）：[小學館 Gravidia 官方人物頁](https://gravidia.jp/model/1496/)列生日 2002-01-24、身高 152、B87/W56/H83；[S1 官方人物頁](https://s1s1s1.com/actress/detail/820903)同樣列身高與三圍，另列 G 罩杯。出道作原頁未同時核對番號及日期版本，故留空。
 - 女神ジュン（31206）：[SO MODEL AGENT 官方人物頁](https://so-agent.jp/model/megami_jun/)列身高 155、B88/W54/H86、F 罩杯；只列年齡，未推算生日。[小學館 Gravidia 舊人物頁](https://gravidia.jp/model/1652)另記身高 158、B90/W58/H86，本批採現行經紀公司資料，其舊版數值僅列差異。
@@ -16,6 +19,6 @@
 - 有加里野乃香（27536）：[LINX 官方人物頁](https://linx.live/model/akarinonoka/)以原文「有加里ののか」列生日 2003-01-17、身高 155、B89/W60/H87、E 罩杯。題單中文顯示名與原文不同，沒有改動來源姓名。
 - 月野かすみ（25568）：[版元ドットコム的ジーウォーク出版者書誌](https://www.hanmoto.com/bd/isbn/9784868490685)列生日 2002-01-26、身高 151、B98/W57/H85、J 罩杯。2026 年照片書刊行時提供；舊公開資料常記 B96/W57/H84、H 罩杯，採新版出版資料並在此記錄差異。
 
-本 PR 改動 13 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia 與 LIGHT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
+本 PR 改動 16 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia 與 LIGHT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
 
 三遍檢查依序核對題單、完整 JSON、官方數值；五項反查為人物 ID、生日年月日、身高與胸圍單位、罩杯獨立欄、來源 URL，均無異常。完整 npm run validate 交 GitHub CI；PR 預覽與部署後截圖待審查端處理。
