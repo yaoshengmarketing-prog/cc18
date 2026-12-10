@@ -1,6 +1,6 @@
 # F 第十二批：同系列互連與跨系列比較清理
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch12-20261211`；未合併）。
+- 草稿 PR：[#401](https://github.com/yaoshengmarketing-prog/cc18/pull/401)（分支 `codex/next-f-series-batch12-20261211`；未合併）。
 - 修改 5 篇：DASS-562、DSOD-069、JUQ-501、MIDV-231、YMDD-515。另補 `data/official-facts/DSOD-069.json` 片商 `ダスッ！`，來源是其 [ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod069)。
 - [DASS-562 官方頁](https://dasdas.jp/works/detail/dass562)與 [DSOD-069 官方頁](https://dasdas.jp/works/detail/dsod069)在倉庫已核實資料中列同一系列「出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部屋」，兩者同屬ダスッ！；比較段落改成互相連結，僅比較來源簡介明列的酒會與候車兩種起點。官方未列可核對的集數或先後作順序，不推算。
 - [JUQ-501](https://madonna-av.com/works/detail/JUQ501)、[MIDV-231](https://moodyz.com/works/detail/MIDV231)、[YMDD-515](https://video.dmm.co.jp/av/content/?id=ymdd00515) 有官方系列名稱，但本站暫無能核實的同系列已發布對照頁；保留比較段落和作品自身選片線索，移除跨系列同演員作品連結及相關 FAQ 指向。
