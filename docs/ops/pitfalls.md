@@ -409,7 +409,35 @@
 - **現在怎麼擋：** `local-codex-run.mjs` 與 `selection-gate.mjs` 加入單獨「題供」；`scripts/validate-content.mjs` 對所有 review markdown 和 search-content JSON 加 `INTERNAL_TIGONG_COPY` blocker，發布前與 CI 的 `content:validate` 都會擋。CI 另直接跑 `tests/typo-tigong.test.mjs`，`tests/ops-pitfalls.test.mjs` 鎖定本條與接線。FWAY-107 正文只把「題」改成「提」，同步更新審核 hash。
 - **還缺什麼：** `data/editorial-briefs/` 的歷史檔及少數 `data/review-quality/` 內部 signal 仍有「題供」；本包不批次改寫歷史編輯資料，後續若重用 brief，仍須由寫稿閘門及發布前檢查把關。
 
-### 56. 發布檢查在日期否定句、JSON 跳脫和連結寫法上誤判
+### 56. 作品頁試改標題會碰到來源直譯與正文 H2 的舊驗證
+
+- **發生什麼：** 2026-12-10 第 23 包試改使用官方日文原題的本站譯，並更新頁首與搜尋標題，同時保留已核准的 Markdown 正文。
+- **根本原因：** `content:validate` 原本只接受來源檔的直譯，且有 `workTitle` 時要求第一個正文 H2 等於 frontmatter 的 `title`。標題重算核准雜湊的工具也原本不接受改 `workTitle` 或 `translatedTitleZhTw`。其他頁面的卡片與連結引用作品 frontmatter 的 `title`，因此同步改這個欄位會連帶改到試改名單外的網頁。
+- **現在怎麼擋：** `data/experiments/layout-pilot-20261210.json` 限定例外。試改標題只更新 `seoTitle` 與 `workTitle`，卡片用的 `title` 沿用 main 的原值。驗證要求官方日文原題、本站譯及試改標題以番號開頭，核准工具仍比對正文與其他欄位。`tests/layout-pilot.test.mjs` 驗證實際頁面及名單外輸出；`tests/content-fail-soft.test.mjs` 的暫存儲存庫也複製名單、讀取模組和五份官方資料，以原有案例驗證名單外的處理。
+- **還缺什麼：** 2027-01-07 驗收五頁；其餘頁面依現行標題規則。
+
+### 57. Canary 測試暫存儲存庫漏放草稿預檢檔案
+
+- **發生什麼：** 2026-12-10 第 23 包執行 `npm run validate` 時，Canary 的 checkpoint 恢復測試因找不到 `saved-draft-preflight.mjs` 中止。
+- **根本原因：** 正式流程新增了媒體前草稿預檢，但測試的暫存儲存庫仍只有舊流程所需的檔案。
+- **現在怎麼擋：** `tests/canary-isolation.test.mjs` 使用真實預檢模組，並在模擬 checkpoint 中恢復作品草稿與搜尋內容，接著驗證流程可走到發布。
+- **還缺什麼：** 若預檢再新增輸入，須同步補進暫存儲存庫。
+
+### 58. 套用新版面時，既有作品內容跟著被隱藏
+
+- **發生什麼：** 2026-12-10，第 23e 包比對 PR #350 和 `origin/main` 的建置結果時發現，DOKS-690 少了選片補充資料（番號別寫法、八筆演員作品時間軸及共演與常合作片商），WA-597 少了評分總分及同演員差異度，四個新套用 v0.3 版面的作品頁也少了頁首日文原題列。
+- **根本原因：** 試改名單併入 `isBestAnswerTrial` 後，同一個條件同時啟用了新版面功能與 v0.3 原本的區塊隱藏規則。
+- **現在怎麼擋：** 番號無連字號寫法、查資料捷徑和展開作品資料仍由兩份名單共同啟用。頁首日文原題、選片補充資料和評分項目的隱藏條件只看原有 v0.3 名單。`tests/layout-pilot.test.mjs` 檢查建置產物的日文原題、時間軸、共演資料及評分。
+- **還缺什麼：** 若後續再擴大試改名單，仍須逐頁比對建置前後的區塊；現有回歸測試涵蓋本次五頁。
+
+### 59. 人物資料的推估值可能流入 JSON-LD
+
+- **發生什麼：** 2026-12-10 站主定案，人物資料完全找不到來源時，頁面可在數字後標「（推估）」，結構化資料（JSON-LD）不得包含推估值。當時只有文字規則，建置流程沒有檢查。
+- **根本原因：** 頁面可見文字和 JSON-LD 都可能使用同一筆人物資料，原有建置後檢查也沒有掃描 JSON-LD 裡的「推估」標記。
+- **現在怎麼擋：** `npm run validate` 在建置後執行 `scripts/validate-estimated-jsonld-postbuild.mjs`，掃描 `dist/` 內所有 HTML 的 JSON-LD 原文與解析後的字串（含巢狀物件與陣列）。命中「推估」或 JSON 解析失敗時列出檔案和該段內容並回傳失敗。`tests/estimated-jsonld.test.mjs` 涵蓋可見文字放行、巢狀與 Unicode 跳脫的推估值，以及無效 JSON。
+- **還缺什麼：** 未標「推估」的數字仍須由資料查核確認來源。
+
+### 60. 發布檢查在日期否定句、JSON 跳脫和連結寫法上誤判
 
 - **發生什麼：** 2026-12-10 第 31 包以本機語料重現四個案例。「來源檔日期不可理解為配信開始日」與大寫 `SPONSORED` 遭誤擋。以 Unicode 跳脫寫入搜尋內容的「題供」，以及缺少 sponsored 的 `//cc18.tv/`，原本都會通過。
 - **根本原因：** 日期正則從「不可」的「可」開始配對，搜尋內容檢查讀取原始 JSON 字面，外連分類未解析 `//` 開頭的網址，且比對 rel 時區分大小寫。

@@ -6,6 +6,7 @@ import {tmpdir} from 'node:os';
 import {dirname, join, resolve} from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {decisionGuideViewModel} from '../src/lib/decision-guide.mjs';
+import {layoutPilot} from '../src/lib/layout-pilot.mjs';
 import {renderEditorialMarkdownBody} from '../scripts/editorial/lib/markdown-headings.mjs';
 
 test('local Codex titleVersion 2 makes the article title the first H2 and keeps sections at H3', () => {
@@ -74,6 +75,7 @@ const buildFixture = async (contentPaths = [
     'src/lib/official-facts-policy.mjs',
     'src/lib/performer-url.mjs',
     'src/lib/project-root.mjs',
+    'src/lib/layout-pilot.mjs',
     'src/lib/exclusions.mjs',
     'config/review-policy.json',
     'config/title-policy.json',
@@ -82,6 +84,9 @@ const buildFixture = async (contentPaths = [
     'data/taxonomy.json',
     'data/tag-candidates.json',
     'data/editorial-exclusions',
+    'data/experiments/layout-pilot-20261210.json',
+    ...layoutPilot.ids.map((id) => `data/official-facts/${id}.json`),
+    'data/search-index-v1.json',
     'data/localization/performers-zh-tw.json',
     ...contentPaths,
   ]) await copyPath(root, path);

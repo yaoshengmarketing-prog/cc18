@@ -6,6 +6,7 @@ import {buildPerformerLocalizationMap} from '../src/lib/performer-localization-p
 import {validatePerformerIdentity} from '../src/lib/performer-identity.mjs';
 import {autoExclusionDecision, jaccard, selectionIssues, selectionStart, shingles} from './editorial/lib/selection-gate.mjs';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
+import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {bodyAfterFrontmatter, findSourceDateTypeInferences} from './editorial/lib/source-date-type-inference.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -61,6 +62,7 @@ for (const record of published) {
   const search = await readJson(`data/search-content/${record.id}.json`);
   const markdown = await readFile(reviewUrl, 'utf8');
   const yaml = frontmatter(markdown);
+  const isLayoutPilot = layoutPilotIds.has(record.id);
 
   if (scalar(yaml, 'id') !== record.id) throw new Error(`${record.id}: frontmatter ID mismatch`);
   if (scalar(yaml, 'sourceTitle') !== source.title) throw new Error(`${record.id}: sourceTitle must exactly match the source record`);
@@ -106,8 +108,20 @@ for (const record of published) {
   const originalTitleJa = scalar(yaml, 'originalTitleJa');
   const translatedTitleZhTw = scalar(yaml, 'translatedTitleZhTw');
   if (originalTitleJa && originalTitleJa !== source.original_title_ja) throw new Error(`${record.id}: originalTitleJa must match source record`);
-  if (translatedTitleZhTw && translatedTitleZhTw !== source.translated_title_zh_tw) throw new Error(`${record.id}: translatedTitleZhTw must match source record`);
-  if (translatedTitleZhTw && !originalTitleJa) throw new Error(`${record.id}: translatedTitleZhTw requires originalTitleJa`);
+  if (isLayoutPilot) {
+    const official = await readJson(`data/official-facts/${record.id}.json`);
+    if (!translatedTitleZhTw || !official.title_ja?.trim()) {
+      throw new Error(`${record.id}: layout pilot requires an editorial translation and an official Japanese title`);
+    }
+    const workTitle = scalar(yaml, 'workTitle');
+    const usesCastlessTitle = official.performers_ja?.length === 0 && seoTitle === workTitle;
+    if (!workTitle?.startsWith(`${record.id}｜`) || (!seoTitle.startsWith(`${record.id} `) && !usesCastlessTitle)) {
+      throw new Error(`${record.id}: layout pilot requires the catalog number at the start of seoTitle and workTitle`);
+    }
+  } else {
+    if (translatedTitleZhTw && translatedTitleZhTw !== source.translated_title_zh_tw) throw new Error(`${record.id}: translatedTitleZhTw must match source record`);
+    if (translatedTitleZhTw && !originalTitleJa) throw new Error(`${record.id}: translatedTitleZhTw requires originalTitleJa`);
+  }
 
   const tagIds = list(yaml, 'canonicalTagIds');
   const reviewEditorialTagIds = list(yaml, 'editorialTagIds');
@@ -165,7 +179,7 @@ for (const record of published) {
   }
 
   const body = markdown.replace(/^---\r?\n[\s\S]*?\r?\n---/, '');
-  if (scalar(yaml, 'workTitle')) {
+  if (!isLayoutPilot && scalar(yaml, 'workTitle')) {
     const firstArticleHeading = body.match(/^##\s+(.+)$/m)?.[1]?.trim();
     if (firstArticleHeading !== displayTitle) {
       throw new Error(`${record.id}: first article H2 must match the approved article title`);

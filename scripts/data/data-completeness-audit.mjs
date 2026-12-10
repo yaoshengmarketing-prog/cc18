@@ -2,7 +2,7 @@ import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import {
   ATTRIBUTION_FIELD_LABEL, ATTRIBUTION_NOTE, ATTRIBUTION_STANDARD,
-  FIELD_TABLE_COLUMNS, PERFORMER_STANDARD, RESEARCH_RULES_BULLETS, WORK_STANDARD,
+  FIELD_TABLE_COLUMNS, MISSING_RESEARCH_DATA_RULE, PERFORMER_STANDARD, RESEARCH_RULES_BULLETS, WORK_STANDARD,
   assertResearchPromptText,
 } from './research-prompt-rules.mjs';
 import {loadPublishedMovieCardCatalog} from '../../src/lib/movie-master.mjs';
@@ -326,7 +326,7 @@ function researchQueue(result, outcomes) {
     '規則：',
     ...RESEARCH_RULES_BULLETS.map((item) => `- ${item}`),
     '',
-    '無掛名歸戶請用表格：題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法。其他題請用：' + FIELD_TABLE_COLUMNS + '。找不到就寫找不到，查不到就留空，不要編造。禁止調查真實姓名、住址或私人帳號。', ''];
+    `無掛名歸戶請用表格：題號｜番號｜女優日文名｜女優中文名｜來源網址｜一致家數｜另有說法。其他題請用：${FIELD_TABLE_COLUMNS}。${MISSING_RESEARCH_DATA_RULE}禁止調查真實姓名、住址或私人帳號。`, ''];
   let count = 0;
   const links = (urls) => [...new Set(urls)].filter(Boolean).map((url) => `<${url}>`).join('、') || '本包未開啟可核對的官方網址';
   const question = (id, name, fields, known, checked, standard, note = '') => {

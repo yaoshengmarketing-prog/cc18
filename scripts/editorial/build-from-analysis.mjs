@@ -13,6 +13,7 @@ import {auditWriterSource} from './lib/source-context.mjs';
 import {loadBridgeConfig} from '../bridge/lib/config.mjs';
 import {createTaxonomyHelpers} from '../tags/taxonomy.mjs';
 import {loadEditorialKnowledge} from './lib/editorial-knowledge.mjs';
+import {layoutPilotIds} from '../../src/lib/layout-pilot.mjs';
 
 const movieId = process.argv.slice(2).find((argument) => !argument.startsWith('--'))?.trim().toUpperCase();
 if (!movieId || !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/.test(movieId)) {
@@ -20,6 +21,9 @@ if (!movieId || !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/.test(movieId)) {
 }
 
 const root = resolve(import.meta.dirname, '..', '..');
+if (layoutPilotIds.has(movieId)) {
+  throw new Error(`${movieId}: layout pilot review is already published; preserve its approved titles and translation`);
+}
 loadLocalEditorialEnvironment(root);
 const analysisArgument = process.argv.find((argument) => argument.startsWith('--analysis='))?.slice('--analysis='.length);
 const sourceOnly = process.argv.includes('--source-only');
