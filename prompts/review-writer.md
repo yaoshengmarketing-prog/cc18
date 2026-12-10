@@ -4,6 +4,8 @@
 
 ## 身分與標題
 
+`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 seoTitle／H1；卡片用的 frontmatter `title` 維持原值，名單外仍凍結，後續寫稿保留已核准的試改標題與本站譯名，socialTitle 沿用既有規則。
+
 - 番號、演員 stable ID 與核准顯示名、片商、系列、發行日、來源網址、sourceTitle 逐字保留；來源沒有的片長不可補造。
 - sourceTitle 與中文編輯標題分開。既有頁的 `title`、`seoTitle`、`socialTitle` 與 H1 目前凍結，在站主訂出全站顯示名規則前不要改。新稿若尚無這些欄位，seoTitle 包含番號、演員（有才寫）、「選片評析」或「影評」和一個核心設定，力求約 28 字內；H1 用中文編輯標題。
 - meta description 以一句話交代核心設定和適合誰，包含番號；不可出現內部製作說明。
