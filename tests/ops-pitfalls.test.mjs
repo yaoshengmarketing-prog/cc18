@@ -40,12 +40,12 @@ test('AGENTS.md 開工必讀指向踩坑紀錄', async () => {
   assert.match(agents, /開工前必讀/);
 });
 
-test('AGENTS.md 開工必讀要求交付前逐項自查並回報', async () => {
+test('AGENTS.md 交付前必讀要求逐項自查並回報', async () => {
   const [agents, checklist] = await Promise.all([
     readFile(path.join(ROOT, 'AGENTS.md'), 'utf8'),
     readFile(path.join(ROOT, 'docs/ops/review-checklist.md'), 'utf8'),
   ]);
-  const requiredReading = agents.split('## 一、開工前必讀')[1]?.split(/^## /m)[0] ?? '';
+  const requiredReading = agents.split('## 交付前必讀')[1]?.split(/^## /m)[0] ?? '';
   assert.match(requiredReading, /docs\/ops\/review-checklist\.md.*必須逐項自查.*回報/);
   for (const section of ['讀 3 遍', '反向檢查', '手機', '桌機', '上線後', '無出處', '390', '1200', 'gpt-6.2-sol', 'gpt-6.1-sol', '正式站']) {
     assert.ok(checklist.includes(section), section);
