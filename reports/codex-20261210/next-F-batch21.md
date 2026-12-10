@@ -1,6 +1,6 @@
 # F21 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch21-20261211`；僅供審查，不合併。本包修改 7 篇：DSOD-078、PPPE-449、AMBI-214、CEMD-889、DAM-067、DFDM-078、DVMM-443。
+草稿 PR：[ #410](https://github.com/yaoshengmarketing-prog/cc18/pull/410)；分支 `codex/next-f-series-batch21-20261211`；僅供審查，不合併。本包修改 7 篇：DSOD-078、PPPE-449、AMBI-214、CEMD-889、DAM-067、DFDM-078、DVMM-443。
 
 ## 逐頁結果
 
