@@ -1,6 +1,6 @@
 # F28 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch28-20261211`；僅供審查，不合併。本包修改 SNOS-333、SNOS-336、SNOS-344、SNOS-358 四篇。
+草稿 PR：[#417](https://github.com/yaoshengmarketing-prog/cc18/pull/417)；分支 `codex/next-f-series-batch28-20261211`；僅供審查，不合併。本包修改 SNOS-333、SNOS-336、SNOS-344、SNOS-358 四篇。
 
 ## 逐頁結果
 
