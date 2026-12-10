@@ -1,6 +1,6 @@
 # F27 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch27-20261211`；僅供審查，不合併。本包修改 NACT-187、NACT-202、PPPE-447、HEYZO-3917、PPV-4963928 五篇。
+草稿 PR：[#416](https://github.com/yaoshengmarketing-prog/cc18/pull/416)；分支 `codex/next-f-series-batch27-20261211`；僅供審查，不合併。本包修改 NACT-187、NACT-202、PPPE-447、HEYZO-3917、PPV-4963928 五篇。
 
 ## 逐頁結果
 
