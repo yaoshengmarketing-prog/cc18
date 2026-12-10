@@ -59,8 +59,18 @@ for (const id of layoutPilotIds) {
     assert.equal(title, seoTitle + suffix);
     assert.equal(title.split(suffix).length, 2);
     assert.equal(article.headline, heading);
-    assert.ok(article.alternateName.includes(translation));
-    assert.equal($('h1').next('.zh-source-title').text(), `中文片名（本站譯）：${translation}`);
+    assert.deepEqual(article.alternateName, [...new Set([facts.title_ja, translation])]);
+    const nameLine = $('h1').next('.zh-source-title');
+    const label = nameLine.children('span');
+    const titleValue = nameLine.children('b');
+    const note = titleValue.children('small.zh-title-note');
+    assert.equal(label.text(), '中文片名：');
+    assert.equal(label.attr('style'), 'white-space:nowrap');
+    assert.equal(titleValue.attr('style'), 'display:block');
+    assert.equal(note.length, 1);
+    assert.equal(note.text(), '（本站譯）');
+    assert.equal(note.attr('style'), 'white-space:nowrap');
+    assert.equal(nameLine.text(), `中文片名：${translation}（本站譯）`);
     assert.equal($('.identity-lines b[lang="ja"]').text(), facts.title_ja);
     assert.equal($('link[rel="canonical"]').attr('href'), new URL(pagePath(id), PUBLIC_SITE_ORIGIN).href);
     assert.doesNotMatch($('meta[name="robots"]').attr('content') ?? '', /noindex/);
@@ -78,7 +88,8 @@ test('名單外作品依原有來源名稱規則輸出 H1，並沿用原版面',
   const frontmatter = markdown.split(/^---\s*$/m)[1];
   assert.equal($('h1').text(), scalar(frontmatter, 'sourceTitle'));
   assert.equal($('.work-quick-links').length, 0);
-  assert.ok(!$('.work-hero-copy').text().includes('中文片名（本站譯）'));
+  assert.equal($('.zh-title-note').length, 0);
+  assert.equal($('.zh-source-title > span[style], .zh-source-title > b[style]').length, 0);
 });
 
 test('名單外作品的延伸選片沿用 MMPB-144 原有卡片標題', async () => {

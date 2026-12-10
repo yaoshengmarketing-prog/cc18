@@ -224,14 +224,24 @@ export function validateWorkSeoNames({html, file, id, performers}) {
   if (!article) throw new Error(`${file}: missing Article`);
   const allowed = allowsWorkSeoNames(id);
   const expected = allowed ? performers.filter(({public_alias_names}) => public_alias_names.length) : [];
+  const isLayoutPilot = layoutPilotIds.has(id);
   const names = $('.zh-source-title');
-  const zhTitle = names.find('b').text();
+  const label = names.children('span');
+  const title = names.children('b');
+  const note = names.find('.zh-title-note');
+  const titleWithoutNote = title.clone();
+  titleWithoutNote.children('small.zh-title-note').remove();
+  const zhTitle = titleWithoutNote.text();
   const titleJa = $('.fact-sheet .identity-lines b[lang="ja"]').text().trim();
   const alternateNames = allowed ? [...new Set([titleJa, zhTitle].filter(Boolean))] : [];
-  const titleLabel = layoutPilotIds.has(id) ? '中文片名（本站譯）：' : '中文片名：';
-  if (names.length > 1 || (names.length && (!allowed || !zhTitle || !names.is('p.work-name-line[lang="zh-Hant"]')
+  const validNote = isLayoutPilot
+    ? note.length === 1 && title.children().last().is(note) && note.is('small') && note.text() === '（本站譯）'
+    : note.length === 0;
+  if ((isLayoutPilot && names.length !== 1) || names.length > 1 || !validNote
+    || (names.length && (!allowed || !zhTitle || !names.is('p.work-name-line[lang="zh-Hant"]')
       || !$('h1').next().is(names) || names.parents('details').length
-      || names.text() !== `${titleLabel}${zhTitle}`))
+      || label.length !== 1 || label.text() !== '中文片名：' || title.length !== 1
+      || names.text() !== `中文片名：${zhTitle}${note.text()}`))
     || (alternateNames.length
       ? !Array.isArray(article.alternateName) || !sameOrderedValues(article.alternateName, alternateNames)
       : Object.hasOwn(article, 'alternateName'))) {

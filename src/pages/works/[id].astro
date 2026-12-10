@@ -223,7 +223,12 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <div class="work-hero-copy">
         <p class="work-identity"><span class="mono-value">{review.data.id}</span>{isBestAnswerTrial && <span class="mono-value">／ {review.data.id.replace('-', '')}</span>}<span class="work-material-label">{articleLabel}</span></p>
         <h1>{heading}</h1>
-        {zhTitle && <p class="work-name-line zh-source-title" lang="zh-Hant"><span>{isLayoutPilot ? '中文片名（本站譯）：' : '中文片名：'}</span><b>{zhTitle}</b></p>}
+        {zhTitle && (
+          <p class="work-name-line zh-source-title" lang="zh-Hant">
+            <span style={isLayoutPilot ? 'white-space:nowrap' : undefined}>中文片名：</span>
+            <b style={isLayoutPilot ? 'display:block' : undefined}>{zhTitle}{isLayoutPilot && <small class="zh-title-note" style="white-space:nowrap">（本站譯）</small>}</b>
+          </p>
+        )}
         {!isBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
