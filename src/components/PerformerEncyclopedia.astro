@@ -17,7 +17,7 @@ const sourceRefs = (ids = []) => ids.map((id) => sourceById.has(id) ? {id, numbe
 const similarName = (person) => catalogNames.get(person.stable_performer_id) ?? person.name;
 const pickCountWord = {1: '一', 2: '兩', 3: '三', 4: '四', 5: '五'}[data.picks.length] ?? String(data.picks.length);
 const japaneseName = data.identity.name_ja || performer.name_ja || performer.profile?.name_ja;
-const formerNames = [...new Set([performer.profile?.name_change?.from, ...performer.searchable_aliases.filter(alias => alias.type === 'VERIFIED_FORMER_STAGE_NAME').map(alias => alias.name)].filter(name => name && name !== japaneseName && name !== data.identity.aka))];
+const formerNames = [...new Set([performer.profile?.name_change?.from, ...performer.searchable_aliases.filter(alias => alias.type === 'VERIFIED_FORMER_STAGE_NAME').map(alias => alias.name)].filter(name => name && name !== japaneseName && name !== data.identity.aka && !performer.schema_alternate_names.includes(name)))];
 const nameParts = [japaneseName, data.identity.ruby, data.identity.romaji].filter((value) => typeof value === 'string' && value.trim());
 ---
 
