@@ -1,11 +1,13 @@
 import {PUBLIC_SITE_ORIGIN as origin} from '../../src/lib/site-origin.mjs';
 
 const siteHosts = new Set([new URL(origin).hostname, 'www.jav.com.tw', 'cc18.pages.dev']);
+export const isInternalWebUrl = (url) => ['http:', 'https:'].includes(url.protocol) && siteHosts.has(url.hostname);
+
 export function internalUrl(href, source) {
   const raw = href.trim();
   if (!raw || raw.startsWith('#')) return null;
   const url = URL.parse(raw, new URL(source, origin));
-  return url && ['http:', 'https:'].includes(url.protocol) && siteHosts.has(url.hostname) ? url : null;
+  return url && isInternalWebUrl(url) ? url : null;
 }
 
 export const decodePath = (path) => {

@@ -56,6 +56,8 @@ jobs:
       - run: npm run image:provider:test
       - run: npm run publisher:test
       - run: npm run build
+        env:
+          CC18_CHECK_REVIEW_LINKS: '1'
       - run: node --test tests/layout-pilot.test.mjs
       - name: Validate Evidence notice output
         run: npm run evidence:postbuild
@@ -65,3 +67,7 @@ jobs:
         run: npm run exclusions:postbuild
       - name: Validate performer encyclopedia output
         run: npm run encyclopedia:postbuild
+      - name: Validate internal links and anchors
+        run: |
+          node --test tests/html-link-targets.test.mjs
+          npm run internal-links:test
