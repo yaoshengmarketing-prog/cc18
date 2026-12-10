@@ -1,9 +1,16 @@
 # F 第五批｜比較段落同系列核對
 
-狀態：[草稿 PR #389](https://github.com/yaoshengmarketing-prog/cc18/pull/389)，未合併。依 #358 候選，本批改寫 27 篇已發布作品頁的比較段落。核對官方系列與片商後，本站尚無可證實的已發布同組作品；保留原有比較段落的資訊位置，移除跨系列作品對照，記下可核對的系列名稱與本作選片線索。未推定系列前後作。
+狀態：[草稿 PR #389](https://github.com/yaoshengmarketing-prog/cc18/pull/389)，未合併。依 #358 候選，本批改寫 34 篇已發布作品頁的比較段落。核對官方系列與片商後，本站尚無可證實的已發布同組作品；保留原有比較段落的資訊位置，移除跨系列作品對照，記下可核對的系列名稱與本作選片線索。未推定系列前後作。
 
 | 作品 | 官方商品資料 |
 | --- | --- |
+| ECB-172 | [FANZA](https://video.dmm.co.jp/av/content/?id=2ecb00172) |
+| FCDSS-117 | [FALENO](https://faleno.jp/top/works/fcdss117/) |
+| IESP-764 | [FANZA](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1iesp764/) |
+| JUL-792 | [Madonna](https://madonna-av.com/works/detail/JUL792) |
+| JUR-554 | [Madonna](https://madonna-av.com/works/detail/JUR554) |
+| MDBK-429 | [FANZA](https://video.dmm.co.jp/av/content/?id=mdbk00429) |
+| MIAA-196 | [MOODYZ](https://moodyz.com/works/detail/MIAA196) |
 | AARM-370 | [FANZA](https://video.dmm.co.jp/av/content/?id=aarm00370) |
 | ALDN-107 | [FANZA](https://video.dmm.co.jp/av/content/?id=aldn00107) |
 | CEAD-276 | [FANZA](https://video.dmm.co.jp/av/content/?id=cead00276) |
@@ -32,6 +39,6 @@
 | ROYD-371 | [FANZA](https://video.dmm.co.jp/av/content/?id=royd00371) |
 | START-621 | [SOD](https://sod-select.com/video/30260) |
 
-三遍差異審閱：先核對改動檔案與段落範圍；再逐篇對讀原段與新段、確認原有非比較段落仍在；最後回查系列與片商、正文漢字數、品質檔 SHA-256。五項逆查：①正式系列與片商是否同時可確認；②本站是否有可核對的已發布同組頁；③比較段落是否仍有跨系列作品連結；④原有段落與中文字數是否減少；⑤官方數字、圖片、日期片長及人物身分有無被誤改。27 篇正文漢字數均增加，27 份品質檔 SHA-256 均符合正文。本批沒有改受保護頁、網址、排除規則、轉址或 noindex。
+三遍差異審閱：先核對改動檔案與段落範圍；再逐篇對讀原段與新段、確認原有非比較段落仍在；最後回查系列與片商、正文漢字數、品質檔 SHA-256。五項逆查：①正式系列與片商是否同時可確認；②本站是否有可核對的已發布同組頁；③比較段落是否仍有跨系列作品連結；④原有段落與中文字數是否減少；⑤官方數字、圖片、日期片長及人物身分有無被誤改。34 篇正文漢字數均增加，34 份品質檔 SHA-256 均符合正文。本批沒有改受保護頁、網址、排除規則、轉址或 noindex。
 
-27 頁版本的 `npm run content:validate`（0 blocker）、`git diff --check` 與完整 `npm run validate` 均通過，建置 2,617 頁且站內連結檢查通過。KNMB-131 來源記錄明寫「沒有未滿18歲的出演者」，是否定句；現有作品資料未見校園或未成年角色設定，故保留本批修改。其餘校園風險候選另行核對，未在本批修改。PR CI 狀態待補。預覽站手機／桌機截圖和合併後正式站複查未執行。本批不合併、不上線。
+34 頁版本的 `npm run content:validate`（0 blocker）、`git diff --check` 與完整 `npm run validate` 均通過，建置 2,617 頁，站內連結檢查 0 壞鏈。KNMB-131 來源記錄明寫「沒有未滿18歲的出演者」，是否定句；現有作品資料未見校園或未成年角色設定，故保留本批修改。其餘校園風險候選另行核對，未在本批修改。PR CI 狀態待補。預覽站手機／桌機截圖和合併後正式站複查未執行。本批不合併、不上線。
