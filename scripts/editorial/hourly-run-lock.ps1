@@ -1,10 +1,10 @@
-﻿function Enter-HourlyRunLock {
+function Enter-HourlyRunLock {
   param(
     [Parameter(Mandatory)][string]$Path,
     [Parameter(Mandatory)][string]$LogPath
   )
 
-  $mutex = [Threading.Mutex]::new($false, 'Local\CC18-HourlyRunLock')
+  $mutex = [Threading.Mutex]::new($false, 'Global\CC18-HourlyRunLock')
   $ownsMutex = $false
   try {
     try {
