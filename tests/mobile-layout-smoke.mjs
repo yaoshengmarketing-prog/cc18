@@ -1,4 +1,4 @@
-﻿import {createServer} from 'node:http';
+import {createServer} from 'node:http';
 import {readFile, readdir} from 'node:fs/promises';
 import {resolve, extname, sep} from 'node:path';
 import {chromium} from 'playwright-core';
@@ -38,6 +38,14 @@ try {
         wideTables:[...document.querySelectorAll('table')].filter(table => table.getBoundingClientRect().width > 390).length,
         duplicateVisibleImageURLs:images.length-new Set(images.map(img=>img.getAttribute('src'))).size,
         smallImages:images.filter(img=>img.clientWidth<80).length,
+        loadedImages:images.filter(img=>img.naturalWidth>0).length,
+        distortedImages:images.filter(img=>img.naturalWidth>0 && img.clientHeight>0
+          && getComputedStyle(img).objectFit==='fill'
+          && Math.abs((img.clientWidth/img.clientHeight)/(img.naturalWidth/img.naturalHeight)-1)>0.05).length,
+        primaryNavRows:new Set([...document.querySelectorAll('.header-main nav a')]
+          .filter(link=>link.getClientRects().length)
+          .map(link=>Math.round(link.getBoundingClientRect().top))).size,
+        promoCards:document.querySelectorAll('[data-promo-picks] [role="listitem"]').length,
         overflows: [...document.querySelectorAll('header nav, main h1, main table, main iframe, main img')].flatMap(node=>{
           const rect=node.getBoundingClientRect();
           return rect.right>391 ? [node.tagName + ':' + Math.round(rect.right)] : [];
