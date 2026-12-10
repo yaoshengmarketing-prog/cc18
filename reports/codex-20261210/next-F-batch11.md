@@ -1,6 +1,6 @@
 # F 第十一批：同系列比較頁核對
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch11-20261211`；未合併）。
+- 草稿 PR：[#400](https://github.com/yaoshengmarketing-prog/cc18/pull/400)（分支 `codex/next-f-series-batch11-20261211`；未合併）。
 - 修改 5 頁：MIDA-856、MNGS-089、PPPE-457、PPPE-458、PRED-904。僅改原比較段落、相應品質紀錄及 PPPE-457 的官方事實資料。
 - MIDA-856、MNGS-089、PPPE-458、PRED-904：片商官方系列欄未列，本站未找到可核對的同系列已發布頁；保留段落位置與逐篇選片線索，不列跨系列比較作品。
 - PPPE-457：OPPAI 官方單品頁的「シリーズ」欄空白，但[官方商品介紹](https://oppai-av.com/works/detail/PPPE457)明稱「人氣系列」，標題是「スペンス乳腺開発クリニック」。既有 [PPPE-442 官方資料](https://oppai-av.com/works/detail/PPPE442)同名，倉庫官方事實亦列相同系列；故保留並連到同系列 PPPE-442，將 PPPE-457 的 `series` 與 `maker` 補成官方可證實值。這筆修正需與 F 第三批 #386 對 PPPE-442 的 maker 修正依序審閱。
