@@ -1,6 +1,6 @@
 // 正文不得只因來源檔日期與官方配信開始日同一天，就把來源檔日期寫成配信開始日。
 export const SOURCE_DATE_MENTION = /來源檔(?:記錄的|的)?日期(?:原值)?|本站來源檔日期/;
-export const SOURCE_DATE_TYPE_INFERENCE = /(?:可理解為|視為)(?:與配信開始(?:日)?相符(?:的日期紀錄)?|配信開始日(?!同日))/u;
+export const SOURCE_DATE_TYPE_INFERENCE = /(?:(?<!不)可理解為|視為)(?:與配信開始(?:日)?相符(?:的日期紀錄)?|配信開始日(?!同日))/u;
 const NEGATION = /不能|不可|不得|不要|別|勿|禁止/;
 const WINDOW = 120;
 

@@ -409,6 +409,13 @@
 - **現在怎麼擋：** `local-codex-run.mjs` 與 `selection-gate.mjs` 加入單獨「題供」；`scripts/validate-content.mjs` 對所有 review markdown 和 search-content JSON 加 `INTERNAL_TIGONG_COPY` blocker，發布前與 CI 的 `content:validate` 都會擋。CI 另直接跑 `tests/typo-tigong.test.mjs`，`tests/ops-pitfalls.test.mjs` 鎖定本條與接線。FWAY-107 正文只把「題」改成「提」，同步更新審核 hash。
 - **還缺什麼：** `data/editorial-briefs/` 的歷史檔及少數 `data/review-quality/` 內部 signal 仍有「題供」；本包不批次改寫歷史編輯資料，後續若重用 brief，仍須由寫稿閘門及發布前檢查把關。
 
+### 56. 發布檢查在日期否定句、JSON 跳脫和連結寫法上誤判
+
+- **發生什麼：** 2026-12-10 第 31 包以本機語料重現四個案例。「來源檔日期不可理解為配信開始日」與大寫 `SPONSORED` 遭誤擋。以 Unicode 跳脫寫入搜尋內容的「題供」，以及缺少 sponsored 的 `//cc18.tv/`，原本都會通過。
+- **根本原因：** 日期正則從「不可」的「可」開始配對，搜尋內容檢查讀取原始 JSON 字面，外連分類未解析 `//` 開頭的網址，且比對 rel 時區分大小寫。
+- **現在怎麼擋：** 日期檢查辨認「不可理解為」，搜尋內容先解析 JSON，外連檢查解析 `//` 網址並依 HTML 的 rel 詞元比對。案例收在 `tests/fixtures/publish-check/`，由 `content-fail-soft.test.mjs` 與 `outbound-link-policy.test.mjs` 執行。
+- **還缺什麼：** 付費網域與聯盟參數仍依第 54 條的清單維護。此次驗證範圍為本機測試與建置。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

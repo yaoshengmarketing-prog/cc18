@@ -205,7 +205,12 @@ for (const [directory, files] of [
   ['data/search-content/', (await readdir(new URL('data/search-content/', root))).filter((name) => name.endsWith('.json'))],
 ]) {
   for (const file of files) {
-    if ((await readFile(new URL(`${directory}${file}`, root), 'utf8')).includes('題供')) {
+    const path = `${directory}${file}`;
+    // Scan decoded JSON so a Unicode escape cannot hide text shown to readers.
+    const copy = file.endsWith('.json')
+      ? JSON.stringify(await readJson(path))
+      : await readFile(new URL(path, root), 'utf8');
+    if (copy.includes('題供')) {
       blockers.push({id: file.replace(/\.(?:md|json)$/u, ''), code: 'INTERNAL_TIGONG_COPY', detail: `${directory}${file}`});
     }
   }

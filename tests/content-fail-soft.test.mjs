@@ -53,7 +53,14 @@ const copyPath = async (root, path) => {
   await cp(join(repositoryRoot, path), target, {recursive: true});
 };
 
-const buildFixture = async () => {
+const buildFixture = async (contentPaths = [
+  'data/movie-registry.json',
+  'data/search-index-v1.json',
+  'data/source-records',
+  'data/review-quality',
+  'data/search-content',
+  'content/reviews',
+]) => {
   const root = await mkdtemp(join(tmpdir(), 'cc18-content-fail-soft-'));
   for (const path of [
     'package.json',
@@ -74,14 +81,9 @@ const buildFixture = async () => {
     'data/editorial-risk-approvals.json',
     'data/taxonomy.json',
     'data/tag-candidates.json',
-    'data/movie-registry.json',
     'data/editorial-exclusions',
-    'data/search-index-v1.json',
     'data/localization/performers-zh-tw.json',
-    'data/source-records',
-    'data/review-quality',
-    'data/search-content',
-    'content/reviews',
+    ...contentPaths,
   ]) await copyPath(root, path);
   return root;
 };
@@ -89,6 +91,45 @@ const buildFixture = async () => {
 const runValidator = (root) => spawnSync(process.execPath, [join(root, 'scripts/validate-content.mjs')], {
   cwd: root,
   encoding: 'utf8',
+});
+
+test('publish content fixtures report the expected blockers through the validator CLI', async (t) => {
+  const cases = JSON.parse(await readFile(new URL('./fixtures/publish-check/content.json', import.meta.url), 'utf8'));
+  const root = await buildFixture([]);
+  t.after(() => rm(root, {recursive: true, force: true}));
+  const id = 'TEST-001';
+  const title = `${id} 測試片名`;
+  const sourceText = JSON.stringify({title});
+  const hash = (text) => createHash('sha256').update(text).digest('hex');
+  const write = async (relative, text) => {
+    const path = join(root, relative);
+    await mkdir(dirname(path), {recursive: true});
+    await writeFile(path, text, 'utf8');
+  };
+  const writeJson = (relative, value) => write(relative, JSON.stringify(value));
+  await writeJson('data/movie-registry.json', {records: [{id, review_status: 'published'}]});
+  await writeJson('data/search-index-v1.json', {movies: []});
+  await write(`data/source-records/${id}.json`, sourceText);
+
+  for (const {name, body = '公開資料可供核對。', search = '整理公開資料。', escapeSearch, blockers} of cases) {
+    await t.test(name, async () => {
+      const markdown = `---\nid: "${id}"\nsourceTitle: "${title}"\ntitle: "${title}"\n---\n\n${body}\n`;
+      await write(`content/reviews/${id}.md`, markdown);
+      await writeJson(`data/review-quality/${id}.json`, {review_sha256: hash(markdown), approved_for_publish: true});
+      const searchText = JSON.stringify({
+        movie_id: id,
+        source_snapshot_hash: `sha256:${hash(sourceText)}`,
+        quick_decision: {presentation: [search]},
+      });
+      await write(`data/search-content/${id}.json`, escapeSearch ? searchText.replace('題供', '\\u984c\\u4f9b') : searchText);
+
+      const result = runValidator(root);
+      const summaryLine = result.stdout.split(/\r?\n/u).find((line) => line.includes('content_validation_summary'));
+      assert.ok(summaryLine, result.stderr || result.stdout);
+      assert.deepEqual(JSON.parse(summaryLine).blocker_counts, Object.fromEntries(blockers.map((code) => [code, 1])));
+      assert.equal(result.status, blockers.length ? 1 : 0, result.stderr);
+    });
+  }
 });
 
 test('automated draft QA publishes sparse prose with notes instead of requesting a rewrite', async () => {
