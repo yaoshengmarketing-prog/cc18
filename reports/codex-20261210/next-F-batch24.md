@@ -1,6 +1,6 @@
 # F24 無官方系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch24-20261211`；僅供審查，不合併。本包修改 MFYD-218、SNOS-339、SNOS-404 三篇。FSDSS-686 因首個 H2 同時是受保護的核准標題且含跨作品指向，尚無不誤導的單頁改法，本包未改。
+草稿 PR：[#413](https://github.com/yaoshengmarketing-prog/cc18/pull/413)；分支 `codex/next-f-series-batch24-20261211`；僅供審查，不合併。本包修改 MFYD-218、SNOS-339、SNOS-404 三篇。FSDSS-686 因首個 H2 同時是受保護的核准標題且含跨作品指向，尚無不誤導的單頁改法，本包未改。
 
 ## 逐頁結果
 
