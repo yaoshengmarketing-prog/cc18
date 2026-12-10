@@ -5,6 +5,7 @@ import PerformerPublicData from './PerformerPublicData.astro';
 
 const {performer, catalogNames, publicProfile = null} = Astro.props;
 const data = performer.encyclopedia;
+const headshotAlt = /\p{Script=Han}/u.test(data.headshot?.alt ?? '') ? data.headshot?.alt : data.identity.zh_main + ' 人物照片';
 const onSite = new Set(data.on_site_codes);
 const sourceById = new Map(data.sources.map((source) => [source.id, source]));
 const workHref = (code) => onSite.has(code) ? `/works/${code.toLowerCase()}/` : null;
@@ -22,7 +23,7 @@ const nameParts = [data.identity.name_ja, data.identity.ruby, data.identity.roma
 <article class="encyclopedia performer-page" data-performer-id={performer.stable_performer_id}>
   <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a><span>／</span><a href="/actresses/">演員</a><span>／</span><b>{data.identity.zh_main}</b></nav>
   <header class:list={['encyclopedia-hero', {'encyclopedia-hero--no-headshot': !data.headshot?.src}]}>
-    {data.headshot?.src && <figure><img src={data.headshot.src} alt={/\p{Script=Han}/u.test(data.headshot.alt ?? '') ? data.headshot.alt : data.identity.zh_main + ' 人物照片'} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>}
+    {data.headshot?.src && <figure><img src={data.headshot.src} alt={headshotAlt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>}
     <div>
       <p class="eyebrow">ACTRESS PROFILE</p><h1>{data.identity.frozen_page_name ?? data.identity.zh_main}</h1>
       {performer.schema_alternate_names.length > 0 && <p class="performer-pilot-aliases">又譯／常見寫法：{performer.schema_alternate_names.map((name, index) => <>{index > 0 && '、'}<span data-alias={name}>{name}</span></>)}</p>}
