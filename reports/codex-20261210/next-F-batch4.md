@@ -1,6 +1,6 @@
 # F 第四批：舊作品比較段落同系列核對
 
-狀態：[草稿 PR #390](https://github.com/yaoshengmarketing-prog/cc18/pull/390) 已建立，CI 狀態待確認，未合併。
+狀態：[草稿 PR #390](https://github.com/yaoshengmarketing-prog/cc18/pull/390) 已建立；[CI #1132](https://github.com/yaoshengmarketing-prog/cc18/actions/runs/48619500831) 通過，未合併。
 
 本批處理 PR #358 候選的 10 頁：BAGR-093、DVAJ-759、EROFV-400、FNS-267、IESP-765、IPZZ-988、MVSD-700、NACT-176、NNOD-002、ROE-541。逐篇查 `data/official-facts/<ID>.json`，十篇的官方系列欄均尚未列出；站內也沒有雙方官方系列與片商可共同證實的已發布同系列對象。因此保留原比較段落位置，改成與本篇公開設定相符的系列核對文字，不列跨系列作品連結。原先誤稱「同系列」或指名跨系列作品的標題、編輯角度及資料說明同步對齊；沒有把同片商、相近番號或同演員猜成同系列。
 
