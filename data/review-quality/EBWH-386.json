@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "EBWH-386",
+  "review_sha256": "c90068c15c62b39440e7e5383bf8ab4f0820433124926c6ec594481ed3cb43f1",
+  "selected_thesis": "本作公開簡介的選片關鍵是電車、制服造型與非自願情境；EBWH-366 則以返鄉親戚家的秘密為起點。兩者同由東峯日奈子演出，但適合尋找的題材不同。",
+  "title_basis": {
+    "performer": "東峯日奈子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "東峯日奈子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "對了,來侵犯純樸少女吧",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "東峯日奈子",
+    "presentation_feature": "對了,來侵犯純樸少女吧",
+    "editorial_judgment": "比較同演員兩部作品的故事起點：本作是電車內的非自願情境，EBWH-366 是返鄉親戚家中的保密壓力。差別來自公開簡介，不延伸為演出或成片品質判斷。",
+    "source_keywords": [
+      "東峯日奈子",
+      "對了,來侵犯純樸少女吧",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介與設定標籤",
+      "supports": "電車場景、制服造型及非自願情境是本作可確認的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "EBWH-366 來源簡介與本站已發布評析",
+      "supports": "同演員對照作品以返鄉親戚家、被發現的秘密及保密壓力為故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁",
+      "supports": "官方發售日、DVD 版片長、導演肉尊、片商 E-BODY；官方頁未列系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日與配信版片長須與 DVD 資料分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為配信開始日。",
+    "未以相近番號推定官方系列或前後作。",
+    "未由宣傳文案推論實際演出、畫面、聲音或成片品質。",
+    "未補寫尚無紀錄的 FANZA 評分、評論及官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}
