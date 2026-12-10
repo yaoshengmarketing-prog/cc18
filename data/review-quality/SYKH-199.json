@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SYKH-199",
+  "review_sha256": "a60539f036cca4719a6ba0d46e27c127cb1db4c08dd1dfd140bfeac716e2652c",
+  "selected_thesis": "本作的公開簡介集中於長裙題材，並列八位演員；想看月野霞的單人避暑地形象企劃，則可先查 PRIAN-058。這是設定與人物配置的取捨。",
+  "title_basis": {
+    "performer": "月野霞、皆瀨明里、石川陽波、小野坂唯香、巴光莉、望月りんね、小栗操、赤瀬翔子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "月野霞",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "皆瀨明里",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "石川陽波",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "小野坂唯香",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "月野霞",
+    "presentation_feature": "皆瀨明里",
+    "editorial_judgment": "從長裙主題與八人配置切入，對照同演員單人形象企劃，說明讀者能依公開設定作出的選擇。",
+    "source_keywords": [
+      "月野霞",
+      "皆瀨明里",
+      "石川陽波",
+      "小野坂唯香"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔列八位演員，簡介以人妻角色與長裙作為共同題材。",
+      "supports": "本作可按多人配置及服裝主題辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRIAN-058 的已提供來源快照以月野霞與避暑地形象為主。",
+      "supports": "兩作可比較單人形象企劃與多人服裝主題，供讀者依偏好選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-11-17、配信開始日 2026-11-14，以及配信版片長 120 分鐘。",
+      "supports": "日期須分別標示類型，片長須標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果列出十二部與本作演員相同的作品。",
+      "supports": "延伸閱讀只連至這些已發布的站內作品頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從來源文案推論實際畫面、演出表現或影片品質。",
+    "不將來源檔日期改稱為官方配信開始日。",
+    "不推定導演、系列、前後作、DVD 版片長或官方評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}
