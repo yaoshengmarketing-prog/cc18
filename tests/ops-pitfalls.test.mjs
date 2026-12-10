@@ -91,3 +91,20 @@ test('踩坑 55 記錄題供從 brief 進入首次發布，CI 與發布前皆擋
   assert.match(ci, /node --test tests\/typo-tigong\.test\.mjs/);
   assert.match(validator, /INTERNAL_TIGONG_COPY/);
 });
+
+test('direct publication validates the built site and official runtime before pushing', async () => {
+  const publisher = await readFile(path.join(ROOT, 'scripts/publish/process-d1-one.mjs'), 'utf8');
+  const steps = [
+    "scripts/astro-build.mjs",
+    "scripts/validate-evidence-notice-postbuild.mjs",
+    "scripts/validate-search-postbuild.mjs",
+    "tests/body-runtime-alignment.test.mjs",
+    "let publicationChanges",
+  ];
+  let previous = -1;
+  for (const step of steps) {
+    const position = publisher.indexOf(step);
+    assert.ok(position > previous, 'missing or misordered publication check: ' + step);
+    previous = position;
+  }
+});
