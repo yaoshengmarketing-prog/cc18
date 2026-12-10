@@ -72,4 +72,4 @@ MNGS-087 由彩月七緒演出；已核對的官方日文演員名同為「彩�
 
 ### 官方資料與核對範圍
 
-官方發售、配信、版本、片商、導演及廠牌標籤，取自 2026 年 12 月 10 日已核對的[FANZA 公開資料](https://api.video.dmm.co.jp/graphql)與[配信版商品頁](https://video.dmm.co.jp/av/content/?id=mngs00087)。本作設定及比較作品的情境，依本次提供的來源快照整理；[本站來源頁](https://cc18.tv/player.php?uuid=j24o66x8j7l&cat=19)供核對來源檔，並非片商官網，本次未重新開啟。本文沒有觀看影片內容。
+官方發售、配信、版本、片商、導演及廠牌標籤，取自 2026 年 12 月 10 日已核對的[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=mngs00087)與[配信版商品頁](https://video.dmm.co.jp/av/content/?id=mngs00087)。本作設定及比較作品的情境，依本次提供的來源快照整理；[本站來源頁](https://cc18.tv/player.php?uuid=j24o66x8j7l&cat=19)供核對來源檔，並非片商官網，本次未重新開啟。本文沒有觀看影片內容。
