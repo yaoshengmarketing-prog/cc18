@@ -4,6 +4,9 @@ import {reviewHref} from '../lib/reviews';
 import type {SearchContent} from '../lib/search-content';
 import {decisionLevelLabel, paceLabel} from '../lib/search-content';
 import {decisionGuideViewModel} from '../lib/decision-guide.mjs';
+import {officialFactsFor} from '../lib/official-facts';
+import {sharesOfficialSeries} from '../lib/official-comparison-series.mjs';
+import {allowsWorkSeoNames} from '../lib/work-display-titles.mjs';
 
 interface TimelineItem {
   phase: 'opening' | 'middle' | 'late';
@@ -15,6 +18,8 @@ interface Props {content: SearchContent; related: Map<string, Review>; timeline?
 const {content, related, timeline = [], showEvidenceMetrics = true} = Astro.props;
 const phaseLabel = {opening: '開端', middle: '中段', late: '後段'};
 const view = decisionGuideViewModel(content, timeline);
+const allowSeriesLabels = allowsWorkSeoNames(content.movie_id);
+const currentFacts = allowSeriesLabels ? officialFactsFor(content.movie_id) : undefined;
 const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recommendations, hasMetrics, hasContent} = view;
 ---
 
@@ -68,6 +73,7 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
             <a href={reviewHref(review)}>
               <span class="mono-value">{item.movie_id}</span>
               <b>{review.data.displayShortTitle ?? review.data.title}</b>
+              {currentFacts && sharesOfficialSeries(currentFacts, officialFactsFor(item.movie_id)) && <small>同官方系列</small>}
               <p>{item.reason}</p>
               <small>共同：{item.shared_signals.join('、')}　／　差異：{item.contrast_signals.join('、')}</small>
             </a>
