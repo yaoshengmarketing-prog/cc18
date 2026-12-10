@@ -61,6 +61,7 @@ const buildFixture = async (contentPaths = [
   'data/review-quality',
   'data/search-content',
   'content/reviews',
+  ...layoutPilot.ids.map((id) => `data/official-facts/${id}.json`),
 ]) => {
   const root = await mkdtemp(join(tmpdir(), 'cc18-content-fail-soft-'));
   for (const path of [
@@ -85,7 +86,6 @@ const buildFixture = async (contentPaths = [
     'data/tag-candidates.json',
     'data/editorial-exclusions',
     'data/experiments/layout-pilot-20261210.json',
-    ...layoutPilot.ids.map((id) => `data/official-facts/${id}.json`),
     'data/search-index-v1.json',
     'data/localization/performers-zh-tw.json',
     ...contentPaths,
