@@ -105,6 +105,7 @@ const SIMPLE_ROWS = [
   ['birth_date', '生日', {date: true}],
   ['height_cm', '身高', {unit: 'cm'}],
   ['TRIPLE', '三圍'],
+  ['cup', '罩杯'],
   ['status', '活動狀態'],
   ['status_date', '狀態日期', {date: true}],
   ['name_change', '改名紀錄'],
