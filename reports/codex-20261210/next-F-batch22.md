@@ -26,7 +26,6 @@ ROE-522 的片商系列欄本次可讀；其餘 FANZA 商品頁在目前工具�
 
 ## 驗證與待審
 
-`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 通過（含建置後連結稽核 0 壞鏈）；提交後 `lastmod:test`、PR CI 待填。未合併。
+`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 通過（含建置後連結稽核 0 壞鏈）；`lastmod:test` 10/10 通過；PR CI 待填。未合併。
 
 審查端須在預覽及上線後，以手機 390px、桌機 1200px 各截全頁並實際查看七頁比較段、目錄、主要按鈕、圖片、外連與橫向捲動。本站尚未上線，無正式站截圖路徑。
-
