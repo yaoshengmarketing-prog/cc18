@@ -1,6 +1,6 @@
 # F 第十批：舊作品頁同系列比較修正
 
-- 草稿 PR：待建立（分支 `codex/next-f-series-batch10-20261211`；未合併）。
+- 草稿 PR：[#399](https://github.com/yaoshengmarketing-prog/cc18/pull/399)（分支 `codex/next-f-series-batch10-20261211`；未合併）。
 - 修改 7 頁：DASS-553、DLDSS-565、DOKS-690、DOKS-694、DSOD-084、DSOD-114、DSOD-119。
 - 這 7 頁的 `data/official-facts/<ID>.json` 均記錄 `series: null`；本站未找到能以官方系列名稱確認的已發布對照頁。因此保留原比較段落位置與選片資訊，改寫為逐篇的同系列核對說明，不列同演員、同片商或相鄰番號的跨系列作品。段落標題隨內容改成「同系列作品核對」。DOKS-690 原有的跨系列條列與資料評分理由也同步改正。
 - 各頁 `data/review-quality/<ID>.json` 的文章 SHA-256 已更新；與改後正文不符的選片摘要、編輯判斷與證據描述一併修正。
