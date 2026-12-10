@@ -32,11 +32,11 @@ interface SeriesPageRecord {
 
 export async function getStaticPaths() {
   const [catalog, performerCatalog] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog()]);
-  const peopleById = new Map(performerCatalog.performers.map(person => [person.stable_performer_id, person]));
+  const peopleById = new Map(performerCatalog.performers.map((person: {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string}) => [person.stable_performer_id, person]));
   const peopleByWork = new Map(performerCatalog.ordered_performers_by_work.map(record => [record.stable_movie_id, record.performers]));
   return (catalog.series as SeriesPageRecord[]).map((series) => ({
     params: {id: series.route_segment},
-    props: {series, performerLinks: indexableCrossLinks(series.href, series.public_works.flatMap(card => (peopleByWork.get(card.stable_movie_id) ?? []).map(person => peopleById.get(person.stable_performer_id))))},
+    props: {series, performerLinks: indexableCrossLinks(series.href, series.public_works.flatMap(card => (peopleByWork.get(card.stable_movie_id) ?? []).map((person: {stable_performer_id: string}) => peopleById.get(person.stable_performer_id))))},
   }));
 }
 
