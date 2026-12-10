@@ -1,0 +1,8 @@
+[
+  {"name":"correct-copy","body":"本站來源檔提供的資料可供讀者核對。","blockers":[]},
+  {"name":"date-types-stay-separate","body":"來源檔日期不可理解為配信開始日。","blockers":[]},
+  {"name":"date-types-conflated","body":"來源檔日期與官方配信開始日同一天，因此可理解為配信開始日。","blockers":["SOURCE_DATE_TYPE_INFERENCE"]},
+  {"name":"published-review-typo","body":"題供的來源檔。","blockers":["INTERNAL_TIGONG_COPY"]},
+  {"name":"search-copy-typo","search":"依題供的資料。","blockers":["INTERNAL_TIGONG_COPY"]},
+  {"name":"escaped-search-copy-typo","search":"題供的來源檔。","escapeSearch":true,"blockers":["INTERNAL_TIGONG_COPY"]}
+]

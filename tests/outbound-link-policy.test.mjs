@@ -1,6 +1,14 @@
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
 import test from 'node:test';
 import {classifyExternalLink, hasSponsoredRel, sponsoredViolation} from '../src/lib/outbound-link-policy.mjs';
+
+const cases = JSON.parse(await readFile(new URL('./fixtures/publish-check/outbound-links.json', import.meta.url), 'utf8'));
+for (const {name, violation, ...link} of cases) {
+  test(`publish link fixture: ${name}`, () => {
+    assert.equal(sponsoredViolation(link), violation ? `paid link without sponsored (${violation}): ${link.href}` : null);
+  });
+}
 
 test('agency, studio, official, media and database source links are not paid links', () => {
   for (const href of [

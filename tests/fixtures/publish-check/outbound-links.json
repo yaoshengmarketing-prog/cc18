@@ -1,0 +1,13 @@
+[
+  {"name":"t-powers-agency-source","href":"https://www.t-powers.co.jp/talent/%e6%b3%a2%e5%a4%9a%e7%b5%90%e8%a1%a3/","rel":"nofollow noopener"},
+  {"name":"studio-source","href":"https://moodyz.com/works/detail/example","role":"studio"},
+  {"name":"official-product-source","href":"https://video.dmm.co.jp/av/content/?id=example"},
+  {"name":"internal-works-link","href":"/actresses/example/works/"},
+  {"name":"paid-with-uppercase-rel","href":"https://cc18.tv/","rel":"noopener SPONSORED"},
+  {"name":"paid-host-without-rel","href":"https://al.dmm.co.jp/","role":"source","violation":"paid-host:al.dmm.co.jp"},
+  {"name":"affiliate-param-without-rel","href":"https://video.dmm.co.jp/av/content/?id=example&af_id=example","role":"official","violation":"affiliate-param:af_id"},
+  {"name":"paid-role-without-rel","href":"https://example.com/shop","role":"promo","violation":"paid-role:promo"},
+  {"name":"scheme-relative-paid-host","href":"//cc18.tv/","violation":"paid-host:cc18.tv"},
+  {"name":"scheme-relative-source","href":"//www.t-powers.co.jp/talent/example/"},
+  {"name":"partial-sponsored-token","href":"https://cc18.tv/","rel":"unsponsored","violation":"paid-host:cc18.tv"}
+]

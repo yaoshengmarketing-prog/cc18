@@ -437,6 +437,13 @@
 - **現在怎麼擋：** `npm run validate` 在建置後執行 `scripts/validate-estimated-jsonld-postbuild.mjs`，掃描 `dist/` 內所有 HTML 的 JSON-LD 原文與解析後的字串（含巢狀物件與陣列）。命中「推估」或 JSON 解析失敗時列出檔案和該段內容並回傳失敗。`tests/estimated-jsonld.test.mjs` 涵蓋可見文字放行、巢狀與 Unicode 跳脫的推估值，以及無效 JSON。
 - **還缺什麼：** 未標「推估」的數字仍須由資料查核確認來源。
 
+### 60. 發布檢查在日期否定句、JSON 跳脫和連結寫法上誤判
+
+- **發生什麼：** 2026-12-10 第 31 包以本機語料重現四個案例。「來源檔日期不可理解為配信開始日」與大寫 `SPONSORED` 遭誤擋。以 Unicode 跳脫寫入搜尋內容的「題供」，以及缺少 sponsored 的 `//cc18.tv/`，原本都會通過。
+- **根本原因：** 日期正則從「不可」的「可」開始配對，搜尋內容檢查讀取原始 JSON 字面，外連分類未解析 `//` 開頭的網址，且比對 rel 時區分大小寫。
+- **現在怎麼擋：** 日期檢查辨認「不可理解為」，搜尋內容先解析 JSON，外連檢查解析 `//` 網址並依 HTML 的 rel 詞元比對。案例收在 `tests/fixtures/publish-check/`，由 `content-fail-soft.test.mjs` 與 `outbound-link-policy.test.mjs` 執行。
+- **還缺什麼：** 付費網域與聯盟參數仍依第 54 條的清單維護。此次驗證範圍為本機測試與建置。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
