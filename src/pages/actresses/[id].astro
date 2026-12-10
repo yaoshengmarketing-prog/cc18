@@ -74,10 +74,20 @@ export async function getStaticPaths() {
   const seriesByWork = new Map(seriesCatalog.ordered_series_by_work.map(record => [record.stable_movie_id, record.series]));
   const catalogNames = new Map(catalog.performers.map((person: PerformerPageRecord) => [person.stable_performer_id, person.primary_display_name]));
   const publicProfiles = await loadPublicProfiles();
-  return (catalog.performers as PerformerPageRecord[]).map((performer) => ({
-    params: {id: performer.route_segment},
-    props: {performer, catalogNames, seriesLinks: indexableCrossLinks(performer.href, performer.public_works.flatMap(card => (seriesByWork.get(card.stable_movie_id) ?? []).map(record => seriesById.get(record.stable_series_id)))), publicProfile: publicProfiles.get(performer.route_segment) ?? null},
-  }));
+  return (catalog.performers as PerformerPageRecord[]).map((performer) => {
+    const relatedSeries = performer.public_works
+      .flatMap(card => seriesByWork.get(card.stable_movie_id) ?? [])
+      .map(record => seriesById.get(record.stable_series_id));
+    return {
+      params: {id: performer.route_segment},
+      props: {
+        performer,
+        catalogNames,
+        seriesLinks: indexableCrossLinks(performer.href, relatedSeries),
+        publicProfile: publicProfiles.get(performer.route_segment) ?? null,
+      },
+    };
+  });
 }
 
 const {performer, catalogNames, publicProfile, seriesLinks} = Astro.props as {performer: PerformerPageRecord; catalogNames: Map<string, string>; publicProfile: any; seriesLinks: Array<{href: string; display_name: string}>};
