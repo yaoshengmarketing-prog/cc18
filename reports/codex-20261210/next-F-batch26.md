@@ -1,6 +1,6 @@
 # F26 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch26-20261211`；僅供審查，不合併。本包修改 DLDSS-586、MIMK-267、FPRE-246、MFCI-001、PPPE-451 五篇。
+草稿 PR：[#415](https://github.com/yaoshengmarketing-prog/cc18/pull/415)；分支 `codex/next-f-series-batch26-20261211`；僅供審查，不合併。本包修改 DLDSS-586、MIMK-267、FPRE-246、MFCI-001、PPPE-451 五篇。
 
 ## 逐頁結果
 
