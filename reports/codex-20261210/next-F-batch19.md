@@ -1,6 +1,6 @@
 # F19 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch19-20261211`；僅供審查，未合併。本包修改 8 頁：ABF-393、ABF-394、ATID-707、CLOT-043、CLOT-044、DSOD-060、EKDV-828、EKDV-831。
+草稿 PR：[ #408](https://github.com/yaoshengmarketing-prog/cc18/pull/408)；分支 `codex/next-f-series-batch19-20261211`；僅供審查，未合併。本包修改 8 頁：ABF-393、ABF-394、ATID-707、CLOT-043、CLOT-044、DSOD-060、EKDV-828、EKDV-831。
 
 ## 逐頁資料與改動
 
