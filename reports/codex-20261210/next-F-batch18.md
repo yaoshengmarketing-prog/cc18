@@ -1,6 +1,6 @@
 # F18 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填（僅供審查，不合併）。分支：`codex/next-f-series-batch18-20261211`。本包 4 篇：MIH-002、PRED-907、THPA-16、VENX-098。
+草稿 PR：[ #407](https://github.com/yaoshengmarketing-prog/cc18/pull/407)（僅供審查，不合併）。分支：`codex/next-f-series-batch18-20261211`。本包 4 篇：MIH-002、PRED-907、THPA-16、VENX-098。
 
 ## 修改與證據
 
