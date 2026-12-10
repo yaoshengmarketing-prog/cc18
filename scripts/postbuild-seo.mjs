@@ -2,6 +2,7 @@ import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {relative, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {load} from 'cheerio';
+import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
@@ -227,9 +228,10 @@ export function validateWorkSeoNames({html, file, id, performers}) {
   const zhTitle = names.find('b').text();
   const titleJa = $('.fact-sheet .identity-lines b[lang="ja"]').text().trim();
   const alternateNames = allowed ? [...new Set([titleJa, zhTitle].filter(Boolean))] : [];
+  const titleLabel = layoutPilotIds.has(id) ? '中文片名（本站譯）：' : '中文片名：';
   if (names.length > 1 || (names.length && (!allowed || !zhTitle || !names.is('p.work-name-line[lang="zh-Hant"]')
       || !$('h1').next().is(names) || names.parents('details').length
-      || names.text() !== `中文片名：${zhTitle}`))
+      || names.text() !== `${titleLabel}${zhTitle}`))
     || (alternateNames.length
       ? !Array.isArray(article.alternateName) || !sameOrderedValues(article.alternateName, alternateNames)
       : Object.hasOwn(article, 'alternateName'))) {

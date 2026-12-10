@@ -2,6 +2,8 @@
 
 ## CC18 frontend localization
 
+`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 title／seoTitle／H1；名單外仍凍結，socialTitle 全站沿用既有規則。
+
 - Follow [architecture/cc18-frontend-content-localization-rules-v1.md](architecture/cc18-frontend-content-localization-rules-v1.md) for performer names and frontend titles.
 - Never overwrite source facts with localized display values or infer kanji from kana.
 

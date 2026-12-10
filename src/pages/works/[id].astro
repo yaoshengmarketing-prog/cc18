@@ -26,6 +26,7 @@ import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
+import {layoutPilotIds} from '../../lib/layout-pilot.mjs';
 import {attachWorkCatalogLinks, attachWorkPerformerLinks, loadPublicWorkProfiles} from '../../lib/work-public-profile.mjs';
 
 interface OrderedPerformerRecord {
@@ -87,7 +88,8 @@ const canonicalTags = visibleTags(review);
 const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_relations?.tags);
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
-const isBestAnswerTrial = trialIds.has(review.data.id);
+const isLayoutPilot = layoutPilotIds.has(review.data.id);
+const isBestAnswerTrial = trialIds.has(review.data.id) || isLayoutPilot;
 const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
 if (!quality?.approved_for_publish) throw new Error(`${review.data.id}: approved review quality record missing`);
 if (!evidence) throw new Error(`${review.data.id}: Movie Master Evidence projection missing`);
@@ -103,7 +105,7 @@ const visibleSourceTitle = displayOverride?.source_title ?? review.data.sourceTi
 const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(visibleSourceTitle)
   && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(visibleSourceTitle)
   && visibleSourceTitle.length <= 36;
-const heading = displayOverride?.heading ?? (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
+const heading = (isLayoutPilot ? review.data.workTitle : displayOverride?.heading) ?? (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
   ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
@@ -114,6 +116,7 @@ const {zhTitle, alternateNames} = workDisplayTitles({
   title: review.data.title,
   seoTitle: titleSubject,
   titleJa,
+  translatedTitleZhTw: review.data.translatedTitleZhTw,
 });
 const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSourceTitle(review.data.id, value) === zhTitle);
 const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
@@ -170,7 +173,7 @@ const structuredData: Array<Record<string, unknown>> = [
   {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: isSelectionAnalysis ? heading : review.data.title,
+    headline: isLayoutPilot || isSelectionAnalysis ? heading : review.data.title,
     ...(alternateNames.length ? {alternateName: alternateNames} : {}),
     description: lead,
     image: imageUrl.href,
@@ -220,7 +223,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <div class="work-hero-copy">
         <p class="work-identity"><span class="mono-value">{review.data.id}</span>{isBestAnswerTrial && <span class="mono-value">／ {review.data.id.replace('-', '')}</span>}<span class="work-material-label">{articleLabel}</span></p>
         <h1>{heading}</h1>
-        {zhTitle && <p class="work-name-line zh-source-title" lang="zh-Hant"><span>中文片名：</span><b>{zhTitle}</b></p>}
+        {zhTitle && <p class="work-name-line zh-source-title" lang="zh-Hant"><span>{isLayoutPilot ? '中文片名（本站譯）：' : '中文片名：'}</span><b>{zhTitle}</b></p>}
         {!isBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}

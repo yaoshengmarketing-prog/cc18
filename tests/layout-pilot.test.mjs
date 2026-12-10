@@ -1,0 +1,78 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+import test from 'node:test';
+import {load} from 'cheerio';
+import {controlWorkIds} from '../src/lib/control-group.mjs';
+import {layoutPilot, layoutPilotIds} from '../src/lib/layout-pilot.mjs';
+import {SITE_NAME} from '../src/lib/site-brand.mjs';
+import {PUBLIC_SITE_ORIGIN} from '../src/lib/site-origin.mjs';
+
+const read = (path) => readFile(new URL(`../${path}`, import.meta.url), 'utf8');
+const pagePath = (id) => `/works/${id.toLowerCase()}/`;
+const loadPage = async (id) => load(await read(`dist${pagePath(id)}index.html`));
+const scalar = (frontmatter, field) => JSON.parse(frontmatter.match(new RegExp(`^${field}: (.+)$`, 'm'))[1]);
+const displayWidth = (value) => [...value].reduce(
+  (width, char) => width + (/^[\x20-\x7e\uff61-\uffdc\uffe8-\uffee]$/u.test(char) ? 0.5 : 1), 0,
+);
+
+test('試改名單恰有五部且避開對照組與保留頁', () => {
+  const preserved = new Set(['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004']);
+  assert.equal(layoutPilot.ids.length, 5);
+  assert.equal(layoutPilotIds.size, 5);
+  assert.equal(layoutPilot.acceptance_date, '2027-01-07');
+  for (const id of layoutPilotIds) {
+    assert.ok(!controlWorkIds.has(id), id);
+    assert.ok(!preserved.has(id), id);
+  }
+});
+
+for (const id of layoutPilotIds) {
+  test(`${id} 呈現試改版面、本站譯名與同一組標題`, async () => {
+    const [$, markdown, qualityText, factsText] = await Promise.all([
+      loadPage(id), read(`content/reviews/${id}.md`), read(`data/review-quality/${id}.json`),
+      read(`data/official-facts/${id}.json`),
+    ]);
+    const frontmatter = markdown.split(/^---\s*$/m)[1];
+    const seoTitle = scalar(frontmatter, 'seoTitle');
+    const translation = scalar(frontmatter, 'translatedTitleZhTw');
+    const heading = $('h1').text();
+    const shortTitle = heading.slice(id.length + 1);
+    const title = $('title').text();
+    const suffix = `｜${SITE_NAME}`;
+    const article = $('script[type="application/ld+json"]').toArray()
+      .flatMap((element) => JSON.parse($(element).text()))
+      .find((record) => record['@type'] === 'Article');
+
+    assert.equal($('h1').length, 1);
+    assert.ok(heading.startsWith(`${id}｜`));
+    assert.equal(heading, scalar(frontmatter, 'workTitle'));
+    assert.ok(displayWidth(heading) <= 32);
+    assert.ok(seoTitle.startsWith(id));
+    assert.ok(seoTitle.endsWith(`｜${shortTitle}`));
+    assert.ok(displayWidth(seoTitle) <= 26);
+    assert.equal(scalar(frontmatter, 'title'), seoTitle);
+    assert.equal(title, seoTitle + suffix);
+    assert.equal(title.split(suffix).length, 2);
+    assert.equal(article.headline, heading);
+    assert.ok(article.alternateName.includes(translation));
+    assert.equal($('h1').next('.zh-source-title').text(), `中文片名（本站譯）：${translation}`);
+    assert.equal($('.identity-lines b[lang="ja"]').text(), JSON.parse(factsText).title_ja);
+    assert.equal($('link[rel="canonical"]').attr('href'), new URL(pagePath(id), PUBLIC_SITE_ORIGIN).href);
+    assert.doesNotMatch($('meta[name="robots"]').attr('content') ?? '', /noindex/);
+    assert.ok($('.work-identity').text().includes(id.replace('-', '')));
+    assert.equal($('.work-quick-links a[href="#work-facts"]').length, 1);
+    assert.equal($('.work-quick-links a[href="#source-record"]').length, 1);
+    assert.equal(JSON.parse(qualityText).review_sha256, createHash('sha256').update(markdown).digest('hex'));
+  });
+}
+
+test('名單外作品依原有來源名稱規則輸出 H1，並沿用原版面', async () => {
+  const id = 'ABF-383';
+  assert.ok(!layoutPilotIds.has(id));
+  const [$, markdown] = await Promise.all([loadPage(id), read(`content/reviews/${id}.md`)]);
+  const frontmatter = markdown.split(/^---\s*$/m)[1];
+  assert.equal($('h1').text(), scalar(frontmatter, 'sourceTitle'));
+  assert.equal($('.work-quick-links').length, 0);
+  assert.ok(!$('.work-hero-copy').text().includes('中文片名（本站譯）'));
+});

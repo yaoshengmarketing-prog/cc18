@@ -1,8 +1,10 @@
 ---
 id: DSOD-114
 sourceTitle: "【SEX作弊日】輕而易舉將毫無抵抗的小個子男子舉起，進行特技騎乘位。以壓倒性的筋力瘋狂玩弄的抖S掠食者痴女 花宮京子"
-title: "DSOD-114 花宮きょうこ｜健身房主導角色評析"
-seoTitle: "DSOD-114 花宮きょうこ 健身房主導角色評析"
+title: "DSOD-114 花宮京子（花宮きょうこ）｜輕鬆舉起嬌小男子"
+seoTitle: "DSOD-114 花宮京子（花宮きょうこ）｜輕鬆舉起嬌小男子"
+workTitle: "DSOD-114｜輕鬆舉起嬌小男子"
+translatedTitleZhTw: "【SEXチートデー（性愛放縱日）】輕鬆舉起毫不反抗的嬌小男子，上演特技女上位。以壓倒性的肌力瘋狂凌虐對方的超S掠食者痴女"
 socialTitle: "DSOD-114 花宮きょうこ｜健身房主導角色評析"
 titleSignals:
   - "花宮きょうこ"

@@ -409,6 +409,20 @@
 - **現在怎麼擋：** `local-codex-run.mjs` 與 `selection-gate.mjs` 加入單獨「題供」；`scripts/validate-content.mjs` 對所有 review markdown 和 search-content JSON 加 `INTERNAL_TIGONG_COPY` blocker，發布前與 CI 的 `content:validate` 都會擋。CI 另直接跑 `tests/typo-tigong.test.mjs`，`tests/ops-pitfalls.test.mjs` 鎖定本條與接線。FWAY-107 正文只把「題」改成「提」，同步更新審核 hash。
 - **還缺什麼：** `data/editorial-briefs/` 的歷史檔及少數 `data/review-quality/` 內部 signal 仍有「題供」；本包不批次改寫歷史編輯資料，後續若重用 brief，仍須由寫稿閘門及發布前檢查把關。
 
+### 56. 作品頁試改標題會碰到來源直譯與正文 H2 的舊驗證
+
+- **發生什麼：** 2026-12-10 第 23 包試改使用官方日文原題的本站譯，並更新頁首與搜尋標題，同時保留已核准的 Markdown 正文。
+- **根本原因：** `content:validate` 原本只接受來源檔的直譯，且有 `workTitle` 時要求第一個正文 H2 等於 frontmatter 的 `title`。標題重算核准雜湊的工具也原本不接受改 `workTitle` 或 `translatedTitleZhTw`。
+- **現在怎麼擋：** `data/experiments/layout-pilot-20261210.json` 限定例外。驗證要求官方日文原題、本站譯與試改標題欄位，核准工具仍比對正文與其他欄位。`tests/layout-pilot.test.mjs` 驗證實際頁面及名單外輸出；`tests/content-fail-soft.test.mjs` 的暫存儲存庫也複製名單、讀取模組和五份官方資料，以原有案例驗證名單外的處理。
+- **還缺什麼：** 2027-01-07 驗收五頁；其餘頁面依現行標題規則。
+
+### 57. Canary 測試暫存儲存庫漏放草稿預檢檔案
+
+- **發生什麼：** 2026-12-10 第 23 包執行 `npm run validate` 時，Canary 的 checkpoint 恢復測試因找不到 `saved-draft-preflight.mjs` 中止。
+- **根本原因：** 正式流程新增了媒體前草稿預檢，但測試的暫存儲存庫仍只有舊流程所需的檔案。
+- **現在怎麼擋：** `tests/canary-isolation.test.mjs` 使用真實預檢模組，並在模擬 checkpoint 中恢復作品草稿與搜尋內容，接著驗證流程可走到發布。
+- **還缺什麼：** 若預檢再新增輸入，須同步補進暫存儲存庫。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。

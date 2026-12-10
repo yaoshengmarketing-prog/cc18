@@ -6,6 +6,23 @@ import {fileURLToPath} from 'node:url';
 
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 
+test('作品試改踩坑紀錄連到單一名單與輸出迴歸測試', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  const entry = text.match(/^### 56\. [\s\S]*?(?=^#{2,3} )/m)?.[0] ?? '';
+  for (const label of ['發生什麼', '根本原因', '現在怎麼擋', '還缺什麼']) assert.ok(entry.includes(label));
+  assert.ok(entry.includes('data/experiments/layout-pilot-20261210.json'));
+  assert.ok(entry.includes('tests/layout-pilot.test.mjs'));
+});
+
+test('Canary 測試暫存儲存庫包含真正的草稿預檢', async () => {
+  const [text, fixture] = await Promise.all([
+    readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8'),
+    readFile(path.join(ROOT, 'tests/canary-isolation.test.mjs'), 'utf8'),
+  ]);
+  assert.match(text, /^### 57\. .*草稿預檢/m);
+  assert.match(fixture, /scripts\/canary\/saved-draft-preflight\.mjs/);
+});
+
 test('AGENTS.md 開工必讀指向踩坑紀錄', async () => {
   const agents = await readFile(path.join(ROOT, 'AGENTS.md'), 'utf8');
   assert.match(agents, /docs\/ops\/pitfalls\.md/);
