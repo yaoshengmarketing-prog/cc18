@@ -89,7 +89,8 @@ const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_rela
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
 const isLayoutPilot = layoutPilotIds.has(review.data.id);
-const isBestAnswerTrial = trialIds.has(review.data.id) || isLayoutPilot;
+const isOriginalBestAnswerTrial = trialIds.has(review.data.id);
+const isBestAnswerTrial = isOriginalBestAnswerTrial || isLayoutPilot;
 const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
 if (!quality?.approved_for_publish) throw new Error(`${review.data.id}: approved review quality record missing`);
 if (!evidence) throw new Error(`${review.data.id}: Movie Master Evidence projection missing`);
@@ -156,7 +157,7 @@ const allScoreFields = review.data.selectionScores ? [
   ['同演員差異度', 0.25, review.data.selectionScores.performerDistinctiveness],
   ['標籤一致度', 0.20, review.data.selectionScores.tagConsistency],
 ] as const : [];
-const scoreFields = isBestAnswerTrial && !hasPerformerNames
+const scoreFields = isOriginalBestAnswerTrial && !hasPerformerNames
   ? allScoreFields.filter(([label]) => label !== '同演員差異度') : allScoreFields;
 const showTotalScore = scoreFields.length === 4;
 const totalScore = allScoreFields.reduce((sum, [, weight, item]) => sum + weight * item.score, 0);
@@ -229,7 +230,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
             <b style={isLayoutPilot ? 'display:block' : undefined}>{zhTitle}{isLayoutPilot && <small class="zh-title-note" style="white-space:nowrap">（本站譯）</small>}</b>
           </p>
         )}
-        {!isBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
+        {!isOriginalBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
@@ -261,7 +262,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       </figure>
     </header>
 
-    {isSelectionAnalysis && !isBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
+    {isSelectionAnalysis && !isOriginalBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
       <div class="selection-panel">
         <h2>番號別寫法</h2>
         <p class="mono-value">{[review.data.id, review.data.id.replace('-', ''), review.data.id.toLowerCase(), review.data.id.toLowerCase().replace('-', '')].join(' / ')}</p>

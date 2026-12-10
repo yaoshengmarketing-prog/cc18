@@ -23,6 +23,17 @@ test('Canary 測試暫存儲存庫包含真正的草稿預檢', async () => {
   assert.match(fixture, /scripts\/canary\/saved-draft-preflight\.mjs/);
 });
 
+test('踩坑 58 記錄新版面功能與原有區塊隱藏條件分開', async () => {
+  const text = await readFile(path.join(ROOT, 'docs/ops/pitfalls.md'), 'utf8');
+  const entry = text.split(/^### 58\. /m)[1]?.split(/^## /m)[0] ?? '';
+  for (const label of ['發生什麼', '根本原因', '現在怎麼擋', '還缺什麼']) {
+    assert.ok(entry.includes(`**${label}：**`), label);
+  }
+  for (const detail of ['PR #350', 'DOKS-690', 'WA-597', '日文原題', '隱藏條件只看原有 v0.3 名單', 'tests/layout-pilot.test.mjs']) {
+    assert.ok(entry.includes(detail), detail);
+  }
+});
+
 test('AGENTS.md 開工必讀指向踩坑紀錄', async () => {
   const agents = await readFile(path.join(ROOT, 'AGENTS.md'), 'utf8');
   assert.match(agents, /docs\/ops\/pitfalls\.md/);

@@ -72,14 +72,41 @@ for (const id of layoutPilotIds) {
     assert.equal(note.attr('style'), 'white-space:nowrap');
     assert.equal(nameLine.text(), `中文片名：${translation}（本站譯）`);
     assert.equal($('.identity-lines b[lang="ja"]').text(), facts.title_ja);
+    const heroOriginalTitle = $('.work-page-hero .work-name-line b[lang="ja"]');
+    if (id === 'MMPB-144') {
+      assert.equal(heroOriginalTitle.length, 0);
+    } else {
+      assert.equal(heroOriginalTitle.prev('span').text(), '日文原題');
+      assert.equal(heroOriginalTitle.text(), facts.title_ja);
+    }
     assert.equal($('link[rel="canonical"]').attr('href'), new URL(pagePath(id), PUBLIC_SITE_ORIGIN).href);
     assert.doesNotMatch($('meta[name="robots"]').attr('content') ?? '', /noindex/);
     assert.ok($('.work-identity').text().includes(id.replace('-', '')));
     assert.equal($('.work-quick-links a[href="#work-facts"]').length, 1);
     assert.equal($('.work-quick-links a[href="#source-record"]').length, 1);
+    assert.equal($('#work-facts[open]').length, 1);
     assert.equal(JSON.parse(qualityText).review_sha256, createHash('sha256').update(markdown).digest('hex'));
   });
 }
+
+test('DOKS-690 保留原有選片補充資料與演員作品時間軸', async () => {
+  const $ = await loadPage('DOKS-690');
+  const supplement = $('section[aria-label="選片補充資料"]');
+  const headings = supplement.find('h2');
+  assert.equal(headings.filter((_, heading) => $(heading).text() === '番號別寫法').length, 1);
+  const timeline = headings.filter((_, heading) => $(heading).text().startsWith('演員作品時間軸'));
+  assert.ok(timeline.next('ol').children('li').length >= 8);
+  assert.equal(headings.filter((_, heading) => $(heading).text() === '共演與常合作片商').length, 1);
+});
+
+test('WA-597 保留評分總分與同演員差異度分項', async () => {
+  const $ = await loadPage('WA-597');
+  const score = $('section[aria-label="選片資料評分"]');
+  assert.equal(score.find('h2').text(), '選片資料評分：6.8 / 10');
+  assert.equal(score.find('dt').length, 4);
+  const performerScore = score.find('dt').filter((_, item) => $(item).text() === '同演員差異度（25%）');
+  assert.equal(performerScore.next('dd').children('strong').text(), '6 / 10');
+});
 
 test('名單外作品依原有來源名稱規則輸出 H1，並沿用原版面', async () => {
   const id = 'ABF-383';
