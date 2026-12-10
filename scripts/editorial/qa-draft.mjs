@@ -2,7 +2,7 @@ import {createHash} from 'node:crypto';
 import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {buildSafeTitleSignals} from './lib/safe-editorial-payload.mjs';
-import {editorialContentAssessment, hasReaderFacingProductionMeta, sitewideOriginalityAssessment, sourceOnlyGroundingIssues} from './lib/qa-rules.mjs';
+import {editorialContentAssessment, hasReaderFacingProductionMeta, hasUnsupportedPerformerIdentity, sitewideOriginalityAssessment, sourceOnlyGroundingIssues} from './lib/qa-rules.mjs';
 import {chineseCount, internalCopy, requiredTradeoffPattern, riskTerms, softShortBodyCharacters} from './lib/selection-gate.mjs';
 
 const movieId = process.argv[2];
@@ -135,7 +135,7 @@ if ((brief.evidence ?? []).some((item) => item.signal === movieId || item.suppor
 if (brief.generation_mode === 'creative_first_source_only') {
   for (const code of sourceOnlyGroundingIssues({body, titleSignals: sourceSignals, actresses: source.actress ?? []})) warn(code);
 }
-if (source.actress.length === 0 && /演員：|女優/.test(body)) block('invented_performer_identity', {reason: 'IDENTITY_INVENTION'});
+if (source.actress.length === 0 && hasUnsupportedPerformerIdentity(body)) block('invented_performer_identity', {reason: 'IDENTITY_INVENTION'});
 if (search.movie_id !== movieId) block('search_content_identity_mismatch', {reason: 'IDENTITY_MISMATCH'});
 if (search.source_snapshot_hash !== `sha256:${createHash('sha256').update(sourceText).digest('hex')}`) block('stale_search_source_snapshot', {reason: 'SOURCE_BINDING_MISMATCH'});
 if ((search.quick_decision?.thesis ?? '').length < 20) warn('missing_quick_decision');

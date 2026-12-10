@@ -18,6 +18,8 @@ const reviewSentences = (value) => String(value ?? '').split(/[。！？!?]\s*/)
 
 const productionMetaPattern = /(?:\bAI\b|人工智慧|語言模型|模型生成|自動生成|提示詞|prompt|內部規則|內容管線|pipeline|source[-_ ]?only|\bQA\b|stable\s*ID|Source\s*Record|Movie\s*Master|Search\s*Content|\bD1\b)/i;
 export const hasReaderFacingProductionMeta = (value) => productionMetaPattern.test(String(value ?? ''));
+export const hasUnsupportedPerformerIdentity = (value) =>
+  /(?:演員|女優)(?:姓名|名)?\s*[:：]\s*(?!尚無紀錄|尚無資料|尚未確認|尚未核實|未列|未確認|未核實|無紀錄|無資料|不詳|未知)[^\s，。；\n]+/.test(String(value ?? ''));
 const formulaicPivotPatterns = [
   /(?:真正(?:的)?|主要)?(?:重點|價值|差異|看點|關鍵).{0,18}(?:不在於|不在|不是).{0,42}(?:而在於|而在|而是)/g,
   /(?:比較|最)?聰明的地方(?:是|在於)/g,
