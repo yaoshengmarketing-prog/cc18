@@ -2,6 +2,7 @@ import {createHash} from 'node:crypto';
 import {readFile, writeFile} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
+import {layoutPilotIds} from '../../src/lib/layout-pilot.mjs';
 
 const root = new URL('../../', import.meta.url);
 const allowedScalarFields = new Set([
@@ -10,7 +11,7 @@ const allowedScalarFields = new Set([
 
 export const sha256 = (value) => createHash('sha256').update(value).digest('hex');
 
-export const stripApprovedTitleFields = (markdown) => {
+export const stripApprovedTitleFields = (markdown, movieId) => {
   const lines = markdown.replace(/\r\n/g, '\n').split('\n');
   const output = [];
   let inFrontmatter = false;
@@ -34,14 +35,14 @@ export const stripApprovedTitleFields = (markdown) => {
       continue;
     }
     const key = line.match(/^([A-Za-z][A-Za-z0-9]*):/)?.[1];
-    if (key && allowedScalarFields.has(key)) continue;
+    if (allowedScalarFields.has(key) || (layoutPilotIds.has(movieId) && ['workTitle', 'translatedTitleZhTw'].includes(key))) continue;
     output.push(line);
   }
   return output.join('\n');
 };
 
 export const assertTitleOnlyChange = ({movieId, previousMarkdown, nextMarkdown}) => {
-  if (stripApprovedTitleFields(previousMarkdown) !== stripApprovedTitleFields(nextMarkdown)) {
+  if (stripApprovedTitleFields(previousMarkdown, movieId) !== stripApprovedTitleFields(nextMarkdown, movieId)) {
     throw new Error(`${movieId}: changes outside approved title frontmatter fields detected`);
   }
 };

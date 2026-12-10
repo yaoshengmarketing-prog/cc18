@@ -2,6 +2,8 @@
 
 ## CC18 frontend localization
 
+`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 seoTitle／H1；卡片用的 frontmatter `title` 維持原值，名單外仍凍結，socialTitle 全站沿用既有規則。
+
 - Follow [architecture/cc18-frontend-content-localization-rules-v1.md](architecture/cc18-frontend-content-localization-rules-v1.md) for performer names and frontend titles.
 - Never overwrite source facts with localized display values or infer kanji from kana.
 
@@ -12,6 +14,10 @@
 3. 再讀 `docs/ops/data-collection-rules.md`（資料收集規矩：官方優先、一家即可、多數決、底線與 AI 查法）。新作品與舊頁修補都要照它補欄位。
 4. 再讀 `docs/ops/pitfalls.md`（踩過的坑、現有擋法與還缺什麼）。每次開工都要讀；能用程式擋的不要只寫在文件裡。
 5. 讀 `docs/ops/standing-rules.md`（站主 2026-12-10 固定規則）。
+
+## 交付前必讀
+
+讀 [交付前檢查清單](docs/ops/review-checklist.md)。每個 Codex 任務完成後、交付前，必須逐項自查，並在回報中逐項列出結果。
 
 ## 合併方式（2026-11-30 站主決定；合併時機於 2026-12-03 改過）
 

@@ -56,6 +56,7 @@ jobs:
       - run: npm run image:provider:test
       - run: npm run publisher:test
       - run: npm run build
+      - run: node --test tests/layout-pilot.test.mjs
       - name: Validate Evidence notice output
         run: npm run evidence:postbuild
       - name: Validate Movie Master preview surfaces
