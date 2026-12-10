@@ -1,6 +1,6 @@
 # 人物缺欄第 24 批：已核實罩杯
 
-核對日期：2026-12-10。題單涵蓋 30 人；最新主線的 30 人胸圍、腰圍、臀圍共 90 格均已有資料，因此未重複匯入。下表 8 格取自公開的經紀公司或片商人物頁，逐格保存於 `data/performer-profiles-extra/` 的 `facts.cup`，前台「罩杯」列連回同一來源。
+核對日期：2026-12-10 至 2026-12-11。題單涵蓋 30 人；最新主線的 30 人胸圍、腰圍、臀圍共 90 格均已有資料，因此未重複匯入。下表 15 格取自公開的經紀公司或片商人物頁，逐格保存於 `data/performer-profiles-extra/` 的 `facts.cup`，前台「罩杯」列連回同一來源。
 
 | 題號 | 人物 ID | 罩杯 | 官方來源 |
 | --- | --- | --- | --- |
@@ -8,11 +8,18 @@
 | 2 | 29025 逢澤美優 | F | https://official.nax-pro.com/model/15063 |
 | 3 | 22084 美園和花 | G | https://modelz.tv/model/ |
 | 5 | 26017 楪可憐 | H | https://www.t-powers.co.jp/talent/%E6%A5%AA%E3%82%AB%E3%83%AC%E3%83%B3/ |
+| 6 | 24264 松本一香 | B | https://lightpro.jp/talent/matsumotoichika.html |
+| 8 | 24852 東條夏 | C | https://linx.live/model/tojonatsu/ |
+| 9 | 29341 北岡果林 | E | https://mines-pro.jp/model/10970 |
+| 11 | 50752 幸村泉希 | D | https://mines-pro.jp/model/11011 |
+| 13 | 23693 根尾朱里 | E | https://life-promotion.com/model/neo-akari.php |
+| 15 | 26761 石川澪 | B | https://alive-pro.tokyo/model/mio_ishikawa |
+| 16 | 30287 木下日葵 | G | https://actenter.com/talent-list/himari-kinosita/ |
 | 20 | 22765 深田詠美 | I | https://mines-pro.jp/model/10953 |
 | 22 | 29381 那賀崎雪音 | F | https://pub.linx.live/contents/model/5534/ |
 | 24 | 34578 善場麻美 | G | https://mines-pro.jp/model/10989 |
 | 28 | 47793 笹倉彩 | G | https://s1s1s1.com/actress/detail/853809 |
 
-仍未核實且未填：其他 22 位的罩杯、41229 的生日，以及 482、5180、21026 的出道作，共 26 格。第 24 批因此尚未完成；不可把本 PR 當成全批完成。
+仍未核實且未填：其他 15 位的罩杯、41229 的生日，以及 482、5180、21026 的出道作，共 19 格。第 24 批因此尚未完成；不可把本 PR 當成全批完成。
 
-驗證：`npm run validate` 通過；未新增推估值；未改動人物姓名或來源名稱。改動限資料欄位契約、人物資料前台顯示及上表 8 人的 `cup` 格。
+驗證：首批 8 格時 `npm run validate` 通過；追加 7 格只做靜態 JSON 與差異檢查，尚待 CI 重跑完整驗證。未新增推估值；未改動人物姓名或來源名稱。改動限資料欄位契約、人物資料前台顯示及上表 15 人的 `cup` 格。
