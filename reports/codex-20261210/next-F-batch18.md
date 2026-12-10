@@ -23,6 +23,6 @@
 
 ## 驗證與待審
 
-`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 成功（內含建置、站內連結稽核，0 broken links）；提交後重跑 `lastmod:test`，PR CI 結果待查。未碰受保護頁、控制組、排除清單、網址、索引或轉址；未合併。
+`npm run content:validate`：949 已發布、951 總頁、0 blocker；`git diff --check` 通過。完整 `npm run validate` 成功（內含建置、站內連結稽核，0 broken links）；提交後 `npm run lastmod:refresh` 與 `npm run lastmod:test` 均成功，10/10 tests。PR CI 結果待查。未碰受保護頁、控制組、排除清單、網址、索引或轉址；未合併。
 
 畫面檢查交審查端：預覽與上線後，4 頁分別在手機 390px、桌機 1200px 截全頁並實際查看比較段、圖片、目錄、主要按鈕、外連與橫向捲動；本站尚未上線，無正式站截圖路徑。
