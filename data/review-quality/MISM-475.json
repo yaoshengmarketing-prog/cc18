@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MISM-475",
+  "review_sha256": "4ac1b9729cb3cce4aa78b6b510b4ca0da725c9b6b62bf0c1244e01c67cc02812",
+  "selected_thesis": "本作的可辨識設定是強制餵食、反覆嘔吐與控制關係；來源未建立可供比較的具名演員或系列脈絡，選片應先看自己能否接受這項題材。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "身高還能再長高嗎",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "淫亂・過激系",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "身高還能再長高嗎",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用來源簡介與官方版本資料回答選片問題：題材界線明確，但演員、系列、章節與評價資料不足。",
+    "source_keywords": [
+      "身高還能再長高嗎",
+      "高畫質",
+      "獨家配信",
+      "淫亂・過激系"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介反覆描述強制餵食、嘔吐與控制關係，來源標籤亦列有 SM。",
+      "supports": "本作可按極端情境辨識；適合與不適合的判斷應圍繞題材接受度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列出官方發售日 2026-11-24、官方配信開始日 2026-11-20、配信版片長 143 分鐘與導演三神モリ。",
+      "supports": "日期須分別標類型，片長須標為配信版，導演可具名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料未列演員與系列；站內掃描未找到其他已發布的同演員評析。",
+      "supports": "目前無法建立有根據的同演員、同系列或前後作比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測演員姓名、人物經歷或角色年齡。",
+    "未將相近番號推為前後作，也未自建官方系列。",
+    "未推測 DVD 或 Blu-ray 版片長、FANZA 評分、評論或影片章節。",
+    "未描述實際畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
