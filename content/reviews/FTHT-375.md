@@ -64,4 +64,4 @@ FTHT-375 由 FALENO TUBE 推出，官方資料列出演員相月菜緒、八森�
 
 ### 資料出處
 
-官方欄位依 2026 年 12 月 2 日以台灣 IP 核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)及[配信版商品頁](https://video.dmm.co.jp/av/content/?id=1ftht00375)整理；中文設定、標題與來源檔日期依本站作品資料快照記錄。本文比較的是公開設定及其選片意義，本次沒有觀看影片內容。
+官方欄位依 2026 年 12 月 2 日以台灣 IP 核對的 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=1ftht00375)及[配信版商品頁](https://video.dmm.co.jp/av/content/?id=1ftht00375)整理；中文設定、標題與來源檔日期依本站作品資料快照記錄。本文比較的是公開設定及其選片意義，本次沒有觀看影片內容。
