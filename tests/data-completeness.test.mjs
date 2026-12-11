@@ -75,6 +75,20 @@ test('correction requires exact evidence, both values, a reason and a git commit
   assert.ok(validateCorrection({...correction, correction_history: [{...webChange, attribution: undefined}]}, work.id, workFields).length);
 });
 
+test('verified maker profiles and agency pages support official measurements without accepting impostors or products', () => {
+  const check = (url) => validateSupplement({schema_version: 1, id: work.id, facts: {
+    height_cm: [{...source, value: 160, source_url: url}],
+  }}, work.id, performerFields);
+  for (const url of ['https://tameikegoro.jp/actress/detail/866616', 'https://av-e-body.com/actress/detail/867597',
+    'https://www.av-e-body.com/actress/detail/867597', 'https://moodyz.com/actress/detail/865090',
+    'https://capsule.bz/model/', 'https://capsule.bz/model/sorakomatsu/',
+    'https://www.styley.site/performer/hiraizumi_kanna/']) assert.deepEqual(check(url), []);
+  for (const url of ['https://tameikegoro.jp/works/detail/MFYD110', 'https://evil.tameikegoro.jp/actress/detail/866616',
+    'https://tameikegoro.jp.evil.example/actress/detail/866616', 'https://bad@tameikegoro.jp/actress/detail/866616',
+    'https://tameikegoro.jp/actress/detail/not-an-id', 'https://tameikegoro.jp/actress/detail/866616?x=1',
+    'https://capsule.bz/model/unknown/', 'https://www.styley.site/performer/unknown/']) assert.ok(check(url).length);
+});
+
 test('official types require exact labels and allow overlapping flags', () => {
   assert.deepEqual(officialTypes(['VR専用', '総集編', 'ドラマ']), ['vr', 'compilation']);
   assert.deepEqual(officialTypes(['DVD', 'VR風', '特選']), []);

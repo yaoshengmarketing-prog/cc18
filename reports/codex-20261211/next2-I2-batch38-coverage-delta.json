@@ -1,0 +1,745 @@
+{
+  "batch": 38,
+  "pr": 387,
+  "baseline_sha": "0704114159749ecdca3ace5f7fdcf0aa74c37706",
+  "working_tree": true,
+  "target_fields": [
+    "birth_date",
+    "height_cm",
+    "bust_cm",
+    "waist_cm",
+    "hip_cm",
+    "cup",
+    "debut_work"
+  ],
+  "people": 30,
+  "before_missing": 117,
+  "filled_targets": 91,
+  "remaining": 26,
+  "precision_updates": 0,
+  "new_fact_keys": 93,
+  "people_changed_targets": 29,
+  "rows": [
+    {
+      "id": "53576",
+      "name": "月待青花",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "remaining": [
+        "birth_date"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ]
+    },
+    {
+      "id": "53577",
+      "name": "小泉玖美",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "1984-09-16"
+    },
+    {
+      "id": "53579",
+      "name": "与田ひかげ",
+      "before_missing": [
+        "birth_date",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [
+        "birth_date"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ]
+    },
+    {
+      "id": "53603",
+      "name": "音羽ゆうあ",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "remaining": [
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "birth_date_selected": "2004-01-08"
+    },
+    {
+      "id": "53650",
+      "name": "綾瀬まりあ",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "2001-06-10"
+    },
+    {
+      "id": "53652",
+      "name": "壇玲奈",
+      "before_missing": [
+        "birth_date",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "debut_work"
+      ],
+      "birth_date_selected": "1989-10-20"
+    },
+    {
+      "id": "53653",
+      "name": "森亜秋",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ]
+    },
+    {
+      "id": "53657",
+      "name": "詩奈キキ",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm"
+      ],
+      "remaining": [
+        "birth_date",
+        "cup",
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm"
+      ]
+    },
+    {
+      "id": "53678",
+      "name": "ゆうきすず",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "remaining": [
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "birth_date_selected": "1998-07-28"
+    },
+    {
+      "id": "53725",
+      "name": "村流那",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "cup",
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "birth_date_selected": "2005-09-30"
+    },
+    {
+      "id": "53727",
+      "name": "七瀬温",
+      "before_missing": [
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "cup",
+        "debut_work"
+      ],
+      "birth_date_selected": "1999-03-21"
+    },
+    {
+      "id": "53736",
+      "name": "鈴木希",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work",
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup"
+      ],
+      "birth_date_selected": "2004-08-24"
+    },
+    {
+      "id": "53772",
+      "name": "咲月ひな",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "height_cm",
+        "debut_work",
+        "cup",
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm"
+      ],
+      "birth_date_selected": "2005-06-27"
+    },
+    {
+      "id": "53786",
+      "name": "早坂奏音",
+      "before_missing": [
+        "birth_date",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work",
+        "birth_date"
+      ],
+      "birth_date_selected": "2005-10-30"
+    },
+    {
+      "id": "53868",
+      "name": "三比菜々美",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "1995-07-13"
+    },
+    {
+      "id": "53874",
+      "name": "梓まりの",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "hip_cm"
+      ],
+      "remaining": [
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "hip_cm"
+      ],
+      "birth_date_selected": "2003-07-01"
+    },
+    {
+      "id": "53883",
+      "name": "音田絵凛",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "height_cm",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "height_cm",
+        "debut_work"
+      ],
+      "birth_date_selected": "2005-08-18"
+    },
+    {
+      "id": "53983",
+      "name": "奥井千晴",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "2006-08-20"
+    },
+    {
+      "id": "53984",
+      "name": "小松空",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "2001-05-02"
+    },
+    {
+      "id": "53986",
+      "name": "三枝れい",
+      "before_missing": [
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm"
+      ],
+      "remaining": [
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "waist_cm",
+        "hip_cm",
+        "birth_date",
+        "bust_cm"
+      ],
+      "birth_date_selected": "1995"
+    },
+    {
+      "id": "53995",
+      "name": "清水優愛",
+      "before_missing": [
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work",
+        "birth_date",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm"
+      ],
+      "birth_date_selected": "2004-11-30"
+    },
+    {
+      "id": "54007",
+      "name": "和栗ゆゆ",
+      "before_missing": [
+        "birth_date",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work",
+        "birth_date",
+        "name_change"
+      ],
+      "birth_date_selected": "2004-08-15"
+    },
+    {
+      "id": "54026",
+      "name": "命永遠",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [],
+      "remaining": [
+        "birth_date",
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": []
+    },
+    {
+      "id": "54035",
+      "name": "大塚びる",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "1989-03-18"
+    },
+    {
+      "id": "54077",
+      "name": "平泉栞奈",
+      "before_missing": [
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "name_change",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "birth_date_selected": "06-30",
+      "birth_year_unknown": true
+    },
+    {
+      "id": "54118",
+      "name": "桃尻うらら",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "2004-11-11"
+    },
+    {
+      "id": "54120",
+      "name": "秋山美杏",
+      "before_missing": [
+        "birth_date",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work",
+        "birth_date"
+      ],
+      "birth_date_selected": "2005-12-30"
+    },
+    {
+      "id": "54201",
+      "name": "有馬せいな",
+      "before_missing": [
+        "birth_date",
+        "height_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "birth_date",
+        "cup"
+      ],
+      "remaining": [
+        "height_cm",
+        "waist_cm",
+        "hip_cm",
+        "debut_work"
+      ],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "birth_date",
+        "cup"
+      ],
+      "birth_date_selected": "2004-11-30"
+    },
+    {
+      "id": "54204",
+      "name": "香坂たえ",
+      "before_missing": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "height_cm",
+        "bust_cm",
+        "waist_cm",
+        "hip_cm",
+        "cup",
+        "debut_work"
+      ],
+      "birth_date_selected": "1997-10-17"
+    },
+    {
+      "id": "54206",
+      "name": "石田紗季",
+      "before_missing": [
+        "debut_work"
+      ],
+      "filled_target_fields": [
+        "debut_work"
+      ],
+      "remaining": [],
+      "precision_updates": [],
+      "new_fact_keys": [
+        "debut_work"
+      ],
+      "birth_date_selected": "1980-12-13"
+    }
+  ]
+}

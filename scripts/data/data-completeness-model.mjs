@@ -59,8 +59,21 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
+const officialMakerProfileHosts = new Set(['tameikegoro.jp', 'av-e-body.com', 'www.av-e-body.com', 'moodyz.com']);
+const verifiedAgencyProfileUrls = new Set([
+  'https://capsule.bz/model/', 'https://capsule.bz/model/sorakomatsu/',
+  'https://www.styley.site/performer/hiraizumi_kanna/',
+]);
+const verifiedMakerProfile = (url) => {
+  if (!officialMakerProfileHosts.has(urlHost(url))) return false;
+  const parsed = new URL(url);
+  return parsed.protocol === 'https:' && !parsed.username && !parsed.password && !parsed.search && !parsed.hash
+    && /^\/actress\/detail\/\d+\/?$/.test(parsed.pathname);
+};
 export const isOfficialPrivateFactSource = (entry) =>
   agencyDomains.test(urlHost(entry.source_url))
+  || verifiedMakerProfile(entry.source_url)
+  || verifiedAgencyProfileUrls.has(entry.source_url)
   || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))

@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const root=process.argv[2],path=`${root}/reports/codex-20261211/next2-I2-batch38.md`;
+let s=fs.readFileSync(path,'utf8');
+s=s.replace('第二輪新增29人93格（不同既有欄來源校正另列）','第二輪原缺117格中實補91格，餘26格；共29人有新增目標欄，另加2筆公開改名紀錄（共93個新增fact keys）。既有欄來源補強、等級升級與另說不算淨補格');
+s=s.replace('未合併、未部署','未合併；推送後會有Cloudflare PR預覽，正式站未部署');
+s=s.replace('生日需完整公開年月日且不推算年齡','生日保留來源實際精度（YYYY、MM-DD或YYYY-MM-DD），不推算年齡或補年份');
+s=s.replace('人物URL、JSON-LD或排程','人物URL、JSON-LD程式或排程');
+s=s.replace('  - birth_date：1998-10-14；','  - birth_date新增另說：1998-10-14（選定值仍為既有B級1999-03-21）；');
+s=s.replace('  - birth_date：1997-03-30；','  - birth_date新增另說：1997-03-30（選定值仍為LIGHT官方A級1997-10-17）；');
+s=s.replace('首輪官方已補欄維持優先，不因公開庫值不同覆蓋。','首輪官方已補欄維持優先，不因公開庫值不同覆蓋。以下自動清單僅列共同公開庫查詢，完整逐人實查與留空理由以前節26格清單為準；網路讀取失敗不是404／全網不存在結論。');
+fs.writeFileSync(path,s);fs.copyFileSync(path,'C:/Users/User/cc18-ops/briefs/next2-I2-b38-report.md');
+console.log('Report reconciled: 117 - 91 = 26; 93 new keys = 91 target fields + 2 name changes');
