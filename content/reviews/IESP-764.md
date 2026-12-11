@@ -82,4 +82,6 @@ IESP-764 是 I.ENERGY 收錄北岡果林、列於來源系列「麻薬捜査官�
 
 ### 作品資料與出處
 
-番號 IESP-764；演員北岡果林；片商 I.ENERGY；來源系列「麻薬捜査官」；來源檔日期：2026-11-04（日期類型未核實）；官方發售日：2026-11-05；FANZA 商品頁配信版片長：121 分鐘；導演：尚無已核實資料（[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=1iesp00764)，2026-11-29 核對）。原題與完整標籤見作品資料區，[來源作品頁](https://cc18.tv/player.php?uuid=xl5YihkyvaU&cat=19)可核對簡介。機械別寫為 IESP-764、IESP764、iesp-764、iesp764。本文依來源快照及本站作品比較，見[資料說明](/method/)；四項分數依公開資料評估，不代表觀看品質。
+番號 IESP-764；演員北岡果林；片商 I.ENERGY；來源系列「麻薬捜査官」；來源檔日期：2026-11-04（日期類型未核實）；[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1iesp764/)（2026-11-29 核對）列官方發售日 2026-11-05、官方頁片長 120 分鐘。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1iesp00764)列配信開始日 2026-11-04、配信版片長 121 分鐘；導演尚無已核實資料。原題與完整標籤見作品資料區，[來源作品頁](https://cc18.tv/player.php?uuid=xl5YihkyvaU&cat=19)可核對簡介。機械別寫為 IESP-764、IESP764、iesp-764、iesp764。本文依來源快照及本站作品比較，見[資料說明](/method/)；四項分數依公開資料評估，不代表觀看品質。

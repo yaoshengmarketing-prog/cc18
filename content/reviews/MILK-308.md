@@ -87,7 +87,7 @@ FANZA 公開前端資料記錄的配信版片長為 300 分鐘。兩筆紀錄數
 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1240milk308/)可核對官方發售日、既有官方頁資料的版本片長與官方頁品番。
 [FANZA 配信商品頁](https://video.dmm.co.jp/av/content/?id=h_1240milk00308)對應配信版 300 分鐘及官方配信開始日；本頁未核對即時供應狀態或購買條件。[本站來源頁](https://cc18.tv/player.php?uuid=w9Y4D4MDF1w&cat=19)供核對原始標題與完整來源標籤，並非片商官網。FANZA 評價分數及評論尚無紀錄，不能據此推論口碑。
 
-本次資料核對日為 2026-12-05；發售日與官方頁片長依 FANZA DVD 商品頁，配信開始日依 FANZA 配信商品頁，配信版片長依 [FANZA 公開前端 API](https://api.video.dmm.co.jp/graphql)，作品設定依本站來源檔所存公開文案。本文沒有觀看影片內容。資料判讀方法見[本站說明](/method/)。
+本次資料核對日為 2026-12-05；發售日與官方頁片長依 FANZA DVD 商品頁，配信開始日依 FANZA 配信商品頁，配信版片長依 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=h_1240milk00308)，作品設定依本站來源檔所存公開文案。本文沒有觀看影片內容。資料判讀方法見[本站說明](/method/)。
 
 ## 常見問題
 
