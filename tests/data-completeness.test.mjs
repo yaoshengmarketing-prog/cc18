@@ -36,6 +36,16 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('accepts verified agency and maker profiles without accepting lookalike hosts or product pages', () => {
+  const record = (url) => ({...work, facts: {height_cm: [{...source, value: 152, source_url: url}]}});
+  for (const url of ['https://so-agent.jp/model/hachimitsu_rin/', 'https://s1s1s1.com/actress/detail/820903']) {
+    assert.deepEqual(validateSupplement(record(url), work.id, performerFields), []);
+  }
+  for (const url of ['https://so-agent.jp.example.com/model/a/', 'https://s1s1s1.com.example.com/actress/a/', 'https://s1s1s1.com/works/detail/TEST001']) {
+    assert.ok(validateSupplement(record(url), work.id, performerFields).length);
+  }
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
