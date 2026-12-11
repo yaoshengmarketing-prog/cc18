@@ -59,8 +59,21 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
+const studioPerformerProfiles = new Set([
+  's1s1s1.com', 'ideapocket.com', 'kawaiikawaii.jp', 'moodyz.com',
+  'premium-beauty.com', 'fitch-av.com', 'madonna-av.com',
+]);
+function isStudioPerformerProfile(url) {
+  const host = urlHost(url);
+  if (!host) return false;
+  const {pathname} = new URL(url);
+  if (studioPerformerProfiles.has(host)) return /^\/actress\/detail\/\d+\/?$/.test(pathname);
+  if (host === 'www.marlomedia.jp') return /^\/actress\/[a-z]+%20[a-z]+\/?$/i.test(pathname);
+  return host === 'faleno.jp' && /^\/top\/actress\/[a-z0-9_-]+\/$/.test(pathname);
+}
 export const isOfficialPrivateFactSource = (entry) =>
   agencyDomains.test(urlHost(entry.source_url))
+  || isStudioPerformerProfile(entry.source_url)
   || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
