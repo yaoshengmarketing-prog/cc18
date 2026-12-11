@@ -36,6 +36,26 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('accepts studio performer profile measurements and rejects work pages and lookalike hosts', () => {
+  const validateProfile = (source_url) => validateSupplement({
+    ...work,
+    facts: {height_cm: [{...source, source_url, value: 160}]},
+  }, work.id, performerFields);
+  for (const url of [
+    'https://s1s1s1.com/actress/detail/861725',
+    'https://faleno.jp/top/actress/shizuku_kashiwagi/',
+    'https://www.marlomedia.jp/actress/Hanai%20Tsubaki',
+  ]) assert.deepEqual(validateProfile(url), [], url);
+  for (const url of [
+    'https://s1s1s1.com/works/detail/SONE969',
+    'https://s1s1s1.com.example.org/actress/detail/861725',
+    'https://example.org/s1s1s1.com/actress/detail/861725',
+    'https://s1s1s1.com/catalog/actress/detail/861725',
+    'https://faleno.jp/top/works/fns230/',
+    'https://www.marlomedia.jp/works/NMSL-037',
+  ]) assert.ok(validateProfile(url).length, url);
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
