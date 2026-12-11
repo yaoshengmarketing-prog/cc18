@@ -59,9 +59,18 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
-export const isOfficialPrivateFactSource = (entry) =>
-  agencyDomains.test(urlHost(entry.source_url))
-  || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
+export const isOfficialPrivateFactSource = (entry) => {
+  const host = urlHost(entry.source_url);
+  const parsed = host ? new URL(entry.source_url) : null;
+  const path = parsed?.pathname || '';
+  const plainHttps = parsed?.protocol === 'https:' && !parsed.username && !parsed.password && !parsed.search && !parsed.hash;
+  return agencyDomains.test(host)
+    || (plainHttps && (studioDomains.has(host) || studioDomains.has(host.startsWith('www.') ? host.slice(4) : `www.${host}`)) && /^\/actress\/detail\/\d+\/?$/.test(path))
+    || (plainHttps && /^www\.i-dol\.tv$/i.test(host) && /^\/idol\/detail\/\d+\/$/.test(path))
+    || (plainHttps && entry.source_url === 'https://capsule.bz/model/miosakura/')
+    || (plainHttps && host === 'faleno.jp' && entry.source_kind === 'performer_official' && /^\/top\/actress\/[a-z0-9_-]+\/$/.test(path))
+    || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
+};
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
   && validDate(entry.verified_at) && allowedGrades.includes(entry.source_grade)

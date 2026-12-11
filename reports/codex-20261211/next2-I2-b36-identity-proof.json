@@ -1,0 +1,13 @@
+{
+  "verified_at": "2026-12-11",
+  "mappings": [
+    {"id":"48814","source_name":"青葉春","name_ja":"青葉はる","method":"unique remaining set after two independently exact written matches; not cast order","work":"PIYO-240","source_cast":[{"id":"48814","name":"青葉春"},{"id":"53324","name":"鳥羽いく"},{"id":"53483","name":"白鳥怜"}],"official_cast":["青葉はる","鳥羽いく","白鳥怜"],"evidence_files":["data/movie-master/PIYO-240.json","data/official-facts/PIYO-240.json"],"profile_source":"https://www.ys-entertainment.jp/%E9%9D%92%E8%91%89%E3%81%AF%E3%82%8B"},
+    {"id":"47541","source_name":"瀧川堇","public_chinese_name":"泷川堇","name_ja":"滝川すみれ","method":"public profile explicitly gives Chinese and Japanese names; traditional/simplified spelling only, no inferred kanji or cast-order assignment","source_url":"https://www.taxiu.net/people/takikawa-sumire","corroborating_work":"DSJH-020","official_debut_url":"https://ideapocket.com/works/detail/IPZZ513"}
+  ],
+  "rejected_candidates": [
+    {"id":"47794","candidate":"1989-11-30","reason":"Browser research candidate not supported by actual DB field; actual page birthday is dash. Do not infer date."},
+    {"id":"422","code":"PPPD-136","source_url":"https://oppai-av.com/works/detail/PPPD136","official":true,"exact_keyword":"女子校生","reason":"Explicit school-age cue; work page/metadata unchanged. Also later OPPAI transfer, not original MAX-A debut. Does not establish real performer age."},
+    {"id":"41941","code":"MOGI-135","source_url":"https://joyu-data.com/actress/1094637/debut","reason":"Site computes earliest available distribution; no independent explicit first-career verification."},
+    {"id":"47518","code":"SAN-333","source_url":"https://joyu-data.com/actress/1100951/debut","reason":"Site computes earliest available distribution; title lacks independent first-career assertion."}
+  ]
+}
