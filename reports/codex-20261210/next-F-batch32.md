@@ -24,6 +24,6 @@
 
 ## 驗證與待審
 
-`npm run content:validate` 通過（951 篇已發布、953 份檔案、0 blocker）；完整 `npm run validate` 通過（918 個可索引作品、0 站內壞連結）；`git diff --check` 通過。`lastmod:test`、PR CI 待填。未合併。
+`npm run content:validate` 通過（951 篇已發布、953 份檔案、0 blocker）；完整 `npm run validate` 通過（918 個可索引作品、0 站內壞連結）；`npm run lastmod:refresh` 寫入 918 筆、`npm run lastmod:test` 10/10 通過；`git diff --check` 通過。PR CI 待填。未合併。
 
 審查端須在預覽及上線後，以手機 390px、桌機 1200px 各截全頁並打開查看五頁比較段、FAQ、主要按鈕、圖片與橫向捲動。本站尚未上線，無正式站截圖路徑。
