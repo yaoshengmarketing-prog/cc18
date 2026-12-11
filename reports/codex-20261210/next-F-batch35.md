@@ -1,6 +1,6 @@
 # F35：舊作品頁「比較作品」同系列核對
 
-狀態：草稿 PR 待補。基底為 `main`，本批只修正 6 篇；未合併。
+狀態：[草稿 PR #425](https://github.com/yaoshengmarketing-prog/cc18/pull/425)。基底為 `main`，本批只修正 6 篇；未合併。
 
 ## 本批修改
 
