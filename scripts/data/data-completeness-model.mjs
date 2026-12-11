@@ -61,6 +61,8 @@ export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
 export const isOfficialPrivateFactSource = (entry) =>
   agencyDomains.test(urlHost(entry.source_url))
+  || (studioDomains.has(urlHost(entry.source_url))
+    && /\/(?:actress|talent|model)(?:\/|$)/u.test(new URL(entry.source_url).pathname))
   || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
