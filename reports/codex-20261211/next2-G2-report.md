@@ -23,7 +23,7 @@
 ## 驗證與交付狀態
 
 - `npm ci --no-audit --no-fund` 成功；`npm run official-facts:test` 55/55；`npm run content:validate` 0 blocker（既有 warning 保留）。
-- 完整 validate、lastmod:test、diff check 與 CI 結果於完成後補入。
+- `npm run validate` 完整通過（exit 0，含建置與所有 postbuild）；`npm run lastmod:test` 10/10；`git diff origin/main...HEAD --check` 通過。完整日誌另存 `cc18-ops/briefs/next2-G2-validate.log`。PR #430 等待最新 head 的 CI 通過後改可審核，最終結果寫入本機同名回報。
 - 本頁既有官方資料未見明示未成年線索，未擴大到其他頁撰寫；本項沒有跳過的未成年候選頁。
 - 未部署、不合併。審查端仍需在預覽及上線後對 `/works/royd-348/` 做手機 390px／桌機 1200px 全頁檢查，確認文字、目錄、連結與既有圖表。Codex 不代做審查端截圖。
 - F2 若另改本頁比較段，後續合併須以最終正文重算 review hash 與 lastmod；本 PR 不擅自帶入其他任務。
