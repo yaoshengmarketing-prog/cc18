@@ -93,7 +93,7 @@ S1 官方作品頁記錄官方發售日為 2026-09-22；FANZA 公開前端資料
 
 S1 官方作品頁記錄 DVD 版 160 分鐘。Blu-ray 版 160 分鐘。FANZA 公開前端資料記錄配信版 161 分鐘。配信版比兩種實體版本各多一分鐘；這是版本資料的差異，不是內容段落的推測。DVD 品番為 SNOS377，Blu-ray 品番為 9SNOS377，FANZA 品番為 snos00377。官方頁導演署名為イナバール；官方系列：官方頁未列；官方前後作關係尚無紀錄。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄。
 
-本站來源片商寫作 S1 Style；FANZA 公開資料的標籤／レーベル為 S1 NO.1 STYLE。資料依 [本站來源頁](https://cc18.tv/player.php?uuid=in416BhENfm&cat=19)、[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS377)及 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)整理，本次核對日為 2026-12-07。本站來源頁供核對來源檔，並非片商官網。本次沒有觀看影片內容。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。
+本站來源片商寫作 S1 Style；FANZA 公開資料的標籤／レーベル為 S1 NO.1 STYLE。資料依 [本站來源頁](https://cc18.tv/player.php?uuid=in416BhENfm&cat=19)、[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS377)及 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=snos00377)整理，本次核對日為 2026-12-07。本站來源頁供核對來源檔，並非片商官網。本次沒有觀看影片內容。選片資料評分依公開資料評估，不代表觀看品質；計分方式見[編輯方法](/method/)。
 
 ### 正版哪裡看得到
 
