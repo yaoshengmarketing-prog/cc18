@@ -68,6 +68,8 @@ HRSM-159 以冰淇淋車看板娘的夏日場景作為公開資料中的選片�
 
 ## 作品資料與出處
 
-[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=h_1745hrsm00159)列官方發售日 2026-09-11、FANZA 配信版片長 194 分鐘；導演尚未核實。
+[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=h_1745hrsm159/)列官方發售日 2026-09-11、官方頁片長 193 分鐘。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1745hrsm00159)列同日配信開始、配信版片長 194 分鐘；導演尚未核實。
 
 番號 HRSM-159；來源檔日期 2026-09-11（來源檔日期另列）。[來源作品頁](https://cc18.tv/player.php?uuid=8V83uO_OBcc&cat=19)保存原始標題與完整標籤。導演與官方系列尚未核實。資料判讀方法見[本站說明](/method/)。

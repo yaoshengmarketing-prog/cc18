@@ -88,4 +88,6 @@ NSODN-025 是ノンフィクション收錄彩月七緒的作品。來源標題�
 
 ## 官方資料與出處
 
-番號 NSODN-025；來源檔日期 2026-09-04（日期類型未核實）；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=nsodn00025)列官方發售日 2026-09-08、FANZA 商品頁配信版所列片長 124 分鐘，導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=2Ci4sYpqd9&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+番號 NSODN-025；來源檔日期 2026-09-04（日期類型未核實）；[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nsodn025/)列官方發售日 2026-09-08、官方頁片長 120 分鐘。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=nsodn00025)列配信開始日 2026-09-04、配信版片長 124 分鐘；導演欄尚待核對。來源檔原題、標籤與其他身分欄位維持本站[來源作品頁](https://cc18.tv/player.php?uuid=2Ci4sYpqd9&cat=19)的紀錄；資料判讀見[本站方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。

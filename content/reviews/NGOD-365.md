@@ -69,7 +69,7 @@ FANZA 公開前端資料列官方發售日為 2026 年 11 月 10 日，官方配
 ### 正版連結與資料出處
 
 已提供的正版商品連結為[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ngod00365)，配信版片長為 128 分鐘。
-片商作品頁網址尚無紀錄；DVD 商品連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=zXQsD93nJeC&cat=19)用來對照來源檔，不是片商官網，本次也未重新開啟該頁。官方欄位取自 FANZA 商品資料與[公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026 年 12 月 7 日。本文另依已提供的來源快照比較設定；本次沒有觀看影片內容。
+片商作品頁網址尚無紀錄；DVD 商品連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=zXQsD93nJeC&cat=19)用來對照來源檔，不是片商官網，本次也未重新開啟該頁。官方欄位取自 FANZA 商品資料與[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=ngod00365)，本次核對日為 2026 年 12 月 7 日。本文另依已提供的來源快照比較設定；本次沒有觀看影片內容。
 
 ### 常見問題
 

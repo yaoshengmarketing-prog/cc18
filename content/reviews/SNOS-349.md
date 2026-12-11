@@ -71,7 +71,7 @@ S1 官方資料列片商為「エスワン ナンバーワンスタイル」、�
 
 ### 正版連結與資料範圍
 
-本次核對日為 2026 年 12 月 3 日。發售日、實體版資料與導演見[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS349)；演員官方署名可對照[S1 官方女優頁](https://s1s1s1.com/actress/detail/874131)；配信開始日與配信版資料來自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，商品入口見前段的 FANZA 配信版連結。S1 官方作品頁另列[FANZA DVD 商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos349/)與[另一個實體版商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos349/)；這兩個網址取自官網購買連結，本次未開啟商品頁，本文不引用其頁面欄位。[本站來源頁](https://cc18.tv/player.php?uuid=Aj8x8zC7JeW&cat=19)用於對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，女優官方 X 也尚無紀錄。本次沒有觀看影片內容。
+本次核對日為 2026 年 12 月 3 日。發售日、實體版資料與導演見[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS349)；演員官方署名可對照[S1 官方女優頁](https://s1s1s1.com/actress/detail/874131)；配信開始日與配信版資料來自[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=snos00349)，商品入口見前段的 FANZA 配信版連結。S1 官方作品頁另列[FANZA DVD 商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos349/)與[另一個實體版商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos349/)；這兩個網址取自官網購買連結，本次未開啟商品頁，本文不引用其頁面欄位。[本站來源頁](https://cc18.tv/player.php?uuid=Aj8x8zC7JeW&cat=19)用於對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，女優官方 X 也尚無紀錄。本次沒有觀看影片內容。
 
 ### 常見問題
 
