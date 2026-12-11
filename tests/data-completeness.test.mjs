@@ -36,6 +36,18 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('accepts studio performer profiles for measurements but rejects studio work pages', () => {
+  const person = {schema_version: 1, id: work.id, facts: {height_cm: [{
+    value: 161,
+    source_url: 'https://faleno.jp/top/actress/mia_kouki/',
+    verified_at: today(),
+    source_grade: 'A',
+  }]}};
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.height_cm[0].source_url = 'https://faleno.jp/top/works/fns138/';
+  assert.ok(validateSupplement(person, work.id, performerFields).includes('height_cm'));
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
