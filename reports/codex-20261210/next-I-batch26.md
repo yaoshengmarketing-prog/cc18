@@ -1,6 +1,6 @@
 # I 第 26 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 21 人、補 118 格；仍缺 92 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
+狀態：30 題共 210 格，主線原缺 210 格。本包核實 22 人、補 124 格；仍缺 86 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
 
 - 百田光希（28929）：[LIGHT 官方人物頁](https://lightpro.jp/talent/momotamitsuki.html)列生日 2002-08-25、身高 166、B100/W57/H89、J 罩杯。
 - 河北彩花（34284）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/kawakitasaika/)列生日 1999-04-24、身高 169、B87/W57/H86、E 罩杯。
@@ -24,6 +24,8 @@
 - 有加里野乃香（27536）：[LINX 官方人物頁](https://linx.live/model/akarinonoka/)以原文「有加里ののか」列生日 2003-01-17、身高 155、B89/W60/H87、E 罩杯。題單中文顯示名與原文不同，沒有改動來源姓名。
 - 月野かすみ（25568）：[版元ドットコム的ジーウォーク出版者書誌](https://www.hanmoto.com/bd/isbn/9784868490685)列生日 2002-01-26、身高 151、B98/W57/H85、J 罩杯。2026 年照片書刊行時提供；舊公開資料常記 B96/W57/H84、H 罩杯，採新版出版資料並在此記錄差異。
 
-本 PR 改動 21 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia、LIGHT、LINX、T-POWERS 與 ACT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
+- 百永さりな（29933）：[NAX 官方人物頁](https://official.nax-pro.com/model/172)列生日 1996-12-12、身高 160、B90/W56/H85、J 罩杯。出道作未見可共同核對番號及日期版本，故留空。
+
+本 PR 改動 22 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia、LIGHT、LINX、T-POWERS 與 ACT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
 
 三遍檢查依序核對題單、完整 JSON、官方數值；五項反查為人物 ID、生日年月日、身高與胸圍單位、罩杯獨立欄、來源 URL，均無異常。完整 npm run validate 交 GitHub CI；PR 預覽與部署後截圖待審查端處理。
