@@ -42,10 +42,25 @@ export const urlHost = (url) => URL.canParse(url) && /^https?:\/\//i.test(url) ?
 export const fanza = (url) => /(^|\.)(dmm\.co\.jp|fanza\.jp)$/i.test(urlHost(url));
 const studioDomains = new Set(Object.values(STUDIOS).map(({url}) => urlHost(typeof url === 'function' ? url('TEST-001') : url)).filter(Boolean));
 const agencyDomains = /(^|\.)(cmore\.jp|t-powers\.co\.jp|arm-p\.com|mines-pro\.jp|8man\.jp|all-promotion\.com|life-promotion\.com|wish-promotion\.jp|botan-pro\.com|linx\.live|modelz\.tv|nax-pro\.com|lightpro\.jp|style-1\.jp|alive-pro\.tokyo|listarpro\.com|krone-web\.jp|hanaya-project\.co\.jp|actenter\.com|startup0701\.net|ys-entertainment\.jp)$/i;
+const agencyProfilePages = [
+  /^https:\/\/bambi\.ne\.jp\/model\.php\?id=[1-9]\d*$/,
+  /^https:\/\/dino-j\.com\/model\/[a-z0-9-]+\/?$/,
+  /^https:\/\/attractive-llc\.net\/model\/?$/,
+];
+const isAgencyProfilePage = (url) => typeof url === 'string'
+  && agencyProfilePages.some((pattern) => pattern.test(url));
+const sodBiographyPage = 'https://news.sod.co.jp/adultvideo/whats-new/121005/';
+const sodEditorialPages = new Set([
+  sodBiographyPage,
+  'https://news.sod.co.jp/adultvideo/whats-new/102247/',
+]);
+const isMakerBiographyPage = (url) => url === sodBiographyPage
+  || (typeof url === 'string' && /^https:\/\/s1s1s1\.com\/actress\/detail\/[1-9]\d*\/?$/.test(url));
 const performerPlatforms = /(^|\.)(x\.com|instagram\.com|ameblo\.jp|twitcasting\.tv|miss\.co\.jp)$/i;
 export const legacyGrade = (url) => {
   const host = urlHost(url);
-  if (fanza(url) || studioDomains.has(host) || agencyDomains.test(host)
+  if (fanza(url) || studioDomains.has(host) || agencyDomains.test(host) || isAgencyProfilePage(url)
+    || sodEditorialPages.has(url)
     || ['sakaba.sod.co.jp', 'nakasakiyukine.blog.jp', 'miss.co.jp'].includes(host)) return 'A';
   if (/(^|\.)(chinatimes\.com|ettoday\.net|udn\.com|setn\.com|nownews\.com|aduo\.com\.tw)$/i.test(host)) return 'B';
   if (/(^|\.)wikipedia\.org$/i.test(host)) return 'C';
@@ -61,6 +76,8 @@ export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
 export const isOfficialPrivateFactSource = (entry) =>
   agencyDomains.test(urlHost(entry.source_url))
+  || isAgencyProfilePage(entry.source_url)
+  || isMakerBiographyPage(entry.source_url)
   || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))

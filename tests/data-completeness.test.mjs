@@ -7,7 +7,7 @@ import test from 'node:test';
 import {createOrReadOfficialFacts} from '../scripts/editorial/lib/retain-official-facts.mjs';
 import {officialTypes, validateData} from '../scripts/data/data-completeness-audit.mjs';
 import {
-  PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, performerFields, prohibitedFields, today, validDate,
+  PUBLIC_WEB_ATTRIBUTION, VARIANT_LABEL, legacyGrade, performerFields, prohibitedFields, today, validDate,
   validateCorrection, validateSupplement, workFields,
 } from '../scripts/data/data-completeness-model.mjs';
 import {removeTempTree} from '../scripts/lib/remove-temp-tree.mjs';
@@ -34,6 +34,59 @@ test('rejects private keys and official-looking measurements taken from retailer
   const values = {facts: {outer: [{real_name: 'x', private_account: 'x', relationship: 'x', health: 'x', value: 'x', source_grade: 'D', attribution: PUBLIC_WEB_ATTRIBUTION}]}};
   assert.equal(prohibitedFields(values).length, 4);
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
+});
+
+test('accepts verified agency profile routes and rejects lookalikes and unrelated routes', () => {
+  const forUrl = (source_url) => ({
+    ...work, facts: {height_cm: [{...source, source_url, value: 155}]},
+  });
+  for (const url of [
+    'https://bambi.ne.jp/model.php?id=246',
+    'https://dino-j.com/model/kasui-jun/',
+    'https://attractive-llc.net/model/',
+  ]) {
+    assert.equal(legacyGrade(url), 'A', url);
+    assert.deepEqual(validateSupplement(forUrl(url), work.id, performerFields), [], url);
+  }
+  for (const url of [
+    'https://bambi.ne.jp.example.org/model.php?id=246',
+    'https://bambi.ne.jp@fake.example/model.php?id=246',
+    'https://bambi.ne.jp/models.html',
+    'https://bambi.ne.jp/model.php?id=246&next=example',
+    'https://dino-j.com/news/kasui-jun/',
+    'https://attractive-llc.net/works/',
+  ]) {
+    assert.equal(legacyGrade(url), null, url);
+    assert.ok(validateSupplement(forUrl(url), work.id, performerFields).includes('height_cm'), url);
+  }
+});
+
+test('distinguishes official maker biography evidence from product and editorial sources', () => {
+  const errorsFor = (source_url, field = 'height_cm', value = 155) =>
+    validateSupplement({...work, facts: {[field]: [{...source, source_url, value}]}}, work.id, performerFields);
+  for (const url of [
+    'https://s1s1s1.com/actress/detail/806634',
+    'https://news.sod.co.jp/adultvideo/whats-new/121005/',
+  ]) {
+    assert.equal(legacyGrade(url), 'A', url);
+    assert.deepEqual(errorsFor(url), [], url);
+  }
+  for (const url of [
+    'https://s1s1s1.com/works/detail/SSIS115',
+    'https://news.sod.co.jp/adultvideo/whats-new/102247/',
+  ]) {
+    assert.equal(legacyGrade(url), 'A', url);
+    assert.deepEqual(errorsFor(url, 'debut_work', '作品'), [], url);
+    assert.ok(errorsFor(url).includes('height_cm'), url);
+  }
+  for (const url of [
+    'https://s1s1s1.com.example.org/actress/detail/806634',
+    'https://s1s1s1.com/actress/detail/806634/work',
+    'https://news.sod.co.jp.example.org/adultvideo/whats-new/121005/',
+    'https://news.sod.co.jp/adultvideo/whats-new/121006/',
+    'https://gravidia.jp/model/286/',
+    'http://www.personasm.com/profile233natume.html?uid=0233',
+  ]) assert.ok(errorsFor(url).includes('height_cm'), url);
 });
 
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
