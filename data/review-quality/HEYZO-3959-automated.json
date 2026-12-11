@@ -1,35 +1,51 @@
 {
   "schema_version": 2,
   "id": "HEYZO-3959",
-  "checked_at": "2026-11-27T10:45:47.569Z",
-  "review_sha256": "7f5c5cb8cdf7b1bf6718b2985bcb95a116ae62413acd3cc14a36a726b7051469",
+  "checked_at": "2026-12-11T02:15:47.516Z",
+  "review_sha256": "27d4e9887ced51f8ceae8c9d648c4bc317fec8f474962f5fcf455979f5fe5e73",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "title_lacks_source_core_concept",
     "source_core_concept_not_developed",
-    "insufficient_sections",
-    "insufficient_evidence"
+    "insufficient_evidence",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
   ],
   "findings": [
+    {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
     {
       "code": "source_core_concept_not_developed",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "insufficient_evidence",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_evidence",
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
