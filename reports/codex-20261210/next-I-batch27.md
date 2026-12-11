@@ -1,6 +1,6 @@
 # I 第 27 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 17 人、補 100 格；仍缺 110 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
+狀態：暫停。30 題共 210 格，主線原缺 210 格。本包核實 18 人、補 102 格；仍缺 108 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
 
 - 吉高寧々（18894）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/yoshitakanene/)列生日 1995-12-01、身高 155、B84/W56/H85、C 罩杯。
 - 伊藤舞雪（22133）：[NAX 官方人物頁](https://official.nax-pro.com/model/56)列生日 1997-11-30、身高 160、B88/W54/H89、E 罩杯。
@@ -19,7 +19,9 @@
 - 夏生なつ（53384）：[S1 官方人物頁](https://s1s1s1.com/actress/detail/863090)列身高 152、B90/W57/H88、G 罩杯，生日只列 7 月 19 日而無年份；[Gravidia 報導](https://gravidia.jp/news/27540)寫身高 155，列為另有說法。[S1 官方出道作品頁](https://s1s1s1.com/works/detail/SNOS055)明列 DVD 番號 SNOS055、發售日 2025-12-09，與配信日區別。
 - 蜜このは（54294）：[S1 官方人物頁](https://s1s1s1.com/actress/detail/867956)列生日 2006-01-22、身高 168、B93/W56/H90、H 罩杯；[官方出道作](https://s1s1s1.com/works/detail/SNOS257)列 DVD 番號 SNOS257、發售日 2026-06-23，作品標明出演時 20 歲。
 - 雛形みくる（53622）：[S1 官方人物頁](https://s1s1s1.com/actress/detail/865261)列身高 170、B95/W54/H90、I 罩杯；[官方出道作](https://s1s1s1.com/works/detail/SNOS080)列 DVD 番號 SNOS080、發售日 2026-02-10，作品標明 20 歲。生日年份缺官方值，未填。
+- 白石透羽（54169）：[S1 官方出道作品頁](https://s1s1s1.com/works/detail/SNOS208)列 DVD 品番 SNOS208、發售日 2026-05-26，作品標明 22 歲；官方人物頁尚無可用測量值。
+- 西宮夢／西宮ゆめ（13288）出道作追加：[駿河屋商品資料](https://www.suruga-ya.jp/kaitori/kaitori_detail/731215757)列 IPZ-819、DVD 發售日 2016-09-19；[LIGHT 官方人物頁](https://lightpro.jp/talent/nishimiyayume.html)列相同出道日。此格標「網路公開資料整理」。
 
-本 PR 改動 17 份 `data/performer-profiles-extra` JSON；官方頁均已開啟逐欄閱讀；每格附 source_url、查核日與 A 級，罩杯存獨立 facts.cup，依賴 #372 契約。新增的片商人物頁只允許 `/actress/`、`/talent/`、`/model/` 路徑作 A 級測量來源，作品頁不通過。其餘未核對出道作和人物留空。
+本 PR 改動 18 份 `data/performer-profiles-extra` JSON；已補格均附 source_url、查核日與來源等級，非官方資料另有標示。罩杯存獨立 facts.cup，依賴 #372 契約。新增的片商人物頁只允許 `/actress/`、`/talent/`、`/model/` 路徑作 A 級測量來源，作品頁不通過。其餘未核對出道作和人物留空。
 
 三遍檢查依序核對題單與人物 ID、JSON 與測試差異、官方頁原文與來源網址；五項反查為人物 ID、生日衝突留空、身高與胸圍單位、罩杯獨立欄、來源 URL，均無異常。`node --test tests/data-completeness.test.mjs` 的新路徑測試通過；全檔 8/9，唯一失敗為 Windows 沙箱暫存目錄硬連結 EPERM，與本次資料無關。完整 `npm run validate` 待 CI；PR 預覽與部署後截圖待審查端處理。
