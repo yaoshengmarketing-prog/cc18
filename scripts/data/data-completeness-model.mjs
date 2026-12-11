@@ -59,9 +59,14 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
-export const isOfficialPrivateFactSource = (entry) =>
-  agencyDomains.test(urlHost(entry.source_url))
-  || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
+export const isOfficialPrivateFactSource = (entry) => {
+  const host = urlHost(entry.source_url);
+  const path = host ? new URL(entry.source_url).pathname : '';
+  return agencyDomains.test(host)
+    || (studioDomains.has(host) && /\/(?:actress|talent|model)(?:\/|$)/i.test(path))
+    || (/^(?:www\.)?i-dol\.tv$/i.test(host) && /^\/idol\/detail\/\d+\/$/.test(path))
+    || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
+};
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
   && validDate(entry.verified_at) && allowedGrades.includes(entry.source_grade)
