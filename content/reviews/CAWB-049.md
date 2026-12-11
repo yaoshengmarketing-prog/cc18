@@ -76,4 +76,4 @@ kawaii 官方作品頁記錄 DVD 版 150 分鐘；FANZA 公開前端資料記錄
 問：10 月 2 日與 10 月 6 日何者是發售日？答：官方發售日是 2026 年 10 月 6 日，官方配信開始日是 2026 年 10 月 2 日；本站來源檔另記 10 月 2 日，但來源檔日期類型尚未核實。
 問：兩個版本的片長為何不同？答：DVD 版記錄為 150 分鐘，配信版記錄為 154 分鐘；現有資料只足以確認版本紀錄不同，無法說明原因。
 問：能先看評價或章節決定嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄。
-官方欄位核對自[kawaii 作品頁](https://kawaiikawaii.jp/works/detail/CAWB049)、[官方女優頁](https://kawaiikawaii.jp/actress/detail/872877)及[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026 年 12 月 5 日。[本站來源頁](https://cc18.tv/player.php?uuid=bvbmdJL2ebY&cat=19)供對照來源檔，本次未另開啟。本文沒有觀看影片內容。
+官方欄位核對自[kawaii 作品頁](https://kawaiikawaii.jp/works/detail/CAWB049)、[官方女優頁](https://kawaiikawaii.jp/actress/detail/872877)及[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=cawb00049)，本次核對日為 2026 年 12 月 5 日。[本站來源頁](https://cc18.tv/player.php?uuid=bvbmdJL2ebY&cat=19)供對照來源檔，本次未另開啟。本文沒有觀看影片內容。

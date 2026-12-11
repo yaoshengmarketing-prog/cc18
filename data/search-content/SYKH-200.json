@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "movie_id": "SYKH-200",
+  "generated_at": "2026-12-10T18:05:09.508Z",
+  "source_snapshot_hash": "sha256:427ca59504905339255a13f40b2902a595abbee0adfeeabe5172c01b4d2b5947",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按長靴與緊身衣造型挑多人精選，可先查本作；想按職場或家庭故事挑片，可對照同演員其他作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題與簡介把長靴、緊身衣和多名成熟女性放在主題中心。",
+      "官方資料列出七位演員及「ブーツの美魔女セレクション」系列名。",
+      "公開資料沒有可核對的章節表。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先依長靴、緊身衣造型與多人精選主題篩選作品的讀者。",
+      "想比較同演員在造型企劃與具體人物關係故事中不同選片前提的讀者。"
+    ],
+    "not_for": [
+      "主要想找單一職場衝突故事的讀者；NACT-200 的來源設定更明確。",
+      "需要先按官方章節表挑選內容的讀者；本作章節表尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由美咲佳奈、彌生美月出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "美咲佳奈",
+        "彌生美月"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "BBAN-613",
+      "relation_type": "same_performer",
+      "reason": "同樣由有村希、凰華鈴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "有村希",
+        "凰華鈴"
+      ],
+      "contrast_signals": [
+        "宇佐木愛華",
+        "糸井瑠花"
+      ]
+    },
+    {
+      "movie_id": "FCDSS-117",
+      "relation_type": "same_performer",
+      "reason": "同樣由凰華鈴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "凰華鈴"
+      ],
+      "contrast_signals": [
+        "天使萌",
+        "吉高寧寧"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "三個日期各代表什麼？",
+    "配信版與其他版本的片長能否比較？",
+    "本作與同演員站內作品如何選？",
+    "目前有沒有官方評價或章節表？"
+  ]
+}
