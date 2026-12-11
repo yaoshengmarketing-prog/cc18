@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "cc18-tv-actor-28382",
+  "facts": {
+    "name_change": [
+      {
+        "value": "清原みゆう → 小日向みゆう（公開履歷記錄2024年10月改名）",
+        "source_url": "https://ja.chon-mage.com/blog/kohinata-miyu/",
+        "verified_at": "2026-12-11",
+        "source_grade": "C",
+        "attribution": "網路公開資料整理",
+        "agreement_count": 2,
+        "also_sources": [
+          {
+            "source_url": "https://joyu-lab.jp/actress/kohinata-miyu/",
+            "source_grade": "C",
+            "verified_at": "2026-12-11",
+            "supports": "公開履歷明列清原みゆう與小日向みゆう同人，2024年10月移籍時改名；搜尋全文已讀"
+          },
+          {
+            "source_url": "https://ndlsearch.ndl.go.jp/books/R100000137-I19865964000000000008",
+            "source_grade": "B",
+            "verified_at": "2026-12-11",
+            "supports": "國立國會圖書館轉錄出版者JPRO資料稱2025年3月寫真為小日向みゆう改名後首本寫真；只支持曾改名，不單獨證明舊名或確切月份"
+          },
+          {
+            "source_url": "https://s1s1s1.com/works/detail/SNOS366",
+            "source_grade": "A",
+            "verified_at": "2026-12-11",
+            "supports": "S1官方SNOS366女優欄為小日向みゆう；DVD番號SNOS366，發售日2026-10-13"
+          }
+        ],
+        "note": "已讀origin/main:data/source-records/SNOS-366.json，演員source relation明列source_id28382、source_name清原美優；來源標題/簡介使用小日向美優。官方同一番號女優欄小日向みゆう，並有兩份公開履歷直接敘述清原みゆう改名。可將改名寫回同stable ID的name_change，不回寫原始source_name、不改頁網址、不合併人物、不自行把みゆう猜成漢字。SNOS366證據只核演員欄與番號，不擴寫作品文案。"
+      }
+    ],
+    "debut_work": [
+      {
+        "value": "SSIS-775（清原みゆう名義；現名小日向みゆう）",
+        "source_url": "https://s1s1s1.com/works/detail/SSIS775",
+        "verified_at": "2026-12-11",
+        "source_grade": "A",
+        "agreement_count": 1,
+        "note": "S1同頁直接列清原みゆう、DVD SSIS775、出道作品標籤與H罩杯；改名關係另有name_change來源。只補中性識別碼與人物欄，不新增作品情節。"
+      }
+    ],
+    "cup": [
+      {
+        "value": "H",
+        "source_url": "https://s1s1s1.com/works/detail/SSIS775",
+        "verified_at": "2026-12-11",
+        "source_grade": "A",
+        "agreement_count": 1,
+        "note": "S1同頁直接列清原みゆう、DVD SSIS775、出道作品標籤與H罩杯；改名關係另有name_change來源。只補中性識別碼與人物欄，不新增作品情節。"
+      }
+    ]
+  }
+}

@@ -61,6 +61,22 @@ test('allows D-grade web sources when marked 網路公開資料整理 and record
   }, work.id, performerFields), []);
 });
 
+test('accepts verified performer profile pages without trusting arbitrary Bitfan accounts or product pages', () => {
+  const check = (url, kind = 'performer_official') => validateSupplement({
+    schema_version: 1, id: 'cc18-tv-actor-profile-test', facts: {
+      birth_date: [{value: '1999-12-20', source_url: url, verified_at: today(), source_grade: 'A', source_kind: kind}],
+    },
+  }, 'cc18-tv-actor-profile-test', performerFields);
+  assert.deepEqual(check('https://rei-kamiki.bitfan.id/contents/menu/106638'), []);
+  assert.deepEqual(check('https://faleno.jp/top/actress/momo_honda/'), []);
+  assert.deepEqual(check('https://www.l-promotion.co.jp/profile.php?id=otsuarisu'), []);
+  assert.ok(check('https://l-promotion.co.jp.example.com/profile.php?id=otsuarisu').length);
+  assert.ok(check('https://other-person.bitfan.id/contents/menu/106638').length);
+  assert.ok(check('https://rei-kamiki.bitfan.id/contents/menu/other').length);
+  assert.ok(check('https://rei-kamiki.bitfan.id/contents/menu/106638', 'unknown').length);
+  assert.ok(check('https://faleno.jp/top/works/example/').length);
+});
+
 test('correction requires exact evidence, both values, a reason and a git commit', () => {
   const change = {...source, field: 'label', old_value: 'OLD', new_value: 'NEW', corrected_at: today(), reason: 'Verified', commit: 'a'.repeat(40)};
   const correction = {schema_version: 1, id: work.id, correction_history: [change]};
