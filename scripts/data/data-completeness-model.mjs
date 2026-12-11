@@ -59,9 +59,18 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
-export const isOfficialPrivateFactSource = (entry) =>
-  agencyDomains.test(urlHost(entry.source_url))
-  || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
+const studioProfileHosts = new Set([
+  'av-e-body.com', 'ideapocket.com', 'moodyz.com', 's1s1s1.com', 'www.mutekimuteki.com',
+]);
+export const isOfficialPrivateFactSource = (entry) => {
+  const host = urlHost(entry.source_url);
+  const path = host ? new URL(entry.source_url).pathname : '';
+  return agencyDomains.test(host)
+    || (studioProfileHosts.has(host) && /^\/actress\/detail\/\d+\/?$/.test(path))
+    || (host === 'faleno.jp' && /^\/top\/actress\/[a-z0-9_]+\/$/.test(path))
+    || (host === 'actentertainment.jp' && path === '/iori-kano/')
+    || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
+};
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
   && validDate(entry.verified_at) && allowedGrades.includes(entry.source_grade)
