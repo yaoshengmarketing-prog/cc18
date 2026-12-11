@@ -36,6 +36,29 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('accepts A-grade performer facts from supported studio profile paths on exact hosts', () => {
+  const validateHeight = (source_url) => validateSupplement({
+    ...work,
+    facts: {height_cm: [{...source, source_url, value: 165}]},
+  }, work.id, performerFields);
+
+  for (const url of [
+    'https://s1s1s1.com/actress/detail/18082',
+    'https://madonna-av.com/actress/detail/833938/',
+  ]) assert.deepEqual(validateHeight(url), [], url);
+
+  for (const url of [
+    'https://s1s1s1.com/works/detail/SNIS190?next=/actress/detail/18082',
+    'https://madonna-av.com/actress/detail/',
+    'https://madonna-av.com/actress/detail/833938/works',
+    'https://madonna-av.com/actress/detail/833938-copy',
+    'https://s1s1s1.com.example.org/actress/detail/18082',
+    'https://preview.madonna-av.com/actress/detail/833938',
+    'https://s1s1s1.com@example.org/actress/detail/18082',
+    'https://example.org/s1s1s1.com/actress/detail/18082',
+  ]) assert.deepEqual(validateHeight(url), ['height_cm'], url);
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
