@@ -1,49 +1,100 @@
-# I2 第40批二輪補欄
+# I2 batch40 最終研究與補欄報告
 
-草稿 PR #394，延續原分支；未合併、未部署。本輪新增8人24格：桐谷2、奏1、南5、夢乃1、白石1、香椎2、高瀬6、篠田6。桐谷生日依Aircontrol官方、兩筆出道作依S1/MOODYZ官方；篠田五項基本欄依kawaii官方，罩杯依公開資料庫。其餘數值採同名公開資料庫，逐格保留來源URL、查核日及公開整理標示。
+PR：#394；分支：`codex/next-i-batch40-20261211`。保留 draft，不合併。
 
-## 修正與限制
+## 範圍與計數
 
-- 夢乃愛華生日採MOODYZ1994-08-26。首輪引用JCOM PDF的1987-12-25實為つぼみ，不能作夢乃的另一種生日；本輪只補正人物資料。
-- 篠田官方B84/W58/H82為主；資料庫B88/W60/H88保留又譯／另有說法。高瀬日文藝名由MOODYZ官方名單核對，沒有由假名猜漢字。
-- 南えな官方ACT生日仍保留，尺寸由公開庫補；ACT2026-11-10配信宣傳與資料庫12月日期不同，未擅填出道作品。
-- 星乃菜穂已查all-about-av-actresses、actress-file、avsagashi、avsrch及seesaawiki CMV-212：只見2026年10月與最早作品候選，未明定出道作；不以最早列表冒充出道。
-- 樹ノ宮怜衣／森あやみ、永塚紗耶／佐野秋帆、神楽ゆら同名VTuber、SDJS390三位的快取標題/正文異名，均未作跨人合併。梨音未確定日文名，保持原始事實。
-- 只補中性人物資料；未新增情色文案、私人資料、推估值或年齡。神楽ゆら同名搜尋中有17歲VTuber設定，未使用該資料，未修改相關作品文案。
+最後一批實際為 **28 人**。逐人研究覆蓋 28 人，不代表 28 人全部有新資料。相對本輪固定基線 `e514658b`，原缺 137 目標格，先前補 24 格，本次補 27 格，累計補 **51 格／18 人**，剩 **86 格／18 人**。七項目標共 196 格，目前完整 110 格。來源等級校正另有 6 人 29 格，僅追加 A 並保留舊 B 條目，不算新增目標格。
 
-## 尚缺與實查狀態
+本次實改 15 人 27 格。原有 source values／URL／異說及 gradefix 的所有舊物件逐筆比對 `10ed73de`，113 筆舊 fact 物件全部逐筆相等保留。作品正文、標題、URL、官方數字、圖片、連結及排除清單未修改。
 
-以下為7項目標欄（生日、身高、B/W/H、罩杯、出道作品）精確剩餘；原有其他擴充欄不列入。已有首輪來源保留於原批回報；本輪DB查詢的404/空欄如實列示，不聲稱已窮盡所有網路。
+## 查找覆蓋與限制
 
-- 星乃菜穂（54764）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%98%9F%E4%B9%83%E8%8F%9C%E7%A9%82/，404，未取得可核對同名頁。
-- 永塚紗耶（54804）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%B0%B8%E5%A1%9A%E7%B4%97%E8%80%B6/，404，未取得可核對同名頁。
-- 喜多美あいり（54805）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm。本輪查 https://db.avjoho.com/%E5%96%9C%E5%A4%9A%E7%BE%8E%E3%81%82%E3%81%84%E3%82%8A/，200，同名頁未列所缺欄。
-- 香椎もか（54819）：debut_work、birth_date、bust_cm、waist_cm、hip_cm。本輪查 https://db.avjoho.com/%E9%A6%99%E6%A4%8E%E3%82%82%E3%81%8B/，200，同名頁未列所缺欄。
-- 大原伶菜（54821）：debut_work、birth_date、bust_cm、waist_cm、hip_cm。本輪查 https://db.avjoho.com/%E5%A4%A7%E5%8E%9F%E4%BC%B6%E8%8F%9C/，200，同名頁未列所缺欄。
-- 今井なつめ（54824）：debut_work、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E4%BB%8A%E4%BA%95%E3%81%AA%E3%81%A4%E3%82%81/，200，同名頁未列所缺欄。
-- 樹ノ宮怜衣（54845）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%A8%B9%E3%83%8E%E5%AE%AE%E6%80%9C%E8%A1%A3/，404，未取得可核對同名頁。
-- 神楽ゆら（54853）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E7%A5%9E%E6%A5%BD%E3%82%86%E3%82%89/，404，未取得可核對同名頁。
-- 沢城美優（54867）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%B2%A2%E5%9F%8E%E7%BE%8E%E5%84%AA/，404，未取得可核對同名頁。
-- 國元優華（54868）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E5%9C%8B%E5%85%83%E5%84%AA%E8%8F%AF/，404，未取得可核對同名頁。
-- 竹谷瑠花（54869）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E7%AB%B9%E8%B0%B7%E7%91%A0%E8%8A%B1/，404，未取得可核對同名頁。
-- 南えな（54871）：debut_work。本輪查 https://db.avjoho.com/%E5%8D%97%E3%81%88%E3%81%AA/，200，同名頁未列所缺欄。
-- 渡会日菜（54872）：birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%B8%A1%E4%BC%9A%E6%97%A5%E8%8F%9C/，200，同名頁未列所缺欄。
-- 夏目琴理（54877）：debut_work。另依上述官方/人物映射來源查核。
-- 西条ありさ（54878）：debut_work、birth_date。本輪查 https://db.avjoho.com/%E8%A5%BF%E6%9D%A1%E3%81%82%E3%82%8A%E3%81%95/，200，同名頁未列所缺欄。
-- 愛（5493）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%84%9B/，200，同名頁未列所缺欄。
-- 高瀨里奈（5639）：debut_work。本輪查 https://db.avjoho.com/%E9%AB%98%E7%80%A8%E9%87%8C%E5%A5%88/，404，未取得可核對同名頁。
-- 橫山夏希（565）：debut_work、birth_date、waist_cm。本輪查 https://db.avjoho.com/%E6%A9%AB%E5%B1%B1%E5%A4%8F%E5%B8%8C/，404，未取得可核對同名頁。
-- 梨音（6418）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E6%A2%A8%E9%9F%B3/，404，未取得可核對同名頁。
-- 阿當真子（6713）：debut_work、birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup。本輪查 https://db.avjoho.com/%E9%98%BF%E7%95%B6%E7%9C%9F%E5%AD%90/，404，未取得可核對同名頁。
-- 篠田優（75）：debut_work。本輪查 https://db.avjoho.com/%E7%AF%A0%E7%94%B0%E5%84%AA/，404，未取得可核對同名頁。
-- 仲村美羽（8297）：debut_work、birth_date。本輪查 https://db.avjoho.com/%E4%BB%B2%E6%9D%91%E7%BE%8E%E7%BE%BD/，404，未取得可核對同名頁。
-- 鈴村愛里（892）：debut_work。另依上述官方/人物映射來源查核。
-- 風間由美（90）：debut_work。另依上述官方/人物映射來源查核。
-- 夢乃愛華（926）：debut_work。本輪查 https://db.avjoho.com/%E5%A4%A2%E4%B9%83%E6%84%9B%E8%8F%AF/，404，未取得可核對同名頁。
-- 白石茉莉奈（957）：debut_work。本輪查 https://db.avjoho.com/%E7%99%BD%E7%9F%B3%E8%8C%89%E8%8E%89%E5%A5%88/，200，同名頁未列所缺欄。
+逐人來源紀錄共 132 次：讀到頁面 81、只有搜尋摘要 16、未能讀取 35。每人嘗試 3–7 個不同主機；未讀到的頁面不當作確認未刊。完整 URL、日期、讀取狀態、可見內容、未解欄位與後續方向見 source-review.json。候選匯入不等於逐頁研究；本報告只對這次列出的實查紀錄負責。
 
-## 自查與驗證
+保留空白的原因包括官方／公開頁未列值、無法讀取、同名身份不能確認、只有作品表而無首次明示、移籍首作與最初出道不明。生日沒有從年齡推算。大原伶菜生日已採公開月日 10-30，生年未知另列 1 人；不產生 JSON-LD birthDate。身份風險：神楽ゆら同名未成年 VTuber 不採；樹ノ宮怜衣與森あやみ不合併；永塚紗耶與佐野秋帆不合併；SDJS-390 三人的變動快取不交叉帶值；梨音不猜日文名。
 
-三遍重讀：先核原始ID與日文藝名映射，再讀逐格來源及差異，最後核報告與未補清單。反推五項：①夢乃生日誤配已以PDF人物名排除；②篠田不同尺寸保留variant；③出道DVD與配信日分開；④同名/異名不作猜測合併；⑤生日不推算年齡、罩杯不把下胸圍混入。
+## 本次採納
 
-`npm run validate`、`npm run lastmod:test`、`git diff --check` 交付前全部通過；CI以PR最新head為準，仍有欠欄故保持草稿。每頁main→新版可見中文字詳見同目錄`next2-I2-batch40-cjk.json`，新增資料不減正文。
+| ID | 人物 | 欄位 | 採納值 | 等級 |
+|---|---|---|---|---|
+| 54805 | 喜多美あいり | debut_work | ROE-522 | A |
+| 54819 | 香椎もか | debut_work | KUSE-045 | C |
+| 54819 | 香椎もか | bust_cm | 96 | C |
+| 54819 | 香椎もか | waist_cm | 56 | C |
+| 54819 | 香椎もか | hip_cm | 89 | C |
+| 54821 | 大原伶菜 | debut_work | IDPC-001（日本出道） | A |
+| 54824 | 今井なつめ | debut_work | CAWB-077 | A |
+| 54845 | 樹ノ宮怜衣 | debut_work | FAYS-018 | C |
+| 54871 | 南えな | debut_work | SDAM-186 | A |
+| 54877 | 夏目琴理 | debut_work | EBWH-392 | A |
+| 54878 | 西条ありさ | debut_work | PPPE-459 | A |
+| 565 | 橫山夏希 | birth_date | 1991-12-25 | C |
+| 565 | 橫山夏希 | waist_cm | 65 | C |
+| 6713 | 阿當真子 | birth_date | 1981-05-15 | A |
+| 6713 | 阿當真子 | height_cm | 163 | A |
+| 6713 | 阿當真子 | bust_cm | 86 | A |
+| 6713 | 阿當真子 | waist_cm | 58 | A |
+| 6713 | 阿當真子 | hip_cm | 86 | A |
+| 6713 | 阿當真子 | cup | G | C |
+| 6713 | 阿當真子 | debut_work | 現役レースクイーン★萌 Go!Go!…オーディション編 | C |
+| 75 | 篠田優 | debut_work | SEK-003 | C |
+| 8297 | 仲村美羽 | birth_date | 1991-03-14 | C |
+| 8297 | 仲村美羽 | debut_work | TEK-092 | A |
+| 892 | 鈴村愛里 | debut_work | EDD-218 | C |
+| 926 | 夢乃愛華 | debut_work | SOE-927 | A |
+| 957 | 白石茉莉奈 | debut_work | STAR-444 | C |
+| 54821 | 大原伶菜 | birth_date | 10-30 | C |
+
+出道僅存中性品番／節錄：IDPC-001 限日本出道；CAWB-077 為標準版，078 為特典版；樹ノ宮怜衣限該署名首作；合沢萌採首次 h.m.p 記載，與後續 MAXING 移籍首作分開。DVD、配信日期分列於來源註記；未確定日期的品番也先收錄。
+
+## 剩餘欄位與網站
+
+| ID | 人物 | 剩餘欄位 | 本次嘗試網站（各 URL／狀態見 JSON） |
+|---|---|---|---|
+| 54764 | 星乃菜穂 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.dmm.co.jp、all-about-av-actresses.com、avsagashi.com、seesaawiki.jp |
+| 54782 | 奏たまき | 無 | www.ys-entertainment.jp、moodyz.com、gamoblog.net、namaezukan.com |
+| 54801 | 桐谷エマ | 無 | s1s1s1.com、joyu-lab.jp、www.jp-av-lover.net、namaezukan.com、voice-avi.com |
+| 54804 | 永塚紗耶 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | video.dmm.co.jp、www.suruga-ya.jp、avbom.co.kr、seesaawiki.jp、db.avjoho.com |
+| 54805 | 喜多美あいり | birth_date、height_cm、bust_cm、waist_cm、hip_cm | madonna-av.com、db.avjoho.com、avsrch.com、shukanoshi.com、www.cscsh.com |
+| 54819 | 香椎もか | birth_date | video.dmm.co.jp、www.dmm.co.jp、db.avjoho.com、www.cscsh.com、findherav.com |
+| 54821 | 大原伶菜 | bust_cm、waist_cm、hip_cm | ideapocket.com、voice-avi.com、joyu-lab.jp |
+| 54824 | 今井なつめ | height_cm、bust_cm、waist_cm、hip_cm、cup | kawaiikawaii.jp、www.ys-entertainment.jp、www.jp-av-lover.net、www.videofanz.com、all-about-av-actresses.com |
+| 54845 | 樹ノ宮怜衣 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup | video.dmm.co.jp、avjoyuguide.com、avcolle.com、seesaawiki.jp、db.avjoho.com |
+| 54853 | 神楽ゆら | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.dmm.co.jp、www.dbjav.com、unifi.rp-l.com、vtuber.official.jp |
+| 54867 | 沢城美優 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.dmm.co.jp、video.dmm.co.jp、seesaawiki.jp、dougadb.com |
+| 54868 | 國元優華 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.dmm.co.jp、video.dmm.co.jp、seesaawiki.jp、actress-file.com |
+| 54869 | 竹谷瑠花 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.dmm.co.jp、video.dmm.co.jp、seesaawiki.jp、unifi.rp-l.com |
+| 54871 | 南えな | 無 | actenter.com、sod-select.com、voice-avi.com、joyu-lab.jp |
+| 54872 | 渡会日菜 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup | sod-select.com、xcity.jp、db.avjoho.com |
+| 54877 | 夏目琴理 | 無 | av-e-body.com、joyu-lab.jp、voice-avi.com |
+| 54878 | 西条ありさ | birth_date | oppai-av.com、av.nanitalk.com、db.avjoho.com、www.cscsh.com |
+| 5493 | 愛 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.giga-web.jp、video.dmm.co.jp、cc18.tv、db.avjoho.com、seesaawiki.jp |
+| 5639 | 高瀨里奈 | debut_work | moodyz.com、www.dmm.co.jp、www.taxiu.net、hito-tsunagi.jp、www.allcinema.net |
+| 565 | 橫山夏希 | debut_work | findherav.com、www.theidolbase.com、www.weikezhibo.com、www.a-up.info、tktktkooo.livedoor.blog、d.namu.moe |
+| 6418 | 梨音 | birth_date、height_cm、bust_cm、waist_cm、hip_cm、cup、debut_work | www.heyzo.com、video.dmm.co.jp、cc18.tv、db.avjoho.com、seesaawiki.jp |
+| 6713 | 阿當真子 | 無 | attackers.net、www.dmm.co.jp、avsagashi.com、ja.everybodywiki.com |
+| 75 | 篠田優 | 無 | kawaiikawaii.jp、hitomissav.com、zh.wikipedia.org、www.avfzk.com |
+| 8297 | 仲村美羽 | 無 | www.t-powers.co.jp、www.mutekimuteki.com、s1s1s1.com、eiga.com、zh.wikipedia.org、av-deep-guide.com、www.suruga-ya.jp |
+| 892 | 鈴村愛里 | 無 | official.nax-pro.com、www.mgstage.com、avdbs.blogspot.com、zh.wikipedia.org、blog.kskjapan-store.com |
+| 90 | 風間由美 | debut_work | kazamayumi.com、greenfunding.jp、av-deep-guide.com、zh.wikipedia.org |
+| 926 | 夢乃愛華 | 無 | moodyz.com、s1s1s1.com、joyu-lab.jp、av-deep-guide.com |
+| 957 | 白石茉莉奈 | 無 | attackers.net、sakaba.sod.co.jp、av-deep-guide.com、zh.wikipedia.org、cinema.eiga.com |
+
+## 三讀與反向查核
+
+1. 對照兩輪工單與最新資料規則：28 人覆蓋、保留舊來源、只補缺格；沒有縮小驗證、改排除或操作其他 PR。
+2. 重讀本次 15 份人物補充與逐人未解紀錄：確認顯示藝名、source facts 分離，未寫露骨敘述或私人資料。
+3. 數值／日期／名字逐條對來源記錄；新增官方片商採 A，公開庫採 C 並標網路公開資料整理，異說有 URL。
+
+反查五處：橫山生日同頁舊欄 1992 與正文更正 1991 分開保留；香椎頁面年齡推算的生年拒用；合沢萌由公開藝名與演藝歷史確認同人且不把移籍當首次；今井 CAWB-077／078 版本分清；大原 IDPC-001 不宣稱全球首次出道。官方 CAWB-077、EBWH-392、PPPE-459、SOE-927 及 ROE-522／IDPC-001 原頁另查。
+
+## 驗證與交付
+
+- 完整 `npm run validate`：最終全量通過（最後 MM-DD 變更之後重跑），exit 0。
+- `node --test tests/data-completeness.test.mjs`：9／9 通過；加 public-profile 共 16／16 通過。
+- `npm run lastmod:test`、`git diff --check`：10／10 通過；diff check 通過。
+- 可見中文字對 main：28 人逐頁紀錄，負差 0 頁；作品正文與其他區塊未改。
+- CI／Cloudflare：待此輪 head 推送後確認；不沿用 gradefix 舊 head 的綠燈。
+- 預覽／正式站截圖：依 review-checklist 由審查端自行做；建議抽查 6713、565、54821、54824、957 手機 390 與桌面 1200 的欄位、異說、來源連結。未合併，沒有宣稱已上線。
+- 推送後立即移除工作副本並 prune；最終報告更新 PR head 與 CI。
