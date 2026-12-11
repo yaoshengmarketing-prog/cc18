@@ -1,6 +1,6 @@
 # F33：七篇官方系列未列作品的比較段修補（2026-12-11）
 
-草稿 PR：待建立；分支 `codex/next-f-series-batch33-20261211`。只供站主整批審閱，不合併、不上線。本批與另一執行者互斥，只改 CEMD-453、DLDSS-578、DNJR-001、DSJH-022、DSOD-052、FNS-268、FNS-269；每批少於 60 頁。
+草稿 PR：[F33 #423](https://github.com/yaoshengmarketing-prog/cc18/pull/423)；分支 `codex/next-f-series-batch33-20261211`。只供站主整批審閱，不合併、不上線。本批與另一執行者互斥，只改 CEMD-453、DLDSS-578、DNJR-001、DSJH-022、DSOD-052、FNS-268、FNS-269；每批少於 60 頁。
 
 ## 逐頁結果
 
