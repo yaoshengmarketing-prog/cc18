@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:753f437fd48b620465b06db94b149999c29568c938b6adff87b2622c1048217b",
-  "source_generated_at": "2026-12-11T03:24:11.477Z",
+  "source_revision": "sha256:e8ba32d4d33bcbe4d7fecad51f0c81c35e44aef13307e71172db6bb80f576df9",
+  "source_generated_at": "2026-12-11T05:50:43.062Z",
   "counts": {
-    "movies": 922,
-    "performers": 514,
+    "movies": 923,
+    "performers": 515,
     "excluded_formal_drafts": 1,
     "excluded_demos": 1
   },
@@ -5460,6 +5460,17 @@
       ]
     },
     {
+      "stable_actor_id": "cc18.tv:actor:44219",
+      "display_name": "葉月保奈美",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "葉月保奈美",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:HDKA-337"
+      ]
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:43518",
       "display_name": "葉月真由",
       "display_name_zh_tw": null,
@@ -6658,6 +6669,45 @@
         "article_title": "從約會安排到竊盜指控，這部作品怎麼選",
         "display_short_title": "竊盜指控下的約會",
         "slug": "vrnc-116"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:HDKA-337",
+        "source_cover": "https://cc18.tv/preview/80/b/cec6tJ7p6bb-800.jpg?v=1796956709",
+        "title": "全裸社交舞教練",
+        "catalog_code": "HDKA-337",
+        "release_date": "2026-12-10",
+        "date_source": "source_record",
+        "source_release_date": "2026-12-10",
+        "performers": [
+          "葉月保奈美"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/hdka-337/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:44219"
+      ],
+      "search": {
+        "source_title": "全裸社交舞教練 葉月保奈美",
+        "source_tags": [
+          "AV女優片",
+          "720p"
+        ],
+        "article_title": "社交舞授課設定，能回答哪些選片問題？",
+        "display_short_title": "全裸社交舞教練",
+        "slug": "hdka-337"
       }
     },
     {
