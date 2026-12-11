@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "HMN-927",
+  "checked_at": "2026-12-11T10:48:24.694Z",
+  "review_sha256": "5b264a60a71adbd93695de514f0bde9b6e0484f6c57c15540a588068c5b800c6",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
