@@ -1,24 +1,81 @@
 {
   "schema_version": 1,
   "id": "SNOS-342",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-11",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "S1 NO.1 STYLE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=snos00342",
+    "checked_at": "2026-12-11"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=snos00342",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-11",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "S1 官方作品頁",
+      "url": "https://s1s1s1.com/works/detail/SNOS342",
+      "checked_at": "2026-12-11",
+      "opened": true
+    },
+    {
+      "label": "S1 官方女優頁",
+      "url": "https://s1s1s1.com/actress/detail/841811",
+      "checked_at": "2026-12-11",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos342/",
+      "checked_at": "2026-12-11",
+      "opened": false,
+      "listed_on": "https://s1s1s1.com/works/detail/SNOS342",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos342/",
+      "checked_at": "2026-12-11",
+      "opened": false,
+      "listed_on": "https://s1s1s1.com/works/detail/SNOS342",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=VZAeEMX553&cat=19",
+      "checked_at": "2026-12-11",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "snos00342",
-    "distribution_start": "2026-09-04",
-    "official_release": "2026-09-08",
-    "minutes": 150,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=snos00342",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-11"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-11"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "SNOS-392",
+      "title": "婚約與前任重逢，怎麼和 M 覺醒題材選",
+      "path": "/works/snos-392/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-11"
   }
 }
