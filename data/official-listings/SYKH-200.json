@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "id": "SYKH-200",
+  "checked_at": "2026-12-11",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=sykh00200",
+      "checked_at": "2026-12-11",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=647dDE5OR1Q&cat=19",
+      "checked_at": "2026-12-11",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-11"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-11"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "BBAN-613",
+      "title": "瑠花想交男朋友，聯誼卻走向另一種情境",
+      "path": "/works/bban-613/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "CEAD-763",
+      "title": "CEAD-763｜七組女性的雙人企劃合輯",
+      "path": "/works/cead-763/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "DLDSS-572",
+      "title": "同一段上班時間，婚姻距離從何而來",
+      "path": "/works/dldss-572/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "FCDSS-117",
+      "title": "FCDSS-117｜運動制服主題總集篇選片評析",
+      "path": "/works/fcdss-117/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "NACT-185",
+      "title": "NACT-185｜人妻赴約的角色前提",
+      "path": "/works/nact-185/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "NACT-200",
+      "title": "NACT-200｜三名部下為什麼設局？從職場怨恨看女課長的下剋上",
+      "path": "/works/nact-200/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "NGOD-362",
+      "title": "NGOD-362｜房價便宜之後，夫妻要面對怎樣的鄰里？",
+      "path": "/works/ngod-362/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "SPSF-71",
+      "title": "戰隊同伴受制後，抵抗還能如何延續？",
+      "path": "/works/spsf-71/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-11"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-11"
+  }
+}
