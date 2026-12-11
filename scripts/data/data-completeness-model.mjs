@@ -42,6 +42,13 @@ export const urlHost = (url) => URL.canParse(url) && /^https?:\/\//i.test(url) ?
 export const fanza = (url) => /(^|\.)(dmm\.co\.jp|fanza\.jp)$/i.test(urlHost(url));
 const studioDomains = new Set(Object.values(STUDIOS).map(({url}) => urlHost(typeof url === 'function' ? url('TEST-001') : url)).filter(Boolean));
 const agencyDomains = /(^|\.)(cmore\.jp|t-powers\.co\.jp|arm-p\.com|mines-pro\.jp|8man\.jp|all-promotion\.com|life-promotion\.com|wish-promotion\.jp|botan-pro\.com|linx\.live|modelz\.tv|nax-pro\.com|lightpro\.jp|style-1\.jp|alive-pro\.tokyo|listarpro\.com|krone-web\.jp|hanaya-project\.co\.jp|actenter\.com|startup0701\.net|ys-entertainment\.jp)$/i;
+const officialProfilePaths = new Map([
+  ['actentertainment.jp', /^\/syuka-katayose\/?$/],
+  ['capsule.bz', /^\/model\/[\w-]+\/?$/],
+  ['hime.style', /^\/actress\/[\w-]+\/?$/],
+  ['i-dol.tv', /^\/idol\/detail\/\d+\/?$/],
+]);
+const studioProfileDomains = new Set([...studioDomains].map((host) => host.replace(/^www\./, '')));
 const performerPlatforms = /(^|\.)(x\.com|instagram\.com|ameblo\.jp|twitcasting\.tv|miss\.co\.jp)$/i;
 export const legacyGrade = (url) => {
   const host = urlHost(url);
@@ -59,9 +66,15 @@ export const fact = (value, source) => ({
 export const PUBLIC_WEB_ATTRIBUTION = '網路公開資料整理';
 export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
-export const isOfficialPrivateFactSource = (entry) =>
-  agencyDomains.test(urlHost(entry.source_url))
-  || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
+export const isOfficialPrivateFactSource = (entry) => {
+  const host = urlHost(entry.source_url);
+  const path = host ? new URL(entry.source_url).pathname : '';
+  const profileHost = host.replace(/^www\./, '');
+  return agencyDomains.test(host)
+    || officialProfilePaths.get(profileHost)?.test(path)
+    || (studioProfileDomains.has(profileHost) && /^\/actress\/detail\/\d+\/?$/.test(path))
+    || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
+};
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
   && validDate(entry.verified_at) && allowedGrades.includes(entry.source_grade)
