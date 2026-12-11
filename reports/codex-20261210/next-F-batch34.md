@@ -1,6 +1,6 @@
 # F34 官方有列系列作品比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch34-20261211`；僅供審查，不合併。本包限定 FNS-271、DSOD-112、MNGS-079、SAME-230 四篇。
+草稿 PR：[F34 #424](https://github.com/yaoshengmarketing-prog/cc18/pull/424)；分支 `codex/next-f-series-batch34-20261211`；僅供審查，不合併。本包限定 FNS-271、DSOD-112、MNGS-079、SAME-230 四篇。
 
 ## 逐頁核對
 
