@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-471",
+  "review_sha256": "270e160acfbbf0edf14207ffc5a7f075af9f4918a25a52536418db571ad5930b",
+  "selected_thesis": "本作公開設定以成年職場女性的工作狀態與下班後生活作對照；想按人物生活情境選淺野心作品，可與視角企劃或關係劇區分。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "以為是工作幹勁十足",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "以為是工作幹勁十足",
+    "editorial_judgment": "比較同演員三部已發布評析的公開設定，說明職場生活、近距離視角與關係衝突各適合哪種選片需求。",
+    "source_keywords": [
+      "淺野心",
+      "以為是工作幹勁十足",
+      "美少女設定",
+      "紀錄片形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方原題與來源快照均以成年職場女性的工作及下班後生活作為本作設定。",
+      "supports": "本作可按職場與私人生活反差辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品快照將 SNOS-360 的重點放在近距離視角與 ASMR，將 SNOS-399 的重點放在伴侶關係及前輩介入。",
+      "supports": "三部同演員作品可依公開設定作具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列官方發售日、DVD 版片長及導演；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期類型和片長版本應分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁的系列欄未列；已提供的 FANZA 核對紀錄沒有評分或章節資料。",
+      "supports": "不建立官方系列、前後作、評價或影片分段的結論。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、節奏或演出品質。",
+    "未將相近番號或同演員關係推定為官方系列及前後作。",
+    "未將來源檔日期改稱為官方配信開始日。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未補造評分與章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
