@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SDMUA-099",
+  "review_sha256": "10103a727d135bcb8b1cfd2db410fd82e644bdd517f7b153d316e8e186970248",
+  "selected_thesis": "本作以男友疏忽同居伴侶、父親介入兩人關係為公開設定；同演員的 SDMF-054 則以兄妹關係與男友引發的占有衝突為起點。兩部的選片差異在人物關係，而非可由文案推定的成片表現。",
+  "title_basis": {
+    "performer": "南あいり",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "南あいり",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "岳父管理計畫",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "南あいり",
+    "presentation_feature": "岳父管理計畫",
+    "editorial_judgment": "以公開簡介核對人物關係，區分同居伴侶遭男友父親介入，與兄妹關係中的占有衝突。",
+    "source_keywords": [
+      "南あいり",
+      "岳父管理計畫",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載男友沉迷遊戲、把同居女友當作家務勞動者，父親以監視及「管理計畫」介入。",
+      "supports": "本作的選片重點是失衡的同居關係與父親介入。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDMF-054 的關聯作品快照以兄妹關係及妹妹已有男友後的占有衝突為起點。",
+      "supports": "兩部雖同由南あいり演出，人物關係與衝突起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日、官方配信開始日、配信版片長、導演與未列系列的狀態。",
+      "supports": "日期與版本資料須分別呈現，不能從番號推定系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的「南愛莉」升為人物主要名稱。",
+    "不推定父親介入後的實際畫面、台詞、演出效果或故事結局。",
+    "不以番號或相近題材推定官方系列及前後作。",
+    "不將來源檔日期改稱為官方配信開始日，也不補寫未核對的 DVD 或 Blu-ray 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
