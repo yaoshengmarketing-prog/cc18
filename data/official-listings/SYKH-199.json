@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "SYKH-199",
+  "checked_at": "2026-12-10",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=sykh00199",
+      "checked_at": "2026-12-10",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=BCelv828G1n&cat=19",
+      "checked_at": "2026-12-10",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-10"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-10"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "AARM-366",
+      "title": "AARM-366｜五位演員的單一主題企劃",
+      "path": "/works/aarm-366/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "BBAN-601",
+      "title": "BBAN-601 桃瀨日葵｜女性伴侶的主從關係選片評析",
+      "path": "/works/bban-601/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "LOL-249",
+      "title": "相近的藥物設定，人物架構有何不同？",
+      "path": "/works/lol-249/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MDBK-432",
+      "title": "四人褲襪企劃，怎麼和北岡果林的劇情作品選？",
+      "path": "/works/mdbk-432/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MKON-148",
+      "title": "MKON-148｜妹妹與朋友把哥哥當作懲罰對象",
+      "path": "/works/mkon-148/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "MRSS-192",
+      "title": "MRSS-192｜誤送包裹引出快遞員的反覆侵擾",
+      "path": "/works/mrss-192/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "NLD-034",
+      "title": "NLD-034 月野霞｜反向搭訕企劃選片評析",
+      "path": "/works/nld-034/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "PRED-896",
+      "title": "女友先設界線，再改變態度的設定怎麼選",
+      "path": "/works/pred-896/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "PRIAN-058",
+      "title": "PRIAN-058 月野かすみ｜避暑地的大姊姊形象企劃",
+      "path": "/works/prian-058/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "SDDE-771",
+      "title": "SDDE-771｜一張訂單啟動的架空控制流程",
+      "path": "/works/sdde-771/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "UMD-1017",
+      "title": "UMD-1017｜三段鄰近生活圈的人妻故事",
+      "path": "/works/umd-1017/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-10"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-10"
+  }
+}

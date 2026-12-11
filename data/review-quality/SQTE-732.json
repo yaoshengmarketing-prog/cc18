@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-732",
+  "review_sha256": "5699c75dbac78527c6e4cd209c32e6877dd778817ad2f99767afe42712fb93ac",
+  "selected_thesis": "本作的公開簡介以逢澤美優、虹村由美共同參與及兩人主導的安排為選片線索；SQTE-738 則從單人按摩服務關係出發，兩者適合不同的題材偏好。",
+  "title_basis": {
+    "performer": "逢澤美優、虹村ゆみ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "金玉からっぽにしてあげる",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "虹村ゆみ",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢澤美優",
+    "presentation_feature": "金玉からっぽにしてあげる",
+    "editorial_judgment": "以參與人數和人物關係為準，比較本作的雙人共同主導設定與逢澤美優其他已發布評析中的單人角色企劃。",
+    "source_keywords": [
+      "逢澤美優",
+      "金玉からっぽにしてあげる",
+      "虹村ゆみ",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔列逢澤美優與虹村ゆみ共同出演；核准繁中顯示名為虹村由美。",
+      "supports": "本作以兩位演員共同參與為主要辨識點，正文統一使用核准顯示名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以兩人邀約熟人、共同主導互動為企劃前提。",
+      "supports": "適合偏好雙人共同參與設定的讀者；不能據文案推論實際呈現品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SQTE-738 的已提供快照以新人按摩師與客人的服務關係為設定。",
+      "supports": "兩部同由逢澤美優演出，但人物安排不同，可據此選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日為 2026-11-17、官方配信開始日為 2026-11-14，配信版片長為 102 分鐘。",
+      "supports": "官方日期須分列；片長只標示已核對的配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱為官方配信開始日，即使兩者日期相同。",
+    "未推定 DVD 或 Blu-ray 片長、導演、系列前後作與官方章節安排。",
+    "未把來源文案當成已觀看畫面、演員表現或成片品質的證據。",
+    "未補寫 FANZA 評價分數、評論或未提供的片商官網連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-09T16:00:00.000Z"
+}
