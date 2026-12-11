@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "OAE-321",
+  "review_sha256": "13f83ebfb4f149c3de5eb0f8b58516fc1412903d07ad66c9b96a2ec430ae24de",
+  "selected_thesis": "來源簡介把いち花的個人形象、光影與姿態列為主軸，沒有提供可比較的人物關係劇情；本作較適合按單人形象企劃挑選。",
+  "title_basis": {
+    "performer": "いち花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "いち花",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "裸神",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "いち花",
+    "presentation_feature": "裸神",
+    "editorial_judgment": "回答讀者能否依公開資料把本作辨認為單人形象企劃，同時釐清日期、片長與系列資料的範圍。",
+    "source_keywords": [
+      "いち花",
+      "裸神",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "提供的 OAE-321 來源檔快照",
+      "supports": "來源簡介集中描述いち花的個人形象、姿態與光影；標籤列有「印象寫真」，但簡介沒有交代明確的人物關係或故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 核對的 FANZA 公開前端資料",
+      "supports": "官方發售日為 2026-11-24、官方配信開始日為 2026-11-20、配信版片長為 113 分鐘；導演為青野ゆうき，系列為裸神，官方日文演員名為いち花。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 的本站已發布評析掃描結果",
+      "supports": "目前沒有其他已發布的同演員評析頁可供站內作品比較；現有材料也未確認本作的前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 的官方資料與連結摘要",
+      "supports": "FANZA 評價分數、官方章節表、廠牌作品頁、DVD 商品連結及女優官方 X 均尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介的外貌讚語寫成演出或成片品質評價。",
+    "未由「印象寫真」或畫質標籤推定實際段落、鏡位及版本規格。",
+    "未將來源標題中的「一花」升為主要人物名稱，亦未由假名推定漢字。",
+    "未依系列名稱或品番推定前作、後作及系列順序。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
