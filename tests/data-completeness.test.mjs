@@ -36,6 +36,16 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('official maker biography paths pass while product pages and lookalike hosts fail', () => {
+  const record = url => ({...work, facts: {height_cm: [{...source, value: 150, source_url: url}]}});
+  for (const url of ['https://moodyz.com/index.php/actress/detail/833557', 'https://static.prestige-av.com/special/newface/seo_rin_20240705/pc/index.html']) {
+    assert.deepEqual(validateSupplement(record(url), work.id, performerFields), []);
+  }
+  for (const url of ['https://moodyz.com/works/detail/MIDE001', 'https://moodyz.com.example.com/actress/detail/1', 'https://static.prestige-av.com.example.com/special/newface/x/pc/index.html', 'https://static.prestige-av.com/goods/index.html']) {
+    assert.ok(validateSupplement(record(url), work.id, performerFields).length);
+  }
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
