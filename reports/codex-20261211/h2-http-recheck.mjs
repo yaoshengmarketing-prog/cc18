@@ -25,7 +25,8 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 function save() {
   result.updatedAt = new Date().toISOString();
   result.complete = result.results.filter(row => row.complete).length === candidates.length;
-  fs.writeFileSync(output, `${JSON.stringify(result, null, 2)}\n`);
+  fs.writeFileSync(`${output}.next`, `${JSON.stringify(result, null, 2)}\n`);
+  fs.renameSync(`${output}.next`, output);
 }
 function classify(attempts) {
   const last = attempts.at(-1);
@@ -69,7 +70,7 @@ async function check(url, attempt) {
 }
 const groups = Object.groupBy(candidates, row => new URL(row.url).hostname);
 await Promise.all(Object.entries(groups).map(async ([host, urls]) => {
-  let lastStart = 0;
+  let lastStart = Math.max(0, ...urls.flatMap(row => (known.get(row.url)?.attempts || []).map(attempt => Date.parse(attempt.checkedAt))));
   // Retry after all other URLs on this host, giving servers a long cooldown.
   for (let attempt = 1; attempt <= 3; attempt++) {
     for (const original of urls) {
