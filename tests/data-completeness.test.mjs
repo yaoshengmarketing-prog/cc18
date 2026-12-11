@@ -36,6 +36,26 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('allows measurements from official studio profile paths only', () => {
+  const validateMeasurement = (source_url) => validateSupplement({
+    schema_version: 1,
+    id: work.id,
+    facts: {height_cm: [{...source, source_url, value: 153}]},
+  }, work.id, performerFields);
+  assert.deepEqual(validateMeasurement('https://s1s1s1.com/actress/detail/840696'), []);
+  assert.deepEqual(validateMeasurement('https://www.mutekimuteki.com/actress/detail/1092091/'), []);
+  assert.deepEqual(validateMeasurement('https://faleno.jp/top/actress/sonoka_misaki/'), []);
+  assert.deepEqual(validateMeasurement('https://actentertainment.jp/iori-kano/'), []);
+  for (const url of [
+    'https://s1s1s1.com/works/detail/SONE172',
+    'https://s1s1s1.com/actress/detail/840696/works',
+    'https://s1s1s1.com.example.org/actress/detail/840696',
+    'https://faleno.jp/top/works/fns119/',
+    'https://actentertainment.jp/iori-kano/works/',
+    'https://actentertainment.jp.example.org/iori-kano/',
+  ]) assert.ok(validateMeasurement(url).includes('height_cm'), url);
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
