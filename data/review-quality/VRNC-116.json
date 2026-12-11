@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "VRNC-116",
+  "review_sha256": "12f301f6e47c8d0bca85029d94e1665072c035e634ddfc85aefe8e1b6cd4a398",
+  "selected_thesis": "來源簡介的辨識點，是以約會作為調查安排，隨後轉向竊盜指控與強制對峙；讀者應按這項情境取捨，不能把宣傳敘述當成已證實的事件或成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "竊盜援交女子雪",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "竊盜援交女子雪",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "區分宣傳簡介中的竊盜指控與可核實的官方資料，讓讀者按強制對峙題材及資料缺口選片。",
+    "source_keywords": [
+      "竊盜援交女子雪",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述網路約會安排、翻找包內物品的指控，以及隱藏攝影機與後續強制情境。",
+      "supports": "選片判斷應聚焦於指控和權力不對等的對峙，而非單純約會。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員来栖唯希、片商 VERONICA、系列 YONAOSHI，以及官方發售與配信資料。",
+      "supports": "作品身分、日期類型與配信版資料可分別標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他已發布的同演員評析頁；官方章節、評分及評論尚無紀錄。",
+      "supports": "目前無從建立同演員作品比較，也無法提供章節或口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介的竊盜指控寫成已證實的真實事件。",
+    "未推論演員經歷、成片品質、實際畫面或台詞。",
+    "未以番號或系列名稱推定前後作。",
+    "未將來源標題中的「雪」升為演員主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
