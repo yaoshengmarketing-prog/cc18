@@ -1,6 +1,6 @@
 # I 第 26 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 22 人、補 124 格；仍缺 86 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
+狀態：30 題共 210 格，主線原缺 210 格。本包核實 23 人、補 130 格；仍缺 80 格，[草稿 PR #379](https://github.com/yaoshengmarketing-prog/cc18/pull/379)，上一 head 的兩項 CI 成功；本次更新待 CI。未合併。
 
 - 百田光希（28929）：[LIGHT 官方人物頁](https://lightpro.jp/talent/momotamitsuki.html)列生日 2002-08-25、身高 166、B100/W57/H89、J 罩杯。
 - 河北彩花（34284）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/kawakitasaika/)列生日 1999-04-24、身高 169、B87/W57/H86、E 罩杯。
@@ -26,6 +26,8 @@
 
 - 百永さりな（29933）：[NAX 官方人物頁](https://official.nax-pro.com/model/172)列生日 1996-12-12、身高 160、B90/W56/H85、J 罩杯。出道作未見可共同核對番號及日期版本，故留空。
 
-本 PR 改動 22 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia、LIGHT、LINX、T-POWERS 與 ACT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
+- 由衣陽菜（37276）：[非官方公開資料頁](https://shuninnavi.com/yui-hina/)列生日 2004-05-05、身高 167、B88/W59/H85、F 罩杯；六格逐格標「網路公開資料整理」。該頁連至 FALENO 官方人物頁，但本次讀取官方頁失敗，故不升級來源等級；[另一公開頁](https://www.cscsh.com/wh/539546.html)列同值。某些同名資料庫記不同出生年與身高，可能是人物混淆，未採。出道作仍需片商番號與日期版本共同核對。
+
+本 PR 改動 23 份 `data/performer-profiles-extra` JSON；原包本地凍結清單及 SHA-256 已核對。新增 S1、小學館 Gravidia、LIGHT、LINX、T-POWERS 與 ACT 原頁；全批官方人物頁及一個出版者提供的書誌頁均已開啟逐欄閱讀；每格附 source_url、查核日與來源等級，罩杯存獨立 facts.cup，依賴 #372 契約。新補 JSON 的格式與來源欄位已檢查，完整驗證交 GitHub CI。出道作和其餘人物未有充分核對，不填。
 
 三遍檢查依序核對題單、完整 JSON、官方數值；五項反查為人物 ID、生日年月日、身高與胸圍單位、罩杯獨立欄、來源 URL，均無異常。完整 npm run validate 交 GitHub CI；PR 預覽與部署後截圖待審查端處理。
