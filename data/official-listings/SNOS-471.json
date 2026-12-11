@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-471",
+  "checked_at": "2026-12-12",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "S1 NO.1 STYLE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=snos00471",
+    "checked_at": "2026-12-12"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=snos00471",
+      "checked_at": "2026-12-12",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "S1 官方作品頁",
+      "url": "https://s1s1s1.com/works/detail/SNOS471",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "S1 官方女優頁",
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos471/",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "listed_on": "https://s1s1s1.com/works/detail/SNOS471",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=9sKckBLlw6b&cat=19",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": {
+    "url": "https://x.com/korokorococoroo",
+    "listed_on": "https://s1s1s1.com/actress/detail/834192",
+    "checked_at": "2026-12-12"
+  },
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-12"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-12"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "SNOS-360",
+      "title": "SNOS-360 淺野心｜ASMR 與近距離視角",
+      "path": "/works/snos-360/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "SNOS-399",
+      "title": "SNOS-399 淺野心｜志工社團與前輩介入的關係劇",
+      "path": "/works/snos-399/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-12"
+  }
+}
