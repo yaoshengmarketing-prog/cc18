@@ -369,4 +369,3 @@ SONE-956 官方 https://s1s1s1.com/works/detail/SONE956 原文的校齡詞是「
 ### 最終本機驗證
 
 npm run validate、npm run lastmod:test、git diff --check 全部 exit 0。24筆既有fact原鍵值與出處完整保留，兩筆只加variants未覆蓋原數值。coverage基準9005d7d固定，真補146/剩40，CJK逐人無負增量。最新PR CI仍待推送後確認，預覽截圖尚未執行。
-
