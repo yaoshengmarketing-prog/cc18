@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "HNMG-002",
-  "review_sha256": "772637ed58e7bd7fae292518f5481f4a1700cb606b4dd9ab38f99755ef8f5241",
+  "review_sha256": "b7da7d73c0a276bbc7d519970f35bb5752edf0e0e011a1803f7be0e4284b8f9c",
   "selected_thesis": "本作的選片關鍵是公開簡介明寫的欺瞞、摻藥與非自願情境；同演員作品的共同署名，不能取代對題材界線的判斷。",
   "title_basis": {
     "performer": "逢澤美優",
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "逢澤美優",
     "presentation_feature": "美少女設定",
-    "editorial_judgment": "以公開簡介中的欺瞞與非自願設定作為主要取捨，並對照同演員作品的不同企劃前提。",
+    "editorial_judgment": "以公開簡介中的欺瞞與非自願設定作為主要取捨，並核對官方系列欄後再找延伸作品。",
     "source_keywords": [
       "逢澤美優",
       "美少女設定",
@@ -57,10 +57,11 @@
       "observation_refs": []
     },
     {
-      "basis": "public_source",
-      "signal": "本站已發布的同演員作品簡介分別指向概念咖啡廳、黑絲襪主題、精選合輯及《夢幻女郎》宣傳企劃。",
-      "supports": "同演員作品之間的具體選片比較。",
-      "observation_refs": []
+      "basis": "official_facts",
+      "signal": "本中官方 HNMG-002 作品頁系列欄未列名稱。",
+      "supports": "缺少可證實同系列的站內作品時，不列同演員的跨系列企劃。",
+      "source_url": "https://honnaka.jp/works/detail/HNMG002",
+      "checked_at": "2026-12-02"
     }
   ],
   "unsupported_claims_excluded": [

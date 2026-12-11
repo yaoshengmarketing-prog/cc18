@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "id": "HMN-647",
-  "review_sha256": "d3d9287d172cff1006db1da13ce82a6140440ee11660567c660cf35cd8a9dabd",
-  "selected_thesis": "本作的公開資料以逢澤美優的「解禁」宣傳和多人設定為辨識點；想看出差衝突或同居關係的讀者，可依同演員其他作品的不同前提選片。",
+  "review_sha256": "e97d42eca5c0f90be1db93dc57a50e339596ad4f5c8b52acebb9a52667c4d6f4",
+  "selected_thesis": "本作以逢澤美優的「解禁」宣傳和多人設定為辨識點；本站暫無可核實同系列對照作。",
   "title_basis": {
     "performer": "逢澤美優",
     "signals": [
@@ -29,7 +29,7 @@
     ],
     "primary_theme": "逢澤美優",
     "presentation_feature": "超S級美少女",
-    "editorial_judgment": "以同演員作品的人物關係起點回答選片問題，將宣傳設定、官方版本資料與來源檔紀錄分開說明。",
+    "editorial_judgment": "以本作的解禁宣傳回答選片問題，核對官方系列狀態，將版本資料與來源檔紀錄分開說明。",
     "source_keywords": [
       "逢澤美優",
       "超S級美少女",
@@ -57,10 +57,11 @@
       "observation_refs": []
     },
     {
-      "basis": "public_source",
-      "signal": "DASS-562 的來源快照以出差、酒會及上司為起點；EKDV-801 以受託照顧及同居關係為起點。",
-      "supports": "同演員作品之間可核對的設定差異與選片取捨。",
-      "observation_refs": []
+      "basis": "official_facts",
+      "signal": "本中官方 HMN-647 作品頁系列欄未列名稱。",
+      "supports": "缺少可證實同系列的站內作品時，不以同演員題材替代系列比較。",
+      "source_url": "https://honnaka.jp/works/detail/HMN647",
+      "checked_at": "2026-12-03"
     }
   ],
   "unsupported_claims_excluded": [
