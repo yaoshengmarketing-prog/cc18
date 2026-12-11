@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SYKH-200",
+  "review_sha256": "9bc3a16f3c4aad60a3a091c65604fca8fd7f30940648950ad9aacf38d10aa246",
+  "selected_thesis": "本作的選片線索是長靴、緊身衣與多名演員的精選主題；同演員其他作品則有較明確的職場、家庭或雙人企劃前提，應按想看的設定選擇。",
+  "title_basis": {
+    "performer": "倉多真央、美咲佳奈、紗紗原百合、有村希、葵百合香、彌生美月、凰華鈴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉多真央",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "美咲佳奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "紗紗原百合",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "有村希",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "倉多真央",
+    "presentation_feature": "美咲佳奈",
+    "editorial_judgment": "比較造型主題與同演員作品的人物關係前提，並分列各種日期與版本資料。",
+    "source_keywords": [
+      "倉多真央",
+      "美咲佳奈",
+      "紗紗原百合",
+      "有村希"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介以長靴、緊身衣和多名成熟女性為主題。",
+      "supports": "本作適合優先按服裝造型與多人精選主題挑選的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核資料列官方發售日 2026-11-17、配信開始日 2026-11-14、配信版 240 分鐘。",
+      "supports": "日期須分別標示類型，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-200 的來源簡介是女課長與部下的職場衝突；DLDSS-572 的來源簡介是同住家庭內的關係；CEAD-763 的來源簡介是多組女性雙人企劃。",
+      "supports": "同演員作品可以按人物關係與企劃形式作具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介的宣傳形容當成成片品質或觀看感受。",
+    "未依來源所稱「第五彈」推定官方前後作順序。",
+    "未補寫導演、DVD 版本片長、官方章節、FANZA 評價或未提供的片商作品頁。",
+    "未推測七位演員在影片中的出場順序或各段內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
