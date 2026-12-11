@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MNGS-079",
-  "review_sha256": "6b13601d7a1cb53e10d750988e9a6b9c3c0f553d121f06e7784516348c24b844",
+  "review_sha256": "9128e4ec5d64b4373d3500a0a603163ad8c7cdd201f5e741f9d4cef31afdbb4b",
   "selected_thesis": "臨時模特與休息空檔",
   "title_basis": {
     "performer": "彩月七緒",
@@ -49,6 +49,13 @@
       "signal": "data/source-records/MNGS-079.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
       "observation_refs": []
+    },
+    {
+      "basis": "official_facts",
+      "signal": "MOODYZ 官方 MNGS-079 頁列長名系列，本站暫無同名系列的第二篇已收錄作品。",
+      "supports": "表格保留本作與系列核對欄，不列跨系列的同演員作品。",
+      "source_url": "https://moodyz.com/works/detail/MNGS079",
+      "checked_at": "2026-12-02"
     }
   ],
   "unsupported_claims_excluded": [
