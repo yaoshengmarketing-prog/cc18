@@ -93,7 +93,7 @@ BBAN-609 由ビビアン出品，標籤／レーベル為ビビアン，出演�
 DVD 版 160 分鐘。
 配信版 165 分鐘。兩版相差 5 分鐘；公開資料沒有說明差異所涵蓋的內容，不宜由片長推測多出哪些段落。來源標籤完整原文列於作品資料區。
 
-上述片商資料取自[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN609)，配信日期與片長取自 [FANZA 公開前端 API](https://api.video.dmm.co.jp/graphql)；本次核對日為 2026-12-04。本站[來源頁](https://cc18.tv/player.php?uuid=DFohJtYht5A&cat=19)只供核對來源檔，並非片商官網；資料整理方式見[本站方法](/method/)。本次沒有觀看影片內容。
+上述片商資料取自[ビビアン 官方作品頁](https://bibian-av.com/works/detail/BBAN609)，配信日期與片長取自 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=bban00609)；本次核對日為 2026-12-04。本站[來源頁](https://cc18.tv/player.php?uuid=DFohJtYht5A&cat=19)只供核對來源檔，並非片商官網；資料整理方式見[本站方法](/method/)。本次沒有觀看影片內容。
 
 ### 正版哪裡看得到
 
