@@ -17,6 +17,29 @@ const source = {source_url, verified_at: today(), source_grade: 'A'};
 const entry = {...source, value: 'LABEL'};
 const work = {schema_version: 1, id: 'WORK-001', facts: {label: [entry]}};
 
+test('A-grade maker measurements require a supported individual profile URL', () => {
+  const source = {value: 170, verified_at: today(), source_grade: 'A'};
+  const id = 'cc18-tv-actor-101';
+  const validate = (source_url) => validateSupplement({schema_version: 1, id,
+    facts: {height_cm: [{...source, source_url}]}}, id, performerFields);
+
+  for (const url of ['https://s1s1s1.com/actress/detail/872517',
+    'https://moodyz.com/index.php/actress/detail/713523',
+    'https://www.mutekimuteki.com/actress/detail/1037168/',
+    'https://www.duo-official.com/models/airi-kijima/',
+    'https://so-agent.jp/model/nanami_tina/']) {
+    assert.deepEqual(validate(url), [], url);
+  }
+  for (const url of ['https://s1s1s1.com/actress/',
+    'https://s1s1s1.com/works/detail/SNOS370',
+    'https://s1s1s1.com/actress/detail/872517/comments',
+    'https://s1s1s1.com.example.org/actress/detail/872517',
+    'https://duo-official.com/models/',
+    'https://so-agent.jp/model/']) {
+    assert.ok(validate(url).includes('height_cm'), url);
+  }
+});
+
 test('repository data conforms to provenance and privacy rules', async () => {
   await validateData();
 });
