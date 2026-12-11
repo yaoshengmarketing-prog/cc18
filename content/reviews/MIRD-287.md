@@ -80,4 +80,4 @@ FANZA 公開前端資料列配信版 155 分鐘，見 [FANZA 配信版商品頁]
 
 ### 來源與正版連結
 
-官方資料於 2026 年 12 月 5 日核對：[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIRD287)提供作品、發售及 DVD 資料；[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713490)亦在本次核對範圍，女優官方 X 尚無紀錄。配信日期與片長由寫稿前已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)支持。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mird287/)的網址取自片商官方作品頁購買連結，本次未打開該商品頁，未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=C0MZu6kP3X&cat=19)用於核對原始簡介及來源檔日期，並非片商官網。本文沒有觀看影片內容。
+官方資料於 2026 年 12 月 5 日核對：[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIRD287)提供作品、發售及 DVD 資料；[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713490)亦在本次核對範圍，女優官方 X 尚無紀錄。配信日期與片長由寫稿前已核對的 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=mird00287)支持。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mird287/)的網址取自片商官方作品頁購買連結，本次未打開該商品頁，未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=C0MZu6kP3X&cat=19)用於核對原始簡介及來源檔日期，並非片商官網。本文沒有觀看影片內容。

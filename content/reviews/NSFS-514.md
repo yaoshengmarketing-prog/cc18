@@ -99,7 +99,7 @@ NSFS-514 由ながえスタイル收錄，出演者：虹村ゆみ；來源系�
 
 ### 正版哪裡看得到
 
-[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=nsfs00514)可核對配信版片長 118 分鐘及配信開始日；[本站來源頁](https://cc18.tv/player.php?uuid=o4UA6akyBX&cat=19)供核對來源檔，並非片商官網。片商獨立作品頁與 DVD 商品頁的可列網址尚無紀錄，因此此處不提供未核對的購買入口。上述官方欄位依 2026-12-05 的 FANZA 商品資料及[公開前端 API](https://api.video.dmm.co.jp/graphql)核對。
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=nsfs00514)可核對配信版片長 118 分鐘及配信開始日；[本站來源頁](https://cc18.tv/player.php?uuid=o4UA6akyBX&cat=19)供核對來源檔，並非片商官網。片商獨立作品頁與 DVD 商品頁的可列網址尚無紀錄，因此此處不提供未核對的購買入口。上述官方欄位依 2026-12-05 的 FANZA 商品資料及[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=nsfs00514)核對。
 
 ### 常見問題
 
