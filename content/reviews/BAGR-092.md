@@ -86,4 +86,6 @@ BAGR-092 由糸井瑠花演出，片商為 BALTAN＜バルタン＞。來源簡�
 
 ## 作品資料與出處
 
-番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期原值 2026-09-05（類型未標明）；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=bagr00092)列官方發售日 2026-09-08、FANZA 配信版片長 127 分鐘、導演リリーホワイト；官方系列欄仍待核。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
+番號 BAGR-092（BAGR092、bagr-092、bagr092）；演員糸井瑠花；片商 BALTAN＜バルタン＞；來源系列未列。來源檔日期原值 2026-09-05（類型未標明）；[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=bagr092/)列官方發售日 2026-09-08、官方頁片長 126 分鐘及導演リリーホワイト。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=bagr00092)列配信開始日 2026-09-05、配信版片長 127 分鐘；官方系列欄仍待核。本文據[來源作品頁](https://cc18.tv/player.php?uuid=9J4zPjEBr2a&cat=19)的標題與簡介判讀，細節見[選片方法](/method/)。選片資料評分依公開資料評估，不代表觀看品質。
