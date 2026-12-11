@@ -99,7 +99,7 @@ DVD 版 100 分鐘。
 
 配信版 102 分鐘。兩版本記錄相差 2 分鐘；版本差異不能推成內容差異。導演與系列均為官方頁未列；官方標籤／レーベル記為「ティッシュ」。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。
 
-上述官方資料於 2026-12-06 核對：[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ941)提供發售日、DVD 版片長與標籤；[FANZA 公開前端 API](https://api.video.dmm.co.jp/graphql)提供配信開始日與配信版片長。本站日期來自[原始作品頁](https://cc18.tv/player.php?uuid=x3YR5D5eLZ&cat=19)的來源檔，該頁不是片商官網。本次沒有觀看影片內容；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
+上述官方資料於 2026-12-06 核對：[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ941)提供發售日、DVD 版片長與標籤；[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=ipzz00941)提供配信開始日與配信版片長。本站日期來自[原始作品頁](https://cc18.tv/player.php?uuid=x3YR5D5eLZ&cat=19)的來源檔，該頁不是片商官網。本次沒有觀看影片內容；判讀方式見[編輯方法](/method/)。四項選片資料評分依公開資料評估，不代表觀看品質。
 
 ## 正版哪裡看得到
 
