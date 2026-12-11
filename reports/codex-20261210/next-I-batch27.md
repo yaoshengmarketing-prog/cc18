@@ -1,6 +1,6 @@
 # I 第 27 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 10 人、補 59 格；仍缺 151 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
+狀態：30 題共 210 格，主線原缺 210 格。本包核實 11 人、補 65 格；仍缺 145 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
 
 - 吉高寧々（18894）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/yoshitakanene/)列生日 1995-12-01、身高 155、B84/W56/H85、C 罩杯。
 - 伊藤舞雪（22133）：[NAX 官方人物頁](https://official.nax-pro.com/model/56)列生日 1997-11-30、身高 160、B88/W54/H89、E 罩杯。
@@ -12,7 +12,8 @@
 - 辻井穗乃果／辻井ほのか（24426）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/%E8%BE%BB%E4%BA%95%E3%81%BB%E3%81%AE%E3%81%8B/)列生日 1995-11-15、身高 172、B96/W60/H88、H 罩杯。
 - 白川美玲（54543）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/shirakawamirei/)列生日 1997-05-18、身高 175、B88/W62/H87、F 罩杯。
 - 有岡美羽／有岡みう（25698）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/%E6%9C%89%E5%B2%A1%E3%81%BF%E3%81%86/)列生日 1995-08-17、身高 163、B96/W60/H89、I 罩杯。保留題單／來源原中文名，沒有由假名反推漢字。
+- 西宮夢／西宮ゆめ（13288）：[LIGHT 官方人物頁](https://lightpro.jp/talent/nishimiyayume.html)列生日 1996-11-04、身高 158、B85/W56/H86、D 罩杯。該頁另記 2016-09-19 出道，尚無可核對番號，因此出道作欄先留空。
 
-本 PR 改動 10 份 `data/performer-profiles-extra` JSON；官方頁均已開啟逐欄閱讀；每格附 source_url、查核日與 A 級，罩杯存獨立 facts.cup，依賴 #372 契約。新增的片商人物頁只允許 `/actress/`、`/talent/`、`/model/` 路徑作 A 級測量來源，作品頁不通過。出道作和其餘人物未有充分核對，不填。
+本 PR 改動 11 份 `data/performer-profiles-extra` JSON；官方頁均已開啟逐欄閱讀；每格附 source_url、查核日與 A 級，罩杯存獨立 facts.cup，依賴 #372 契約。新增的片商人物頁只允許 `/actress/`、`/talent/`、`/model/` 路徑作 A 級測量來源，作品頁不通過。出道作和其餘人物未有充分核對，不填。
 
 三遍檢查依序核對題單與人物 ID、JSON 與測試差異、官方頁原文與來源網址；五項反查為人物 ID、生日衝突留空、身高與胸圍單位、罩杯獨立欄、來源 URL，均無異常。`node --test tests/data-completeness.test.mjs` 的新路徑測試通過；全檔 8/9，唯一失敗為 Windows 沙箱暫存目錄硬連結 EPERM，與本次資料無關。完整 `npm run validate` 待 CI；PR 預覽與部署後截圖待審查端處理。
