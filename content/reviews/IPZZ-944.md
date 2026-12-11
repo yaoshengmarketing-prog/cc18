@@ -96,7 +96,7 @@ IPZZ-944 由 IDEA POCKET 推出。若想依「受挫後獲得安慰」與「畢�
 
 IDEA POCKET [官方作品頁](https://ideapocket.com/works/detail/IPZZ944)列官方發售日、DVD 品番 IPZZ944、標籤／レーベル，並核對日文演員署名；DVD 版 150 分鐘。
 FANZA [配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00944)對應品番 ipzz00944；配信版 146 分鐘。
-兩版紀錄相差 4 分鐘，不能把 DVD 片長當成配信版片長。配信開始日及配信版片長依 [FANZA 公開前端 API](https://api.video.dmm.co.jp/graphql)核對。導演與系列皆為官方頁未列；官方續作或前後作關係尚無紀錄。本次核對日為 2026-12-06，沒有觀看影片內容。
+兩版紀錄相差 4 分鐘，不能把 DVD 片長當成配信版片長。配信開始日及配信版片長依 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=ipzz00944)核對。導演與系列皆為官方頁未列；官方續作或前後作關係尚無紀錄。本次核對日為 2026-12-06，沒有觀看影片內容。
 
 ## 正版哪裡看得到
 

@@ -84,4 +84,4 @@ FANZA 配信版商品頁為 [正版配信連結](https://video.dmm.co.jp/av/cont
 
 ### 正版連結與核對範圍
 
-本次官方資料核對日為 2026 年 12 月 3 日。發售日、DVD 版資料、導演、系列與日文署名取自[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass562)；配信開始日與配信版資料取自已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。演員官方頁見[ダスッ！女優頁](https://dasdas.jp/actress/detail/832781)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass562/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，未引用其中欄位。本站的[來源作品頁](https://cc18.tv/player.php?uuid=hCbyISJ4I9q&cat=19)用於對照來源檔，並非片商官網。本次沒有觀看影片內容；上述選片判斷限於已核對的官方欄位與提供的來源快照。
+本次官方資料核對日為 2026 年 12 月 3 日。發售日、DVD 版資料、導演、系列與日文署名取自[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass562)；配信開始日與配信版資料取自已核對的[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=dass00562)。演員官方頁見[ダスッ！女優頁](https://dasdas.jp/actress/detail/832781)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass562/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，未引用其中欄位。本站的[來源作品頁](https://cc18.tv/player.php?uuid=hCbyISJ4I9q&cat=19)用於對照來源檔，並非片商官網。本次沒有觀看影片內容；上述選片判斷限於已核對的官方欄位與提供的來源快照。
