@@ -96,7 +96,7 @@ featured: false
 
 片商官方發售日為 2026-09-15；FANZA 官方配信開始日為 2026-09-11。本站來源檔日期也是 2026-09-11，但其日期類型尚未核實，不能直接改稱官方發售或配信開始日；它與已核對的配信開始日同一天。既有官方頁資料記錄的版本片長為 135 分鐘。FANZA 公開前端資料記錄的配信版片長為 138 分鐘，兩筆相差 3 分鐘；官方頁資料所指版本未進一步確認，不能把兩者當成同一版本。DVD 版片長尚無紀錄。
 
-設定依[本站來源頁](https://cc18.tv/player.php?uuid=7C7mzSasa4T&cat=19)保存的公開簡介，該頁不是片商官網。官方資料以[DEEP'S 官方作品頁](https://deeps.net/item/detail.php?dvmm-444)及 [FANZA 公開前端 API](https://api.video.dmm.co.jp/graphql) 核對，本次核對日為 2026-12-05；本次沒有觀看影片內容。查核方法見[本站說明](/method/)。
+設定依[本站來源頁](https://cc18.tv/player.php?uuid=7C7mzSasa4T&cat=19)保存的公開簡介，該頁不是片商官網。官方資料以[DEEP'S 官方作品頁](https://deeps.net/item/detail.php?dvmm-444)及 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=dvmm00444) 核對，本次核對日為 2026-12-05；本次沒有觀看影片內容。查核方法見[本站說明](/method/)。
 
 FANZA 評價分數及評論尚無紀錄；官方章節表尚無紀錄，本文不按場所列出影片分段。
 

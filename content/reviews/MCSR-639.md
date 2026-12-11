@@ -72,6 +72,8 @@ ORECS-711 同樣使用美容服務情境，但簡介聚焦備孕困擾與兩名�
 
 ## 作品資料與出處
 
-[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=57mcsr00639)（查核日 2026-11-29）列官方發售日 2026-08-22、FANZA 配信版片長 239 分鐘；導演：官方資料尚待核實。
+[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=57mcsr639/)（查核日 2026-11-29）列官方發售日 2026-08-22、官方頁片長 240 分鐘。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=57mcsr00639)列同日配信開始、配信版片長 239 分鐘；導演：官方資料尚待核實。
 
 MCSR-639 的來源檔記錄日期 2026-08-22，其日期性質尚未核實。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=yaTV5LjHy7f&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

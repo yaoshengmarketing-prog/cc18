@@ -71,4 +71,4 @@ SDDE-770 收錄夏川步美、北岡果林與笹倉彩，由 SODクリエイト�
 
 ### 出處與核對範圍
 
-本次官方欄位核對日為 2026 年 12 月 6 日，依據[SOD 官方作品頁](https://sod-select.com/item/sdde-770)及已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdde00770)提供正版配信入口。故事設定與比較依本次提供的本站來源檔及關聯作品快照整理；[本站來源頁](https://cc18.tv/player.php?uuid=1FawPAbJ8bQ&cat=19)供核對原始紀錄，並非片商官網，本次沒有重新開啟該頁。本次沒有觀看影片內容。
+本次官方欄位核對日為 2026 年 12 月 6 日，依據[SOD 官方作品頁](https://sod-select.com/item/sdde-770)及已核對的[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=1sdde00770)；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdde00770)提供正版配信入口。故事設定與比較依本次提供的本站來源檔及關聯作品快照整理；[本站來源頁](https://cc18.tv/player.php?uuid=1FawPAbJ8bQ&cat=19)供核對原始紀錄，並非片商官網，本次沒有重新開啟該頁。本次沒有觀看影片內容。

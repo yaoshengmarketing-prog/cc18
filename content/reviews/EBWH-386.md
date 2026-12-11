@@ -70,7 +70,7 @@ DVD 版片長為 120 分鐘，記錄於 E-BODY 官方作品頁。
 
 ### 正版連結與資料範圍
 
-本次官方欄位核對日為 2026 年 12 月 10 日。[E-BODY 官方作品頁](https://av-e-body.com/works/detail/EBWH386)可核對作品、DVD 版、導演及發售資料；[E-BODY 官方女優頁](https://av-e-body.com/actress/detail/867898)供核對人物。FANZA 配信資料由[公開前端資料來源](https://api.video.dmm.co.jp/graphql)核對。FANZA 評價分數與評論尚無紀錄，女優官方 X 也尚無紀錄。DVD 商品網址由 E-BODY 官方作品頁的購買連結取得，本次未開啟 DVD 商品頁，因此不引用該頁其他欄位：[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ebwh386/)。
+本次官方欄位核對日為 2026 年 12 月 10 日。[E-BODY 官方作品頁](https://av-e-body.com/works/detail/EBWH386)可核對作品、DVD 版、導演及發售資料；[E-BODY 官方女優頁](https://av-e-body.com/actress/detail/867898)供核對人物。FANZA 配信資料由[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=ebwh00386)核對。FANZA 評價分數與評論尚無紀錄，女優官方 X 也尚無紀錄。DVD 商品網址由 E-BODY 官方作品頁的購買連結取得，本次未開啟 DVD 商品頁，因此不引用該頁其他欄位：[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ebwh386/)。
 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ebwh00386)對應配信版片長 122 分鐘。
 本作中文標題、簡介和日期原值保留於[本站來源頁](https://cc18.tv/player.php?uuid=3jxg3iOJk3l&cat=19)所對應的來源紀錄；該頁不是片商官網。本次沒有觀看影片內容，以上選片判斷限於已核對的官方欄位與所提供的來源簡介。
 
