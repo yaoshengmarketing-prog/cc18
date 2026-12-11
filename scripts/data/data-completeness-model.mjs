@@ -41,7 +41,7 @@ export const validDate = (date) => typeof date === 'string' && /^\d{4}-\d{2}-\d{
 export const urlHost = (url) => URL.canParse(url) && /^https?:\/\//i.test(url) ? new URL(url).hostname : '';
 export const fanza = (url) => /(^|\.)(dmm\.co\.jp|fanza\.jp)$/i.test(urlHost(url));
 const studioDomains = new Set(Object.values(STUDIOS).map(({url}) => urlHost(typeof url === 'function' ? url('TEST-001') : url)).filter(Boolean));
-const agencyDomains = /(^|\.)(cmore\.jp|t-powers\.co\.jp|arm-p\.com|mines-pro\.jp|8man\.jp|all-promotion\.com|life-promotion\.com|wish-promotion\.jp|botan-pro\.com|linx\.live|modelz\.tv|nax-pro\.com|lightpro\.jp|style-1\.jp|alive-pro\.tokyo|listarpro\.com|krone-web\.jp|hanaya-project\.co\.jp|actenter\.com|startup0701\.net|ys-entertainment\.jp)$/i;
+const agencyDomains = /(^|\.)(cmore\.jp|l-promotion\.co\.jp|t-powers\.co\.jp|arm-p\.com|mines-pro\.jp|8man\.jp|all-promotion\.com|life-promotion\.com|wish-promotion\.jp|botan-pro\.com|linx\.live|modelz\.tv|nax-pro\.com|lightpro\.jp|style-1\.jp|alive-pro\.tokyo|listarpro\.com|krone-web\.jp|hanaya-project\.co\.jp|actenter\.com|startup0701\.net|ys-entertainment\.jp)$/i;
 const performerPlatforms = /(^|\.)(x\.com|instagram\.com|ameblo\.jp|twitcasting\.tv|miss\.co\.jp)$/i;
 export const legacyGrade = (url) => {
   const host = urlHost(url);
@@ -61,6 +61,9 @@ export const VARIANT_LABEL = '又譯／另有說法';
 export const allowedGrades = ['A', 'B', 'C', 'D'];
 export const isOfficialPrivateFactSource = (entry) =>
   agencyDomains.test(urlHost(entry.source_url))
+  || (entry.source_kind === 'performer_official'
+    && (entry.source_url === 'https://rei-kamiki.bitfan.id/contents/menu/106638'
+      || (urlHost(entry.source_url) === 'faleno.jp' && /^\/top\/actress\/[^/]+\/$/.test(new URL(entry.source_url).pathname))))
   || (entry.source_kind === 'performer_official' && performerPlatforms.test(urlHost(entry.source_url)));
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';
 export const complete = (entry) => hasValue(entry?.value) && Boolean(urlHost(entry.source_url))
