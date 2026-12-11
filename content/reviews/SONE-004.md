@@ -77,4 +77,4 @@ S1 官方作品頁記錄 DVD 版 180 分鐘、Blu-ray 版 180 分鐘。
 
 ### 出處與核對範圍
 
-官方欄位取自[S1 作品頁](https://s1s1s1.com/works/detail/SONE004)、[S1 女優頁](https://s1s1s1.com/actress/detail/832751)與 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026 年 12 月 3 日。出道企劃的敘述另對照[本站來源頁](https://cc18.tv/player.php?uuid=h3W08wrZ6C&cat=19)所保存的標題與簡介；該頁並非片商官網。本次沒有觀看影片內容，文中的比較只涉及公開設定與已核對的版本資料。
+官方欄位取自[S1 作品頁](https://s1s1s1.com/works/detail/SONE004)、[S1 女優頁](https://s1s1s1.com/actress/detail/832751)與 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=sone00004)，本次核對日為 2026 年 12 月 3 日。出道企劃的敘述另對照[本站來源頁](https://cc18.tv/player.php?uuid=h3W08wrZ6C&cat=19)所保存的標題與簡介；該頁並非片商官網。本次沒有觀看影片內容，文中的比較只涉及公開設定與已核對的版本資料。

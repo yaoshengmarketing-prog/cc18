@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "NOSKN-106",
+  "review_sha256": "f1c550e46556fa2efe07f35f80d5e13ed965b88e2134eea599f4d44cc7691427",
+  "selected_thesis": "NOSKN-106 的公開資料把呈現方式放在前景；若讀者更重視明確的人物關係起點，本站同由由良佳奈演出的合租或重逢作品提供不同選擇。",
+  "title_basis": {
+    "performer": "由良佳奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "由良佳奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "ALL無編集】NO",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "由良佳奈",
+    "presentation_feature": "ALL無編集】NO",
+    "editorial_judgment": "以公開標題和簡介能確認的企劃重點，對照同演員作品已寫明的人物關係；不把無剪輯宣傳語當成成片品質保證。",
+    "source_keywords": [
+      "由良佳奈",
+      "ALL無編集】NO",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題含「ALL無編集」，來源簡介聚焦由良佳奈",
+      "supports": "本作可按宣傳中的呈現方式辨識，但標題不能證明實際剪輯或觀看效果。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對的日期、版本及系列欄位",
+      "supports": "官方發售日與官方配信開始日均為 2026-12-04；配信版片長為 151 分鐘，系列列為 NNN。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-931 與 NVH-091 的來源簡介及本站已發布評析",
+      "supports": "前者以租屋和隱瞞身分開場，後者以童年友人重逢開場，可與本作的呈現方式企劃作具體選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期與官方日期分列",
+      "supports": "來源檔記錄 2026-11-14，其日期類型尚未核實，不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不依「無剪輯」宣傳語斷言影片確實全程未剪輯，或推論成片品質。",
+    "不補寫未記錄的導演、前後作、實體版本片長、評分或章節。",
+    "不描述未觀看的畫面、聲音、台詞、節奏與演出實感。",
+    "不將來源標題中的其他譯名升為演員主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}
