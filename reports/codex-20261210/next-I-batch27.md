@@ -1,6 +1,6 @@
 # I 第 27 批｜人物缺欄回報
 
-狀態：30 題共 210 格，主線原缺 210 格。本包核實 15 人、補 86 格；仍缺 124 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
+狀態：30 題共 210 格，主線原缺 210 格。本包核實 15 人、補 87 格；仍缺 123 格，草稿 [PR #380](https://github.com/yaoshengmarketing-prog/cc18/pull/380)；未合併。
 
 - 吉高寧々（18894）：[T-POWERS 官方人物頁](https://www.t-powers.co.jp/talent/yoshitakanene/)列生日 1995-12-01、身高 155、B84/W56/H85、C 罩杯。
 - 伊藤舞雪（22133）：[NAX 官方人物頁](https://official.nax-pro.com/model/56)列生日 1997-11-30、身高 160、B88/W54/H89、E 罩杯。
@@ -16,7 +16,7 @@
 - 唯井真尋／唯井まひろ（22362）：[Mine's 事務所官方人物頁](https://mines-pro.jp/model/10713)列生日 2000-03-04、身高 156、B90/W58/H97、F 罩杯；舊網頁有不同胸圍、臀圍及罩杯，本次採現行事務所數值。
 - 小澤菜穗／小沢菜穂（6771）：[MOODYZ 官方人物頁](https://moodyz.com/index.php/actress/detail/692623)列生日 1983-01-26、身高 157、B84、D 罩杯；另一公開復出計畫頁摘錄的腰、臀數值與片商頁不同，且原頁目前只顯示載入畫面，本次腰圍及臀圍留空待核。
 - 青坂あおい（53486）：[Mine's 事務所官方人物頁](https://mines-pro.jp/model/11028)列生日 2005-05-01、身高 163、B80/W62/H97、C 罩杯。其官方頁標示目前 21 歲；未見未成年出演事實。
-- 夏生なつ（53384）：[S1 官方人物頁](https://s1s1s1.com/actress/detail/863090)列身高 152、B90/W57/H88、G 罩杯，生日只列 7 月 19 日而無年份；[Gravidia 報導](https://gravidia.jp/news/27540)寫身高 155，列為另有說法。出道作尚未逐一核對官方番號和日期版本，不填。
+- 夏生なつ（53384）：[S1 官方人物頁](https://s1s1s1.com/actress/detail/863090)列身高 152、B90/W57/H88、G 罩杯，生日只列 7 月 19 日而無年份；[Gravidia 報導](https://gravidia.jp/news/27540)寫身高 155，列為另有說法。[S1 官方出道作品頁](https://s1s1s1.com/works/detail/SNOS055)明列 DVD 番號 SNOS055、發售日 2025-12-09，與配信日區別。
 
 本 PR 改動 15 份 `data/performer-profiles-extra` JSON；官方頁均已開啟逐欄閱讀；每格附 source_url、查核日與 A 級，罩杯存獨立 facts.cup，依賴 #372 契約。新增的片商人物頁只允許 `/actress/`、`/talent/`、`/model/` 路徑作 A 級測量來源，作品頁不通過。出道作和其餘人物未有充分核對，不填。
 
