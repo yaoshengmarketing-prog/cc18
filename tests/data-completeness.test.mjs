@@ -36,6 +36,17 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('accepts studio performer profiles for A-grade measurements but rejects work pages', () => {
+  for (const url of ['https://moodyz.com/actress/detail/795975', 'https://premium-beauty.com/actress/detail/177270']) {
+    assert.deepEqual(validateSupplement({schema_version: 1, id: 'cc18-tv-actor-test', facts: {
+      height_cm: [{value: 158, source_url: url, verified_at: today(), source_grade: 'A'}],
+    }}, 'cc18-tv-actor-test', performerFields), []);
+  }
+  assert.ok(validateSupplement({schema_version: 1, id: 'cc18-tv-actor-test', facts: {
+    height_cm: [{value: 158, source_url: 'https://moodyz.com/works/detail/MIDE123', verified_at: today(), source_grade: 'A'}],
+  }}, 'cc18-tv-actor-test', performerFields).length);
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
