@@ -36,6 +36,21 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('allows measurements from verified studio profile routes only', () => {
+  const validate = (source_url) => validateSupplement({
+    ...work, facts: {height_cm: [{...source, source_url, value: 148}]},
+  }, work.id, performerFields);
+  assert.deepEqual(validate('https://moodyz.com/actress/detail/713490'), []);
+  assert.deepEqual(validate('https://fitch-av.com/actress/detail/796941'), []);
+  assert.deepEqual(validate('https://madonna-av.com/actress/detail/796857'), []);
+  assert.deepEqual(validate('https://s1s1s1.com/actress/detail/800980'), []);
+  assert.deepEqual(validate('https://capsule.bz/model/'), []);
+  assert.deepEqual(validate('https://moodyz.com/works/detail/MIDE770'), ['height_cm']);
+  assert.deepEqual(validate('https://moodyz.com.example.org/actress/detail/713490'), ['height_cm']);
+  assert.deepEqual(validate('https://moodyz.com/actress/detail/713490/works'), ['height_cm']);
+  assert.deepEqual(validate('https://capsule.bz/movies/'), ['height_cm']);
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
