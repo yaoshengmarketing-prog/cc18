@@ -1,6 +1,6 @@
 # F32 同系列比較修補回報（2026-12-11）
 
-草稿 PR：待填；分支 `codex/next-f-series-batch32-20261211`；僅供審查，不合併。本包限定 DLDSS-530、HMN-647、HNMG-002、JJDA-083、MKMP-751 五篇。
+草稿 PR：[F32 #422](https://github.com/yaoshengmarketing-prog/cc18/pull/422)；分支 `codex/next-f-series-batch32-20261211`；僅供審查，不合併。本包限定 DLDSS-530、HMN-647、HNMG-002、JJDA-083、MKMP-751 五篇。
 
 ## 逐頁核對
 
