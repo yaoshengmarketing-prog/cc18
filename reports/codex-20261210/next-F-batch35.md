@@ -31,6 +31,6 @@
 - 官方題名及來源描述未檢出明確未成年詞；MIDA-786、LOL-249 已另行暫停。作品原有日期、版本片長與圖像欄位未改。
 - `npm run validate` 通過：2629 頁建置、內容 0 blocker、站內連結 0 broken／0 redirect；既有全站警告仍由驗證器列出。
 - `git diff --check` 通過。反向抽查六篇原文對新版，確認跨系列番號與 `/works/` 正文連結均清除；QA hash、首 H2、凍結事實欄位、日期／片長、CJK 字數逐篇核對。另以「從舊頁找被刪比較」「從新頁找跨系列殘留」「從 QA 反查正文 SHA」「從官方資料反查系列狀態」「從 git diff 反查未授權欄位」五個方向複查。
-- `npm run lastmod:test` 在內容提交並刷新 lastmod 後補測。
+- 內容提交後執行 `npm run lastmod:refresh`，920 筆 lastmod 已重算；`npm run lastmod:test` 10/10 通過。
 
 本批僅交草稿 PR 供站主一次審核；不合併。
