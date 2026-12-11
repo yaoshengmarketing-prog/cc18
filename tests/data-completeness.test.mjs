@@ -36,6 +36,38 @@ test('rejects private keys and official-looking measurements taken from retailer
   assert.ok(validateSupplement({...work, facts: {height_cm: [{...source, value: 150}]}}, work.id, performerFields).length);
 });
 
+test('recognizes official performer profile paths on supported maker and agency hosts', () => {
+  const person = {schema_version: 1, id: work.id, facts: {birth_date: [{
+    ...source, value: '2006-02-20', source_url: 'https://www.i-dol.tv/idol/detail/714/',
+  }]}};
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.birth_date[0].source_url = 'https://moodyz.com/actress/detail/704203';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.birth_date[0].source_url = 'https://av-e-body.com/actress/detail/861133';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.birth_date[0].source_url = 'https://capsule.bz/model/miosakura/';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.birth_date[0].source_url = 'https://actentertainment.jp/syuka-katayose/';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.birth_date[0].source_url = 'https://hime.style/actress/tomoe_mei/';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  for (const url of [
+    'https://capsule.bz.example.com/model/miosakura/',
+    'https://capsule.bz/news/',
+    'https://av-e-body.com.example.com/actress/detail/861133',
+    'https://www.i-dol.tv/works/detail/714/',
+    'https://moodyz.com/works/detail/MIDA791',
+    'https://moodyz.com/other/actress/detail/704203',
+    'https://i-dol.tv.example.com/idol/detail/714/',
+    'https://actentertainment.jp/release/syuka-katayose/',
+    'https://hime.style/product/hsm-090/',
+    'https://hime.style.example.com/actress/tomoe_mei/',
+  ]) {
+    person.facts.birth_date[0].source_url = url;
+    assert.ok(validateSupplement(person, work.id, performerFields).includes('birth_date'));
+  }
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',
