@@ -41,6 +41,7 @@ export const validDate = (date) => typeof date === 'string' && /^\d{4}-\d{2}-\d{
 export const urlHost = (url) => URL.canParse(url) && /^https?:\/\//i.test(url) ? new URL(url).hostname : '';
 export const fanza = (url) => /(^|\.)(dmm\.co\.jp|fanza\.jp)$/i.test(urlHost(url));
 const studioDomains = new Set(Object.values(STUDIOS).map(({url}) => urlHost(typeof url === 'function' ? url('TEST-001') : url)).filter(Boolean));
+studioDomains.add('av-e-body.com');
 const agencyDomains = /(^|\.)(cmore\.jp|t-powers\.co\.jp|arm-p\.com|mines-pro\.jp|8man\.jp|all-promotion\.com|life-promotion\.com|wish-promotion\.jp|botan-pro\.com|linx\.live|modelz\.tv|nax-pro\.com|lightpro\.jp|style-1\.jp|alive-pro\.tokyo|listarpro\.com|krone-web\.jp|hanaya-project\.co\.jp|actenter\.com|startup0701\.net|ys-entertainment\.jp)$/i;
 const performerPlatforms = /(^|\.)(x\.com|instagram\.com|ameblo\.jp|twitcasting\.tv|miss\.co\.jp)$/i;
 export const legacyGrade = (url) => {
@@ -65,6 +66,7 @@ export const isOfficialPrivateFactSource = (entry) => {
   return agencyDomains.test(host)
     || (studioDomains.has(host) && /\/(?:actress|talent|model)(?:\/|$)/i.test(path))
     || (/^(?:www\.)?i-dol\.tv$/i.test(host) && /^\/idol\/detail\/\d+\/$/.test(path))
+    || (entry.source_kind === 'performer_official' && host === 'kazamayumi.com' && path === '/info/')
     || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
 };
 export const needsPublicWebAttribution = (grade) => grade === 'C' || grade === 'D';

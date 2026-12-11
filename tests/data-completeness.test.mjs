@@ -43,7 +43,16 @@ test('official studio and Aircontrol performer profiles are accepted without acc
   assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
   person.facts.birth_date[0].source_url = 'https://moodyz.com/actress/detail/704203';
   assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
-  for (const url of ['https://www.i-dol.tv/works/detail/714/', 'https://moodyz.com/works/detail/MIDA791', 'https://i-dol.tv.example.com/idol/detail/714/']) {
+  person.facts.birth_date[0].source_url = 'https://av-e-body.com/actress/detail/873771';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  for (const url of ['https://www.i-dol.tv/works/detail/714/', 'https://moodyz.com/works/detail/MIDA791', 'https://i-dol.tv.example.com/idol/detail/714/', 'https://av-e-body.com.example.com/actress/detail/873771', 'https://av-e-body.com/works/detail/EBWH001']) {
+    person.facts.birth_date[0].source_url = url;
+    assert.ok(validateSupplement(person, work.id, performerFields).includes('birth_date'));
+  }
+  person.facts.birth_date[0].source_kind = 'performer_official';
+  person.facts.birth_date[0].source_url = 'https://kazamayumi.com/info/';
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  for (const url of ['https://kazamayumi.com.example.com/info/', 'https://kazamayumi.com/shop/']) {
     person.facts.birth_date[0].source_url = url;
     assert.ok(validateSupplement(person, work.id, performerFields).includes('birth_date'));
   }
