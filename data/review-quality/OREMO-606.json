@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "OREMO-606",
-  "review_sha256": "28dcf62574f3b3866a46c56a7d7204073778be253c98949fe0f2f25d5fd69f74",
+  "review_sha256": "3b7c411399a1316f13b66c35db75f140c07e190184f4a3a2dd1ae03f49fb928a",
   "selected_thesis": "愛與惠美里的雙人組合是主要辨識點，溫泉僅見於標籤，獨家標示發行方式。",
   "title_basis": {
     "performer": null,
@@ -84,6 +84,14 @@
       "basis": "public_source",
       "signal": "act_or_position：中出",
       "supports": "這項可追溯來源訊號支持文章以「中出」作為選片辨識與標題依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/OREMO-606.json:series,series_status,sources；data/official-facts/TKG-003.json:series,series_status,sources；data/official-facts/TKG-004.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "去除無來源的系列延續／相鄰暗示。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://video.dmm.co.jp/av/content/?id=oremo606",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

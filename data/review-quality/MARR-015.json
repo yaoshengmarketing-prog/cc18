@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MARR-015",
-  "review_sha256": "3caa372432124e5c59bdbbd4507ec9383357aff69163fcb648ca06f509d8b575",
+  "review_sha256": "8ac401986c6f53022740218830cfd94c396fc988f63556d3d8032f639ded308b",
   "selected_thesis": "想找溫泉場景與單人形象企劃，可選本作；想看明確人物關係或故事轉折，來源未提供。",
   "title_basis": {
     "performer": "新妻優香",
@@ -60,6 +60,14 @@
       "basis": "public_source",
       "signal": "FANZA 商品頁（https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr015tk/，2026-11-29 核對）：官方發售日 2026-10-29；官方頁版本片長 80 分鐘；導演 BAB",
       "supports": "作品資料中的官方發售日、版本片長及導演狀態",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/MARR-015.json:series,series_status,sources；data/official-facts/MARR-014.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "使用者點名 MARR014/015 官方共同系列；避免新增已核實官方連結後仍說只有來源頁；更正同系列來源補入後的過時外連缺項說法；通讀修順連結後標點；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr015tk/",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

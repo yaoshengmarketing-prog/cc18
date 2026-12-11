@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "CEMD-899",
-  "review_sha256": "8f84ace959209215118760be098b58e07cb5bbba87fa216fb0111d72d191b918",
+  "review_sha256": "3d39df248ce024b8608e6870ebdc1e8a7b3bf1ef0b53416309ea2dcbfd4ceb53",
   "selected_thesis": "玉城夏帆這作以假企劃邀約及拍攝中協商構成宣傳懸念；CEMD-885 同樣有協商設定，但採另一拍攝名目。",
   "title_basis": {
     "performer": "玉城夏帆",
@@ -42,6 +42,14 @@
       "basis": "public_source",
       "signal": "兩作的演出者不同；提供的關聯資料標示 shared_series 為 true、shared_performer 為 false。",
       "supports": "CEMD-885 僅能用作系列宣傳方式的對照，不能用來推論玉城夏帆的個人經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/CEMD-899.json:series,series_status,sources；data/official-facts/CEMD-885.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "正式同系列證據取代 source-only 說法；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cemd899/",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

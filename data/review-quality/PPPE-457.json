@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "PPPE-457",
-  "review_sha256": "56d281e2494b5762a43010194dba120744bdd3094270259c24c19814384d6757",
+  "review_sha256": "c0f8158c67648c4c7fdb716898661ab2bfe81ceee2bf72c9eca131ab9e36bf6f",
   "selected_thesis": "本作簡介以笹倉彩起初懷疑診所概念、再接受研究者與機器介入作為選片線索；PPPE-442 的簡介則更突出杏津杏的身形對照。這是公開設定的差異，不能用來判斷成片品質。",
   "title_basis": {
     "performer": "笹倉彩",
@@ -55,6 +55,22 @@
       "signal": "OPPAI 官方頁列出笹倉彩、2026 年 11 月 17 日發售及 DVD 120 分鐘，系列欄未列名稱。",
       "supports": "核對演出者與版本資料，並限定系列說法的依據。",
       "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/PPPE-457.json:series,series_status,sources；data/official-facts/PPPE-442.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）；另採舊 PR #400 已核對的 OPPAI 具名人氣系列商品介紹",
+      "supports": "#400 官方商品介紹系列依據；保留 #400 已查核官方介紹及新增站內連結；修正 source-only 誤述，區分欄位留白與商品介紹；審查端指定窄修：移除新增官方來源前的內部作業修飾；明列 #400 已核實的具名人氣系列，非由診所題材推定；明確以 OPPAI 具名商品介紹及 PPPE-442 正式欄位為依據。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://oppai-av.com/works/detail/PPPE457",
+      "checked_at": "2026-12-11",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OPPAI 官方單品頁的系列欄留白，但商品介紹明寫人氣系列，片名為「スペンス乳腺開発クリニック」；同名 PPPE-442 官方資料亦列該系列。（引用舊 PR #400，head 5a04712193ef02505972b80325c15ce22206fcf9；本輪未重新讀取官方頁）",
+      "supports": "可用官方商品介紹及同名系列資料支持兩部的系列關聯；發售日與 DVD 片長仍依官方單品欄位。",
+      "observation_refs": [],
+      "source_url": "https://oppai-av.com/works/detail/PPPE457",
+      "checked_at": "2026-12-11"
     }
   ],
   "unsupported_claims_excluded": [

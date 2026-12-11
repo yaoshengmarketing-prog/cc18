@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "REBD-1082",
-  "review_sha256": "750f2a351c4255ae3f316346bb7754ae8ed44afd57389b02332db4c97a9d7862",
+  "review_sha256": "d2e5f96a3d33ae668364a5d7c64c31e18a45203591e004e718568fa9e048d313",
   "selected_thesis": "來源簡介把中國風內衣與勾勒身形的服飾放在選片重點；想按造型挑選君島美緒作品的讀者，可將本作與本站已有明確人物關係設定的作品分開比較。",
   "title_basis": {
     "performer": "君島美緒",
@@ -63,6 +63,14 @@
       "observation_refs": [],
       "source_url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-06"
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/REBD-1082.json:series,series_status,sources；data/official-facts/REBD-930.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #375 系列改善與原有四個同演員連結；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://video.dmm.co.jp/av/content/?id=h_346rebd01082",
+      "checked_at": "2026-12-11",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

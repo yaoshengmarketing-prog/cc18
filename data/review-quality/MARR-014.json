@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MARR-014",
-  "review_sha256": "860421cbeb17b4fe81aa8337249b2b70b537111de42aeaaf91fda6881b88336f",
+  "review_sha256": "07c4eaff842065d677174277bc2e1b9e0a84010058df5d7d1c1bfd1ca57a5f5b",
   "selected_thesis": "MARR-014 的文案以八蜜凛首次形象影片及靜岡鄉間旅館為入口；若更想從群馬秘湯旅途設定選片，可對照同系列 MARR-015。",
   "title_basis": {
     "performer": "八蜜凛",
@@ -62,6 +62,14 @@
       "basis": "public_source",
       "signal": "本站 FNS-261 的來源簡介以網紅與公寓清潔工的侵害衝突為前提，FNS-268 以朋友姊姊在家健身引出事件。",
       "supports": "同演員站內時間軸可區分劇情前提與本作的旅館形象影片定位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/MARR-014.json:series,series_status,sources；data/official-facts/MARR-015.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "使用者點名官方系列來源升級，保留原同演員時間軸；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=n_1064marr014tk/",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

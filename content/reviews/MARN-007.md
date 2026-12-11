@@ -71,6 +71,10 @@ featured: false
 </div>
 </details>
 
+## 同官方系列作品比較
+
+同片商的 [MARN-006](/works/marn-006/)也由 FANZA 商品資料列入「アニュー」系列，演員是波多野結衣；本作則由三木環奈演出。前者的公開介紹以加入 Anew 為起點，後者著重自然感與成熟形象，讀者可依想認識的演員與介紹角度選擇。系列依據見[MARN-006 商品頁](https://video.dmm.co.jp/av/content/?id=5050marn00006)與[本作商品頁](https://video.dmm.co.jp/av/content/?id=5050marn00007)，不以番號推定前後作。
+
 ## 作品資料與核對
 
 番號 MARN-007（另可搜尋 MARN007、marn-007）；來源原題「阿紐 三木環奈」。來源演員署名：三木環奈；片商：マーレーインターナショナル；系列欄：アニュー；來源檔日期：2026-10-29；與官方發售日同日但仍分列。FANZA 商品頁列官方發售日 2026-10-29、先前官方商品頁資料記錄的 DVD 版 80 分鐘；導演 BAB。來源原文標籤：AV女優片、印象寫真、720p、HD、4k。資料可由[作品來源頁](https://cc18.tv/player.php?uuid=yGxJ918sYcJ&cat=19)核對；站內可查[演員收錄頁](/actresses/cc18-tv-actor-41927/)與[編輯方法](/method/)。

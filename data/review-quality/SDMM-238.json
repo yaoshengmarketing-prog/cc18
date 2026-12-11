@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SDMM-238",
-  "review_sha256": "9afcb5b67b830a05269a17eb5d42d8ec8a709c70f85c0d2ba362919e817fdb58",
+  "review_sha256": "cc8ff42ad3f5d2bd0b4c6b6c5796524b6c8bb22567301fd6dd56784542030801",
   "selected_thesis": "區分夫妻親密習慣調查與同系列職場放鬆企劃，並標明來源沒有列演員。",
   "title_basis": {
     "performer": null,
@@ -84,6 +84,14 @@
       "basis": "official_page",
       "signal": "https://sod-select.com/video/30405",
       "supports": "官方頁列出品日、207 分鐘、導演與系列；演員名單未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/SDMM-238.json:series,series_status,sources；data/official-facts/SDMM-242.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "去除無來源的系列延續／相鄰暗示；保留 #375 正確官方共同系列改善；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://sod-select.com/video/30405",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

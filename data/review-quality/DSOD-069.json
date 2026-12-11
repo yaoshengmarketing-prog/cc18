@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DSOD-069",
-  "review_sha256": "fda5523d45931769c2b702a94a3be83fcad3cde963a1fd8faa79c86b99178458",
+  "review_sha256": "867a5b273631a67d54112a0318af88d08a4ea47bf21b7b7610697bbdafc469e6",
   "selected_thesis": "豪雨出差迫使上司與部下同房",
   "title_basis": {
     "performer": "響蓮",
@@ -36,6 +36,14 @@
       "basis": "public_source",
       "signal": "data/source-records/DSOD-069.json:source_relations",
       "supports": "出演者、片商與標籤均按來源檔保存。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/DSOD-069.json:series,series_status,sources；data/official-facts/DASS-562.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #401 正確系列連結與全部 main 同演員比較；避免編輯作業式說明；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://dasdas.jp/works/detail/dsod069",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

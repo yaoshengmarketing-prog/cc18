@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "ROYD-370",
-  "review_sha256": "4d7b21c38db22321f8cfd4cc807e8fa45ee370d6b2a5c2e7ff7e96fc94aff595",
+  "review_sha256": "dc745e1cb795745228bf71c32a68497fc51b9cc75342cc6e72f3fa3a9ae455da",
   "selected_thesis": "本作的選片線索是招募室友時發生差錯，讓原本不相識的男女開始共住；同演員的 ROYD-359 則以既有同居關係受到外人介入為前提。",
   "title_basis": {
     "performer": "木下日葵（花澤日葵）",
@@ -60,6 +60,14 @@
       "basis": "public_source",
       "signal": "已核對的官方資料列導演こういちダビッドソン、系列ルームメイトはまさかの…（ROYAL），但未提供官方前後作順序、評分或章節表。",
       "supports": "可交代製作資料與尚無紀錄的欄位，不推定系列順序或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/ROYD-370.json:series,series_status,sources；data/official-facts/ROYD-377.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #371 正確系列新增連結，不刪 main 延伸選片；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://video.dmm.co.jp/av/content/?id=royd00370",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],
