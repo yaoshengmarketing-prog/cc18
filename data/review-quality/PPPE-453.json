@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "PPPE-453",
-  "review_sha256": "592b055b8fc70d65fe5150b430cda5e8558be65694800f7ef15b5f2b469f9162",
+  "review_sha256": "d973cf172aabc3d02a9821bfce4ceeac732c40676aa85bee2975f3c7ee253a4e",
   "selected_thesis": "桃園怜奈的作品用診所設定串起身體題材與企劃宣傳",
   "title_basis": {
     "performer": "桃園怜奈",
@@ -48,6 +48,14 @@
       "basis": "public_source",
       "signal": "data/source-records/PPPE-453.json:source_tags,release_date,studio,actress",
       "supports": "發行日、演員與片商按來源欄位記錄；標籤用於公開資料比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/PPPE-453.json:series,series_status,sources；data/official-facts/PPPE-442.json:series,series_status,sources；data/official-facts/PPPE-457.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "採用 #400 官方系列後同步本站評析範圍，保留官方85條目與查核日；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://oppai-av.com/works/detail/PPPE453",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

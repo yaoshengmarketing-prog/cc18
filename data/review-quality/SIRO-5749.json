@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SIRO-5749",
-  "review_sha256": "202dd0c04ad127bbc26201ba821c6131bc89aadb1d7ad148f7d13951cf76c415",
+  "review_sha256": "af8aaa4c73c15d1d4d6b5c7c0b9f58d5857dde7252580367d60bbdc8db237f09",
   "selected_thesis": "系列框架相同，SIRO-5749 的區別在於 28 歲ほの的生活與交往背景；具名演員及官方版本資料不足。",
   "title_basis": {
     "performer": null,
@@ -61,6 +61,14 @@
       "supports": "公開來源把「獨家」放在核心概念位置，這讓作品的差異化更倚賴發行與企劃組合，而不是未公開的劇情資訊。",
       "basis": "public_source",
       "signal": "獨家"
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/SIRO-5749.json:series,series_status,sources；data/official-facts/SIRO-5722.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "既有真實同系列比較補官方平台來源；依各頁人物背景表達正式系列比較，避免新增模板句；審查端指定窄修：移除新增官方來源前的內部作業修飾；審查端指定：同系列小標改為選片用途。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.mgstage.com/product/product_detail/SIRO-5749/",
+      "checked_at": "2026-12-11",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

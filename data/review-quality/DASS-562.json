@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "DASS-562",
-  "review_sha256": "86213649fe7fc5b5a83b0075161a415ea433cff40716dd289824d3c5b0f0e232",
+  "review_sha256": "feb69c853016348e40c42baacb57148df2255922b945e3d3efa58453e3500fb0",
   "selected_thesis": "本作可從豪雨出差、酒會醉倒及被迫與上司同房的連續設定辨認；與 DSOD-069 相近的是人物關係，選片差別在事件從哪裡開始，以及讀者是否接受非自願情境。",
   "title_basis": {
     "performer": "逢澤美優",
@@ -66,6 +66,14 @@
       "basis": "public_source",
       "signal": "已發布評析掃描列出五部同演員站內作品；MIAB-677 的來源簡介以系列紀錄宣傳為主。",
       "supports": "站內延伸連結及單一劇情前提與企劃宣傳的選片差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/DASS-562.json:series,series_status,sources；data/official-facts/DSOD-069.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "#401 正確官方系列核對；官方相同系列及新增站內連結；更正 main 過時的未核對說法，保留原選片差異；審查端指定窄修：移除新增官方來源前的內部作業修飾；移除作業修飾後保留逐欄核對意義及正文漢字不減。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://dasdas.jp/works/detail/dass562",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

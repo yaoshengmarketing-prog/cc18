@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "EKDV-831",
-  "review_sha256": "744c18da2441b162c57ec14d95205bcb46dd848dbe485b3097dc5aff40c9781d",
+  "review_sha256": "b30449fafddcd8985ad12a65b7c9a50cf933dab4232bbe9e2da98730e8ad20be",
   "selected_thesis": "來源把搭檔缺席寫成改變原定拍攝的理由，再安排天川空向陌生人開口。這是臨時轉向的企劃，與既有戀人同居的日常關係不同。",
   "title_basis": {
     "performer": "天川空",
@@ -60,6 +60,14 @@
       "basis": "public_source",
       "signal": "同樣由天川空演出的 EKDV-826，以同居戀人為前提，簡介列出早晨、廚房與浴室等日常場景。",
       "supports": "想看天川空的讀者，可以依偏好的關係設定，在街頭偶遇與戀人同居之間選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/EKDV-831.json:series,series_status,sources；data/official-facts/EKDV-828.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #408 官方系列連結，不刪 EKDV-826 原段；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv831/",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

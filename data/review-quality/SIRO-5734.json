@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "SIRO-5734",
-  "review_sha256": "2c9727a6a76484d903fa5aa1d716644f8ffa4a6001ca15d5499631fb4882822a",
+  "review_sha256": "8f4d564f70409998772e4c6775cbff7290848bca856ce8edf5481d87c74d2f2c",
   "selected_thesis": "體育用品店店員的報名動機",
   "title_basis": {
     "performer": null,
@@ -84,6 +84,14 @@
       "basis": "public_source",
       "signal": "body_type：巨乳",
       "supports": "這項可追溯來源訊號支持文章以「巨乳」作為選片辨識與標題依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/SIRO-5734.json:series,series_status,sources；data/official-facts/SIRO-5722.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "既有真實同系列比較補官方平台來源；依各頁人物背景表達正式系列比較，避免新增模板句；審查端指定窄修：移除新增官方來源前的內部作業修飾；審查端指定：同系列小標改為選片用途。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.mgstage.com/product/product_detail/SIRO-5734/",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MNGS-079",
-  "review_sha256": "6b13601d7a1cb53e10d750988e9a6b9c3c0f553d121f06e7784516348c24b844",
+  "review_sha256": "6039e967843668058a749b4c0dccde011a37c7d7b29488260ef5beb8f2fc3cff",
   "selected_thesis": "臨時模特與休息空檔",
   "title_basis": {
     "performer": "彩月七緒",
@@ -48,6 +48,14 @@
       "basis": "public_source",
       "signal": "data/source-records/MNGS-079.json:source_tags,release_date,studio,actress",
       "supports": "來源欄位支持身分資料、日期及標籤判讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/MNGS-079.json:series,series_status,sources；data/official-facts/MIAB-681.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "更正漏列 MIAB-681 的官方共同系列；移除不實無同系列作品結論；刪去新增句中的編輯作業語氣；以讀者選片用途交代延伸比較；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://moodyz.com/works/detail/MNGS079",
+      "checked_at": "2026-12-11",
       "observation_refs": []
     }
   ],

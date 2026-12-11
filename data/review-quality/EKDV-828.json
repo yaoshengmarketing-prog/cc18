@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "EKDV-828",
-  "review_sha256": "f7f151c1aef262807e936107e7cc849556cc6c86119cb22d1099709fcf917e21",
+  "review_sha256": "dfe6ea415289cff59313d4ef8df5013bc6b01bc02d8e4de73136e079612d4373",
   "selected_thesis": "原定男演員未到場，來源將響蓮的主動邀約設為企劃轉折。",
   "title_basis": {
     "performer": "響蓮",
@@ -62,6 +62,14 @@
       "supports": "正文作品資料中的官方日期、版本片長與導演欄",
       "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv828/",
       "checked_at": "2026-11-29"
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/EKDV-828.json:series,series_status,sources；data/official-facts/EKDV-831.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #408 正確系列連結及 main EKDV-830；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ekdv828/",
+      "checked_at": "2026-12-11",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [

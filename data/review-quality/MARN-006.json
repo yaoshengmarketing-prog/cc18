@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MARN-006",
-  "review_sha256": "bb7fbe54c6032472a4ed80b869a9755ac120eb43e88165c0cd34462ad505679a",
+  "review_sha256": "448dba398cbcdcc6d7a156fc0e06acee690f799d3cc619653a02a8f5ec281ada",
   "selected_thesis": "MARN-006 的來源簡介著重波多野結衣加入「Anew」的企劃宣傳，沒有交代旅館接待或夫妻衝突那樣的人物關係；選片時可先按想看演員形象企劃，還是明確情境故事來區分。",
   "title_basis": {
     "performer": "波多野結衣",
@@ -63,6 +63,14 @@
       "observation_refs": [],
       "source_url": "https://api.video.dmm.co.jp/graphql",
       "checked_at": "2026-12-06"
+    },
+    {
+      "basis": "public_source",
+      "signal": "data/official-facts/MARN-006.json:series,series_status,sources；data/official-facts/MARN-007.json:series,series_status,sources（2026-12-11 重讀既有查核紀錄，未重新開啟官網）",
+      "supports": "保留 #371 官方系列改善及 main 同演員延伸選片；審查端指定窄修：移除新增官方來源前的內部作業修飾。原有同演員與同片商延伸選片保留，未推定集數或相鄰前後作。",
+      "source_url": "https://video.dmm.co.jp/av/content/?id=5050marn00006",
+      "checked_at": "2026-12-11",
+      "observation_refs": []
     }
   ],
   "unsupported_claims_excluded": [
