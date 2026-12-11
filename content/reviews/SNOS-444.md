@@ -92,7 +92,7 @@ S1 官方作品頁記錄 DVD 版 120 分鐘、Blu-ray 版 120 分鐘。FANZA 公
 
 官方 DVD 品番為 SNOS444、Blu-ray 品番為 9SNOS444，FANZA 品番為 snos00444。S1 官方資料列片商為エスワン ナンバーワンスタイル，導演為嵐山みちる；官方頁未列系列，官方前後作尚無紀錄。FANZA 公開前端資料列標籤／レーベル為 S1 NO.1 STYLE。原始標題與完整來源標籤保留在作品資料區。
 
-以上資料於 2026-12-05 核對，來源為 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS444)、[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及[本站來源頁](https://cc18.tv/player.php?uuid=2MNfDoanP46&cat=19)。本站來源頁用來核對來源檔，不是片商官網。本次沒有觀看影片內容。評分方式見[編輯方法](/method/)。
+以上資料於 2026-12-05 核對，來源為 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS444)、[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=snos00444)及[本站來源頁](https://cc18.tv/player.php?uuid=2MNfDoanP46&cat=19)。本站來源頁用來核對來源檔，不是片商官網。本次沒有觀看影片內容。評分方式見[編輯方法](/method/)。
 
 ## 正版哪裡看得到
 
