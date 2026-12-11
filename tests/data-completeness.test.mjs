@@ -48,6 +48,15 @@ test('accepts studio performer profiles for measurements but rejects studio work
   assert.ok(validateSupplement(person, work.id, performerFields).includes('height_cm'));
 });
 
+test('Attractive agency measurements accept the official domain and reject lookalikes', () => {
+  const person = {schema_version: 1, id: work.id, facts: {height_cm: [{
+    ...source, value: 155, source_url: 'https://attractive-llc.net/model/',
+  }]}};
+  assert.deepEqual(validateSupplement(person, work.id, performerFields), []);
+  person.facts.height_cm[0].source_url = 'https://attractive-llc.net.example.com/model/';
+  assert.ok(validateSupplement(person, work.id, performerFields).includes('height_cm'));
+});
+
 test('allows D-grade web sources when marked 網路公開資料整理 and records other writings', () => {
   const web = {
     value: '甲寫法',

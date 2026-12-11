@@ -63,6 +63,7 @@ export const isOfficialPrivateFactSource = (entry) => {
   const host = urlHost(entry.source_url);
   const path = host ? new URL(entry.source_url).pathname : '';
   return agencyDomains.test(host)
+    || /(^|\.)attractive-llc\.net$/i.test(host)
     || (studioDomains.has(host) && /\/(?:actress|talent|model)(?:\/|$)/i.test(path))
     || (entry.source_kind === 'performer_official' && performerPlatforms.test(host));
 };
