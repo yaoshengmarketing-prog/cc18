@@ -1,41 +1,51 @@
 {
   "schema_version": 2,
   "id": "MIAB-677",
-  "checked_at": "2026-09-16T07:28:42.486Z",
-  "review_sha256": "b35d1845b06f05d911c0ba0c7efa6685f0b87d499fd4f32815eeb5967d5c2793",
+  "checked_at": "2026-12-12T09:17:17.806Z",
+  "review_sha256": "5db7745911430dfac94ba89501b27c4dec3427f940fda18ce3119d281db97256",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 4,
-          "excerpt": "因為目前最穩定、最可追溯的辨識點不是情節，而是系列名稱與企劃名本身。public source 提供的 core source concept 即為「ドリームウーマン」，creative brief 的 source concepts 也指出「夢幻女郎Vol.101」與「逢澤美優"
-        }
-      ]
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 2,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

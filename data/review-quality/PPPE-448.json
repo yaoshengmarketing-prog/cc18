@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "PPPE-448",
+  "review_sha256": "1d1b573324d764ec9afc178a78035deeaef18183c95bc25e4ee590a1f749f342",
+  "selected_thesis": "本作以役野滿里奈的辣妹造型與美容院按摩服務作為公開設定；想按服務場景挑片，可先看本作，偏好家政角色或多位演員共同主題則有不同選擇。",
+  "title_basis": {
+    "performer": "役野滿里奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "役野滿里奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "LTX破解版]笑容滿分",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "役野滿里奈",
+    "presentation_feature": "LTX破解版]笑容滿分",
+    "editorial_judgment": "用服務發生的場景與演員配置，區分本作、家政婦企劃及群像姿勢主題的選片理由。",
+    "source_keywords": [
+      "役野滿里奈",
+      "LTX破解版]笑容滿分",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介將辣妹造型、美容院與按摩服務連在一起。",
+      "supports": "美容院服務是本作可核對的選片入口。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPPE-455 的來源簡介以家政婦、家務與契約期間的服務為設定。",
+      "supports": "同演員作品可依服務場景及角色身分作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPBD-325 的來源資料列役野滿里奈為演員之一，並以多位演員的共同姿勢主題介紹作品。",
+      "supports": "想看單一演員的明確服務設定與想看群像主題的讀者，可作不同選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出兩種官方日期與配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題的翻譯或修飾語當作官方人物身分。",
+    "未推定導演、官方系列、前後作、DVD 片長、評價分數或影片章節。",
+    "未將宣傳文案解讀為實際演出或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
