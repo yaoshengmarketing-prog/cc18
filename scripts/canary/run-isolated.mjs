@@ -151,7 +151,7 @@ try {
       child.stdout.on('data', (chunk) => {
         process.stdout.write(chunk);
         const lines = (pending + chunk).split(/\r?\n/u);
-        pending = lines.pop();
+        pending = lines.pop().slice(-200_000);
         for (const line of lines) {
           if (!line.startsWith(PUBLISH_FAILURE_RESULT)) continue;
           try {

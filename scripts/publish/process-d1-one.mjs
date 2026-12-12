@@ -53,15 +53,20 @@ if (isExcluded(movieId)) {
 const slug = movieId.toLowerCase();
 const runCheck = (args, cwd) => new Promise((resolveCheck, rejectCheck) => {
   const child = spawn(process.execPath, args, {cwd, stdio: ['ignore', 'pipe', 'pipe']});
-  let output = '';
-  const collect = (stream) => (chunk) => {
-    stream.write(chunk);
-    output = (output + chunk).slice(-2_000_000);
-  };
-  child.stdout.on('data', collect(process.stdout));
-  child.stderr.on('data', collect(process.stderr));
+  let stdout = '';
+  let stderr = '';
+  child.stdout.setEncoding('utf8');
+  child.stderr.setEncoding('utf8');
+  child.stdout.on('data', (chunk) => {
+    process.stdout.write(chunk);
+    stdout = (stdout + chunk).slice(-2_000_000);
+  });
+  child.stderr.on('data', (chunk) => {
+    process.stderr.write(chunk);
+    stderr = (stderr + chunk).slice(-2_000_000);
+  });
   child.once('error', rejectCheck);
-  child.once('close', (code) => resolveCheck({code, output}));
+  child.once('close', (code) => resolveCheck({code, output: stdout + '\n' + stderr}));
 });
 
 const run = async (command, args, env = {}) => {
