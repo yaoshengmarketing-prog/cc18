@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DDH-468",
+  "review_sha256": "fd601533cd257dab5aa8724177c560bc0a9e16bc140316f939f9fd7f598185cf",
+  "selected_thesis": "來源簡介雖先列舉旅館裡可能出現的不同關係，本作具體描述的是隔兩個月再見的兩人與有償攝影安排；這比旅館場景或來源分類名稱更能幫助選片。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "うらキン",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "うらキン",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "以有償攝影的關係起點，區分本作與來源簡介列舉的其他旅館情境；不把來源案例編號當成官方系列集數。",
+    "source_keywords": [
+      "うらキン",
+      "角色扮演",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先列舉情侶、婚外關係等旅館情境，再描述隔兩個月重逢的有償攝影案例。",
+      "supports": "本作的具體選片線索是再次見面與拍攝條件，而非所有列舉情境都屬於本作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料記載官方配信開始日為 2026-11-20、配信版片長為 61 分鐘。",
+      "supports": "可分別標示配信日期與版本片長，不推作實體版資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料記載官方系列欄未列；來源檔另有「うらキン」分類。",
+      "supports": "不能把來源分類或案例編號認定為官方系列及前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係及官方出演者欄均無已核實姓名；本站掃描沒有其他已發布的同演員評析頁。",
+      "supports": "不從作品標題推定演員姓名，也不建立無依據的同演員比較連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「沙知」或官方商品標題「さち」認定為已核實的演員姓名。",
+    "不把「case.11」或來源分類「うらキン」認定為官方系列集數。",
+    "不推定導演、前後作、DVD 或 Blu-ray 片長、官方發售日及觀眾口碑。",
+    "不將來源簡介的隱密拍攝設定說成已核實的真實事件或實際觀看結果。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
