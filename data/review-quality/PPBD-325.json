@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "PPBD-325",
+  "review_sha256": "56ca21390ceed4a1322ce403e2e2b328aee73ab1264f8c93798d429847c34d83",
+  "selected_thesis": "本作的公開設定把多位演員集中在站姿背後位主題；想看九井珠奈緒以不同角色造型為主的作品，則可對照 BBTU-123。兩者的差別在企劃設定，不能據此判斷成片品質。",
+  "title_basis": {
+    "performer": "Hitomi（田中瞳）、美園和花、中山文香、姬咲華、月野霞、有岡美羽、楪可憐、北野未奈、朝倉心奈、瀬田一花、高橋里帆、新井里真、水原美園、柏木小夏、桃瀬胡桃、穗花愛里、都月琉衣紗、似鳥日菜、羽月乃蒼、九井珠奈緒、華澄結愛、小坂日葵、役野滿里奈、百永さりな、静河、杏津杏、水川堇（水喜麗、水稀美里、百多美里、相原堇)",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "Hitomi（田中瞳）",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "美園和花",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "中山文香",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "姬咲華",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "Hitomi（田中瞳）",
+    "presentation_feature": "美園和花",
+    "editorial_judgment": "用公開設定比較群像姿勢主題與同演員的角色造型企劃，並釐清日期、版本與目前沒有紀錄的資料。",
+    "source_keywords": [
+      "Hitomi（田中瞳）",
+      "美園和花",
+      "中山文香",
+      "姬咲華"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作標題、簡介與演員名單均指向多人共同演出的站姿背後位主題。",
+      "supports": "本作可按群像與共同主題挑選，不能從宣傳形容推斷實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "BBTU-123 的來源快照以九井珠奈緒的三種角色造型為設定，且兩作有同演員關係。",
+      "supports": "兩作可比較共同主題與角色造型兩種選片入口。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OPPAI 官方作品頁列官方發售日與 DVD 版片長；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期按類型、片長按版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方頁未列導演與系列；現有資料未記錄 FANZA 評分及官方章節表。",
+      "supports": "不建立前後作關係，也不推論口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案對表情、動作與刺激程度的形容寫成觀看觀察或品質評語。",
+    "未將相近番號或共同題材推定為官方系列、前作或後作。",
+    "未補寫 FANZA 評分、評論、官方章節或演員經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
