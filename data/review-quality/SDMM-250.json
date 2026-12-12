@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "SDMM-250",
+  "review_sha256": "aa5c666d94a60ae677b9f7cda4e6d751d17b3f37d9fa091a4b4faa66fa6306d8",
+  "selected_thesis": "本作的辨識點是花守夏步在魔鏡號企劃中主動尋找素人 M 男；同樣標示魔鏡號的 SDMM-238 從接吻調查出發，SDMM-242 則從辦公區女性的按摩企劃出發。選片時，先看自己想追的是哪一種參與者與互動前提。",
+  "title_basis": {
+    "performer": "花守夏步",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花守夏步",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "マジックミラー号",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花守夏步",
+    "presentation_feature": "マジックミラー号",
+    "editorial_judgment": "以魔鏡號企劃的參與者和接觸方式比較作品，不將宣傳描述當成觀看品質或實際演出評語。",
+    "source_keywords": [
+      "花守夏步",
+      "マジックミラー号",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫花守夏步在魔鏡號中尋找素人 M 男，並以反向搭訕展開企劃。",
+      "supports": "本作以女方主動接觸和 M 男設定作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDMM-238 來源簡介以已婚女性的接吻調查為起點；SDMM-242 來源簡介以辦公區女性與按摩企劃為起點。",
+      "supports": "三部作品的參與者與企劃起點不同，可以據此做題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方資料列導演マボロシ子、系列マジックミラー号、演員日文署名花守夏歩。",
+      "supports": "本作身分、導演與官方系列名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-12-17、配信開始日 2026-11-24、配信版 145 分鐘。",
+      "supports": "發售與配信日期分列，片長按配信版本標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描列出花守夏步的六部其他作品。",
+      "supports": "同演員延伸連結僅使用已發布的本站頁面。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「鎮上第一」當成經查證的排名。",
+    "不推論實際畫面、聲音、台詞、演出品質或影片分段。",
+    "不用品番順序推定前作、後作。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不補寫 FANZA 評分、評論或未核對的 DVD 資料。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
