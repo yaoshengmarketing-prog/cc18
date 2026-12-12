@@ -446,9 +446,9 @@ export async function runPostbuildSeo({
       throw new Error(`Public canonical origin or path mismatch in ${relativePath}: ${canonical}`);
     }
     if (/name="robots" content="[^"]*noindex/i.test(html)) noindexUrls.add(canonical);
-    if (titles.has(title)) throw new Error(`Duplicate page title: ${title}`);
+    if (titles.has(title)) throw new Error(`Duplicate page title: ${title} (${titles.get(title)} and ${canonical})`);
     titles.set(title, canonical);
-    if (descriptions.has(description)) throw new Error(`Duplicate meta description: ${description}`);
+    if (descriptions.has(description)) throw new Error(`Duplicate meta description: ${description} (${descriptions.get(description)} and ${canonical})`);
     descriptions.set(description, canonical);
     const canonicalPathname = new URL(canonical).pathname;
     if (canonicalPathname.startsWith('/reviews/')) throw new Error(`Legacy review canonical remains after work URL migration: ${canonical}`);
