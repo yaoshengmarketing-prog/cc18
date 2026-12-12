@@ -457,3 +457,13 @@
 2. 新踩到的坑：補一條，寫清四段，並註明日期與 PR／紀錄檔。
 3. 修好程式擋之後：把「修正中」或「還缺什麼」改成測試名稱或腳本名稱，不要刪掉歷史。
 4. 能小範圍安全補檢查時就補；不要改排程時刻，不要動 `functions/exclusion-ids.js`，不要動 slothub。
+
+
+## 2026-12-12 三條排程的單件失敗
+
+單部異常只隔離該部，排程繼續。只有系統性錯誤才停機。
+
+- 整點發文反覆試同一篇，整輪顯示失敗。發布前檢查必須有能歸給本部的診斷，涉及全站檢查時，同一檢查還要在原始 commit 跑綠。若來源標籤等其他頁變紅，留給全站排查。首筆經確認的作品錯誤寫入 D1 的 `last_error_code`，前綴為 `PUBLISH_WORK:`，第二次連續的作品錯誤轉 `blocked`。已隔離的作品從自動候選查詢消失，排程摘要列番號與原因。站主確認 checkpoint 修正後，可用 `node scripts/publish/requeue-quarantined.mjs <番號>` 重設該筆 publish job。Git、部署與無法歸因的檢查錯誤仍讓排程顯示失敗。
+- Backfill 單次入隊前缺欄造成 1/1 的錯誤率。 `enqueue-one.mjs` 先用本站及 FANZA 資料補日期，單筆缺項以 exit 7 寫入 `manual-pool.json`。快取和新選片都跳過人工池。作品資料錯誤不列入系統錯誤率。
+- OldFix 把已還原、已移到人工池的頁面算成系統失敗，兩次便寫 STOP。 `checkAndIsolatePages` 只隔離明確造成檢查失敗的頁面，重驗其餘頁面，exit 6 由 wrapper 記入警報與 heartbeat。無法歸因、Git 與開 PR 失敗仍走原有故障處理。
+- `page-title-preflight.mjs` 在完整 postbuild 驗證前比對實際渲染的作品、標籤、系列和演員頁標題，列出撞題路徑。作品產稿沿用番號識別，已有渲染索引時會先用番號調整新稿撞題。來源標籤同名的修正由 PR #439 負責。

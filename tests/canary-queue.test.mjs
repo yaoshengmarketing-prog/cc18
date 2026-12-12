@@ -5,6 +5,9 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {EventEmitter} from 'node:events';
 import {D1RestQueueStore, FileQueueStore} from '../scripts/queue/store.mjs';
+import {publishFailureDisposition, classifyValidationFailure} from '../scripts/publish/lib/work-failure.mjs';
+import {disambiguateNewWorkTitle, duplicatePageTitles, readPageTitleIndex} from '../scripts/seo/page-title-preflight.mjs';
+import {mkdir, writeFile} from 'node:fs/promises';
 import {excludedIds} from '../src/lib/exclusions.mjs';
 import {bindSql, WranglerQueueStore} from '../scripts/editorial/lib/wrangler-queue-store.mjs';
 import {completeEditorialAfterCheckpoint} from '../scripts/editorial/lib/handoff-order.mjs';
@@ -230,6 +233,78 @@ test('a fresh work is selected before a failed work and completed editorial rema
     const reopened = await store.requeueFailedPublish({jobId: failedPublish.id, now});
     assert.equal(reopened.status, 'queued');
     assert.equal(reopened.attempt, 0);
+  } finally {
+    await rm(directory, {recursive: true, force: true});
+  }
+});
+
+test('two consecutive owned publication failures persist and remove that work from the next drain', async () => {
+  const directory = await mkdtemp(join(tmpdir(), 'publish-quarantine-'));
+  const bad = 'TEST-001';
+  const good = 'TEST-002';
+  const when = new Date('2026-12-01T00:00:00Z');
+  try {
+    const file = join(directory, 'queue.json');
+    let store = new FileQueueStore(file);
+    for (const [id, releaseDate] of [[bad, '2026-11-30'], [good, '2026-11-29']]) {
+      await store.upsertDiscovery({record: {id, release_date: releaseDate, source_url: 'https://cc18.tv/?uuid=' + id, description: 'fixture'},
+        classification: 'eligible', runId: null, priority: 1, stages: ['editorial']});
+      const job = await store.findJob({movieId: id, stage: 'editorial'});
+      await store.claim({stage: 'editorial', jobId: job.id, workerId: 'editor'});
+      await store.finishJob({jobId: job.id, workerId: 'editor', outcome: 'completed'});
+      await store.enqueueJob({movieId: id, stage: 'publish'});
+    }
+    const job = await store.findJob({movieId: bad, stage: 'publish'});
+    const failure = {workFailure: {code: 'CONTENT_VALIDATION'}};
+    for (const expected of ['retry', 'blocked']) {
+      store = new FileQueueStore(file);
+      const lease = await store.claim({stage: 'publish', jobId: job.id, workerId: 'publisher', now: when});
+      const disposition = publishFailureDisposition(lease, failure);
+      assert.equal(disposition.outcome, expected);
+      await store.finishJob({jobId: lease.id, workerId: 'publisher', retryAt: when.toISOString(), now: when, ...disposition});
+    }
+    const candidates = await store.listCanaryCandidates({now: when, requireCompletedEditorial: true});
+    assert.deepEqual(candidates.map(({movie_id}) => movie_id), [good]);
+    const blocked = await store.findJob({movieId: bad, stage: 'publish'});
+    const released = await store.requeueBlocked({jobId: blocked.id, allowedErrorCodes: [blocked.last_error_code], resetAttempts: true});
+    assert.equal(released.attempt, 0);
+    assert.equal(released.last_error_code, null);
+  } finally {
+    await rm(directory, {recursive: true, force: true});
+  }
+});
+
+test('validation attribution rejects foreign, mixed and truncated content diagnostics', () => {
+  const diagnostic = (ids, count = ids.length) => [
+    JSON.stringify({event: 'content_validation_summary', blocker_counts: {MISMATCH: count}}),
+    JSON.stringify({event: 'content_validation_blockers', blockers: ids.map((id) => ({id, code: 'MISMATCH'}))}, null, 2),
+  ].join('\n');
+  const classify = (ids, count) => classifyValidationFailure(['validate-content.mjs'], diagnostic(ids, count), 'TEST-001');
+  assert.deepEqual(classify(['TEST-001']), {code: 'CONTENT_VALIDATION', message: 'MISMATCH'});
+  assert.equal(classify(['OTHER-001']), null);
+  assert.equal(classify(['TEST-001', 'OTHER-001']), null);
+  assert.equal(classify(['TEST-001'], 2), null);
+  assert.deepEqual(publishFailureDisposition({attempt: 2, max_attempts: 5, last_error_code: 'PUBLISH_WORK:CONTENT_VALIDATION'},
+    {code: 'PUBLISH_GIT_FAILED'}), {outcome: 'retry', errorCode: 'PUBLISH_GIT_FAILED'});
+});
+
+test('title preflight reports rendered paths across works, tags, series and performer routes', async () => {
+  const directory = await mkdtemp(join(tmpdir(), 'publication-titles-'));
+  try {
+    const fixture = [['works/test-001', 'Listed &amp; reviewed'], ['tags/source-1', 'Listed &#38; reviewed'],
+      ['series/fixture', 'Unique series'], ['actresses/fixture', 'Listed &amp; reviewed']];
+    for (const [route, title] of fixture) {
+      await mkdir(join(directory, route), {recursive: true});
+      await writeFile(join(directory, route, 'index.html'), '<title>' + title + '</title>');
+    }
+    const titles = await readPageTitleIndex(directory);
+    titles.set('Generic｜JAV 影格', ['/series/fixture/']);
+    assert.equal(disambiguateNewWorkTitle('Generic', 'TEST-001', titles), 'TEST-001｜Generic');
+    const collisions = await duplicatePageTitles(directory);
+    assert.deepEqual(collisions, [{title: 'Listed & reviewed', paths: ['/actresses/fixture/', '/tags/source-1/', '/works/test-001/']}]);
+    const report = (value) => 'CC18_DUPLICATE_PAGE_TITLES=' + JSON.stringify(value);
+    assert.equal(classifyValidationFailure(['astro-build.mjs'], report(collisions), 'TEST-001').code, 'PAGE_TITLE_COLLISION');
+    assert.equal(classifyValidationFailure(['astro-build.mjs'], report(collisions), 'OTHER-001'), null);
   } finally {
     await rm(directory, {recursive: true, force: true});
   }

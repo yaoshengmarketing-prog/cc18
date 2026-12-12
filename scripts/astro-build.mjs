@@ -17,5 +17,8 @@ for (const command of ['check', 'build']) {
   if (result.status !== 0) process.exit(result.status ?? 1);
 }
 
+const titles = spawnSync(process.execPath, [fileURLToPath(new URL('./seo/page-title-preflight.mjs', import.meta.url))], {stdio: 'inherit', env});
+if (titles.status !== 0) process.exit(titles.status ?? 1);
+
 const seo = spawnSync(process.execPath, [fileURLToPath(new URL('./postbuild-seo.mjs', import.meta.url))], {stdio: 'inherit', env});
 if (seo.status !== 0) process.exit(seo.status ?? 1);

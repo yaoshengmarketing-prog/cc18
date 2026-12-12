@@ -11,7 +11,7 @@ test('scheduled drain processes every queued work serially and continues after o
     {exitCode: 1, report: {
       event: 'isolated_canary_finished',
       movie_id: 'FAILED-001',
-      work_error: {phase: 'checkpoint_restore', message: 'checkpoint fixture failed'},
+      work_error: {scope: 'work', stage: 'publish', status: 'blocked', code: 'CONTENT_VALIDATION', message: 'fixture content failed'},
     }},
     {exitCode: 0, report: {event: 'isolated_canary_finished', movie_id: 'NEXT-001'}},
     {exitCode: 0, report: {event: 'isolated_canary_queue_empty'}},
@@ -30,8 +30,8 @@ test('scheduled drain processes every queued work serially and continues after o
   assert.deepEqual(summary.failed, ['FAILED-001']);
   assert.deepEqual(summary.work_errors, [{
     movie_id: 'FAILED-001',
-    phase: 'checkpoint_restore',
-    message: 'checkpoint fixture failed',
+    scope: 'work', stage: 'publish', status: 'blocked', code: 'CONTENT_VALIDATION',
+    message: 'fixture content failed',
   }]);
   assert.equal(summary.stop_reason, 'queue_empty');
   assert.equal(summary.outcome, 'partial');
@@ -198,4 +198,24 @@ test('repeated selection cannot create an endless drain loop', async () => {
     logger: quietLogger,
     runOne: async () => ({exitCode: count++ ? 1 : 0, report: {event: 'isolated_canary_finished', movie_id: 'SAME-001'}}),
   }), /same movie twice/u);
+});
+
+test('a round containing only a confirmed isolated work is partial and exits green', async () => {
+  const summary = await drainIsolatedQueue({logger: quietLogger, maximumWorks: 1,
+    runOne: async () => ({exitCode: 1, report: {event: 'isolated_canary_finished', movie_id: 'BAD-001',
+      work_error: {scope: 'work', status: 'retry', code: 'CONTENT_VALIDATION'}}}),
+  });
+  assert.equal(summary.outcome, 'partial');
+  assert.equal(queueDrainExitCode(summary), 0);
+});
+
+test('system failures remain red when another work succeeds', async () => {
+  const results = [
+    {exitCode: 1, report: {event: 'isolated_canary_finished', movie_id: 'BAD-001', work_error: {phase: 'checkpoint_save'}}},
+    {exitCode: 0, report: {event: 'isolated_canary_finished', movie_id: 'GOOD-001'}},
+    {exitCode: 0, report: {event: 'isolated_canary_queue_empty'}},
+  ];
+  const summary = await drainIsolatedQueue({logger: quietLogger, runOne: async () => results.shift()});
+  assert.deepEqual(summary.completed, ['GOOD-001']);
+  assert.equal(queueDrainExitCode(summary), 1);
 });

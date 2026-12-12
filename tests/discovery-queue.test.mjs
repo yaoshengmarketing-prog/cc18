@@ -359,7 +359,10 @@ test('reopens only an explicitly targeted failed D1 publish job', async () => {
   assert.equal(requeued.status, 'queued');
   assert.match(statement.sql, /stage='publish' AND status='failed'/u);
   assert.match(statement.sql, /attempt=0/u);
-  assert.deepEqual(statement.params, ['2026-09-03T01:20:00.000Z', 'publish-1']);
+  assert.deepEqual(statement.params, [0, '2026-09-03T01:20:00.000Z', 'publish-1']);
+  await store.requeueFailedPublish({jobId: 'publish-1', preserveErrorCode: true, now: new Date('2026-09-03T01:20:00Z')});
+  assert.match(statement.sql, /CASE WHEN \? THEN last_error_code ELSE NULL END/u);
+  assert.deepEqual(statement.params, [1, '2026-09-03T01:20:00.000Z', 'publish-1']);
 });
 
 test('fails closed when the listing selector returns no candidates', async () => {
