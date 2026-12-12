@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "HEYZO-3984",
+  "review_sha256": "b4eb2c9e1fb3306fc95095e3fe23577dccb9a29b46c5229b463f7558e6839828",
+  "selected_thesis": "「Vol.2」是來源標題的一部分；現有資料不足以確認官方系列、前作或兩部作品的設定差異。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高畫質",
+    "presentation_feature": "720p",
+    "editorial_judgment": "回答 Vol.2 是否構成可核對的系列關係，並說明目前能依哪些公開資料選片。",
+    "source_keywords": [
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題含「美熟女們」與「Vol.2」；來源描述僅重複標題。",
+      "supports": "可辨認題材字樣，但無法從描述確認具體情節或與另一部作品的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與系列關係皆為空；已提供的官方資料沒有核實系列或前後作。",
+      "supports": "不能把 Vol.2 直接寫成官方第二集，也不能指定前作或比較兩作內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄 2026-11-21；官方日期與各版本片長尚無紀錄。",
+      "supports": "來源檔日期須保留原值，不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將 Vol.2 認定為官方系列集數或推定前後作。",
+    "未推測演員人數、人物關係、影片章節或觀看品質。",
+    "未將來源檔日期改稱官方發售日或配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
