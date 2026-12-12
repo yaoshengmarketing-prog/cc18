@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "SOAV-107",
+  "review_sha256": "4793a10bc6ee3bac225bd344c85893ec791cfa2c2253402f0b15e6f7c347bd66",
+  "selected_thesis": "本作來源簡介以已婚母親的壓力、社交網站交友與對丈夫的罪惡感串起不倫設定；想按人物處境挑片的讀者，可藉此與倉本蓳其他題材分開。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "人妻偷吃心",
+        "source_field": "title"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "人妻偷吃心",
+    "editorial_judgment": "比較同演員作品的人物關係：本作從已婚母親的壓力出發，與再婚家庭衝突或機器人設定的選片方向不同。",
+    "source_keywords": [
+      "倉本蓳",
+      "人妻偷吃心",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到婚後育兒壓力、透過社交網站認識其他男人，以及對丈夫的罪惡感。",
+      "supports": "以人物處境與動機辨識本作的不倫設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列官方發售日 2023-12-05、官方配信開始日 2023-12-02、配信版 114 分鐘。",
+      "supports": "將日期類型與版本片長分別記錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUDR-348 的來源簡介以母親再婚、繼父與爭取母親關注為設定；HMN-775 的來源簡介以買錯型號的機器人為設定。",
+      "supports": "同演員作品可按人物關係與題材前提作具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的官方資料列導演黄色いヒョウ、系列「人妻の浮気心」、日文演員署名倉本すみれ。",
+      "supports": "交代官方身分資料，不由題材相似推算系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的畫面、聲音、台詞、演出或節奏。",
+    "未將來源簡介當作已核對的官方簡介。",
+    "未推算官方系列的前作、後作或集數。",
+    "未將來源檔日期改稱為官方日期。",
+    "未編造 DVD、Blu-ray 片長、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
