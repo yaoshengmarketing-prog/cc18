@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-348",
+  "review_sha256": "3d70f3f8eab3288157c393576f314ca6f65f63501c3638ec935d71b1175fdfe7",
+  "selected_thesis": "本作的辨識點是女兒因母親準備再婚生育而試圖阻止家庭關係改變；選片時應把這種家庭占有衝突，與倉本蓳其他作品的人工伴侶或報復設定分開。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "我才不要當姊姊",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "我才不要當姊姊",
+    "editorial_judgment": "從女兒試圖獨占母親關注的動機，辨認本作與同演員其他設定的選片差異。",
+    "source_keywords": [
+      "倉本蓳",
+      "我才不要當姊姊",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明母親準備再婚並打算生育，女兒擔心不再受到同樣的關注。",
+      "supports": "本作以家庭關係改變與占有欲作為故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-775 的來源簡介以獨居者買到訂錯型號的機器人開場。",
+      "supports": "同演員作品可依家庭衝突與人工伴侶兩種不同設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢作品頁列官方發售日與 DVD 版片長；FANZA 公開資料另列配信開始日與配信版片長。",
+      "supports": "日期類型與版本片長須分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為配信開始日。",
+    "未以番號推定官方前後作或系列關係。",
+    "未推論影片章節、實際呈現、演員表現或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
