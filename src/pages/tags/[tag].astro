@@ -10,7 +10,7 @@ import {loadPublishedTopicCatalog} from '../../lib/topic-catalog.mjs';
 import {normalizeSourceTagLabel, resolveSourceTag, sourceTagPath, taxonomyTag} from '../../lib/taxonomy';
 import {sourceRecordFor} from '../../lib/source-records';
 type TopicCard = Awaited<ReturnType<typeof import('../../lib/movie-master.mjs').loadPublishedMovieCardRecords>>['records'][number]['card'];
-interface Props {tagId: string; kind: 'canonical' | 'legacy' | 'source'; sourceLabel?: string; reviews?: Review[]; cards?: TopicCard[];}
+interface Props {tagId: string; kind: 'canonical' | 'legacy' | 'source'; sourceLabel?: string; disambiguateSourceLabel?: boolean; reviews?: Review[]; cards?: TopicCard[];}
 export async function getStaticPaths() {
   const reviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
   const reviewIds = new Set(reviews.map(({data}) => data.id));
@@ -41,21 +41,29 @@ export async function getStaticPaths() {
       sourceGroups.set(tagId, group);
     }
   }
+  const sourceLabelCounts = new Map<string, number>();
+  for (const {label} of sourceGroups.values()) {
+    sourceLabelCounts.set(label, (sourceLabelCounts.get(label) ?? 0) + 1);
+  }
   const source = [...sourceGroups].map(([tagId, group]) => ({
     params: {tag: tagId},
-    props: {tagId, kind: 'source', sourceLabel: group.label, reviews: group.reviews.sort(byNewest)},
+    props: {
+      tagId, kind: 'source', sourceLabel: group.label, reviews: group.reviews.sort(byNewest),
+      disambiguateSourceLabel: (sourceLabelCounts.get(group.label) ?? 0) > 1,
+    },
   }));
   return [...canonical, ...legacy, ...source];
 }
-const {tagId, reviews = [], kind, sourceLabel} = Astro.props;
+const {tagId, reviews = [], kind, sourceLabel, disambiguateSourceLabel} = Astro.props;
 const cards: TopicCard[] = Astro.props.cards ?? [];
 const tag = taxonomyTag(tagId);
 const label = sourceLabel ?? tag?.label;
 if (!label) throw new Error(`Unknown taxonomy tag: ${tagId}`);
+const seoLabel = disambiguateSourceLabel ? `${label}（來源標籤 ${tagId.slice('source-'.length)}）` : label;
 const count = kind === 'canonical' ? cards.length : reviews.length;
 const indexable = (kind === 'canonical' || kind === 'source') && count >= 3;
 ---
-<BaseLayout title={`#${label}`} description={`${label}作品與影評索引，目前收錄 ${count} 部作品。`} robots={indexable ? undefined : 'noindex,follow'} adult={true}>
+<BaseLayout title={`#${seoLabel}`} description={`${seoLabel}作品與影評索引，目前收錄 ${count} 部作品。`} robots={indexable ? undefined : 'noindex,follow'} adult={true}>
   <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '標籤索引', href: '/tags/'}, {label: `#${label}`, href: Astro.url.pathname}]} />
   <section class="page-intro"><p class="eyebrow">TAG COLLECTION</p><h1>#{label}</h1><p>{kind === 'source' ? `依 CC18 原始標籤「${label}」整理，目前收錄 ${count} 部本站作品。` : `${kind === 'canonical' ? '本站正式題材' : '本站保留的編輯或歷史標籤'}「${label}」，目前聚合 ${count} 部作品。正式題材收錄量達到可提供獨立比較價值後才開放搜尋索引。`}</p></section>
   <section class="card-grid" role="list">
