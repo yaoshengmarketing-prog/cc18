@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "HEZ-940",
+  "generated_at": "2026-12-12T02:46:53.903Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HEZ-940.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "不是平凡的我",
+    "premise": "作品以「不是平凡的我」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「不是平凡的我」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "不是平凡的我",
+      "在店內後方倉庫做愛的故事",
+      "RUU"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻・主婦"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "本作除了「人妻不倫」標籤，還有哪些可核對的設定能幫讀者選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=7TH8YiA23ax&cat=19",
+      "supports": "來源檔記錄十束流羽、便利商店打工與後方倉庫的故事設定；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、演員署名、導演、片商與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=59hez00940",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從便利商店的工作關係辨認本作，而非只看不倫標籤",
+    "分清三種同日日期與配信版資料",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介把原本幾乎不打招呼的便利商店工作熟人，寫成發展秘密關係的兩人；這個人物起點與店內後方倉庫的場景，比單獨的「不倫」標籤更能幫讀者判斷是否合乎選片偏好。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "十束流羽",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "不是平凡的我",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "パート先のコンビニで若い男と肉体関係をもってしまった人妻",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "十束流羽｜便利商店後方的秘密關係",
+  "display_short_title": "便利商店後方的秘密關係",
+  "title": "從擦身而過到秘密關係：便利商店設定怎麼選",
+  "seo_title": "HEZ-940 十束流羽｜便利商店後方的秘密關係選片評析",
+  "social_title": "HEZ-940 十束流羽｜便利商店後方的秘密關係",
+  "short_review": "本作的辨識點是便利商店工作熟人發展秘密關係，而非只有「不倫」分類。來源簡介提供了人物原先疏遠的起點與後方倉庫場景；實際呈現方式尚無紀錄。",
+  "editorial_angle": "用人物原先的工作關係與特定場所，補足籠統題材標籤無法回答的選片問題。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明人妻在便利商店打工，與原本幾乎不打招呼的男子發展關係，並以店內後方倉庫為故事場所。",
+      "supports": "本作的人物起點、工作場所與選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與官方配信開始日均為 2026-12-10，配信版片長為 136 分鐘。",
+      "supports": "分別標示日期類型及配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列演員 RUU(十束るう)、導演ヴェルベット長田、片商ホットエンターテイメント及系列原名。",
+      "supports": "身分與製作資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描未找到其他同演員作品；評價分數、官方章節表及系列前後作均尚無紀錄。",
+      "supports": "比較與資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片的畫面、聲音、台詞、節奏或演出品質。",
+    "未將番號順序推論為系列前後作。",
+    "未補寫未提供的片商作品頁、DVD 商品頁、評價分數或其他同演員番號。"
+  ],
+  "decision_guide": {
+    "thesis": "想看工作場所裡由疏遠熟人轉為秘密關係的公開故事設定，可優先考慮本作；只憑不倫標籤選片，會漏掉便利商店與後方倉庫這兩個具體條件。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以便利商店打工、原先疏遠的兩人及後方倉庫建立故事設定。",
+      "官方資料已列配信版片長，官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "偏好便利商店工作場所與秘密關係交織的成人劇情設定，並想先確認人物如何相識的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "想找已有可核對章節安排或站內同演員作品對照後才選片的讀者；這兩類資料目前尚無紀錄。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "本作比「不倫」標籤多了哪些可供選片的設定？",
+      "三個相同日期各代表什麼？",
+      "目前能確認哪個版本的片長、評價與章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "故事設定的辨識點",
+      "body": "HEZ-940 由十束流羽演出，片商為ホットエンターテイメント。來源簡介寫的是一名在便利商店打工的人妻，與原本幾乎不打招呼、只是擦身而過的男子發展秘密關係；文案又以早晨買啤酒與下酒菜準備回家，以及店內後方倉庫，交代兩人的接觸方式和場所。這回答了選片前的一個實際問題：本作除了「不倫」分類，還有什麼具體設定？答案是工作場所中的疏遠熟人關係，及便利商店後方的私密場所。只想按一般人妻題材搜尋，標籤已足夠；若在意人物原先是否親近、關係發生在哪種日常場所，簡介提供的差異更有用。這些都是公開文案的故事前提，不能據此推論成片的表現。"
+    },
+    {
+      "heading": "人物、系列與站內對照",
+      "body": "本站來源人物關係記為十束流羽，官方日文演員署名為 RUU(十束るう)；本文以來源人物關係中的十束流羽為主要名稱。官方資料列導演ヴェルベット長田，系列原名為「パート先のコンビニで若い男と肉体関係をもってしまった人妻」，標籤／レーベル為「痴人の人妻」。系列名稱指出便利商店打工與人妻關係的題材方向，但目前沒有可核對的同系列作品設定可逐部比較，前作與後作也尚無紀錄。程式掃描本站已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可提供的同演員站內作品連結。選片時可以依本作已寫明的工作關係與場景判斷，不能把尚未核對的相近作品當成同系列或續作。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "官方發售日是 2026 年 12 月 10 日；官方配信開始日也是 2026 年 12 月 10 日。本站來源檔另記 2026 年 12 月 10 日，來源檔日期類型尚未核實。三筆日期雖然同一天，仍各有不同的資料身分，不能把來源檔日期改稱官方配信開始日。FANZA 品番為 59hez00940。官方核對到的配信版片長為 136 分鐘；DVD 版片長與 Blu-ray 版片長尚無紀錄。已提供的正版商品連結是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=59hez00940)。片商作品頁網址及 DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=7TH8YiA23ax&cat=19)用於核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "適合誰，還有哪些資料缺口",
+      "body": "若偏好以成年人工作場所、原本不熟的兩人與秘密關係作為選片前提，本作的來源簡介給了明確線索。若選片必須先比較十束流羽在本站其他作品的設定，目前沒有已發布評析可供對照；若需要依章節安排或既有觀眾評價決定，官方章節表與 FANZA 評價分數均尚無紀錄。這些缺口只限制事前能確認的資訊，不能用來判斷劇情多寡或影片品質。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：官方發售日、配信開始日和來源檔日期為何都相同？答：三者記錄的日期都是 2026 年 12 月 10 日，但前兩者已有官方日期類型，來源檔日期類型尚未核實，須分開保留。問：目前能確認哪個版本的片長？答：已核對的是配信版；DVD 與 Blu-ray 版片長尚無紀錄。問：可以按評價或章節選嗎？答：FANZA 評價分數與官方章節表目前均尚無紀錄，不能補寫評分或影片分段。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "官方身分、日期及版本資料取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，並對應已提供的 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=59hez00940)；故事設定取自本站來源檔。官方資料本次核對日為 2026 年 12 月 12 日。本站來源頁本次未重新開啟，片商作品頁尚無紀錄。本次沒有觀看影片內容；文中選片判斷僅依公開設定與已核對資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "8f3b3ec6df52e161c787130315df4fbc175fa131d3691f2c13248b8de0174c40",
+    "response_sha256": "e6a19cb33744a59b4187f8185453cc374c50ea6c09601d4722aa7840b0d2193a",
+    "research_input_sha256": "73f5eaccc634fc0ffc4eff19a4b58f2ffd1f26b03ce437815e54a11ac44140ee",
+    "official_facts_sha256": "1db93e6de8c3eeff4f132226468d163ae1fb927adbb5b474a2b79b44374a1666",
+    "official_listings_sha256": "3e2e6f6d125e422de57cdb8d62a4faf17349df9615d23be55a4c65c23742f6f8",
+    "related_source_ids": []
+  }
+}
