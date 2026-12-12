@@ -2,12 +2,14 @@ import {createHash, randomUUID} from 'node:crypto';
 import {hostname} from 'node:os';
 import {existsSync} from 'node:fs';
 import {readFile} from 'node:fs/promises';
-import {resolve} from 'node:path';
+import {relative, resolve} from 'node:path';
 import {spawn, spawnSync} from 'node:child_process';
 import {queueStoreFromEnvironment} from '../queue/store.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {workCanonicalUrl} from '../../src/lib/work-url.mjs';
 import {frontmatterValue, selectPublishChanges, verifyLiveRelease, verifyPublicMedia} from './lib/publisher.mjs';
+import {createCleanWorktree, removeCleanWorktree} from '../canary/isolation.mjs';
+import {classifyValidationFailure, publishFailureDisposition, PUBLISH_FAILURE_RESULT, WORK_FAILURE_PREFIX} from './lib/work-failure.mjs';
 import {holdPublishForRepair} from './lib/hold-publish-for-repair.mjs';
 import {publishCommitDate, writePublishLastmod, WORK_LASTMOD_PATH} from './lib/publish-lastmod.mjs';
 
@@ -34,7 +36,7 @@ if (requestedMovieId && job?.status === 'retry') {
   }) ?? job;
 }
 if (requestedMovieId && job?.status === 'failed') {
-  job = await store.requeueFailedPublish({jobId: job.id}) ?? job;
+  job = await store.requeueFailedPublish({jobId: job.id, preserveErrorCode: job.last_error_code?.startsWith(WORK_FAILURE_PREFIX)}) ?? job;
 }
 const workerId = `publisher-${hostname()}-${process.pid}-${randomUUID().slice(0, 8)}`;
 const claimed = await store.claim({stage: 'publish', jobId: job?.id ?? null, workerId, leaseSeconds: pipeline.queue.lease_seconds});
@@ -49,11 +51,43 @@ if (isExcluded(movieId)) {
   process.exit(0);
 }
 const slug = movieId.toLowerCase();
-const run = (command, args, env = {}) => new Promise((resolveRun, rejectRun) => {
-  const child = spawn(command, args, {cwd: root, stdio: 'inherit', env: {...process.env, ...env}});
-  child.once('error', (error) => rejectRun(Object.assign(error, {code: 'PUBLISH_GIT_FAILED'})));
-  child.once('exit', (code) => code === 0 ? resolveRun() : rejectRun(Object.assign(new Error(`${command} exited with ${code}`), {code: command === process.execPath ? 'PUBLISH_VALIDATION_FAILED' : 'PUBLISH_GIT_FAILED'})));
+const runCheck = (args, cwd) => new Promise((resolveCheck, rejectCheck) => {
+  const child = spawn(process.execPath, args, {cwd, stdio: ['ignore', 'pipe', 'pipe']});
+  let output = '';
+  const collect = (stream) => (chunk) => {
+    stream.write(chunk);
+    output = (output + chunk).slice(-2_000_000);
+  };
+  child.stdout.on('data', collect(process.stdout));
+  child.stderr.on('data', collect(process.stderr));
+  child.once('error', rejectCheck);
+  child.once('close', (code) => resolveCheck({code, output}));
 });
+
+const run = async (command, args, env = {}) => {
+  if (command !== process.execPath) {
+    return new Promise((resolveRun, rejectRun) => {
+      const child = spawn(command, args, {cwd: root, stdio: 'inherit', env: {...process.env, ...env}});
+      child.once('error', (error) => rejectRun(Object.assign(error, {code: 'PUBLISH_GIT_FAILED'})));
+      child.once('close', (code) => code === 0 ? resolveRun() : rejectRun(Object.assign(new Error(command + ' exited with ' + code), {code: 'PUBLISH_GIT_FAILED'})));
+    });
+  }
+  const check = await runCheck(args, root);
+  if (check.code === 0) return;
+  const error = Object.assign(new Error(args.join(' ') + ' exited with ' + check.code), {code: 'PUBLISH_VALIDATION_FAILED'});
+  const candidate = check.code === 1 ? classifyValidationFailure(args, check.output, movieId) : null;
+  if (candidate) {
+    // Rerun the same check against the exact commit under the candidate files.
+    const baseline = await createCleanWorktree({repositoryRoot: root, baseRef: 'HEAD'});
+    try {
+      const baselineArgs = args.map((arg) => arg.startsWith(root) ? resolve(baseline.workspaceRoot, relative(root, arg)) : arg);
+      if ((await runCheck(baselineArgs, baseline.workspaceRoot)).code === 0) error.workFailure = candidate;
+    } finally {
+      await removeCleanWorktree({repositoryRoot: root, ...baseline});
+    }
+  }
+  throw error;
+};
 const capture = (args) => {
   const result = spawnSync('git', args, {cwd: root, encoding: 'utf8'});
   if (result.status !== 0) throw Object.assign(new Error(result.stderr || `git ${args.join(' ')} failed`), {code: 'PUBLISH_GIT_FAILED'});
@@ -80,10 +114,10 @@ try {
   ]);
   const record = registry.records.find(({id}) => id === movieId);
   if (frontmatterValue(review, 'status') !== 'published' || record?.review_status !== 'published') {
-    throw Object.assign(new Error(`${movieId}: review is not approved for publication`), {code: 'PUBLISH_VALIDATION_FAILED'});
+    throw Object.assign(new Error(`${movieId}: review is not approved for publication`), {code: 'PUBLISH_VALIDATION_FAILED', workFailure: {code: 'REVIEW_NOT_APPROVED', message: 'Review is not approved for publication'}});
   }
   if (!quality.approved_for_publish || quality.review_sha256 !== sha256(review)) {
-    throw Object.assign(new Error(`${movieId}: quality approval or content hash is stale`), {code: 'PUBLISH_VALIDATION_FAILED'});
+    throw Object.assign(new Error(`${movieId}: quality approval or content hash is stale`), {code: 'PUBLISH_VALIDATION_FAILED', workFailure: {code: 'STALE_APPROVAL', message: 'Quality approval or content hash is stale'}});
   }
   await run(process.execPath, [resolve(root, 'scripts/validate-registry.mjs')]);
   await run(process.execPath, [resolve(root, 'scripts/validate-content.mjs')]);
@@ -101,7 +135,7 @@ try {
   await run(process.execPath, ['--test', resolve(root, 'tests/catalog-search-v1.test.mjs')]);
   await run(process.execPath, ['--test', resolve(root, 'tests/performer-localization.test.mjs'), resolve(root, 'tests/performer-catalog.test.mjs'), resolve(root, 'tests/performer-encyclopedia.test.mjs'), resolve(root, 'tests/encyclopedia-work-count-guard.test.mjs')]);
   // 2026-12-05：整點發布直接推 main，CI 是發布後才跑。JUY-845、MIKR-055 因同一句混寫 DVD 與 FANZA 片長，讓 official-facts:test 在 main 上變紅，OldFix 連續數輪出不了貨。發布前必須跑這組全站檢查（與 npm run official-facts:test 相同）。
-  await run(process.execPath, ['--test', resolve(root, 'tests/official-facts.test.mjs'), resolve(root, 'tests/official-series.test.mjs'), resolve(root, 'tests/body-runtime-alignment.test.mjs'), resolve(root, 'tests/refresh-facts-decision.test.mjs'), resolve(root, 'tests/source-date-type-inference.test.mjs'), resolve(root, 'tests/fanza-cid-candidates.test.mjs'), resolve(root, 'tests/official-facts-performer-concat.test.mjs')]);
+  await run(process.execPath, ['--test', '--test-reporter=tap', resolve(root, 'tests/official-facts.test.mjs'), resolve(root, 'tests/official-series.test.mjs'), resolve(root, 'tests/body-runtime-alignment.test.mjs'), resolve(root, 'tests/refresh-facts-decision.test.mjs'), resolve(root, 'tests/source-date-type-inference.test.mjs'), resolve(root, 'tests/fanza-cid-candidates.test.mjs'), resolve(root, 'tests/official-facts-performer-concat.test.mjs')]);
   await run(process.execPath, ['--test', resolve(root, 'tests/search-content-presentation-complete.test.mjs')]);
 
   const heroPath = frontmatterValue(review, 'heroUrl');
@@ -157,19 +191,21 @@ try {
   }
   throw Object.assign(new Error(`${movieId}: Cloudflare deployment timeout (${lastReason})`), {code: 'PUBLISH_DEPLOY_TIMEOUT'});
 } catch (error) {
-  if (!publishedToMain && error?.code === 'PUBLISH_VALIDATION_FAILED') {
+  if (!publishedToMain && error.workFailure) {
     // Leave files in place for repair. Do not delete, take down, or push.
     try { holdPublishForRepair({root, movieId, reason: error.message}); } catch (holdError) {
       console.error(holdError);
     }
   }
-  const outcome = claimed.attempt >= claimed.max_attempts ? 'failed' : 'retry';
+  const {outcome, errorCode} = publishFailureDisposition(claimed, error);
   await store.finishJob({
     jobId: claimed.id,
     workerId,
     outcome,
-    errorCode: error?.code ?? 'PUBLISH_VALIDATION_FAILED',
+    errorCode,
     retryAt: outcome === 'retry' ? new Date(Date.now() + 15 * 60_000).toISOString() : null,
   });
+  const detail = error.workFailure ?? {code: errorCode, message: error.message};
+  console.log(PUBLISH_FAILURE_RESULT + JSON.stringify({movie_id: movieId, scope: error.workFailure ? 'work' : 'system', stage: 'publish', status: outcome, ...detail}));
   throw error;
 }

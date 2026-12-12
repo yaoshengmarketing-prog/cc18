@@ -42,7 +42,7 @@ export async function runScheduledCanary({store, config, discover = discoverBatc
     summary.work_errors = drained.work_errors;
     if (drained.stop_reason === 'editorial_provider_certificate_expired') {
       summary.error = 'Editorial provider certificate expired';
-    } else if (queueDrainExitCode(drained)) summary.error = 'All attempted works failed';
+    } else if (queueDrainExitCode(drained)) summary.error = 'System or unattributed publication failure';
   } catch (error) {
     summary.error = String(error?.message ?? error);
   }
@@ -78,7 +78,10 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       `Attempted (${summary.attempted.length}): ${summary.attempted.join(', ') || 'none'}`,
       `Published (${summary.published.length}): ${summary.published.join(', ') || 'none'}`,
       `Failed (${summary.failed.length}): ${summary.failed.join(', ') || 'none'}`,
-      ...(summary.work_errors?.length ? [`Failure details: ${summary.work_errors.map(({movie_id, stage, code}) => `${movie_id} (${stage ?? 'unknown stage'}, ${code ?? 'unknown code'})`).join(', ')}`] : []),
+      ...(summary.work_errors ?? []).map(({movie_id, stage, phase, code, status, scope, message}) => {
+        const reason = String(message ?? '').replace(/[\r\n]/gu, ' ').replace(/[<>&]/gu, '').slice(0, 500);
+        return `- ${movie_id}: ${status === 'blocked' ? 'quarantined' : scope === 'work' ? 'work retry' : 'system / unattributed'} (${stage ?? phase ?? 'unknown stage'}, ${code ?? 'unknown code'}) — ${reason}`;
+      }),
       `Remaining (${summary.remaining?.count ?? 'unknown'}): ${summary.remaining?.ids.join(', ') || 'none'}`,
       ...Object.entries(remainingReasons).map(([reason, ids]) => `Remaining ${reason} (${ids.length}): ${ids.join(', ') || 'none'}`),
       `Stop: ${summary.drain_stop_reason ?? 'before drain'}; outcome: ${summary.outcome}`,

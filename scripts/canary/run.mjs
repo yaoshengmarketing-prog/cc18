@@ -1,11 +1,12 @@
 import {spawn, spawnSync} from 'node:child_process';
-import {createHash} from 'node:crypto';
+import {createHash, randomUUID} from 'node:crypto';
 import {mkdir, readFile, stat, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {queueStoreFromEnvironment} from '../queue/store.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {classifyCanaryStageOutcome, isAdmittedCanaryWork, registryDraftIds} from './selection.mjs';
 import {buildR2WranglerEnvironment} from '../r2/wrangler-auth.mjs';
+import {publishFailureDisposition, PUBLISH_FAILURE_RESULT, WORK_FAILURE_PREFIX} from '../publish/lib/work-failure.mjs';
 import {allowedPublishPaths} from '../publish/lib/publisher.mjs';
 import {assertRestoredCheckpointAuthorization, protectedIsolatedUntrackedPaths} from './isolation.mjs';
 import {assertSavedDraftClean} from './saved-draft-preflight.mjs';
@@ -97,6 +98,23 @@ const run = (script, args) => new Promise((resolveRun) => {
   child.once('close', (code) => resolveRun({code: code ?? 1}));
 });
 
+async function recordPreflightFailure(movieId, error) {
+  let job = await store.findJob({movieId, stage: 'publish'});
+  if (job?.status === 'completed') return;
+  job ??= await store.enqueueJob({movieId, stage: 'publish'});
+  if (job.status === 'failed') {
+    job = await store.requeueFailedPublish({jobId: job.id, preserveErrorCode: job.last_error_code?.startsWith(WORK_FAILURE_PREFIX)}) ?? job;
+  }
+  const workerId = 'publish-preflight-' + randomUUID();
+  const lease = await store.claim({stage: 'publish', jobId: job.id, workerId, leaseSeconds: pipeline.queue.lease_seconds});
+  if (!lease) return;
+  const disposition = publishFailureDisposition(lease, error);
+  const retryAt = disposition.outcome === 'retry' ? new Date(Date.now() + 15 * 60_000).toISOString() : null;
+  await store.finishJob({jobId: lease.id, workerId, retryAt, ...disposition});
+  console.log(PUBLISH_FAILURE_RESULT + JSON.stringify({movie_id: movieId, scope: 'work', stage: 'publish_preflight',
+    status: disposition.outcome, ...error.workFailure}));
+}
+
 const report = {schema_version: 1, started_at: new Date().toISOString(), maximum_works: max, image_generation_enabled: imageGenerationEnabled, selected: candidates, completed: [], failed: []};
 for (const movieId of candidates) {
   const work = {movie_id: movieId, stages: []};
@@ -115,7 +133,13 @@ for (const movieId of candidates) {
         await assertSavedDraftClean({root, movieId});
         work.stages.push({stage: 'saved_draft_preflight', status: 'passed'});
         const preflight = await run('scripts/publish/source-preflight.mjs', [movieId, '--repair-source']);
-        if (preflight.code !== 0) throw new Error(`${movieId}: source publication preflight failed before media generation`);
+        if (preflight.code !== 0) {
+          const error = new Error(movieId + ': source publication preflight failed before media generation');
+          if (preflight.code === 43) {
+            error.workFailure = {code: 'SOURCE_FACTS_MISMATCH', message: 'Refreshed source identity or required metadata needs review'};
+          }
+          throw error;
+        }
         sourcePreflightPassed = true;
         work.stages.push({stage: 'source_preflight', status: 'passed'});
         const officialFacts = await run('scripts/canary/ensure-official-facts.mjs', [movieId]);
@@ -150,6 +174,7 @@ for (const movieId of candidates) {
     await assertProtectedUntrackedUnchanged();
     report.completed.push(work);
   } catch (error) {
+    if (error.workFailure) await recordPreflightFailure(movieId, error);
     work.error = error.message;
     report.failed.push(work);
   }

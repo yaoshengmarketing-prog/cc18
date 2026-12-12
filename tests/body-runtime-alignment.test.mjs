@@ -66,8 +66,18 @@ export function findBodyRuntimeMismatches(body, facts) {
   if (!MODERN_HREF.test(body)) return [];
   const delivery = deliveryMinutes(facts);
   const issues = [];
-  for (const line of body.split(/\n/)) {
+  for (let line of body.split(/\n/)) {
     if (!MODERN_HREF.test(line)) continue;
+    // A semicolon can separate two explicitly sourced version clauses on one line.
+    const clauses = line.split('；').map((clause) => clause.trim());
+    const linked = clauses.filter((clause) => MODERN_HREF.test(clause));
+    const dvd = clauses.filter((clause) => /^DVD\s*版\s*(?:片長為?\s*)?\d{2,4}\s*分鐘[。.]?$/u.test(clause));
+    const dvdMinutes = (facts.runtimes ?? []).find(({version}) => /DVD/iu.test(version))?.minutes;
+    if (clauses.length === 2 && linked.length === 1 && dvd.length === 1
+      && Number(dvd[0].match(/\d{2,4}/u)[0]) === dvdMinutes
+      && /配信版\s*(?:片長為?\s*)?\d{2,4}\s*分鐘/u.test(linked[0])) {
+      line = linked[0];
+    }
     if (DVD_OR_OFFICIAL_ON_LINE.test(line)) {
       issues.push('現代 FANZA 連結句同時寫了 DVD／官方頁片長；兩個版本與來源連結要分行書寫');
     }
@@ -139,6 +149,16 @@ test('a modern FANZA sentence must not also state a DVD or official-page runtime
   ]);
   const fixed = '[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=hhf00111)列配信版片長 240 分鐘。\nDVD 版片長為 240 分鐘。';
   assert.deepEqual(findBodyRuntimeMismatches(fixed, facts), []);
+});
+
+test('explicit DVD and linked streaming clauses may share a line when both versions match', () => {
+  const facts = {runtimes: [{version: 'DVD', minutes: 140}, {version: '配信版', minutes: 136}]};
+  const body = 'DVD 版片長為 140 分鐘；[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=sample001)列配信版片長為 136 分鐘。';
+  assert.deepEqual(findBodyRuntimeMismatches(body, facts), []);
+  assert.deepEqual(findCopyRuntimeMismatches(body, facts), []);
+  assert.ok(findBodyRuntimeMismatches(body.replace('140', '141'), facts).length);
+  assert.ok(findBodyRuntimeMismatches(body.replace('136', '140'), facts).length);
+  assert.ok(findBodyRuntimeMismatches(body.replace('；', '、'), facts).length);
 });
 
 test('a modern FANZA sentence may state the 配信版 runtime', () => {
