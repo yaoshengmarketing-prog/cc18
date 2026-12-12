@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "JUL-412",
+  "generated_at": "2026-12-11T02:03:47.861Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/JUL-412.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "東條夏",
+    "premise": "作品以「東條夏」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「東條夏」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "東條夏",
+      "東條夏"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由東條夏演出的婚姻題材，本作與 DASS-553 的人物關係有什麼差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://madonna-av.com/works/detail/JUL412",
+      "supports": "核對日文原題、東條なつ的署名、官方發售日、DVD 版片長、導演與系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對 FANZA 官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=dAIcl0XWZa_&cat=19",
+      "supports": "本站來源檔的中文標題、簡介、演員關係與日期；該頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rowNLM1cO6h&cat=19",
+      "supports": "DASS-553 的來源簡介寫明妻子主動發展婚外關係，供人物關係比較。"
+    }
+  ],
+  "angle_candidates": [
+    "出差造成的家庭空檔，與妻子主動發展婚外關係有何差別",
+    "官方發售、配信與來源檔日期如何分讀",
+    "DVD 與配信版片長如何核對"
+  ],
+  "selected_thesis": "本作的公開設定以丈夫出差、妻子與好女色的父親留在家中為起點；DASS-553 則由妻子主動發展婚外關係。讀者可依偏好的衝突起點選片，不能由文案推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "東條夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "character",
+      "value": "人妻設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "JUL-412｜出差留下妻子與父親",
+  "display_short_title": "出差留下妻子與父親",
+  "title": "丈夫離家後，婚姻衝突從哪裡開始？",
+  "seo_title": "JUL-412 東條夏｜出差留下妻子與父親選片評析",
+  "social_title": "JUL-412 東條夏｜出差留下妻子與父親",
+  "short_review": "丈夫出差三天兩夜，妻子與好女色的父親留在家中，是本作可由官方原題辨認的前提。若在東條夏的婚姻題材中挑片，這個由離家安排引出的衝突，與 DASS-553 中妻子主動發展婚外關係的起點不同。",
+  "editorial_angle": "以婚姻衝突的起點比較同演員作品，並分清發售、配信、來源檔日期與兩種版本片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方原題寫明丈夫出差三天兩夜，留下好女色的父親與不擅拒絕的妻子。",
+      "supports": "本作以離家期間的家庭關係作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-553 的來源簡介寫明妻子因婚姻中的不滿足而決定與他人發展關係。",
+      "supports": "兩作的婚姻衝突起點不同，可供同演員作品選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 作品頁列官方發售日 2020-12-25、DVD 版 140 分鐘；FANZA 公開前端資料列配信開始日 2020-12-20、配信版 136 分鐘。",
+      "supports": "日期須依類型分列，片長須依版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2020-12-25，日期類型尚未核實。",
+      "supports": "保留來源檔原值，不把它改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把丈夫的擔憂寫成已觀看到的情節或結局。",
+    "不推定本作的官方前作、後作或系列固定情節。",
+    "不以宣傳文案判斷演出、拍攝方式或成片品質。",
+    "不補造 FANZA 評分、評論或影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看丈夫短暫離家所引出的家庭關係衝突，可先查本作；想看妻子主動發展婚外關係的設定，可對照 DASS-553。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方原題以三天兩夜的出差及留在家中的兩人建立故事前提。",
+      "來源標籤列有人妻與婚姻關係題材，但不能代替劇情簡介。"
+    ],
+    "audience_for": [
+      "想從丈夫離家期間的家庭關係切入婚姻題材的讀者。",
+      "想比較東條夏不同作品中婚姻衝突起點的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好由妻子主動決定婚外關係作為故事起點的讀者；DASS-553 的來源設定更符合這項需求。",
+      "需要先看官方章節表或 FANZA 評價才決定的讀者；本次兩者尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 DASS-553 的婚姻設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出差留下的家庭關係",
+      "body": "JUL-412 是瑪丹娜推出、由東條夏演出的婚姻題材作品；片商官方使用的日文署名是東條なつ。官方日文原題把丈夫出差三天兩夜、好女色的父親與不擅拒絕的妻子留在家中，放在故事起點。本站來源簡介另寫到丈夫對家人獨處感到不安。這些文字讓選片重點落在「誰離開、誰留下」的安排，而非單憑人妻標籤猜測情節。簡介沒有提供可核對的逐段內容，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "同樣是婚姻題材，衝突由誰帶起",
+      "body": "寫稿前要回答的問題是：同樣由東條夏演出，本作與 [DASS-553](/works/dass-553/) 的婚姻設定差在哪裡？本作由丈夫的出差安排帶出妻子與父親留在家中的關係；DASS-553 的來源簡介則寫妻子因婚姻中的不滿足，主動決定與他人發展關係。前者適合想看短暫離家造成家庭空檔的讀者；後者更貼近想看妻子自己作出婚外關係決定的讀者。這是公開前提的比較，不表示兩部後續情節或呈現品質已有定論。若想換一種關係起點，[DASS-231](/works/dass-231/)的來源設定是姊弟同居，並非本作的夫妻與父親關係。"
+    },
+    {
+      "heading": "作品身分、日期與版本",
+      "body": "本站來源人物關係使用東條夏，片商官方作品頁署名東條なつ；片商官方名稱為マドンナ，本站使用瑪丹娜。官方頁列導演豆沢豆太郎，系列欄列「女好きの親父と押しに弱い妻を残して、2泊3日の出張へ行く事にな」。目前尚無可由官方資料或本站已發布頁對上的前作、後作紀錄，不按番號推算。官方發售日為 2020 年 12 月 25 日；FANZA 官方配信開始日為 2020 年 12 月 20 日。本站來源檔日期原值為 2020 年 12 月 25 日，來源檔日期類型尚未核實；即使它與官方發售日同日，兩筆紀錄仍須分開讀。\nMadonna 官方作品頁列 DVD 版 140 分鐘。\nFANZA 公開前端資料列配信版 136 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=jul00412)對應此版本。\n兩種版本的官方紀錄相差 4 分鐘；現有資料不足以解釋差異原因，也不能把其中一個版本的數字當成另一個版本。"
+    },
+    {
+      "heading": "還有哪些東條夏作品可對照",
+      "body": "以本站目前已發布的評析為範圍，除上文的 [DASS-231](/works/dass-231/)與[DASS-553](/works/dass-553/)外，還有[HMN-894](/works/hmn-894/)、[HMN-913](/works/hmn-913/)、[MIAA-745](/works/miaa-745/)、[MKMP-758](/works/mkmp-758/)、[MKON-069](/works/mkon-069/)及[SODAH-006](/works/sodah-006/)。例如 MIAA-745 的公開設定以公開場合的接吻約會為主，選片線索與本作的家庭關係不同。這份清單只代表本站已發布頁，不宣稱是演員完整片目；也沒有資料足以把這些同演員作品寫成本系列前後作。"
+    },
+    {
+      "heading": "適合誰，以及常見問題",
+      "body": "若想先確認夫妻、父親與短暫出差如何構成故事前提，本作的官方原題提供了明確線索。若偏好妻子主動展開婚外關係，可先看 DASS-553 的來源設定；若只接受有官方章節表或可核對觀眾評價的作品，本作目前無法提供這兩項資料。\n問：為什麼有三個日期？答：2020 年 12 月 25 日是官方發售日，2020 年 12 月 20 日是官方配信開始日；來源檔另記 2020 年 12 月 25 日，但來源檔日期類型尚未核實。\n問：兩種片長哪個正確？答：DVD 版 140 分鐘與配信版 136 分鐘分屬不同版本；現有資料尚無差異原因紀錄。\n問：有評分或章節資訊嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄。"
+    },
+    {
+      "heading": "官方連結與資料範圍",
+      "body": "可核對的正版連結包括[Madonna 官方作品頁](https://madonna-av.com/works/detail/JUL412)、[Madonna 官方女優頁](https://madonna-av.com/actress/detail/796848)與[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=jul00412)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=jul412/)的網址取自片商官方作品頁的購買連結，本次未打開該 DVD 頁，因此不引用該頁其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=dAIcl0XWZa_&cat=19)用於核對原始中文資料，並非片商官網。官方欄位核對於 2026 年 12 月 11 日，來源為 Madonna 官方作品與女優頁，以及經台灣 IP 取得的 FANZA 公開前端資料。本次沒有觀看影片內容；以上判斷只依公開文字、官方欄位與本站已發布評析的收錄紀錄。女優官方 X 尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "dceeeef1cd0141d88109c639e5b2575bd32124a1971214dda8c7a3f49146814c",
+    "response_sha256": "d5656360f3c12d149c4111806a40064c2649b165c322cd2ab28e4e97ddb3ee51",
+    "research_input_sha256": "50f4a0958863adc2dd9221d8fb8048aaceb0073725de3a88c0ee316f1c886176",
+    "official_facts_sha256": "ff81ed5a1fc470111da66fcab2de078ddee2607a06df1aee32a9a4babda699ad",
+    "official_listings_sha256": "3d94bacd898a0af56511958c5a41d212f68ed1de2bdfb74365b0e89bffebb4f1",
+    "related_source_ids": [
+      "MKON-069",
+      "MIAA-745",
+      "SODAH-006",
+      "DASS-231",
+      "DASS-553",
+      "HMN-913"
+    ]
+  }
+}
