@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-019",
+  "review_sha256": "446dd3220aa94d2b1c3e093a23f277c3ae797e5a1d48c99c2d87590f45f05283",
+  "selected_thesis": "本作的公開簡介集中於希月あまね的胸部造型與呈現方式；OAE-324 的簡介則以首次影像作品介紹整體形象。想按單一主題挑片可先看本作，想從介紹性企劃認識她可先看 OAE-324。",
+  "title_basis": {
+    "performer": "希月あまね",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希月あまね",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "飽滿K103超鮮明激寫",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希月あまね",
+    "presentation_feature": "飽滿K103超鮮明激寫",
+    "editorial_judgment": "用兩部同演員作品的公開簡介，分辨介紹性企劃與單一身形主題企劃的選片用途，並釐清日期及版本資料。",
+    "source_keywords": [
+      "希月あまね",
+      "飽滿K103超鮮明激寫",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "IDPC-019 本站來源快照的標題、簡介與演員關係",
+      "supports": "希月あまね為來源人物關係中的演員原名；簡介以胸部造型、衣著變化及呈現角度為重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OAE-324 關聯作品快照與本站已發布評析清單",
+      "supports": "OAE-324 同樣由希月あまね演出，公開簡介以首次影像作品和整體形象介紹為重點；本站有可連結的已發布評析。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁，2026-12-13 核對",
+      "supports": "官方發售日為 2026-12-01，DVD 版片長為 130 分鐘；官方日文署名為希月あまね，導演與系列未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料，2026-12-13 核對",
+      "supports": "官方配信開始日為 2026-11-27，配信版片長為 128 分鐘，FANZA 品番為 idpc00019。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名升為演員主要名稱。",
+    "未將來源檔日期推定為發售日或配信開始日。",
+    "未推定實際畫面、聲音、演出效果、影片分段或成片品質。",
+    "未由番號或相近題材推定官方系列及前後作。",
+    "未編造 FANZA 評分、評論或官方女優社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
