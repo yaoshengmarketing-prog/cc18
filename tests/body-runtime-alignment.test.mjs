@@ -8,7 +8,8 @@ const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MODERN_HREF = /https:\/\/video\.dmm\.co\.jp\/(?:av|amateur)\/content\/\?id=/;
 const MINUTES = /(\d{2,4})\s*分鐘/g;
 const PENDING_DURATION = /片長欄[^。\n]{0,8}(?:仍待核實|尚未核實|待核實)|(?:，|；|。|、)片長仍待核實|(?:，|；|。|、)片長尚未核實/;
-const LABELED_OFFICIAL = /既有官方頁資料記錄的版本[^。\n\d]{0,20}(\d{2,4})\s*分鐘|DVD 版\s*(\d{2,4})\s*分鐘/g;
+const LABELED_OFFICIAL = /(?:既有官方頁資料記錄的版本[^。\n\d]{0,20}|(?:(?:DVD|Blu-ray)\s*(?:與|、|及)\s*)?(?:DVD|Blu-ray)\s*版\s*(?:各|片長(?:為)?|為)?\s*)\d{2,4}\s*分鐘/g;
+const RUNTIME_DIFFERENCE = /(?:相差|差了)\s*\d{2,4}\s*分鐘/g;
 test('既有官方頁片長標註要完整抓到三位數分鐘，不能只剩後兩位', () => {
   const body = '既有官方頁資料記錄的版本片長為 105 分鐘，FANZA 配信版片長為 109 分鐘。';
   const facts = { runtimes: [{ version: '官方頁', minutes: 105 }, { version: '配信版', minutes: 109 }] };
@@ -54,15 +55,11 @@ export function deliveryMinutes(facts) {
 }
 
 function unlabeledMinutes(text) {
-  const labeled = new Set(
-    [...text.matchAll(LABELED_OFFICIAL)]
-      .flatMap((match) => [match[1], match[2]])
-      .filter(Boolean)
-      .map(Number),
-  );
-  return [...text.matchAll(MINUTES)]
+  // Remove only the labeled occurrence. The same number can still be misquoted later.
+  const unlabeled = text.replace(LABELED_OFFICIAL, ' ').replace(RUNTIME_DIFFERENCE, ' ');
+  return [...unlabeled.matchAll(MINUTES)]
     .map((match) => Number(match[1]))
-    .filter((value) => value !== 2 && value !== 24 && !labeled.has(value));
+    .filter((value) => value !== 2 && value !== 24);
 }
 
 export function findBodyRuntimeMismatches(body, facts) {
@@ -177,6 +174,22 @@ test('score reasons must use the 配信版 runtime and not say duration is still
   const fixedPending = `---\nselectionScores:\n  dataCompleteness:\n    reason: "FANZA 商品頁列出導演，並列出配信版片長 187 分鐘。"\n---\n`;
   assert.deepEqual(findCopyRuntimeMismatches(fixed, facts), []);
   assert.deepEqual(findCopyRuntimeMismatches(fixedPending, factsPending), []);
+});
+
+test('runtime differences are distinct from the FANZA runtime', () => {
+  const facts = { runtimes: [{ version: '官方頁', minutes: 150 }, { version: '配信版', minutes: 131 }] };
+  const body = '既有官方頁資料記錄的版本片長是 150 分鐘，FANZA 公開資料記錄的配信版片長是 131 分鐘，相差 19 分鐘。';
+  assert.deepEqual(findCopyRuntimeMismatches(body, facts), []);
+  assert.equal(findCopyRuntimeMismatches(body.replace('131 分鐘', '19 分鐘'), facts).length, 1);
+});
+
+test('DVD and Blu-ray runtimes are distinct from the FANZA runtime', () => {
+  const facts = { runtimes: [{ version: 'DVD', minutes: 200 }, { version: 'Blu-ray', minutes: 200 }, { version: '配信版', minutes: 197 }] };
+  const body = 'S1 列 DVD 與 Blu-ray 版各 200 分鐘；FANZA 公開前端資料列配信版 197 分鐘。';
+  assert.deepEqual(findCopyRuntimeMismatches(body, facts), []);
+  assert.equal(findCopyRuntimeMismatches(body.replace('197 分鐘', '200 分鐘'), facts).length, 1);
+  const separate = 'S1 列 DVD 版 200 分鐘、Blu-ray 版 200 分鐘；FANZA 列配信版 197 分鐘。';
+  assert.deepEqual(findCopyRuntimeMismatches(separate, facts), []);
 });
 
 test('published reviews keep body and score-reason runtimes aligned with official-facts', async () => {
