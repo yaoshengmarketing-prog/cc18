@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-142",
+  "generated_at": "2026-12-12T08:48:48.963Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DSOD-142.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "DAS DEBUT",
+    "premise": "作品以「DAS DEBUT」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「DAS DEBUT」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "DAS DEBUT",
+      "我想在你身邊",
+      "美麗且優雅",
+      "希咲瑠華"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "變性人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "アナルセックス(男の娘)"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "想依希咲るか的出道設定選片，公開資料能確認什麼？DVD 與配信版的資料差異又會影響哪些選擇？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dsod142",
+      "supports": "片商作品頁列出日文原題、演員、官方發售日、DVD 版片長、導演、系列與 DVD 購買連結；本次核對日為 2026-12-12。"
+    },
+    {
+      "url": "https://dasdas.jp/actress/detail/876636",
+      "supports": "片商女優頁供核對希咲るか的官方日文署名；本次核對日為 2026-12-12。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對摘要記錄 FANZA 的配信開始日、配信版片長與品番；本次核對日為 2026-12-12。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9iMVqXbrK7E&cat=19",
+      "supports": "本站來源快照提供中文標題、簡介、標籤與來源檔日期；本次未開啟此頁全文。"
+    }
+  ],
+  "angle_candidates": [
+    "從公開出道設定辨認本作，並分清 DVD 與配信版資料。",
+    "說明來源簡介能支持的選片理由，以及目前無法成立的同演員比較。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可確認為ダスッ！的希咲るか出道企劃；想按出道主題選片的讀者有明確線索，但版本片長差異不能用來推論內容差異。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "希咲るか",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "DAS DEBUT",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "我想在你身邊：希咲るか出道企劃",
+  "display_short_title": "希咲るか出道企劃",
+  "title": "從出道設定與版本資料認識希咲るか",
+  "seo_title": "DSOD-142 希咲るか出道企劃｜版本資料與選片評析",
+  "social_title": "希咲るか《我想在你身邊》出道企劃選片評析",
+  "short_review": "ダスッ！將本作列為希咲るか的出道企劃，官方系列為 DAS DEBUT。公開資料足以辨認主題及版本日期、片長；目前沒有可核對的站內同演員作品或評價，無法比較演出與成片品質。",
+  "editorial_angle": "以出道設定作為選片起點，清楚區分官方發售、配信開始與來源檔日期，並交代版本資料的適用範圍。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "ダスッ！官方作品頁列希咲るか、真咲南朋、DAS DEBUT、官方發售日與 DVD 版資料。",
+      "supports": "本作的官方身分及實體版資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對的公開前端資料列配信開始日、配信版片長及品番。",
+      "supports": "配信版資料須與 DVD 版分開陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照的標題、簡介及「出道作」標籤均以初次亮相為主軸。",
+      "supports": "讀者可依出道企劃而非未核實的觀看感受判斷題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員掃描結果為空。",
+      "supports": "目前無法建立本站同演員作品的具體設定對照或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將來源標題的漢字譯名升為希咲るか的主要名稱。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不由兩種版本的片長差異推論增刪了哪些內容。",
+    "不推定出道前經歷、系列前後作、影片章節、實際演出或 FANZA 口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "若要找以希咲るか初次亮相為宣傳主軸的作品，本作有直接的官方與來源線索；若需要具體演出評價或同演員作品對照，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商日文原題與來源簡介均突出希咲るか的出道設定。",
+      "官方系列名稱為 DAS DEBUT，尚無可核對的本站同系列作品對照。",
+      "DVD 與配信版各有獨立片長紀錄，不能據此判定內容差異。"
+    ],
+    "audience_for": [
+      "想先確認希咲るか出道企劃、片商與官方系列的讀者。",
+      "購買前需要分辨 DVD 和配信版日期、片長的讀者。"
+    ],
+    "audience_not_for": [
+      "需要已核實的 FANZA 評分或評論才選片的讀者。",
+      "想依官方章節表或同演員站內作品逐部比較的讀者。"
+    ],
+    "questions_answered": [
+      "本作的出道定位有什麼根據？",
+      "三個日期與兩種版本片長各指什麼？",
+      "目前能否比較同演員作品或參考官方評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出道設定能回答什麼",
+      "body": "DSOD-142 是ダスッ！推出、由希咲るか演出的作品。片商日文原題為「キミの隣がイイ。美しく、麗しい勃起が止まらない9頭身ペニス美女AV DEBUT」，官方系列列為 DAS DEBUT；來源標題、簡介及「出道作」標籤也把初次亮相放在中心。來源簡介另以美容系網紅形象介紹她，這是作品文案的設定，不能當作已核實的人物經歷。選片時，能確定的差異是本作以出道介紹為切入點；公開資料沒有提供另一部可核對的希咲るか作品設定，因此不能進一步宣稱它與她的其他作品在情節或呈現上有何不同。"
+    },
+    {
+      "heading": "日期、版本與作品關係",
+      "body": "ダスッ！官方作品頁列官方發售日為 2026 年 11 月 24 日；FANZA 已核對資料列官方配信開始日為 2026 年 11 月 20 日。本站來源檔日期另記為 2026 年 11 月 20 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也應各自保留。DVD 版 170 分鐘，品番 DSOD142，資料來自片商作品頁。\nFANZA 已核對資料記錄配信版 173 分鐘，品番 dsod00142；兩版相差 3 分鐘。這項數字差異只能協助核對要買的版本，尚無資料說明具體內容差在哪裡。官方導演列真咲南朋，系列列 DAS DEBUT；可核對的系列前後作尚無紀錄。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可供連結的同演員站內作品。"
+    },
+    {
+      "heading": "適合誰與目前的資料界線",
+      "body": "若你想找以希咲るか出道為明確主題的作品，這部的片商系列、日文原題和來源簡介都提供了判斷依據。若你更在意已公布的章節安排、同演員作品之間的具體設定差別，或購買前必須先有平台評價，本次資料仍不足：官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄，女優官方 X 也尚無紀錄。來源標籤能提示題材分類，不能代替章節表或證明實際呈現方式。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "正版連結與核對出處",
+      "body": "本次於 2026 年 12 月 12 日核對[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod142)、[ダスッ！官方女優頁](https://dasdas.jp/actress/detail/876636)，並依已核對的 FANZA 公開前端資料記錄配信資訊。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dsod00142)可供核對對應商品。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dsod142/)的網址取自片商官方作品頁購買連結，本次未開啟該 DVD 頁，本文不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=9iMVqXbrK7E&cat=19)供對照來源檔，並非片商官網；本次使用的是已提供的來源快照，沒有將搜尋片段當作頁面全文。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到不同日期？答：2026 年 11 月 24 日是片商列出的官方發售日；2026 年 11 月 20 日另有 FANZA 記錄的官方配信開始日。本站來源檔也記 2026 年 11 月 20 日，但來源檔日期類型尚未核實。\n問：兩版片長不同，該怎麼選？答：先按要購買的版本核對各自資料；目前只能確認兩版片長數字不同，無法判定具體內容差異。\n問：有同演員評析、官方章節或平台評價可參考嗎？答：目前本站沒有其他已發布的同演員評析頁；官方章節表及 FANZA 評價分數、評論均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "def2deeefd2a5800270384307f417dc441e3614a2b191c99038a69f3962ad5c6",
+    "response_sha256": "863ce4bc464d85f14ef441c3f103c48ec08ba096adfe26711a8d5795dc14ab3a",
+    "research_input_sha256": "ad8ad5be35dc9fff0f280695a2e2c88f5c385e508f542837d162e08c537f2e47",
+    "official_facts_sha256": "ba5fdb184818c9cdcd7992e6eec4be67b3ab749e196dab108a7cba9be74959f0",
+    "official_listings_sha256": "9ea4822c86306b0318f31afb32824220b5d2272d19b7340f7439b713f1f8dc41",
+    "related_source_ids": []
+  }
+}
