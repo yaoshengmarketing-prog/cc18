@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "SDMM-246",
+  "review_sha256": "dbdd79f4092394e1b4edf65e050f42cc3622b98ce699825ce470d81dd623b5a9",
+  "selected_thesis": "本作與同系列作品的主要選片差別在企劃起點：御宿海灘找來四人進行按摩，另兩部則分別從辦公區疲勞與家庭接吻調查切入。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "マジックミラー号",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "マジックミラー号",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較同系列作品的企劃起點，並分清官方日期與版本資料。",
+    "source_keywords": [
+      "マジックミラー号",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作官方系列為「マジックミラー号」；來源標題與簡介設定在御宿海灘，涉及四人及按摩企劃。",
+      "supports": "可將海灘情境與同系列其他企劃的起點作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDMM-238 的來源快照以年輕人妻及家庭接吻調查為起點；SDMM-242 以辦公區四位職場女性及按摩消除疲勞為起點。",
+      "supports": "三部雖同屬來源記錄的系列，選片時可依人物關係與場景需求區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別記錄官方出品日、發售日、配信開始日及標明版本的片長。",
+      "supports": "日期須按類型分列；片長須按資料所指版本標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測四位參與者的姓名、經歷或實際演出表現。",
+    "未將宣傳文案解讀為成片品質、實際節奏或觀看感受。",
+    "未用品番推定系列前作、後作或影片章節。",
+    "未補寫尚無紀錄的 FANZA 分數、評論或 DVD 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": false,
+  "approved_at": "2026-12-11T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
