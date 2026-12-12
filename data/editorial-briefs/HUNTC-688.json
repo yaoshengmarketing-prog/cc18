@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-688",
+  "generated_at": "2026-12-12T00:46:24.444Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HUNTC-688.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "能停止時間",
+    "premise": "作品以「能停止時間」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「能停止時間」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "能停止時間",
+      "還能讓時間倒流"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "口交",
+      "騎乘位"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "本作的「時間停止」與「時間倒流」各在公開設定中扮演什麼角色，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://hhh-av.com/works/detail/HUNTC688",
+      "supports": "Hunter 官方作品頁核對作品身分、官方發售日、DVD 版片長、導演、系列與購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料核對官方配信開始日、配信版片長與廠牌標示。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=E1Jsgo9aK1T&cat=19",
+      "supports": "本站來源檔保留的中文標題、日期與公開簡介設定；本次未另開啟來源頁。"
+    }
+  ],
+  "angle_candidates": [
+    "比較停止與倒流兩種能力在公開故事前提中的作用。",
+    "釐清配信版與 DVD 版的日期、片長差異。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是主角同時能停止與倒流時間：前者改變當下情境，後者讓事件回到原點。公開簡介也明示他人記憶會被抹去，因此讀者應先判斷自己是否接受這種缺乏同意的設定。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "能停止時間",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "時間を操れるようになった世界線",
+      "source_field": "series"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "只有主角能停止與倒流時間的世界線",
+  "display_short_title": "時間停止與倒流",
+  "title": "兩種時間能力如何改變選片取捨",
+  "seo_title": "HUNTC-688｜時間停止與倒流的設定選片評析",
+  "social_title": "HUNTC-688｜只有主角能操縱時間的世界線",
+  "short_review": "Hunter 以時間停止與倒流作為雙重設定。公開簡介明示主角可讓事件回到原點，並使他人不留記憶；適合想先辨認時間操縱題材的讀者，不適合排斥缺乏同意情境的讀者。",
+  "editorial_angle": "從兩種能力的具體差異切入，說明公開設定的選片意義，並分清官方版本資料與本站來源檔日期。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔公開簡介分別描述停止時間與讓時間倒流，並稱倒流後他人不留記憶。",
+      "supports": "兩種能力的設定差異，以及缺乏同意情境的選片提醒。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列出官方發售日、DVD 版片長、導演與系列。",
+      "supports": "官方身分及實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出官方配信開始日與配信版片長。",
+      "supports": "配信版與 DVD 版的日期、片長須分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、人物經歷、前後作或系列集數。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推論實際畫面、聲音、節奏、演出品質或觀眾口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "若想找同時以時間停止和倒流推動事件的作品，本作公開前提明確；若排斥他人無法保留記憶、難以表達同意的情境，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介設定主角能停止時間，也能讓時間倒流。",
+      "來源簡介稱倒流後其他人物不保留相關記憶。",
+      "官方資料分別記錄 DVD 版與配信版的片長。"
+    ],
+    "audience_for": [
+      "想以時間停止與倒流兩種能力的差別挑選題材的讀者。",
+      "願意先核對不同版本資料，再決定購買管道的讀者。"
+    ],
+    "audience_not_for": [
+      "排斥他人記憶被抹去、缺乏同意情境的讀者。",
+      "必須先有官方章節表或可核對評價才決定選片的讀者。"
+    ],
+    "questions_answered": [
+      "停止與倒流在公開設定中有何差別？",
+      "為何官方發售日與配信開始日不同？",
+      "DVD 版與配信版片長各是多少？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "兩種時間能力，帶出什麼設定",
+      "body": "HUNTC-688 是 Hunter 的時間操縱題材作品。寫稿前要回答的問題是：公開簡介中的「停止」與「倒流」究竟有何不同？來源簡介把停止時間寫成主角改變當下情境的能力；倒流則讓事件回到先前狀態，其他人物不保留相關記憶。這是本作比單看「時間停止」四字更具體的選片線索。兩種能力共同構成故事前提，但公開資料沒有提供可供核對的章節表，不能據此寫出影片如何分段。簡介也明示主角利用能力對他人做出未經同意的事。若你會避開這類情境，這項設定比能力名稱更值得先看。"
+    },
+    {
+      "heading": "作品身分與系列範圍",
+      "body": "Hunter 官方作品頁的日文原題為「時間を止めれる！時間を戻せちゃう！！ボクだけが時間を自由自在に操れるようになった世界線！！」。官方列出的導演是ボルボ中野，系列名稱為「時間を操れるようになった世界線」；系列名不是作品原題。FANZA 資料的廠牌標示為 HHHグループ。本站來源檔及本次核對資料均未提供可確認的演員署名，演員姓名尚無紀錄；官方女優 X 連結也尚無紀錄。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁。可核對材料亦未列出本作的官方前作或後作，故前後作尚無紀錄，也無從比較同系列另一部作品的具體設定。"
+    },
+    {
+      "heading": "日期與版本怎麼讀",
+      "body": "Hunter 官方作品頁列官方發售日為 2026 年 11 月 24 日；FANZA 公開前端資料列官方配信開始日為 2026 年 11 月 20 日。本站來源檔另記 2026 年 11 月 20 日，來源檔日期類型尚未核實。它與官方配信開始日數值相同，仍須各自保留，不能把來源檔日期直接改稱配信開始日。Hunter 官方作品頁記錄 DVD 版 210 分鐘。\nFANZA 配信版商品頁為 https://video.dmm.co.jp/av/content/?id=huntc00688 ，配信版 214 分鐘。兩版紀錄相差 4 分鐘；這只說明官方登錄的版本片長不同，不能據此推論差異出現在哪些內容。DVD 品番為 HUNTC688，FANZA 品番為 huntc00688。"
+    },
+    {
+      "heading": "適合誰，以及資料仍答不了什麼",
+      "body": "想找時間操縱設定，且在意「停止當下」與「倒流抹去記憶」如何同時構成故事前提的讀者，可先從本作公開簡介判斷。相反，若你不接受他人無法保留記憶、難以表達同意的設定，本作不適合列入候選。來源標籤另含校園風格線索，但簡介重點是時間能力；單靠標籤不能補出人物身分或具體場景。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此也無法用評分或分段資訊替你做進一步選擇。"
+    },
+    {
+      "heading": "常見疑問",
+      "body": "問：為什麼有兩個日期？答：2026 年 11 月 24 日是官方發售日，2026 年 11 月 20 日是官方配信開始日；本站來源檔也記 2026 年 11 月 20 日，但來源檔日期類型尚未核實。問：為什麼片長不同？答：Hunter 登錄的是 DVD 版，FANZA 登錄的是配信版；兩個數字屬不同版本，現有材料沒有解釋差異內容。問：能和同演員其他本站作品比較，或先看評價與章節嗎？答：目前本站沒有其他已發布的同演員評析頁；FANZA 評價與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次資料核對日為 2026 年 12 月 12 日。發售日、DVD 版資料、導演及系列取自 [Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC688)；配信開始日、配信版資料及廠牌標示取自 FANZA 公開前端資料，正版入口是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00688)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=huntc688/)的網址列於 Hunter 官網購買連結，本次未開啟該 DVD 頁，沒有引用其其他欄位。本站中文簡介與日期原值來自[來源作品頁](https://cc18.tv/player.php?uuid=E1Jsgo9aK1T&cat=19)所保存的來源檔。本次沒有觀看影片內容；以上判斷只依公開簡介與已核對的資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "798ed8a250d0c31d687be2bbc4f1ef7b308ad0b6faffbf379b1a01afe6978f14",
+    "response_sha256": "981427ccdb6dd5850423dccaa833eed9bef32814d84efebae810966c87d71e7c",
+    "research_input_sha256": "6b83e455dab873bd419a2c18cee5ef772d39ba02a6e24e6d1868be9f6298077f",
+    "official_facts_sha256": "1e76d854b9c8ff2ae12ec7c24ecac2db13c2a1f16cf2191608a8490cc6fcfe6b",
+    "official_listings_sha256": "466b077ccc390e1674339782b4d24479797bbae0fb1c815de434b354e1f15d10",
+    "related_source_ids": []
+  }
+}
