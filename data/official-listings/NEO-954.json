@@ -1,24 +1,81 @@
 {
   "schema_version": 1,
   "id": "NEO-954",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-13",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "neo（レイディックス）",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=433neo00954",
+    "checked_at": "2026-12-13"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=433neo00954",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-13",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=1P4WlGUKUG&cat=19",
+      "checked_at": "2026-12-13",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "433neo00954",
-    "distribution_start": "2026-09-17",
-    "official_release": "2026-09-17",
-    "minutes": 118,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=433neo00954",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-13"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-13"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HMN-931",
+      "title": "從租屋理由開始的女裝身分設定",
+      "path": "/works/hmn-931/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "MVG-172",
+      "title": "MVG-172｜鳥羽いく的宅居角色企劃",
+      "path": "/works/mvg-172/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "PIYO-238",
+      "title": "PIYO-238 鳥羽いく｜家庭越界劇情選片評析",
+      "path": "/works/piyo-238/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "PIYO-240",
+      "title": "PIYO-240 青葉春、鳥羽いく、白鳥怜｜こっそり強●精飲",
+      "path": "/works/piyo-240/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "SDMM-239",
+      "title": "SDMM-239 谷梓 × 初めての杭打ち騎乗位｜谷梓、八森若菜、鹿野あも、鳥羽いく、月待青花、音羽ゆうあ｜等人｜初次杭打騎乘位企劃：以系列公式與好奇心設定支撐的展示型選片",
+      "path": "/works/sdmm-239/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-13"
   }
 }
