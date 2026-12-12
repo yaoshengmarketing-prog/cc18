@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HMN-928",
+  "review_sha256": "62d8681af74de765479de146c58b8c2c01a2b6e0517d01046d23c9499176e7b4",
+  "selected_thesis": "公開設定的辨識點，是平時嚴厲的職場前輩在隔天清晨展現不同於工作時的親近態度；適合想按職場關係與私下反差選片的讀者。版本與日期須分開核對，不能用來推論成片表現。",
+  "title_basis": {
+    "performer": "日向夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "日向夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "日向夏",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以職場前輩的工作形象和清晨私下態度之差，說明本作的選片線索，並釐清官方發售、配信與來源檔日期及不同版本片長。",
+    "source_keywords": [
+      "日向夏",
+      "美少女設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文題名與來源簡介均以平時嚴厲的前輩、隔天清晨的素顏與親近態度建立反差。",
+      "supports": "職場形象轉入私下關係是本作可由公開資料確認的選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日為 2026-11-24、DVD 版 120 分鐘、導演大崎広浩治，系列欄未列。",
+      "supports": "實體版本資料與製作欄位可明確標示，系列及前後作不能自行推定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026-11-20、配信版 118 分鐘；本站來源檔日期另為 2026-11-20，類型尚未核實。",
+      "supports": "兩個相同的日期仍須分列；不同版本片長亦須分別標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站發布頁掃描結果沒有其他同演員評析；FANZA 評價分數與官方章節表尚無紀錄。",
+      "supports": "不能建立同演員站內作品連結，也不能補寫評價或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題的措辭當作日向夏的另一個核准名稱。",
+    "未推論實際畫面、聲音、台詞、表演或成片品質。",
+    "未將相近番號或職場題材推定為官方系列、前作或後作。",
+    "未引用未打開的 FANZA DVD 商品頁內文，也未編造評分、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-688",
+  "review_sha256": "049439bcfdfdc2434be6bb9bfab75f5e78d4021ffca7b8088f1d3f8f27e2928c",
+  "selected_thesis": "本作的選片線索是主角同時能停止與倒流時間：前者改變當下情境，後者讓事件回到原點。公開簡介也明示他人記憶會被抹去，因此讀者應先判斷自己是否接受這種缺乏同意的設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "能停止時間",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "時間を操れるようになった世界線",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "能停止時間",
+    "presentation_feature": "時間を操れるようになった世界線",
+    "editorial_judgment": "從兩種能力的具體差異切入，說明公開設定的選片意義，並分清官方版本資料與本站來源檔日期。",
+    "source_keywords": [
+      "能停止時間",
+      "時間を操れるようになった世界線",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔公開簡介分別描述停止時間與讓時間倒流，並稱倒流後他人不留記憶。",
+      "supports": "兩種能力的設定差異，以及缺乏同意情境的選片提醒。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列出官方發售日、DVD 版片長、導演與系列。",
+      "supports": "官方身分及實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出官方配信開始日與配信版片長。",
+      "supports": "配信版與 DVD 版的日期、片長須分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、人物經歷、前後作或系列集數。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推論實際畫面、聲音、節奏、演出品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

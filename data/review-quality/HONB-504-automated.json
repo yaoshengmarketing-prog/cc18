@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "HONB-504",
-  "checked_at": "2026-11-30T04:02:03.222Z",
-  "review_sha256": "b6f84cc1d9450b651cdd58f145cc42215dde707c5c2eca40be1f617ed477aaea",
+  "checked_at": "2026-12-11T07:18:01.840Z",
+  "review_sha256": "512814c99e613138d426ad160091633c65135bda4e52ef4f807888226e9ca945",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
@@ -18,6 +19,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -29,7 +35,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

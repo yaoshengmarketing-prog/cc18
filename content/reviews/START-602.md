@@ -80,7 +80,7 @@ START-602 的本站來源檔日期為 2026-09-01，日期類型尚未核實。[S
 
 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00602)記錄的配信版片長為 168 分鐘。
 
-兩筆紀錄數值相同，分別對應官方頁資料與配信版；DVD 版片長尚無紀錄。[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)列標籤／レーベル為 SODSTAR。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=nR0x7uyfZb4&cat=19)供核對來源檔，並非片商官網。上述官方資料於 2026-12-05 核對，依據 SOD 作品頁、FANZA 商品頁與公開前端資料；本次沒有觀看影片內容。評分方式見[編輯方法](/method/)。
+兩筆紀錄數值相同，分別對應官方頁資料與配信版；DVD 版片長尚無紀錄。[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=1start00602)列標籤／レーベル為 SODSTAR。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。原始標題與完整來源標籤保留在作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=nR0x7uyfZb4&cat=19)供核對來源檔，並非片商官網。上述官方資料於 2026-12-05 核對，依據 SOD 作品頁、FANZA 商品頁與公開前端資料；本次沒有觀看影片內容。評分方式見[編輯方法](/method/)。
 
 ## 正版哪裡看得到
 

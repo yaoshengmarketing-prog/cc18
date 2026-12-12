@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "NEO-959",
+  "review_sha256": "5c5f3739a276b59b9ee2ca6f4f52ae6c09a41f9ede813969f98c3ecedc6ba89c",
+  "selected_thesis": "本作來源簡介以訪談起點、服裝變換及非自願情境組織題材；選片時應將它與 NACT-187 的婚約背叛劇、TENN-052 的七種造型企劃分開。",
+  "title_basis": {
+    "performer": "冬愛琴音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "冬愛琴音",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "失禁イラマチオ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "冬愛琴音",
+    "presentation_feature": "失禁イラマチオ",
+    "editorial_judgment": "比較同演員三部作品的公開設定，說明非自願題材、婚約背叛劇與多造型企劃各自適合的選片需求。",
+    "source_keywords": [
+      "冬愛琴音",
+      "失禁イラマチオ",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介提到訪談、服裝變換與非自願情境。",
+      "supports": "本作可按題材設定辨識，但簡介不能證明實際呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-187 的來源快照以破壞親友婚約為故事主軸。",
+      "supports": "偏好人物關係衝突的讀者，有不同於本作的站內選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "TENN-052 的來源快照列出七種造型。",
+      "supports": "偏好多造型企劃的讀者，可優先比較 TENN-052。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長、兩種官方日期、導演與系列。",
+      "supports": "版本、日期類型及官方身分欄位可分別記載。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介的敘述寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未從番號或系列名稱推定前作、後作及章節安排。",
+    "未補寫片商官網作品頁、DVD 商品頁、女優官方 X 或 FANZA 評分。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}

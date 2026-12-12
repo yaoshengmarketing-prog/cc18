@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-137",
+  "review_sha256": "e29667ded30ff3ba8fc47c10dcb4bca418df19a9657eca5d3069a047d31330eb",
+  "selected_thesis": "本作的可辨識之處是兩位好友從約會談到彼此心意的設定；想看雙人關係作為選片線索，可與同演員的空服員或泳池群像企劃分開選。",
+  "title_basis": {
+    "performer": "柊かな、柊もみじ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柊かな",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "竿友女同做愛",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "柊もみじ",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柊かな",
+    "presentation_feature": "竿友女同做愛",
+    "editorial_judgment": "以好友約會和心意變化為主軸，對照同演員的四人場景企劃。",
+    "source_keywords": [
+      "柊かな",
+      "竿友女同做愛",
+      "柊もみじ",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述柊かな與柊もみじ是關係親近的好友，並提出友情是否轉為愛的問題。",
+      "supports": "以兩人的既有關係與約會作為本作的選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-006 的已核對簡介設定為四名空服員的服務企劃；DSOD-010 設定為四人夜晚泳池相遇。",
+      "supports": "比較雙人關係與四人場景企劃的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日 2026-11-24、DVD 版 150 分鐘、導演真咲南朋，系列欄未列。",
+      "supports": "分別交代官方日期、版本片長、導演及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料列官方配信開始日 2026-11-20、配信版 151 分鐘。",
+      "supports": "將配信資料與片商記錄的 DVD 資料分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的柊加奈、柊紅葉升為主要人物名稱。",
+    "未推測兩位演員的真實關係，也未把來源宣傳語寫成已觀看的情節。",
+    "未推定官方系列、前後作、實際段落、影片節奏或觀看品質。",
+    "未引用尚無紀錄的 FANZA 評分、評論、官方章節表或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

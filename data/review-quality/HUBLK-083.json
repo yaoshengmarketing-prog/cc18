@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HUBLK-083",
+  "review_sha256": "18ef0baaf324b61426fcef7816a5c511ae9b8f013d8350e78a457e6f8eec1ebd",
+  "selected_thesis": "本作公開簡介的辨識點是醫院裡兩種時間停止方式使兩名男子結成合作關係；《公開處刑3》則以心理操控造成團體內部瓦解。讀者可按想看的設定選擇，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "ハンターブラック",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ハンターブラック",
+    "presentation_feature": "學生設定",
+    "editorial_judgment": "以能力取得方式和衝突起點比較同系列作品，並把版本、日期與尚無紀錄的欄位分開交代。",
+    "source_keywords": [
+      "ハンターブラック",
+      "學生設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記述一名住院男子以右手停止他人時間，另一名患者則使用時間停止裝置，兩人隨後合作。",
+      "supports": "本作的核心設定由單人發現能力轉向兩人共同濫用能力。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的《公開處刑3》來源快照記述轉來的男子運用心理操控，使原本佔優勢的團體內部瓦解。",
+      "supports": "同系列兩作的衝突起點不同，可供讀者按設定取捨；不能由簡介判斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁記錄 2026-11-24 發售、DVD 版 120 分鐘、導演ジェミニ及系列ハンターブラック。",
+      "supports": "可分別標示官方發售日、DVD 版本及製作欄位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料記錄 2026-11-20 配信開始、配信版 120 分鐘；本站來源檔另記 2026-11-20，日期類型尚未核實。",
+      "supports": "相同日期仍須保留為兩筆不同性質的紀錄，片長也須各標版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未由番號或同系列關係推定前後作。",
+    "未推定演員身分、人物經歷、官方章節、FANZA 口碑或影片中的實際呈現。",
+    "未引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

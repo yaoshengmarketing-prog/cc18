@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "NEO-959",
+  "generated_at": "2026-12-11T12:43:58.807Z",
+  "source_snapshot_hash": "sha256:812a7f9ffb6b0c2513082846b081da42f356a7551c651f525e6380ef15179697",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想找本作來源所述的非自願情境，可先查 NEO-959；想看婚約背叛劇或多造型企劃，則分別比較 NACT-187 與 TENN-052。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以訪談作為起點，並提及服裝變換與非自願情境。",
+      "NACT-187 的公開設定集中於親友婚約遭破壞。",
+      "TENN-052 的公開設定集中於七種造型。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按非自願情境與身體反應題材，區分冬愛琴音站內作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "不想接觸非自願情境的讀者。",
+      "主要想看婚約背叛劇或七種造型企劃的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "TENN-052",
+      "relation_type": "same_performer",
+      "reason": "同樣由冬愛琴音出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "冬愛琴音"
+      ],
+      "contrast_signals": [
+        "美少女設定",
+        "角色扮演"
+      ]
+    },
+    {
+      "movie_id": "NACT-187",
+      "relation_type": "same_performer",
+      "reason": "同樣由冬愛琴音出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "冬愛琴音"
+      ],
+      "contrast_signals": [
+        "高畫質",
+        "AV女優片"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員另外兩部站內作品的設定差在哪？",
+    "三筆相同日期各代表什麼？",
+    "配信版片長、評價及章節資料目前能核對到什麼？"
+  ]
+}

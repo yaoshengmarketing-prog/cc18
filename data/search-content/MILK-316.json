@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "movie_id": "MILK-316",
+  "generated_at": "2026-12-11T13:44:53.741Z",
+  "source_snapshot_hash": "sha256:700b1196b5ef303adf4ae3fa10fd695023c239b6bc50dec7b1d5daa70625e1a7",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看人物先提出明確條件的企劃，可查本作；想看一項控制刺激的多人互動規則，可比較 ECB-172。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以響つかさ對服從指令的男性提出三項條件作為企劃起點。",
+      "ECB-172 的公開簡介以減弱或停止刺激的互動規則為中心。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依響つかさ在公開簡介中的人物偏好與對象條件選片的讀者。",
+      "想比較同演員作品中「人物提出條件」與「多人遵循互動規則」兩種企劃起點的讀者。"
+    ],
+    "not_for": [
+      "偏好 ECB-172 所述、由一項控制刺激規則串起多人參與設定的讀者。",
+      "需要先看官方章節表或 FANZA 評價再決定的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ECB-172",
+      "relation_type": "same_performer",
+      "reason": "同樣由響つかさ出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "響つかさ"
+      ],
+      "contrast_signals": [
+        "倉木詩織",
+        "依本詩織"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 ECB-172 的公開設定差在哪裡？",
+    "三筆相同日期各代表什麼？",
+    "目前能核對哪個版本的片長，以及有沒有官方評價或章節表？"
+  ]
+}
