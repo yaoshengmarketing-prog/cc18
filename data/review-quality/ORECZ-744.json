@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-744",
+  "review_sha256": "ba73ba1a41516eeb754880a214093412f38c256ae756877a430ff1c6fb98ad22",
+  "selected_thesis": "來源簡介以「春乃主播」及任職電視台的說法建立人物設定；官方資料目前只能核對作品題名與配信資訊，不能證實演員身分或具體搭訕情節。讀者可依人物設定選片，但若需要確認情節細節，現有資料不足。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "把來源文案的人物設定與已核對的官方身分資料分開，說明女主播設定和搭訕標籤各能回答什麼選片問題。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介稱「春乃主播」，並描述任職某關西電視台",
+      "supports": "可將女主播身分作為作品文案設定討論，不能據此確認演員本人職業或經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔列有「女主播」「素人」「搭訕」等標籤",
+      "supports": "標籤提供題材線索，但簡介沒有交代具體搭訕過程，不能據標籤補寫情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-12 已核對的 FANZA 公開前端資料",
+      "supports": "支持官方配信開始日、配信版片長、品番及廠牌資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-12 本站已發布評析掃描結果",
+      "supports": "目前本站沒有其他已發布的同演員評析頁可供具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源文案中的電視台職務及年齡寫成演員本人履歷。",
+    "不把「春乃」認定為已核實的演員署名；官方資料目前僅核對到作品題名。",
+    "不由「搭訕」標籤補寫具體情節，也不推論影片品質或觀看感受。",
+    "不推定官方發售日、導演、前後作、評價分數或章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}
