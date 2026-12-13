@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NKKD-369",
+  "review_sha256": "aff4925be58f5c8fecd796b30564e604dbdd166fd821d497fb98350d8cf15aff",
+  "selected_thesis": "來源標籤只能指出婚姻關係遭介入與偷窺題材；來源簡介進一步交代兼職、同事到家中聊天，以及丈夫裝設攝影機的事件順序。這些具體前提，比單靠標籤更適合判斷讀者是否想看家庭信任逐步變化的設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "太不甘心了",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "くやしいのでそのままAV発売お願いします",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "太不甘心了",
+    "presentation_feature": "くやしいのでそのままAV発売お願いします",
+    "editorial_judgment": "以來源簡介補足題材標籤沒有說明的事件順序，並把三種日期與配信版片長分開核對。",
+    "source_keywords": [
+      "太不甘心了",
+      "くやしいのでそのままAV発売お願いします",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題將妻子、兼職處同事及婚姻關係遭介入列為作品前提。",
+      "supports": "作品身分與主要題材的判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介依序提到貼補家用的兼職、同事到家中聊天，以及丈夫裝設攝影機。",
+      "supports": "題材標籤與具體故事前提的差異，以及適合與不適合的選片理由。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "版本與日期類型的說明。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、導演或系列前後作。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推論實際畫面、聲音、演出品質或觀眾口碑。",
+    "未將來源簡介冒稱已讀過的片商官方簡介。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
