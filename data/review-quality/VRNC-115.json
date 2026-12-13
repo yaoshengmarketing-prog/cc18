@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "VRNC-115",
+  "review_sha256": "487de3238913d6cc31a00de35df379263439f9b3512274ca22257d46101cfc50",
+  "selected_thesis": "來源標題有溫泉旅行的熱鬧氣氛，簡介的事件重點卻是男性一方的偷窺與夜間越界行為；選片時應以是否接受這類設定作判斷。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "比平時更愉快的氣氛中",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "比平時更愉快的氣氛中",
+    "presentation_feature": "溫泉場景",
+    "editorial_judgment": "用來源標題與簡介的具體差異，說明溫泉場景之外的情節界線。",
+    "source_keywords": [
+      "比平時更愉快的氣氛中",
+      "溫泉場景",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題列出四人溫泉旅行，並標示葵與麻美版本。",
+      "supports": "作品的場景與版本識別；標題中的名字不足以核實演員身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到男性一方的偷窺及夜間越界行為。",
+      "supports": "選片判斷須考慮越界情節，不能只按溫泉旅行的場景名稱理解作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄 2026-12-01；官方資料核對紀錄未取得日期與版本片長。",
+      "supports": "只能保留來源檔原值，不能將它稱為官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將標題中的真由、芽衣、葵、麻美認定為已核實的演員署名。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推測版本片長、系列順序、影片章節、演出表現或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
