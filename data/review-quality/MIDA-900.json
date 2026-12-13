@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-900",
+  "review_sha256": "f7a76aac003fc4de7fc52f7985973e1b7194f9385565c93c66cf7d45f5879b2e",
+  "selected_thesis": "本作的辨識點是已婚者與情人的兩天一夜溫泉旅行；相較於交友軟體相識或家政婦派遣，讀者可以按人物關係與旅行場合選擇。",
+  "title_basis": {
+    "performer": "恋川こもも",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "恋川こもも",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "戀川小桃",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "恋川こもも",
+    "presentation_feature": "戀川小桃",
+    "editorial_judgment": "以人物關係的起點比較同演員作品，並分清官方發售、配信開始及來源檔日期。",
+    "source_keywords": [
+      "恋川こもも",
+      "戀川小桃",
+      "溫泉場景",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以已婚者與情人的兩天一夜溫泉旅行為設定。",
+      "supports": "本作適合想看既有婚姻之外的關係與旅行場合如何結合的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-788 的來源簡介從交友軟體相識開始；MIDA-863 從家政婦派遣與家務失手開始。",
+      "supports": "三部同演員作品可依人物關係的起點區分選片需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 記錄官方發售日與 DVD 版片長；FANZA 公開前端資料記錄配信開始日與配信版片長。",
+      "supports": "日期須按類型、片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「戀川小桃」升為人物主要名稱；本站尚無已核准的繁中顯示名。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未推定影片章節、前後作、FANZA 評價或實際觀看品質。",
+    "未引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}
