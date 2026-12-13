@@ -1,0 +1,82 @@
+---
+import ExperimentTable from './ExperimentTable.astro';
+import {isPublicDataUrl} from '../lib/public-outbound.mjs';
+import {taipeiDate} from '../lib/exp-28pages.mjs';
+import type {OfficialFacts, OfficialSource} from '../lib/official-facts';
+
+interface Props {
+  id: string;
+  facts?: OfficialFacts;
+  stats?: {
+    average: {minutes: number; version: string; mean: number; count: number} | null;
+    positions: Array<{name: string; href: string; position: number; tied: boolean}>;
+  };
+  sourceDate: string;
+}
+const {id, facts, stats, sourceDate} = Astro.props;
+const today = taipeiDate();
+const sourceInfo = (entry?: OfficialSource) => {
+  if (!entry) return [];
+  const product = (facts?.sources ?? []).find((item) => item.label === 'FANZA 商品頁');
+  const href = isPublicDataUrl(entry.url) ? entry.url : /FANZA/u.test(entry.label) && isPublicDataUrl(product?.url) ? product?.url : undefined;
+  return [{label: entry.label + (entry.checked_at ? '（' + entry.checked_at + '）' : ''), url: href}];
+};
+const studio = facts?.sources.find((source) => /官方作品頁/u.test(source.label));
+const fanza = facts?.sources.find((source) => /FANZA/u.test(source.label));
+const digitalOnly = /配信限定|配信専用/u.test(facts?.title_ja ?? '');
+const officialName = '保留來源檔日期，分列官方日期';
+const dateRows = (['official_release', 'distribution_start'] as const).flatMap((type) => {
+  const dates = facts?.dates.filter((date) => type === 'official_release' ? date.type !== 'distribution_start' : date.type === type) ?? [];
+  if (!dates.length) return [{label: type === 'official_release' ? '官方發售日' : '數位上架日', value: '待補', sources: [], status: '待補', note: ''}];
+  const conflict = new Set(dates.map(({value}) => value)).size > 1 && new Set(dates.map(({type}) => type)).size === 1;
+  return dates.map((date) => ({
+    label: date.label,
+    value: date.value + '（' + (date.value <= today ? '已發行' : '預定發行') + '）',
+    sources: sourceInfo(facts?.sources[date.source]),
+    status: conflict ? '存在矛盾' : '單一來源',
+    note: conflict ? '片商與 FANZA 記錄日期不同，依各自平台分列。FANZA 日期採 FANZA；片商日期保留原值。' : '',
+  }));
+});
+const runtimeRows = (facts?.runtimes ?? []).map((runtime) => ({
+  label: runtime.version + '片長',
+  value: runtime.minutes + ' 分鐘',
+  sources: sourceInfo(facts?.sources[runtime.source]),
+  status: digitalOnly && runtime.version === 'DVD' ? '存在矛盾' : '單一來源',
+  note: digitalOnly && runtime.version === 'DVD' ? '片商標示配信限定，片長欄同時列為 DVD。實體版發行待核對。' : '',
+}));
+const dvd = facts?.runtimes.find((item) => item.version === 'DVD');
+const digital = facts?.runtimes.find((item) => item.version === '配信版');
+const diff = !digitalOnly && dvd && digital ? Math.abs(dvd.minutes - digital.minutes) : null;
+const codeRows = [['DVD', 'DVD 品番'], ['FANZA', 'FANZA 品番']].map(([version, label]) => {
+  const entries = (facts?.catalog_codes ?? []).filter((entry) => entry.version.includes(version));
+  const status = entries.length ? digitalOnly && version === 'DVD' ? '存在矛盾' : '單一來源' : '待補';
+  return {label, value: entries.map(({code}) => code).join('／') || '待補', sources: sourceInfo(version === 'DVD' ? studio : fanza), status,
+    note: status === '存在矛盾' ? '片商標示配信限定，另列 DVD 品番。實體版發行待核對。' : ''};
+});
+const rows = [
+  {label: '番號', value: id, status: '已確認', sources: [{label: '本站來源檔（見完整作品資料）', url: '#work-facts'}]},
+  {label: '無連字號寫法', value: id.replaceAll('-', ''), status: '已確認', sources: [{label: '由本站番號移除連字號'}]},
+  ...codeRows,
+  ...dateRows,
+  ...runtimeRows,
+  {label: '版本片長差',value: diff === null ? '待補' : diff + ' 分鐘', status: diff === null ? '待補' : '已確認',
+    sources: diff === null ? [] : [{label: '由上列 DVD 與配信版片長相減'}]},
+];
+const verification = [
+  ...rows.map((row) => ({
+    label: row.label,
+    status: row.status,
+    value: ('note' in row && row.note) || (row.status === '待補'
+      ? '目前缺可對應的公開欄位。' : row.sources.map(({label}) => label).join('、')),
+  })),
+  {label: 'CC18 來源檔日期', value: sourceDate + '。' + officialName + '。', status: '單一來源'},
+];
+---
+<section class="selection-panel" aria-label="作品版本與來源核對" data-exp28="work">
+  <ExperimentTable title="作品識別與版本對照" rows={rows} />
+  <p>片長不同不代表內容刪減。</p>
+  <ExperimentTable title="資料來源與核對狀態" rows={verification} />
+  <p>同版本、同一欄的資料若有出入，採片商或發行平台的官方值。缺官方值時採最多公開來源一致的寫法，其他說法並列。</p>
+  {stats?.average && <p>本站收錄範圍內，本片{stats.average.version}長 {stats.average.minutes} 分鐘。同片商另外 {stats.average.count} 部有同版本官方片長的作品，平均 {stats.average.mean} 分鐘。</p>}
+  {stats?.positions.map((person) => <p>本站收錄範圍內，按已收錄作品日期排序，本片是<a href={person.href}>{person.name}</a>的第 {person.position} 部{person.tied ? '（同日並列）' : ''}。</p>)}
+</section>

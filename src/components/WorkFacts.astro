@@ -1,4 +1,5 @@
 ---
+import ExperimentTable from './ExperimentTable.astro';
 import {displayOverrideFor} from '../lib/display-overrides';
 import type {Review} from '../lib/reviews';
 import {formatDate} from '../lib/reviews';
@@ -23,8 +24,8 @@ interface SeriesLink {
   display_name: string;
   href: string;
 }
-interface Props {review: Review; source?: SourceRecord; search?: SearchContent; performers?: PerformerLink[]; series?: SeriesLink[]; hideTranslatedTitle?: boolean;}
-const {review, source, search, performers = [], series = [], hideTranslatedTitle = false} = Astro.props;
+interface Props {review: Review; source?: SourceRecord; search?: SearchContent; performers?: PerformerLink[]; series?: SeriesLink[]; hideTranslatedTitle?: boolean; showExperimentTable?: boolean;}
+const {review, source, search, performers = [], series = [], hideTranslatedTitle = false, showExperimentTable = false} = Astro.props;
 const verifiedAt = source?.fetched_at ? new Date(source.fetched_at) : review.data.publishedAt;
 const quality = source?.source_tags?.find((tag) => /^(?:4k|hd|720p)$/i.test(tag));
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
@@ -144,6 +145,22 @@ const pendingText = (official?.pending ?? []).filter((field) => !withheldFields.
     <div><dt>資料驗證</dt><dd>{formatDate(verifiedAt)}</dd></div>
     {showPilotBlocks && catalogRows.map((row) => <div><dt>{row.label}</dt><dd class="mono-value">{row.value}</dd></div>)}
   </dl>
+  {showExperimentTable && <ExperimentTable title="完整作品資料表" rows={[
+    {label: '番號', value: review.data.id + '（' + review.data.id.replaceAll('-', '') + '）'},
+    {label: 'CC18 來源檔日期', value: formatDate(review.data.releaseDate) + (review.data.sourceReleaseDateNote ? '。' + review.data.sourceReleaseDateNote : '')},
+    ...displayedOfficialDates,
+    {label: '演員', value: displayedPerformerNames.join('、') + (performerSuffix ? '（' + performerSuffix + '）' : '')},
+    ...(performerJaFromOfficial ? [{label: '演員日文名', value: performerJaFromOfficial}] : []),
+    {label: '來源檔片商', value: review.data.studio || '來源檔未列片商'},
+    ...(official?.maker ? [{label: '官方片商', value: official.maker}] : []),
+    ...(officialStudioName ? [{label: '官方發行', value: officialStudioName}] : []),
+    {label: '系列', value: series.map((item) => item.display_name).join('、') || seriesFallback || '待補'},
+    {label: '導演', value: directorText ?? '待補'},
+    {label: '片長', value: durationText},
+    {label: '影像規格', value: quality?.toUpperCase() ?? '來源未標示'},
+    {label: '資料驗證', value: formatDate(verifiedAt)},
+    ...catalogRows,
+  ]} />}
   {(titleJa || (!hideTranslatedTitle && review.data.translatedTitleZhTw)) && (
     <div class="identity-lines">
       {titleJa && <p><span>日文正式片名</span><b lang="ja">{titleJa}</b></p>}

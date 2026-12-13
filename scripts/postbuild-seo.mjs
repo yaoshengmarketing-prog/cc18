@@ -2,6 +2,7 @@ import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {relative, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {load} from 'cheerio';
+import experiment from '../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
@@ -101,9 +102,17 @@ export function validateSeriesHtmlFileSet({allHtmlPaths, series}) {
 let publicProfiles = null;
 let workPublicProfiles = null;
 
-// sameAs / birthDate may only come from the public-data block (A-grade official accounts, A/B full birth dates).
+// sameAs is sourced from official profiles; birthDate still requires a public A/B grade full date.
 function validatePublicProfileSchema({person, html, performer, publicProfile}) {
-  const expectedSameAs = publicProfile?.jsonld?.sameAs ?? [];
+  const accounts = experiment.officialSocials[performer.route_segment] ?? [];
+  const expectedSameAs = [...new Set([...(publicProfile?.jsonld?.sameAs ?? []), ...accounts.map(({url}) => url)])];
+  if (accounts.length) {
+    const $ = load(html);
+    const links = new Set($('[data-exp28="actress"] a').map((_, node) => $(node).attr('href')).get());
+    if (accounts.some(({url, source}) => !links.has(url) || !links.has(source))) {
+      throw new Error(`${performer.stable_performer_id}: experiment social account and official source must appear together`);
+    }
+  }
   const actualSameAs = Object.hasOwn(person, 'sameAs') ? asNameArray(person.sameAs) : [];
   if (!sameOrderedValues(actualSameAs, expectedSameAs)) {
     throw new Error(`${performer.stable_performer_id}: unapproved Person sameAs is not allowed`);

@@ -6,6 +6,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
+import WorkExperiment from '../../components/WorkExperiment.astro';
+import experiment from '../../../data/experiments/exp-28pages-20261213.json';
+import {workExperimentStats} from '../../lib/exp-28pages.mjs';
 import WorkPublicData from '../../components/WorkPublicData.astro';
 import {officialFactsFor} from '../../lib/official-facts';
 import {isControlWork} from '../../lib/control-group.mjs';
@@ -53,10 +56,16 @@ export async function getStaticPaths() {
     loadPublicWorkProfiles(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
+  const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
+  const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
   return reviews.map((review) => ({
     params: {id: review.data.id.toLowerCase()},
     props: {
       review,
+      experimentTitle: Object.entries(experiment.workTitles).find(([id]) => id === review.data.id)?.[1],
+      experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
+        review, reviews, (castByWork.get(`cc18:${review.data.id}`) ?? []).map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
+      ) : undefined,
       reading: readingLinks.get(review.data.id) ?? [],
       performers: (performerCatalog.ordered_performers_by_work as Array<{
         stable_movie_id: string;
@@ -75,7 +84,7 @@ export async function getStaticPaths() {
     },
   }));
 }
-const {review, performers, series, evidence, aggregates, reading, workPublicProfile} = Astro.props;
+const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -233,6 +242,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         {!isOriginalBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
+        {experimentTitle && <p class="work-name-line" data-exp28-title><span>本站繁中譯名</span><b>{review.data.id}（{review.data.id.replaceAll('-', '')}）｜{experimentTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
             {officialCastText
@@ -242,7 +252,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
                   : sourceCastText}。官方演出署名尚未核對官方頁。</>}
           </p>
         )}
-        <p class="lead">{lead}</p>
+        <p class="lead">{lead}{experimentTitle && <span data-exp28-lead> 查詢寫法 {review.data.id.replaceAll('-', '')}。本站繁中譯名《{experimentTitle}》依片商日文原題整理。</span>}</p>
         {isBestAnswerTrial && !hasPerformerNames && <p class="source-name">來源檔未列演員署名；標題或簡介中的稱呼不作演員姓名。</p>}
         {isBestAnswerTrial && <nav class="work-quick-links" aria-label="查資料捷徑"><a href="#work-facts">作品資料</a><a href="#source-record">來源原文</a>{hasComparisonTable && <a href="#work-comparison">與其他作品比較</a>}</nav>}
         {(hasPerformerNames || series.length > 0 || aggregates.length > 0) && <div class="work-identity-links">
@@ -261,6 +271,8 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <figcaption>來源作品封面</figcaption>
       </figure>
     </header>
+
+    {experimentTitle && <WorkExperiment id={review.data.id} facts={officialFacts} stats={experimentStats} sourceDate={review.data.releaseDate.toISOString().slice(0, 10)} />}
 
     {isSelectionAnalysis && !isOriginalBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
       <div class="selection-panel">
@@ -313,7 +325,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
 
     <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
-      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} />
+      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} showExperimentTable={Boolean(experimentTitle)} />
     </details>
     <EvidenceNotice evidence={evidence} />
     {review.data.heroUrl && (
