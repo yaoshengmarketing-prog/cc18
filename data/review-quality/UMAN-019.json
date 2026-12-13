@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "UMAN-019",
+  "review_sha256": "e6a808293621217234ed2e90dafa7448ed8d31bfe2a9d889c9ce421d74dbd034",
+  "selected_thesis": "來源簡介的關鍵轉折，是私人場合的鄰里偶遇演變成以社區會議為名的集體情境；選片時應先確認自己是否接受後段涉及強迫的設定。",
+  "title_basis": {
+    "performer": "豊田怜花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "豊田怜花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "爆乳未亡人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "豊田怜花",
+    "presentation_feature": "爆乳未亡人",
+    "editorial_judgment": "以來源簡介中人物關係和場合的轉折，說明本作的選片差異及強迫題材界線；日期與片長則按官方紀錄的類型和版本分開核對。",
+    "source_keywords": [
+      "豊田怜花",
+      "爆乳未亡人",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介先寫未亡人與送傳閱板的鄰居偶遇，後寫消息傳開及社區會議。",
+      "supports": "人物關係由私人偶遇轉為多位鄰居參與的集體情境，是本作可辨識的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介將後段描述為以社區會議為名的強迫情境。",
+      "supports": "讀者可以據此判斷自己是否接受相關成人題材，不據宣傳文案推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "三項資料應按日期類型與片長版本標示，不能拿來源檔日期或其他版本替代。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "程式掃描的同演員已發布評析清單為空；官方系列欄未列，導演及評價尚無紀錄。",
+      "supports": "目前無從建立站內同演員作品比較、前後作關係或口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名作為豊田怜花的主要名稱。",
+    "未推測影片畫面、聲音、演出或實際段落安排。",
+    "未補造導演、前後作、DVD 片長、評分、評論或同演員站內作品。",
+    "未將來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
