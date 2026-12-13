@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-377",
+  "generated_at": "2026-12-13T16:46:14.555Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NGOD-377.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "明明知道「不行」卻還是",
+    "premise": "作品以「明明知道「不行」卻還是」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「明明知道「不行」卻還是」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "明明知道「不行」卻還是",
+      "笹倉彩",
+      "女教師"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻・主婦"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由笹倉彩演出，本作與本站已發布的健身課程、婚活顧問題材評析，人物關係與選片取向有何差別？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、演員日文署名、片商、系列與廠牌；核對日為 2026-12-14。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=ngod00377",
+      "supports": "FANZA 配信版商品連結與品番 ngod00377；核對日為 2026-12-14。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=C4Wu5zd4hcp&cat=19",
+      "supports": "本站來源檔記錄的作品設定與日期；本次未重新打開該頁，日期類型尚未核實。"
+    }
+  ],
+  "angle_candidates": [
+    "從家庭訪問中的教師與家長關係，辨別本作和同演員其他職業題材的差異。",
+    "分清官方發售日、配信開始日與來源檔日期，再依已知版本資料選片。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識設定是女教師到班級成員家中訪問後，與家長之間發生權力越界；偏好婚活教學或健身課程設定的讀者，可依人物關係改選笹倉彩的站內其他作品。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "笹倉彩",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "明明知道「不行」卻還是",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "人妻女教師 ～背徳の放課後巨根～",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "笹倉彩｜家庭訪問中的女教師與家長設定",
+  "display_short_title": "家庭訪問中的女教師",
+  "title": "家庭訪問如何改變女教師題材的選片判斷",
+  "seo_title": "NGOD-377 笹倉彩｜家庭訪問中的女教師選片評析",
+  "social_title": "NGOD-377｜笹倉彩的家庭訪問設定怎麼選",
+  "short_review": "笹倉彩出演的女教師題材。來源簡介以家庭訪問、家長與教師之間的非自願情境為重點；選片時可與她的健身課程及婚活顧問題材區分。",
+  "editorial_angle": "以家庭訪問中的人物關係與非自願情境為判斷核心，對照同演員已發布評析的不同職業設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對作品資料",
+      "supports": "笹倉彩的日文署名、JET映像、卍GROUP、官方系列、兩種官方日期及配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介",
+      "supports": "女教師前往班級成員家中訪問，設定涉及家長對教師的非自願侵犯。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析與其來源簡介",
+      "supports": "DSOD-038 以健身課程為背景，NSODN-028 以婚活顧問的教學與密拍為背景，SMRA-005 則以主動尋伴為起點。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定導演、系列前後作、DVD 或 Blu-ray 片長。",
+    "未將來源檔日期改稱為官方配信開始日。",
+    "未依宣傳文案推論演出品質、影片段落或實際觀看感受。",
+    "未補寫 FANZA 評分、評論、章節表或片商作品頁網址。"
+  ],
+  "decision_guide": {
+    "thesis": "想找家庭訪問中教師與家長的權力越界設定，可先看本作資料；若偏好其他職業關係，站內有笹倉彩的健身課程與婚活顧問題材可比較。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女教師的家庭訪問及家長越界作為故事起點。",
+      "官方系列列為「人妻女教師 ～背徳の放課後巨根～」。",
+      "目前可核對的是配信版資料，其他版本片長尚無紀錄。"
+    ],
+    "audience_for": [
+      "想依教師、家長與家庭訪問的關係設定挑片，且能接受非自願情境的讀者。",
+      "想比較笹倉彩在不同職業題材中人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸非自願情境的讀者。",
+      "偏好由女方主動尋伴，或以婚活教學為起點的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "目前核對到哪個版本的片長？",
+      "本作和同演員其他已發布評析的設定差在哪裡？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "家庭訪問是這部的選片線索",
+      "body": "NGOD-377 由笹倉彩演出，官方日文署名同為笹倉彩，官方片商為 JET映像，廠牌為卍GROUP。來源簡介把她設定為前往班級成員家中個別訪問的女教師，事件轉折則涉及該家庭的家長對教師越界。這是公開文案描述的人物關係與非自願情境，不能據此推斷影片如何呈現。官方系列名稱為「人妻女教師 ～背徳の放課後巨根～」；目前沒有可核對的官方前作或後作紀錄。導演尚無紀錄，官方章節表也尚無紀錄，因此無法按章節介紹內容。"
+    },
+    {
+      "heading": "與笹倉彩其他作品怎麼選",
+      "body": "本站已發布的[DSOD-038](/works/dsod-038/)同樣涉及權力越界，但來源把關係放在健身課程與教練之間；本作則以女教師到家庭訪問，以及家長的行為為起點。若想看婚活顧問以教學接觸委託人的設定，可查[NSODN-028](/works/nsodn-028/)；若偏好由笹倉彩飾演的人物主動尋找伴侶，則可查[SMRA-005](/works/smra-005/)。這些差別在於人物職責、接觸的理由與主動權，足以幫助讀者按題材取捨，不能用來評斷成片品質。本站另有她出演的[PPPE-457](/works/pppe-457/)、[SDDE-770](/works/sdde-770/)與[SDDE-773](/works/sdde-773/)已發布評析；它們分別以診所概念、遊戲終端機及公寓結界為設定，與本作的家庭訪問並非同一系列。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 已核對資料列官方發售日為 2026 年 12 月 8 日，官方配信開始日為 2026 年 12 月 4 日。本站來源檔另記 2026 年 12 月 4 日；來源檔日期類型尚未核實，即使與官方配信開始日同日，也應分開保留。配信版片長為 120 分鐘。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ngod00377)可依品番 ngod00377 查找。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄；片商作品頁網址與 FANZA DVD 商品連結也尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=C4Wu5zd4hcp&cat=19)供對照來源檔，並非片商官網。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "若你想按女教師到家庭訪問、家長介入及職責界線被侵犯的設定選片，本作的公開前提相當明確。若不想接觸非自願情境，這項設定本身就是避開理由；若想找女方主動尋伴或婚活教學的起點，前述同演員作品更貼近需求。來源標籤能提示教師、人妻及關係題材，卻不足以補出影片的分段或實際呈現。FANZA 評價分數與評論尚無紀錄，不能據此聲稱已有口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到三筆日期？答：官方發售日是 2026 年 12 月 8 日，官方配信開始日是 2026 年 12 月 4 日；本站來源檔也記 2026 年 12 月 4 日，但來源檔日期類型尚未核實。\n問：能拿不同版本片長比較嗎？答：目前只有配信版片長 120 分鐘的紀錄；DVD 與 Blu-ray 版片長尚無紀錄，無法計算版本差距。\n問：有評價或章節資訊可參考嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄。"
+    },
+    {
+      "heading": "資料範圍與核對日",
+      "body": "官方身分、系列、日期及配信版資料取自 2026 年 12 月 14 日核對的[FANZA 公開作品資料](https://api.video.dmm.co.jp/graphql)與[配信版商品頁](https://video.dmm.co.jp/av/content/?id=ngod00377)；故事前提取自本站來源檔所附簡介，同演員比較限於本站已發布評析及其來源簡介。較完整的片商官方簡介尚無紀錄。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b8c83de98e840d806268d6ec62a50225b490817b38b6d1b5a07b0b6485acaa93",
+    "response_sha256": "7f31eeb22aa3fbfeaa019a9cb7b98bcb55319fee4a1822231d5a9628500d9bb9",
+    "research_input_sha256": "79ad0fe1bdd0db8f779a72cae1803b546f302c63d7c756864222754be563b92b",
+    "official_facts_sha256": "bc4ba1472c93aaa4363964c1ef91bf5672f47952eccd71d1a0a4bebadcfe661b",
+    "official_listings_sha256": "3369094d6a973c0cd7b2338d31052b9f618496d792517beb2b94bae70d3507e8",
+    "related_source_ids": [
+      "SDDE-770",
+      "SMRA-005",
+      "PPPE-457",
+      "SDDE-773",
+      "NSODN-028",
+      "DSOD-038"
+    ]
+  }
+}
