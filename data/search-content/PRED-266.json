@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "movie_id": "PRED-266",
+  "generated_at": "2026-12-13T00:08:40.036Z",
+  "source_snapshot_hash": "sha256:048342a8734ca7b11fc7ba2a5e1d167e44c4ea6150316c27d3b4ce13d80a2962",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按耳語企劃挑選星奈愛作品，可先查本作；偏好主動邀約或婚姻衝突設定，可對照本站另兩部評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商日文題名及來源簡介都以耳語作為本作的辨識線索。",
+      "本站來源標籤列有第一人稱視點，但不足以說明實際鏡位安排。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先按耳語這項明確企劃設定挑選星奈愛作品的讀者。",
+      "想比較同演員作品中，互動方式與人物關係起點有何不同的讀者。"
+    ],
+    "not_for": [
+      "偏好以主動搭訕和邀約作為故事起點的讀者；可先看 PRED-357。",
+      "想找以外遇猜疑與婚內控制為主軸的讀者；可先看 PRED-429。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "PRED-429",
+      "relation_type": "same_performer",
+      "reason": "同樣由星奈愛出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "星奈愛"
+      ],
+      "contrast_signals": [
+        "人妻設定",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "PRED-357",
+      "relation_type": "same_performer",
+      "reason": "同樣由星奈愛出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "星奈愛"
+      ],
+      "contrast_signals": [
+        "星奈愛逆搭訕搞痴女",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "官方發售日、配信開始日與來源檔日期各指什麼？",
+    "DVD 版與配信版的片長紀錄是否不同？",
+    "本站還有哪些已發布的星奈愛評析可比較？"
+  ]
+}
