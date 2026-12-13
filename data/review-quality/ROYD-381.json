@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-381",
+  "review_sha256": "877e85d8239bc8b93ca55bd7c80ba877ac765144f03db58868873c3c8c1dd32c",
+  "selected_thesis": "本作以成人漫畫原稿被隔壁新住戶看見作為關係轉折；想選同演員的鄰居題材，應先分清這個起點與共同居住、既有鄰居友情的差別。",
+  "title_basis": {
+    "performer": "木下日葵（花澤日葵）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "木下日葵（花澤日葵）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "木下日葵",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "妄想エロマンガを見てしまった隣のモデル級お姉さん！",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "木下日葵（花澤日葵）",
+    "presentation_feature": "木下日葵",
+    "editorial_judgment": "以公開簡介中的關係起點，對照同演員作品的鄰居與同住設定。",
+    "source_keywords": [
+      "木下日葵（花澤日葵）",
+      "木下日葵",
+      "妄想エロマンガを見てしまった隣のモデル級お姉さん！",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明敘事者是成人漫畫家，隔壁搬來新住戶，對方看見他的原稿。",
+      "supports": "本作的人物關係從相鄰住處與原稿曝光開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-370 來源簡介寫明主角招募室友，因失誤與對方同住。",
+      "supports": "兩作都有新的人物進入居住空間，但共同居住與住在隔壁是不同的選片前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ADN-813 來源簡介寫明主角與鄰居因偶然契機成為朋友。",
+      "supports": "兩作都有鄰居關係，本作明確以漫畫原稿被看見作為轉折。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-14 已核對的 FANZA 官方資料列官方發售日 2026-12-08、官方配信開始日 2026-12-04、配信版片長 118 分鐘、導演ロブスター及系列名稱。",
+      "supports": "日期、版本與製作資料可分別標示，不將來源檔日期改稱官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未根據宣傳文字推論成片品質、演出方式或影片分段。",
+    "未把同演員且番號相近的作品稱為前作或後作。",
+    "未補寫尚無紀錄的 DVD、Blu-ray 片長、官方評價或演員經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
