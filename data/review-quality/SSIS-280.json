@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-280",
+  "review_sha256": "ad657002f975e1992fe26ca34b87ba5d2c81da68473d8c3e146d9b88f894ea0d",
+  "selected_thesis": "本作適合想按考前家教關係選片的讀者；與河北彩花的形象、同居角色扮演及女友題材相比，差別在公開文案建立的人物關係，而非可推測的成片品質。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用考前家教的人物起點，對照同演員已發布評析中的形象、同居角色扮演與女友題材，並分清各版本資料。",
+    "source_keywords": [
+      "河北彩花",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫明為大考聘請家教彩花，敘事者在意這位老師。",
+      "supports": "本作的可辨識起點是考前家教關係，適合據此與同演員其他人物設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列河北彩花、導演嵐山みちる及官方發售資料，系列欄未列。",
+      "supports": "可交代官方身分與版本資料；不能據此建立系列或前後作關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "配信資料須與 S1 實體版本及本站來源檔日期分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析與所附來源簡介，分別記錄河北彩花的形象、關東走訪、空服員女友、跨人生場合告白及同居角色扮演企劃。",
+      "supports": "比較可落在公開設定與選片需求，不延伸為演出或觀看品質評語。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測家教與敘事者的年齡、實際互動細節或文案所暗示轉折的原因。",
+    "未將同演員或相近番號作品稱為官方系列、前作或後作。",
+    "未依宣傳文案推論畫面、聲音、演出表現或成片品質。",
+    "未將未開啟的 FANZA 實體商品頁當作獨立查證來源。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
