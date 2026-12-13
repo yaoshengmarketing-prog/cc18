@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "AKDL-375",
+  "generated_at": "2026-12-13T11:46:41.743Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/AKDL-375.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "總務部",
+    "premise": "作品以「總務部」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「總務部」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "總務部",
+      "有加里乃乃花",
+      "吞精"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的職場設定，與一般以同事互動為起點的選片線索有何差別？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=bzyWxHknmee&cat=19",
+      "supports": "來源檔記載作品標題、演員、系列與簡介；本次未重新開啟來源頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、演員日文署名、片商、導演與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1akdl00375",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "以手機中的私人紀錄與平日同事印象之間的落差，辨認作品的故事起點。",
+    "分清三種同日日期的類型，並核對配信版資料。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介的關鍵不是單純的辦公室同事關係，而是有人擅自查看同事手機後，因她與伴侶的私人紀錄而產生嫉妒；這個前提能幫讀者判斷是否接受作品的人物動機。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "有加里乃乃花",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "總務部",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "○○のスマホに保存されたハメ撮り動画",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "同事手機裡的另一面｜有加里乃乃花",
+  "display_short_title": "同事手機裡的另一面",
+  "title": "從手機秘密開始的同事關係",
+  "seo_title": "AKDL-375 有加里乃乃花｜同事手機秘密選片評析",
+  "social_title": "有加里乃乃花：同事手機秘密與職場印象的落差",
+  "short_review": "來源簡介先寫總務部同事平日寡言，再以有人擅自查看她的手機、發現她與伴侶的私人紀錄，帶出嫉妒與佔有欲。選片重點在這個人物動機及隱私界線，而非單靠職場標籤判斷。",
+  "editorial_angle": "以公開簡介核對「平日同事印象」與「手機中的私人關係」如何構成故事前提，並說清選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載總務部同事平日寡言、手機遺留、他人擅自查看，以及由私人紀錄引發的嫉妒。",
+      "supports": "本作的選片線索是職場印象、隱私界線與單方面的佔有欲。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員日文署名、片商、導演、系列、兩種日期類型與配信版片長。",
+      "supports": "作品身分、官方版本資料及日期類型可以分別陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的站內掃描結果沒有其他已發布的同演員評析頁；評價分數與章節表尚無紀錄。",
+      "supports": "不建立同演員站內作品連結，也不推論口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳描述寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未把關聯作品當成本站已發布的同演員評析。",
+    "未推定系列前作、後作、官方評分或章節安排。"
+  ],
+  "decision_guide": {
+    "thesis": "想看職場印象因私人手機紀錄而改變的人物設定，可先核對本作簡介；介意擅自查看手機與佔有欲作為故事起點的讀者，應留意這項前提。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以總務部同事的平日印象，對照手機中的私人關係。",
+      "有人擅自查看手機，隨後產生嫉妒與佔有欲，是文案明示的故事起點。"
+    ],
+    "audience_for": [
+      "想依職場形象與私人關係的落差挑選題材的讀者。",
+      "想先了解人物動機及隱私界線，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "不想看擅自查看他人手機成為情節起點的讀者。",
+      "想依已核實的觀眾評分或官方章節表選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "同一天的三筆日期各代表什麼？",
+      "本作的配信版片長有無紀錄？",
+      "本站是否已有同演員其他評析，以及官方評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "手機裡的關係，改變了什麼選片判斷",
+      "body": "AKDL-375 由有加里乃乃花演出，官方日文署名為有加里ののか。寫作前要回答的問題是：本作的職場設定，與只知道人物是同事相比，多提供了什麼選片線索？來源簡介把她設定為總務部同事，平日寡言、在公司只作必要交談。會議後有人發現她遺留的手機，擅自打開相簿，看見她與伴侶的私人紀錄，因而產生嫉妒與佔有欲。具體差別在於，故事起點並非同事之間已建立的親密關係，而是旁人越過隱私界線後，對她原有伴侶關係產生單方面反應。想找「職場印象與私人關係落差」的讀者，可以用這個前提辨認本作；若介意擅自查看手機及佔有欲被用來推動情節，也能據此避開。這是對公開設定的判讀，不推論後續情節如何呈現。"
+    },
+    {
+      "heading": "系列與站內作品怎麼對照",
+      "body": "官方資料列片商與導演均為アキノリ，標籤為 AKNR，系列原名為「○○のスマホに保存されたハメ撮り動画」。系列名稱與本作的手機設定相符，但目前沒有足夠的官方資料或本站已發布頁面，可核對本作在系列中的前作、後作；兩者均尚無紀錄。官方章節表尚無紀錄，因此不能把簡介中的事件寫成影片分段。目前本站沒有其他已發布的同演員評析頁，也就沒有可供比較的同演員站內作品連結。來源關係雖列有其他同演員作品，並不等於本站已有那些作品的評析；本篇不以它們推論演員的固定題材或本作的成片表現。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 2 日，官方配信開始日也是 2026 年 12 月 2 日；兩者名稱不同，仍各自保留。本站來源檔日期另記為 2026 年 12 月 2 日，來源檔日期類型尚未核實，不將它改稱為官方發售日或配信開始日。配信版片長為 127 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，因此沒有可核對的版本差距。FANZA 品番為 1akdl00375。\n正版外連目前可列的是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1akdl00375)。片商作品頁網址尚無紀錄，FANZA DVD 商品頁網址也尚無紀錄，故不另列。另有[本站來源頁](https://cc18.tv/player.php?uuid=bzyWxHknmee&cat=19)供對照來源檔，它不是片商官網，本次也未重新開啟該頁。官方評價方面，FANZA 分數與評論尚無紀錄。作品資料依已核對的 FANZA 商品頁與公開前端資料整理，本次核對日為 2026 年 12 月 13 日；本篇沒有觀看影片內容。"
+    },
+    {
+      "heading": "讀者常問的三件事",
+      "body": "問：三筆日期相同，是否可以合稱配信日？答：不可以。官方發售日、官方配信開始日各有明確類型；本站來源檔日期雖同日，類型仍尚未核實。問：能用另一版本的片長比較嗎？答：目前只有配信版 127 分鐘的紀錄；DVD 與 Blu-ray 版片長均尚無紀錄，無法計算版本差距。問：能依同演員站內評析、官方評價或章節表決定嗎？答：本站目前沒有其他已發布的同演員評析頁；FANZA 分數、評論及官方章節表也都尚無紀錄。現階段較可靠的選片依據，是來源簡介明寫的職場印象、手機隱私與嫉妒動機。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c58ee565e54508af83e7bd1c5e1c100ecdf8678c1181419ee6ca6565c9de151d",
+    "response_sha256": "d5c362e7dc67596826a01155cc47589a0140b3a44b6a22ef4dfe84f5d873e7ec",
+    "research_input_sha256": "a02a27fd689d6797e8ed6c1c17b3a788b1b3f8159a35e6abd7e795ce2f45abf5",
+    "official_facts_sha256": "d27b5580da6ce914aad4e9a1d3bbb7bc1f9c474c92e2678fe0c87883621090da",
+    "official_listings_sha256": "2b75cfea5388bba7d93f2b9ed2116170c024b0cff446cc518ea967d3dad897ab",
+    "related_source_ids": [
+      "DSJH-021",
+      "DOKS-688",
+      "PYM-577"
+    ]
+  }
+}
