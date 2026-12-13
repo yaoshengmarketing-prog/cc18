@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-371",
+  "review_sha256": "138cf37aef4dcfbb612aaa59afe3235b20adfc95567aa4f20b7494dc1917153c",
+  "selected_thesis": "本作的辨識點是辦公室清潔員與已婚職場舊識重逢，之後以掌握公司款項問題的證據施壓；FJIN-171 則從到府清潔時遇見昔日熟人開始。兩部雖共享清潔工作與重逢元素，衝突所在的場所和關係並不相同。",
+  "title_basis": {
+    "performer": "天馬唯",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天馬唯",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "憤怒的大屌反擊劇",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "天馬唯",
+    "presentation_feature": "憤怒的大屌反擊劇",
+    "editorial_judgment": "用辦公室與到府清潔兩種重逢設定，幫讀者分辨本作和天馬唯另一部站內作品；只比較公開資料可確認的人物關係與衝突起點。",
+    "source_keywords": [
+      "天馬唯",
+      "憤怒的大屌反擊劇",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明辦公室清潔員遇見昔日仰慕的舊識；來源標題另寫出取得公司款項問題證據後施壓的設定。",
+      "supports": "本作以職場身分落差、舊識重逢及威脅情境作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FJIN-171 的已核對來源快照寫明清潔代行人員在委託人家中遇見昔日熟人。",
+      "supports": "兩部可比較清潔工作與重逢元素，但本作發生在辦公室，FJIN-171 以到府委託開場。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-12-08、配信開始日 2026-12-04、配信版片長 129 分鐘。",
+      "supports": "日期應按類型分列，片長應標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測導演、官方系列或前後作。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推測 DVD 或 Blu-ray 片長、FANZA 評分、評論與影片章節。",
+    "未描述未觀看的畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
