@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-320",
+  "review_sha256": "1579fa80e5e22369ffe48c134f49c78fa4c9539749aac2a7c99e505e02010f75",
+  "selected_thesis": "本作以已婚主管和後輩被安排同住溫泉旅館為故事前提；想看既有婚姻與職場關係形成的抉擇，可優先查它，想看家教關係或跨場合告白則可選同演員其他作品。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "出差地點",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "出差地點",
+    "editorial_judgment": "以來源簡介中的婚姻、職場上下級與同住安排，回答讀者為何選這部；比較只限公開設定，不推論成片表現。",
+    "source_keywords": [
+      "河北彩花",
+      "出差地點",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫敘事者已婚、帶領後輩，出差時與部下被分到同一間房，並已向妻子報告。",
+      "supports": "本作以婚姻承諾與職場關係同時存在的出差安排作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列河北彩花、導演昇天シロー、官方發售日 2026-07-28；系列欄未列。",
+      "supports": "作品身分、發售日期、導演與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列 DVD 與 Blu-ray 版各 120 分鐘；FANZA 公開前端資料列配信版 119 分鐘、配信開始日 2026-07-24。",
+      "supports": "版本片長與日期類型須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-280 的來源簡介是考前家教關係；SNOS-422 的來源簡介是跨越多個人生場合的告白設定。",
+      "supports": "同演員作品可依人物關係與故事起點做具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次提供的本站已發布評析清單包含八篇河北彩花作品；FANZA 評價分數與官方章節表尚無紀錄。",
+      "supports": "站內延伸閱讀範圍及無法回答的評價、章節問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題的讚語當作演員表現或成片品質的證據。",
+    "未把相近番號或同演員作品稱為官方前後作。",
+    "未推測影片章節、實際節奏、表情或台詞。",
+    "未將來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
