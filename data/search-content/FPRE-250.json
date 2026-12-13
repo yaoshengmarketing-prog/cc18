@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "FPRE-250",
+  "generated_at": "2026-12-13T00:46:55.423Z",
+  "source_snapshot_hash": "sha256:308c605f79e74202e8c0e95bf8c45d1db6f409da8a637d44f4d7c7b3b88b9d94",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看舊識重逢後，單戀者如何面對過去約定與現況落差，可先查本作；偏好職務界線或引退宣傳主題，則查同演員的其他評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以大學舊識在東京重逢，以及良和仍記得的結婚約定作為起點。",
+      "ATID-700 的公開設定聚焦離婚律師的婚姻立場與委託人界線。",
+      "SAME-711 的來源簡介聚焦引退宣傳，並列有強制情境。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按舊識重逢、單戀與未兌現約定挑選海老咲碧作品的讀者。",
+      "想比較同演員在不同作品中所處人物關係的讀者。"
+    ],
+    "not_for": [
+      "想找以離婚案件和職務界線為主的讀者；ATID-700 的公開設定更貼近這項需求。",
+      "想依官方章節或既有觀眾評分選片的讀者；本作這兩項資料尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ATID-700",
+      "relation_type": "same_performer",
+      "reason": "同樣由海老咲碧出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "海老咲碧"
+      ],
+      "contrast_signals": [
+        "高畫質",
+        "獨家配信"
+      ]
+    },
+    {
+      "movie_id": "SAME-711",
+      "relation_type": "same_performer",
+      "reason": "同樣由海老咲碧出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "海老咲碧"
+      ],
+      "contrast_signals": [
+        "引退",
+        "紀錄片形式"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "兩個版本的片長與日期各代表什麼？",
+    "本作與海老咲碧其他已發布評析如何選？",
+    "目前有沒有官方章節表或 FANZA 評價？"
+  ]
+}
