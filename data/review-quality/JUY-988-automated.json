@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "JUY-988",
+  "checked_at": "2026-12-13T03:32:55.929Z",
+  "review_sha256": "58cbc3df31bb000267ca2932891f7e881cb98f9cb67133ed2098bd302ff97a12",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_machine_voice",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "JUY-988 由星奈愛演出，片商官方日文署名為星奈あい。來源簡介寫她與丈夫一起生活，並請丈夫好友山下拍攝驚喜影片；山下對她有好感，情境隨後轉為非自願的侵犯。這段公開設定的關鍵不是單看「人妻」或「NTR」標籤，而是原本受邀協助錄影的人，成了破壞信任關係的人。Madonna 官方原"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
