@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "HJBB-250",
+  "generated_at": "2026-12-13T01:49:02.057Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HJBB-250.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "護士",
+    "premise": "作品以「護士」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「護士」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "護士",
+      "打手槍",
+      "羞恥"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "本作的護士設定，是以醫院工作為故事場景，還是以院外的特設舞台為企劃場景？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=nk4NwGqii1L&cat=19",
+      "supports": "提供的來源快照記錄標題、簡介、片商名稱與來源檔日期；本次未重新開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對摘要記錄官方發售日、配信開始日、配信版片長、品番與片商。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=hjbb00250",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "辨別護士職業設定與院外特設舞台的差異",
+    "釐清官方日期、來源檔日期與配信版資料",
+    "護士的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開簡介把護士身分放進醫院以外的特設舞台企劃；想按醫院職場劇情選片的讀者，應先辨清這項設定差異。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "護士",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "act_or_position",
+      "value": "中出",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "護士特設舞台企劃選片評析",
+  "display_short_title": "護士特設舞台企劃",
+  "title": "護士身分與院外舞台，該怎麼辨別設定？",
+  "seo_title": "HJBB-250｜護士特設舞台企劃選片評析",
+  "social_title": "HJBB-250 護士特設舞台企劃怎麼選",
+  "short_review": "HJBB-250 由はじめ企画推出。公開簡介以護士身分和醫院以外的特設舞台為設定重點，適合想找明確職業角色與遊戲企劃的讀者；若期待以醫院工作事件推進的劇情，現有資料不足以支持這種選擇。",
+  "editorial_angle": "從公開簡介區分護士的職業身分與實際設定的院外舞台，並把日期及配信版片長按資料類型分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到護士參與はじめ企畫的羞恥遊戲特設舞台，並提及醫院以外的場合。",
+      "supports": "本作可核對的企劃場景是院外特設舞台；「護士」標籤本身不足以證明故事以醫院工作為主。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日 2026-12-15、官方配信開始日 2026-12-11，以及配信版片長 223 分鐘。",
+      "supports": "日期與片長須依類型及版本呈現，不能合併為單一發行日或未標版本的片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與官方出演欄均無可用姓名；已發布評析掃描結果亦無同演員作品。",
+      "supports": "不補寫演員姓名，也不建立缺乏依據的同演員比較或站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "護士是演員現實職業的說法",
+    "醫院內具體情節、影片章節與觀看感受",
+    "未核對的演員、導演、前後作及同片商比較作品",
+    "FANZA 評分、評論與 DVD 版片長"
+  ],
+  "decision_guide": {
+    "thesis": "選片關鍵是辨別院外特設舞台企劃與醫院職場劇情；目前的公開資料只支持前者。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介把護士身分與醫院以外的特設舞台連在一起。",
+      "來源標籤列有護士與精選類別，官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想以護士角色和特設舞台遊戲企劃作為選片線索的讀者。",
+      "想先核對配信日期與版本片長，再決定是否查看商品頁的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找醫院工作事件或診療職場劇情的讀者；公開簡介的重點是院外舞台。",
+      "需要演員名單、官方章節表或既有評價才能挑片的讀者；這些資料尚無紀錄。"
+    ],
+    "questions_answered": [
+      "護士設定的場景在哪裡？",
+      "三種日期各代表什麼？",
+      "配信版片長與評價有無紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先辨別護士設定的場景",
+      "body": "HJBB-250 是はじめ企画的作品。提供的公開簡介把護士身分、遊戲挑戰與特設舞台連在一起，還特別提到醫院以外的場合。因此，本作最有辨識力的選片問題是：讀者想找的是醫院工作中的人物關係，還是以護士身分參與院外企劃？現有簡介支持後者。來源標籤雖列「護士」，卻不能單靠這個職業詞推成診療過程或醫院職場故事。簡介對參與者職業的說法屬作品宣傳設定，沒有資料可進一步核實演員的現實經歷。演員姓名及官方日文出演署名尚無紀錄。"
+    },
+    {
+      "heading": "企劃重點與選片取捨",
+      "body": "來源簡介描述一群護士來到特設舞台，參與帶有羞恥感的遊戲，並以精選形式介紹作品。它提供的是角色身分、場景轉換和企劃形式，沒有逐段章節或完整劇情順序。想按護士角色與院外遊戲企劃找片，這些線索已足以判斷題材方向；若想看醫院日常、病患關係或工作事件如何推進，簡介沒有提供相應依據。來源標籤中的「合輯、精選」可作為分類線索，但官方章節表尚無紀錄，不能據此替影片編排段落。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "本作番號為 HJBB-250，FANZA 品番為 hjbb00250，已核對的官方片商名稱為はじめ企画。FANZA 資料記錄的官方發售日是 2026-12-15，官方配信開始日是 2026-12-11；本站來源檔日期原值也是 2026-12-11，但來源檔日期類型尚未核實。兩筆同日紀錄各有自己的資料身分，不能把來源檔日期改稱為配信開始日。導演尚無紀錄，官方頁未列系列；可核對的前作與後作尚無紀錄。DVD 版與 Blu-ray 版片長尚無紀錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hjbb00250)對應的配信版片長為 223 分鐘。"
+    },
+    {
+      "heading": "同演員作品與評價資料",
+      "body": "目前本站沒有其他已發布的同演員評析頁；來源及本次官方資料也沒有可用的演員姓名，因此無法用同一位演員的其他作品做具體設定比較。官方系列未列，前後作尚無紀錄，也沒有足夠材料挑出一部有相同可核對設定的作品來比較。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄。這些空缺只限制目前能回答的選片問題，不能據此推論作品品質。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼同時看到 12 月 11 日與 12 月 15 日？** 2026-12-11 是已核對的官方配信開始日，也是來源檔日期原值；來源檔日期類型尚未核實。2026-12-15 則是官方發售日，三筆紀錄應分開閱讀。\n\n**能用這部和同演員其他站內作品比較嗎？** 目前本站沒有其他已發布的同演員評析頁，演員姓名也尚無紀錄，因此沒有可核對的站內對照作品。\n\n**有配信版以外的片長、評價或章節嗎？** 配信版片長已有官方紀錄；DVD 版與 Blu-ray 版片長、FANZA 評價分數及評論、官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "來源與核對範圍",
+      "body": "官方日期、片商、品番與配信版資料依 2026-12-13 已核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)及[配信版商品頁](https://video.dmm.co.jp/av/content/?id=hjbb00250)整理。設定與來源檔日期取自提供的[本站來源頁資料快照](https://cc18.tv/player.php?uuid=nk4NwGqii1L&cat=19)；該連結供核對來源檔，並非片商官網。本次沒有可列出的片商作品頁或 FANZA DVD 商品連結，也沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "723ef5eb0a1eed6bfe967dbe5b6b91939c37d12a6c850bd3e7aad9cfbfeaf8d2",
+    "response_sha256": "e2457bdfe7002fd7c18960e43f6a99398e1a4e2aeb51f2765cb67c52461d26f6",
+    "research_input_sha256": "6b0289715409e259cf3695f85431fda06163fedfff2d9c59170bd6d8f1111af7",
+    "official_facts_sha256": "205719cea5cc32d95e466bb8eac5e52bd435c036eed2c767c0fcd9b25abe95ec",
+    "official_listings_sha256": "ce2d140884d10ebde7a6398cb3f8263b4a88b8bc181c8792dece3deb5e1e5d98",
+    "related_source_ids": []
+  }
+}
