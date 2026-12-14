@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "MUCD-369",
+  "review_sha256": "6503d71d16779e34395e8f17b236422717b703f7596d231f0c957cc944a90f9d",
+  "selected_thesis": "本作以四位演員和成年制服造型串起精選內容；想追單一演員的角色關係或單部企劃，可按已發布評析另選。",
+  "title_basis": {
+    "performer": "北野未奈、彩月七緒、赤名いと、花守夏步",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "彩月七緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "赤名いと",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "花守夏步",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "北野未奈",
+    "presentation_feature": "彩月七緒",
+    "editorial_judgment": "以四人精選和單人企劃的設定差異，幫讀者判斷要按造型主題，還是按演員與人物關係選片。",
+    "source_keywords": [
+      "北野未奈",
+      "彩月七緒",
+      "赤名いと",
+      "花守夏步"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "無垢作品頁列四位演員、正式系列、2026-12-15 發售及 DVD 版資料。",
+      "supports": "本作身分與實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次已核對的 FANZA 公開前端資料列 2026-12-11 配信開始及配信版資料。",
+      "supports": "配信日期和版本差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱內容選自系列作品，並列出四位演員。",
+      "supports": "以多人精選而非單一角色故事作為選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUKA-011 來源快照以姬咲華一人及制服角色扮演為中心。",
+      "supports": "同系列單人作品與本作四人精選的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-475 與 ADN-821 的來源簡介各有明確的人物關係起點。",
+      "supports": "同演員劇情作品的選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案當作成片品質或演員表現的證據。",
+    "未推定總集篇各段的順序、出處、畫面或聲音。",
+    "未將 MUKA-011 稱為本作前作，也未推算系列集數。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未引用未開啟的 FANZA DVD 頁面欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}
