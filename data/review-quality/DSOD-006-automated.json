@@ -1,10 +1,44 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "id": "DSOD-006",
-  "checked_at": "2026-08-28T12:37:16.837Z",
-  "review_sha256": "e48d23b55e2253002abe529500dca23fbb75254043d1f76c29fc2baf38ea44da",
+  "checked_at": "2026-12-14T14:17:46.564Z",
+  "review_sha256": "f40113ad8ad5ee316138dd68d1d220af7bdd3817871cec83980c0be4873a8703",
+  "status": "PASS_WITH_NOTES",
   "passed": true,
+  "publishable": true,
   "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "incomplete_localized_title_roles",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
+  ],
+  "findings": [
+    {
+      "code": "incomplete_localized_title_roles",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
   "metrics": {
     "sections": 6,
     "evidence_items": 10,
