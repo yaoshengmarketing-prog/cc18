@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-513",
+  "review_sha256": "dae1a066b96f809822bc77f7864060591b3221117a6bde173a591afa48a2abc3",
+  "selected_thesis": "本作的選片關鍵是兼職店員提出辭職後，上司以性騷擾回應的職場權力關係；它與 SNOS-476 的家庭關係起點不同。",
+  "title_basis": {
+    "performer": "奧田咲",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "奧田咲",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "敏感到要死的人妻兼職店員",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "奧田咲",
+    "presentation_feature": "敏感到要死的人妻兼職店員",
+    "editorial_judgment": "用辭職信引發的職場權力衝突辨識本作，並以已發布的同演員作品說清家庭與職場兩種設定的取捨。",
+    "source_keywords": [
+      "奧田咲",
+      "敏感到要死的人妻兼職店員",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將餐廳兼職、反覆工作失誤、上司加班與遞交辭職信串成事件起點，接著描述上司性騷擾。",
+      "supports": "本作以職場上下級關係及非自願情境為選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-476 的已提供來源快照以兒子交往受挫、母親提出安排為起點；本站有該作已發布評析。",
+      "supports": "兩部同演員作品可按職場權力衝突與家庭關係設定作具體取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長及導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型、版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列系列；已提供的官方資料沒有可核對的前後作、評價或章節表。",
+      "supports": "不建立系列、前後作、口碑或分段結論。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源宣傳用語當成成片品質或演員實際表現。",
+    "未推定影片分段、鏡頭、聲音、台詞或實際觀看節奏。",
+    "未按番號推算官方系列與前後作，也未補寫 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
