@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "ADN-821",
+  "checked_at": "2026-12-14T02:01:50.378Z",
+  "review_sha256": "8b07caeaf2170a9a6e81798a1bc3e2d390ce854f334802bc299ccaf2c3a1a4fb",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "ADN-821 由彩月七緒演出，官方日文署名同為「彩月七緒」，片商為アタッカーズ。來源簡介以一名對長年婚姻生活感到倦怠、仍有家庭與工作的男性為敘事起點；公司後輩主動接近後，他逐漸把原有生活拋在一旁。這裡值得先辨認的不是來源標籤所概括的題材，而是人物原本已有婚姻、家庭和職場責任，後"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
