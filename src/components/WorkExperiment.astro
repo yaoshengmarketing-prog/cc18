@@ -75,7 +75,7 @@ const verification = [
 <section class="selection-panel" aria-label="作品版本與來源核對" data-exp28="work">
   <ExperimentTable title="作品識別與版本對照" rows={rows} />
   <p>片長不同不代表內容刪減。</p>
-  <ExperimentTable title="資料來源與核對狀態" rows={verification} />
+  <ExperimentTable title="資料來源與核對狀態" rows={verification} valueHeading="出處或說明" />
   <p>同版本、同一欄的資料若有出入，採片商或發行平台的官方值。缺官方值時採最多公開來源一致的寫法，其他說法並列。</p>
   {stats?.average && <p>本站收錄範圍內，本片{stats.average.version}長 {stats.average.minutes} 分鐘。同片商另外 {stats.average.count} 部有同版本官方片長的作品，平均 {stats.average.mean} 分鐘。</p>}
   {stats?.positions.map((person) => <p>本站收錄範圍內，按已收錄作品日期排序，本片是<a href={person.href}>{person.name}</a>的第 {person.position} 部{person.tied ? '（同日並列）' : ''}。</p>)}

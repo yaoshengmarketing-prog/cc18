@@ -2,15 +2,15 @@
 interface Source {url?: string; label: string; title?: string;}
 interface Entry {text: string; href?: string;}
 interface Row {label: string; value?: string; entries?: Entry[]; status?: string; sources?: Source[];}
-interface Props {title: string; rows: Row[];}
-const {title, rows} = Astro.props;
+interface Props {title: string; rows: Row[]; valueHeading?: string;}
+const {title, rows, valueHeading = '資料'} = Astro.props;
 const hasStatus = rows.some((row) => row.status);
 const hasSources = rows.some((row) => row.sources?.length);
 ---
-<div class="experiment-table">
+<div class="experiment-table" role="region" aria-label={title} tabindex="0">
   <table>
     <caption>{title}</caption>
-    <thead><tr><th scope="col">項目</th><th scope="col">資料</th>{hasStatus && <th scope="col">核對狀態</th>}{hasSources && <th scope="col">出處</th>}</tr></thead>
+    <thead><tr><th scope="col">項目</th><th scope="col">{valueHeading}</th>{hasStatus && <th scope="col">核對狀態</th>}{hasSources && <th scope="col">出處</th>}</tr></thead>
     <tbody>{rows.map((row) => <tr>
       <th scope="row">{row.label}</th>
       <td>{row.value}{row.entries?.map((entry, index) => <>{index > 0 && '、'}{entry.href
@@ -30,5 +30,8 @@ const hasSources = rows.some((row) => row.sources?.length);
   th, td { border-bottom: 1px solid var(--line, #d4d4d4); padding: .6rem .55rem; vertical-align: top; overflow-wrap: anywhere; }
   thead th { border-bottom-width: 2px; }
   th:first-child { min-width: 4.5em; }
-  @media (max-width: 500px) { th, td { padding: .46rem .34rem; font-size: .9rem; } }
+  @media (max-width: 500px) {
+    th, td { min-width: 8em; padding: .46rem .34rem; font-size: .9rem; }
+    th:first-child { min-width: 10em; overflow-wrap: normal; word-break: keep-all; }
+  }
 </style>

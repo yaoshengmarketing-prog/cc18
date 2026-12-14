@@ -26,7 +26,7 @@ interface Performer {
 interface Props {
   performer: Performer;
   profile: Profile | null;
-  socials: Array<{label: string; url: string; source: string; checkedAt: string}>;
+  socials: Array<{label: string; url: string; displayText?: string; source: string; checkedAt: string}>;
   timeline: {works: Work[]; latest?: Work; upcoming: Work[]; externalCount: number};
 }
 const {performer, profile, timeline, socials} = Astro.props;
@@ -48,8 +48,8 @@ const rows = fields.map(([key, label]) => {
   return {label, entries: [{text, href: undefined as string | undefined}],
     sources: source && text !== '待補' ? [safeSource(source)] : []};
 });
-rows.push(...socials.map(({label, url, source, checkedAt}) => ({
-  label: '官方 ' + label, entries: [{text: url.replace(/^https:\/\/(www\.)?/u, ''), href: url}],
+rows.push(...socials.map(({label, url, displayText, source, checkedAt}) => ({
+  label: '官方 ' + label, entries: [{text: displayText ?? url.replace(/^https:\/\/(www\.)?/u, ''), href: url}],
   sources: [safeSource({label: '事務所官方頁', url: source, title: '核對日 ' + checkedAt})],
 })));
 const differences = (profile?.rows ?? []).filter((row) => ['name_ja', 'name_official_zh', 'name_tw_market', 'aliases', 'name_change'].includes(row.key)).flatMap((row) => {
