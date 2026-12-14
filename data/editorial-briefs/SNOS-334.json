@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-334",
+  "generated_at": "2026-12-14T03:09:56.202Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-334.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "最強美貌OL",
+    "premise": "作品以「最強美貌OL」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「最強美貌OL」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "最強美貌OL",
+      "瀨戶環奈"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "瀨戶環奈這部職場出差作品，與本站同演員的半同居戀愛及訪談企劃，設定差在哪裡？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS334",
+      "supports": "S1 官方作品資料、發售日、實體版本片長、導演及未列系列；核對日為 2026-12-14。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開資料中的配信開始日、配信版片長及廠牌；由既有台灣 IP 流程於 2026-12-14 核對。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=w2h608kV_bk&cat=19",
+      "supports": "本站提供的來源檔快照：中文標題、職場出差簡介及來源檔日期；本次未開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2qVRh80UKfA&cat=19",
+      "supports": "已提供的 SONE-991 來源快照以戀愛與半同居為設定；本次未開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=dZ3vv6JJM7D&cat=19",
+      "supports": "已提供的 SNOS-313 來源快照以訪談及多主題企劃為設定；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從出差期間的上下級權力關係，辨認本作的非自願題材界線。",
+    "比較職場壓迫、半同居戀愛與訪談企劃的選片差異。",
+    "釐清發售日、配信開始日及來源檔日期的不同用途。"
+  ],
+  "selected_thesis": "本作的辨識點是出差時上司利用職位造成的非自願處境；選片時應先確認是否接受這項設定，再與同演員的戀愛或訪談企劃比較。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "瀨戶環奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "最強美貌OL",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "瀨戶環奈的出差與職場權力關係",
+  "display_short_title": "瀨戶環奈的出差困境",
+  "title": "從職場權力關係挑選瀨戶環奈作品",
+  "seo_title": "SNOS-334 瀨戶環奈｜出差與職場權力關係選片評析",
+  "social_title": "SNOS-334 瀨戶環奈｜出差職場劇情評析",
+  "short_review": "瀨戶環奈在本作的公開設定中，飾演與令她畏懼的上司一同出差的職員。上司利用職位與出差場合越界，構成非自願題材。偏好半同居戀愛或訪談企劃的讀者，可先比較人物關係再選片。",
+  "editorial_angle": "以公開簡介中的上下級權力關係為選片分界，對照瀨戶環奈其他已發布評析的戀愛與企劃設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述大木部長的性騷擾、出差及職位壓力。",
+      "supports": "本作以職場權力與非自願處境為核心設定；適合與不適合的判斷須先顧及此題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-991 的來源快照以女友及半同居關係為前提；SNOS-313 的來源快照以訪談與多主題企劃為前提。",
+      "supports": "三部作品的人物關係或企劃起點不同，可供同演員選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料列發售日、DVD 與 Blu-ray 版本片長及導演；FANZA 公開資料列配信開始日及配信版片長。",
+      "supports": "日期須按類型、片長須按版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列系列；提供的資料沒有官方章節表、FANZA 評價分數或可核對的前後作。",
+      "supports": "系列狀態應寫官方頁未列，其餘缺項應寫尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的感受或轉折寫成已觀看的演出實感。",
+    "不以番號順序推定前作、後作或官方系列。",
+    "不推測 FANZA 分數、評論、章節或演員私人經歷。"
+  ],
+  "decision_guide": {
+    "thesis": "想看出差場合中的職場權力衝突，可先查本作；想避開非自願設定，可改查同演員的半同居戀愛或訪談企劃。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以職員與上司出差為起點，並描述上司利用職位越界。",
+      "SONE-991 的來源設定是戀愛與半同居，人物關係與本作不同。",
+      "SNOS-313 的來源設定是訪談與多主題企劃。"
+    ],
+    "audience_for": [
+      "想先確認瀨戶環奈的職場劇情是否涉及上下級權力與非自願處境的讀者。",
+      "想按人物關係比較她的劇情作品與戀愛作品的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開性騷擾、職位施壓及非自願情境的讀者。",
+      "主要想找已有戀人關係的半同居設定，或以訪談與多主題為中心企劃的讀者。"
+    ],
+    "questions_answered": [
+      "本作與半同居戀愛、訪談企劃差在哪裡？",
+      "三個日期各代表什麼？",
+      "各版本片長、官方評價與章節資料是否已有紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出差設定的選片分界",
+      "body": "SNOS-334 由 S1 Style 收錄瀨戶環奈演出；S1 官方日文署名為瀬戸環奈。來源簡介寫她飾演原本重視工作的職員，卻長期受到大木部長越界言行困擾；出差後，上司又以工作及職位施壓。這是公開文案中的職場權力與非自願設定，不能因文案安排了感受轉折，就淡化角色遭遇的壓迫。想找明確職場衝突的讀者，可以用這項前提辨認本作；若希望避開性騷擾及非自願情境，則不適合以本作作為同演員作品的入門選擇。來源沒有官方章節表，章節安排尚無紀錄。"
+    },
+    {
+      "heading": "與瀨戶環奈其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[SONE-991](/works/sone-991/)的來源設定是女友與半同居，人物關係從戀愛開始；本作則從職場上下級及出差期間的施壓開始。想找已有戀人關係的日常設定，可先看前者的資料；想辨認職場權力衝突，則查本作。[SNOS-313](/works/snos-313/)以訪談和多主題企劃為起點，適合按企劃形式挑選，與本作單一職場故事前提也不同。本站另有[FWAY-104](/works/fway-104/)的度假設定、[SNOS-384](/works/snos-384/)的共處企劃、[SNOS-461](/works/snos-461/)的行程突襲設定，以及[SONE-974](/works/sone-974/)的接吻主題評析。這些連結只表示同樣由瀨戶環奈演出；公開資料尚無可核對的官方前作或後作紀錄。"
+    },
+    {
+      "heading": "日期、版本與官方身分",
+      "body": "S1 官方作品頁列官方發售日為 2026-08-11；FANZA 公開資料列官方配信開始日為 2026-08-07。本站來源檔日期原值也是 2026-08-07，但來源檔日期類型尚未核實，不能因日期相同就把它改稱為配信開始日。S1 官方作品頁記錄 DVD 版 160 分鐘。Blu-ray 版 160 分鐘。\nFANZA 配信版資料記錄配信版 160 分鐘。三種版本的紀錄數字相同，仍須按版本核對。S1 官方資料列導演肉尊、片商エスワン ナンバーワンスタイル；官方系列欄未列。FANZA 資料列廠牌 S1 NO.1 STYLE。官方女優頁未列或本次未讀到官方 X，故尚無紀錄。"
+    },
+    {
+      "heading": "正版資料與核對範圍",
+      "body": "正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS334)與[S1 官方女優頁](https://s1s1s1.com/actress/detail/849776)。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00334)對應配信版 160 分鐘。\n片商作品頁另列兩個 FANZA 實體購買網址：[SNOS334](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos334/)與[9SNOS334](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos334/)；本次未開啟這兩個商品頁，因此不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=w2h608kV_bk&cat=19)用於核對來源檔，並非片商官網。上述官方資料於 2026-12-14 核對；本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何發售日與配信開始日不同？答：S1 列的是 2026-08-11 官方發售日，FANZA 列的是 2026-08-07 官方配信開始日；本站來源檔另有同為 2026-08-07 的日期原值，但來源檔日期類型尚未核實。\n問：版本片長有差嗎？答：目前核對到的 DVD 版、Blu-ray 版與配信版紀錄數字相同；各數字仍分屬不同版本。\n問：已有評價或章節表嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，不能據此推論口碑或影片分段。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "309f585fe05e00d9ed782a3157c2183799c51e48ba289219f680b497d1e5b444",
+    "response_sha256": "576ea24dd1c63961d574949a1eb221cbf2b45844518b16eca19714ab3e379fb1",
+    "research_input_sha256": "a2583dfd8b9bb4490462ef5d168299c6c115fdb5d43fb7a17829b57def5ff175",
+    "official_facts_sha256": "a63239ad04ce18a7829826ef7f600d43ee0de4f6c1de9aec25fc67f2c8bcedf3",
+    "official_listings_sha256": "83ac2a5c8f1665030b14c6b5081716b9928c2917d264b956a36e3388023bd033",
+    "related_source_ids": [
+      "SONE-974",
+      "SNOS-384",
+      "SONE-991",
+      "FWAY-104",
+      "SNOS-461",
+      "SNOS-313"
+    ]
+  }
+}
