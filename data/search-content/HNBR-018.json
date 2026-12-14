@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "movie_id": "HNBR-018",
+  "generated_at": "2026-12-14T15:46:24.067Z",
+  "source_snapshot_hash": "sha256:3b36051a7e1ecb665b9bdc944f8f0369c1f17dab20c62f4b4a75eef3c0ad5dcb",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "偏好有農家照護關係與突發反轉作為故事前提，可先查本作；偏好明確企劃規則，可對照 ECB-172。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以媳婦照顧義父的農家生活建立人物關係。",
+      "義父突然站起是來源文案明示的情境轉折。",
+      "來源簡介涉及騷擾與非自願情境，選片時應一併考量。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依農家生活與照護關係挑選人物情境作品的讀者。",
+      "想比較福原みな在情境故事與規則型企劃中不同選片線索的讀者。"
+    ],
+    "not_for": [
+      "不想接觸親屬稱謂、騷擾或非自願情境的讀者。",
+      "必須先核對官方版本片長、日期或評價才決定的讀者；這些資料目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ECB-172",
+      "relation_type": "same_performer",
+      "reason": "同樣由福原みな出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "福原みな"
+      ],
+      "contrast_signals": [
+        "倉木詩織",
+        "依本詩織"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 ECB-172 的設定差在哪裡？",
+    "來源檔日期是否等於官方發售日或配信開始日？",
+    "目前能否核對版本片長、章節與官方評價？"
+  ]
+}
