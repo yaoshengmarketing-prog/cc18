@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-428",
+  "generated_at": "2026-12-14T05:47:15.374Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-428.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "SNOS-428-LTX",
+    "premise": "作品以「SNOS-428-LTX」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「SNOS-428-LTX」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "SNOS-428-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "SNOS-428 的公開資料把選片重點放在同居戀人關係，還是可核對的劇情事件？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已提供的 2026-12-14 核對紀錄：發售日、配信開始日、配信版片長、片商、演員與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=snos00428",
+      "supports": "已提供的 FANZA 配信版商品連結；本次沿用已核對的官方資料摘要。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ATLZDVSPd35&cat=19",
+      "supports": "已提供的來源檔快照：日期、標題、簡介與標籤；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從同居戀人關係與主觀視角的公開設定判斷選片方向",
+    "釐清三種日期及配信版片長",
+    "辨認來源簡介與畫質標籤的規格歧異"
+  ],
+  "selected_thesis": "公開簡介以博多彩葉飾演的同居戀人及對觀眾說話的互動設定為核心；適合先按人物關係與呈現形式挑片的讀者，現有資料不足以判斷實際演出或完整情節。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "博多彩葉",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "SNOS-428-LTX",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "博多彩葉的同居戀人支援設定",
+  "display_short_title": "博多彩葉的同居戀人設定",
+  "title": "從同居關係與主觀設定選片",
+  "seo_title": "SNOS-428 博多彩葉｜同居戀人設定選片評析",
+  "social_title": "SNOS-428 博多彩葉｜同居戀人設定選片評析",
+  "short_review": "SNOS-428 的來源簡介把博多彩葉飾演的同居戀人，以及主觀視角、雙聲道錄音和倒數互動列為宣傳重點。這些線索能幫讀者辨認題材方向；實際畫質、聲音效果與演出品質尚無觀看資料可判斷。",
+  "editorial_angle": "以公開簡介中的人物關係與互動形式回答選片問題，並分清官方日期、配信版片長及來源檔的未核實資訊。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將同居戀人、主觀視角、雙聲道錄音與倒數互動放在宣傳中心。",
+      "supports": "本文可把人物關係與互動形式作為選片線索，但不能據此描述已觀看的內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 核對紀錄列官方發售日 2026-12-08、官方配信開始日 2026-12-04、配信版片長 119 分鐘。",
+      "supports": "三項官方資料應按日期類型及片長版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-09，日期類型尚未核實；來源簡介宣稱 4K，來源標籤則列 720p。",
+      "supports": "不能把來源檔日期改稱官方日期，也不能由互有歧異的文字確認實際解析度。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定來源檔日期的類型。",
+    "未把來源簡介的畫質、聲音與視角宣傳寫成實際觀看結果。",
+    "未編造導演、前後作、同演員站內評析、官方章節或 FANZA 評價。",
+    "未補入未提供的片商作品頁或 DVD 商品連結。"
+  ],
+  "decision_guide": {
+    "thesis": "想按同居戀人關係與對觀眾說話的互動設定挑片，可優先核對本作；若選片必須依賴完整劇情事件或實際影音表現，現有資料答不了。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以博多彩葉飾演的同居戀人作為人物關係。",
+      "來源文案宣稱主觀視角、雙聲道錄音與倒數互動。",
+      "來源簡介與標籤對畫質的記載不一致，實際規格尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先按同居戀人設定與直接對觀眾說話的互動形式挑片的讀者。",
+      "希望在選片前分清官方配信資料與來源檔日期的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先知道完整劇情事件或官方章節安排才會選片的讀者。",
+      "需要確定實際解析度、聲音效果或觀眾評價才會選片的讀者。"
+    ],
+    "questions_answered": [
+      "三個日期各代表什麼？",
+      "已核對的片長屬於哪個版本？",
+      "本站能否與博多彩葉的其他已發布評析比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從公開設定看這部作品",
+      "body": "SNOS-428 由博多彩葉演出，官方日文署名同為「博多彩葉」，片商為エスワン ナンバーワンスタイル，標籤為 S1 NO.1 STYLE。來源簡介把她與觀眾之間的同居戀人關係放在中心，並以主觀視角、雙聲道錄音及倒數互動描述作品的宣傳方向。這回答了選片時較實際的問題：若想找有明確戀人關係、並以直接互動作為賣點的作品，本作的公開設定有對應線索；若想先確認由哪些事件推進的完整故事，現有簡介沒有提供足夠資料。以上是文案設定的判讀，不能推論成片的畫面、聲音或演出效果。"
+    },
+    {
+      "heading": "設定線索與資料界線",
+      "body": "官方資料把本作列入「アナタの五感を刺激する○○のシコシコサポートラグジュアリー」系列，但本次材料沒有可核對的同系列另一部作品，因此不推定系列固定情節，也不稱任何作品為前作或後作。導演尚無紀錄。來源簡介宣稱 4K，來源標籤卻列 720p；兩處規格文字不一致，實際解析度尚無紀錄。這項歧異對重視畫質規格的讀者有選片意義：目前不能只憑其中一處宣傳文字作決定。官方章節表尚無紀錄，本文也不依文案排列推寫影片分段。"
+    },
+    {
+      "heading": "日期、版本與站內比較",
+      "body": "FANZA 核對紀錄列官方配信開始日為 2026 年 12 月 4 日，官方發售日為 2026 年 12 月 8 日。本站來源檔另記 2026 年 12 月 9 日；來源檔日期類型尚未核實，不能把它改稱前述任何一種官方日期。官方資料記錄的配信版片長為 119 分鐘；DVD 版片長尚無紀錄。本站程式掃描的結果顯示，目前本站沒有其他已發布的同演員評析頁，因此沒有可供連結、逐部比較的博多彩葉作品。讀者可以依本作已公開的戀人關係與互動設定選片，卻不能從本站現有評析得出她在不同作品中的設定差異。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "本作較適合想先辨認同居戀人關係、主觀視角與聲音互動宣傳方向的讀者。若需要已核實的章節、觀眾口碑或實際影音規格才做選擇，這次資料仍不足：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。已提供的正版外連是下方的 FANZA 配信版商品頁；本次材料沒有片商官網作品頁或 FANZA DVD 商品連結。本站來源頁只供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "讀者常問的資料問題",
+      "body": "問：為何有三個日期？答：2026 年 12 月 4 日是官方配信開始日，12 月 8 日是官方發售日，12 月 9 日是本站來源檔日期；來源檔日期類型尚未核實。問：可以用片長判斷 DVD 與配信版差異嗎？答：目前只核對到配信版片長，DVD 版片長尚無紀錄，因此無法比較兩版相差多少。問：有評價或章節表可先看嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "官方資料與出處",
+      "body": "官方發售日、官方配信開始日、配信版片長、演員署名、片商及系列，依 2026 年 12 月 14 日已核對的 FANZA 公開前端資料整理。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00428)\n來源檔日期、簡介與標籤依同次提供的來源快照記錄；[本站來源頁](https://cc18.tv/player.php?uuid=ATLZDVSPd35&cat=19)本次未開啟。本次沒有觀看影片內容，資料範圍限於上述已核對紀錄與來源快照。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7fd6916e4a52644062d8f98c41c34faf4c55215abdaefc61c52e54cd56bcb2cc",
+    "response_sha256": "91ed29f2b9cca537797e44c61d68522bc515eab7cb2f8f19131369bac9a266a9",
+    "research_input_sha256": "3020bd2435ef931f8c3f06cd8f62d0a561153835a59211350c9b67eabaa9dcaf",
+    "official_facts_sha256": "853128084678e62b998c8b62eba5c7a515ff220d7fa488dd9b37657547ac1f5d",
+    "official_listings_sha256": "946c38be8d291dd0fbb81a21d42711abade02771bf7f8bafad09d5fd33dd5bec",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-428",
+  "review_sha256": "d118034719ca5fbb5b346bb159e1435f05fcfcf7edefa26821f4affb4e10be3b",
+  "selected_thesis": "公開簡介以博多彩葉飾演的同居戀人及對觀眾說話的互動設定為核心；適合先按人物關係與呈現形式挑片的讀者，現有資料不足以判斷實際演出或完整情節。",
+  "title_basis": {
+    "performer": "博多彩葉",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "博多彩葉",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "SNOS-428-LTX",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "博多彩葉",
+    "presentation_feature": "SNOS-428-LTX",
+    "editorial_judgment": "以公開簡介中的人物關係與互動形式回答選片問題，並分清官方日期、配信版片長及來源檔的未核實資訊。",
+    "source_keywords": [
+      "博多彩葉",
+      "SNOS-428-LTX",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將同居戀人、主觀視角、雙聲道錄音與倒數互動放在宣傳中心。",
+      "supports": "本文可把人物關係與互動形式作為選片線索，但不能據此描述已觀看的內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 核對紀錄列官方發售日 2026-12-08、官方配信開始日 2026-12-04、配信版片長 119 分鐘。",
+      "supports": "三項官方資料應按日期類型及片長版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-09，日期類型尚未核實；來源簡介宣稱 4K，來源標籤則列 720p。",
+      "supports": "不能把來源檔日期改稱官方日期，也不能由互有歧異的文字確認實際解析度。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定來源檔日期的類型。",
+    "未把來源簡介的畫質、聲音與視角宣傳寫成實際觀看結果。",
+    "未編造導演、前後作、同演員站內評析、官方章節或 FANZA 評價。",
+    "未補入未提供的片商作品頁或 DVD 商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
