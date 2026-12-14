@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "RKI-792",
+  "generated_at": "2026-12-14T00:47:01.674Z",
+  "source_snapshot_hash": "sha256:f35895d777f091f7ecd046059d75d18d89c998bcec580d95a2c55a2cdbb66776",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按巴光莉主導互動的單一主題挑片，可先看本作；想看分篇奇想故事或女性伴侶關係，可比較本站同演員評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以巴光莉主導互動的成人設定為中心。",
+      "官方系列欄有名稱，官方章節表尚無紀錄。",
+      "DVD 版與配信版各有獨立的官方片長紀錄。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依巴光莉的主動角色設定，尋找單一主題企劃的讀者。",
+      "想先比較同演員作品的人物關係，再決定選片方向的讀者。"
+    ],
+    "not_for": [
+      "偏好三個不同奇想故事起點的讀者；STCVS-060 的公開設定更符合這項需求。",
+      "偏好以女性伴侶既有關係為前提的讀者；BBAN-601 提供不同選擇。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "BBAN-601",
+      "relation_type": "same_performer",
+      "reason": "同樣由巴光莉出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "巴光莉"
+      ],
+      "contrast_signals": [
+        "桃瀨日葵",
+        "家中隨處肉穴全露"
+      ]
+    },
+    {
+      "movie_id": "SDDE-771",
+      "relation_type": "same_performer",
+      "reason": "同樣由巴光莉出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "巴光莉"
+      ],
+      "contrast_signals": [
+        "小早川怜子",
+        "飛機杯洗腦"
+      ]
+    },
+    {
+      "movie_id": "SYKH-199",
+      "relation_type": "same_performer",
+      "reason": "同樣由巴光莉出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "巴光莉"
+      ],
+      "contrast_signals": [
+        "月野霞",
+        "皆瀨明里"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "DVD 版與配信版的片長紀錄有何不同？",
+    "本作與巴光莉其他站內作品如何選擇？"
+  ]
+}
