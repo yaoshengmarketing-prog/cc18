@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SONE-974",
+  "review_sha256": "a27d84299f94c10cd13466ac6e34dfd3d889063da5034b4d55e93999a757a3f4",
+  "selected_thesis": "本作的官方日文標題與來源簡介都把接吻放在中心；與同演員其他作品相比，選片關鍵是想看單一親密行為主題，還是想先有戀人關係、度假情境或紀錄式企劃作框架。",
+  "title_basis": {
+    "performer": "瀨戶環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "瀨戶環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最強女主角和超親吻",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "瀨戶環奈",
+    "presentation_feature": "最強女主角和超親吻",
+    "editorial_judgment": "依公開標題與簡介，比較接吻主題、半同居關係及多主題企劃的選片差異。",
+    "source_keywords": [
+      "瀨戶環奈",
+      "最強女主角和超親吻",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列出演員瀬戸環奈，日文原題明確以深吻為主題，並列出導演ラムチョップ。",
+      "supports": "本作身分、接吻主題及導演資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介反覆描述沉浸於親吻，未提供可核對的影片章節表。",
+      "supports": "以接吻作為選片切入點，但不推論影片分段或實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁記錄 2025-11-11 發售、DVD 與 Blu-ray 版各 150 分鐘；FANZA 公開前端資料記錄 2025-11-07 開始配信、配信版 146 分鐘。",
+      "supports": "日期類型及片長版本須分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-991 的來源簡介以交往及半同居為前提；SNOS-313 列有訪談及多種主題。",
+      "supports": "同演員作品在人物關係與企劃範圍上各有不同的選片理由。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案對瀨戶環奈的讚語寫成演出品質或人物經歷。",
+    "未推測影片畫面、聲音、節奏、台詞或章節順序。",
+    "未把同演員或相近番號作品稱為官方前後作或同系列。",
+    "未補寫 FANZA 評分、評論、官方 X 或未提供的片商官方簡介細節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
