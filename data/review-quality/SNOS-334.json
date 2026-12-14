@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-334",
+  "review_sha256": "3532c938512f4ee6477aa94c46316e749213414d8d805127f16b71639514779f",
+  "selected_thesis": "本作的辨識點是出差時上司利用職位造成的非自願處境；選片時應先確認是否接受這項設定，再與同演員的戀愛或訪談企劃比較。",
+  "title_basis": {
+    "performer": "瀨戶環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "瀨戶環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最強美貌OL",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "瀨戶環奈",
+    "presentation_feature": "最強美貌OL",
+    "editorial_judgment": "以公開簡介中的上下級權力關係為選片分界，對照瀨戶環奈其他已發布評析的戀愛與企劃設定。",
+    "source_keywords": [
+      "瀨戶環奈",
+      "最強美貌OL",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述大木部長的性騷擾、出差及職位壓力。",
+      "supports": "本作以職場權力與非自願處境為核心設定；適合與不適合的判斷須先顧及此題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-991 的來源快照以女友及半同居關係為前提；SNOS-313 的來源快照以訪談與多主題企劃為前提。",
+      "supports": "三部作品的人物關係或企劃起點不同，可供同演員選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料列發售日、DVD 與 Blu-ray 版本片長及導演；FANZA 公開資料列配信開始日及配信版片長。",
+      "supports": "日期須按類型、片長須按版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列系列；提供的資料沒有官方章節表、FANZA 評價分數或可核對的前後作。",
+      "supports": "系列狀態應寫官方頁未列，其餘缺項應寫尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的感受或轉折寫成已觀看的演出實感。",
+    "不以番號順序推定前作、後作或官方系列。",
+    "不推測 FANZA 分數、評論、章節或演員私人經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
