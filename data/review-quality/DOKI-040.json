@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DOKI-040",
+  "review_sha256": "3c6e13e1513a45384cdbe4914f5f92ed850b4458b26270a58528973d97c4f7e4",
+  "selected_thesis": "本作的可辨識設定是按摩新店由店長培訓三名新人，接待要求逐漸超出一般按摩服務；選片時可與北野未奈其他以單人引導或公寓控制為中心的作品區分，但不能由簡介推論成片表現。",
+  "title_basis": {
+    "performer": "大原理央、北野未奈、武田怜香、美咲音、澄河美花、茜さな",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "大原理央",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "メンズエステの新人研修",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "武田怜香",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "大原理央",
+    "presentation_feature": "メンズエステの新人研修",
+    "editorial_judgment": "比較店內多人培訓與同演員單人主導作品的人物安排，並清楚保留尚未核實的官方日期、版本與評價欄位。",
+    "source_keywords": [
+      "大原理央",
+      "メンズエステの新人研修",
+      "北野未奈",
+      "武田怜香"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載按摩新店有三名新人，由店長在確認工作事項後進行實技研修，接待要求逐漸升級。",
+      "supports": "本作以店內培訓與服務界線作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係列出大原理央、北野未奈、武田怜香、美咲音、澄河美花與茜さな。",
+      "supports": "以六位來源演員署名辨識本作，不把其他作品的單人設定套到本作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "AVSA-465 的來源快照以咖啡廳引導為設定；AVSA-456 的來源快照以公寓房間的控制關係為設定。",
+      "supports": "同由北野未奈演出，但兩部的場景與人物安排有別於本作的三名新人店內培訓。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-14 的官方資料摘要未取得日期、片長、導演、官方系列、評價或章節表。",
+      "supports": "相關欄位須標示尚無紀錄，不以來源檔日期替代官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期稱為官方發售日或配信開始日。",
+    "未從來源系列名稱推定官方系列、集數或前後作。",
+    "未補寫任何版本片長、FANZA 評分、評論或影片章節。",
+    "未依宣傳簡介推論實際畫面、聲音、演出或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}
