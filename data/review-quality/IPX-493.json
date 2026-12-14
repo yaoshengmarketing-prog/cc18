@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "IPX-493",
+  "review_sha256": "fe382ebd316268e0c029fff7da209964a63b668914153bc0de7b584c0ccd1c13",
+  "selected_thesis": "公開設定的選片線索是既有戀人關係延伸到住家與辦公室；「女上司」標籤單獨看不出兩人已是情侶。",
+  "title_basis": {
+    "performer": "松下紗榮子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "松下紗榮子",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "松下紗榮子",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較「女上司」標籤與來源簡介提供的資訊：標籤指出職場身分，簡介進一步確認兩人已交往，並列出住家與辦公室。",
+    "source_keywords": [
+      "松下紗榮子",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介記錄女上司兼戀人的關係，並提及住家與辦公室。",
+      "supports": "本作可按既有情侶關係與兩種場合挑選，不能只憑女上司標籤推斷完整情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日、DVD 版片長、導演與系列。",
+      "supports": "可分別交代官方欄位，系列名稱不能用來推算前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料須與 DVD 版及來源檔日期分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的鏡位、聲音、節奏、演出或實際情節順序。",
+    "未把官方系列名稱推論為續作關係，也未加入未核對的同演員作品。",
+    "未編造 FANZA 評分、評論、章節或演員社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

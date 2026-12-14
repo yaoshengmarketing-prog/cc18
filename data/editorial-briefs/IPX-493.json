@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "id": "IPX-493",
+  "generated_at": "2026-12-14T16:12:42.912Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPX-493.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "松下紗榮子",
+    "premise": "作品以「松下紗榮子」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「松下紗榮子」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "松下紗榮子",
+      "女上司"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "口交"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的「女上司」設定，重點是職場上下級關係，還是已交往情侶在住家與辦公室之間切換場景？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPX493",
+      "supports": "官方作品頁列出發售日、DVD 版片長、導演、系列與演員日文署名。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料列出配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=m_ewy58_X9M&cat=19",
+      "supports": "本站來源檔記錄女上司兼戀人的設定，以及住家與辦公室兩種場合；來源頁本次未另行開啟。"
+    }
+  ],
+  "angle_candidates": [
+    "從「女上司也是戀人」辨認本作的人物關係。",
+    "分開核對發售日、配信開始日與來源檔日期。",
+    "松下紗榮子的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開設定的選片線索是既有戀人關係延伸到住家與辦公室；「女上司」標籤單獨看不出兩人已是情侶。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松下紗榮子",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "IPX-493 松下紗榮子｜女上司也是戀人",
+  "display_short_title": "女上司也是戀人",
+  "title": "女上司與戀人的雙重關係，該怎麼選？",
+  "seo_title": "IPX-493 松下紗榮子｜女上司戀人設定選片評析",
+  "social_title": "IPX-493 松下紗榮子｜女上司也是戀人",
+  "short_review": "本作以女上司與戀人是同一人的設定，連結住家和辦公室兩種場合。適合想先確認人物關係再選片的讀者；公開資料未提供可用來判斷實際呈現方式的章節表。",
+  "editorial_angle": "比較「女上司」標籤與來源簡介提供的資訊：標籤指出職場身分，簡介進一步確認兩人已交往，並列出住家與辦公室。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介記錄女上司兼戀人的關係，並提及住家與辦公室。",
+      "supports": "本作可按既有情侶關係與兩種場合挑選，不能只憑女上司標籤推斷完整情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日、DVD 版片長、導演與系列。",
+      "supports": "可分別交代官方欄位，系列名稱不能用來推算前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料須與 DVD 版及來源檔日期分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片的鏡位、聲音、節奏、演出或實際情節順序。",
+    "未把官方系列名稱推論為續作關係，也未加入未核對的同演員作品。",
+    "未編造 FANZA 評分、評論、章節或演員社群帳號。"
+  ],
+  "decision_guide": {
+    "thesis": "想看已交往的女上司與戀人關係，且在意住家與辦公室兩種場合的讀者，可從本作的公開設定入手。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介將松下紗榮子設定為戀人，並提到住家與辦公室。",
+      "「女上司」標籤指出職場身分，簡介另補足既有戀人關係。"
+    ],
+    "audience_for": [
+      "想找女上司與既有戀人身分交疊設定的讀者。",
+      "選片時在意故事場合是否同時涵蓋住家與辦公室的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找以職場上下級衝突為明確主軸的讀者；現有簡介著重的是情侶關係。",
+      "需要官方章節表或已記錄的觀眾評價才決定的讀者；這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "女上司與戀人是兩種不同人物關係嗎？",
+      "發售日、配信開始日與來源檔日期有何不同？",
+      "DVD 與配信版片長是否不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "女上司也是戀人：公開設定說了什麼",
+      "body": "IPX-493 由 IDEA POCKET 推出，出演者在本站來源人物關係中記為松下紗榮子，官方日文署名為松下紗栄子。本站來源標題提出「女上司女友」，簡介則說兩人互相喜歡，並點出住家與辦公室。這回答了選片前最關鍵的問題：女上司與戀人是同一段關係的兩種身分，公開設定並非從陌生上司與部屬初次接近開始。來源標籤「女上司」能指出職場身分，卻沒有交代兩人已交往；若只按標籤搜尋，容易漏掉這項差異。簡介也沒有說明兩個場合各占多少內容，不能由文案推斷影片的安排或品質。"
+    },
+    {
+      "heading": "依人物關係挑選",
+      "body": "想看既有情侶關係延伸到辦公室設定，可把本作列入候選；若想找明確以職場上下級衝突或關係逐步建立為主軸的作品，現有簡介沒有提供這種依據。兩種需求的差別在人物關係的起點，而非「女上司」三字是否出現在標籤裡。官方系列欄列有與本作日文題名相同的系列名稱，但已核對材料沒有能確認的同系列比較作品，前作、後作尚無紀錄。目前本站也沒有其他已發布的同演員評析頁，因此不以未發布作品建立站內時間軸。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "IDEA POCKET [官方作品頁](https://ideapocket.com/works/detail/IPX493)列官方發售日為 2020 年 5 月 13 日；FANZA 已核對資料列官方配信開始日為 2020 年 5 月 9 日。本站來源檔另記 2020 年 5 月 13 日，來源檔日期類型尚未核實；它與官方發售日同日，也仍須各自保留。官方頁列導演キョウセイ、片商アイデアポケット，廠牌標籤為ティッシュ。DVD 品番為 IPX493；FANZA 品番為 ipx00493。\nDVD 版片長為 160 分鐘，見 IDEA POCKET 官方作品頁。\n[配信版片長為 160 分鐘，見 FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipx00493)；兩個已核對版本的片長相同。本次官方評價分數與評論尚無紀錄，官方章節表尚無紀錄，演員官方 X 也尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**兩個日期為何不同？** 2020 年 5 月 13 日是片商列出的官方發售日，2020 年 5 月 9 日是已核對的官方配信開始日；本站來源檔另有 2020 年 5 月 13 日，其日期類型尚未核實。\n\n**DVD 與配信版有片長差嗎？** 已核對的 DVD 版與配信版各為 160 分鐘，沒有已記錄的分鐘差。\n\n**能依評分或章節挑選嗎？** FANZA 評價分數、評論及官方章節表目前均尚無紀錄；可先依女上司兼戀人的設定與兩種場合判斷是否符合需求。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查 [IDEA POCKET 作品頁](https://ideapocket.com/works/detail/IPX493)、[官方女優頁](https://ideapocket.com/actress/detail/71529)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipx00493)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipx493/)的網址取自片商作品頁購買連結，本次未開啟該 DVD 頁，本文沒有引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=m_ewy58_X9M&cat=19)用於追溯來源檔，並非片商官網。官方資料與所附來源快照的本次核對日為 2026 年 12 月 15 日；本文沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "9044dd3d39bd4b072c555063a09030d6aa6dfdfff83fb71faa409537f1b52983",
+    "response_sha256": "b1f131b8a45db04cf220351e24a6b622a5f1e011c8c85af55766a2b32b672485",
+    "research_input_sha256": "c4402b7b3ff54410cc3ff58c7f32794c11fe71a3d592ad607c4630497f53e68e",
+    "official_facts_sha256": "7296b868d9b11801ac201899574faa732d64bac50eb74deb32f996fca3c99bf5",
+    "official_listings_sha256": "80e984eafc9893527d7a31549f5c6981fe8c2d3e6373ad24184389eb7e0a7ebe",
+    "related_source_ids": []
+  }
+}
