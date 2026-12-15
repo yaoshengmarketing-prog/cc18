@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "EBWH-400",
+  "review_sha256": "3b8574a7b9b75265812ae237fd1dbe9df7f599a8d4b27aa29fec1d9a33cfa17d",
+  "selected_thesis": "本作的可辨識之處，是青梅竹馬因肩頸不適提出幫忙托舉的請託；想按人物關係挑片的讀者，可據此判斷它是否比單純的身形標籤更合需求。",
+  "title_basis": {
+    "performer": "新田雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新田雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "能幫我拿一下O罩杯嗎",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新田雪",
+    "presentation_feature": "能幫我拿一下O罩杯嗎",
+    "editorial_judgment": "以公開文案中的人物關係與請託，區分本作設定和單靠身形標籤選片的方式，並釐清兩種版本資料。",
+    "source_keywords": [
+      "新田雪",
+      "能幫我拿一下O罩杯嗎",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方原題與本站來源簡介都以青梅竹馬的肩頸不適和托舉請託作為設定。",
+      "supports": "選片時可先看人物關係與事件起點，而非只看身形標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁列 DVD 版 120 分鐘及 2026-12-15 發售；FANZA 公開前端資料列配信版 119 分鐘及 2026-12-11 開始配信。",
+      "supports": "兩種版本的片長與日期應分別標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站已發布評析掃描結果沒有其他新田雪作品，官方系列欄未列，FANZA 評價及官方章節表尚無紀錄。",
+      "supports": "不建立同演員作品連結、不推定系列順序，也不描述評價或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的說法升為演員正式名稱。",
+    "未推測影片畫面、聲音、演出效果、節奏或章節安排。",
+    "未推定官方系列、前後作、FANZA 口碑或其他同演員站內作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
