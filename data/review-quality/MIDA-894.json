@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-894",
+  "review_sha256": "877f3e6581479935db93ee5703be85b665a4841f23c60179244538d0352f6049",
+  "selected_thesis": "MIDA-894 的公開文案集中在角色扮演與 ASMR 主觀視角；想依這些設定選片，可優先查本作。MIDA-783 則以泳部顧問的角色衝突為起點，且涉及非自願情境，兩者的題材取捨不同。",
+  "title_basis": {
+    "performer": "篠真有",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "篠真有",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "神乳自慰輔助",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "篠真有",
+    "presentation_feature": "神乳自慰輔助",
+    "editorial_judgment": "用同演員作品的具體設定差異回答選片問題，並分清三種日期及兩個版本的片長。",
+    "source_keywords": [
+      "篠真有",
+      "神乳自慰輔助",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介列出角色扮演、雙耳收音規格、ASMR 主觀視角與六種情境。",
+      "supports": "本作可依形式與企劃設定辨識，但六種情境不能當成官方章節表。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-783 的來源簡介以泳部顧問、競泳水著及非自願情境為設定。",
+      "supports": "兩部同演員作品適合不同題材需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日 2026-12-15、DVD 版 150 分鐘、導演五右衛門，系列欄未列。",
+      "supports": "作品身分與 DVD 版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-12-11、配信版 149 分鐘。",
+      "supports": "配信日期與配信版片長須和 DVD 資料分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案中的聲音、觸感或情境描述寫成實際觀看心得。",
+    "未將六種情境推定為影片章節，也未推論影片節奏或成片品質。",
+    "未依番號或同演員關係推定前後作、官方系列或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}
