@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "SHKD-819",
+  "checked_at": "2026-12-15T13:30:29.881Z",
+  "review_sha256": "ce6b442de79c01e10fa7d0d9202a44d83bfc705f69e92e853cff11f1628a07b6",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
