@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "UBUG-021",
+  "review_sha256": "e273479d1f0b1150da370fb3b23f2a22a245c539eadda040b45a8ba224db0f32",
+  "selected_thesis": "標題以牙醫助理身分引入作品，簡介則集中描述人物因乳頭與體毛而感到自卑、對露面猶豫，以及決定出演的設定。想找這種人物自我認知題材的讀者，比只依職業名稱挑片更能從簡介判斷是否合意；資料不足以確認診所情節。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "素人",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用標題與簡介的設定差異回答選片問題：職業身分可作入口，人物的自卑告白才是目前較具體的公開線索。",
+    "source_keywords": [
+      "素人",
+      "素人企劃",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題稱人物為牙醫助理；簡介主要敘述其自卑感、決定出演與起初不願摘下口罩。",
+      "supports": "職業身分與人物自我認知是不同的選片線索，簡介對後者提供較多具體設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係沒有演員署名，簡介僅以「香織小姐」稱呼人物。",
+      "supports": "可以說明簡介中的人物稱呼，但不能將它升為已核實的演員姓名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料摘要未記錄日期、各版片長、導演、系列、章節與評價；本站同演員已發布評析的掃描結果為空。",
+      "supports": "版本、系列、前後作、評價及同演員作品比較均須保持未核實狀態。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期改稱官方發售日或配信開始日。",
+    "不把簡介中的「香織小姐」寫成已核實的演員署名。",
+    "不從牙醫助理身分推定診所場景、工作情節或影片章節。",
+    "不推定各版片長、導演、系列、前後作或觀看品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
