@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MNGS-094",
+  "review_sha256": "d9728f41de1536cebd5ce2c17f7dbc1ace9af7468663df24267f12278e16ba15",
+  "selected_thesis": "本作以彩月七緒、柏木小夏共同參與的排球部正副隊長設定為選片線索；和兩人各自的單人作品相比，差別在人物組合與情境，而非可由文案判定的成片品質。",
+  "title_basis": {
+    "performer": "柏木小夏、彩月七緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柏木小夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "男生竟然只有我一個",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "彩月七緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柏木小夏",
+    "presentation_feature": "男生竟然只有我一個",
+    "editorial_judgment": "以人物組合和情境比較同演員作品，同時分清官方日期、來源檔日期及 DVD、配信版資料。",
+    "source_keywords": [
+      "柏木小夏",
+      "男生竟然只有我一個",
+      "彩月七緒",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介列出排球部新成員，以及由彩月七緒、柏木小夏演出的正副隊長。",
+      "supports": "本作以雙人指導關係和校園風格作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MNGS-087 的來源簡介以彩月七緒的單人服務企劃為主；MADV-648 的來源簡介以柏木小夏與已婚男性的泳裝誘惑設定為主。",
+      "supports": "兩部同演員作品各有不同的人物組合及情境，可供讀者按偏好選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 記錄官方發售日、DVD 版片長與導演；FANZA 公開資料記錄配信開始日與配信版片長。",
+      "supports": "日期須按類型、片長須按版本分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未從公開簡介推論成片的表演、畫面、聲音或情節順序。",
+    "未把相近番號當成官方前後作，也未編造官方評價或章節。",
+    "未將來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
