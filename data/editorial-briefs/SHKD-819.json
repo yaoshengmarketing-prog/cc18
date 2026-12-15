@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "SHKD-819",
+  "generated_at": "2026-12-15T13:09:18.559Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SHKD-819.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "女性賭博專家",
+    "premise": "作品以「女性賭博專家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「女性賭博專家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "女性賭博專家",
+      "黑薔薇",
+      "松下紗榮子"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": []
+  },
+  "research_question": "松下紗榮子的站內作品中，哪一部以賭局身分為選片線索，與關係劇的設定有何差別？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/SHKD819",
+      "supports": "核對日文原題、演員署名、官方發售日、DVD 版片長、導演、系列與廠牌資料。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eRjV8aUri3&cat=19",
+      "supports": "本站來源檔所載的中文標題、日期與賭博專家「黑薔薇」的簡介設定。"
+    }
+  ],
+  "angle_candidates": [
+    "以賭博專家的身分和賭局目標，對照同演員的職場及伴侶關係劇。",
+    "釐清發售、配信與來源檔日期，以及 DVD 和配信版的不同紀錄。",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開簡介以「黑薔薇」的賭博專家身分和下一個對手留下懸念；想按賭局設定挑選松下紗榮子作品的讀者，可與她的職場、伴侶關係題材分開比較。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松下紗榮子",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "女性賭博專家",
+      "source_field": "title"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "body_type",
+      "value": "巨乳",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "松下紗榮子《女性賭博專家 黑薔薇》選片評析",
+  "display_short_title": "黑薔薇的賭局設定",
+  "title": "賭博專家與關係劇，該從哪部選起？",
+  "seo_title": "SHKD-819 松下紗榮子《女性賭博專家 黑薔薇》選片評析",
+  "social_title": "松下紗榮子《女性賭博專家 黑薔薇》選片評析",
+  "short_review": "來源簡介把松下紗榮子飾演的「黑薔薇」設定為連戰連勝的賭博專家，並以她下一個對手留下懸念。若想從賭局身分切入，可選本作；若想看職場或伴侶關係的起點，站內另有更直接的選擇。",
+  "editorial_angle": "比較同演員作品的故事起點：本作是賭博專家尋找下一個對手，其他已發布評析則涵蓋工作邀約、女上司與戀人關係及溫泉旅行。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明黑色洋裝、賭博專家「黑薔薇」、連戰連勝及下一個對手的懸念。",
+      "supports": "本作可按賭局人物身分與對手懸念挑選；文案不能證明成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品頁列日文原題、松下紗栄子、導演龍太及系列「黒薔薇」。",
+      "supports": "確認作品身分與官方系列名稱；現有材料不足以指定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁記錄 DVD 版片長；FANZA 公開前端資料另記錄配信版片長與配信開始日。",
+      "supports": "日期類型及版本片長須分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析中，ADN-110 從工作邀約開始，IPX-493 設有女上司與戀人關係，SDSI-008 以溫泉旅行為題。",
+      "supports": "三者與本作的賭博專家設定形成具體選片差異。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將連戰連勝的宣傳設定寫成實際觀影結論。",
+    "未推定系列前後作、影片章節、FANZA 評價或演員個人經歷。",
+    "未描述未經觀看核實的畫面、聲音、台詞及演出。"
+  ],
+  "decision_guide": {
+    "thesis": "想看賭博專家尋找下一個對手的公開設定，可選本作；偏好既有人際關係推動事件，可比較同演員的站內作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以黑色洋裝、賭博專家身分與下一個對手介紹「黑薔薇」。",
+      "ATTACKERS 官方作品頁將本作列入「黒薔薇」系列。"
+    ],
+    "audience_for": [
+      "想以賭博專家的角色身分，而非既有職場或伴侶關係，挑選松下紗榮子作品的讀者。",
+      "想先核對系列、導演、日期與不同版本資料再選片的讀者。"
+    ],
+    "audience_not_for": [
+      "想找工作邀約引出的關係劇的讀者；ADN-110 的公開設定更直接。",
+      "想以女上司和戀人雙重關係作為選片重點的讀者；IPX-493 更符合該條件。"
+    ],
+    "questions_answered": [
+      "本作與同演員的關係劇，故事起點差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各指什麼？",
+      "DVD 與配信版片長為何不同，現有資料能否解釋原因？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "賭局是這部作品的選片線索",
+      "body": "SHKD-819 由松下紗榮子演出；ATTACKERS 官方日文署名為松下紗栄子，作品原題為《女ギャンブラー 黒薔薇》。本站來源簡介稱她飾演的「黑薔薇」穿著黑色洋裝，是連戰連勝的賭博專家，並以「下一個獵物」留下對手懸念。籌碼與鈔票也是文案用來建立賭局題材的元素。這些資料足以辨認人物身分和題材方向，尚不足以判斷賭局如何展開或作品的觀看品質。"
+    },
+    {
+      "heading": "和松下紗榮子其他作品怎麼選",
+      "body": "本站已發布的同演員評析提供幾種不同起點：[ADN-110](/works/adn-110/)從按摩店的工作邀約轉入關係劇；[IPX-493](/works/ipx-493/)以女上司與戀人的雙重關係為題；[SDSI-008](/works/sdsi-008/)的來源設定是兩天一夜的溫泉旅行。若想先看賭博專家的角色身分與對手懸念，本作更貼近需求；若想看工作或既有親密關係如何推動事件，可先查這三篇。站內另有[BF-528](/works/bf-528/)的女僕角色題材，以及[SSPD-150](/works/sspd-150/)中丈夫部下走進家中的關係衝突。這是公開設定的比較，不能據此推論哪部成片更好。"
+    },
+    {
+      "heading": "系列、日期與版本資料",
+      "body": "ATTACKERS 官方作品頁列導演龍太、系列「黒薔薇」，廠牌標籤為「死夜悪」；「黒薔薇」是官方系列名，不能當成本作完整原題。可核對材料沒有指出本作的前作或後作，前後作尚無紀錄。官方發售日為 2018 年 11 月 7 日；FANZA 公開前端資料列官方配信開始日為 2018 年 11 月 3 日。本站來源檔另記 2018 年 11 月 7 日，來源檔日期類型尚未核實，不能因它與官方發售日相同就合併為同一欄位。DVD 版片長為 120 分鐘。配信版片長為 123 分鐘。兩版紀錄相差 3 分鐘，現有資料尚無差異原因的紀錄。"
+    },
+    {
+      "heading": "適合誰，以及資料的界線",
+      "body": "偏好賭局題材、想看以「黑薔薇」身分尋找對手作為故事前提的讀者，可以從本作的公開簡介開始判斷。若選片重點是工作邀約、女上司與戀人，或家庭關係衝突，同演員的站內評析有更明確的對照。來源標籤含畫質及成人內容分類，但沒有交代賭局規則或人物關係的後續變化；官方章節表尚無紀錄，因此不能按章節選片。FANZA 評價分數與評論尚無紀錄，也沒有可據以描述的官方口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼有兩種片長？答：ATTACKERS 記錄 DVD 版，FANZA 公開前端資料記錄配信版；兩者是不同版本，差異原因尚無紀錄。\n問：三個日期能當成同一天發行嗎？答：不能。官方發售日、官方配信開始日各有類型；來源檔日期保留原值，其類型尚未核實。\n問：能依評分或章節挑選嗎？答：FANZA 評價分數與評論、官方章節表目前都尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與核對來源",
+      "body": "本次於 2026 年 12 月 15 日核對[ATTACKERS 官方作品頁](https://attackers.net/works/detail/SHKD819)、[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/351897)，以及 FANZA 公開前端資料；[本站來源頁](https://cc18.tv/player.php?uuid=eRjV8aUri3&cat=19)供核對中文簡介與來源檔資料。ATTACKERS 官方女優頁的 X 帳號尚無紀錄。正版商品連結如下：[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=shkd00819)；[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=shkd819/)的網址取自片商官方作品頁購買連結，本次未打開該 DVD 頁，也未引用其欄位。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "bc865472dfdfa67eb0adbecfe337d0164c4df0f327e0fb590f66307e1c9c2fdf",
+    "response_sha256": "6a910eae80d30afcd25e16969247b322a89a3e68246aede67a56d8e12cfa57df",
+    "research_input_sha256": "c75c8018c89f6671fa5637309b2049009964bce14809c2fef513eb2d3b7d8b30",
+    "official_facts_sha256": "87ae0a285921b4040960955d7172e5268a6623ed14a7fa2f9283e6c8e6e01203",
+    "official_listings_sha256": "bcdec24b0a04acc8b81ca4089e38fc3d7f764a87414c87d3e4167b5bc6b754c0",
+    "related_source_ids": [
+      "SDSI-008",
+      "ADN-110",
+      "BF-528",
+      "SSPD-150",
+      "IPX-493"
+    ]
+  }
+}
