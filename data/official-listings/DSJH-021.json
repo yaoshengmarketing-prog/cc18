@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "DSJH-021",
+  "checked_at": "2026-12-15",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "撮人犯",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=36dsjh00021",
+    "checked_at": "2026-12-15"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=36dsjh00021",
+      "checked_at": "2026-12-15",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=s0pgZRwzd9a&cat=19",
+      "checked_at": "2026-12-15",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-15"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-15"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CAWB-046",
+      "title": "兩人同時告白，姊妹反差怎麼選",
+      "path": "/works/cawb-046/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "DDK-241",
+      "title": "DDK-241 一色沙羅｜剛毛肉便器：以企劃概念為主的展示型選片",
+      "path": "/works/ddk-241/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "DOKS-688",
+      "title": "DOKS-688｜長鏡頭與雙視角的系列合輯",
+      "path": "/works/doks-688/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "HMN-931",
+      "title": "從租屋理由開始的女裝身分設定",
+      "path": "/works/hmn-931/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "MBMH-097",
+      "title": "「太大了」之後，文案怎麼讓清純變成失控？",
+      "path": "/works/mbmh-097/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "PYM-577",
+      "title": "PYM-577 河合陽菜、一條美緒、本田桃、有加里野乃香、宮城理惠、西尾真里奈、柊みおり、藤川乃風、音羽ゆうあ、命永遠｜等10人｜騎乘位特化：明確展示型企劃的選片判斷",
+      "path": "/works/pym-577/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "SORA-654",
+      "title": "SORA-654｜混混佔屋與姊姊代為承受的危機",
+      "path": "/works/sora-654/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-15"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-15"
+  }
+}
