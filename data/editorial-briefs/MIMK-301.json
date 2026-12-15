@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "id": "MIMK-301",
+  "generated_at": "2026-12-15T05:47:41.295Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIMK-301.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "系列累計突破20萬部",
+    "premise": "作品以「系列累計突破20萬部」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「系列累計突破20萬部」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "系列累計突破20萬部",
+      "扭曲的處男",
+      "夢乃愛華",
+      "中出",
+      "處男"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由夢乃愛華演出，MIMK-301 與本站已發布的 SNOS-405 在人物關係和選片風險上有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIMK301",
+      "supports": "核對官方發售日、DVD 版片長、導演、演員日文署名與廠牌標籤；官方標題以舊識重逢及客人轉為戀人為設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=IrsK6yVAd3&cat=19",
+      "supports": "來源檔的中文標題、日期原值及劇情簡介；本次使用已提供的來源快照。"
+    },
+    {
+      "url": "/works/snos-405/",
+      "supports": "本站已發布的同演員評析；其來源設定以通勤電車上的非自願騷擾事件為起點。"
+    }
+  ],
+  "angle_candidates": [
+    "從前同班同學重逢後，客人關係如何轉向戀人關係來選片。",
+    "比較夢乃愛華兩部站內作品的人物關係與題材風險。",
+    "釐清 DVD 與配信版片長，以及三種日期各自代表什麼。"
+  ],
+  "selected_thesis": "本作的可辨識之處，是前同班同學在成人服務情境重逢，公開文案再把關係推向告白與交往；選片時可與 SNOS-405 的公共場所非自願騷擾題材明確區分。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "夢乃愛華",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "系列累計突破20萬部",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "夢乃愛華｜前同班同學重逢的戀愛設定",
+  "display_short_title": "夢乃愛華與舊識重逢",
+  "title": "從客人到戀人：舊識重逢如何影響選片",
+  "seo_title": "MIMK-301 夢乃愛華選片評析｜前同班同學重逢",
+  "social_title": "MIMK-301｜夢乃愛華與前同班同學重逢",
+  "short_review": "MIMK-301 以夢乃愛華演出的角色和前同班同學在成人服務情境重逢為起點，公開文案接著寫到再次指名、告白與交往。想看舊識關係轉變的讀者，可先從這個設定判斷；若排斥服務與客人的權力界線及嫉妒情節，則宜先讀簡介。",
+  "editorial_angle": "以舊識重逢、再次見面與交往後的關係界線作為選片線索，並對照同演員另一部作品的非自願題材。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方標題與來源檔簡介都以舊識重逢、客人轉為戀人為主軸。",
+      "supports": "本作可依人物原有關係及後續關係變化辨識，不能只按成人內容標籤選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介寫到再次指名、告白、交往及交往後的嫉妒。",
+      "supports": "適合想看關係逐步改變的讀者；不適合排斥服務與客人關係界線及嫉妒情節的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SNOS-405 評析與其來源簡介以通勤電車上的非自願騷擾事件為起點。",
+      "supports": "兩部雖同由夢乃愛華演出，選片時須區分舊識戀愛設定與公共場所非自願題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版片長，且日期欄位類型不同。",
+      "supports": "版本片長與日期須分別標示，不把來源檔日期改稱官方配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將標題中的系列累計銷量宣傳語解讀為本片銷量或成片品質。",
+    "不推論兩種版本片長差異對應哪些畫面。",
+    "不依番號或宣傳用語推定官方系列、前作或後作。",
+    "不補寫影片畫面、聲音、台詞呈現、觀看感受或 FANZA 口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看前同班同學在成人服務情境重逢，並由再次見面走向交往的公開劇情設定，可選本作；若想避開服務與客人的關係界線或嫉妒情節，應先看來源簡介。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "MOODYZ 官方標題以舊識重逢及客人轉為戀人作為設定。",
+      "來源簡介寫到再次指名、告白，以及交往後出現嫉妒。",
+      "本站另一部夢乃愛華評析以通勤電車上的非自願騷擾事件為起點。"
+    ],
+    "audience_for": [
+      "想按舊識重逢、再次見面與交往後的關係變化挑片的讀者。",
+      "想比較夢乃愛華在不同人物關係設定中所演出作品的讀者。"
+    ],
+    "audience_not_for": [
+      "排斥成人服務與客人關係界線、或交往後嫉妒情節的讀者。",
+      "想找通勤電車與公共場所題材的讀者；本站 SNOS-405 的公開設定較符合這個方向。"
+    ],
+    "questions_answered": [
+      "DVD 與配信版片長為何不同？",
+      "來源檔日期、官方發售日與配信開始日如何區分？",
+      "本作與本站另一部夢乃愛華評析怎麼選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從舊識重逢看這部作品",
+      "body": "MIMK-301 由 MOODYZ 推出，演員主要顯示名為夢乃愛華，片商官方日文署名是夢乃あいか。片商官方標題把「叫來成人服務人員，發現對方是前同班同學」及「從客人變成戀人」放在中心。來源檔簡介進一步寫到兩人初次重逢時的尷尬、男方再次指名、告白與交往，之後又出現對她工作的嫉妒。這些是公開文案中的人物關係和情節方向，足以讓讀者判斷是否想看舊識關係的轉變，不能據此推論成片的演出或敘事品質。"
+    },
+    {
+      "heading": "與夢乃愛華另一部站內作品怎麼選",
+      "body": "本站目前另有已發布的同演員評析：[SNOS-405](/works/snos-405/)。兩部共同點是都由夢乃愛華演出，但選片時更關鍵的是事件起點。SNOS-405 的來源設定從上班族在通勤電車遭遇非自願騷擾展開，涉及公共場所與侵害題材；本作則從前同班同學在成人服務情境重逢，走向再次見面與交往。想看舊識之間如何改變關係，可先查本作；想了解通勤電車題材及其非自願情境，應先讀 SNOS-405 的風險說明。這是公開設定的比較，並非兩部影片表現的評比。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2026 年 12 月 15 日；FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 11 日。本站來源檔日期原值同為 2026 年 12 月 11 日，但來源檔日期類型尚未核實，不能因為與配信開始日相同就替它改名。片商品番記為 DVD 版 MIMK301，FANZA 品番為 mimk00301。\nMOODYZ 官方作品頁列 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mimk00301)對應的配信版片長為 124 分鐘。\nDVD 與配信版相差四分鐘；現有資料無法說明差異落在哪些內容。官方導演欄列イナバール，廠牌標籤列「まんきつ」；官方系列欄未列。官方前作、後作尚無紀錄，不能把廠牌標籤或相近題名當作系列順序。官方章節表尚無紀錄，因此不列影片分段。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "本作適合想從「原本認識的人在新身分下重逢」切入，並關注再次指名、告白及交往後關係界線的讀者。來源簡介也寫到男方在交往後對她的工作產生嫉妒；若不想碰觸成人服務中的客人關係，或不喜歡嫉妒成為情節的一部分，這部的公開設定可能不合需求。來源標籤雖有職業與題材提示，卻沒有單靠標籤交代重逢、告白和交往的先後關係；選片應以簡介中的人物關係為準。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "問：為什麼有兩種片長？答：MOODYZ 記錄的是 DVD 版，FANZA 公開前端資料記錄的是配信版；版本不同，現有資料沒有說明具體內容差異。\n問：來源檔日期就是配信開始日嗎？答：兩者日期原值相同，但來源檔日期類型尚未核實；官方配信開始日另由 FANZA 資料核對。\n問：有官方評分或章節表可參考嗎？答：FANZA 評價分數及評論尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "正版連結、出處與核對範圍",
+      "body": "正版資料與商品連結包括 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIMK301)、[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mimk00301)及 [MOODYZ 官方女優頁](https://moodyz.com/actress/detail/704203)。片商作品頁另列 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mimk301/)作為購買連結；本次未打開該 DVD 頁，本文不引用其欄位。官方女優頁列出其 [官方 X 帳號](https://x.com/aika_yumeno)，本文未引用貼文。劇情與來源檔日期依[本站來源頁](https://cc18.tv/player.php?uuid=IrsK6yVAd3&cat=19)的已提供快照；官方發售及 DVD 資料依 MOODYZ 作品頁，配信資料依 FANZA 公開前端資料。本次核對日為 2026 年 12 月 15 日，沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "415704e923f252edbef3ea0b500ab8c20b68231ef2c99559ebd1c958ad17effe",
+    "response_sha256": "d7d623146d54ad5df4ebf2dc2cda366646cc4101317983a2d09b59dd4eab7b3a",
+    "research_input_sha256": "330575936a0bd449d13c31475b90a803203931d13b3de0aa9f22110dc1f652ea",
+    "official_facts_sha256": "7757caeb35eeb7a136f3633b62e044dd72f3fe860af51cc6a15c0dc2eb41c40f",
+    "official_listings_sha256": "81cb472f89e147b9648b61778153a5dbaa22229917c743bbd496a4ddd12fb7f2",
+    "related_source_ids": [
+      "SNOS-405"
+    ]
+  }
+}
