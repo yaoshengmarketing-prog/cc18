@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-891",
+  "review_sha256": "bf7c2bde59a51925c95f558dc9eb76565637e6c3f2f4871d86efa9efde423792",
+  "selected_thesis": "MIDA-891 的公開設定圍繞長途飛行中的空姐服務；本站同演員的 MIDA-819 則以兩名導演和單一身體主題的多種變化為重點。兩者適合依想看的情境或企劃形式選擇。",
+  "title_basis": {
+    "performer": "himari",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "himari",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Himari",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "空服員設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "himari",
+    "presentation_feature": "Himari",
+    "editorial_judgment": "來源簡介用長途航班、緊身制服與隨時提供服務，建立本作的角色與場合。比較 MIDA-819 時，選片差異在於航空情境與雙導演主題企劃各自被放在中心，而非對成片表現的判斷。",
+    "source_keywords": [
+      "himari",
+      "Himari",
+      "角色扮演",
+      "空服員設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的來源標題、簡介與空姐、角色扮演標籤都指向長途飛行中的航空服務設定。",
+      "supports": "以航空情境作為本作的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-819 的來源簡介列出兩名導演與單一身體主題的多種變化；本站已有該作的已發布評析。",
+      "supports": "同演員作品可依情境設定與主題企劃的差異比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日、DVD 版片長、導演與廠牌標示；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "將不同類型的日期與不同版本的片長分別標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的服務次數當成已核實的影片分段或觀看紀錄。",
+    "未推測演員表現、影像聲音、影片節奏或作品口碑。",
+    "未依番號或相近題材推定官方系列及前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}
