@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "PRED-912",
+  "review_sha256": "d183060826e57cd658d8c678987d815cbdcf4aaeac7725a6f6848c9492901a54",
+  "selected_thesis": "本作的選片線索是田村香奈參與的外景約會與指令安排；同演員另兩部已發布評析分別以職場權力關係和美容服務為前提。",
+  "title_basis": {
+    "performer": "田村香奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "田村香奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "心跳加速的素顏",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "田村香奈",
+    "presentation_feature": "心跳加速的素顏",
+    "editorial_judgment": "以外景約會的安排作為選片依據，並分清官方版本資料與來源檔紀錄。",
+    "source_keywords": [
+      "田村香奈",
+      "心跳加速的素顏",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方題名列出走出攝影棚、接受指令與一泊二日約會；本站來源簡介補充了外景約會設定。",
+      "supports": "本作以外景約會安排作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布 PRED-908 與 PRED-898 評析；兩作來源設定分別涉及出差共住的職場關係與美容服務。",
+      "supports": "同演員作品可依人物關係和場合做具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 作品頁列官方發售日、DVD 版片長及導演；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期須按類型、片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將宣傳文案對田村香奈的性格與反應描述當成已證實的人物經歷或觀影結論。",
+    "不推測影片章節、實際呈現、系列前後作或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}
