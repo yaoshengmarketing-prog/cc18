@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "MYAB-003",
+  "generated_at": "2026-12-16T03:13:58.706Z",
+  "source_snapshot_hash": "sha256:a20e8d78b138fd05d639f501382aeeab9f7a6a54d2c9571c493dbda1136de85f",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看家庭內的公公旁觀視角，可先查本作；想看篠田優在職場上下級或丈夫缺席的露營設定，則比較站內其他作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以退休公公旁觀兒子夫妻的關係作為故事起點。",
+      "DASD-774 的公開設定從公司酒席與上下級關係開始。",
+      "JUQ-179 的公開設定從丈夫缺席的露營開始。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按家庭成員之間的旁觀視角挑選篠田優作品的讀者。",
+      "想比較同一演員在家庭、職場及戶外設定中不同人物關係的讀者。"
+    ],
+    "not_for": [
+      "偏好公司酒席與上下級關係作為故事起點的讀者。",
+      "不想接觸偷窺與親屬關係題材的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由篠田優出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "篠田優"
+      ],
+      "contrast_signals": [
+        "濱崎真緒",
+        "芹沢かのん"
+      ]
+    },
+    {
+      "movie_id": "JUQ-505",
+      "relation_type": "same_performer",
+      "reason": "同樣由篠田優出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "篠田優"
+      ],
+      "contrast_signals": [
+        "上司的妻子是",
+        "人妻設定"
+      ]
+    },
+    {
+      "movie_id": "JUQ-179",
+      "relation_type": "same_performer",
+      "reason": "同樣由篠田優出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "篠田優"
+      ],
+      "contrast_signals": [
+        "キャンプntr",
+        "○○キャンプntr"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作和篠田優的其他站內作品，故事起點差在哪裡？",
+    "官方發售日、官方配信開始日與來源檔日期有何不同？",
+    "目前能核對哪個版本的片長、評價與章節資料？"
+  ]
+}
