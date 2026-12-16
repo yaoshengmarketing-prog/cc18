@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "HMN-640",
+  "review_sha256": "994a62ad8bb2df8d203b9e0141d8d2d3dc8bf99ceb5fae3138a9505aebd85175",
+  "selected_thesis": "本作以小吃店媽媽桑對客人的下班後招攬為選片線索；若想看北野未奈在咖啡廳情境中引導對方，可對照 AVSA-465。兩者的場合不同，不能只憑同演員或相近標籤視為同一設定。",
+  "title_basis": {
+    "performer": "北野未奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北野未奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以招攬發生的場合和人物關係作選片比較，並分清三種日期與兩個版本的片長。",
+    "source_keywords": [
+      "北野未奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介將人物設定為招攬客人的小吃店媽媽桑，重點延伸至下班後。",
+      "supports": "本作的辨識點是接待身分與下班後招攬。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "AVSA-465 的來源簡介以 T-back 咖啡廳和引導對方為設定。",
+      "supports": "兩部同由北野未奈演出，但招攬場合不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列 2024-12-17 發售、DVD 版 190 分鐘及導演トレンディ山口；FANZA 公開前端資料列 2024-12-13 開始配信、配信版 188 分鐘。",
+      "supports": "日期須按類型、片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定官方前後作、影片章節、實際演出或觀看品質。",
+    "未將未打開的 FANZA DVD 商品頁當作其他欄位的查核依據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
