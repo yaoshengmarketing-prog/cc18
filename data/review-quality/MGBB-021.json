@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MGBB-021",
+  "review_sha256": "f9b640961b2493c201e8521bb906fed6636f3fa6f54318a0b12abf9c4ddee8c1",
+  "selected_thesis": "護士身分說明參與者的角色；從十個候選項目辨認照護過的患者，並以答對或答錯決定獎懲，才是來源簡介提供的具體選片線索。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "試著猜出負責患者的陰莖",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "試著猜出負責患者的陰莖",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用來源簡介中的辨認與獎懲規則，區分具體企劃設定和單純的護士題材標籤。",
+    "source_keywords": [
+      "試著猜出負責患者的陰莖",
+      "素人企劃",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明護士要從十個候選項目辨認平日照護的患者，答對有獎金，答錯有懲罰。",
+      "supports": "可將辨認挑戰與獎懲規則作為本作的選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題包含護士限定及 Vol.1；人物與系列關係欄均為空。",
+      "supports": "可說明護士角色設定，但不能據 Vol.1 確認官方系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期 2026-12-15；已核對資料沒有官方發售日或配信開始日。",
+      "supports": "來源檔日期須保留原值及未核實的日期類型，不能改稱官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料沒有版本片長、評分或章節表；同演員已發布評析掃描結果為空。",
+      "supports": "相關欄位只能標明尚無紀錄，不能推算片長、口碑或站內對照作品。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有核實演員姓名、片商、導演或官方系列，因此不補寫。",
+    "沒有核實官方發售日、配信開始日及任何版本片長，因此不以來源檔日期或其他版本代替。",
+    "沒有觀看影片，不描述實際畫面、聲音、台詞、表現或章節。",
+    "不把來源標題中的 Vol.1 當作已證實的官方集數，也不推定前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
