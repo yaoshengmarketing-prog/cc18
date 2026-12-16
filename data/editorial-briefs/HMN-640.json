@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "HMN-640",
+  "generated_at": "2026-12-16T08:11:52.138Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-640.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "北野未奈",
+    "premise": "作品以「北野未奈」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「北野未奈」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "北野未奈",
+      "中出",
+      "騎乘位"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "騎乘位",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "北野未奈在本站已發布作品中，哪一部同樣以主動招攬為起點，而本作的場合有何不同？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN640",
+      "supports": "核對本作發售日、DVD 版片長、導演、演員署名及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9dEGlPyzW7j&cat=19",
+      "supports": "來源檔的標題、簡介、日期與人物關係。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=19fC0x4_A3D&cat=19",
+      "supports": "同演員作品 AVSA-465 的咖啡廳引導設定，供場合比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較本作下班後招攬與 AVSA-465 咖啡廳引導的場合差異。",
+    "釐清官方發售日、配信開始日及來源檔日期各代表什麼。",
+    "比較本作的主動招攬與 NGOD-376 的搬離施壓設定。"
+  ],
+  "selected_thesis": "本作以小吃店媽媽桑對客人的下班後招攬為選片線索；若想看北野未奈在咖啡廳情境中引導對方，可對照 AVSA-465。兩者的場合不同，不能只憑同演員或相近標籤視為同一設定。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "北野未奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "北野未奈｜小吃店媽媽桑的下班後招攬",
+  "display_short_title": "北野未奈的小吃店下班後招攬",
+  "title": "從下班後招攬，分辨北野未奈的不同主導設定",
+  "seo_title": "HMN-640 北野未奈｜小吃店媽媽桑下班後招攬選片評析",
+  "social_title": "HMN-640 北野未奈｜小吃店媽媽桑的下班後招攬",
+  "short_review": "本中這部作品的公開文案以小吃店媽媽桑招攬客人、將接待延伸至下班後為主軸。想按人物身分與招攬場合挑選北野未奈作品，可拿它與咖啡廳引導設定的 AVSA-465 對照。",
+  "editorial_angle": "以招攬發生的場合和人物關係作選片比較，並分清三種日期與兩個版本的片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介將人物設定為招攬客人的小吃店媽媽桑，重點延伸至下班後。",
+      "supports": "本作的辨識點是接待身分與下班後招攬。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "AVSA-465 的來源簡介以 T-back 咖啡廳和引導對方為設定。",
+      "supports": "兩部同由北野未奈演出，但招攬場合不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列 2024-12-17 發售、DVD 版 190 分鐘及導演トレンディ山口；FANZA 公開前端資料列 2024-12-13 開始配信、配信版 188 分鐘。",
+      "supports": "日期須按類型、片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定官方前後作、影片章節、實際演出或觀看品質。",
+    "未將未打開的 FANZA DVD 商品頁當作其他欄位的查核依據。"
+  ],
+  "decision_guide": {
+    "thesis": "想看小吃店媽媽桑對客人的下班後招攬，可先查本作；想看咖啡廳情境中的引導，則可對照 AVSA-465。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源文案以小吃店媽媽桑招攬客人及下班後接待為主軸。",
+      "AVSA-465 的來源設定以咖啡廳中的引導為主。"
+    ],
+    "audience_for": [
+      "想依北野未奈所飾人物的工作場合，挑選主動招攬設定的讀者。",
+      "想比較小吃店下班後接待與咖啡廳引導兩種公開設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以搬離壓力推動人物關係的讀者；NGOD-376 的來源設定更接近這一方向。",
+      "需要官方章節表或已記錄的 FANZA 評價才能選片的讀者；本次資料尚無這兩項紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 AVSA-465 的招攬場合有何差異？",
+      "官方發售日、配信開始日與來源檔日期如何分辨？",
+      "DVD 與配信版的片長各是多少？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "下班後招攬是本作的選片線索",
+      "body": "HMN-640 是本中收錄北野未奈的作品；本中官方日文演員署名同為北野未奈。來源標題稱她飾演小吃店媽媽桑，來源簡介則稱「酒吧媽媽」，兩處都把招攬客人及下班後的接待放在中心。這是公開文案提供的人物與場合設定，並非對影片內容的觀看描述。若你選片時在意招攬從哪種工作場合開始，本作的線索比單看成人內容標籤具體；來源標籤不能代替情節或章節表。"
+    },
+    {
+      "heading": "與北野未奈的其他設定怎麼選",
+      "body": "同樣由北野未奈演出的 [AVSA-465](/works/avsa-465/)，來源簡介把引導對方的場合放在咖啡廳；本作則以小吃店媽媽桑對客人的下班後招攬為主軸。想按下班後接待的身分挑片，可先查本作；偏好咖啡廳引導設定，可查 AVSA-465。另一部 [SKMN-015](/works/skmn-015/) 的起點是朋友妻子的主動邀約，人物關係與本作的客人接待不同。[NGOD-376](/works/ngod-376/) 則以搬離通知和施壓推動情節；若不想選這類壓迫關係，本作公開文案呈現的是另一種前提。這些比較只涉及已提供的簡介設定，不推論成片品質。"
+    },
+    {
+      "heading": "本站還有哪些同演員評析",
+      "body": "除上述作品，本站程式掃描到的北野未奈已發布評析還有 [AVSA-456](/works/avsa-456/)、[DOKI-040](/works/doki-040/)、[FJIN-173](/works/fjin-173/)、[MIAB-681](/works/miab-681/)、[MKMP-758](/works/mkmp-758/)、[MUCD-369](/works/mucd-369/) 與 [PPBD-325](/works/ppbd-325/)。其中 DOKI-040 的已提供簡介是三名新人接受男士按摩店培訓，MUCD-369 是收錄四位演員的成熟制服精選；若想找多人企劃，而非本作以小吃店媽媽桑為中心的設定，可從這兩頁繼續比較。其餘連結供按同演員查找，不在缺少可核對設定差異時硬作情節比較。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HMN640)列官方發售日為 2024 年 12 月 17 日、DVD 版片長為 190 分鐘，導演署名トレンディ山口；官方頁未列系列。FANZA 公開前端資料列官方配信開始日為 2024 年 12 月 13 日。本站來源檔日期另記為 2024 年 12 月 13 日；來源檔日期類型尚未核實，即使與配信開始日同日，也保留為獨立紀錄。DVD 與配信版相差 2 分鐘，這只表示已核對的版本數字不同，不據此推測內容差異。官方前後作尚無紀錄，官方章節表尚無紀錄，女優官方 X 尚無紀錄，FANZA 評價分數與評論尚無紀錄。本段官方欄位核對日為 2026 年 12 月 16 日。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "片商資料可查[本中官方作品頁](https://honnaka.jp/works/detail/HMN640)與[本中官方女優頁](https://honnaka.jp/actress/detail/802851)。DVD 版 190 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00640)對應的配信版片長為 188 分鐘。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn640/)網址取自片商官網購買連結，本次沒有打開該 DVD 頁，故不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=9dEGlPyzW7j&cat=19)供核對來源標題與簡介，並非片商官網。本次沒有觀看影片內容；設定判讀集中依據上述公開資料與已提供的同演員作品快照。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼看到兩個日期？答：2024 年 12 月 17 日是片商官方發售日；2024 年 12 月 13 日是 FANZA 公開前端資料列的官方配信開始日。本站來源檔也記 2024 年 12 月 13 日，但來源檔日期類型尚未核實。\n問：為什麼片長不同？答：DVD 版 190 分鐘，配信版 188 分鐘；兩者相差 2 分鐘，現有資料不足以說明差異原因。\n問：能按評價或章節挑選嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。現階段可核對的是公開設定與版本資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "613f448fd2dfabb005b4d5da0c9e7dcddca385acb063e156a6d701b4ac0601f1",
+    "response_sha256": "6128773476dfe3f809ee03245e9487768406ca148a0201d4d7cc04db6680e080",
+    "research_input_sha256": "5449728166e0db571ec30d79c0a6b7259c9f07ecf77df7f104345a1774e09aba",
+    "official_facts_sha256": "6737a1a9f1deb4fbb8b3d9b79513c2db3e09bc565527d0a8e0860bd05e71673f",
+    "official_listings_sha256": "610a9f875804caf2560f6745e89d6318a01c78e3bd796f8d44ba2167a48414a2",
+    "related_source_ids": [
+      "SKMN-015",
+      "NGOD-376",
+      "MUCD-369",
+      "DOKI-040",
+      "PPBD-325",
+      "AVSA-465"
+    ]
+  }
+}
