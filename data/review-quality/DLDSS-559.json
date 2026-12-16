@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-559",
+  "review_sha256": "e13400b1f16377bf4795e83600f9e13406d66ab193a3f78d1412e74973b1aff9",
+  "selected_thesis": "本作的選片線索是家教每週進入同一個家庭，以及母親明知女兒對他有好感，仍與他維持祕密關係；這與角奈保其他站內作品的衝突起點不同。",
+  "title_basis": {
+    "performer": "角奈保",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "角奈保",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "大概",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "角奈保",
+    "presentation_feature": "大概",
+    "editorial_judgment": "從家教固定到訪、女兒的好感與母親的祕密關係三項公開設定，說明本作和角奈保其他站內作品的選片差異。",
+    "source_keywords": [
+      "角奈保",
+      "大概",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫每週請家教三天，女兒對鮫島有好感，母親趁丈夫出差與他發展祕密關係。",
+      "supports": "本作的家庭人物關係、隱瞞衝突，以及適合與不適合的題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 作品頁列角奈保、導演ハナサカジン、官方發售日 2026-10-08、配信開始日 2026-09-26，系列未列。",
+      "supports": "作品身分、日期類型、導演與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "既有 DAHLIA 官方頁資料記錄的版本片長為 125 分鐘；FANZA 公開前端資料列配信版 127 分鐘、配信開始日 2026-10-01。",
+      "supports": "兩種片長紀錄及兩個平台各自標示的配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布 DLDSS-545、DLDSS-565、DLDSS-575 的評析；三部來源設定分別涉及教師職責、夫妻旅行失衡與職場加薪要脅。",
+      "supports": "同演員作品的具體題材比較與站內連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未依文案推論影片品質、演出、鏡位、聲音、節奏或實際章節。",
+    "未將相近番號或同演員作品稱為官方系列、前作或後作。",
+    "未將來源檔日期改稱官方發售日或配信開始日，也未替未開啟的 DVD 商品頁補寫欄位。",
+    "未編造 FANZA 評分、評論、女優官方 X 或 DVD 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
