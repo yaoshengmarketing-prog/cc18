@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "PBD-530",
-  "checked_at": "2026-12-02T02:50:24.308Z",
-  "review_sha256": "137db84cc965cbd519330094f1bd8ff88aa2e5d3329216d705663b1929d78da8",
+  "checked_at": "2026-12-16T16:27:12.698Z",
+  "review_sha256": "334fa9504212d95c6d605b9aac1d8e8df33b897e68e516519651cde8d49b4c30",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -11,6 +11,7 @@
   "notes": [
     "title_lacks_primary_source_adult_topic",
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "missing_source_specific_title_concept",
     "insufficient_presentation_signals"
@@ -27,6 +28,11 @@
       "reason": "COVERAGE_WARNING"
     },
     {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
@@ -40,7 +46,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
