@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-799",
+  "review_sha256": "257999537f53f89ecbb7eaff6cc8395b148cb7758917494f0530f0cf9a016a05",
+  "selected_thesis": "想按劇情設定選片，應看班主任與學生在放學後越過界線的關係；曬痕標籤只能補充外觀線索。",
+  "title_basis": {
+    "performer": "七海まの",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "七海まの",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "七海麻乃",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "七海まの",
+    "presentation_feature": "七海麻乃",
+    "editorial_judgment": "以曬痕線索和師生關係設定各自能回答什麼選片問題為主軸，區分公開劇情前提與外觀標籤。",
+    "source_keywords": [
+      "七海まの",
+      "七海麻乃",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方日文原題提到曬痕、班主任與放學後的不倫；本站來源簡介也以老師與學生的關係作為情境。",
+      "supports": "人物關係比單一外觀標籤更能說明本作的劇情前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有曬黑與不倫，但沒有提供另一部已核對作品的簡介可作逐片比較。",
+      "supports": "可比較標籤與簡介提供的資訊差異，不能據此評斷成片品質或虛構同類作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 列官方發售日 2026-10-06、DVD 版 150 分鐘；FANZA 公開前端資料列配信開始日 2026-10-02、配信版 150 分鐘。",
+      "supports": "兩種日期各有類型，兩種版本各有片長紀錄；目前記錄的版本片長相同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「七海麻乃」升為人物主要名稱。",
+    "未把來源檔日期推定為配信開始日。",
+    "未推論演員年齡、成片畫面、聲音、演出表現或影片分段。",
+    "未把 MOODYZ DIVA 當成官方系列，也未推定前後作。",
+    "未引用未開啟的 FANZA DVD 頁面欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
