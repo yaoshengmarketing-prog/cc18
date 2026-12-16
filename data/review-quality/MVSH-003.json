@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MVSH-003",
+  "review_sha256": "d8f61ee7f2e8f40a30cdfa8fca4cc3eb4c20da75a2b98adb9bf78d4d060d727e",
+  "selected_thesis": "本作的可辨識設定是對門鄰居主動接近已婚男子，並把密會放在妻子不在家的有限時間內；想按人物關係選片，可與同演員的職場及合租屋作品區分。",
+  "title_basis": {
+    "performer": "結城莉乃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "結城莉乃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "男人絕對無法拒絕",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "とてつもなくいやらしい下着姿で中年おやじに見せつけ誘惑してく",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "結城莉乃",
+    "presentation_feature": "男人絕對無法拒絕",
+    "editorial_judgment": "以人物原本的距離與密會的時間限制比較同演員作品，幫助讀者區分鄰居、職場與合租屋設定。",
+    "source_keywords": [
+      "結城莉乃",
+      "男人絕對無法拒絕",
+      "とてつもなくいやらしい下着姿で中年おやじに見せつけ誘惑してく",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明對門鄰居、已婚男子與妻子不在家的密會設定。",
+      "supports": "本作以鄰里關係及有限時間作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "YUJ-075 來源簡介以職場後輩主動接近同事為起點；HMN-931 以女裝入住合租屋的身分設定為起點。",
+      "supports": "三部同演員作品可按人物關係的起點作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日與配信版片長，核對日為 2026-12-16。",
+      "supports": "將兩種官方日期與來源檔日期分列，並只以配信版標示片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳語推論為成片品質、實際演出或觀看感受。",
+    "未推定導演、系列前後作、DVD 版片長、官方評分或章節內容。",
+    "未將本站來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}
