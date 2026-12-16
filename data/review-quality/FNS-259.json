@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "FNS-259",
+  "review_sha256": "98e751fc2aaeffa23bc92c3b711152aa0069c0fe4a31d0be2017f7e75d77ea2c",
+  "selected_thesis": "本作公開簡介以傍晚受邀到訪、隔日清晨離開的半日約定為主軸；與同演員另兩部已發布評析相比，選片差別在人物關係的起點與界線，而非可由文案判斷的成片品質。",
+  "title_basis": {
+    "performer": "美咲そのか",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美咲そのか",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "非一次性消耗型的飛機杯",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美咲そのか",
+    "presentation_feature": "非一次性消耗型的飛機杯",
+    "editorial_judgment": "以公開簡介比較同演員作品的人物關係，並分清兩個配信日期來源與兩筆版本片長。",
+    "source_keywords": [
+      "美咲そのか",
+      "非一次性消耗型的飛機杯",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定為傍晚受邀到訪、隔日清晨離開，並提到打掃與角色扮演。",
+      "supports": "支持以半日約定及隨叫隨到的關係作為本作選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-233 來源簡介以初次到服務場所上班為起點。",
+      "supports": "支持與本作的私人到訪設定作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-269 來源簡介以親屬同行旅行及侵犯情節為起點。",
+      "supports": "支持區分兩作的人物關係及讀者對題材界線的取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁與 FANZA 公開前端資料各列配信日期；兩處片長紀錄分屬既有官方頁版本與配信版。",
+      "supports": "支持分來源列出日期、分版本列出片長，不推測差異原因。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站核准的繁中顯示名為美咲園香；官方日文署名為美咲そのか。",
+      "supports": "支持以美咲園香為主要名稱，並列官方日文名。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「美咲園花」升為主要顯示名。",
+    "未把既有官方頁版本片長稱為 DVD 版片長。",
+    "未推定兩個配信日期或兩筆片長不同的原因。",
+    "未推定前後作、官方系列、影片章節、評價或觀看品質。",
+    "未描述實際畫面、聲音、台詞或演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
