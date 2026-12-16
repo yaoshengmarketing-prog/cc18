@@ -1739,7 +1739,7 @@
     },
     {
       "label": "SM",
-      "occurrences": 16,
+      "occurrences": 17,
       "source_ids": [
         "BBAN-601",
         "ACZD-250",
@@ -1756,10 +1756,11 @@
         "SNOS-429",
         "DNJR-001",
         "SNOS-426",
-        "MISM-475"
+        "MISM-475",
+        "HND-804"
       ],
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
       "status": "quarantined"
     },
     {
@@ -2359,7 +2360,7 @@
     },
     {
       "label": "吞精",
-      "occurrences": 22,
+      "occurrences": 23,
       "source_ids": [
         "PIYO-238",
         "HAWA-385",
@@ -2382,10 +2383,11 @@
         "TANF-046",
         "ANKB-047",
         "AKDL-375",
-        "MUDR-418"
+        "MUDR-418",
+        "HND-804"
       ],
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-17",
       "status": "quarantined"
     },
     {
@@ -5119,7 +5121,7 @@
     },
     {
       "label": "HD高畫質",
-      "occurrences": 84,
+      "occurrences": 85,
       "source_ids": [
         "SSIS-834",
         "SSIS-795",
@@ -5204,7 +5206,8 @@
         "HMN-507",
         "CEAD-439",
         "DASD-951",
-        "HMN-002"
+        "HMN-002",
+        "HND-804"
       ],
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-17",
@@ -5577,6 +5580,26 @@
       ],
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
+      "status": "quarantined"
+    },
+    {
+      "label": "放尿",
+      "occurrences": 1,
+      "source_ids": [
+        "HND-804"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "status": "quarantined"
+    },
+    {
+      "label": "嘔吐",
+      "occurrences": 1,
+      "source_ids": [
+        "HND-804"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
       "status": "quarantined"
     }
   ]
