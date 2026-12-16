@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "START-640",
+  "generated_at": "2026-12-16T11:45:53.833Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/START-640.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "愛撒嬌的少女心反差太色了",
+    "premise": "作品以「愛撒嬌的少女心反差太色了」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「愛撒嬌的少女心反差太色了」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "愛撒嬌的少女心反差太色了",
+      "本庄鈴"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "OL"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本莊鈴這部上司題材，與本站另一部同演員作品相比，人物關係從哪裡開始，會影響誰的選片？",
+  "research_sources": [
+    {
+      "url": "https://sod-select.com/video/30715",
+      "supports": "SOD 官方作品頁列出本作品番、出品日、既有官方頁版本片長、導演與演員署名；本次核對日為 2026-12-16。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料列出官方發售日、配信開始日、配信版片長與 SODSTAR 標籤；本次核對日為 2026-12-16。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=xLLkvEESe6_&cat=19",
+      "supports": "本站來源檔保留本作的中文標題、簡介、演員關係與日期原值；本次未重新開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rHBKy4VGq5Q&cat=19",
+      "supports": "已提供的 START-656 來源簡介記錄妻子收到前男友舊照片、再與前男友密會的設定；用於比較人物關係起點。"
+    }
+  ],
+  "angle_candidates": [
+    "職場上難以親近的上司，在會餐後的私人相處中轉為主動示好。",
+    "比較同演員兩部作品：新約會開始的上司關係，與舊情重新牽動的婚姻關係。",
+    "愛撒嬌的少女心反差太色了的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是上司與部屬從職場距離走向首次約會；想看舊情介入婚姻，則可對照 START-656。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "本莊鈴",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "愛撒嬌的少女心反差太色了",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "本莊鈴｜幹練上司的初次約會",
+  "display_short_title": "本莊鈴的上司反差",
+  "title": "從職場距離到初次約會",
+  "seo_title": "START-640 本莊鈴｜上司反差與初次約會選片評析",
+  "social_title": "START-640 本莊鈴｜幹練上司的私人反差",
+  "short_review": "來源簡介以會餐後共乘計程車、上司突然親近並約定首次約會，建立職場與私人相處的反差。若想看既有婚姻受舊情牽動的設定，可比較同由本莊鈴演出的 START-656。",
+  "editorial_angle": "以人物關係的起點挑片：本作從上司與部屬的首次約會展開，START-656 則從婚姻與前男友的舊照片展開。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄上司在公司難以親近、會餐後共乘計程車時轉為親暱，兩人約定日後約會。",
+      "supports": "本作的核心差異在職場關係轉入私人約會。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-656 的來源簡介記錄已婚人物收到前男友拍攝的舊照片，之後與前男友密會。",
+      "supports": "同演員作品可按新約會與舊情介入婚姻兩種關係起點比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別記錄作品身分、日期及版本片長。",
+      "supports": "官方出品日、發售日、配信開始日與來源檔日期須分開呈現；片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不從來源宣傳語推論實際演出或成片品質。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不推定官方系列、前作或後作，也不補寫未提供的官方章節與評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想看職場上司與部屬在會餐後約定首次約會，可先查本作；想看婚姻中由前男友舊照片引發的關係，則查 START-656。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以幹練上司在職場與私人相處時的反差作為設定。",
+      "本作的人物關係從會餐後的共乘計程車與首次約會約定展開。"
+    ],
+    "audience_for": [
+      "偏好上司與部屬從職場距離轉向私人約會設定的讀者。",
+      "想按本莊鈴作品中的人物關係起點挑片的讀者。"
+    ],
+    "audience_not_for": [
+      "想找既有婚姻與前男友舊情牽動劇情的讀者；START-656 的公開設定更接近。",
+      "必須先知道官方章節安排或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 START-656 的人物關係有何不同？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "目前有沒有官方章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "一段職場關係，怎麼成為約會設定",
+      "body": "START-640 由 SODクリエイト推出，演員的本站繁中顯示名為本莊鈴，官方日文署名為本庄鈴。來源簡介先把她設定為工作幹練、在公司令人難以親近的上司；轉折發生在會餐回程共乘計程車時，她變得親暱，兩人於是約定日後約會。這部作品可辨識的重點，是部屬對上司的既有印象與私人相處之間的落差。來源以強烈詞語形容這種反差，本文只將它視為公開宣傳設定，不據此評斷實際演出。想從職場上下級如何走向首次約會挑片，這個起點比單看「OL」或絲襪等標籤更具體；標籤本身沒有交代兩人何時改變相處方式。"
+    },
+    {
+      "heading": "與本莊鈴另一部站內作品怎麼選",
+      "body": "本站已發布的同演員評析有 [START-656](/works/start-656/)。兩部都由本莊鈴演出，但來源簡介提出的是不同的人物關係：本作從公司上司與部屬的距離開始，經會餐後的共乘計程車，走向首次約會；START-656 則從已婚人物收到前男友拍攝的舊照片開始，接著描述她與前男友密會。若想找一段新約會如何從職場關係萌生，本作的前提較貼切；若想找既有婚姻受舊情牽動，則先看 START-656。這是兩份公開簡介所能支持的設定比較，不能據此判斷哪部的實際劇情或演出較好。官方系列欄未列；官方前作、後作也尚無紀錄，因此兩部只作同演員選片對照。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "SOD 官方作品頁列本作品番 START-640、官方出品日 2026-09-29，導演為ザック荒井，官方系列欄未列。FANZA 公開前端資料列官方發售日 2026-10-22、官方配信開始日 2026-09-29，FANZA 品番為 1start00640，標籤為 SODSTAR。本站來源檔日期原值也是 2026-09-29，但來源檔日期類型尚未核實；即使它與官方配信開始日同日，兩筆紀錄仍各自保留。既有官方頁資料記錄的版本片長為 147 分鐘。FANZA 記錄的配信版片長為 147 分鐘，兩筆版本紀錄數值相同。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00640)可供核對配信版資料。DVD 版片長及 DVD 商品頁尚無紀錄，不能由上述版本數字代填。"
+    },
+    {
+      "heading": "適合的選片需求與仍待補的資料",
+      "body": "偏好幹練上司在私人相處中主動示好、並以首次約會作為關係轉折的讀者，可以先查本作。若期待的是前男友重返已婚人物生活的設定，START-656 的簡介更直接。官方章節表尚無紀錄，因此不能依文案替影片劃分段落；FANZA 評價分數與評論也尚無紀錄，無法據此談口碑。演員官方 X 尚無紀錄。這些缺項影響事前可查的資訊，不構成對影片品質的判斷。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "問：為何同時看到 9 月與 10 月的日期？答：SOD 記錄的官方出品日與 FANZA 記錄的官方配信開始日均為 2026-09-29；FANZA 記錄的官方發售日為 2026-10-22。本站來源檔另有 2026-09-29 的原值，來源檔日期類型尚未核實。\n問：片長有不同版本嗎？答：既有官方頁資料記錄的版本片長與 FANZA 配信版片長都各有紀錄，數值相同；DVD 版片長尚無紀錄。\n問：可以先看評價或章節再選嗎？答：本次資料中的 FANZA 評價分數、評論與官方章節表均尚無紀錄；目前較可靠的選片依據是公開簡介中的人物關係。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查 [SOD 官方作品頁](https://sod-select.com/video/30715)與 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00640)。本次未提供 DVD 商品頁連結。本站[來源頁](https://cc18.tv/player.php?uuid=xLLkvEESe6_&cat=19)只供對照來源檔，並非片商官網；本次沒有重新開啟該頁。官方欄位由已核對的 SOD 作品頁及 FANZA 公開前端資料整理，核對日均為 2026-12-16；設定比較另依已提供的本作與 START-656 來源簡介。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "3367a4cdf8a4cc959b134909d7e7c325a88233620d84907fddd8e23c578aa326",
+    "response_sha256": "8df7bc62e14e68116fae28297dd4f7e967c0caed5210bf83c37387fd0e36aa6a",
+    "research_input_sha256": "20e9be98a6423506262ae33d38f3bb81b80a6aba78cc9bae698a7fd506a46b30",
+    "official_facts_sha256": "f081102c8ac4db85ca43676e5f3b30c153959792243269351d93b42052eaa4d9",
+    "official_listings_sha256": "1041d5f8be27e3407c156cc30a07b52a9640b08781e54d8b7ee2e10c17580cd1",
+    "related_source_ids": [
+      "START-656"
+    ]
+  }
+}

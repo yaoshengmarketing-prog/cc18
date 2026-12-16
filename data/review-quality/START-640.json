@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "START-640",
+  "review_sha256": "1165d8962268da8d7b0aab16dc4ed6d90e09101db45666b7866389365ecd1b65",
+  "selected_thesis": "本作的選片線索是上司與部屬從職場距離走向首次約會；想看舊情介入婚姻，則可對照 START-656。",
+  "title_basis": {
+    "performer": "本莊鈴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "本莊鈴",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "愛撒嬌的少女心反差太色了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "本莊鈴",
+    "presentation_feature": "愛撒嬌的少女心反差太色了",
+    "editorial_judgment": "以人物關係的起點挑片：本作從上司與部屬的首次約會展開，START-656 則從婚姻與前男友的舊照片展開。",
+    "source_keywords": [
+      "本莊鈴",
+      "愛撒嬌的少女心反差太色了",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄上司在公司難以親近、會餐後共乘計程車時轉為親暱，兩人約定日後約會。",
+      "supports": "本作的核心差異在職場關係轉入私人約會。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-656 的來源簡介記錄已婚人物收到前男友拍攝的舊照片，之後與前男友密會。",
+      "supports": "同演員作品可按新約會與舊情介入婚姻兩種關係起點比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別記錄作品身分、日期及版本片長。",
+      "supports": "官方出品日、發售日、配信開始日與來源檔日期須分開呈現；片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從來源宣傳語推論實際演出或成片品質。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不推定官方系列、前作或後作，也不補寫未提供的官方章節與評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": false,
+  "approved_at": "2026-12-15T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
