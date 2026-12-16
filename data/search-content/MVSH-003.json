@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "movie_id": "MVSH-003",
+  "generated_at": "2026-12-16T12:45:07.593Z",
+  "source_snapshot_hash": "sha256:1b6c1ce9ddd97bb5af82de3b83483641513e580fd4ccf3bedaa16e041f80647d",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看對門鄰居主動接近已婚男子、密會受妻子返家時間限制的設定，可先查本作；偏好職場關係或合租屋身分設定，則可查同演員的其他站內評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以對門鄰居與已婚男子的秘密關係作為故事前提。",
+      "妻子不在家的有限時間，是公開簡介明示的情境限制。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按鄰居關係與限時密會設定挑選結城莉乃作品的讀者。",
+      "想比較同演員在鄰里、職場與合租屋三種人物關係起點的讀者。"
+    ],
+    "not_for": [
+      "偏好從職場後輩與同事的關係開始選片的讀者；YUJ-075 的公開設定更貼近此需求。",
+      "想找女裝入住合租屋所引發的身分情境的讀者；HMN-931 的公開設定更直接。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "HMN-931",
+      "relation_type": "same_performer",
+      "reason": "同樣由結城莉乃出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "結城莉乃"
+      ],
+      "contrast_signals": [
+        "椿莉香",
+        "由良佳奈"
+      ]
+    },
+    {
+      "movie_id": "YUJ-075",
+      "relation_type": "same_performer",
+      "reason": "同樣由結城莉乃出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "結城莉乃"
+      ],
+      "contrast_signals": [
+        "被職場後輩全盤肯定",
+        "冴えないモテない女性不信の僕を全肯定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "三個日期雖然相同，各自代表什麼？",
+    "本作與結城莉乃站內其他作品怎麼選？",
+    "目前有沒有可核對的評分或章節表？"
+  ]
+}
