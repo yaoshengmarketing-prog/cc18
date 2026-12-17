@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ORECS-700",
+  "review_sha256": "7f9ec9b39f5e9849869127e6803752f74d1c12fe472d9b8bf27006624d9814c0",
+  "selected_thesis": "來源簡介為第一位參與者交代狹窄浴缸中的兩人獨處，也為兩人分別列出不同科系；第二位沒有同等具體的場景補充。讀者可據此選擇是否想看以共浴企劃為主、但人物故事資料有限的作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用來源簡介中兩位參與者的背景與場景資訊，說明這部共浴企劃能支持的選片判斷及資料界線。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "企劃片",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出兩位 22 歲、大學四年級的參與者，分屬商學部與經濟學部。",
+      "supports": "本作採兩位參與者的企劃設定，背景資料可區分兩人。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明寫第一位參與者與對方在狹窄浴缸裡兩人獨處，未為第二位提供同樣具體的場景補充。",
+      "supports": "第一位的場景前提比第二位更容易從文字辨認；不能據此推論實際片段安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日與配信開始日均為 2026-10-03，配信版片長 105 分鐘，系列為「うぶな女子大生が〇〇イケメンと混浴体験」。",
+      "supports": "分別標示日期類型、片長版本及官方系列名稱。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的譯名當作已核對的演員署名。",
+    "未推論兩位參與者的真實經歷、影片分段或實際演出。",
+    "未把系列名稱推算成前作、後作或系列固定內容。",
+    "未推測 FANZA 評分、評論或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
