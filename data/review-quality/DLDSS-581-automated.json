@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "DLDSS-581",
-  "checked_at": "2026-12-01T19:47:35.501Z",
-  "review_sha256": "71e2b04613f61a4b0cccfc52376a2b2efbacc6754fb4035602545d1ad9820765",
+  "checked_at": "2026-12-17T10:24:01.960Z",
+  "review_sha256": "b8bf126ba5e95d80007fec70186d30232afedb9c4277f3d88c94f7204a624718",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "repeated_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
@@ -18,6 +19,10 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "repeated_sentences",
+      "scope": "PASS_WITH_NOTES"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -29,10 +34,10 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
-    "repeated_sentence_groups": 0,
+    "repeated_sentence_groups": 2,
     "search_questions": 3,
     "recommendations": 2
   }
