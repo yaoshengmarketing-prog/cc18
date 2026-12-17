@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-745",
+  "review_sha256": "ef0b24ac3cc3bf5823cfd58dfea10334bc748de0dce88690a20b9d495326c6fe",
+  "selected_thesis": "本作公開簡介以約會途中反覆延長親密互動、對視與等待指令為選片線索；同演員的其他站內作品則分別突出臀部視角、接吻或褲襪造型。",
+  "title_basis": {
+    "performer": "佐藤愛瑠",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "佐藤愛瑠",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "這女孩太猛了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "佐藤愛瑠",
+    "presentation_feature": "這女孩太猛了",
+    "editorial_judgment": "以公開簡介中的約會情境和互動規則，對照同演員其他作品各自突出的題材；版本與日期資料分開標示。",
+    "source_keywords": [
+      "佐藤愛瑠",
+      "這女孩太猛了",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔簡介以約會、飯店退房前的情境、對視及等待指令組成企劃設定。",
+      "supports": "本作可按雙人約會互動挑選，但不能據此評斷實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的三部同演員作品簡介，分別突出臀部視角、接吻及褲襪多情境造型。",
+      "supports": "同演員作品之間存在可供選片的具體題材差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 核對紀錄分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期須按類型分寫，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果列出三篇佐藤愛瑠的已發布評析。",
+      "supports": "可連至 CLOT-044、HNMG-009 與 MXGS-1452 作站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "實際畫面、聲音、台詞、節奏與演出評價",
+    "未核實的片商作品頁、導演、前後作及其他版本片長",
+    "FANZA 評分、評論及官方章節安排"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
