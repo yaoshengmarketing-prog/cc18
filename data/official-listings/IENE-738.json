@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "id": "IENE-738",
+  "checked_at": "2026-12-18",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "IE NERGY！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1iene00738",
+    "checked_at": "2026-12-18"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1iene00738",
+      "checked_at": "2026-12-18",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=4408mTeZ2m&cat=19",
+      "checked_at": "2026-12-18",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-18"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-18"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HMN-002",
+      "title": "從下班邀約到新娘設定，這部該怎麼選",
+      "path": "/works/hmn-002/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "HND-615",
+      "title": "兒時玩伴、下班邀約與告別企劃怎麼選",
+      "path": "/works/hnd-615/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "HND-804",
+      "title": "告別企劃與下班邀約，麻里梨夏的兩種選片方向",
+      "path": "/works/hnd-804/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "XVSR-312",
+      "title": "從突襲檢查到憋尿訪談，怎麼選麻里梨夏這部作品",
+      "path": "/works/xvsr-312/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-18"
+  }
+}
