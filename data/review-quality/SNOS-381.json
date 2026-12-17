@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-381",
+  "review_sha256": "1ea9f93e98e97824ca0fd716741e2908650e7ddb118589491e40f59c9419963f",
+  "selected_thesis": "本作的公開設定以體貼上司帶領新人並延伸至私密照顧為選片線索；SNOS-425 則以外拍期間難以迴避的職場騷擾為衝突，兩者不宜只因同演員與職場背景就視為同類。",
+  "title_basis": {
+    "performer": "園梨音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "園梨音",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "連我的性慾都幫我處理",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "園梨音",
+    "presentation_feature": "連我的性慾都幫我處理",
+    "editorial_judgment": "用上司與新人的關係方向，區分園梨音兩部職場題材；日期及片長則按來源與版本分列。",
+    "source_keywords": [
+      "園梨音",
+      "連我的性慾都幫我處理",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文原題及本站保存的公開簡介均以體貼上司、新人研修與私密照顧為設定。",
+      "supports": "本作適合按上司主動照顧新人的人物關係挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-425 的關聯作品快照寫明外拍住宿與製作人的職場騷擾。",
+      "supports": "兩部同演員職場題材的衝突方向不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長、導演及未列系列；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型及版本呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的本站已發布評析掃描結果列出 SNOS-364 與 SNOS-425。",
+      "supports": "兩部可作為同演員的站內選片連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為配信開始日。",
+    "未依番號推定官方前後作或系列關係。",
+    "未推論實際畫面、聲音、演出表現或影片節奏。",
+    "未編造 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
