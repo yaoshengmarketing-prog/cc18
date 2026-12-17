@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SDJS-390",
-  "checked_at": "2026-11-29T03:49:03.941Z",
-  "review_sha256": "8c55e51467436373539486203c7bb1c59571e954dcb6ad1c3e4506b4b83b24d7",
+  "checked_at": "2026-12-17T17:21:03.756Z",
+  "review_sha256": "de71fa8543bdd01f159c92d97d4129162c29d02797f379e663daeae2e6cfb155",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -11,7 +11,9 @@
   "notes": [
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit",
-    "insufficient_presentation_signals"
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "incomplete_recommendation_copy"
   ],
   "findings": [
     {
@@ -26,10 +28,18 @@
     {
       "code": "insufficient_presentation_signals",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "incomplete_recommendation_copy",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
