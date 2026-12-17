@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-017",
+  "review_sha256": "c631412a6e3d5624e02b5f46de57eca6dc1380d0a1c908bb7980f398c12d9c12",
+  "selected_thesis": "本作公開簡介以酷暑房間、發汗與體液交換作為企劃核心；DSOD-067 則以下藥發生在熱瑜伽教室作為事件起點。兩者都有炎熱線索，讀者仍應按是否接受藥物與非自願設定分開選擇。",
+  "title_basis": {
+    "performer": "宍戶里帆",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宍戶里帆",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "悶熱",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "蒸れる、汗だく、滴る。濃厚体液まみれ限界性交ドキュメント",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宍戶里帆",
+    "presentation_feature": "悶熱",
+    "editorial_judgment": "用同演員作品中具體的事件起點，回答讀者看到相似發汗題材時該如何區分，並分清官方日期、來源檔日期及兩種版本片長。",
+    "source_keywords": [
+      "宍戶里帆",
+      "悶熱",
+      "蒸れる、汗だく、滴る。濃厚体液まみれ限界性交ドキュメント",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作已提供的來源簡介將無處可逃的酷暑房間、汗水與體液交換放在宣傳中心。",
+      "supports": "可將酷暑房間視為本作的選片線索，但不能據宣傳詞判斷實際演出或成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-067 的已提供來源簡介以下藥發生在熱瑜伽教室作為事件起點。",
+      "supports": "兩作雖共享炎熱、發汗線索，對藥物與非自願設定的接受程度會影響選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列官方發售日、DVD 版片長、導演與系列；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果列出四篇同演員已發布評析。",
+      "supports": "站內延伸閱讀只連向這四篇，並依各篇已提供的來源簡介說明設定差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期直接認定為官方配信開始日。",
+    "未依番號推定本作的系列前作、後作或集數。",
+    "未將宣傳簡介當作已觀看畫面的描述，也未推論表演或製作品質。",
+    "未編造 FANZA 分數、評論、官方章節或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
