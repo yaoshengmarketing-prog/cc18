@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "LULU-456",
+  "review_sha256": "e66c8447ad3597355f2f247241e0c5e53b7271d40ac3d9d5aee32030eb3d9544",
+  "selected_thesis": "本作以備考者與姊姊之間的干擾和憤怒作為衝突起點；NVH-090 的來源設定則是校園風格的群體霸凌。兩者的選片差別在人物關係與衝突來源，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "愛那あい",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "愛那あい",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "打擾了我的考試準備",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "愛那あい",
+    "presentation_feature": "打擾了我的考試準備",
+    "editorial_judgment": "依公開設定比較衝突發生於家庭內，還是校園風格的群體關係；同時分清三種日期紀錄與配信版片長。",
+    "source_keywords": [
+      "愛那あい",
+      "打擾了我的考試準備",
+      "辣妹風格",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作官方日文標題與來源簡介均將備考受擾、姊姊及憤怒列為設定要素。",
+      "supports": "以家庭內的親屬衝突說明本作的選片方向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NVH-090 的已提供來源快照記錄校園風格與群體霸凌，人物關係核對結果顯示愛那あい同樣出演。",
+      "supports": "比較兩部作品的衝突來源及讀者取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日 2026-10-06、官方配信開始日 2026-10-02，以及配信版 160 分鐘。",
+      "supports": "分別標示日期類型與片長版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演ヴァーグマン，系列欄未列；評價分數與章節表尚無紀錄。",
+      "supports": "交代可核對的製作資料及目前無法回答的問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的翻譯別名升為演員主要名稱。",
+    "未推定來源檔日期的類型，或將其併入官方配信開始日。",
+    "未推定 DVD、Blu-ray 片長、官方系列或前後作。",
+    "未根據宣傳文字推論實際畫面、聲音、演出表現或成片品質。",
+    "未補寫 FANZA 評分、評論、章節或片商作品頁網址。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
