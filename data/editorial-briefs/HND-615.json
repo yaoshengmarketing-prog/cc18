@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "HND-615",
+  "generated_at": "2026-12-17T03:12:22.367Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HND-615.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "麻里梨夏",
+    "premise": "作品以「麻里梨夏」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「麻里梨夏」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "麻里梨夏",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": []
+  },
+  "research_question": "同樣由麻里梨夏演出，本作的兒時玩伴設定，與本站另外兩部已發布評析的選片起點有何不同？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HND615",
+      "supports": "本中官方作品頁核對演員日文署名、官方發售日、DVD 版片長、導演及未列系列的狀態；官方日文標題提到兒時玩伴。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=DiitgwGqZbk&cat=19",
+      "supports": "本站來源檔記錄本作日期、演員、標籤與兒時玩伴設定；本次依已核對的來源快照使用，未重新開啟頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=12FyGZf0n7n&cat=19",
+      "supports": "已提供的關聯作品快照記錄 HMN-002 以向下班上班族搭話及到家邀約為起點。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hM3XEuiW99&cat=19",
+      "supports": "已提供的關聯作品快照記錄 HND-804 以告別、嘔吐題材及訪談安排為宣傳重點。"
+    },
+    {
+      "url": "https://honnaka.jp/actress/detail/606839",
+      "supports": "本中官方女優頁為已核對的演員資料連結；本次沒有可引用的官方 X 紀錄。"
+    }
+  ],
+  "angle_candidates": [
+    "以兒時玩伴被當作練習對象的關係，對照同演員作品中的陌生人邀約與告別企劃。",
+    "釐清官方發售日、配信開始日、來源檔日期及兩種版本片長。",
+    "依主動試探與施壓意味，說明適合及可能不適合的選片需求。"
+  ],
+  "selected_thesis": "本作公開設定的辨識點，是麻里梨夏把兒時玩伴當作練習對象，並在互動中居於主導位置；想選既有熟人關係的讀者可先看本作資料，偏好下班偶遇或告別企劃者則有不同的站內候選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "麻里梨夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "麻里梨夏與兒時玩伴的主動試探",
+  "display_short_title": "麻里梨夏的兒時玩伴設定",
+  "title": "兒時玩伴、下班邀約與告別企劃怎麼選",
+  "seo_title": "HND-615 麻里梨夏｜兒時玩伴設定選片評析",
+  "social_title": "HND-615 麻里梨夏｜兒時玩伴與同演員作品比較",
+  "short_review": "本中作品以麻里梨夏把兒時玩伴當作練習對象為設定，來源簡介帶有她主導並施壓的意味。它與下班搭話、告別企劃兩種同演員作品有不同起點，適合先按人物關係與題材界線挑選。",
+  "editorial_angle": "比較同演員三部作品的關係起點與題材界線，並分清官方日期、來源檔日期及版本片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方日文標題提到兒時玩伴；本站來源簡介寫麻里梨夏把兒時玩伴當作練習對象，並持續要求對方配合。",
+      "supports": "本作可按既有熟人關係及主導、施壓的設定挑選，但不能由文案推論實際演出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品快照記錄 HMN-002 從下班上班族的搭話與到家邀約開始；HND-804 以告別、嘔吐題材及訪談安排為宣傳重點。",
+      "supports": "三部同演員作品的選片差別在人物關係與企劃前提，不能排成成片品質高低。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "各日期與版本數字應分別標示，來源檔日期不能改稱官方配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期推定為發售日或配信開始日。",
+    "不推定官方系列、前後作、影片章節或兩種版本片長差異的原因。",
+    "不把告別企劃文案當作已核實的演員職涯狀態，也不推論成片品質或觀眾口碑。",
+    "交付前已逐項自查：正文涵蓋指定資料與缺項、站內連結有對應作品、日期和片長各標類型與版本；未觀看影片，無可進行的頁面點按檢查。"
+  ],
+  "decision_guide": {
+    "thesis": "想看兒時玩伴關係中由麻里梨夏主導試探的公開設定，可先查本作；若偏好陌生人到家邀約或告別企劃，本站另有對應評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本中官方日文標題及本站來源簡介都以兒時玩伴關係作為本作線索。",
+      "來源簡介寫麻里梨夏把兒時玩伴當作練習對象，並要求對方配合。",
+      "官方章節表尚無紀錄，無法據公開資料確認影片分段。"
+    ],
+    "audience_for": [
+      "想以兒時玩伴這種既有關係挑片，並能接受一方主導、帶有施壓意味設定的讀者。",
+      "想比較麻里梨夏在熟人關係、下班搭話與告別企劃三種不同前提的讀者。"
+    ],
+    "audience_not_for": [
+      "希望人物從陌生人搭話開始的讀者；本站 HMN-002 的公開設定更符合這個起點。",
+      "想避開施壓意味，或選片前必須先有官方章節表及 FANZA 評價資料的讀者。"
+    ],
+    "questions_answered": [
+      "本作與麻里梨夏另外兩部站內作品的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版片長有何差異？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "兒時玩伴為何是本作的選片線索",
+      "body": "HND-615 是本中推出、由麻里梨夏演出的作品；本中官方日文署名同為麻里梨夏。選片前可以先問：想看兩人原本就認識的關係，還是從一次偶然相遇開始？本中官方日文標題提到兒時玩伴，本站來源簡介則寫她想練習一句流行台詞，因而把兒時玩伴當作對象，並要求對方配合。這些文字把既有關係和她居於主導位置的互動設為前提，也帶有施壓意味。來源標籤中的「青梅竹馬」能提示人物關係，卻沒有交代完整情節；完整標籤可查作品資料區。本文只依公開文字辨認題材，不把宣傳說法當作已觀看的情節或演出評價。"
+    },
+    {
+      "heading": "和麻里梨夏的站內作品怎麼選",
+      "body": "本站目前另有兩篇已發布的同演員評析。[HMN-002](/works/hmn-002/)的來源簡介從麻里梨夏向下班上班族搭話、提出到家邀約開始，重點是相遇如何發生；本作則直接給出兒時玩伴這層既有關係。若偏好陌生人主動搭話，先查 HMN-002；若在意熟人被當作練習對象的設定，本作的公開資料更對題。[HND-804](/works/hnd-804/)的來源文案把告別企劃、嘔吐題材與粉絲及工作人員訪談放在中心，選片界線又不同。想找告別企劃並能接受其明示題材，可查 HND-804；想按人物關係挑片，則先讀本作。HND-804 文案中的告別說法不等於已核實的演員職涯狀態。這些比較只涉及公開設定，沒有替三部成片排序。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HND615)列官方發售日為 2018 年 12 月 25 日、導演為らくだ，官方系列欄未列。FANZA 公開前端資料列官方配信開始日為 2018 年 12 月 16 日。本站來源檔另記 2018 年 12 月 25 日；來源檔日期類型尚未核實，即使與官方發售日同日，也須保留為獨立紀錄。官方系列未列，前後作尚無紀錄，不能依相近番號或同演員自行排定順序。\n本中官方作品頁記錄 DVD 版 120 分鐘。\n配信版 119 分鐘，依 FANZA 公開前端資料核對；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hnd00615)可作正版選片入口。\n兩種版本的紀錄相差 1 分鐘，現有資料沒有說明差異原因，不能據此推定增刪了哪些內容。DVD 品番為 HND615，FANZA 品番為 hnd00615。"
+    },
+    {
+      "heading": "適合誰，以及還不能回答什麼",
+      "body": "想看麻里梨夏在兒時玩伴關係中主導試探，並能接受來源簡介所呈現施壓意味的讀者，可以把本作列入候選。若希望互動建立在陌生人偶遇之上，HMN-002 的下班搭話設定較貼近；若想找以訪談和告別為宣傳重點的企劃，則可比較 HND-804。想避開施壓意味的讀者，也應先依這項公開設定作取捨。官方章節表尚無紀錄，因此不能把文案拆成影片分段。FANZA 評價分數與評論尚無紀錄，無從據此描述口碑；公開資料也不足以判斷實際情節密度或呈現步調。"
+    },
+    {
+      "heading": "正版連結、出處與核對範圍",
+      "body": "本次官方資料核對日為 2026 年 12 月 17 日。可查[本中官方作品頁](https://honnaka.jp/works/detail/HND615)、[本中官方女優頁](https://honnaka.jp/actress/detail/606839)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hnd00615)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hnd615/)的網址取自本中官方作品頁購買連結；本次未開啟該 DVD 頁，也未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=DiitgwGqZbk&cat=19)供對照來源檔，並非片商官網。女優官方 X 尚無紀錄。本次沒有觀看影片內容，文中的選片判斷限於上述官方資料、已核對的來源快照及本站已發布評析。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有三筆日期？** 本中列的是官方發售日，FANZA 資料列的是官方配信開始日，本站還保留一筆日期類型尚未核實的來源檔日期；三者不能合併解讀。\n\n**兩種片長代表什麼？** 本中記錄 DVD 版 120 分鐘，FANZA 資料記錄配信版 119 分鐘。紀錄相差 1 分鐘，原因尚無紀錄。\n\n**能先看章節或評價再決定嗎？** 官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。目前較能核對的是兒時玩伴設定、版本資料，以及本站另外兩部同演員作品的題材差異。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "bcb188008af71d4f70557e5f4b72e49c1cb97403cf741abd81da15caffd46049",
+    "response_sha256": "d5657633a1df1086b2e91ebfbb51665453d0950b38f9be32719941bfdaa5fe55",
+    "research_input_sha256": "ef0d52c8d742b82b5880f1a22f7edfcc78e4a17bca29629e1e0210f83320afc7",
+    "official_facts_sha256": "3e9bda9b68001ac2a66c450eaae019d7d13bf5fbfc2745c9a7a3459d738ef4c6",
+    "official_listings_sha256": "e023e31602db58ff58da9bcc1b1c221403764fdb7b5c7736643bf3a40e870192",
+    "related_source_ids": [
+      "HND-804",
+      "HMN-002"
+    ]
+  }
+}
