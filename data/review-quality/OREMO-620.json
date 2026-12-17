@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OREMO-620",
+  "review_sha256": "2201e3e5ae5b0215eb69417f2802d362fda6eaf230d98ceb9a036ede6449cb43",
+  "selected_thesis": "本作的公開簡介以 Eさん的介紹為重點，沒有足以核對的完整故事或人物關係；適合先按人物介紹挑片，不適合需要明確劇情前提才決定的讀者。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "把來源的人物介紹、官方配信資料與尚未核實的身分說法分開，讓讀者知道這部作品能提供哪些選片線索。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以 E様為介紹重點，並用不確定語氣描述其可能是大學生。",
+      "supports": "可討論人物介紹的選片方向，但不能將宣傳說法當成真實身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列出配信開始日與配信版片長。",
+      "supports": "可明確標示日期類型及片長版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方出演者、導演、評價及章節資料尚無紀錄，系列欄未列。",
+      "supports": "目前無法建立同演員或同系列的具體作品比較，也無法提供評價或章節指引。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "Eさん的真實學籍、年齡與經歷",
+    "未經核對的演員姓名、前後作及同片商比較作品",
+    "影片畫面、聲音、台詞與觀看品質"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
