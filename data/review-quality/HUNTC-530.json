@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-530",
+  "review_sha256": "b5409fd4e8948aafd9a323d1eb5947c4e8171abec6f17ebcccff2f9b1682faa2",
+  "selected_thesis": "來源簡介真正能幫助選片的，是壓抑心意的認真女性與自由奔放友人之間的設定對照；多人互動標籤只能補充題材，不能代替人物關係。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "本音を言えない女子の",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "本音を言えない女子の…",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "本音を言えない女子の",
+    "presentation_feature": "本音を言えない女子の…",
+    "editorial_judgment": "以來源簡介中的人物對照回答選片問題，並分清官方發售、配信開始與來源檔日期，以及 DVD 和配信版的片長。",
+    "source_keywords": [
+      "本音を言えない女子の",
+      "本音を言えない女子の…",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介分別描述認真女性隱藏心意，以及友人自由奔放、看穿其想法。",
+      "supports": "作品可依人物表達意願的差異辨識，而非只依多人互動標籤挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品資料列發售日 2026-10-13、DVD 版 130 分鐘、導演まさのり及系列「本音を言えない女子の…」。",
+      "supports": "官方身分、發售日期、DVD 版本資料與系列名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2026-10-09、配信版 131 分鐘。",
+      "supports": "配信資料須與 DVD 版及來源檔日期分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員作品掃描結果為空；官方評價與章節表均尚無紀錄。",
+      "supports": "不建立同演員作品比較，也不推論評價或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷尚無核對紀錄，不從標題或角色描述推定。",
+    "沒有可核對的同系列前後作，不按品番或系列名稱推算順序。",
+    "沒有官方簡介的可引用摘錄，不把來源簡介改稱片商官方文案。",
+    "不根據宣傳文字判斷成片品質、演出或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
