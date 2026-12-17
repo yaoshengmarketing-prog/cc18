@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-951",
+  "review_sha256": "9ac8be9f95532ae4702da0fc0de089108a8d640e6cef81a898dbaf9f294d2849",
+  "selected_thesis": "本作的選片線索是夜間泳池裡的社團前輩關係；它與同演員作品的校園權力關係、紀念日企劃各有不同前提。",
+  "title_basis": {
+    "performer": "櫻若菜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻若菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "結果前輩卻露出壞笑",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "櫻若菜",
+    "presentation_feature": "結果前輩卻露出壞笑",
+    "editorial_judgment": "比較同演員三部作品的故事前提，並分清官方日期及不同版本片長。",
+    "source_keywords": [
+      "櫻若菜",
+      "結果前輩卻露出壞笑",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源標題與簡介以夜間泳池、社團前輩、泳裝及度假村為設定。",
+      "supports": "本作可按場景和前輩關係挑選；宣傳詞不足以判斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列櫻若菜的日文署名、導演、官方發售日與 DVD 版片長，系列欄未列。",
+      "supports": "作品身分、官方欄位及實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料須與官方發售日、來源檔日期及 DVD 版資料分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 IPZZ-924 與 IPZZ-984 評析均列櫻若菜演出，但公開設定分別指向校園權力關係與出道第 1000 天企劃。",
+      "supports": "同演員作品可按具體設定差異比較，不視為官方前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、表演或觀看節奏。",
+    "未將相近番號或同一演員推定為官方系列或前後作。",
+    "未將宣傳文案當作影片品質或觀眾口碑的證據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
