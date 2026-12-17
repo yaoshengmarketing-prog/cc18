@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-690",
+  "review_sha256": "13a1e1be5805acb0be8941a655d70903cea02019b719d5a47a3a7a191e1ee5b5",
+  "selected_thesis": "來源簡介提供成年大學生與經濟系大二的角色設定，標籤則指向搭訕企劃；兩者可作題材篩選，尚不足以判斷實際情節安排。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "分辨簡介提供的具體角色設定與標籤提供的題材分類，讓讀者知道選片時能確認到哪一步。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "企劃片",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介稱琴音為 20 歲、經濟學系大二，標籤列有大學生、搭訕、素人及企劃片。",
+      "supports": "成年大學生角色與企劃類型的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日為 2026-10-02、配信版片長為 31 分鐘、品番為 orecz690、廠牌為俺の素人-Z-。",
+      "supports": "帶有日期類型與版本標示的官方資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；導演、評價分數及章節表尚無紀錄；程式掃描未找到其他已發布的同演員評析頁。",
+      "supports": "系列、評價、章節及站內比較的資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把作品標題或簡介中的「琴音」認定為已核實的演員署名。",
+    "未推測官方發售日、DVD 版本、前後作或實際影片內容。",
+    "未依宣傳詞與標籤推論成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}
