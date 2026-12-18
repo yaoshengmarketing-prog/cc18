@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "RKI-772",
+  "review_sha256": "5d3de732bbf0fef4b3a3ad6cc357f8bf96bb657f2d80ecf1d93bb48a69f5866f",
+  "selected_thesis": "公開設定的重點是校園風格場景中的跟蹤、偷拍威脅與非自願情境；單看「制服」標籤，會低估讀者選片時需要留意的題材界線。",
+  "title_basis": {
+    "performer": "望月蕾",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "望月蕾",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "妳就是我們的肉便器",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "望月蕾",
+    "presentation_feature": "妳就是我們的肉便器",
+    "editorial_judgment": "以公開簡介中的威脅關係解讀題材界線，並釐清三種日期及兩個片長版本。",
+    "source_keywords": [
+      "望月蕾",
+      "妳就是我們的肉便器",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出跟蹤、偷拍蒐集威脅素材與非自願情境；來源標籤另列「制服」。",
+      "supports": "制服不能單獨概括本作設定，選片時須把脅迫題材納入考量。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROOKIE 官方作品頁列官方發售日 2026-10-13、DVD 版 130 分鐘；FANZA 公開前端資料列官方配信開始日 2026-10-09、配信版 134 分鐘。",
+      "supports": "日期須按類型、片長須按版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROOKIE 官方作品頁未列導演與系列；已提供資料沒有可核對的前後作或官方章節表。",
+      "supports": "不建立導演、系列、前後作或影片分段的推論。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析的同演員掃描結果為空；FANZA 評價分數與評論尚無紀錄。",
+      "supports": "不加入未發布的站內作品連結，也不推論口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把校園風格或制服推論為演員年齡。",
+    "不把公開文案推論為成片品質、實際表演或章節順序。",
+    "不憑番號推算系列、前後作或同演員其他作品。",
+    "不把來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
