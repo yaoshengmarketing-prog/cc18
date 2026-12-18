@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SCOP-925",
+  "review_sha256": "5471b66ce6892a5752c3ca225b3aa7ffdf64a9e29b8bb26801f40f9ff944bcbc",
+  "selected_thesis": "公開資料顯示，本作的辨識點是護士給錯藥後試圖承擔責任並要求保密；偏好明確醫療失誤情境的讀者，可據此選片，但不能由文案推論實際呈現品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "為了承擔醫療失誤的責任",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "為了承擔醫療失誤的責任",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較來源標籤與具體情境：職業、場所標籤只能指出題材範圍；誤給藥物及保密請求，才是本作公開資料中可用來取捨的設定。",
+    "source_keywords": [
+      "為了承擔醫療失誤的責任",
+      "高畫質",
+      "獨家配信",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文題名與來源檔簡介均以護士誤給藥物、道歉及保密請求建立情境。",
+      "supports": "作品有比護士職業標籤更具體的事件起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-10-13、官方配信開始日 2026-10-10、配信版片長 140 分鐘。",
+      "supports": "三項資料須依日期類型與片長版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演 K太郎；系列欄未列。提供的站內掃描結果沒有其他已發布的同演員評析。",
+      "supports": "可介紹導演，但不能建立系列、前後作或同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未替尚無紀錄的出演者補姓名或經歷。",
+    "未依番號、片商或相近題材推定系列與前後作。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推論影片畫面、聲音、表演或實際品質，也未編造 FANZA 評分與章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
