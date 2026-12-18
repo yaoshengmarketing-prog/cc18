@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "GLOBL-001",
+  "review_sha256": "5145c71389108c7f0c09fb2d3639675d54e0e097ccd9012fa5c4c2945bb1c015",
+  "selected_thesis": "來源標題提供台灣線索，簡介則集中介紹絵麗奈與 FALENO GLOBAL；公開資料尚不足以建立具體的台灣劇情或影片分段。",
+  "title_basis": {
+    "performer": "絵麗奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "絵麗奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "藝能人",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "FALENO GLOBAL",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "絵麗奈",
+    "presentation_feature": "藝能人",
+    "editorial_judgment": "分清標題的地域線索、簡介的品牌宣傳，以及官方可核對的版本資料，讓讀者知道哪些選片問題已有答案。",
+    "source_keywords": [
+      "絵麗奈",
+      "藝能人",
+      "FALENO GLOBAL",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題為「藝能人 in 台灣 繪麗奈」，來源人物關係列「絵麗奈」；官方日文作品名為「芸能人 in台湾 絵麗奈」。",
+      "supports": "以絵麗奈為人物主要名稱，並把台灣視為標題線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將作品寫成 FALENO GLOBAL 推出時以絵麗奈為主打的企劃。",
+      "supports": "以品牌與演員介紹解讀公開設定，不據宣傳讚語評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2027-01-21、官方配信開始日 2026-12-17、配信版 151 分鐘，並列導演太宰珍歩及系列 FALENO GLOBAL。",
+      "supports": "分別標示日期類型、片長版本與官方署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "程式掃描結果沒有其他已發布的同演員評析；已核對資料沒有評分、章節表或可確認的前後作。",
+      "supports": "不增列站內連結、口碑、分段或續作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把簡介對外貌與表現的宣傳讚語改寫為觀看評價。",
+    "不從「in 台灣」推定具體拍攝地點、場景順序或劇情。",
+    "不推算前後作，也不補寫未核對的同演員作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

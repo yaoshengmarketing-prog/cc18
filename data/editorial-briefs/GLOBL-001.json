@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "GLOBL-001",
+  "generated_at": "2026-12-18T02:48:07.809Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/GLOBL-001.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "藝能人",
+    "premise": "作品以「藝能人」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「藝能人」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "藝能人",
+      "in",
+      "台灣",
+      "繪麗奈"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "公開資料顯示，這部作品是以台灣為舞台的劇情，還是以絵麗奈與 FALENO GLOBAL 品牌為主的企劃？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=6faLxrBek5r&cat=19",
+      "supports": "來源標題含「in 台灣」；來源簡介以 FALENO GLOBAL 的推出及絵麗奈為宣傳重點。本文使用已提供的來源快照，本次未另開此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、導演、演員日文署名、片商與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1globl00001",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "釐清「in 台灣」標題與公開簡介各自能證明什麼。",
+    "以品牌推出與演員介紹為選片線索，避免把宣傳讚語當成觀看評價。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源標題提供台灣線索，簡介則集中介紹絵麗奈與 FALENO GLOBAL；公開資料尚不足以建立具體的台灣劇情或影片分段。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "絵麗奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "藝能人",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "FALENO GLOBAL",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "藝能人 in 台灣｜絵麗奈",
+  "display_short_title": "絵麗奈的台灣企劃",
+  "title": "從台灣標題看品牌與演員主軸",
+  "seo_title": "GLOBL-001 絵麗奈｜藝能人 in 台灣選片評析",
+  "social_title": "絵麗奈《藝能人 in 台灣》選片評析",
+  "short_review": "標題以台灣為線索，簡介以絵麗奈及 FALENO GLOBAL 的推出為重點。適合先按演員與企劃定位選片；想確認具體台灣情節的讀者，目前公開資料仍不足。",
+  "editorial_angle": "分清標題的地域線索、簡介的品牌宣傳，以及官方可核對的版本資料，讓讀者知道哪些選片問題已有答案。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題為「藝能人 in 台灣 繪麗奈」，來源人物關係列「絵麗奈」；官方日文作品名為「芸能人 in台湾 絵麗奈」。",
+      "supports": "以絵麗奈為人物主要名稱，並把台灣視為標題線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將作品寫成 FALENO GLOBAL 推出時以絵麗奈為主打的企劃。",
+      "supports": "以品牌與演員介紹解讀公開設定，不據宣傳讚語評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2027-01-21、官方配信開始日 2026-12-17、配信版 151 分鐘，並列導演太宰珍歩及系列 FALENO GLOBAL。",
+      "supports": "分別標示日期類型、片長版本與官方署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "程式掃描結果沒有其他已發布的同演員評析；已核對資料沒有評分、章節表或可確認的前後作。",
+      "supports": "不增列站內連結、口碑、分段或續作關係。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把簡介對外貌與表現的宣傳讚語改寫為觀看評價。",
+    "不從「in 台灣」推定具體拍攝地點、場景順序或劇情。",
+    "不推算前後作，也不補寫未核對的同演員作品。"
+  ],
+  "decision_guide": {
+    "thesis": "想依絵麗奈、台灣標題線索與 FALENO GLOBAL 品牌企劃挑片，可先看本作；若需要明確的台灣劇情或章節資訊，現有公開資料無法回答。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題以台灣作為作品線索。",
+      "來源簡介以絵麗奈及 FALENO GLOBAL 的推出為重點。",
+      "官方資料列出演員絵麗奈、導演太宰珍歩與系列 FALENO GLOBAL。"
+    ],
+    "audience_for": [
+      "想按絵麗奈與 FALENO GLOBAL 品牌企劃選片，並先核對官方版本資料的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "必須先確認具體台灣場景、人物關係或章節安排才選片的讀者；現有資料沒有交代這些細節。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "台灣是已核對的劇情設定嗎？",
+      "三種日期各代表什麼？",
+      "目前能核對哪個版本的片長？",
+      "本站有其他絵麗奈評析或官方評價嗎？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "台灣標題能告訴我們什麼",
+      "body": "GLOBL-001 的來源標題帶有「in 台灣」，官方日文作品名為「芸能人 in台湾 絵麗奈」。人物關係與官方出演欄使用的名稱都是絵麗奈，本文以此稱呼她。來源簡介把本作寫成 FALENO GLOBAL 推出時以她為主打的企劃，重心是品牌與演員介紹。這回答了選片前最直接的問題：公開資料確實提供台灣線索，卻沒有交代可逐項核對的台灣場景、人物關係或故事進程。想從演員和品牌定位入手，線索已足夠明確；若想找有特定台灣情節的作品，單憑標題仍無法確認。"
+    },
+    {
+      "heading": "設定與選片取捨",
+      "body": "簡介使用大量讚美絵麗奈外貌與反差形象的宣傳語。這些文字說明片商希望讀者注意的賣點，不能據此判斷成片表現。來源標籤另列演員類型及畫質等分類，但沒有補出具體故事前提。這部較適合把絵麗奈、台灣標題線索或 FALENO GLOBAL 當作優先條件的讀者；若你要先知道角色如何相識、台灣設定如何進入故事，現有簡介無法提供那種選片依據。目前本站沒有其他已發布的同演員評析頁，因此也沒有可核對設定差異的站內作品可供連結比較。"
+    },
+    {
+      "heading": "日期、版本與官方署名",
+      "body": "FANZA 已核對資料列官方發售日為 2027 年 1 月 21 日、官方配信開始日為 2026 年 12 月 17 日。本站來源檔另記 2026 年 12 月 17 日；來源檔日期類型尚未核實，即使日期與官方配信開始日相同，也須分開保留。FANZA 品番為 1globl00001，片商與系列均列 FALENO GLOBAL，導演列太宰珍歩。配信版片長為 151 分鐘，見[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1globl00001)。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄；目前沒有可核對的版本差額。官方資料或本站已發布頁均未對上本作的前後作，故前作、後作尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "「12 月 17 日就是發售日嗎？」不是。官方配信開始日是 2026 年 12 月 17 日，官方發售日是 2027 年 1 月 21 日；來源檔也記 12 月 17 日，但其日期類型尚未核實。「能和絵麗奈的本站其他作品比較嗎？」目前本站沒有其他已發布的同演員評析頁，不能憑印象補上番號或設定。「有評價或章節可參考嗎？」FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能據此寫口碑或影片分段。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "本次提供且已核對的正版外連是[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1globl00001)；片商獨立作品頁與 FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=6faLxrBek5r&cat=19)用於對照來源檔，並非片商官網，本次未另開該頁。官方欄位取自 FANZA 公開前端資料，來源檔文字取自已提供的快照；本次核對日為 2026 年 12 月 18 日。本篇沒有觀看影片內容，判斷範圍止於上述公開資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b180e3814522de3ec13c4a908e6adf5d8e32e44a9d15e2e45149993ada1e2b94",
+    "response_sha256": "56a2e268e286fabca3d4c973fb0e849f74d62d86cbe30b61d542db35e7646b1d",
+    "research_input_sha256": "82719f4c630cf0c62222a28ca23b4f47e2b805b94b2d3c5798dea4265dcfa835",
+    "official_facts_sha256": "22cbca3fe8ece2e8b18c53ed2b34af9e99e8daf71c0bed4f53b3be8b165fe63b",
+    "official_listings_sha256": "b1db5bd0838bfadf938de4e3c88d030d8842b9158c9ea92f786911cbe1387371",
+    "related_source_ids": []
+  }
+}
