@@ -37,6 +37,12 @@ const browseGroups = [
 const promoCatalog = await loadLatestAddedPromoCatalog({limit: 3});
 const performerCatalog = await loadPerformerCatalog();
 const performerCount = performerCatalog.performers.length;
+const lookupWorkIds = new Set(['MIDA-805', 'SNOS-416', 'JUL-792']);
+const lookupWorks = reviews.filter(({data}) => lookupWorkIds.has(data.id));
+const lookupPeopleIds = new Set(['cc18.tv:actor:29025', 'cc18.tv:actor:24396']);
+interface LookupPerson {stable_performer_id: string; href: string; primary_display_name: string;}
+const lookupPeople = (performerCatalog.performers as LookupPerson[])
+  .filter(({stable_performer_id}) => lookupPeopleIds.has(stable_performer_id));
 if (!Number.isInteger(performerCount) || performerCount < 1) {
   throw new Error('Homepage performer exploration requires at least one catalog performer');
 }
@@ -97,6 +103,14 @@ const structuredData = {
       </section>
     ))}
   </div>
+
+  {(lookupWorks.length > 0 || lookupPeople.length > 0) && <section class="tag-panel" aria-labelledby="home-catalog-lookups">
+    <h2 id="home-catalog-lookups">按番號或演員查資料</h2>
+    <ul>
+      {lookupWorks.map((review) => <li><a href={reviewHref(review)}>{review.data.id}</a></li>)}
+      {lookupPeople.map(({href, primary_display_name}) => <li><a href={href}>{primary_display_name}作品與人物資料</a></li>)}
+    </ul>
+  </section>}
 
   <section class="reel-section">
     <div class="section-heading">

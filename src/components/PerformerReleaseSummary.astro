@@ -1,0 +1,54 @@
+---
+interface Release {code: string; date: string;}
+interface DatedCover {source_cover: string; catalog_code: string; release_date: string; href: string;}
+interface Props {
+  summary: {
+    latest?: Release;
+    latestLead?: Release;
+    elapsedDays: number | null;
+    upcoming: Release[];
+    status?: {label?: string};
+    checkedAt?: string;
+    confirmedCovers: DatedCover[];
+    names: Array<{label: string; values: string[]}>;
+    releaseGroups: Array<{label: string; works: Array<Release & {maker?: string; series?: string; href?: string | null}>}>;
+  };
+}
+const {summary} = Astro.props;
+const {latest, latestLead, elapsedDays, upcoming, status, checkedAt, confirmedCovers, names, releaseGroups} = summary;
+---
+<section class="selection-analysis" aria-label="活動狀態與名稱對照">
+  <div class="selection-panel">
+    <h2>活動狀態</h2>
+    {status?.label && <p>{status.label}</p>}
+    {latest && <p>年表最近發行 <time datetime={latest.date}>{latest.date}</time>　{latest.code}</p>}
+    {latestLead && <p>年表最近個人作品 <time datetime={latestLead.date}>{latestLead.date}</time>　{latestLead.code}（距今 {elapsedDays} 天）</p>}
+    {upcoming.length > 0 && <><h3>已公布的後續發行</h3><ul>{upcoming.map(({date, code}) =>
+      <li><time datetime={date}>{date}</time>　{code}</li>)}</ul></>}
+    {checkedAt && <p>年表資料核對日 <time datetime={checkedAt}>{checkedAt}</time></p>}
+    <h2>名稱對照</h2>
+    <dl>{names.map(({label, values}) => <div><dt>{label}</dt><dd>{values.join('、')}</dd></div>)}</dl>
+  </div>
+  {releaseGroups.length > 0 && <div class="selection-panel">
+    <h2>依發行性質瀏覽年表</h2>
+    {releaseGroups.map(({label, works}) => {
+      const linked = works.filter(({href}) => href).length;
+      return <details>
+        <summary>{label} {works.length} 筆（本站詳細頁 {linked} 筆）</summary>
+        <ul>{works.map(({code, date, maker, series, href}) => <li>
+          <time datetime={date}>{date}</time>　{href ? <a href={href}>{code}</a> : code}
+          {maker && <>　{maker}</>}{series && <>　{series}</>}
+        </li>)}</ul>
+      </details>;
+    })}
+  </div>}
+  {confirmedCovers.length > 0 && <div class="selection-panel">
+    <h2>官方封面照一覽</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:.75rem">
+      {confirmedCovers.map((card) => <figure style="margin:0">
+        <a href={card.href}><img src={card.source_cover} alt={`${card.catalog_code} 官方封面`} loading="lazy" style="max-width:100%;height:auto" /></a>
+        <figcaption>{card.catalog_code}　<time datetime={card.release_date}>{card.release_date}</time></figcaption>
+      </figure>)}
+    </div>
+  </div>}
+</section>

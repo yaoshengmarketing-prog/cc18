@@ -9,7 +9,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <header class="page-intro search-intro">
       <p class="eyebrow">CATALOG SEARCH</p>
       <h1>從一段名字，找到同一部作品</h1>
-      <p>輸入番號、片名、演員日文名或繁中別名。中文或日文人物名稱可從一個字開始搜尋，其他查詢請輸入至少兩個字元。</p>
+      <p>輸入番號、商品識別碼、片名或演員藝名。人物名稱支援日文、羅馬拼音及繁中別名。中文或日文人物名稱可從一個字開始搜尋，其他查詢請輸入至少兩個字元。</p>
     </header>
     <form class="catalog-search" action="/search/" method="get" role="search">
       <label for="catalog-query">搜尋人物可輸入一個中文或日文字；番號、片名與題材請輸入至少兩個字元</label>
@@ -20,6 +20,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </form>
     <p id="search-status" class="search-status" aria-live="polite">正在載入作品索引…</p>
     <div id="search-results" class="catalog-search-results" hidden>
+      <nav id="search-entries" aria-label="相關目錄" hidden></nav>
       <section id="people-section" class="search-result-group" aria-labelledby="people-heading" hidden>
         <header><p class="eyebrow">PEOPLE</p><h2 id="people-heading">符合的人物 <span id="people-count"></span></h2></header>
         <div id="people-results" class="people-results"></div>
@@ -32,14 +33,21 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </section>
 </BaseLayout>
 
+<style>
+  #search-entries:not([hidden]) { display: flex; flex-wrap: wrap; gap: .75rem; }
+  #search-entries :global(a) { padding: .5rem .75rem; border: 1px solid currentColor; border-radius: .4rem; }
+</style>
+
 <script>
   import {searchCatalog} from '../../lib/catalog-search.mjs';
+  import {publicSearchMiss} from '../../lib/search-miss.mjs';
   import {performerHref} from '../../lib/performer-url.mjs';
 
   const form = document.querySelector<HTMLFormElement>('.catalog-search');
   const input = document.querySelector<HTMLInputElement>('#catalog-query');
   const status = document.querySelector<HTMLElement>('#search-status');
   const results = document.querySelector<HTMLElement>('#search-results');
+  const entries = document.querySelector<HTMLElement>('#search-entries');
   const peopleSection = document.querySelector<HTMLElement>('#people-section');
   const peopleResults = document.querySelector<HTMLElement>('#people-results');
   const peopleCount = document.querySelector<HTMLElement>('#people-count');
@@ -47,6 +55,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   const movieResults = document.querySelector<HTMLElement>('#movie-results');
   const moviesCount = document.querySelector<HTMLElement>('#movies-count');
   let index: any = null;
+  let publicPrefixes = new Set<string>();
 
   const text = (tag: string, className: string | null, value: string) => {
     const node = document.createElement(tag);
@@ -118,9 +127,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     return article;
   };
 
-  const render = (query: string) => {
-    if (!index || !results || !status || !peopleSection || !peopleResults || !peopleCount || !moviesSection || !movieResults || !moviesCount) return;
+  const render = (query: string, reportMiss = false) => {
+    if (!index || !results || !status || !entries || !peopleSection || !peopleResults || !peopleCount || !moviesSection || !movieResults || !moviesCount) return;
     const found = searchCatalog(index, query);
+    entries.replaceChildren();
+    entries.hidden = true;
     peopleResults.replaceChildren();
     movieResults.replaceChildren();
     peopleSection.hidden = true;
@@ -134,10 +145,32 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       status.textContent = '人物姓名可輸入一個中文或日文字；英文、數字及其他查詢請至少輸入兩個字元。';
       return;
     }
+    if (found.links?.length) {
+      status.textContent = '可直接前往以下頁面。';
+      for (const item of found.links) {
+        const link = document.createElement('a');
+        link.href = item.href;
+        link.textContent = item.label;
+        entries.append(link);
+      }
+      entries.hidden = false;
+      results.hidden = false;
+      return;
+    }
     status.textContent = found.people.length || found.movies.length
       ? `找到 ${found.people.length} 位人物、${found.movies.length} 部作品。`
       : `找不到「${found.query}」；可改用完整番號、演員姓名或兩字以上片段。`;
-    if (!found.people.length && !found.movies.length) return;
+    if (!found.people.length && !found.movies.length) {
+      const miss = reportMiss ? publicSearchMiss(found.query, publicPrefixes) : null;
+      if (miss) void fetch('/api/search-miss', {
+        method: 'POST',
+        body: JSON.stringify(miss),
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        keepalive: true,
+      }).catch(() => {});
+      return;
+    }
     results.hidden = false;
     if (found.people.length) {
       peopleSection.hidden = false;
@@ -164,16 +197,18 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     return response.json();
   }).then((payload) => {
     index = payload;
+    publicPrefixes = new Set<string>(payload.movies.map(({card}: any) => card.catalog_code.split('-')[0]));
     const query = queryFromUrl();
     if (input) input.value = query;
-    render(query);
+    const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+    render(query, navigation?.type === 'navigate');
   }).catch(() => { if (status) status.textContent = '作品索引暫時無法載入，請稍後再試。'; });
 
   form?.addEventListener('submit', (event) => {
     event.preventDefault();
     const query = input?.value.trim() ?? '';
     history.pushState(null, '', query ? `/search/?q=${encodeURIComponent(query)}` : '/search/');
-    render(query);
+    render(query, true);
   });
   addEventListener('popstate', () => {
     const query = queryFromUrl();

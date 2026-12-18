@@ -5,8 +5,9 @@ import {fileURLToPath} from 'node:url';
 import {loadPublishedMovieCardCatalog} from '../src/lib/movie-master.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {searchableAliasNames} from '../src/lib/catalog-search.mjs';
-import {parsePerformerStableId} from '../src/lib/performer-url.mjs';
-import {buildPerformerLocalizationMap, resolvePerformerDisplayRecord} from '../src/lib/performer-localization-policy.mjs';
+import {parsePerformerStableId, performerRouteSegment} from '../src/lib/performer-url.mjs';
+import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from '../src/lib/performer-localization-policy.mjs';
+import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {
   validateCanonicalMovieIdentity,
   validateCanonicalMovieMasterIndexEntries,
@@ -18,6 +19,10 @@ const root = resolve(import.meta.dirname, '..');
 const outputPath = resolve(root, 'data/search-index-v1.json');
 const readText = (path) => readFile(resolve(root, path), 'utf8');
 const readJson = async (path) => JSON.parse(await readText(path));
+const readOptionalJson = async (path) => {
+  try { return await readJson(path); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; return null; }
+};
 const displayOverrides = JSON.parse(await readFile(resolve(root, 'data/display-overrides.json'), 'utf8')).works ?? {};
 const clean = (value) => typeof value === 'string' && value.trim() ? value.trim() : null;
 const stableJson = (value) => `${JSON.stringify(value, null, 2)}\n`;
@@ -151,10 +156,13 @@ export async function loadSearchAuthorityBindings(movieIndex, cardCatalog, {load
 }
 
 export async function buildSearchIndex() {
-  const [movieIndexText, localizationText, taxonomyText] = await Promise.all([
+  const [movieIndexText, localizationText, taxonomyText, profiles, publicProfiles, corrections] = await Promise.all([
     readText('data/movie-master/index.json'),
     readText('data/localization/performers-zh-tw.json'),
     readText('data/taxonomy.json'),
+    readJson('data/localization/performer-profiles.json'),
+    loadPublicProfiles({root}),
+    readJson('data/search-performer-spellings.json'),
   ]);
   const movieIndex = JSON.parse(movieIndexText);
   validateSearchIndexEntries(movieIndex.entries);
@@ -163,11 +171,15 @@ export async function buildSearchIndex() {
   const taxonomy = JSON.parse(taxonomyText);
   const authorityBindings = await loadSearchAuthorityBindings(movieIndex, cardCatalog);
   const localizedById = buildSearchLocalizationMap(localization);
+  const profileById = buildPerformerProfileMap(profiles);
+  const correctionsById = Map.groupBy(corrections, ({stable_actor_id}) => stable_actor_id);
   const taxonomyLabels = new Map(taxonomy.tags.map(({id, label}) => [id, label]));
   const performerMap = new Map();
   const movies = [];
 
-  for (const {entry, master, card} of authorityBindings) {
+  const officialFacts = await Promise.all(authorityBindings.map(({entry}) =>
+    readOptionalJson(`data/official-facts/${entry.catalog_code}.json`)));
+  for (const [movieIndex, {entry, master, card}] of authorityBindings.entries()) {
     const performerIds = validateSearchMasterAuthority({entry, card, master});
     const displayPerformers = master.display.performers;
     for (const [index, performer] of displayPerformers.entries()) {
@@ -191,15 +203,33 @@ export async function buildSearchIndex() {
         searchable_aliases: searchableAliasNames(localized.aliases),
         related_movie_ids: [],
       };
+      if (!performerMap.has(stableActorId)) {
+        const profile = profileById.get(stableActorId);
+        const rows = publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? [];
+        const nameRows = rows.filter(({key}) => ['name_ja', 'name_romaji', 'name_official_zh', 'name_tw_market', 'aliases'].includes(key));
+        const existing = new Set([current.display_name, current.name_ja, current.source_name, ...current.searchable_aliases]);
+        const names = [
+          ...(profile?.name_source?.url ? [profile.name_ja, profile.name_romaji] : []),
+          ...nameRows.flatMap(({items, variants}) => [...items, ...variants].map(({text}) => text)),
+          ...(correctionsById.get(stableActorId) ?? []).map(({name}) => name),
+        ].map(clean).filter((name) => name && !existing.has(name));
+        if (names.length) current.sourced_search_names = [...new Set(names)];
+      }
       current.related_movie_ids.push(master.stable_movie_id);
       performerMap.set(stableActorId, current);
     }
 
     const topicIds = (master.derived?.canonical_topic_tag_ids ?? []).filter((id) => taxonomyLabels.has(id));
+    const facts = officialFacts[movieIndex];
+    const catalogCodes = facts?.id === entry.catalog_code && facts.fetch_status !== 'unreadable'
+      ? [...new Set((facts.catalog_codes ?? []).map(({code}) => clean(code)).filter((code) =>
+        code && /^[a-z0-9-]+$/iu.test(code) && code.toUpperCase() !== entry.catalog_code))]
+      : [];
     movies.push({
       card: {...card, canonical_topics: topicIds.map((id) => ({id, label: taxonomyLabels.get(id)}))},
       performer_ids: performerIds,
       search: {
+        ...(catalogCodes.length ? {catalog_codes: catalogCodes} : {}),
         source_title: clean(displayOverrides[master.catalog_code ?? '']?.source_title ?? displayOverrides[String(master.stable_movie_id ?? '').replace(/^cc18:/, '')]?.source_title ?? master.source?.source_title),
         source_tags: (master.source?.source_tags ?? []).map(clean).filter(Boolean),
         article_title: clean(master.titles?.article_title),
@@ -220,7 +250,8 @@ export async function buildSearchIndex() {
     related_movie_ids: [...new Set(performer.related_movie_ids)],
   })).sort((left, right) => left.display_name.localeCompare(right.display_name, 'zh-Hant')
     || left.stable_actor_id.localeCompare(right.stable_actor_id, 'en'));
-  const sourceRevision = createHash('sha256').update(movieIndexText).update(localizationText).update(taxonomyText).digest('hex');
+  const sourceRevision = createHash('sha256').update(movieIndexText).update(localizationText).update(taxonomyText)
+    .update(JSON.stringify(performers)).update(JSON.stringify(movies)).digest('hex');
 
   return {
     schema_version: '1.0.0',

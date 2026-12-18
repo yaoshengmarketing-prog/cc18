@@ -7,6 +7,10 @@ import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
 import WorkExperiment from '../../components/WorkExperiment.astro';
+import QuickCastInfo from '../../components/QuickCastInfo.astro';
+import CoverComparison from '../../components/CoverComparison.astro';
+import coverPilot from '../../../data/cover-comparison-pilot.json';
+import {editorialPanelWorkEligible, quickCastInfo} from '../../lib/batch-editorial-panels.mjs';
 import experiment from '../../../data/experiments/exp-28pages-20261213.json';
 import {workExperimentStats} from '../../lib/exp-28pages.mjs';
 import WorkPublicData from '../../components/WorkPublicData.astro';
@@ -62,6 +66,13 @@ export async function getStaticPaths() {
     params: {id: review.data.id.toLowerCase()},
     props: {
       review,
+      quickCast: quickCastInfo({
+        cast: castByWork.get(`cc18:${review.data.id}`) ?? [],
+        peopleById,
+        code: review.data.id,
+        maker: officialFactsFor(review.data.id)?.maker,
+        factsFor: officialFactsFor,
+      }),
       experimentTitle: Object.entries(experiment.workTitles).find(([id]) => id === review.data.id)?.[1],
       experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
         review, reviews, (castByWork.get(`cc18:${review.data.id}`) ?? []).map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
@@ -84,7 +95,7 @@ export async function getStaticPaths() {
     },
   }));
 }
-const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats} = Astro.props;
+const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -132,6 +143,8 @@ const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSo
 const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
+const coverComparison = editorialPanelWorkEligible(review.data.id)
+  ? coverPilot[review.data.id as keyof typeof coverPilot] : undefined;
 const showPilotBlocks = !isControlWork(review.data.id);
 const showReading = showPilotBlocks && !['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004'].includes(review.data.id);
 const publicHref = publicWorkDataHref(officialFacts, review.data);
@@ -272,6 +285,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       </figure>
     </header>
 
+    {quickCast.length > 0 && <QuickCastInfo cast={quickCast} maker={officialFacts?.maker} series={series} />}
     {experimentTitle && <WorkExperiment id={review.data.id} facts={officialFacts} stats={experimentStats} sourceDate={review.data.releaseDate.toISOString().slice(0, 10)} />}
 
     {isSelectionAnalysis && !isOriginalBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
@@ -291,6 +305,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       {review.data.ownerNote && <div class="selection-panel"><h2>站長實看短評</h2><p>{review.data.ownerNote}</p></div>}
     </section>}
 
+    {coverComparison && <CoverComparison code={review.data.id} comparison={coverComparison} />}
     <section class="work-story" aria-label={articleLabel}>
       <div class="article-body">
         <Content />

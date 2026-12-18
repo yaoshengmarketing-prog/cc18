@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {DatabaseSync} from 'node:sqlite';
+import {onRequestPost} from '../functions/api/search-miss.js';
+import {publicSearchMiss} from '../src/lib/search-miss.mjs';
 import {buildSearchIndex} from '../scripts/build-search-index.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {
@@ -156,6 +159,79 @@ test('unsearchable aliases are excluded and blank, short and missing queries hav
   for (const query of ['音', '星', 'ね', 'ミ']) assert.equal(classifySearchQuery(query).performerOnly, true, query);
   assert.deepEqual(searchCatalog(index, '完全不存在的查詢').movies, []);
   assert.deepEqual(searchCatalog(index, '<script>alert(1)</script>').people, []);
+});
+
+test('GSC queries return the intended first destination and leave excluded works absent', async () => {
+  const index = await buildSearchIndex();
+  const fixture = await readFile(new URL('./fixtures/gsc-query-20261218.csv', import.meta.url), 'utf8');
+  const rows = fixture.trim().split(/\r?\n/u).slice(1).map((line) => line.split(','));
+  let related = 0;
+  for (const [query, expected] of rows) {
+    const found = searchCatalog(index, query);
+    if (query === '角色扮演 a片' || query === '半中半外') {
+      assert.deepEqual(found.movies, searchCatalog(index, query.split(' ')[0]).movies, query);
+      assert.ok(found.movies.length, query);
+      related++;
+      continue;
+    }
+    const first = found.links?.[0]?.href ?? found.people[0]?.stable_actor_id ?? found.movies[0]?.card.catalog_code ?? '';
+    assert.equal(first, expected, query);
+    if (expected) related++;
+  }
+  assert.ok(related >= 15);
+});
+
+test('sourced names, search-only spellings and official product identifiers preserve stable identity', async () => {
+  const index = await buildSearchIndex();
+  for (const [query, id] of [
+    ['逢沢みゆ', 29025], ['Miyu Aizawa', 29025], ['逢澤美羽', 29025],
+    ['白峰ミウ', 25900], ['天川そら', 24396], ['渚愛果', 29300],
+  ]) {
+    assert.equal(searchCatalog(index, query).people[0]?.stable_actor_id, `cc18.tv:actor:${id}`, query);
+  }
+  for (const query of ['DVMM00457', 'DVMM-457 女優']) {
+    assert.equal(searchCatalog(index, query).movies[0]?.card.catalog_code, 'DVMM-457', query);
+  }
+  assert.equal(searchCatalog(index, 'DVMM0000457').movies.length, 0);
+});
+
+test('zero-result telemetry increments only anonymous aggregates in the optional store', async () => {
+  const db = new DatabaseSync(':memory:');
+  try {
+    db.exec(await readFile(new URL('../cloudflare/search-misses.sql', import.meta.url), 'utf8'));
+    const env = {
+      SEARCH_MISS_ENABLED: '1',
+      SEARCH_STATS: {
+        prepare: (sql) => ({bind: (...params) => ({run: () => db.prepare(sql).run(...params)})}),
+      },
+      ASSETS: {fetch: (request) => Promise.resolve(new Response(null, {
+        status: new URL(request.url).pathname === '/prefixes/dvmm/' ? 200 : 404,
+      }))},
+    };
+    const origin = 'https://jav.com.tw';
+    const send = (payload, configuration = env) => onRequestPost({
+      env: configuration,
+      request: new Request(`${origin}/api/search-miss`, {method: 'POST', headers: {Origin: origin}, body: JSON.stringify(payload)}),
+    });
+    const prefixes = new Set(['DVMM']);
+    const catalog = publicSearchMiss('ＤＶＭＭ 999 女優', prefixes);
+    const other = publicSearchMiss('private@example.com', prefixes);
+    assert.deepEqual(catalog, {type: 'catalog', key: 'DVMM-999'});
+    assert.deepEqual(other, {type: 'other', key: ''});
+    assert.equal((await send(catalog, {})).status, 204);
+    assert.equal((await send(catalog)).status, 204);
+    await send(catalog);
+    await send(other);
+    await send({type: 'catalog', key: 'EMP-12345'});
+    await send({type: 'other', key: 'private@example.com'});
+    await send({type: 'catalog', key: 'DVMM-999', ip: '192.0.2.1'});
+    assert.deepEqual(db.prepare('SELECT query_key, result_count, miss_count FROM search_misses ORDER BY query_key').all()
+      .map(({query_key, result_count, miss_count}) => [query_key, result_count, miss_count]), [
+      ['', 0, 1], ['DVMM-999', 0, 2],
+    ]);
+  } finally {
+    db.close();
+  }
 });
 
 test('build-time search index is deterministic and current on disk', async () => {
