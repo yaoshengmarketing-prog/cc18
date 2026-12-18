@@ -12,11 +12,15 @@ interface Props {
     checkedAt?: string;
     confirmedCovers: DatedCover[];
     names: Array<{label: string; values: string[]}>;
-    releaseGroups: Array<{label: string; works: Array<Release & {maker?: string; series?: string; href?: string | null}>}>;
+    releaseGroups: Array<{
+      label: string; total: number; linked: number;
+      recent: Array<Release & {maker?: string; series?: string; href?: string | null}>;
+    }>;
+    fullCatalogHref: string;
   };
 }
 const {summary} = Astro.props;
-const {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, status, checkedAt, confirmedCovers, names, releaseGroups} = summary;
+const {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, status, checkedAt, confirmedCovers, names, releaseGroups, fullCatalogHref} = summary;
 ---
 <section class="selection-analysis" aria-label="活動狀態與名稱對照">
   <div class="selection-panel">
@@ -25,7 +29,7 @@ const {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, status, che
     {latestPublicEvent && <p>最近公開的活動紀錄 <time datetime={latestPublicEvent.date}>{latestPublicEvent.date}</time>　{latestPublicEvent.text}</p>}
     {latest && <p>年表最近發行 <time datetime={latest.date}>{latest.date}</time>　{latest.code}</p>}
     {latestLead && <p>年表最近個人作品 <time datetime={latestLead.date}>{latestLead.date}</time>　{latestLead.code}（距今 {elapsedDays} 天）</p>}
-    {upcoming.length > 0 && <><h3>已公布的後續發行</h3><ul>{upcoming.map(({date, code}) =>
+    {upcoming.length > 0 && <><h3>已公布的後續發行（{upcoming.length} 筆）</h3><ul>{upcoming.slice(0, 8).map(({date, code}) =>
       <li><time datetime={date}>{date}</time>　{code}</li>)}</ul></>}
     {checkedAt && <p>年表資料核對日 <time datetime={checkedAt}>{checkedAt}</time></p>}
     <h2>名稱對照</h2>
@@ -33,16 +37,16 @@ const {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, status, che
   </div>
   {releaseGroups.length > 0 && <div class="selection-panel">
     <h2>依發行性質瀏覽年表</h2>
-    {releaseGroups.map(({label, works}) => {
-      const linked = works.filter(({href}) => href).length;
-      return <details>
-        <summary>{label} {works.length} 筆（本站詳細頁 {linked} 筆）</summary>
-        <ul>{works.map(({code, date, maker, series, href}) => <li>
+    {releaseGroups.map(({label, total, linked, recent}) => (
+      <details>
+        <summary>{label} {total} 筆（本站詳細頁 {linked} 筆）</summary>
+        <ul>{recent.map(({code, date, maker, series, href}) => <li>
           <time datetime={date}>{date}</time>　{href ? <a href={href}>{code}</a> : code}
           {maker && <>　{maker}</>}{series && <>　{series}</>}
         </li>)}</ul>
-      </details>;
-    })}
+      </details>
+    ))}
+    <p><a href={fullCatalogHref}>查看完整作品目錄</a></p>
   </div>}
   {confirmedCovers.length > 0 && <div class="selection-panel">
     <h2>官方封面照一覽</h2>

@@ -100,11 +100,19 @@ export function performerReleaseSummary(performer, publicProfile, today, officia
     ['lead', '個人作品'], ['costar', '共同出演'], ['multi', '多人出演'], ['compilation', '合集收錄'], ['reissue', '重新發行'],
   ]);
   const publicCodes = new Set(onSite);
-  const releaseGroups = [...kindLabels].map(([kind, label]) => ({
-    label,
-    works: released.filter((work) => work.kind === kind).map(({code, date, maker, series}) => ({
-      code, date, maker, series, href: publicCodes.has(code) ? `/works/${code.toLowerCase()}/` : null,
-    })),
-  })).filter(({works}) => works.length);
-  return {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, checkedAt, status, confirmedCovers, names, releaseGroups};
+  const releaseGroups = [...kindLabels].map(([kind, label]) => {
+    const works = released.filter((work) => work.kind === kind);
+    return {
+      label,
+      total: works.length,
+      linked: works.filter(({code}) => publicCodes.has(code)).length,
+      recent: works.slice(0, 5).map(({code, date, maker, series}) => ({
+        code, date, maker, series, href: publicCodes.has(code) ? `/works/${code.toLowerCase()}/` : null,
+      })),
+    };
+  }).filter(({total}) => total);
+  return {
+    latest, latestLead, latestPublicEvent, elapsedDays, upcoming, checkedAt, status,
+    confirmedCovers, names, releaseGroups, fullCatalogHref: `${performer.href}works/`,
+  };
 }
