@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "id": "AVSA-460",
+  "generated_at": "2026-12-18T12:45:27.455Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/AVSA-460.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "セレブリティファック",
+    "premise": "作品以「セレブリティファック」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「セレブリティファック」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "セレブリティファック",
+      "名媛FUCK",
+      "辻井穗乃果"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "辻井穗乃果這部單人名媛穿搭企劃，與本站已發布的同演員作品有什麼可核對的選片差異？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、演員日文署名、導演與系列；核對日為 2026-12-18。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=avsa00460",
+      "supports": "本作 FANZA 配信版商品連結；核對日為 2026-12-18。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eATs_tzMBf4&cat=19",
+      "supports": "本作來源檔的名媛、穿搭設定與原始日期；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=BvNA8RwvFcB&cat=19",
+      "supports": "AARM-366 來源簡介的五人、單一主題設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=pdW4cWbyB9O&cat=19",
+      "supports": "AARM-370 來源簡介的五人企劃設定。"
+    }
+  ],
+  "angle_candidates": [
+    "單人名媛穿搭與同演員五人主題企劃的選片差異",
+    "三種日期紀錄與配信版資料如何分開讀",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開設定集中在辻井穗乃果一人的名媛形象與穿著衣服的安排；本站兩部同演員評析則都是五人、單一成人主題企劃。先按演員是否為唯一主角及題材重心選片，比從宣傳讚語推測成片表現更有根據。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "辻井穗乃果",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "セレブリティファック",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "series",
+      "value": "セレブリティファック！",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "AVSA-460 辻井穗乃果｜名媛穿搭企劃",
+  "display_short_title": "辻井穗乃果的名媛穿搭",
+  "title": "單人名媛設定，與五人主題企劃怎麼選",
+  "seo_title": "AVSA-460 辻井穗乃果｜名媛穿搭選片評析",
+  "social_title": "AVSA-460 辻井穗乃果｜名媛穿搭企劃",
+  "short_review": "來源簡介以辻井穗乃果一人的名媛形象與穿著衣服的設定為重點。想看單一演員的造型主題，可先查本作；想看多人參與同一成人主題，則可比較本站的 AARM-366 與 AARM-370。",
+  "editorial_angle": "以單人造型主題對照同演員的五人企劃，說明可事前核對的題材差異、日期類型及配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以名媛形象、長身外觀與穿著衣服的設定為重點，演員關係僅列辻井穗乃果。",
+      "supports": "本作適合優先按單一演員與穿搭主題挑選的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "AARM-366 與 AARM-370 的來源簡介均列五位女性參與，各自集中於一項成人主題。",
+      "supports": "兩部可作為同演員的多人主題企劃對照，不能據此推論三部的實際呈現品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日為 2026-10-13、官方配信開始日為 2026-10-10，配信版片長為 122 分鐘；來源檔另記 2026-10-10。",
+      "supports": "官方日期須按類型分列，來源檔日期類型尚未核實，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演大志道、系列「セレブリティファック！」；本次資料未提供官方章節表、評價分數或可核對的系列前後作。",
+      "supports": "可列官方署名與系列名稱，其餘項目須標示尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源宣傳的身形讚語寫成演出或成片品質評價。",
+    "未推定系列集數、前後作、DVD 版本、章節安排或 FANZA 口碑。",
+    "未描述未觀看的畫面、聲音、台詞與節奏。"
+  ],
+  "decision_guide": {
+    "thesis": "想看辻井穗乃果一人的名媛穿搭設定，可先查本作；想看她參與五人單一成人主題企劃，可比較 AARM-366 與 AARM-370。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介將名媛形象與穿著衣服的安排放在本作中心。",
+      "本站兩部同演員評析對應的作品均為五人主題企劃。"
+    ],
+    "audience_for": [
+      "想以辻井穗乃果為單一演員主角，並偏好名媛穿搭設定的讀者。",
+      "想先核對官方日期、配信版資料，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "想找五位演員共同參與單一成人主題的讀者；本站的 AARM-366、AARM-370 更符合這項條件。",
+      "必須先知道官方章節安排或 FANZA 評價分數才會選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與本站同演員其他作品的設定差在哪？",
+      "官方發售日、配信開始日與來源檔日期應如何區分？",
+      "目前有哪些已核對的版本、評價與正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從名媛穿搭設定認識本作",
+      "body": "AVSA-460 由 AVS collector’s 推出，本站來源人物關係記為辻井穗乃果，官方日文署名為辻井ほのか。來源簡介把名媛形象、修長外觀及穿著衣服的安排放在中心；這些是公開文案提供的選片線索，不是對實際演出或畫面的觀察。若想找一部以她一人及特定穿搭設定為主的作品，本作的題材方向明確。來源標籤中的外觀與畫質分類可作輔助，但單看標籤，無法辨認文案強調的名媛設定。"
+    },
+    {
+      "heading": "與同演員已發布評析怎麼選",
+      "body": "本站另有兩篇已發布的同演員評析：[AARM-366](/works/aarm-366/)與[AARM-370](/works/aarm-370/)。依各自來源簡介，兩部都是五位女性參與、圍繞單一成人主題的企劃；本作則以辻井穗乃果一人與名媛穿搭為辨識重點。想按單一演員及造型設定挑片，可先查本作；想看多人共同參與同一主題，則先查前述兩頁。這項比較只說明事前可確認的企劃設定，不能用來判斷哪部的成片品質較好。官方系列名稱為「セレブリティファック！」；可核對的同系列前作、後作與官方集數尚無紀錄，因此不依番號推定順序。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本作的官方發售日為 2026 年 10 月 13 日，官方配信開始日為 2026 年 10 月 10 日。本站來源檔日期另記 2026 年 10 月 10 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也須保留為獨立紀錄。配信版片長為 122 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄。FANZA 品番為 avsa00460，官方資料列導演大志道、系列「セレブリティファック！」及標籤／廠牌 AVSCollector’s。官方章節表尚無紀錄，不能據此劃分影片段落。"
+    },
+    {
+      "heading": "適合誰，以及資料還答不了什麼",
+      "body": "本作適合希望從辻井穗乃果的站內作品中挑選單人名媛穿搭題材的讀者；來源簡介已把人物形象與服裝安排說清楚。若偏好五人同題材企劃，AARM-366 或 AARM-370 的來源設定更貼近需求。若選片一定要先比較官方章節，或依 FANZA 評價分數與評論判斷，目前這些資料尚無紀錄，無法給出可靠答案。女優官方 X 也尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何有兩個不同日期？答：2026 年 10 月 13 日是官方發售日；2026 年 10 月 10 日是官方配信開始日。本站來源檔也記 2026 年 10 月 10 日，但來源檔日期類型尚未核實，不能把它改標為配信日。\n問：各版本片長都一樣嗎？答：目前只核對到配信版片長；DVD 與 Blu-ray 版片長尚無紀錄，無法比較版本差異。\n問：有官方評價或章節表嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "正版商品連結為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=avsa00460)，配信版片長為 122 分鐘。\n本次提供的資料沒有可列出的片商作品頁或 FANZA DVD 商品連結；[本站來源頁](https://cc18.tv/player.php?uuid=eATs_tzMBf4&cat=19)僅供核對來源檔，並非片商官網。官方日期、版本及署名依 FANZA 商品資料與公開前端資料核對，核對日為 2026 年 12 月 18 日。本文沒有觀看影片內容；以上選片判斷限於公開簡介、官方欄位與本站已發布的同演員評析。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6d8e39ca8fe7f5e5b03fbaf568aac772a9bcac87b0bbe5c70e2ed31d7a51a5b3",
+    "response_sha256": "75c811bd8fd7a08750fc38454adbbaf0e703b0bea84d8cabe5e0991f7d4bc89c",
+    "research_input_sha256": "30a536d5863ebc07f555d7cdda707a51a14742e3c080eb8e48ca88535f6401d3",
+    "official_facts_sha256": "3df1655245a8c9470ff359735562d8ffff7c161b1f93096e6df4be7c99c383fc",
+    "official_listings_sha256": "46c60240d6afdb611d680e4a659e3a39a51ca13f5bda463eb1ecf0170edc6498",
+    "related_source_ids": [
+      "AARM-370",
+      "AARM-366"
+    ]
+  }
+}

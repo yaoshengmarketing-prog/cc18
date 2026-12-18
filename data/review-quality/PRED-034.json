@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PRED-034",
+  "review_sha256": "471c46b86398ec865f57279f41136e8b373204e3e53bbd1198e37be023ab1801",
+  "selected_thesis": "本作公開簡介以有坂深雪的四種情境為選片線索；本站另兩篇同演員評析則各有明確的人物關係前提。",
+  "title_basis": {
+    "performer": "有坂深雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有坂深雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "窈窕正妹痙攣絕頂",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有坂深雪",
+    "presentation_feature": "窈窕正妹痙攣絕頂",
+    "editorial_judgment": "從公開簡介辨認多情境企劃，並以本站已發布的同演員評析比較人物關係前提。",
+    "source_keywords": [
+      "有坂深雪",
+      "窈窕正妹痙攣絕頂",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出四種情境，並將作品稱為有坂深雪的專屬第二彈。",
+      "supports": "可介紹本作的企劃重點；「第二彈」只作宣傳說法，不據此指定前作或建立官方系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方頁列 DVD 版 150 分鐘；FANZA 已核對資料列配信版 153 分鐘。",
+      "supports": "兩種版本須分開標示，差額為 3 分鐘，不能據此推論內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 HND-611 以兒時玩伴關係為前提；SDMUA-040 以表妹暑假重逢為前提。",
+      "supports": "同演員比較可落在人物關係與多情境企劃的選擇差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源簡介的「專屬第二彈」推定為已核實的官方系列、前作或後作。",
+    "不由片長差額推論增刪了哪些內容。",
+    "不補寫觀看畫面、聲音、台詞、演出表現或官方評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
