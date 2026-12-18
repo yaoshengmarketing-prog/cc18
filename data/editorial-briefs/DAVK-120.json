@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "DAVK-120",
+  "generated_at": "2026-12-18T15:45:58.433Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DAVK-120.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "瞧不起大人的傲慢辣妹",
+    "premise": "作品以「瞧不起大人的傲慢辣妹」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「瞧不起大人的傲慢辣妹」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "瞧不起大人的傲慢辣妹",
+      "瞳孔放大絕頂",
+      "哭著求饒的抖M完全墮落",
+      "讓蔑視中年大叔",
+      "亂交",
+      "辣妹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "辣妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "亂交"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "妄想族"
+    ]
+  },
+  "research_question": "公開資料能否說明本作的選片重點，並確認它是否有可接續比較的同演員或同系列作品？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-18 已核對官方發售日、配信開始日、配信版片長、片商、導演與品番。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=davk00120",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=4Gj3zy8uXeP&cat=19",
+      "supports": "本站來源檔對應連結；本次未另開啟頁面，設定依已提供的來源快照整理。"
+    }
+  ],
+  "angle_candidates": [
+    "從嚴格教養背景與反叛動機，辨認這場聚會的故事前提。",
+    "分清官方日期與配信版資料，避免把來源檔日期當成已核實的發行類型。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介提供的選片線索，是一名金髮辣妹帶著反叛姿態赴約，與聚會中多人互動設定形成的衝突；現有資料不足以建立同演員或同系列比較。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "瞧不起大人的傲慢辣妹",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "辣妹風格",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "金髮辣妹的反叛與聚會設定",
+  "display_short_title": "金髮辣妹的聚會設定",
+  "title": "從反叛背景看聚會設定的取捨",
+  "seo_title": "DAVK-120｜金髮辣妹的反叛與聚會設定",
+  "social_title": "DAVK-120 金髮辣妹的聚會設定",
+  "short_review": "來源簡介以嚴格教養後的反叛、金髮辣妹的傲慢態度，以及受邀參與多人聚會串起設定。適合先看人物動機再挑題材的讀者；若會避開帶有羞辱與施壓意味的成人情境，則可略過。",
+  "editorial_angle": "區分來源簡介的人物前提與成人題材標籤，並把三種日期及已核實的配信版資料分開呈現。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源快照的簡介寫到嚴格教養、反叛、金髮造型及受邀參與多人聚會。",
+      "supports": "本作可按人物動機與聚會前提選片；這些是文案設定，不是對實際演出的判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分別列出官方發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演 YAIBA，系列欄未列；演員署名尚無紀錄。",
+      "supports": "不建立官方系列、前後作或同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他已發布的同演員評析頁。",
+      "supports": "不加入未核對的站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名、人物經歷與官方女優 X 尚無紀錄，未由來源標題或印象補寫。",
+    "片商作品頁、官方完整簡介、DVD 版資料及官方章節表尚無紀錄，未推定版本或影片分段。",
+    "未依宣傳文案判斷實際演出、畫面、聲音或成片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想看帶有反叛背景與多人聚會前提的成人作品，可由來源簡介辨認本作；對羞辱及施壓情境有所顧慮的讀者，應先留意題材界線。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以嚴格教養後的反叛，解釋金髮辣妹赴約時的傲慢態度。",
+      "來源標籤指出辣妹、制服及多人情境；人物動機仍須看簡介。"
+    ],
+    "audience_for": [
+      "想按金髮辣妹的人物態度、反叛背景與多人聚會前提挑片的讀者。",
+      "希望在選片前分清官方配信資料與來源檔日期的讀者。"
+    ],
+    "audience_not_for": [
+      "會避開羞辱、言語貶抑或施壓意味成人情境的讀者。",
+      "需要官方章節表或已記錄的觀眾評價才決定是否選片的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "目前能確認哪個版本的片長？",
+      "有沒有可核對的同演員評析、官方系列、章節或評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看人物前提",
+      "body": "DAVK-120 由同人AV倶楽部/妄想族推出。來源快照的簡介設定一名金髮辣妹：她在嚴格教養的背景下形成反叛態度，接受邀請來到多人聚會，起初仍以言語表達對在場男性的不滿。這讓本作的選片線索不只停在「辣妹」或「制服」標籤，還包括她為何赴約，以及傲慢態度與聚會安排之間的衝突。這是來源文案所述的故事前提；片商官方完整簡介尚無紀錄，不能據此推論實際演出效果。官方演員署名尚無紀錄，來源人物關係也未列姓名，因此本文不補演員名稱或個人經歷。"
+    },
+    {
+      "heading": "能怎麼比較與取捨",
+      "body": "來源標籤指出辣妹、制服與多人情境，簡介則進一步交代嚴格教養、反叛及受邀赴約的動機。若只想按服裝或題材標籤篩選，標籤已提供入口；若在意人物為何進入這場聚會，簡介才有較具體的依據。這是同一作品兩類公開資料的資訊差異，並非兩部影片的品質比較。目前本站沒有其他已發布的同演員評析頁，演員身分也尚無紀錄，故沒有可核對的同演員作品可供選片對照。官方系列欄未列；前作、後作均尚無紀錄，不用品番推算關係。"
+    },
+    {
+      "heading": "適合誰，以及題材界線",
+      "body": "本作較適合想先理解金髮辣妹反叛背景，再決定是否選擇多人聚會題材的讀者。來源簡介也包含言語貶抑、抗拒與施壓意味的設定；會避開這類成人情境的讀者，可能不適合選這部。文案中的人物反應是宣傳敘述，不能用來確認實際情節如何呈現，也不能據此評斷成片品質。官方章節表尚無紀錄，因此無法按段落安排選片。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 10 月 13 日，官方配信開始日為 2026 年 10 月 10 日。本站來源檔日期原值另為 2026 年 10 月 10 日；來源檔日期類型尚未核實，即使與官方配信開始日同日，也須分開保留。FANZA 品番為 davk00120，導演列 YAIBA；官方系列欄未列，標籤或レーベル尚無紀錄。配信版片長為 162 分鐘。DVD 版及 Blu-ray 版片長尚無紀錄，不能由配信版數字代填。"
+    },
+    {
+      "heading": "正版連結、評價與資料範圍",
+      "body": "已提供的正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=davk00120)。片商作品頁網址及 FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=4Gj3zy8uXeP&cat=19)只用來標示來源檔對應位置，不是片商官網，本次亦未另開啟該頁。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑。官方欄位依 2026 年 12 月 18 日已核對的 FANZA 公開前端資料整理；設定依題附來源快照整理。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何會看到三個日期？答：官方發售日是 2026 年 10 月 13 日，官方配信開始日是 2026 年 10 月 10 日；本站來源檔也記 2026 年 10 月 10 日，但來源檔日期類型尚未核實，不能因同日就改標為配信開始日。\n問：能與本站同演員作品怎麼選？答：目前本站沒有其他已發布的同演員評析頁，且本作演員姓名尚無紀錄，現階段無法建立可靠對照；可先依本作簡介中的反叛背景與聚會前提判斷。\n問：有評價或章節可參考嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄；目前能確認的是公開設定及配信版資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "e72fd69a308aec1b57cacbe6eb94a1cc0fbf812f9d6e671016ce7da4261c26f5",
+    "response_sha256": "28c8f7724f9b4fdd37a266cc77648da622842559f9f7a127b705273cd6d647e9",
+    "research_input_sha256": "42848ac67c3865780b8fe4a1c1d84fdd05edec91a61eb248e9f368174ac22c6c",
+    "official_facts_sha256": "336cbbb55b3d3b1d103d6c8b2a8114fb00538d724a5565f62ef73099769e5843",
+    "official_listings_sha256": "684f84789286a2d6b234b551d1e232de6a38ae2556a3c2bca95476db52f21113",
+    "related_source_ids": []
+  }
+}
