@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MKON-152",
+  "review_sha256": "7aba0a62c28591bc7dbe0d3dfc922d3a612ba10ede85465d432158c3a048f055",
+  "selected_thesis": "本作以新村晶為訪談對象，選片依據是對演員本人的訪談企劃有興趣；想找明確戀愛故事或回顧型精選，本站另有設定更貼近需求的作品。",
+  "title_basis": {
+    "performer": "新村晶",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新村晶",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "AV女優 ○○とは",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "AV女優 ○○とは？",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新村晶",
+    "presentation_feature": "AV女優 ○○とは",
+    "editorial_judgment": "以訪談形式作為選片分界，對照同演員已發布評析中的戀愛劇與精選輯。",
+    "source_keywords": [
+      "新村晶",
+      "AV女優 ○○とは",
+      "AV女優 ○○とは？",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱將對新村晶進行訪談，官方系列名為「AV女優 ○○とは？」。",
+      "supports": "本作可按演員訪談企劃辨識，但簡介不足以推論訪談內容或影片章節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-119 的來源簡介寫美容院相遇與一年限定交往；MILK-308 的來源簡介寫十週年紀念精選。",
+      "supports": "三部同演員作品分別提供訪談、戀愛故事與回顧精選的選片入口。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-18 已核對的 FANZA 資料列出兩種日期類型、配信版片長、導演及系列；評價與章節尚無紀錄。",
+      "supports": "可交代官方版本資料，同時保留尚無紀錄的欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案對演員知名度與「真面目」的形容當作已證實的人物經歷。",
+    "未推論訪談問答、影片分段、表演效果或觀看品質。",
+    "未以番號或同系列關係推定前後作，也未補寫評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
