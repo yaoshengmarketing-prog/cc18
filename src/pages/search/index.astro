@@ -18,9 +18,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <button type="submit">搜尋</button>
       </div>
     </form>
+    <p><a href="/compare/">比較兩個番號或商品識別碼</a></p>
     <p id="search-status" class="search-status" aria-live="polite">正在載入作品索引…</p>
     <div id="search-results" class="catalog-search-results" hidden>
       <nav id="search-entries" aria-label="相關目錄" hidden></nav>
+      <section id="search-code-help" class="search-result-group" aria-label="番號查詢提示" hidden></section>
       <section id="people-section" class="search-result-group" aria-labelledby="people-heading" hidden>
         <header><p class="eyebrow">PEOPLE</p><h2 id="people-heading">符合的人物 <span id="people-count"></span></h2></header>
         <div id="people-results" class="people-results"></div>
@@ -39,7 +41,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 </style>
 
 <script>
-  import {searchCatalog} from '../../lib/catalog-search.mjs';
+  import {catalogMissSuggestions, searchCatalog} from '../../lib/catalog-search.mjs';
   import {publicSearchMiss} from '../../lib/search-miss.mjs';
   import {performerHref} from '../../lib/performer-url.mjs';
 
@@ -48,6 +50,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   const status = document.querySelector<HTMLElement>('#search-status');
   const results = document.querySelector<HTMLElement>('#search-results');
   const entries = document.querySelector<HTMLElement>('#search-entries');
+  const codeHelp = document.querySelector<HTMLElement>('#search-code-help');
   const peopleSection = document.querySelector<HTMLElement>('#people-section');
   const peopleResults = document.querySelector<HTMLElement>('#people-results');
   const peopleCount = document.querySelector<HTMLElement>('#people-count');
@@ -132,6 +135,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     const found = searchCatalog(index, query);
     entries.replaceChildren();
     entries.hidden = true;
+    codeHelp?.replaceChildren();
+    if (codeHelp) codeHelp.hidden = true;
     peopleResults.replaceChildren();
     movieResults.replaceChildren();
     peopleSection.hidden = true;
@@ -161,6 +166,28 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       ? `找到 ${found.people.length} 位人物、${found.movies.length} 部作品。`
       : `找不到「${found.query}」；可改用完整番號、演員姓名或兩字以上片段。`;
     if (!found.people.length && !found.movies.length) {
+      const suggestions = catalogMissSuggestions(index, found.query);
+      if (suggestions && codeHelp) {
+        status.textContent = `「${suggestions.code}」看起來是番號。本站目前沒有這部作品的頁面。`;
+        codeHelp.append(text('p', null, '請核對原始番號，可試無連字號、空格或官方商品識別碼。也可用已知的演員姓名或系列名稱查找。'));
+        for (const [label, cards] of [['同前綴的收錄作品', suggestions.samePrefix], ['字母相近且數字相同的收錄作品', suggestions.similarCodes]] as const) {
+          if (!cards.length) continue;
+          const list = document.createElement('ul');
+          for (const card of cards) {
+            const item = document.createElement('li');
+            const link = document.createElement('a');
+            link.href = card.href;
+            link.textContent = card.catalog_code;
+            item.append(link);
+            if (card.performers.length) item.append(`　${card.performers.join('、')}`);
+            if (card.date_source === 'official_release' && card.release_date) item.append(`　${card.release_date}`);
+            list.append(item);
+          }
+          codeHelp.append(text('h2', null, label), list);
+        }
+        codeHelp.hidden = false;
+        results.hidden = false;
+      }
       const miss = reportMiss ? publicSearchMiss(found.query, publicPrefixes) : null;
       if (miss) void fetch('/api/search-miss', {
         method: 'POST',

@@ -8,6 +8,8 @@ import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
 import WorkExperiment from '../../components/WorkExperiment.astro';
 import QuickCastInfo from '../../components/QuickCastInfo.astro';
+import WorkReleaseDetails from '../../components/WorkReleaseDetails.astro';
+import {loadPublicReleaseData} from '../../lib/public-release-data.mjs';
 import CoverComparison from '../../components/CoverComparison.astro';
 import coverPilot from '../../../data/cover-comparison-pilot.json';
 import {editorialPanelWorkEligible, quickCastInfo} from '../../lib/batch-editorial-panels.mjs';
@@ -52,7 +54,7 @@ interface OrderedSeriesRecord {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
@@ -60,6 +62,7 @@ export async function getStaticPaths() {
     loadAggregateCatalog(),
     loadPublicWorkProfiles(),
     loadPublicProfiles(),
+    loadPublicReleaseData(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
@@ -68,6 +71,7 @@ export async function getStaticPaths() {
     params: {id: review.data.id.toLowerCase()},
     props: {
       review,
+      releaseData: editorialPanelWorkEligible(review.data.id) ? releases.get(review.data.id) : undefined,
       quickCast: quickCastInfo({
         cast: castByWork.get(`cc18:${review.data.id}`) ?? [],
         peopleById,
@@ -98,7 +102,7 @@ export async function getStaticPaths() {
     },
   }));
 }
-const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast} = Astro.props;
+const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -112,6 +116,7 @@ const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_rela
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
 const isLayoutPilot = layoutPilotIds.has(review.data.id);
+const releaseLayoutPilot = Boolean(releaseData && ['DVMM-457', 'MMPB-144', 'MVSH-006', 'DAM-067', 'MVG-171'].includes(review.data.id));
 const isOriginalBestAnswerTrial = trialIds.has(review.data.id);
 const isBestAnswerTrial = isOriginalBestAnswerTrial || isLayoutPilot;
 const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
@@ -290,6 +295,8 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
 
     {quickCast.length > 0 && <QuickCastInfo cast={quickCast} maker={officialFacts?.maker} series={series} />}
     {experimentTitle && <WorkExperiment id={review.data.id} facts={officialFacts} stats={experimentStats} sourceDate={review.data.releaseDate.toISOString().slice(0, 10)} />}
+    {releaseLayoutPilot && workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
+    {releaseData && (releaseLayoutPilot || releaseData.related.length > 0 || releaseData.compilation) && <WorkReleaseDetails work={releaseData} showVersions={releaseLayoutPilot} />}
 
     {isSelectionAnalysis && !isOriginalBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
       <div class="selection-panel">
@@ -339,7 +346,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
-    {workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
+    {!releaseLayoutPilot && workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
 
     <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
@@ -364,9 +371,23 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <p class="eyebrow">SUPPLEMENT</p>
         <h2>選片資料評分{showTotalScore && `：${totalScore.toFixed(1)} / 10`}</h2>
         <p>這是依公開資料做的選片資訊評分，不代表觀看品質，也不用來排列作品好不好看。<a href="/method/">查看評分公式</a></p>
+        {releaseLayoutPilot && <p>本站資料包含 {releaseData.performerIds.length} 位可對應人物、{releaseData.editions} 種已知版本及 {releaseData.sources.length} 個來源。{releaseData.series && <>官方系列 {releaseData.series}。</>}</p>}
         <dl>{scoreFields.map(([label, weight, item]) => <div><dt>{label}（{Math.round(weight * 100)}%）</dt><dd><strong>{item.score} / 10</strong>　{item.reason}</dd></div>)}</dl>
       </div>
     </section>}
+    {releaseData?.changes.length > 0 && <section class="selection-analysis" aria-label="公開資料異動紀錄">
+      <div class="selection-panel">
+        <h2>公開資料異動紀錄</h2>
+        <p>自本站保存的官方資料快照起記錄，日期為資料核對日。</p>
+        <ul>{releaseData.changes.map(({observed, label, detail, source}: {observed: string; label: string; detail: string; source: string}) => <li>
+          <time datetime={observed}>{observed}</time>　{label}。{detail}<br />
+          <small style="overflow-wrap:anywhere">來源　{source}</small>
+        </li>)}</ul>
+      </div>
+    </section>}
+    {releaseLayoutPilot && releaseData.codes.some(({code}: {code: string}) => code.toUpperCase() !== review.data.id) && <p>
+      <a class="button" href={`/compare/?a=${encodeURIComponent(review.data.id)}`}>比較官方商品識別碼</a>
+    </p>}
   </article>
 </BaseLayout>
 

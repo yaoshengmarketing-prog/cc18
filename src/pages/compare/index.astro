@@ -1,0 +1,113 @@
+---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="番號與版本比較" description="輸入兩個番號或官方商品識別碼，核對作品版本、發行資料與合集關係。" adult={true}>
+  <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '番號與版本比較', href: '/compare/'}]} />
+  <section class="compare-page">
+    <header class="page-intro">
+      <h1>番號與版本比較</h1>
+      <p>輸入兩個番號或官方商品識別碼，查詢作品、版本與合集關係。</p>
+    </header>
+    <form action="/compare/" method="get" data-compare>
+      <label>第一個識別碼 <input name="a" required maxlength="40" placeholder="例如 DVMM-457" /></label>
+      <label>第二個識別碼 <input name="b" required maxlength="40" placeholder="例如 dvmm00457" /></label>
+      <button class="button" type="submit">比較作品</button>
+    </form>
+    <h2 id="compare-status" role="status"></h2>
+    <p id="compare-explanation" hidden></p>
+    <dl id="compare-results" aria-label="作品資料逐欄對照" hidden></dl>
+  </section>
+</BaseLayout>
+
+<style>
+  .compare-page { width: min(var(--content), 960px); margin-inline: auto; }
+  .compare-page .page-intro { width: 100%; margin-inline: 0; }
+  form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 1rem; align-items: end; }
+  label { display: grid; gap: .4rem; font-weight: 650; min-width: 0; }
+  input { min-width: 0; width: 100%; padding: .65rem; border: 1px solid #68686f; border-radius: .3rem; font: inherit; }
+  #compare-results :global(.compare-row) { display: grid; grid-template-columns: 8rem 1fr 1fr; gap: .8rem; padding: .8rem 0; border-block-start: 1px solid #d7d7df; }
+  #compare-results :global(dt) { font-weight: 650; }
+  #compare-results :global(dd) { min-width: 0; margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 600px) {
+    form { grid-template-columns: 1fr; }
+    #compare-results :global(.compare-row) { grid-template-columns: 1fr 1fr; }
+    #compare-results :global(dt) { grid-column: 1 / -1; }
+  }
+</style>
+
+<script>
+  import {compareCatalogWorks} from '../../lib/work-comparison.mjs';
+
+  const form = document.querySelector<HTMLFormElement>('[data-compare]')!;
+  const status = document.querySelector<HTMLElement>('#compare-status')!;
+  const explanation = document.querySelector<HTMLElement>('#compare-explanation')!;
+  const results = document.querySelector<HTMLElement>('#compare-results')!;
+  const first = form.elements.namedItem('a') as HTMLInputElement;
+  const second = form.elements.namedItem('b') as HTMLInputElement;
+  let catalogRequest: Promise<any> | undefined;
+  let renderId = 0;
+
+  async function render() {
+    const id = ++renderId;
+    const a = first.value;
+    const b = second.value;
+    explanation.hidden = true;
+    results.hidden = true;
+    results.replaceChildren();
+    status.textContent = '';
+    if (!a.trim() || !b.trim()) return;
+    status.textContent = '正在載入比較資料…';
+    try {
+      catalogRequest ??= fetch('/compare/catalog.json').then((response) => {
+        if (!response.ok) throw new Error('Catalog unavailable');
+        return response.json();
+      }).catch((error) => { catalogRequest = undefined; throw error; });
+      const catalog = await catalogRequest;
+      if (id !== renderId) return;
+      const {verdict, explanation: detail, left, right} = compareCatalogWorks(catalog, a, b);
+      status.textContent = verdict;
+      explanation.textContent = detail;
+      explanation.hidden = false;
+      const fields = new Map<string, [string?, string?]>();
+      for (const [position, work] of [left, right].entries()) {
+        for (const [name, value] of work?.fields ?? []) {
+          if (!fields.has(name)) fields.set(name, []);
+          fields.get(name)![position] = value;
+        }
+      }
+      for (const [name, values] of fields) {
+        const row = document.createElement('div');
+        row.className = 'compare-row';
+        const term = document.createElement('dt');
+        term.textContent = name;
+        row.append(term);
+        for (const [position, input] of [a, b].entries()) {
+          const cell = document.createElement('dd');
+          cell.setAttribute('aria-label', input);
+          cell.textContent = values[position] ?? '—';
+          row.append(cell);
+        }
+        results.append(row);
+      }
+      results.hidden = !fields.size;
+    } catch {
+      if (id === renderId) status.textContent = '比較資料暫時無法載入，請再試一次。';
+    }
+  }
+
+  function restore() {
+    const params = new URLSearchParams(location.search);
+    first.value = (params.get('a') ?? '').slice(0, first.maxLength);
+    second.value = (params.get('b') ?? '').slice(0, second.maxLength);
+    void render();
+  }
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    history.pushState(null, '', `/compare/?${new URLSearchParams({a: first.value.trim(), b: second.value.trim()})}`);
+    void render();
+  });
+  addEventListener('popstate', restore);
+  restore();
+</script>

@@ -1,0 +1,44 @@
+---
+// @ts-nocheck
+const {work, showVersions} = Astro.props;
+const values = [
+  ['DVD 發售日', work.dvdDate],
+  ['數位上架日期', work.distribution],
+  ['DVD 片長', work.dvdRuntime && `${work.dvdRuntime} 分鐘`],
+  ['數位版片長', work.streamingRuntime && `${work.streamingRuntime} 分鐘`],
+  ['官方畫質標示', work.resolution.join('、')],
+  ['正式重新發行', work.reissue ? '官方資料已標示' : null],
+].filter(([, value]) => value);
+const otherCodes = work.codes.filter(({code}) => code.toUpperCase() !== work.code);
+const fanza = otherCodes.find(({version}) => version === 'FANZA 品番');
+---
+{showVersions && values.length > 0 && <section class="selection-analysis" aria-label="正式版本資料">
+  <div class="selection-panel">
+    <h2>正式版本資料</h2>
+    <dl>{values.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+    {work.dvdRuntime && work.streamingRuntime && work.dvdRuntime !== work.streamingRuntime && <p>兩版片長相差 {Math.abs(work.dvdRuntime - work.streamingRuntime)} 分鐘。</p>}
+  </div>
+</section>}
+{showVersions && otherCodes.length > 0 && <section class="selection-analysis" aria-label="其他官方商品識別碼">
+  <div class="selection-panel">
+    <h2>其他官方商品識別碼</h2>
+    <dl>{otherCodes.map(({version, code}) => <div><dt>{version}</dt><dd>{code}</dd></div>)}</dl>
+    {work.distribution && fanza && <details><summary>{fanza.code} 對應哪部作品？</summary>
+      <p>本站官方商品資料將 {fanza.code} 對應到 {work.code}，配信開始日為 {work.distribution}。</p>
+    </details>}
+  </div>
+</section>}
+{(work.related.length > 0 || work.compilation) && <section class="selection-analysis" aria-label="合集與原始作品對照">
+  <div class="selection-panel">
+    <h2>合集與原始作品對照</h2>
+    {work.compilation && <p>官方發行資料標示為合集。本站已核對 {work.related.length} 部原始作品。
+      {work.publicationTotal != null && work.publicationTotal >= work.related.length && <> 官方列出 {work.publicationTotal} 部，其中 {work.publicationTotal - work.related.length} 部尚未對應到本站作品。</>}</p>}
+    <ul>{work.related.map(({kind, code, href, date, performers, maker, title, source, editions}) => <li>
+      {kind} <a href={href}>{code}</a>{date && <>　<time datetime={date}>{date}</time></>}
+      {maker && <>　{maker}</>}{performers.length > 0 && <>　{performers.join('、')}</>}
+      {title && title !== work.title && <>　<span lang="ja">{title}</span></>}
+      {editions > 0 && <>　{editions} 種已知發行版本</>}
+      <br /><small style="overflow-wrap:anywhere">對照資料來源　{source}</small>
+    </li>)}</ul>
+  </div>
+</section>}

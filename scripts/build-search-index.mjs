@@ -208,12 +208,16 @@ export async function buildSearchIndex() {
         const rows = publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? [];
         const nameRows = rows.filter(({key}) => ['name_ja', 'name_romaji', 'name_official_zh', 'name_tw_market', 'aliases'].includes(key));
         const existing = new Set([current.display_name, current.name_ja, current.source_name, ...current.searchable_aliases]);
-        const names = [
+        const sourcedNames = [
           ...(profile?.name_source?.url ? [profile.name_ja, profile.name_romaji] : []),
-          ...nameRows.flatMap(({items, variants}) => [...items, ...variants].map(({text}) => text)),
-          ...(correctionsById.get(stableActorId) ?? []).map(({name}) => name),
+          ...nameRows.flatMap(({items, variants}) => [...items, ...variants]
+            .filter(({source}) => source?.url).map(({text}) => text)),
         ].map(clean).filter((name) => name && !existing.has(name));
-        if (names.length) current.sourced_search_names = [...new Set(names)];
+        const tentativeNames = (correctionsById.get(stableActorId) ?? []).map(({name}) => clean(name)).filter(Boolean);
+        const legacyNames = [...new Set([...sourcedNames, ...tentativeNames])];
+        if (legacyNames.length) current.sourced_search_names = legacyNames;
+        if (sourcedNames.length) current.partial_search_names = [...new Set(sourcedNames)];
+        if (tentativeNames.length) current.exact_search_names = [...new Set(tentativeNames)];
       }
       current.related_movie_ids.push(master.stable_movie_id);
       performerMap.set(stableActorId, current);

@@ -6,7 +6,11 @@ import {onRequestPost} from '../functions/api/search-miss.js';
 import {publicSearchMiss} from '../src/lib/search-miss.mjs';
 import {buildSearchIndex} from '../scripts/build-search-index.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
+import {compareCatalogWorks} from '../src/lib/work-comparison.mjs';
+import {compilationRelations, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
+import {retainOfficialReleaseHistory} from '../src/lib/official-release-history.mjs';
 import {
+  catalogMissSuggestions,
   classifySearchQuery,
   compactSearchText,
   normalizeCatalogCode,
@@ -50,16 +54,76 @@ test('a CC18 source tag finds its published work even without a canonical mappin
   assert.ok(bban.search.source_tags.includes('女同性戀'));
 });
 
-test('all approved performer names, aliases and partials resolve to one actor and related published work', async () => {
+test('approved performer names and partials find the intended actor once and find related work', async () => {
   const index = await buildSearchIndex();
   for (const [actorId, {movie, queries}] of expectedPeople) {
     for (const query of queries) {
       const result = searchCatalog(index, query);
-      assert.deepEqual(result.people.map(({stable_actor_id: id}) => id), [actorId], query);
+      assert.equal(result.people.filter(({stable_actor_id: id}) => id === actorId).length, 1, query);
+      assert.equal(new Set(result.people.map(({stable_actor_id: id}) => id)).size, result.people.length, query);
       assert.ok(result.movies.some(({card}) => card.stable_movie_id === movie), query);
       assert.equal(new Set(result.movies.map(({card}) => card.stable_movie_id)).size, result.movies.length, query);
     }
   }
+});
+
+test('sourced partial names are searchable and tentative spellings require exact matches', async () => {
+  const index = await buildSearchIndex();
+  for (const [query, id] of [['白峰ミ', 25900], ['逢沢み', 29025], ['Miyu', 29025]]) {
+    assert.ok(searchCatalog(index, query).people.some(({stable_actor_id}) => stable_actor_id === `cc18.tv:actor:${id}`), query);
+  }
+  assert.ok(searchCatalog(index, '渚愛果').people.some(({stable_actor_id}) => stable_actor_id === 'cc18.tv:actor:29300'));
+  assert.ok(searchCatalog(index, '愛果').people.every(({stable_actor_id}) => stable_actor_id !== 'cc18.tv:actor:29300'));
+  const miss = catalogMissSuggestions(index, 'DANDYA-045 女優');
+  const published = new Set(index.movies.map(({card}) => card.catalog_code));
+  assert.equal(miss.known, false);
+  assert.ok([...miss.samePrefix, ...miss.similarCodes].every(({catalog_code}) => published.has(catalog_code)));
+  assert.equal(catalogMissSuggestions(index, 'DVMM00457').code, 'DVMM-457');
+});
+
+test('official identifiers and directed compilation evidence determine comparison verdicts', () => {
+  const original = {code: 'EX-101', title: '原題一', maker: '片商', performerIds: ['p1'], standalone: true,
+    codes: [{code: 'ex00101'}], primarySource: 'https://example.com/101',
+    includedIn: [{value: ['EX-150'], source_url: 'https://example.com/included-list'}]};
+  const compilation = {code: 'EX-150', codes: [], compilation: true, includedIn: [], performers: []};
+  const separate = {...original, code: 'EX-102', title: '原題二', codes: [], performerIds: ['p2'],
+    primarySource: 'https://example.com/102', includedIn: []};
+  const uncertain = {...separate, code: 'EX-103', performerIds: ['p1']};
+  const works = [original, compilation, separate, uncertain];
+  const evidence = compilationRelations(works);
+  assert.deepEqual(evidence.get('EX-101').map(({code}) => code), ['EX-150']);
+  assert.deepEqual(evidence.get('EX-150').map(({code}) => code), ['EX-101']);
+  assert.equal(evidence.has('EX-102'), false);
+  const catalog = works.map((work) => ({...work, related: evidence.get(work.code) ?? []}));
+  assert.equal(compareCatalogWorks(catalog, 'ex 101', 'EX00101').verdict, '已確認同一作品不同版本');
+  assert.equal(compareCatalogWorks(catalog, 'ex101', 'EX-101').verdict, '資料不足無法判斷');
+  assert.equal(compareCatalogWorks(catalog, 'EX-101', 'EX-150').verdict, '存在合集與原始作品關係');
+  assert.equal(compareCatalogWorks(catalog, 'EX-101', 'EX-102').verdict, '已確認不同作品');
+  assert.equal(compareCatalogWorks(catalog, 'EX-101', 'EX-103').verdict, '資料不足無法判斷');
+  assert.equal(compareCatalogWorks(catalog, 'EX-101', 'EX-999').verdict, '資料不足無法判斷');
+});
+
+test('official history logs evidence changes but not refreshes, outages or changes of source', () => {
+  const source = {url: 'https://example.com/title'};
+  const original = {id: 'EX-101', checked_at: '2026-11-01', fetch_status: 'read',
+    title_ja: '原題 １', sources: [source], performers_ja: ['演員一'], runtimes: [],
+    dates: [{type: 'official_release', label: '發售日', value: '2027-01-05', source: 0}]};
+  const unchanged = {...original, title_ja: '原題 1', checked_at: '2026-11-02'};
+  assert.equal(retainOfficialReleaseHistory(original, unchanged).release_history, undefined);
+  const revised = {...unchanged, dates: [{...original.dates[0], value: '2027-01-12'}]};
+  assert.equal(retainOfficialReleaseHistory(original, revised).release_history[0].label, '發行日期異動');
+  assert.equal(retainOfficialReleaseHistory(original, {...revised, fetch_status: 'unreadable'}).release_history, undefined);
+  assert.equal(retainOfficialReleaseHistory(original, {...revised, sources: [{url: 'https://example.com/other'}]}).release_history, undefined);
+});
+
+test('series history separates already released entries from official future release dates', () => {
+  const records = ['2026-09-01', '2026-09-03', '2026-09-03', '2026-09-11', '2027-01-04']
+    .map((releaseDate, index) => ({code: `EX-${index}`, releaseDate}));
+  const summary = releaseSeriesSummary(records, '2026-12-18');
+  assert.equal(summary.first.releaseDate, '2026-09-01');
+  assert.equal(summary.latest.releaseDate, '2026-09-11');
+  assert.equal(summary.next.releaseDate, '2027-01-04');
+  assert.equal(summary.median, 5);
 });
 
 test('SNOS-345 search keeps source and localized performer names on one actor and approved short title', async () => {

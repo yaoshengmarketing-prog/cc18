@@ -39,6 +39,7 @@ const nameParts = [japaneseName, data.identity.ruby, data.identity.romaji].filte
     </div>
   </header>
 
+  <slot name="release-statistics" />
   <section><h2>{pickCountWord}部入門推薦</h2><ol class="recommendations">{data.picks.map((pick) => <li><h3>{pick.slot}</h3><p>{workHref(pick.code) ? <a href={workHref(pick.code)}>{pick.code}　<span lang="ja">{pick.title_ja}</span></a> : <>{pick.code}　<span lang="ja">{pick.title_ja}</span> <small>本站尚未收錄，可複製番號查詢</small></>}</p><p>{pick.date} · {pick.maker}</p><p>{pick.why}</p><p>適合：{pick.fit}</p></li>)}</ol></section>
 
   <section class="filmography" data-filmography><h2>可搜尋的作品年表</h2>
@@ -51,6 +52,7 @@ const nameParts = [japaneseName, data.identity.ruby, data.identity.romaji].filte
   {performer.public_works.length > 0 && <section><h2>本站作品</h2><div class="card-grid movie-card-grid">{performer.public_works.map((card) => <MovieCardV1 card={card} />)}</div></section>}
 
   <section><h2>名字與經歷時間軸</h2><ol>{data.career.map((event) => <li><time datetime={event.date}>{formatDate(event.date, event.date_precision)}</time>　{event.text}{sourceRefs(event.source_ids).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</li>)}</ol></section>
+  <slot name="collaborations" />
   <section><h2>常見問題</h2>{data.faq.map((item) => <div><h3>{item.q}</h3><p>{item.a}</p></div>)}</section>
   <section><h2>認識她</h2>
     {data.about.notes.map((note) => <p>{note.text}{sourceRefs(note.source_ids).map((ref) => <sup><a href={`#source-${ref.id}`}>[{ref.number}]</a></sup>)}</p>)}

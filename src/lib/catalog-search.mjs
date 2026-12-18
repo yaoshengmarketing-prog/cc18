@@ -53,13 +53,16 @@ const matchName = (person, query) => {
     ['name_ja', person.name_ja, 3],
     ['source_name', person.source_name, 2],
     ...(person.searchable_aliases ?? []).map((name) => ['searchable_alias', name, 1]),
-    ...(person.sourced_search_names ?? []).map((name) => ['sourced_search_name', name, 1]),
+    ...(person.partial_search_names ?? []).map((name) => ['sourced_search_name', name, 1]),
+    ...(person.exact_search_names ?? person.sourced_search_names ?? [])
+      .map((name) => ['exact_search_name', name, 1]),
   ].filter(([, name]) => Boolean(name));
   const normalizedQuery = compactSearchText(query);
   let best = null;
   for (const [field, name, fieldPriority] of names) {
     const normalizedName = compactSearchText(name);
-    const allowsPartial = field !== 'sourced_search_name';
+    const allowsPartial = field !== 'exact_search_name'
+      && (field !== 'sourced_search_name' || [...normalizedQuery].length > 1);
     const kind = normalizedName === normalizedQuery ? 'exact'
       : allowsPartial && normalizedName.startsWith(normalizedQuery) ? 'prefix'
         : allowsPartial && normalizedName.includes(normalizedQuery) ? 'partial'
@@ -151,4 +154,24 @@ export function searchCatalog(index, rawQuery) {
     || left.card.catalog_code.localeCompare(right.card.catalog_code, 'en'));
 
   return {query, valid: true, reason: null, performerOnly, links, people, movies};
+}
+
+export function catalogMissSuggestions(index, value) {
+  const match = /^([a-z]+)[ -]?(\d+)$/u.exec(stripSearchSuffix(value));
+  if (!match) return null;
+  const [, prefix, digits] = match;
+  const normalized = prefix + digits;
+  const samePrefix = [];
+  const similarCodes = [];
+  for (const {card, search} of index.movies ?? []) {
+    if ([card.catalog_code, ...(search.catalog_codes ?? [])].some((code) =>
+      normalizeCatalogCode(code) === normalized)) return {code: card.catalog_code, known: true, samePrefix: [], similarCodes: []};
+    const [candidatePrefix, candidateDigits] = card.catalog_code.toLowerCase().split('-');
+    if (candidatePrefix === prefix) samePrefix.push(card);
+    else if (candidateDigits === digits && candidatePrefix.length === prefix.length
+      && [...prefix].filter((letter, position) => candidatePrefix[position] !== letter).length === 1) similarCodes.push(card);
+  }
+  samePrefix.sort((left, right) => Math.abs(Number(left.catalog_code.split('-')[1]) - Number(digits))
+    - Math.abs(Number(right.catalog_code.split('-')[1]) - Number(digits)));
+  return {code: `${prefix.toUpperCase()}-${digits}`, known: false, samePrefix: samePrefix.slice(0, 5), similarCodes: similarCodes.slice(0, 5)};
 }
