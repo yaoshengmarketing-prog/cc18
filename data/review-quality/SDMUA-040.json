@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SDMUA-040",
+  "review_sha256": "9cce295e724f76c6502005a8fdcf6f5b1b42f615f851f93420f5d48b8373e4c5",
+  "selected_thesis": "來源簡介以暑假返鄉、與表妹重逢及隨後形成的親密關係為主軸；只看一般內容標籤，無法辨認這個故事前提。",
+  "title_basis": {
+    "performer": "有坂深雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有坂深雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有坂深雪",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以返鄉重逢和親屬關係辨認題材，並分開說明官方日期、配信版片長與來源檔紀錄。",
+    "source_keywords": [
+      "有坂深雪",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄暑假返鄉、與表妹深雪久別重逢，並發展出親密關係。",
+      "supports": "本作可按明確的人物關係與重逢前提選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤主要列成人內容、演員類型與畫質資訊，沒有交代返鄉重逢的前提。",
+      "supports": "只看標籤不足以辨認本作的故事設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期應按類型分述，片長應標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、表演或節奏。",
+    "未把番號相近的作品推定為前後作，也未補造同演員作品。",
+    "未推論 FANZA 評分、評論、章節或其他版本片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
