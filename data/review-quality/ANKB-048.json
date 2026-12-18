@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ANKB-048",
+  "review_sha256": "db17abfc723f1f21a268b30e0542cc2399ebb7f10edbbe1b6606b5d066e558b9",
+  "selected_thesis": "來源簡介同時提出姊妹共同參與的混浴旅行與各自的場景；想按群體互動設定選片的讀者，應先看前者是否符合需求，但不能由文案推論實際呈現品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "顏射",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "顏射",
+    "presentation_feature": "溫泉場景",
+    "editorial_judgment": "以同一份簡介中的共同混浴與各自場景作具體取捨，並分列已核對的官方日期與配信版資料。",
+    "source_keywords": [
+      "顏射",
+      "溫泉場景",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定兩名姊妹前往溫泉旅館，提到共同混浴情境，也提到兩人各自的場景。",
+      "supports": "可比較兩種設定對選片需求的意義，但不能判斷實際畫面比例或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "正文須按日期類型及片長版本分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演竹ちゃん、片商 LOVEま○こ/妄想族；系列未列，出演者姓名未取得。",
+      "supports": "可交代製作資料，但不能建立演員時間軸或官方系列前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「姊妹」設定當成已核實的出演者姓名或真實親屬關係。",
+    "未推論場景順序、篇幅、表演、拍攝方式或影片品質。",
+    "未以相近番號推定系列或前後作，也未補造評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
