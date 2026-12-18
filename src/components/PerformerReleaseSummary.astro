@@ -5,6 +5,7 @@ interface Props {
   summary: {
     latest?: Release;
     latestLead?: Release;
+    latestPublicEvent?: {date: string; text: string};
     elapsedDays: number | null;
     upcoming: Release[];
     status?: {label?: string};
@@ -15,12 +16,13 @@ interface Props {
   };
 }
 const {summary} = Astro.props;
-const {latest, latestLead, elapsedDays, upcoming, status, checkedAt, confirmedCovers, names, releaseGroups} = summary;
+const {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, status, checkedAt, confirmedCovers, names, releaseGroups} = summary;
 ---
 <section class="selection-analysis" aria-label="活動狀態與名稱對照">
   <div class="selection-panel">
     <h2>活動狀態</h2>
     {status?.label && <p>{status.label}</p>}
+    {latestPublicEvent && <p>最近公開的活動紀錄 <time datetime={latestPublicEvent.date}>{latestPublicEvent.date}</time>　{latestPublicEvent.text}</p>}
     {latest && <p>年表最近發行 <time datetime={latest.date}>{latest.date}</time>　{latest.code}</p>}
     {latestLead && <p>年表最近個人作品 <time datetime={latestLead.date}>{latestLead.date}</time>　{latestLead.code}（距今 {elapsedDays} 天）</p>}
     {upcoming.length > 0 && <><h3>已公布的後續發行</h3><ul>{upcoming.map(({date, code}) =>

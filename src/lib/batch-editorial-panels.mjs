@@ -15,14 +15,16 @@ export const editorialPanelPerformerEligible = (performer) =>
   && !experiment.actresses.includes(performer.route_segment)
   && !Object.hasOwn(experiment.controls, performer.href);
 
-export function quickCastInfo({cast, peopleById, code, maker, factsFor}) {
+export function quickCastInfo({cast, peopleById, publicProfiles, code, maker, factsFor}) {
   if (!editorialPanelWorkEligible(code)) return [];
   return cast.flatMap(({stable_performer_id: id}) => {
     const person = peopleById.get(id);
     if (!person) return [];
     const profile = person.profile;
-    const japanese = person.name_ja ?? profile?.name_ja ?? person.encyclopedia?.identity.name_ja;
-    const romaji = profile?.name_romaji ?? person.encyclopedia?.identity.romaji;
+    const publicRows = publicProfiles.get(person.route_segment)?.rows ?? [];
+    const publicName = (field) => publicRows.find(({key}) => key === field)?.items[0]?.text;
+    const japanese = person.name_ja ?? profile?.name_ja ?? person.encyclopedia?.identity.name_ja ?? publicName('name_ja');
+    const romaji = profile?.name_romaji ?? person.encyclopedia?.identity.romaji ?? publicName('name_romaji');
     const aliases = (person.searchable_aliases ?? [])
       .filter(({type, verification_status}) => type === 'VERIFIED_TW_MARKET_NAME' && verification_status === 'VERIFIED_TW_MARKET')
       .map(({name}) => name);
@@ -71,7 +73,7 @@ export async function loadEditorialCovers(performers) {
 
 export function performerReleaseSummary(performer, publicProfile, today, officialCovers) {
   if (!editorialPanelPerformerEligible(performer) || !performer.encyclopedia) return null;
-  const {filmography, checked_at: checkedAt, status, identity, on_site_codes: onSite} = performer.encyclopedia;
+  const {filmography, checked_at: checkedAt, status, identity, on_site_codes: onSite, career} = performer.encyclopedia;
   const released = filmography.filter(({date}) => /^\d{4}-\d{2}-\d{2}$/u.test(date) && date <= today)
     .sort((left, right) => right.date.localeCompare(left.date));
   const upcoming = filmography.filter(({date}) => /^\d{4}-\d{2}-\d{2}$/u.test(date) && date > today)
@@ -79,6 +81,9 @@ export function performerReleaseSummary(performer, publicProfile, today, officia
   const latest = released[0];
   const latestLead = released.find(({kind}) => kind === 'lead');
   const elapsedDays = latestLead ? (Date.parse(today) - Date.parse(latestLead.date)) / 86400000 : null;
+  const latestPublicEvent = career.filter(({source_ids: sources, text}) =>
+    sources?.length && /公開活動|見面會|活動出演|活動出席/u.test(text))
+    .sort((left, right) => right.date.localeCompare(left.date))[0];
   const confirmedCovers = performer.public_works.filter(({catalog_code, release_date, date_source}) =>
     officialCovers.has(catalog_code) && release_date && date_source === 'official_release')
     .map((card) => ({...card, source_cover: officialCovers.get(card.catalog_code)}))
@@ -101,5 +106,5 @@ export function performerReleaseSummary(performer, publicProfile, today, officia
       code, date, maker, series, href: publicCodes.has(code) ? `/works/${code.toLowerCase()}/` : null,
     })),
   })).filter(({works}) => works.length);
-  return {latest, latestLead, elapsedDays, upcoming, checkedAt, status, confirmedCovers, names, releaseGroups};
+  return {latest, latestLead, latestPublicEvent, elapsedDays, upcoming, checkedAt, status, confirmedCovers, names, releaseGroups};
 }

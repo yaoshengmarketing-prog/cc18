@@ -15,6 +15,7 @@ import experiment from '../../../data/experiments/exp-28pages-20261213.json';
 import {workExperimentStats} from '../../lib/exp-28pages.mjs';
 import WorkPublicData from '../../components/WorkPublicData.astro';
 import {officialFactsFor} from '../../lib/official-facts';
+import {loadPublicProfiles} from '../../lib/performer-public-profile.mjs';
 import {isControlWork} from '../../lib/control-group.mjs';
 import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../../lib/public-outbound.mjs';
 import {namesMatch} from '../../lib/official-facts-match.mjs';
@@ -51,13 +52,14 @@ interface OrderedSeriesRecord {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
     loadPublishedWorkEvidenceCatalog(),
     loadAggregateCatalog(),
     loadPublicWorkProfiles(),
+    loadPublicProfiles(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
@@ -69,6 +71,7 @@ export async function getStaticPaths() {
       quickCast: quickCastInfo({
         cast: castByWork.get(`cc18:${review.data.id}`) ?? [],
         peopleById,
+        publicProfiles,
         code: review.data.id,
         maker: officialFactsFor(review.data.id)?.maker,
         factsFor: officialFactsFor,
