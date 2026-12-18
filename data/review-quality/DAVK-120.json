@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DAVK-120",
+  "review_sha256": "1445ddb50a92afcec6d835802ec531b213b966fc50085a6f8840d77fcbfbd823",
+  "selected_thesis": "來源簡介提供的選片線索，是一名金髮辣妹帶著反叛姿態赴約，與聚會中多人互動設定形成的衝突；現有資料不足以建立同演員或同系列比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "瞧不起大人的傲慢辣妹",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "瞧不起大人的傲慢辣妹",
+    "presentation_feature": "辣妹風格",
+    "editorial_judgment": "區分來源簡介的人物前提與成人題材標籤，並把三種日期及已核實的配信版資料分開呈現。",
+    "source_keywords": [
+      "瞧不起大人的傲慢辣妹",
+      "辣妹風格",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源快照的簡介寫到嚴格教養、反叛、金髮造型及受邀參與多人聚會。",
+      "supports": "本作可按人物動機與聚會前提選片；這些是文案設定，不是對實際演出的判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分別列出官方發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演 YAIBA，系列欄未列；演員署名尚無紀錄。",
+      "supports": "不建立官方系列、前後作或同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他已發布的同演員評析頁。",
+      "supports": "不加入未核對的站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、人物經歷與官方女優 X 尚無紀錄，未由來源標題或印象補寫。",
+    "片商作品頁、官方完整簡介、DVD 版資料及官方章節表尚無紀錄，未推定版本或影片分段。",
+    "未依宣傳文案判斷實際演出、畫面、聲音或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}
