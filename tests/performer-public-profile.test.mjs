@@ -10,6 +10,20 @@ const entry = (value, grade, extra = {}) => ({
 });
 const today = new Date('2026-12-07T00:00:00');
 
+test('alias facts render object names and deduplicate string and object spellings', () => {
+  const profile = buildPublicProfile({facts: {aliases: [
+    entry({name: '櫻夕乃', type: 'tw_market'}, 'B', {variants: [
+      entry({name: '桜ゆの'}, 'C'),
+      entry({type: 'tw_market'}, 'C'),
+    ]}),
+    entry('櫻夕乃', 'C'),
+  ]}}, {today});
+  const aliases = profile.rows.find(({key}) => key === 'aliases');
+  assert.deepEqual(aliases.items.map(({text}) => text), ['櫻夕乃']);
+  assert.deepEqual(aliases.variants.map(({text}) => text), ['桜ゆの']);
+  assert.doesNotMatch(JSON.stringify(profile), /\[object Object\]/u);
+});
+
 test('official A value wins; other values become 又譯／另有說法 without duplicates', () => {
   const chosen = choosePrimary([entry('Hatano Yui', 'C', {agreement_count: 3}), entry('KAEDE', 'A', {variants: [{value: 'Kaede Fua', source_url: 'https://v.example', label: '又譯／另有說法', source_grade: 'C'}]})]);
   assert.equal(chosen.primary.value, 'KAEDE');

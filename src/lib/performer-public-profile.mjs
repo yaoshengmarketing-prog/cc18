@@ -69,6 +69,12 @@ export function choosePrimary(entries = []) {
   return {primary, variants};
 }
 
+function normalizeAliasFact(entry) {
+  const value = typeof entry?.value === 'string' ? entry.value : entry?.value?.name;
+  const variants = (entry?.variants ?? []).map(normalizeAliasFact).filter(Boolean);
+  return typeof value === 'string' && value.trim() ? {...entry, value: value.trim(), variants} : null;
+}
+
 const handleOf = (value) => {
   const raw = String(value ?? '').trim().replace(/^@/, '');
   return /^[A-Za-z0-9._]{1,30}$/.test(raw) ? raw : '';
@@ -132,7 +138,9 @@ const shape = (field, chosen, options = {}) => {
 
 export function buildPublicProfile(record, {today = new Date()} = {}) {
   const facts = record?.facts ?? {};
-  const chosenOf = (field) => choosePrimary(facts[field]);
+  const chosenOf = (field) => choosePrimary(field === 'aliases'
+    ? (facts.aliases ?? []).map(normalizeAliasFact).filter(Boolean)
+    : facts[field]);
   const birth = chosenOf('birth_date');
   if (birth && (isUnder18(birth.primary.value, today) || birth.variants.some((item) => isUnder18(item.value, today)))) {
     return {rows: [], jsonld: {sameAs: [], birthDate: ''}, hidden: 'under_18'};

@@ -1,5 +1,5 @@
 ---
-interface Props {code: string; comparison: {cover: string; sample: string; note: string; checked_at: string};}
+interface Props {code: string; comparison: {source?: string; source_label?: string; cover: string; sample: string; note: string; checked_at: string};}
 const {code, comparison} = Astro.props;
 ---
 <section class="selection-analysis" aria-labelledby="cover-comparison-title">
@@ -16,6 +16,6 @@ const {code, comparison} = Astro.props;
       </figure>
     </div>
     <p>{comparison.note}</p>
-    <p><small>圖片來源 DEEP’S 官方商品頁 · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
+    <p><small>圖片來源 {comparison.source_label && comparison.source ? <a href={comparison.source} rel="sponsored noopener noreferrer" target="_blank">{comparison.source_label} 官方商品頁</a> : "DEEP’S 官方商品頁"} · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
   </div>
 </section>

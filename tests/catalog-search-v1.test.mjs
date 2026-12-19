@@ -7,6 +7,7 @@ import {publicSearchMiss} from '../src/lib/search-miss.mjs';
 import {buildSearchIndex} from '../scripts/build-search-index.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {compareCatalogWorks} from '../src/lib/work-comparison.mjs';
+import {catalogStudioOptions} from '../src/lib/catalog-studios.mjs';
 import {compilationRelations, loadPublicReleaseData, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
 import {retainOfficialReleaseHistory} from '../src/lib/official-release-history.mjs';
 import {
@@ -261,7 +262,7 @@ test('GSC queries return the intended first destination and leave excluded works
     assert.equal(first, expected, query);
     if (expected) related++;
   }
-  assert.ok(related >= 15);
+  assert.ok(related >= 23);
 });
 
 test('sourced names, verified exact spellings and official product identifiers preserve stable identity', async () => {
@@ -340,4 +341,51 @@ test('search page uses safe DOM output, preserves query URLs, and header/home en
   assert.doesNotMatch(page, /innerHTML|insertAdjacentHTML/);
   assert.match(layout, /class="search-link" href="\/search\/"/);
   assert.match(home, /form action="\/search\/" method="get"/);
+});
+
+test('sourced multilingual names connect Chinese, Japanese, kana and both romaji orders to the same published works', async () => {
+  const index = await buildSearchIndex();
+  for (const id of ['cc18.tv:actor:189', 'cc18.tv:actor:22084', 'cc18.tv:actor:29025']) {
+    const {names, related_movie_ids: related} = index.performers.find(({stable_actor_id}) => stable_actor_id === id);
+    const roman = names.name_romaji.value;
+    for (const query of [names.display_name_zh_tw.value, names.name_ja.value, names.name_kana.value, roman, roman.split(/\s+/u).reverse().join(' ')]) {
+      const {people, movies} = searchCatalog(index, query);
+      assert.ok(people.some(({stable_actor_id}) => stable_actor_id === id), `${id}: ${query} should find the performer`);
+      assert.ok(movies.some(({card}) => related.includes(card.stable_movie_id)), `${id}: ${query} should find related works`);
+    }
+    for (const field of [names.display_name_zh_tw, names.name_ja, names.name_kana, names.name_romaji]) {
+      assert.equal(new URL(field.source).protocol, 'https:');
+    }
+  }
+});
+
+test('clue filters combine confirmed catalog facets and leave unknown cast counts unmatched', async () => {
+  const {filterCatalogClues} = await import('../src/lib/catalog-clues.mjs');
+  const match = {card: {catalog_code:'DEMO-001', title:'窗邊故事', release_date:'2025-02-09', date_source:'official_release',
+    canonical_topics:[{id:'story'}]}, performer_ids:['one','two'],
+    search:{studios:['片商甲'], series:['系列甲'], source_title:'窓辺の物語'}};
+  const unknownCast = {...match, performer_ids:[]};
+  const unconfirmedDate = {...match, card:{...match.card, date_source:'source_record'}};
+  assert.deepEqual(filterCatalogClues([match, unknownCast, unconfirmedDate], {
+    from:'2024', to:'2026', studio:'片商甲', series:'系列甲', title:'窓辺', prefix:'DEMO', cast:'2', topic:'story',
+  }), [match]);
+  assert.deepEqual(filterCatalogClues([match], {studio:'片商乙', cast:'2'}), []);
+  assert.deepEqual(filterCatalogClues([match], {cast:'3+'}), []);
+});
+
+test('studio aliases share one finder option and both names find works', async () => {
+  const {filterCatalogClues} = await import('../src/lib/catalog-clues.mjs');
+  const index = await buildSearchIndex();
+  const options = catalogStudioOptions(index.movies);
+  assert.ok(options.includes('MOODYZ'));
+  assert.ok(!options.includes('ムーディーズ'));
+  assert.equal(new Set(options.map(compactSearchText)).size, options.length);
+  const expected = index.movies.filter(({search}) => search.studios.some((name) => ['MOODYZ', 'ムーディーズ'].includes(name)));
+  assert.ok(expected.some(({search}) => search.studios.includes('MOODYZ')));
+  assert.ok(expected.some(({search}) => search.studios.includes('ムーディーズ')));
+  for (const name of ['MOODYZ', 'ムーディーズ']) {
+    assert.deepEqual(filterCatalogClues(index.movies, {studio: name}), expected);
+    const found = new Set(searchCatalog(index, name).movies.map(({card}) => card.stable_movie_id));
+    assert.ok(expected.every(({card}) => found.has(card.stable_movie_id)), name);
+  }
 });

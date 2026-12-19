@@ -7,6 +7,8 @@ import {isExcluded} from '../src/lib/exclusions.mjs';
 import {searchableAliasNames} from '../src/lib/catalog-search.mjs';
 import {parsePerformerStableId, performerRouteSegment} from '../src/lib/performer-url.mjs';
 import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from '../src/lib/performer-localization-policy.mjs';
+import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
+import {additionalPerformerSearchNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {
   validateCanonicalMovieIdentity,
@@ -156,13 +158,15 @@ export async function loadSearchAuthorityBindings(movieIndex, cardCatalog, {load
 }
 
 export async function buildSearchIndex() {
-  const [movieIndexText, localizationText, taxonomyText, profiles, publicProfiles, corrections] = await Promise.all([
+  const [movieIndexText, localizationText, taxonomyText, profiles, publicProfiles, corrections, encyclopedias, nameEvidence] = await Promise.all([
     readText('data/movie-master/index.json'),
     readText('data/localization/performers-zh-tw.json'),
     readText('data/taxonomy.json'),
     readJson('data/localization/performer-profiles.json'),
     loadPublicProfiles({root}),
     readJson('data/search-performer-spellings.json'),
+    loadPerformerEncyclopedias(),
+    readJson('data/localization/performer-name-evidence.json'),
   ]);
   const movieIndex = JSON.parse(movieIndexText);
   validateSearchIndexEntries(movieIndex.entries);
@@ -181,6 +185,11 @@ export async function buildSearchIndex() {
 
   const officialFacts = await Promise.all(authorityBindings.map(({entry}) =>
     readOptionalJson(`data/official-facts/${entry.catalog_code}.json`)));
+  const encyclopediaById = new Map(encyclopedias.map((record) => [record.stable_performer_id, record]));
+  const namesByActor = new Map([...localizedById].map(([id, localized]) => [
+    id, [localized.name_ja, ...(localized.aliases ?? []).filter(({type}) => type === 'OFFICIAL_JA_NAME').map(({name}) => name)],
+  ]));
+  const officialCast = officialPerformerCredits(authorityBindings, officialFacts, namesByActor);
   for (const [movieIndex, {entry, master, card}] of authorityBindings.entries()) {
     const performerIds = validateSearchMasterAuthority({entry, card, master});
     const displayPerformers = master.display.performers;
@@ -207,7 +216,14 @@ export async function buildSearchIndex() {
       };
       if (!performerMap.has(stableActorId)) {
         const profile = profileById.get(stableActorId);
-        const rows = publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? [];
+        const rows = (publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? []).map((row) => {
+          if (row.key !== 'aliases') return row;
+          // Protected profiles still render their original attribution rows.
+          const splitNames = (entries) => entries.flatMap((entry) => entry.text.split(/[、；，]/u)
+            .map((text) => ({...entry, text: text.replace(/（(?:舊藝名|暱稱)）|^中文又譯/gu, '').trim()}))
+            .filter(({text}) => text));
+          return {...row, items: splitNames(row.items), variants: splitNames(row.variants)};
+        });
         const nameRows = rows.filter(({key}) => ['name_ja', 'name_romaji', 'name_official_zh', 'name_tw_market', 'aliases'].includes(key));
         const existing = new Set([current.display_name, current.name_ja, current.source_name, ...current.searchable_aliases]);
         const sourcedNames = [
@@ -215,10 +231,14 @@ export async function buildSearchIndex() {
           ...nameRows.flatMap(({items, variants}) => [...items, ...variants]
             .filter(({source}) => source?.url).map(({text}) => text)),
         ].map(clean).filter((name) => name && !existing.has(name));
-        const exactNames = (correctionsById.get(stableActorId) ?? []).map(({name}) => clean(name)).filter(Boolean);
+        const exactAliases = correctionsById.get(stableActorId) ?? [];
+        current.names = performerNames({person: current, profile, rows, officialCast, exactAliases,
+          encyclopedia: encyclopediaById.get(stableActorId), evidence: nameEvidence[stableActorId]});
+        const exactNames = exactAliases.map(({name}) => clean(name)).filter(Boolean);
         const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
         if (legacyNames.length) current.sourced_search_names = legacyNames;
-        if (sourcedNames.length) current.partial_search_names = [...new Set(sourcedNames)];
+        const additional = additionalPerformerSearchNames(current.names).filter((name) => !existing.has(name));
+        if (sourcedNames.length || additional.length) current.partial_search_names = [...new Set([...sourcedNames, ...additional])];
         if (exactNames.length) current.exact_search_names = [...new Set(exactNames)];
       }
       current.related_movie_ids.push(master.stable_movie_id);
@@ -236,6 +256,8 @@ export async function buildSearchIndex() {
       performer_ids: performerIds,
       search: {
         ...(catalogCodes.length ? {catalog_codes: catalogCodes} : {}),
+        studios: [...new Set([facts?.maker, ...(master.source?.fac_relations ?? []).map(({source_name}) => source_name)].filter(Boolean))],
+        series: [...new Set([facts?.series, ...(master.source?.series_relations ?? []).map(({source_name}) => source_name)].filter(Boolean))],
         source_title: clean(displayOverrides[master.catalog_code ?? '']?.source_title ?? displayOverrides[String(master.stable_movie_id ?? '').replace(/^cc18:/, '')]?.source_title ?? master.source?.source_title),
         source_tags: (master.source?.source_tags ?? []).map(clean).filter(Boolean),
         article_title: clean(master.titles?.article_title),

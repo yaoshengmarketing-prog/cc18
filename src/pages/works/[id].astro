@@ -11,6 +11,9 @@ import QuickCastInfo from '../../components/QuickCastInfo.astro';
 import WorkReleaseDetails from '../../components/WorkReleaseDetails.astro';
 import {loadPublicReleaseData} from '../../lib/public-release-data.mjs';
 import CoverComparison from '../../components/CoverComparison.astro';
+import searchIndex from '../../../data/search-index-v1.json';
+import {batchThreeWorkEligible} from '../../lib/batch-three-protection.mjs';
+import LocalLibraryActions from '../../components/LocalLibraryActions.astro';
 import coverPilot from '../../../data/cover-comparison-pilot.json';
 import {editorialPanelWorkEligible, quickCastInfo} from '../../lib/batch-editorial-panels.mjs';
 import experiment from '../../../data/experiments/exp-28pages-20261213.json';
@@ -67,10 +70,15 @@ export async function getStaticPaths() {
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
   return reviews.map((review) => ({
+
     params: {id: review.data.id.toLowerCase()},
     props: {
       review,
+      castNames: batchThreeWorkEligible(review.data.id) ? (castByWork.get(`cc18:${review.data.id}`) ?? []).map((person) => ({
+        href: person.href, names: namesById.get(person.stable_performer_id),
+      })) : [],
       releaseData: editorialPanelWorkEligible(review.data.id) ? releases.get(review.data.id) : undefined,
       quickCast: quickCastInfo({
         cast: castByWork.get(`cc18:${review.data.id}`) ?? [],
@@ -102,7 +110,7 @@ export async function getStaticPaths() {
     },
   }));
 }
-const {review, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
+const {review, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -116,7 +124,8 @@ const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_rela
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
 const isLayoutPilot = layoutPilotIds.has(review.data.id);
-const releaseLayoutPilot = Boolean(releaseData && ['DVMM-457', 'MMPB-144', 'MVSH-006', 'DAM-067', 'MVG-171'].includes(review.data.id));
+const expandWorkLayout = batchThreeWorkEligible(review.data.id) && Boolean(releaseData);
+const releaseLayoutPilot = Boolean(releaseData && (expandWorkLayout || ['DVMM-457', 'MMPB-144', 'MVSH-006', 'DAM-067', 'MVG-171'].includes(review.data.id)));
 const isOriginalBestAnswerTrial = trialIds.has(review.data.id);
 const isBestAnswerTrial = isOriginalBestAnswerTrial || isLayoutPilot;
 const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
@@ -293,7 +302,14 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       </figure>
     </header>
 
-    {quickCast.length > 0 && <QuickCastInfo cast={quickCast} maker={officialFacts?.maker} series={series} />}
+    {quickCast.length > 0 && <QuickCastInfo cast={quickCast} maker={officialFacts?.maker} series={series} namesByHref={new Map(castNames.map(({href, names}) => [href, names]))} />}
+    {batchThreeWorkEligible(review.data.id) && <div>
+      <LocalLibraryActions href={reviewHref(review)} title={`${review.data.id}　${heading}`} kind="work" />
+      <nav aria-label="作品查找工具" style="display:flex;flex-wrap:wrap;gap:.75rem">
+        {(!releaseLayoutPilot || !releaseData.codes.some(({code}: {code: string}) => code.toUpperCase() !== review.data.id)) && <a href={`/compare/?a=${encodeURIComponent(review.data.id)}`}>比較作品</a>}
+        {aggregates.filter(({type}: {type: string}) => type === 'studios').map(({href, label}: {href: string; label: string}) => <a href={href}>片商作品：{label}</a>)}
+      </nav>
+    </div>}
     {experimentTitle && <WorkExperiment id={review.data.id} facts={officialFacts} stats={experimentStats} sourceDate={review.data.releaseDate.toISOString().slice(0, 10)} />}
     {releaseLayoutPilot && workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
     {releaseData && (releaseLayoutPilot || releaseData.related.length > 0 || releaseData.compilation) && <WorkReleaseDetails work={releaseData} showVersions={releaseLayoutPilot} />}
@@ -390,4 +406,3 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     </p>}
   </article>
 </BaseLayout>
-
