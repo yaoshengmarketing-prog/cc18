@@ -22,6 +22,11 @@
 - 受保護番號與對照組頁面不改。title、seoTitle、socialTitle、H1 凍結，既有正文漢字只增不減。
 - 這是資料蒐集，不要評斷連結目的地是正版還是盜版。
 
+## FANZA 商品資料與圖片
+
+- 依商品服務與聯盟規則使用商品名、監督、公開演出署名等基本事實。作品主圖及官方樣品圖只採該服務允許的版本與尺寸，維持原比例，並記下官方商品網址、圖檔網址與核對日。[FANZA 圖片使用說明](https://support.fanza.jp/affiliate/article/48064)
+- 商品介紹原文與使用者評論不轉載到站內。發布自己的文字時，以可核查的事實為依據。[FANZA 商品介紹與評論說明](https://support.fanza.jp/affiliate/article/48070)
+
 ## 資料寫在哪、用什麼工具
 
 - 作品補核寫入 `data/official-facts-extra/<番號>.json`，女優補核寫入 `data/performer-profiles-extra/<路線>.json`。不要覆寫 `data/official-facts` 既有官方檔。

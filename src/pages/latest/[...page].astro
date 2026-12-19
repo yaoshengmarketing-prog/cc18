@@ -5,22 +5,75 @@ import MovieCardV1 from '../../components/MovieCardV1.astro';
 import CatalogPagination from '../../components/CatalogPagination.astro';
 import {loadLatestAddedMovieCardCatalog} from '../../lib/movie-master.mjs';
 import {catalogPages} from '../../lib/catalog-pagination.mjs';
+import {loadPublicReleaseData} from '../../lib/public-release-data.mjs';
 import type {InferGetStaticPropsType} from 'astro';
 
 export async function getStaticPaths() {
-  const catalog = await loadLatestAddedMovieCardCatalog();
+  const [catalog, releases] = await Promise.all([loadLatestAddedMovieCardCatalog(), loadPublicReleaseData()]);
   return catalogPages(catalog.cards).map(page => ({
-    params: {page: page.current === 1 ? undefined : String(page.current)}, props: page,
+    params: {page: page.current === 1 ? undefined : String(page.current)},
+    props: {...page, details: page.cards.map(({catalog_code}: {catalog_code: string}) => {
+      const work = releases.get(catalog_code);
+      return {date: work?.distribution, resolutions: work?.resolution ?? []};
+    })},
   }));
 }
 type Props = InferGetStaticPropsType<typeof getStaticPaths>;
-const {cards, current, total} = Astro.props;
+const {cards, current, total, details} = Astro.props;
+const hasDistributionDates = details.some(({date}) => date);
+const resolutionOptions = [...new Set(details.flatMap(({resolutions}) => resolutions))].sort();
 ---
 <BaseLayout title={current === 1 ? '最新收錄' : `最新收錄｜第 ${current} 頁`} description={`依本站收錄時間排序的作品列表，第 ${current} 頁；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。`} adult={true}>
   <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '最新收錄', href: '/latest/'}, ...(current > 1 ? [{label: `第 ${current} 頁`, href: Astro.url.pathname}] : [])]} />
   <section class="page-intro"><p class="eyebrow">LATEST ADDED</p><h1>最新收錄{current > 1 ? ` · 第 ${current} 頁` : ''}</h1><p>依本站收錄時間排序；卡片日期優先採已核實官方發售日，其餘為來源檔收錄日。</p></section>
+  {(hasDistributionDates || resolutionOptions.length > 0) && <form data-release-filter hidden style="margin-block:1rem">
+    <fieldset>
+      <legend>篩選本頁作品</legend>
+      {hasDistributionDates && <>
+        <label>數位上架起日 <input type="date" name="from" /></label>
+        <label>數位上架迄日 <input type="date" name="to" /></label>
+      </>}
+      {resolutionOptions.length > 0 && <label>官方畫質 <select name="quality"><option value="">全部</option>
+        {resolutionOptions.map((value) => <option value={value}>{value === 'ハイビジョン' ? '高畫質' : value}</option>)}
+      </select></label>}
+      <output aria-live="polite"></output>
+    </fieldset>
+  </form>}
   <section class="card-grid" aria-label="最新作品">
-    {cards.map((card, index) => <MovieCardV1 card={card} priority={index < 3} />)}
+    {cards.map((card, index) => <div class="latest-release-card" data-release-card data-distribution={details[index].date} data-resolutions={details[index].resolutions.join(' ')}>
+      <MovieCardV1 card={card} priority={index < 3} />
+    </div>)}
   </section>
   <CatalogPagination current={current} total={total} />
 </BaseLayout>
+
+<style>
+  .latest-release-card { display: contents; }
+  .latest-release-card[hidden] { display: none; }
+  fieldset { display: flex; flex-wrap: wrap; gap: .8rem; }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-release-filter]');
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-release-card]')];
+  form?.addEventListener('change', () => {
+    const data = new FormData(form);
+    const from = String(data.get('from') ?? '');
+    const to = String(data.get('to') ?? '');
+    const resolution = data.get('quality');
+    const output = form.querySelector('output');
+    if (from && to && from > to) {
+      if (output) output.textContent = '起日請填在迄日之前。';
+      for (const card of cards) card.hidden = false;
+      return;
+    }
+    for (const card of cards) {
+      const date = card.dataset.distribution;
+      const dateMismatch = (from || to) && (!date || (from && date < from) || (to && date > to));
+      card.hidden = Boolean(dateMismatch
+        || (resolution && !card.dataset.resolutions?.split(' ').includes(String(resolution))));
+    }
+    if (output) output.textContent = `本頁符合 ${cards.filter((card) => !card.hidden).length} 部`;
+  });
+  if (form) form.hidden = false;
+</script>

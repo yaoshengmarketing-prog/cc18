@@ -1,0 +1,45 @@
+---
+// @ts-nocheck
+const {performer, collaborations, today, section} = Astro.props;
+const {filmography, career, sources} = performer.encyclopedia;
+const released = filmography.filter(({date, upcoming}) => date && date <= today && !upcoming);
+const personal = released.filter(({kind}) => kind === 'lead').sort((a, b) => a.date.localeCompare(b.date));
+const studios = [...new Map([...personal].reverse().filter(({maker}) => maker).map((work) => [work.maker, work])).values()]
+  .sort((a, b) => a.date.localeCompare(b.date));
+const sourceById = new Map(sources.map((source) => [source.id, source]));
+const sourcedCareer = career.map((event) => ({...event, sources: (event.source_ids ?? []).map((id) => sourceById.get(id))
+  .filter((source) => source && /官方|事務所|主辦/u.test(`${source.label} ${source.publisher}`))}))
+  .filter(({sources, text}) => sources.length && /出道|改名|藝名|移籍|事務所|見面會|公開活動|獲獎|入選/u.test(text)
+    && !/本名|住址|私人|整形/u.test(text));
+const yearly = [...Map.groupBy(released, ({date}) => date.slice(0, 4))].sort(([a], [b]) => b.localeCompare(a));
+---
+{section === 'statistics' && <section class="selection-analysis" aria-label="作品統計與快速選擇">
+  <div class="selection-panel">
+    <h2>作品統計與快速選擇</h2>
+    <p>人物年表列出 {filmography.length} 筆發行資料，本站有 {performer.public_works.length} 部詳細頁。已發行的個人作品 {personal.length} 部，合集 {released.filter(({kind}) => kind === 'compilation').length} 筆。</p>
+    {yearly.length > 0 && <details><summary>人物年表各年發行量</summary>
+      <ul>{yearly.map(([year, works]) => <li>{year} 年　{works.length} 筆</li>)}</ul>
+    </details>}
+    {personal.length > 0 && <p>年表最新個人作品　{personal.at(-1).code}　<time>{personal.at(-1).date}</time></p>}
+    {studios.length > 0 && <details><summary>年表最早收錄的各片商個人作品</summary>
+      <ul>{studios.map(({maker, code, date}) => <li>{maker}　{code}　<time>{date}</time></li>)}</ul>
+    </details>}
+    {sourcedCareer.length > 0 && <details><summary>具官方來源的職涯事件</summary>
+      <ul>{sourcedCareer.map(({date, text, sources}) => <li><time>{date}</time>　{text}
+        <small>　來源 {sources.map(({publisher, label}) => `${publisher} ${label}`).join('、')}</small></li>)}</ul>
+    </details>}
+  </div>
+</section>}
+{section === 'collaborations' && collaborations.length > 0 && <section class="selection-analysis" aria-label="演員合作關係">
+  <div class="selection-panel">
+    <h2>演員合作關係</h2>
+    <p>依本站詳細頁的演出資料整理。單體作品共同出演與合集、再版共同列名分開列示。</p>
+    {collaborations.map(({name, works, count, first, last, makers, series}) => <details>
+      <summary>{name}　單體作品共同出演 {count} 部／共同列名 {works.length - count} 筆</summary>
+      {first && <p>已知發行日自 <time>{first}</time> 至 <time>{last}</time></p>}
+      {makers.length > 0 && <p>片商　{makers.join('、')}</p>}
+      {series.length > 0 && <p>系列　{series.join('、')}</p>}
+      <ul>{works.map(({code, href, category, date}) => <li><a href={href}>{code}</a>　{category}{date && <>　<time>{date}</time></>}</li>)}</ul>
+    </details>)}
+  </div>
+</section>}

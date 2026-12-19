@@ -1,0 +1,21 @@
+---
+interface Props {code: string; comparison: {cover: string; sample: string; note: string; checked_at: string};}
+const {code, comparison} = Astro.props;
+---
+<section class="selection-analysis" aria-labelledby="cover-comparison-title">
+  <div class="selection-panel">
+    <h2 id="cover-comparison-title">封面與正片畫面還原度</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;align-items:start">
+      <figure style="margin:0;min-width:0">
+        <img src={comparison.cover} alt={`${code} 官方封面`} loading="lazy" style="display:block;width:100%;height:auto" />
+        <figcaption>官方封面</figcaption>
+      </figure>
+      <figure style="margin:0;min-width:0">
+        <img src={comparison.sample} alt={`${code} 官方樣品圖`} loading="lazy" style="display:block;width:100%;height:auto" />
+        <figcaption>官方樣品圖</figcaption>
+      </figure>
+    </div>
+    <p>{comparison.note}</p>
+    <p><small>圖片來源 DEEP’S 官方商品頁 · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
+  </div>
+</section>
