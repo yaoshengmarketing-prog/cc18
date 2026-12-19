@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "TEK-067",
+  "checked_at": "2026-12-19",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "MUTEKI",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=tek00067",
+    "checked_at": "2026-12-19"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=tek00067",
+      "checked_at": "2026-12-19",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=EhwL9RHT345&cat=19",
+      "checked_at": "2026-12-19",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-19"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-19"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "SNIS-786",
+      "title": "「出道作」標籤下，該從哪一部看起？",
+      "path": "/works/snis-786/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "SSIS-270",
+      "title": "單一主題與引退紀錄設定怎麼選",
+      "path": "/works/ssis-270/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "SSIS-541",
+      "title": "婚約之後，急診室重逢如何改變選片方向",
+      "path": "/works/ssis-541/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "SSIS-795",
+      "title": "引退倒數與秘密下藥，如何影響選片？",
+      "path": "/works/ssis-795/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "SSIS-834",
+      "title": "從轉至 S1 到最後一天：兩種企劃怎麼選",
+      "path": "/works/ssis-834/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-19"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-19"
+  }
+}
