@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="本機清單" description="管理這個瀏覽器裡的收藏、已看作品與關注演員。" adult={true}>
+  <section class="page-intro"><h1>本機清單</h1><p>收藏、已看與關注紀錄只保存在這個瀏覽器。</p></section>
+  <section data-local-library-list class="selection-analysis" aria-label="管理本機清單">
+    <div style="display:flex;flex-wrap:wrap;gap:.75rem">
+      <a class="button secondary" href="/search/">搜尋作品與演員</a>
+      <button class="button secondary" type="button" data-library-export disabled>匯出 JSON</button>
+      <button class="button secondary" type="button" data-library-clear disabled>清除全部</button>
+    </div>
+    <p data-library-status role="status"></p>
+    {[['favorite', '收藏作品'], ['watched', '已看作品'], ['follow', '關注演員']].map(([kind, label]) =>
+      <section class="selection-panel" data-library-group={kind}><h2>{label}</h2><p>清單目前是空的。</p><ul></ul></section>)}
+  </section>
+</BaseLayout>
+<style is:inline>
+  [data-local-library-list] .button.secondary { color: #25242b; background: #fff; border: 1px solid #77737c; }
+  [data-local-library-list] .button.secondary:hover { background: #f0eef2; }
+  [data-local-library-list] button:disabled { opacity: .55; cursor: default; }
+</style>
+<script is:inline type="module" src="/scripts/local-library.mjs"></script>

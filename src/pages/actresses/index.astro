@@ -1,4 +1,6 @@
 ---
+import PerformerNames from '../../components/PerformerNames.astro';
+import searchIndex from '../../../data/search-index-v1.json';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 
@@ -9,6 +11,7 @@ interface PerformerIndexRecord {
   public_work_count: number;
 }
 const catalog = await loadPerformerCatalog();
+const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
 ---
 
 <BaseLayout title="演員索引" description="依演員整理 CC18 最新作品、題材方向與原創影評。" adult={true}>
@@ -17,12 +20,24 @@ const catalog = await loadPerformerCatalog();
     <h1>演員索引</h1>
     <p>從演員查看最新作品與不同題材中的角色適配。</p>
   </section>
-  <section class="index-list">
-    {(catalog.performers as PerformerIndexRecord[]).map((performer) => (
-      <a href={performer.href} data-performer-id={performer.stable_performer_id}>
-        <strong>{performer.primary_display_name}</strong>
-        <span>本站收錄 {performer.public_work_count} 部作品</span>
-      </a>
-    ))}
+  <section class="index-list performer-directory">
+    {(catalog.performers as PerformerIndexRecord[]).map((performer) => {
+      const names = namesById.get(performer.stable_performer_id);
+      return (
+        <a href={performer.href} data-performer-id={performer.stable_performer_id}>
+          <strong>{names?.display_name_zh_tw?.value ?? performer.primary_display_name}</strong>
+          {names && <PerformerNames names={{...names, aliases: []}} />}
+          <span>本站收錄 {performer.public_work_count} 部作品</span>
+        </a>
+      );
+    })}
   </section>
 </BaseLayout>
+
+<style is:inline>
+  .performer-directory > a { display: grid; align-content: start; gap: .4rem; min-width: 0; overflow-wrap: anywhere; }
+  .performer-directory dl { margin: 0; }
+  .performer-directory dl div { display: flex; flex-wrap: wrap; gap: .2rem .5rem; }
+  .performer-directory dt { color: var(--slate); font-size: .76rem; }
+  .performer-directory dd { margin: 0; }
+</style>

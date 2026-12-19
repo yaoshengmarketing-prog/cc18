@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const selectFields = [
+  ['from', '最早發行年'], ['to', '最晚發行年'], ['studio', '片商'], ['series', '系列'],
+  ['prefix', '番號前綴'], ['topic', '題材'],
+];
+---
+<BaseLayout title="線索找片" description="用發行年份、片商、系列、番號前綴與演員人數交叉搜尋。" adult={true}>
+  <section class="page-intro"><h1>線索找片</h1><p>選擇手上的線索，交叉篩選本站作品。<a href="/search/">回到關鍵字搜尋</a></p></section>
+  <form class="clue-form">
+    <label class="title-field">片名片段 <input type="search" name="title" maxlength="120" /></label>
+    {selectFields.map(([name, label]) => <label>{label} <select name={name}><option value="">不限</option></select></label>)}
+    <label>已收錄出演人數 <select name="cast"><option value="">不限</option><option value="1">1 位</option><option value="2">2 位</option><option value="3+">3 位以上</option></select></label>
+    <div class="clue-actions"><button type="submit" class="button primary" disabled>找作品</button><button type="reset" class="button secondary">重設</button></div>
+  </form>
+  <section class="clue-results" aria-label="找片結果">
+    <p role="status" id="clue-status">載入作品目錄中。</p>
+    <ul id="clue-list"></ul>
+    <button id="clue-more" class="button secondary" type="button" hidden>顯示更多</button>
+  </section>
+</BaseLayout>
+<style>
+  .clue-form, .clue-results { width: var(--content); margin: 0 auto 2rem; }
+  .clue-form { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap: 1rem; padding: clamp(.8rem,3vw,1.5rem); border: 1px solid #b7c0c6; }
+  .clue-form label { display: grid; gap: .35rem; min-width: 0; font-weight: 700; }
+  .clue-form :is(input,select) { min-width: 0; width: 100%; padding: .6rem; font: inherit; }
+  .title-field, .clue-actions { grid-column: 1 / -1; }
+  .clue-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .clue-results ul { list-style: none; padding: 0; overflow-wrap: anywhere; }
+  .clue-results li { border-top: 1px solid #b7c0c6; padding: .7rem 0; }
+  .button.secondary { color: #25242b; background: #fff; border: 1px solid #77737c; }
+  .button.secondary:hover { background: #f0eef2; }
+  [hidden] { display: none !important; }
+</style>
+<script>
+  import {filterCatalogClues} from '../../lib/catalog-clues.mjs';
+  const form = document.querySelector<HTMLFormElement>('.clue-form')!;
+  const list = document.querySelector<HTMLUListElement>('#clue-list')!;
+  const status = document.querySelector<HTMLElement>('#clue-status')!;
+  const more = document.querySelector<HTMLButtonElement>('#clue-more')!;
+  const batch = 30;
+
+  async function load() {
+    const response = await fetch('/search-index.json');
+    if (!response.ok) throw new Error('Catalog unavailable');
+    const {movies} = await response.json();
+    const years = new Set<string>();
+    const studios = new Set<string>();
+    const series = new Set<string>();
+    const prefixes = new Set<string>();
+    const topics = new Map<string, string>();
+    for (const {card, search} of movies) {
+      if (card.date_source === 'official_release' && card.release_date) years.add(card.release_date.slice(0, 4));
+      for (const value of search.studios ?? []) studios.add(value);
+      for (const value of search.series ?? []) series.add(value);
+      prefixes.add(card.catalog_code.replace(/-\d+$/u, ''));
+      for (const {id, label} of card.canonical_topics) topics.set(id, label);
+    }
+    for (const [name, values] of Object.entries({from: years, to: years, studio: studios, series, prefix: prefixes})) {
+      const select = form.elements.namedItem(name) as HTMLSelectElement;
+      for (const value of [...values].sort((a, b) => a.localeCompare(b, 'zh-Hant'))) select.add(new Option(value, value));
+    }
+    const topicSelect = form.elements.namedItem('topic') as HTMLSelectElement;
+    for (const [id, label] of [...topics].sort((a, b) => a[1].localeCompare(b[1], 'zh-Hant'))) topicSelect.add(new Option(label, id));
+    form.querySelector<HTMLButtonElement>('[type=submit]')!.disabled = false;
+    let results: typeof movies = [];
+    let displayed = 0;
+    const append = () => {
+      for (const {card, search} of results.slice(displayed, displayed + batch)) {
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = card.href;
+        link.textContent = `${card.catalog_code}　${card.title}`;
+        const metadata = document.createElement('small');
+        metadata.textContent = [card.date_source === 'official_release' && card.release_date, search.studios?.[0]].filter(Boolean).join(' ／ ');
+        row.append(link, document.createElement('br'), metadata);
+        list.append(row);
+      }
+      displayed = list.children.length;
+      more.hidden = displayed >= results.length;
+      if (results.length) status.textContent = `符合 ${results.length} 部，已顯示 ${displayed} 部。`;
+    };
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const filters = Object.fromEntries(new FormData(form)) as Record<string, string>;
+      list.replaceChildren();
+      displayed = 0;
+      results = filterCatalogClues(movies, filters);
+      status.textContent = results.length ? '' : '沒有符合所有線索的作品，請放寬篩選條件。';
+      append();
+    });
+    const reset = () => {
+      results = [];
+      displayed = 0;
+      list.replaceChildren();
+      more.hidden = true;
+      status.textContent = '選擇線索後，按「找作品」。';
+    };
+    form.addEventListener('reset', reset);
+    more.addEventListener('click', append);
+    reset();
+  }
+  load().catch(() => { status.textContent = '作品目錄讀取失敗。請重新載入頁面。'; });
+</script>
