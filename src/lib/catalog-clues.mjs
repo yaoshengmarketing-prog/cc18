@@ -1,4 +1,5 @@
 import {compactSearchText} from './catalog-search.mjs';
+import {matchesCatalogStudio} from './catalog-studios.mjs';
 
 export function filterCatalogClues(movies, filters) {
   const title = compactSearchText(filters.title);
@@ -8,7 +9,7 @@ export function filterCatalogClues(movies, filters) {
     const titles = [card.title, search.source_title, search.display_short_title, search.article_title];
     return (!filters.from || (year && year >= filters.from))
       && (!filters.to || (year && year <= filters.to))
-      && (!filters.studio || search.studios?.includes(filters.studio))
+      && (!filters.studio || search.studios?.some((name) => matchesCatalogStudio(name, filters.studio)))
       && (!filters.series || search.series?.includes(filters.series))
       && (!filters.prefix || prefix === filters.prefix)
       && (!title || titles.some((value) => compactSearchText(value).includes(title)))

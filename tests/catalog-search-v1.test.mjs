@@ -7,6 +7,7 @@ import {publicSearchMiss} from '../src/lib/search-miss.mjs';
 import {buildSearchIndex} from '../scripts/build-search-index.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {compareCatalogWorks} from '../src/lib/work-comparison.mjs';
+import {catalogStudioOptions} from '../src/lib/catalog-studios.mjs';
 import {compilationRelations, loadPublicReleaseData, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
 import {retainOfficialReleaseHistory} from '../src/lib/official-release-history.mjs';
 import {
@@ -370,4 +371,21 @@ test('clue filters combine confirmed catalog facets and leave unknown cast count
   }), [match]);
   assert.deepEqual(filterCatalogClues([match], {studio:'片商乙', cast:'2'}), []);
   assert.deepEqual(filterCatalogClues([match], {cast:'3+'}), []);
+});
+
+test('studio aliases share one finder option and both names find works', async () => {
+  const {filterCatalogClues} = await import('../src/lib/catalog-clues.mjs');
+  const index = await buildSearchIndex();
+  const options = catalogStudioOptions(index.movies);
+  assert.ok(options.includes('MOODYZ'));
+  assert.ok(!options.includes('ムーディーズ'));
+  assert.equal(new Set(options.map(compactSearchText)).size, options.length);
+  const expected = index.movies.filter(({search}) => search.studios.some((name) => ['MOODYZ', 'ムーディーズ'].includes(name)));
+  assert.ok(expected.some(({search}) => search.studios.includes('MOODYZ')));
+  assert.ok(expected.some(({search}) => search.studios.includes('ムーディーズ')));
+  for (const name of ['MOODYZ', 'ムーディーズ']) {
+    assert.deepEqual(filterCatalogClues(index.movies, {studio: name}), expected);
+    const found = new Set(searchCatalog(index, name).movies.map(({card}) => card.stable_movie_id));
+    assert.ok(expected.every(({card}) => found.has(card.stable_movie_id)), name);
+  }
 });

@@ -216,7 +216,14 @@ export async function buildSearchIndex() {
       };
       if (!performerMap.has(stableActorId)) {
         const profile = profileById.get(stableActorId);
-        const rows = publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? [];
+        const rows = (publicProfiles.get(performerRouteSegment(stableActorId))?.rows ?? []).map((row) => {
+          if (row.key !== 'aliases') return row;
+          // Protected profiles still render their original attribution rows.
+          const splitNames = (entries) => entries.flatMap((entry) => entry.text.split(/[、；，]/u)
+            .map((text) => ({...entry, text: text.replace(/（(?:舊藝名|暱稱)）|^中文又譯/gu, '').trim()}))
+            .filter(({text}) => text));
+          return {...row, items: splitNames(row.items), variants: splitNames(row.variants)};
+        });
         const nameRows = rows.filter(({key}) => ['name_ja', 'name_romaji', 'name_official_zh', 'name_tw_market', 'aliases'].includes(key));
         const existing = new Set([current.display_name, current.name_ja, current.source_name, ...current.searchable_aliases]);
         const sourcedNames = [

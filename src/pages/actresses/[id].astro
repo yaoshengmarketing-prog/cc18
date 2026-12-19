@@ -128,7 +128,7 @@ export async function getStaticPaths() {
 
 const {releaseSummary, nameDetails, enhanced, careerIndex} = Astro.props;
 const {performer, catalogNames, publicProfile, seriesLinks, experimentTimeline, experimentSocials} = Astro.props as {experimentSocials: Array<{label: string; url: string; source: string; checkedAt: string}>; experimentTimeline?: ReturnType<typeof performerExperimentTimeline>; performer: PerformerPageRecord; catalogNames: Map<string, string>; publicProfile: any; seriesLinks: Array<{href: string; display_name: string}>};
-const publicName = nameDetails?.display_name_zh_tw?.value ?? performer.primary_display_name;
+const publicName = performer.primary_display_name;
 const canonical = new URL(performer.href, Astro.site ?? Astro.url.origin).href;
 const aliasLabels = new Map([
   ['OFFICIAL_JA_NAME', '官方日文藝名'],
@@ -212,9 +212,9 @@ const structuredData = [
   adult={true}
   structuredData={structuredData}
 >
-  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile} heading={nameDetails?.display_name_zh_tw?.value} wrapText={enhanced}>
+  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
     <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}</Fragment>
-    <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={nameDetails?.display_name_zh_tw?.value ?? performer.primary_display_name} kind="performer" />}</Fragment>
+    <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}</Fragment>
     <Fragment slot="release-statistics">{releaseSummary && <PerformerCareerWorks performer={performer} today={Astro.props.today} section="statistics" />}</Fragment>
     <Fragment slot="collaborations">{(releaseSummary || enhanced) && <PerformerCareerWorks performer={performer} collaborations={Astro.props.collaborations} today={Astro.props.today} section="collaborations" />}</Fragment>
   </PerformerEncyclopedia>}
@@ -227,13 +227,12 @@ const structuredData = [
     </nav>
     <header class="page-intro performer-intro">
       <p class="eyebrow">ACTRESS PROFILE</p>
-      <h1>{nameDetails?.display_name_zh_tw?.value ?? performer.primary_display_name}</h1>
+      <h1>{publicName}</h1>
       {alternateNames.length > 0 && (
         <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}
-      {nameDetails?.display_name_zh_tw?.value && nameDetails.display_name_zh_tw.value !== performer.primary_display_name && <p>{performer.primary_display_name}</p>}
       {nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}
-      {enhanced && <LocalLibraryActions href={performer.href} title={nameDetails?.display_name_zh_tw?.value ?? performer.primary_display_name} kind="performer" />}
+      {enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">
         {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja" data-original-performer-name>{performer.name_ja ?? profile?.name_ja}</dd></div>}

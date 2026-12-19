@@ -277,7 +277,6 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       href: performerHref(id),
       // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
       primary_display_name: pageName,
-      verified_names: search.names,
       display_name_zh_tw: localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,

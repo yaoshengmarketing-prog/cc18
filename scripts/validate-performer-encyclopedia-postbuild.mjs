@@ -1,15 +1,34 @@
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {load} from 'cheerio';
-import searchIndex from '../data/search-index-v1.json' with {type:'json'};
-import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
+import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
 import {sponsoredViolation} from '../src/lib/outbound-link-policy.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const sitemap = await readFile(resolve(root, 'dist/sitemap-0.xml'), 'utf8');
 const records = await loadPerformerEncyclopedias();
-const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+const {performers} = await loadPerformerCatalog();
+const directory = load(await readFile(resolve(root, 'dist/actresses/index.html'), 'utf8'));
+const directoryNames = new Map(directory('a[data-performer-id]').map((_, node) => [[
+  directory(node).attr('data-performer-id'), directory(node).children('strong').text().trim(),
+]]).get());
+for (const performer of performers) {
+  const {href, stable_performer_id, primary_display_name, encyclopedia} = performer;
+  const $ = load(await readFile(resolve(root, `dist${href}index.html`), 'utf8'));
+  const schemas = JSON.parse($('script[type="application/ld+json"]').first().html());
+  const expectedH1 = encyclopedia?.identity.frozen_page_name ?? primary_display_name;
+  const names = {
+    H1: [$('h1').first().text().trim(), expectedH1],
+    Person: [schemas.find((item) => item['@type'] === 'Person')?.name, primary_display_name],
+    BreadcrumbList: [schemas.find((item) => item['@type'] === 'BreadcrumbList')?.itemListElement.at(-1)?.name, primary_display_name],
+    directory: [directoryNames.get(stable_performer_id), primary_display_name],
+  };
+  for (const [field, [actual, expected]] of Object.entries(names)) {
+    if (actual !== expected) throw new Error(`${href}: frozen performer name in ${field} must stay ${expected}; got ${actual}`);
+  }
+}
+console.log(`${performers.length} frozen performer names passed H1, Person, BreadcrumbList and directory checks.`);
 for (const record of records) {
   const route = `/actresses/${record.route_segment}/`;
   const html = await readFile(resolve(root, `dist${route}index.html`), 'utf8');
@@ -18,9 +37,6 @@ for (const record of records) {
   if ($('meta[name="robots"]').attr('content')?.includes('noindex')) throw new Error(`${route}: must be indexable`);
   if ($('link[rel="canonical"]').attr('href') !== `https://jav.com.tw${route}`) throw new Error(`${route}: wrong canonical`);
   if (!sitemap.includes(route)) throw new Error(`${route}: absent from sitemap`);
-  const expectedH1 = (batchThreeProtectedPaths.has(route) ? null : namesById.get(record.stable_performer_id)?.display_name_zh_tw?.value)
-    ?? record.identity.frozen_page_name ?? record.identity.zh_main;
-  if ($('h1').first().text().trim() !== expectedH1) throw new Error(`${route}: H1 must stay ${expectedH1}`);
   if (record.identity.aka && $('[data-aka]').first().text().trim() !== record.identity.aka) throw new Error(`${route}: visible aka missing`);
   const worksRoute = `${route}works/`;
   if (!$(`a[href="${worksRoute}"]`).length) throw new Error(`${route}: missing works link`);

@@ -25,7 +25,7 @@ const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) 
       const names = namesById.get(performer.stable_performer_id);
       return (
         <a href={performer.href} data-performer-id={performer.stable_performer_id}>
-          <strong>{names?.display_name_zh_tw?.value ?? performer.primary_display_name}</strong>
+          <strong>{performer.primary_display_name}</strong>
           {names && <PerformerNames names={{...names, aliases: []}} />}
           <span>本站收錄 {performer.public_work_count} 部作品</span>
         </a>

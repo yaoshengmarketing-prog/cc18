@@ -3,7 +3,6 @@ import {relative, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {load} from 'cheerio';
 import experiment from '../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
-import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
@@ -129,8 +128,6 @@ function validatePublicProfileSchema({person, html, performer, publicProfile}) {
 }
 
 export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null}) {
-  const expectedName = (batchThreeProtectedPaths.has(performer.href) ? null
-    : performer.verified_names?.display_name_zh_tw?.value) ?? performer.primary_display_name;
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
   if (canonicalTags.length !== 1) {
     throw new Error(`${performer.stable_performer_id}: performer page requires exactly one canonical link in ${file}`);
@@ -158,9 +155,9 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     const person = records.find((record) => record?.['@type'] === 'Person');
     const alternateNames = performer.schema_alternate_names;
     const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
-    if ($('h1').text() !== expectedName
+    if ($('h1').text() !== performer.primary_display_name
       || $('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
-      || person?.name !== expectedName
+      || person?.name !== performer.primary_display_name
       || person?.url !== expectedCanonical
       || !sameOrderedValues(asNameArray(person.alternateName), alternateNames)
       || !sameOrderedValues(visibleAliases, alternateNames)
@@ -173,7 +170,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   }
 
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
-  if (h1 !== expectedName) throw new Error(`${performer.stable_performer_id}: H1 differs from primary display name`);
+  if (h1 !== performer.primary_display_name) throw new Error(`${performer.stable_performer_id}: H1 differs from primary display name`);
   if (!html.includes(`data-performer-id="${performer.stable_performer_id}"`)
     || !new RegExp(`<code(?:\\s[^>]*)?>${performer.stable_performer_id}</code>`, 'u').test(html)) {
     throw new Error(`${performer.stable_performer_id}: visible stable performer identity is missing`);
@@ -196,7 +193,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: performer page must not emit VideoObject`);
   }
   const person = people[0];
-  if (person.name !== expectedName || person.url !== expectedCanonical || person['@id'] !== expectedCanonical) {
+  if (person.name !== performer.primary_display_name || person.url !== expectedCanonical || person['@id'] !== expectedCanonical) {
     throw new Error(`${performer.stable_performer_id}: Person identity differs from visible stable identity`);
   }
   validatePublicProfileSchema({person, html, performer, publicProfile});
@@ -217,7 +214,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   if (breadcrumb.itemListElement?.at(-1)?.item !== expectedCanonical) {
     throw new Error(`${performer.stable_performer_id}: performer Breadcrumb canonical mismatch`);
   }
-  if (breadcrumb.itemListElement?.at(-1)?.name !== expectedName) {
+  if (breadcrumb.itemListElement?.at(-1)?.name !== performer.primary_display_name) {
     throw new Error(`${performer.stable_performer_id}: performer Breadcrumb name mismatch`);
   }
   return {canonical: expectedCanonical, shouldIndex, alternateNames};

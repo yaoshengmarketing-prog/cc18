@@ -34,6 +34,7 @@ const selectFields = [
 </style>
 <script>
   import {filterCatalogClues} from '../../lib/catalog-clues.mjs';
+  import {catalogStudioOptions} from '../../lib/catalog-studios.mjs';
   const form = document.querySelector<HTMLFormElement>('.clue-form')!;
   const list = document.querySelector<HTMLUListElement>('#clue-list')!;
   const status = document.querySelector<HTMLElement>('#clue-status')!;
@@ -45,13 +46,12 @@ const selectFields = [
     if (!response.ok) throw new Error('Catalog unavailable');
     const {movies} = await response.json();
     const years = new Set<string>();
-    const studios = new Set<string>();
+    const studios: string[] = catalogStudioOptions(movies);
     const series = new Set<string>();
     const prefixes = new Set<string>();
     const topics = new Map<string, string>();
     for (const {card, search} of movies) {
       if (card.date_source === 'official_release' && card.release_date) years.add(card.release_date.slice(0, 4));
-      for (const value of search.studios ?? []) studios.add(value);
       for (const value of search.series ?? []) series.add(value);
       prefixes.add(card.catalog_code.replace(/-\d+$/u, ''));
       for (const {id, label} of card.canonical_topics) topics.set(id, label);
