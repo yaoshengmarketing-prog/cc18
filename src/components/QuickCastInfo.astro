@@ -1,0 +1,28 @@
+---
+interface Neighbor {catalog_code: string; href: string;}
+interface Props {
+  cast: Array<{name: string; href: string; japanese?: string; romaji?: string; aliases: string[]; count: number; studioCount: number; earlier?: Neighbor | null; later?: Neighbor | null}>;
+  maker?: string | null;
+  series: Array<{href: string; display_name: string}>;
+}
+const {cast, maker, series} = Astro.props;
+---
+<section class="selection-analysis" aria-label="演員快速辨認">
+  <div class="selection-panel">
+    <h2>演員快速辨認</h2>
+    <ul>{cast.map((person) => (
+      <li>
+        <a href={person.href}>{person.name}</a>
+        {person.japanese && <> ／ <span lang="ja">{person.japanese}</span></>}
+        {person.romaji && <> ／ <span lang="ja-Latn">{person.romaji}</span></>}
+        {person.aliases.length > 0 && <> ／ 又譯 {person.aliases.join('、')}</>}
+        <br />本站收錄 {person.count} 部
+        {maker && person.studioCount > 0 && <>，其中 {maker} 署名作品 {person.studioCount} 部</>}
+        {person.earlier && <> ／ 本站較早發售 <a href={person.earlier.href}>{person.earlier.catalog_code}</a></>}
+        {person.later && <> ／ 本站較晚發售 <a href={person.later.href}>{person.later.catalog_code}</a></>}
+      </li>
+    ))}</ul>
+    {series.length > 0 && <p>同系列作品 {series.map(({href, display_name}, index) =>
+      <>{index > 0 && '、'}<a href={href}>{display_name}</a></>)}</p>}
+  </div>
+</section>
