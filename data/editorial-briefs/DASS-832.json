@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "DASS-832",
+  "generated_at": "2026-12-19T19:17:32.130Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DASS-832.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "如果是AV公司的女社員",
+    "premise": "作品以「如果是AV公司的女社員」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「如果是AV公司的女社員」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "如果是AV公司的女社員",
+      "五日市芽依"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由五日市芽依演出，本作的職場設定與本站其他已發布評析有什麼差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dass832",
+      "supports": "片商、演員日文署名、官方發售日、DVD 版片長、導演及系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "官方配信開始日、配信版片長、FANZA 品番及廠牌資料。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9j4DjToIlcU&cat=19",
+      "supports": "本站來源檔所記的作品設定、演員、片商及日期原值；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=qRw4PD1EI8u&cat=19",
+      "supports": "同演員作品 WAAA-714 的櫃檯接待設定；依已提供的來源快照比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=V9aF56TPY&cat=19",
+      "supports": "同演員作品 MIMK-294 的婚約關係與社群舞蹈改編設定；依已提供的來源快照比較。"
+    }
+  ],
+  "angle_candidates": [
+    "成人影像公司的製作助理設定，如何與同演員的櫃檯接待題材區分？",
+    "官方發售日、配信開始日與來源檔日期相近時，選片資料該怎麼讀？",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以成人影像公司製作助理的工作身分和職場權力失衡作為公開設定；與櫃檯接待或婚約關係題材相比，選片關鍵是讀者是否接受以工作名義包裝的非自願情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "五日市芽依",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "如果是AV公司的女社員",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "AV会社の女子社員だったら業務中にレ●プされても当然！とりま",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "五日市芽依｜製作助理與職場權力失衡",
+  "display_short_title": "製作助理與職場權力失衡",
+  "title": "以工作名義推動的非自願設定，該怎麼選？",
+  "seo_title": "DASS-832 五日市芽依｜製作助理職場設定選片評析",
+  "social_title": "DASS-832 五日市芽依｜製作助理職場設定選片評析",
+  "short_review": "五日市芽依在本作的公開設定是成人影像公司的製作助理。簡介以工作規則與排練為由，安排她面對非自願情境；若想避開職場權力失衡題材，這是選片前最需要確認的一點。",
+  "editorial_angle": "比較同演員作品中的職業身分與人物關係，指出本作的非自願職場設定及其選片界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將五日市芽依設定為製作助理，並以工作規則、檢查及排練推動非自願情境。",
+      "supports": "本作的辨識點是職場身分與權力失衡，適合與不適合的判斷可由此提出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WAAA-714 的來源簡介以櫃檯接待訪客為起點；MIMK-294 的來源簡介以婚約者親屬關係及社群舞蹈改編為起點。",
+      "supports": "三部同演員作品有不同的人物關係，能依題材前提做具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日為 2025-12-23、DVD 版 150 分鐘、導演太宰珍歩及官方系列；FANZA 公開資料列配信開始日為 2025-12-19、配信版 146 分鐘。",
+      "supports": "日期須分別標類型，片長須分別標版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未根據宣傳文案推論成片品質、演員表現或實際觀看感受。",
+    "未將來源檔日期改稱為配信開始日。",
+    "未推算官方系列中的前作、後作或集數。",
+    "未補寫尚無紀錄的 FANZA 評價、官方章節或女優官方 X。"
+  ],
+  "decision_guide": {
+    "thesis": "想看成人影像公司製作助理與職場權力失衡設定，可從本作的公開簡介判斷；不接受非自願情境的讀者應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以製作助理的工作身分及職場規則建立衝突。",
+      "簡介涉及以工作與排練名義施加的非自願情境。",
+      "官方章節表尚無紀錄，無法據此判斷影片分段。"
+    ],
+    "audience_for": [
+      "想比較五日市芽依在製作助理與櫃檯接待兩種職業設定中，人物位置如何不同的讀者。",
+      "能接受以職場權力失衡與非自願情境為核心設定，並希望先核對官方版本資料的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開非自願或職場施壓題材的讀者。",
+      "偏好婚約關係與改編故事，而非工作現場設定的讀者。"
+    ],
+    "questions_answered": [
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "製作助理設定的選片重點",
+      "body": "DASS-832 由ダスッ！推出，演員主要名稱為五日市芽依，片商官方日文署名同為「五日市芽依」。公開簡介將她設定為對成人影像製作有熱情的製作助理，接著以工作規則、服裝檢查及排練等理由推動非自願情境。這些是文案中的劇情安排，不能當成真實職場規則。選片時，比起來源標題的強烈措辭，更值得先確認自己是否接受職場權力失衡與強迫題材；它是本作與同演員其他作品最清楚的差別。"
+    },
+    {
+      "heading": "同演員作品怎麼比較",
+      "body": "本站已發布的 [WAAA-714](/works/waaa-714/) 同樣由五日市芽依演出，來源簡介從櫃檯人員接待訪客開始；本作則把她放在成人影像公司的製作部門，衝突來自工作身分被用來施壓。想按接待服務的職業設定挑片，可先看 WAAA-714；想研究職場權力關係如何成為故事前提，才考慮本作。另一部 [MIMK-294](/works/mimk-294/) 以婚約關係、親屬身分及社群舞蹈改編為線索，適合偏好人際關係牽連的讀者，與本作的工作現場設定不同。這是公開簡介所能支持的設定比較，並不表示任何一部的成片品質較高。本站另有同演員的 [DSOD-080](/works/dsod-080/)、[DSOD-094](/works/dsod-094/)、[HMN-927](/works/hmn-927/)、[WAAA-694](/works/waaa-694/) 與 [WAAA-701](/works/waaa-701/) 已發布評析；可依各頁的題材前提繼續篩選。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "片商[官方作品頁](https://dasdas.jp/works/detail/dass832)列官方發售日為 2025-12-23，DVD 品番為 DASS832，DVD 版 150 分鐘。FANZA 公開資料列官方配信開始日為 2025-12-19，FANZA 品番為 dass00832，配信版 146 分鐘。兩個版本記錄相差 4 分鐘，現有資料尚無差異原因。本站來源檔日期原值為 2025-12-19；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也不能視為同一欄位。片商官方頁列導演太宰珍歩，並列有日文系列名稱；目前沒有可核對的系列前作或後作紀錄，故不據品番推算順序。官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄，女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "適合與不適合",
+      "body": "本作適合想按製作助理身分與工作現場權力關係挑片，也能接受非自願劇情設定的讀者。若希望避開以工作為名的施壓，或偏好 WAAA-714 那種櫃檯接待前提、MIMK-294 那種婚約關係前提，本作的公開簡介已提供足夠理由讓你轉向其他選擇。文案沒有可核對的章節安排，也不能回答實際觀看節奏。"
+    },
+    {
+      "heading": "正版連結、出處與核對範圍",
+      "body": "正版資料可查[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass832)、[ダスッ！官方女優頁](https://dasdas.jp/actress/detail/831268)與[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dass00832)。\n配信版 146 分鐘。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass832/)網址取自片商官方作品頁的購買連結，本次未開啟該 DVD 頁，未引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=9j4DjToIlcU&cat=19)用於對照來源檔，並非片商官網。官方作品、人物及 FANZA 公開資料本次核對日為 2026-12-20；本文沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**兩個日期都寫 2025-12-19，代表同一件事嗎？** 不代表。FANZA 的資料將它標為官方配信開始日；本站來源檔也記這一天，但來源檔日期類型尚未核實。片商另列官方發售日 2025-12-23。\n\n**DVD 與配信版為什麼相差四分鐘？** 已核對資料分別記錄 DVD 版 150 分鐘、配信版 146 分鐘，尚無差異原因紀錄，不能推定刪減或加長。\n\n**有官方評價或章節可先參考嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能據此評判口碑或描述影片分段。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "eefa0055a0f1d74f50a5ec37169a8200a7c5c2e2108cde49584d7a813e570120",
+    "response_sha256": "11b97b4bc62658d3833790c7b81001287921985ae83982b119d2645190e0cbfd",
+    "research_input_sha256": "83b84d500cc1ae6279926695d4978983168f4175b10aa5ad8a4c860704643445",
+    "official_facts_sha256": "d4ccbb3594871510a4da119f99ab65c7200e2cbed2b5f2a72347801d0ac36f2b",
+    "official_listings_sha256": "a417592f467061e9dd402206cd27f2029d7e0bb8e596ffb6d6bc19b60b64eb28",
+    "related_source_ids": [
+      "WAAA-714",
+      "HMN-927",
+      "MIMK-294",
+      "WAAA-694",
+      "DSOD-094",
+      "WAAA-701"
+    ]
+  }
+}
