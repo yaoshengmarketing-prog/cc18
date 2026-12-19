@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "BDA-103",
+  "review_sha256": "628053b7f5491196e3bcea5f617e2d33ea52e6499effa82004df2961d0c0fcd1",
+  "selected_thesis": "本作的公開設定集中在實習女教師於教室遭控制與威脅；選片時應先確認能否接受非自願情境，再與有坂深雪其他以家庭或舊識關係開場的作品比較。",
+  "title_basis": {
+    "performer": "有坂深雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有坂深雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "恥辱の教室",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有坂深雪",
+    "presentation_feature": "恥辱の教室",
+    "editorial_judgment": "比較同一演員在教室權力衝突、兒時玩伴秘密關係與返鄉重逢設定中的不同故事起點。",
+    "source_keywords": [
+      "有坂深雪",
+      "恥辱の教室",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫實習女教師有坂深雪在教室遭控制，並受到拍照威脅。",
+      "supports": "教室權力衝突是本作可核對的選片線索，也支持非自願題材的提醒。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分別列出發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長只能標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 HND-611 以兒時玩伴與父親的秘密關係開場；SDMUA-040 以返鄉後與表妹重逢開場。",
+      "supports": "同演員作品可依人物原本的關係及衝突起點作具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定影片的章節、畫面、聲音、演出或故事比重。",
+    "不把來源檔日期改稱為官方日期。",
+    "不依番號或系列名稱推定前作、後作與系列順序。",
+    "不補寫尚無紀錄的 FANZA 評價或片商作品頁。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}
