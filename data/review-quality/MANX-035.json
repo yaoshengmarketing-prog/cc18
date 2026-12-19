@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MANX-035",
+  "review_sha256": "9925d0da3992c6ada39bb673e6e2dfb89fa442824ba69d28f2da0546b39d502e",
+  "selected_thesis": "本作與已核對的同系列 MANX-034 都以固定攝影機記錄的地下影像作為宣傳設定；現有簡介未顯示足以區分兩部的情節差異。讀者可先按演員與版本資訊選擇，不能據文案判斷成片表現。",
+  "title_basis": {
+    "performer": "白羽舞菜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白羽舞菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "監禁絶叫部屋",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白羽舞菜",
+    "presentation_feature": "監禁絶叫部屋",
+    "editorial_judgment": "從同系列簡介的相近設定出發，說明演員與商品版本是目前較可靠的選片線索。",
+    "source_keywords": [
+      "白羽舞菜",
+      "監禁絶叫部屋",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Fitch 官方作品資料列出演員白羽舞菜、導演夢野あいだ與系列「監禁絶叫部屋」。",
+      "supports": "本作身分及官方系列歸屬。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作與 MANX-034 的來源簡介都描述男性保存影像、剪輯紀錄，以及固定攝影機的安排；兩作列出的演員不同。",
+      "supports": "現有材料可確認共同設定與演員差異，未提供足以判定情節差異或成片品質的依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Fitch 官方作品頁與 FANZA 公開前端資料分別提供 DVD 版和配信版資料。",
+      "supports": "分開標示發售、配信日期與兩種版本片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把 MANX-034 稱為本作前作，也未推定官方集數或系列順序。",
+    "未推論實際畫面、聲音、演出、影片節奏或觀看品質。",
+    "未把來源檔日期改稱官方配信開始日；未補造 FANZA 評分、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
