@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PAKO-109",
+  "review_sha256": "6a11452087c3f163254e22ec61673f999cb873c7b99cb5c58742fbc8ccd61072",
+  "selected_thesis": "來源文案的具體差異，是從既有婚外關係推進到安排更多人介入；下藥與拘束使非自願情境成為選片時必須先確認的界線。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "約出前炮友",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "約出前炮友",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以文案中「上次」與「這次」的安排差異，說明本作為何不能只按不倫標籤選片。",
+    "source_keywords": [
+      "約出前炮友",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介記錄已有婚外關係，並稱這次增加介入者；標題涉及下藥與拘束。",
+      "supports": "第三者介入及非自願情境是比單看不倫標籤更具體的選片依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日與配信開始日均為 2026-10-12，配信版為 87 分鐘。",
+      "supports": "日期可按類型分列，片長只可標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；導演、演員姓名、評價分數及章節表尚無紀錄，本站掃描未找到其他已發布的同演員評析。",
+      "supports": "不建立前後作或同演員比較，也不推論口碑與影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把文案中的「上次」稱為已有官方前作。",
+    "不推測出演者姓名、導演、評價、章節或未提供版本的片長。",
+    "不把公開文案當作實際觀看後的品質評語。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}
