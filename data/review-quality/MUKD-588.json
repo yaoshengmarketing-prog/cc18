@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-588",
+  "review_sha256": "9a5f0017df6864630862766271d7bf3aac7ffdedb159b49b28f15eeedf09207c",
+  "selected_thesis": "本作的公開設定把兩名角色遭集體針對、被迫在旁人面前互動放在中心；它與 ECB-172 的企劃規則、MVG-177 的團體內前後輩衝突，提供了不同的選片方向。",
+  "title_basis": {
+    "performer": "姬野蘭、花鳥斗架",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "姬野蘭",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "成為目標的兩名少女",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "花鳥斗架",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "姬野蘭",
+    "presentation_feature": "成為目標的兩名少女",
+    "editorial_judgment": "用人物受到針對的原因與互動是否出於自願，區分本作和同演員其他作品；版本與日期各按官方欄位核對。",
+    "source_keywords": [
+      "姬野蘭",
+      "成為目標的兩名少女",
+      "花鳥斗架",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述兩名角色遭集體報復與威脅，並被迫在旁人面前互動。",
+      "supports": "本作的核心是校園風格的集體霸凌與非自願情境，適合與不適合的判斷可由此前提提出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁列官方發售日 2026-10-20、DVD 版 140 分鐘；FANZA 公開前端資料列官方配信開始日 2026-10-16、配信版 144 分鐘。",
+      "supports": "日期與片長須按類型及版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析包含 ECB-172 與 MVG-177；兩作來源簡介分別以快感控制規則、三人團體的前後輩衝突為主軸。",
+      "supports": "三部作品可依公開設定的衝突起點作具體選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作人物主要名稱。",
+    "未由宣傳簡介推論影片品質、實際演出或章節安排。",
+    "未依品番或相近題材推定官方前後作。",
+    "未補寫 FANZA 評分、評論或未核對的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

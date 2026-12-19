@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MXGS-1448",
+  "review_sha256": "fcb888c9835f9c6628f0cccc268e10355378be5100b82021c16416696c0db0eb",
+  "selected_thesis": "本作可核對的選片線索集中在藥物與感度變化的企劃設定；公開簡介沒有提供足以比較的人物關係或同系列作品資料。",
+  "title_basis": {
+    "performer": "二階堂麗",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "二階堂麗",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "限界突破",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "二階堂麗",
+    "presentation_feature": "限界突破",
+    "editorial_judgment": "以簡介明寫的企劃前提作選片判斷，同時釐清日期與片長各自代表的資料類型。",
+    "source_keywords": [
+      "二階堂麗",
+      "限界突破",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介集中描述感度增加與極限突破，未交代人物關係。",
+      "supports": "可辨認企劃主軸，但不能據此斷言成片沒有劇情。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "三項資料須按日期類型與版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站掃描結果沒有其他已發布的同演員評析，關聯作品清單亦為空。",
+      "supports": "目前無法提出有具體設定差異的同演員或同系列作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案當成演出品質或實際觀看感受。",
+    "未推定藥物情境在影片中的具體呈現方式。",
+    "未推定系列前後作、影片章節、DVD 資料或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}
