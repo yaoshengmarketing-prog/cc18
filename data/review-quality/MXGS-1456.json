@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MXGS-1456",
+  "review_sha256": "3912a3c7d391d2c7f282dd3358d819bbf6528489c683897c45b572021714dec5",
+  "selected_thesis": "想按人物關係挑黑川堇的作品，本作的女友姊姊來訪設定比精選合輯更能回答選片需求。",
+  "title_basis": {
+    "performer": "黑川堇",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "黑川堇",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "黑川堇",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較單一人物關係設定與精選合輯的選片用途，並分列已核實的日期及配信版資料。",
+    "source_keywords": [
+      "黑川堇",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源快照描述女友姊姊初次到訪，之後趁女友不在時反覆來訪。",
+      "supports": "本作可依明確的人物關係與來訪前提挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MKMP-758 的來源標題與簡介稱其為精選合輯；本站掃描確認已有該作的已發布評析。",
+      "supports": "兩部同由黑川堇演出，但一部有單一關係前提，另一部以精選片段企劃供讀者挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出官方日期、配信版片長、片商、導演及演員日文署名。",
+      "supports": "作品資料與版本資訊可分別標明，避免混用日期或片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介當成已核實的片商官方簡介。",
+    "未推論影片章節、實際演出、觀看品質或前後作關係。",
+    "未補寫 DVD、Blu-ray 片長或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}
