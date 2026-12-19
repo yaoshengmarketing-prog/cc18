@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IPX-564",
+  "review_sha256": "9db9a461f60ea75cd191da5d1dfec31d00b217ad2ca42f80bff74723a6fbc905",
+  "selected_thesis": "本作公開設定的辨識點，是病患按隨身護士鈴後取得一對一護理服務；想按明確的服務規則選片，可先看本作，偏好家庭關係衝突或賓館密室設定則可選同演員其他作品。",
+  "title_basis": {
+    "performer": "楓可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楓可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "喜歡馬上舔棒的痴女護士",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "即尺超好きおしゃぶり痴女ナース",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楓可憐",
+    "presentation_feature": "喜歡馬上舔棒的痴女護士",
+    "editorial_judgment": "以服務如何被啟動作為比較項目，區分本作的護士鈴設定與同演員作品中的家庭、職場及密室情境。",
+    "source_keywords": [
+      "楓可憐",
+      "喜歡馬上舔棒的痴女護士",
+      "即尺超好きおしゃぶり痴女ナース",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄病患按隨身護士鈴後，可取得一對一護理服務。",
+      "supports": "本作以明確的服務規則作為情境起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的 IPX-758 關聯作品快照以公公與媳婦的家庭關係為設定。",
+      "supports": "同演員作品可依服務情境與家庭關係衝突分開挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方資料列導演赤井彗星、系列名稱、DVD 與 Blu-ray 版片長；FANZA 公開前端資料另列配信版片長。",
+      "supports": "作品身分及不同版本資料可以分別核對。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片中的實際畫面、聲音、台詞或演出品質。",
+    "未由系列名稱或番號推定官方前作、後作及固定章節。",
+    "未將來源檔日期改稱為官方發售日或配信開始日。",
+    "未將官網提供、但本次未開啟的 DVD 商品網址當作已讀商品頁。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
