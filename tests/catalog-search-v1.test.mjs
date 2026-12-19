@@ -7,7 +7,7 @@ import {publicSearchMiss} from '../src/lib/search-miss.mjs';
 import {buildSearchIndex} from '../scripts/build-search-index.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {compareCatalogWorks} from '../src/lib/work-comparison.mjs';
-import {compilationRelations, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
+import {compilationRelations, loadPublicReleaseData, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
 import {retainOfficialReleaseHistory} from '../src/lib/official-release-history.mjs';
 import {
   catalogMissSuggestions,
@@ -67,18 +67,37 @@ test('approved performer names and partials find the intended actor once and fin
   }
 });
 
-test('sourced partial names are searchable and tentative spellings require exact matches', async () => {
+test('sourced partial names are searchable and identity evidence alone cannot index a spelling', async () => {
   const index = await buildSearchIndex();
   for (const [query, id] of [['白峰ミ', 25900], ['逢沢み', 29025], ['Miyu', 29025]]) {
     assert.ok(searchCatalog(index, query).people.some(({stable_actor_id}) => stable_actor_id === `cc18.tv:actor:${id}`), query);
   }
-  assert.ok(searchCatalog(index, '渚愛果').people.some(({stable_actor_id}) => stable_actor_id === 'cc18.tv:actor:29300'));
-  assert.ok(searchCatalog(index, '愛果').people.every(({stable_actor_id}) => stable_actor_id !== 'cc18.tv:actor:29300'));
+  const actorId = 'cc18.tv:actor:29300';
+  const actor = index.performers.find(({stable_actor_id}) => stable_actor_id === actorId);
+  assert.ok(actor);
+  for (const names of [actor.exact_search_names, actor.sourced_search_names, actor.partial_search_names]) {
+    assert.ok(!names?.includes('渚愛果'));
+  }
+  assert.ok(searchCatalog(index, '渚愛果').people.every(({stable_actor_id}) => stable_actor_id !== actorId));
+  assert.ok(searchCatalog(index, '渚あいか').people.some(({stable_actor_id}) => stable_actor_id === actorId));
   const miss = catalogMissSuggestions(index, 'DANDYA-045 女優');
   const published = new Set(index.movies.map(({card}) => card.catalog_code));
   assert.equal(miss.known, false);
   assert.ok([...miss.samePrefix, ...miss.similarCodes].every(({catalog_code}) => published.has(catalog_code)));
   assert.equal(catalogMissSuggestions(index, 'DVMM00457').code, 'DVMM-457');
+});
+
+test('official edition arrays provide DVD dates and count versions even when a date is absent', async () => {
+  const catalog = await loadPublicReleaseData();
+  for (const [code, dvdDate] of [
+    ['MMPB-144', '2026-11-03'], ['DAM-067', undefined],
+    ['MVG-171', '2026-08-25'], ['CJOD-547', '2026-11-24'],
+  ]) {
+    const work = catalog.get(code);
+    assert.ok(work, code);
+    assert.equal(work.dvdDate, dvdDate, code);
+    assert.equal(work.editions, 2, code);
+  }
 });
 
 test('official identifiers and directed compilation evidence determine comparison verdicts', () => {
@@ -245,11 +264,11 @@ test('GSC queries return the intended first destination and leave excluded works
   assert.ok(related >= 15);
 });
 
-test('sourced names, search-only spellings and official product identifiers preserve stable identity', async () => {
+test('sourced names, verified exact spellings and official product identifiers preserve stable identity', async () => {
   const index = await buildSearchIndex();
   for (const [query, id] of [
     ['逢沢みゆ', 29025], ['Miyu Aizawa', 29025], ['逢澤美羽', 29025],
-    ['白峰ミウ', 25900], ['天川そら', 24396], ['渚愛果', 29300],
+    ['白峰ミウ', 25900], ['天川そら', 24396], ['渚あいか', 29300],
   ]) {
     assert.equal(searchCatalog(index, query).people[0]?.stable_actor_id, `cc18.tv:actor:${id}`, query);
   }

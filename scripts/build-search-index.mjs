@@ -172,7 +172,9 @@ export async function buildSearchIndex() {
   const authorityBindings = await loadSearchAuthorityBindings(movieIndex, cardCatalog);
   const localizedById = buildSearchLocalizationMap(localization);
   const profileById = buildPerformerProfileMap(profiles);
-  const correctionsById = Map.groupBy(corrections, ({stable_actor_id}) => stable_actor_id);
+  const sourcedSpellings = corrections.filter(({status, spelling_source}) =>
+    status === '已核對' && typeof spelling_source === 'string' && /^https:\/\/[^\s/]+/u.test(spelling_source));
+  const correctionsById = Map.groupBy(sourcedSpellings, ({stable_actor_id}) => stable_actor_id);
   const taxonomyLabels = new Map(taxonomy.tags.map(({id, label}) => [id, label]));
   const performerMap = new Map();
   const movies = [];
@@ -213,11 +215,11 @@ export async function buildSearchIndex() {
           ...nameRows.flatMap(({items, variants}) => [...items, ...variants]
             .filter(({source}) => source?.url).map(({text}) => text)),
         ].map(clean).filter((name) => name && !existing.has(name));
-        const tentativeNames = (correctionsById.get(stableActorId) ?? []).map(({name}) => clean(name)).filter(Boolean);
-        const legacyNames = [...new Set([...sourcedNames, ...tentativeNames])];
+        const exactNames = (correctionsById.get(stableActorId) ?? []).map(({name}) => clean(name)).filter(Boolean);
+        const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
         if (legacyNames.length) current.sourced_search_names = legacyNames;
         if (sourcedNames.length) current.partial_search_names = [...new Set(sourcedNames)];
-        if (tentativeNames.length) current.exact_search_names = [...new Set(tentativeNames)];
+        if (exactNames.length) current.exact_search_names = [...new Set(exactNames)];
       }
       current.related_movie_ids.push(master.stable_movie_id);
       performerMap.set(stableActorId, current);

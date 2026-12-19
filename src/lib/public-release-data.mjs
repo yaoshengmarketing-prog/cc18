@@ -76,14 +76,15 @@ function publicRelease({card, performer_ids: performerIds}, facts, record, histo
   }
   const types = find('work_types') ?? [];
   const distribution = details?.dates.find(({type}) => type === 'distribution_start')?.value ?? find('distribution_start');
+  const officialEditions = official(supplemental?.editions).flatMap(({value}) => value);
   const dvdDate = details?.dates.find(({type}) => type === 'dvd_release')?.value
-    ?? official(supplemental?.editions).find(({value}) => value?.edition === 'dvd')?.value.date;
+    ?? officialEditions.find((value) => value?.edition === 'dvd' && value.date)?.date;
   const dvdRuntime = find('dvd_runtime') ?? details?.runtimes.find(({version}) => version === 'DVD')?.minutes;
   const streamingRuntime = find('streaming_runtime') ?? details?.runtimes.find(({version}) => version === '配信版')?.minutes;
   const releaseDate = dvdDate ?? details?.dates.find(({type}) => type === 'official_release')?.value ?? find('official_release');
   const resolution = (find('tags') ?? []).filter((tag) => ['4K', '8K', 'HD', 'FHD', 'ハイビジョン'].includes(tag));
   const maker = details?.maker ?? find('maker');
-  const editions = new Set(official(supplemental?.editions).map(({value}) => value?.edition).filter(Boolean));
+  const editions = new Set(officialEditions.map((value) => value?.edition).filter(Boolean));
   if (distribution || streamingRuntime) editions.add('streaming');
   if (dvdDate || dvdRuntime) editions.add('dvd');
   const cover = find('cover');

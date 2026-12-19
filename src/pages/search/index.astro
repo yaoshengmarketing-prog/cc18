@@ -18,7 +18,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <button type="submit">搜尋</button>
       </div>
     </form>
-    <p><a href="/compare/">比較兩個番號或商品識別碼</a></p>
+    <p class="search-compare"><a href="/compare/">比較兩個番號或商品識別碼</a></p>
     <p id="search-status" class="search-status" aria-live="polite">正在載入作品索引…</p>
     <div id="search-results" class="catalog-search-results" hidden>
       <nav id="search-entries" aria-label="相關目錄" hidden></nav>
@@ -36,6 +36,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 </BaseLayout>
 
 <style>
+  .search-compare { width: var(--content); margin-inline: auto; }
   #search-entries:not([hidden]) { display: flex; flex-wrap: wrap; gap: .75rem; }
   #search-entries :global(a) { padding: .5rem .75rem; border: 1px solid currentColor; border-radius: .4rem; }
 </style>
