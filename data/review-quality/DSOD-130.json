@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-130",
+  "review_sha256": "451ad8d06252835e6658f04c07493f8ffa172882713add2428a188c9f8653292",
+  "selected_thesis": "本作的選片關鍵是鄰里網路糾紛與以法律後果施壓的道歉設定；它與 DASS-832 的職場權力安排、HMN-656 的舊識約會起點各不相同。",
+  "title_basis": {
+    "performer": "五日市芽依",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "五日市芽依",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "把肛門完全張開道歉",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "五日市芽依",
+    "presentation_feature": "把肛門完全張開道歉",
+    "editorial_judgment": "以人物關係和施壓理由辨認本作，並把來源檔日期、官方日期及各版本片長分開核對。",
+    "source_keywords": [
+      "五日市芽依",
+      "把肛門完全張開道歉",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介記載網路糾紛、鄰居出面道歉，以及以法律後果要求對方服從。",
+      "supports": "本作以鄰里糾紛和脅迫為選片前提；不能由文案推論實際演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-832 來源快照將非自願安排放在成人片公司的工作場合；HMN-656 來源快照從舊識談工作壓力與相約外出開始。",
+      "supports": "三部同演員作品的人物關係與衝突起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日 2026-11-24、DVD 版 120 分鐘及導演 U吉；FANZA 公開前端資料列配信開始日 2026-11-20、配信版 120 分鐘。",
+      "supports": "日期須依類型分列；兩個版本的官方紀錄片長相同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期改稱為官方配信開始日。",
+    "不推定官方系列、前作、後作或影片章節。",
+    "不推定 FANZA 評分、評論、觀看節奏或演員表現。",
+    "不將來源標題的用語當作人物身分資料。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
