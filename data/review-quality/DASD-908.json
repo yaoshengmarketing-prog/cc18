@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DASD-908",
+  "review_sha256": "8692cf4f40ed28fd2c3d4c7c0f0a9b93cf04fb18e259e9f2c9d43a9a6ca56384",
+  "selected_thesis": "本作的選片辨識點是前任伴侶以暴力、綁架與藥物控制介入現有關係；同演員其他作品雖也有人物衝突，關係起點與讀者需要留意的界線並不相同。",
+  "title_basis": {
+    "performer": "有坂深雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有坂深雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "一面翻白眼一面流口水潮吹",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有坂深雪",
+    "presentation_feature": "一面翻白眼一面流口水潮吹",
+    "editorial_judgment": "比較前任伴侶介入、兒時玩伴秘密關係與教室權力衝突，協助讀者按故事起點及題材界線選片。",
+    "source_keywords": [
+      "有坂深雪",
+      "一面翻白眼一面流口水潮吹",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記述前男友沉迷賭博、曾以暴力相向，其後埋伏、綁架並強灌藥物。",
+      "supports": "本作涉及前任伴侶控制、非自願與藥物情境，適合與不適合的判斷有明確依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品資料列出有坂深雪、ダスッ！、三島六三郎、官方發售日、DVD 版片長及系列名稱。",
+      "supports": "作品身分與實體版本資料可以標明來源，不需由番號推算系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信開始日與配信版片長，兩者和 DVD 版資料分屬不同欄位。",
+      "supports": "日期與片長應按類型、版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析中，HND-611 以兒時玩伴及父親的秘密關係為起點，BDA-103 以實習女教師在教室受到控制與威脅為起點。",
+      "supports": "同演員比較可以落在具體人物關係與衝突來源，而非推論成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論前後作、系列固定情節或影片章節。",
+    "不把來源檔日期改稱官方發售日或配信開始日。",
+    "不補寫 FANZA 分數、評論、女優社群帳號或觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}
