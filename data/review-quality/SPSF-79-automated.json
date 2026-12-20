@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "id": "SPSF-79",
+  "checked_at": "2026-12-20T15:54:45.062Z",
+  "review_sha256": "8d33a3b278b06558c0616f969a5973b4565527b48c01a7d3dfbd7bc010cc72ea",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "reader_facing_production_meta",
+    "title_lacks_source_core_concept",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "本站已發布的[SPSF-63 評析](/works/spsf-63/)同樣關聯光，但其來源簡介從超級女俠阻止科學家陰謀開始，後續設定是科學家、人工智慧與怪物共同構成威脅。本作則從春華追查王的私人動機出發，地下格鬥大會是她接近對手的途徑。若想先看追查單一關鍵人物的故事前提，本作較直"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 1
+  }
+}
