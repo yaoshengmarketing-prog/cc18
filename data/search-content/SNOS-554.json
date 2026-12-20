@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "movie_id": "SNOS-554",
+  "generated_at": "2026-12-20T03:47:47.309Z",
+  "source_snapshot_hash": "sha256:5d11bd36fb5fe036d7d1390a25aef70b3be2d743e7dbfe725ddd94f919fd2c1c",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看加班後錯過末班車，因同事邀請而形成借宿情境，可先查本作；偏好研究實驗或時間停止設定，可對照本站同演員作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以加班、末班車與後輩的借宿邀請建立故事前提。",
+      "來源設定包含主角已有女友，以及後輩在家中換上居家服的反差。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好職場同事關係，且想以錯過末班車後的借宿邀請作為選片起點的讀者。",
+      "想比較初美なのか在本站不同作品中所處人物關係的讀者。"
+    ],
+    "not_for": [
+      "想找以研究與祕密實驗為核心設定的讀者；本站 SNOS-434 的公開簡介更符合這項需求。",
+      "不想接觸上司性騷擾與非自願題材的讀者，不宜將本站 SNOS-393 當成本作的相近替代選項。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SNOS-393",
+      "relation_type": "same_performer",
+      "reason": "同樣由初美なのか出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "初美なのか"
+      ],
+      "contrast_signals": [
+        "討厭到死",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "SNOS-434",
+      "relation_type": "same_performer",
+      "reason": "同樣由初美なのか出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "初美なのか"
+      ],
+      "contrast_signals": [
+        "被理科女開發性癖",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "官方發售日、官方配信開始日與來源檔日期各是什麼？",
+    "DVD 版與配信版片長如何分辨？",
+    "本作和本站同演員其他作品的設定差在哪裡？"
+  ]
+}
