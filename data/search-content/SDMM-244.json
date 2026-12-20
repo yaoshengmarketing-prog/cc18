@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "movie_id": "SDMM-244",
+  "generated_at": "2026-12-20T09:46:22.721Z",
+  "source_snapshot_hash": "sha256:688100b82d1d5e3a5faae3130b54f63fe2f3be246ba3676a0b1444d6fd97700c",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看男性提出煩惱、由三名人妻回應的設定，可先查本作；偏好調查、按摩或逆搭訕起點，可依同系列其他作品的來源簡介再選。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題寫明本作收錄三名人妻，簡介以男性提出性方面的煩惱切入。",
+      "SDMM-238 的來源設定從家庭接吻情況調查開始。",
+      "SDMM-242 的來源設定從辦公區受訪者與按摩開始。",
+      "SDMM-250 的來源設定由花守夏步逆搭訕男性開始。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想看以男性主動提出煩惱、人妻回應為前提的讀者。",
+      "想在魔鏡號系列中依互動起點區分作品的讀者。"
+    ],
+    "not_for": [
+      "想看以家庭接吻調查為主軸的讀者；已提供的 SDMM-238 來源設定更接近這項需求。",
+      "想看女性主動逆搭訕男性的讀者；已提供的 SDMM-250 來源設定更直接。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SDMM-242",
+      "relation_type": "same_series",
+      "reason": "同屬「マジックミラー号」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "マジックミラー号"
+      ],
+      "contrast_signals": [
+        "素人企劃",
+        "OL"
+      ]
+    },
+    {
+      "movie_id": "SDMM-238",
+      "relation_type": "same_series",
+      "reason": "同屬「マジックミラー号」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "マジックミラー号"
+      ],
+      "contrast_signals": [
+        "素人企劃",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "SDMM-250",
+      "relation_type": "same_series",
+      "reason": "同屬「マジックミラー号」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "マジックミラー号"
+      ],
+      "contrast_signals": [
+        "花守夏步",
+        "紀錄片形式"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "官方頁與配信版記錄的片長是否不同？",
+    "本作與已提供的同系列作品該怎麼選？"
+  ]
+}
