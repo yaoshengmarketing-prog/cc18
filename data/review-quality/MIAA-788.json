@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIAA-788",
+  "review_sha256": "bf90466eae4441bc37ef15caf11bc02b86757f2f4e08d77a71184e171419d02e",
+  "selected_thesis": "本作以應召服務中的舊識再會為起點，來源簡介接著寫到威脅與召集昔日同儕；它與 ROYD-112 同有重逢線索，但適合的題材取向不同。",
+  "title_basis": {
+    "performer": "白桃花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白桃花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白桃花",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以重逢後的人物處境區分同演員作品，並分清官方配信、DVD 與來源檔各自記錄的日期和片長。",
+    "source_keywords": [
+      "白桃花",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到舊識在應召服務中再會，隨後出現威脅及召集昔日同儕的情境。",
+      "supports": "本文將重逢後的身分風險與權力壓迫列為選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-112 來源簡介寫到青梅竹馬畢業後久違重逢，彼此仍沿用從前的相處方式。",
+      "supports": "兩作同有舊識重逢，但公開設定中的關係衝突不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁記錄 2023-02-07 發售、DVD 版 120 分鐘、導演タイガー小堺，系列欄未列。",
+      "supports": "官方發售與 DVD 資料，以及導演和系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄 2023-02-03 配信開始、配信版 119 分鐘。",
+      "supports": "配信資料須與 DVD 資料分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的讚語當作演員外貌或影片品質的判斷。",
+    "未推定本作與其他番號屬同一系列或互為前後作。",
+    "未補寫實際畫面、聲音、台詞、章節或觀看感受。",
+    "未將來源檔日期推定為配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
