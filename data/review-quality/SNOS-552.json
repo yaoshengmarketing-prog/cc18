@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-552",
+  "review_sha256": "838cf604da16ce3641976ee55399d34ffc131db0e099722952d8c988a3ed7ef5",
+  "selected_thesis": "本作公開設定集中在桐谷エマ與平凡大叔的兩天一夜溫泉約會；同演員的 SNOS-511 則並列多種初次情境。兩者適合依人物關係與題材界線選擇，不能由宣傳讚語判斷成片品質。",
+  "title_basis": {
+    "performer": "桐谷エマ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桐谷エマ",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "兩天一夜做愛溫泉約會",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桐谷エマ",
+    "presentation_feature": "兩天一夜做愛溫泉約會",
+    "editorial_judgment": "以人物關係作為比較軸：本作是溫泉過夜約會，SNOS-511 是多種初次情境並列，讓讀者按偏好的設定與題材界線選片。",
+    "source_keywords": [
+      "桐谷エマ",
+      "兩天一夜做愛溫泉約會",
+      "美少女設定",
+      "溫泉場景"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介以兩天一夜溫泉約會、平凡大叔和親吻為主軸。",
+      "supports": "本作的選片判斷可集中在約會關係，而非外貌讚語。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-511 的來源簡介並列年長對象、拘束、多人互動等初次設定。",
+      "supports": "兩部同演員作品的題材組織與讀者需要留意的界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長、導演與系列；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期類型及片長版本必須分列，不能互相替代。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「桐谷艾瑪」升為主要人物名稱；目前沒有已核准的繁中顯示名。",
+    "未推定官方系列集數、前作或後作。",
+    "未把宣傳文字寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未補寫尚無紀錄的 FANZA 評價、官方章節表或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
