@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SPSF-81",
+  "review_sha256": "d0ab36cb597c6688a2e6235d2dd24890c52876914e28dd1f16911de318f1bdd9",
+  "selected_thesis": "來源簡介的關鍵轉折是被救男子倒向魔邪惡族；選片時應留意背叛與非自願情境，而非只看特攝或格鬥標籤。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "我是梅爾純潔",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "我是梅爾純潔",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用被救男子的立場轉變說明故事設定，並清楚標出官方資料缺口。",
+    "source_keywords": [
+      "我是梅爾純潔",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載天宮戀救下遭襲男子，男子其後投靠魔邪惡族，結尾標示為 BAD END。",
+      "supports": "本作的選片重點包含救援關係逆轉與背叛。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤含「動作遊戲‧格鬥」「ACT(動作)」「特攝」，片商欄為 GIGA。",
+      "supports": "可辨認作品的題材分類，但標籤本身沒有交代被救男子倒戈的情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-11-04；本次官方資料摘要未核實發售日、配信開始日或版本片長。",
+      "supports": "各日期與片長須分開標示，不能將來源檔日期改稱官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把標題中的「八坂凪」當作已核實的演員署名。",
+    "未把來源簡介稱為已核實的官方簡介，也未推論影片的實際畫面或品質。",
+    "未推算官方日期、各版本片長、導演、系列或前後作。",
+    "未將未能讀取的 FANZA 頁列為已核實的正版商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
