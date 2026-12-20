@@ -1,3 +1,5 @@
+import {catalogStudioLabel, matchesCatalogStudio} from './catalog-studios.mjs';
+
 const HYPHENS = /[‐‑‒–—―−﹘﹣－]/gu;
 
 export const normalizeSearchText = (value) => String(value ?? '')
@@ -130,6 +132,7 @@ export function searchCatalog(index, rawQuery) {
         const matchedTitle = titleMatch(movie, matchQuery);
         const matchedTopic = movie.card.canonical_topics.find(({label}) => compactSearchText(label).includes(normalizedQuery));
         const matchedSourceTag = (movie.search.source_tags ?? []).find((label) => compactSearchText(label).includes(normalizedQuery));
+        const matchedStudio = movie.search.studios?.find((name) => matchesCatalogStudio(name, matchQuery));
         if (matchedTitle) {
           score = 500;
           reason = `片名：${matchedTitle.value}`;
@@ -139,6 +142,9 @@ export function searchCatalog(index, rawQuery) {
         } else if (matchedSourceTag) {
           score = 400;
           reason = `來源標籤：${matchedSourceTag}`;
+        } else if (matchedStudio) {
+          score = 350;
+          reason = `片商：${catalogStudioLabel(matchedStudio)}`;
         } else if (compactSearchText(movie.search.slug).includes(normalizedQuery)) {
           score = 300;
           reason = `作品網址：${movie.search.slug}`;
