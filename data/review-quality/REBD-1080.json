@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "REBD-1080",
+  "review_sha256": "e7216a757e0172bb49a6f7cd6c5827a5f8a19b778c71721e6b268b1ac7525717",
+  "selected_thesis": "本作的來源簡介以篠原伊代的水邊寫真氛圍與訪談企劃為重點；本站另一部同演員評析則有重大專案與雙人社長接待的職場前提。讀者可依想看的人物配置與設定選擇，不能由宣傳文案推斷成片品質。",
+  "title_basis": {
+    "performer": "篠原伊代",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "篠原伊代",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Iyo2",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "Iyo（篠原いよ）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "篠原伊代",
+    "presentation_feature": "Iyo2",
+    "editorial_judgment": "回答同演員作品的選片問題：本作公開文案聚焦單一主演的寫真與訪談企劃，IPZZ-990 則以雙人社長接待專案領導者為前提；並釐清本作日期、片長版本與資料缺口。",
+    "source_keywords": [
+      "篠原伊代",
+      "Iyo2",
+      "Iyo（篠原いよ）",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以篠原伊代為主演，提及水面氛圍、普拉提與訪談企劃。",
+      "supports": "本作可按單一主演的寫真與訪談設定辨識；普拉提相關敘述僅作為宣傳文案內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-990 的來源快照設定重大專案領導者接受兩位社長接待，並與本作有共同演員篠原伊代。",
+      "supports": "兩部可比較單人寫真企劃與雙人職場接待前提，供不同選片需求參考。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日及配信開始日均為 2026-11-05，配信版片長 77 分鐘。",
+      "supports": "日期須各標類型；片長只能標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演ヘルペス☆タカ、系列 Iyo（篠原いよ），官方日文演員名為篠原いよ。",
+      "supports": "可交代署名與系列，但不足以確認系列前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料沒有評價分數或章節表；本站掃描結果列出同演員已發布評析 IPZZ-990。",
+      "supports": "評價與章節狀態須明示尚無紀錄；站內比較只連至已發布頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介對前作銷售的宣傳說法寫成已核實紀錄，也未據此確認系列前後作。",
+    "未把來源簡介中的人物特質與生活習慣寫成已核實的個人經歷。",
+    "未推論影片畫面、聲音、節奏、表現或觀看品質。",
+    "未補造 DVD 片長、FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
