@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "HMN-770",
+  "generated_at": "2026-12-20T01:06:23.471Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-770.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "追擊中出FUCK",
+    "premise": "作品以「追擊中出FUCK」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「追擊中出FUCK」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "追擊中出FUCK",
+      "仰天到飄在空中漏尿高潮"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "五日市芽依在本作的寫真拍攝突襲設定，與本站其他已發布作品的人物關係有何差異？這會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN770",
+      "supports": "核對本中、演員日文署名、官方發售日、DVD 版片長、導演及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對 FANZA 官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=98FIMRXdl11&cat=19",
+      "supports": "本站來源檔所保留的日期、中文標題與寫真拍攝突襲設定。"
+    },
+    {
+      "url": "/works/hmn-656/",
+      "supports": "本站已發布評析所述的舊識、工作煩惱與相約設定。"
+    },
+    {
+      "url": "/works/dass-832/",
+      "supports": "本站已發布評析所述的製作現場及以工作名義推動的非自願設定。"
+    }
+  ],
+  "angle_candidates": [
+    "寫真拍攝遭突襲的設定，如何與同演員的舊識約會題材區分？",
+    "本作與同演員其他非自願題材，壓力從何而來？",
+    "追擊中出FUCK的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以寫真拍攝期間遭突襲、被施加藥劑的非自願設定為選片關鍵；它不同於 HMN-656 從舊識與工作煩惱建立的關係，也不同於 DASS-832 以職場規則施壓的前提。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "五日市芽依",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "追擊中出FUCK",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "五日市芽依的寫真拍攝突襲企劃",
+  "display_short_title": "寫真拍攝遭突襲",
+  "title": "從寫真拍攝突襲設定，怎麼選這部作品？",
+  "seo_title": "HMN-770 五日市芽依｜寫真拍攝突襲設定選片評析",
+  "social_title": "HMN-770 五日市芽依｜寫真拍攝突襲設定怎麼選",
+  "short_review": "公開簡介以五日市芽依拍攝寫真時遭突襲、被施加藥劑作為前提。想找明確的非自願企劃設定，可先核對這部；偏好舊識逐步親近的人物關係，則可比較 HMN-656。",
+  "editorial_angle": "以突襲發生的場合與壓力來源，對照同演員已發布作品，說明不同題材的選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列五日市芽依、導演苺原、官方發售日與 DVD 版片長；系列欄未列。",
+      "supports": "作品身分、官方欄位與版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "將配信資料與官方發售日、DVD 版資料分開記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以寫真拍攝期間遭突襲及被施加藥劑作為設定。",
+      "supports": "本作的題材判斷及適合、不適合的理由。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 HMN-656 評析記載舊識談工作煩惱後相約；DASS-832 評析記載製作現場的職場壓力。",
+      "supports": "同演員作品的具體設定比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把宣傳中的高潮與時長措辭當成已觀看的內容或實際演出評價。",
+    "不以品番推定官方前作、後作或系列關係。",
+    "不補寫未取得的 FANZA 評分、評論與影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看寫真拍攝遭突襲的非自願設定，可從本作開始；想看舊識互動或職場權力關係，則依相應作品的公開前提選擇。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以寫真拍攝期間遭突襲，作為本作的情境起點。",
+      "本中官方作品頁列導演苺原，系列欄未列。",
+      "DVD 版與配信版各有獨立的官方片長紀錄。"
+    ],
+    "audience_for": [
+      "想先確認五日市芽依作品中，拍攝場合如何成為非自願情境起點的讀者。",
+      "想依公開設定區分突襲企劃與舊識約會題材的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸藥劑與非自願設定的讀者。",
+      "偏好從既有交情逐步建立關係的讀者；HMN-656 的公開前提更接近這項需求。"
+    ],
+    "questions_answered": [
+      "本作與 HMN-656、DASS-832 的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "兩種版本的片長及評價、章節資料目前有何紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "寫真拍攝如何變成選片關鍵",
+      "body": "HMN-770 是本中推出、由五日市芽依演出的作品；本中官方頁的日文署名同為「五日市芽依」。本站來源簡介把她正在拍攝寫真時遭突襲、被施加藥劑，寫成企劃起點。這使拍攝場合與非自願情境成為辨識本作的線索。簡介後續使用強烈的宣傳措辭，本文只據此說明題材，不把它當成已核實的演出表現。來源沒有提供可核對的官方章節表，章節安排尚無紀錄。"
+    },
+    {
+      "heading": "同樣由五日市芽依演出，壓力從哪裡來？",
+      "body": "本站已發布的[HMN-656](/works/hmn-656/)以舊識談工作煩惱、相約後關係變化為前提；本作則從拍攝現場遭突襲開始。若想看既有交情如何推動人物接近，可先查 HMN-656；若要找突發事件主導的企劃，本作的公開設定更直接。[DASS-832](/works/dass-832/)同樣涉及非自願情境，但其來源把壓力放在成人影片製作現場的工作規則，而非本作的寫真拍攝突襲。想比較其他人物關係，本站也有以經濟援助為前提的[DASS-307](/works/dass-307/)、從鄰里糾紛與道歉壓力出發的[DSOD-130](/works/dsod-130/)，以及以櫃檯接待為起點的[WAAA-714](/works/waaa-714/)。這些都是同演員已發布評析的設定比較，不代表它們互為續作。"
+    },
+    {
+      "heading": "適合誰，以及需要避開的設定",
+      "body": "想按五日市芽依與寫真拍攝場合找片，且能接受藥劑、突襲與非自願前提的讀者，可以從本作公開簡介判斷題材是否合意。若不想接觸這些設定，本作可能不適合；若偏好從舊識對話與工作煩惱建立的人物關係，HMN-656 更值得先查。片商官方頁未列系列，官方前作與後作也尚無紀錄，不能憑相近番號替本作排出順序。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HMN770)列官方發售日為 2025 年 12 月 16 日，DVD 版片長為 120 分鐘，DVD 品番為 HMN770，導演為苺原；官方頁未列系列。FANZA 公開前端資料列官方配信開始日為 2025 年 12 月 12 日，FANZA 品番為 hmn00770。本站來源檔另記 2025 年 12 月 12 日；來源檔日期類型尚未核實，即使日期相同，也須與官方配信開始日各自保留。\n配信版片長為 120 分鐘；兩版官方紀錄的分鐘數相同，沒有片長差額。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00770)可供核對配信商品；[本中官方女優頁](https://honnaka.jp/actress/detail/831289)可供核對人物署名。片商作品頁另提供[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn770/)購買連結，但本次未開啟該 DVD 頁，因此不引用其中其他欄位。本站[來源頁](https://cc18.tv/player.php?uuid=98FIMRXdl11&cat=19)供核對來源資料，並非片商官網。"
+    },
+    {
+      "heading": "常見問題與資料範圍",
+      "body": "**為何會看到兩個不同日期？** 2025 年 12 月 16 日是片商列出的官方發售日；2025 年 12 月 12 日另有 FANZA 核對的官方配信開始日。本站來源檔也記後一日期，但其日期類型尚未核實。\n**DVD 與配信版片長有差嗎？** 兩者各有官方版本紀錄，數值相同；不能因為相同就把 DVD 資料當作配信資料。\n**有評價或章節可參考嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；女優官方 X 尚無紀錄。\n本文依本站來源資料、本中官方作品與人物頁，以及 FANZA 公開前端資料整理，核對日為 2026 年 12 月 20 日。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4358a04fd48cc23c52d0e1966fdb656f724288e2c2fed3af4556231316b63303",
+    "response_sha256": "7841003344d3a1283e25077580bb904b8b5c008a835605792933325c54601041",
+    "research_input_sha256": "5d72c3b1dcb19c9b65938c95c202883483a75b391cfc5d6d6f6647379e827171",
+    "official_facts_sha256": "e13c47589fd4227dc3aec59543afed0d044cb79978c7c0a52241caeb81550744",
+    "official_listings_sha256": "5a22471489aae0b58964a85892eecd10566c64c1c4bff5549ce4ff621552b429",
+    "related_source_ids": [
+      "DSOD-130",
+      "DASS-307",
+      "HMN-656",
+      "DASS-832",
+      "WAAA-714",
+      "HMN-927"
+    ]
+  }
+}
