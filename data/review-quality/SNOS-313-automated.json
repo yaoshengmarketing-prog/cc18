@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SNOS-313",
-  "checked_at": "2026-12-02T02:59:04.886Z",
-  "review_sha256": "e5f3f8299ec3e6075c04e15b4d07af4a0b1e5c6b9212d5080b91e0a18e981b33",
+  "checked_at": "2026-12-20T09:19:55.613Z",
+  "review_sha256": "87d7ddc465e032007c0157b2d68aeb579dee2a7dc80ae803ab8c46c48d10346d",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -14,7 +14,6 @@
     "title_lacks_primary_source_adult_topic",
     "title_lacks_source_core_concept",
     "source_core_concept_not_developed",
-    "sitewide_reused_sentences",
     "insufficient_audience_fit"
   ],
   "findings": [
@@ -43,17 +42,12 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "sitewide_reused_sentences",
-      "scope": "PASS_WITH_NOTES",
-      "reason": "SITEWIDE_ORIGINALITY_WARNING"
-    },
-    {
       "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
