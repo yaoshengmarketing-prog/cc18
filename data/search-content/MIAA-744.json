@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIAA-744",
+  "generated_at": "2026-12-20T11:10:55.644Z",
+  "source_snapshot_hash": "sha256:6ac6978406eb13f6c6253ed45e7693af8fda8f5cba3c4705941f8184b0f98a23",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看職場同事在公司聚會後發展的公開設定，可先查本作；想看原本相識的人重逢，可比較站內其他白桃花作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以後輩同事、公司飲酒會及錯過末班車串起設定。",
+      "片商作品頁列導演タイガー小堺，官方系列欄未列。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好職場同事關係，並想從公司飲酒會這個明確起點挑片的讀者。",
+      "想比較白桃花作品中「原本是同事」與「久別重逢」兩種人物關係的讀者。"
+    ],
+    "not_for": [
+      "專找青梅竹馬重逢設定的讀者；ROYD-112 的來源快照更直接符合這項條件。",
+      "必須先有官方章節表或 FANZA 評價才決定的讀者；這兩類資料目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ROYD-112",
+      "relation_type": "same_performer",
+      "reason": "同樣由白桃花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白桃花"
+      ],
+      "contrast_signals": [
+        "淫蕩地看著我嗎",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "HND-896",
+      "relation_type": "same_performer",
+      "reason": "同樣由白桃花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白桃花"
+      ],
+      "contrast_signals": [
+        "はじめてのナマ中出し（本中）",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "MIFD-131",
+      "relation_type": "same_performer",
+      "reason": "同樣由白桃花出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白桃花"
+      ],
+      "contrast_signals": [
+        "新人20歳的夢",
+        "美少女設定"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員的重逢題材差在哪？",
+    "三個日期與兩種版本片長各指什麼？",
+    "目前能否查到官方章節及 FANZA 評價？"
+  ]
+}

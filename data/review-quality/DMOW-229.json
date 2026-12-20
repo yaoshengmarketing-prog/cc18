@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DMOW-229",
+  "review_sha256": "285313168894f1de5e423f1c6792e0790bc0312f05c3e9bfc073a67783783d69",
+  "selected_thesis": "本作適合先按多人與明確互動主題挑片；若想先確認人物關係與故事起點，善場麻美演出的 HEZ-933 提供了不同選擇。",
+  "title_basis": {
+    "performer": "有星青理、水瀨沙奈、若月萌亞、善場麻美(茉城麻美)、廣瀨美結、青坂あおい",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有星青理",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "比小穴還要舒服吧",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "performer",
+        "value": "水瀨沙奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "若月萌亞",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "有星青理",
+    "presentation_feature": "比小穴還要舒服吧",
+    "editorial_judgment": "用已提供的來源快照比較多人主題企劃與同演員作品的人物設定，並明確保留官方資料缺口。",
+    "source_keywords": [
+      "有星青理",
+      "比小穴還要舒服吧",
+      "水瀨沙奈",
+      "若月萌亞"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照列六位演員，簡介集中描述共同的互動主題。",
+      "supports": "本作可按多人與主題明確度辨識；快照不足以判定成片如何呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HEZ-933 來源快照以人妻誤送與婚外關係為故事起點。",
+      "supports": "同有善場麻美演出，但讀者可依人物故事或多人主題做不同選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CEAD-763 來源快照列七組女性的雙人企劃。",
+      "supports": "同有廣瀨美結演出，但其雙人組合安排與本作的六人共同主題不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-20 核對摘要未取得官方日期、版本片長、導演、系列及 FANZA 評價。",
+      "supports": "相關欄位均須標示尚無紀錄，不能由來源檔日期或宣傳文字補推。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推測版本片長、導演、官方系列、前後作或 FANZA 口碑。",
+    "未將宣傳文案當成已觀看的畫面、聲音或演出評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
