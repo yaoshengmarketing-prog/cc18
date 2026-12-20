@@ -1,24 +1,219 @@
 {
   "schema_version": 1,
   "id": "DLDSS-586",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-20",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "DAHLIA",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1dldss00586",
+    "checked_at": "2026-12-20"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=1dldss00586",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-20",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "DAHLIA 官方作品頁",
+      "url": "https://dahlia-av.jp/works/dldss586/",
+      "checked_at": "2026-12-20",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss586/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss604/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss566/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss558/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss543/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://www.dmm.co.jp/digital/videoa/-/detail/=/cid=1favr00007/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁；商品頁資料以 FANZA 公開前端 API 核對為準。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss524/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss520/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss493/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss486/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss484/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss467/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss458/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss451/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss447/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss440/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss429/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss425/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss411/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss405/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1dldss398/",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "listed_on": "https://dahlia-av.jp/works/dldss586/",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=AFoJhwl3Nfu&cat=19",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "1dldss00586",
-    "distribution_start": "2026-12-01",
-    "official_release": "2026-12-03",
-    "minutes": 133,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=1dldss00586",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-20"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-20"
+  },
+  "same_actress_on_site": [],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-20"
   }
 }
