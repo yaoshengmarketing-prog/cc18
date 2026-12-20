@@ -231,7 +231,13 @@ export function buildWorkPublicProfile(record, {today = new Date()} = {}) {
     if (!chosen.primary && !chosen.variants.length) continue;
     const row = {
       key: field,
-      label,
+      // DEEP'S lists only 収録時間, not a DVD edition. Keep this correction
+      // scoped to the verified work/value/source; never relabel another DVD.
+      label: id === 'DVMM-457' && field === 'dvd_runtime'
+        && chosen.primary?.value === 125
+        && chosen.primary?.source_url === 'https://deeps.net/item/detail.php?dvmm-457'
+        && !chosen.variants.length
+        ? '片商單品頁片長（未標版本）' : label,
       items: chosen.primary
         ? [{
           text: renderValue(chosen.primary.value, options),
