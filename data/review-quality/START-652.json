@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "START-652",
+  "review_sha256": "a1960dc954efbb9f845f0dcf598b4ef389f730ac48d035320994bf51101ca70c",
+  "selected_thesis": "START-652 的選片線索是精神科醫院中的特殊護理業務；START-625 則以同住期間的次數挑戰為主。兩部同由七瀬温演出，但公開設定指向不同的選片需求。",
+  "title_basis": {
+    "performer": "七瀬温",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "七瀬温",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "七瀨温",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "七瀬温",
+    "presentation_feature": "七瀨温",
+    "editorial_judgment": "用精神科醫院的工作設定，對照同演員另一部以同住挑戰為主的企劃，並分清各項官方日期與版本資料。",
+    "source_keywords": [
+      "七瀬温",
+      "七瀨温",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定七瀬温在導入特殊護理業務的精神科醫院工作。",
+      "supports": "本作以護理工作身分和醫院情境作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-625 的來源簡介以七瀬温與一名男性二十四小時同住、挑戰次數為企劃前提；本站已有該作評析。",
+      "supports": "同演員兩部作品可按工作情境與同住挑戰的具體設定差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別提供出品、發售、配信及版本片長紀錄。",
+      "supports": "各日期與片長須保留原有類型，不能互相改稱。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把作品宣傳中的「工作實錄」視為真實醫療工作紀錄。",
+    "不推論影片分段、拍攝方式、演出感受或觀看品質。",
+    "不把 START-625 稱為官方前作，也不推定兩部屬同一系列。",
+    "不補寫 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
