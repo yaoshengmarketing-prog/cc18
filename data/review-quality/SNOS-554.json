@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-554",
+  "review_sha256": "fbfab4ad85f5efc547f79f72f205e38bf08aff0fd94159205c375d620e3bd480",
+  "selected_thesis": "本作以加班後錯過末班車、接受後輩借宿邀請為起點；相較於同演員另外兩部已發布評析，它更適合想找職場熟人與臨時借宿設定的讀者。",
+  "title_basis": {
+    "performer": "初美なのか",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "初美なのか",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "錯過末班車了嗎",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "すっぴんと無防備な部屋着に僕は理性が吹っ飛び…",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "初美なのか",
+    "presentation_feature": "錯過末班車了嗎",
+    "editorial_judgment": "以職場同事的借宿邀請為核心，對照初美なのか其他已發布作品的人物關係與事件起點。",
+    "source_keywords": [
+      "初美なのか",
+      "錯過末班車了嗎",
+      "すっぴんと無防備な部屋着に僕は理性が吹っ飛び…",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介描述加班、錯過末班車、後輩提出借宿邀請，以及主角已有女友。",
+      "supports": "本作的選片重點是職場熟人之間的臨時借宿與既有伴侶關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-434 的來源快照以研究與祕密實驗為事件起點；SNOS-393 的來源快照以性騷擾上司取得時間停止能力為設定。",
+      "supports": "三部同演員作品可依人物關係與事件起點區分，不能視為同一故事或官方前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別記錄官方發售日、DVD 版片長、官方配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料列導演 TAKE-D、官方系列名稱；評價分數與官方章節表尚無紀錄。",
+      "supports": "可交代官方署名與資料邊界，不能補寫評價、章節或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「初美菜乃花」升為主要名稱；目前沒有已核准的繁中顯示名，採用人物關係中的初美なのか。",
+    "未從公開簡介推論影片品質、實際演出、鏡頭或聲音。",
+    "未將來源檔日期改稱官方配信開始日，也未依番號推定系列前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

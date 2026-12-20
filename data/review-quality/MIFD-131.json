@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIFD-131",
+  "review_sha256": "56347745e51528e2f30f285c75ae93c32d0aa05910cf68b494ab3b38a376902a",
+  "selected_thesis": "本作以白桃花的出道決定作為公開文案主軸；想看明確的入行企劃，可先查本作，偏好另一項首次體驗或舊識重逢設定，則可對照本站另外兩篇同演員評析。",
+  "title_basis": {
+    "performer": "白桃花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白桃花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "新人20歳的夢",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白桃花",
+    "presentation_feature": "新人20歳的夢",
+    "editorial_judgment": "比較同演員作品的企劃起點，並分清官方日期與兩種版本的片長。",
+    "source_keywords": [
+      "白桃花",
+      "新人20歳的夢",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方日文題名與作品資料",
+      "supports": "本作的出道企劃主軸、白桃はな署名、官方發售日、DVD 版片長、導演及系列欄狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日與配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔及同演員作品簡介",
+      "supports": "白桃花的來源名稱、本作來源檔日期，以及 HND-896、ROYD-112 可比較的公開設定。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介中的人物經歷當成已核實的本人傳記。",
+    "未由題名中的日數推算拍攝、發售或兩部作品的先後關係。",
+    "未推論實際畫面、聲音、演出品質或影片分段。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-230",
+  "review_sha256": "2c04fd471bbc8b6488f02ab57bb9aa3a122b693ce6019a54fd758455a8964dba",
+  "selected_thesis": "本作的可辨識之處，是把月額支援網站上的內容創作與支援者要求設為故事前提；挑選宍戶里帆作品時，應先分清自己想看這種改編設定，還是酷暑、醫院、友人過夜等不同情境。",
+  "title_basis": {
+    "performer": "宍戶里帆",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宍戶里帆",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "秘密公開計劃",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宍戶里帆",
+    "presentation_feature": "秘密公開計劃",
+    "editorial_judgment": "以訂閱創作者的設定為中心，對照同演員作品的不同故事起點，並分清官方日期、來源檔日期與配信版資料。",
+    "source_keywords": [
+      "宍戶里帆",
+      "秘密公開計劃",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述女大學生文乃在月額支援網站發布成人內容，後來獲社團前輩協助，並回應支援者要求。",
+      "supports": "本作以內容創作、協助者與支援者關係作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員宍戸里帆、導演ヴェルベット長田、系列秘公開プラン，以及配信版與日期資料。",
+      "supports": "作品身分及版本資料可分別標示，不必從來源檔日期推測官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 DSOD-017 與 DSOD-067 來源簡介分別以酷暑房間、熱瑜伽教室的下藥情境為前提。",
+      "supports": "同演員作品可按具體設定與題材界線比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介所稱的系列銷量當成已獨立核實的數字。",
+    "未推測漫畫改編內容在影片中的分段方式、實際畫面或演出品質。",
+    "未推定同系列前作、後作或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
