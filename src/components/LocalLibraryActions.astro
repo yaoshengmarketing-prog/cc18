@@ -1,0 +1,19 @@
+---
+interface Props {href: string; title: string; kind: 'work' | 'performer';}
+const {href, title, kind} = Astro.props;
+---
+<section data-local-library data-href={href} data-title={title} aria-label="本機清單">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.75rem">
+    {kind === 'work' ? <>
+      <button class="button secondary" type="button" data-save-kind="favorite" aria-pressed="false" disabled>收藏</button>
+      <button class="button secondary" type="button" data-save-kind="watched" aria-pressed="false" disabled>已看過</button>
+    </> : <button class="button secondary" type="button" data-save-kind="follow" aria-pressed="false" disabled>關注</button>}
+    <a href="/saved/">本機清單</a>
+  </div>
+  <p data-library-status role="status"></p>
+</section>
+<style is:inline>
+  [data-local-library] .button.secondary { color: #25242b; background: #fff; border: 1px solid #77737c; }
+  [data-local-library] .button.secondary:hover { background: #f0eef2; }
+</style>
+<script is:inline type="module" src="/scripts/local-library.mjs"></script>

@@ -1,0 +1,53 @@
+---
+// @ts-nocheck
+const {performer, career} = Astro.props;
+const {works, latest, latestSolo, latestCompilation, upcoming, officialCovers} = career;
+const debut = performer.profile?.debut_work;
+const years = [...new Set(works.map(({date}) => date?.slice(0, 4)).filter(Boolean))];
+const makers = [...new Set(works.map(({maker}) => maker).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ja'));
+const types = [...new Set(works.map(({label}) => label).filter(Boolean))];
+---
+{(latest || latestCompilation || upcoming) && <section class="selection-analysis" aria-label="發行紀錄">
+  <div class="selection-panel">
+    <h2>發行紀錄</h2>
+    <dl>{[['最近發行', latest], ['最近合集收錄', latestCompilation], ['已公布待發行', upcoming]].map(([label, work]) => work && <div><dt>{label}</dt><dd>
+      {work.href ? <a href={work.href}>{work.code}</a> : work.code}　<time datetime={work.date}>{work.date}</time>
+    </dd></div>)}</dl>
+  </div>
+</section>}
+{(debut || latestSolo) && <section class="selection-analysis" aria-label="出道作與最新個人作品">
+  <div class="selection-panel">
+    <h2>出道作與最新個人作品</h2>
+    <dl>
+      {debut && <div><dt>出道作</dt><dd>{debut.catalog_code}{debut.release_date && <>　<time datetime={debut.release_date}>{debut.release_date}</time></>}　<a href={debut.source.url} rel="sponsored noopener noreferrer" target="_blank">資料來源</a></dd></div>}
+      {latestSolo && <div><dt>最新個人作品</dt><dd>{latestSolo.href ? <a href={latestSolo.href}>{latestSolo.code}</a> : latestSolo.code}　<time datetime={latestSolo.date}>{latestSolo.date}</time></dd></div>}
+    </dl>
+  </div>
+</section>}
+{works.length > 0 && <section class="selection-analysis" aria-label="完整作品年表">
+  <div class="selection-panel" data-career-index style="overflow-wrap:anywhere">
+    <h2>{performer.encyclopedia ? "本站作品年表" : "完整作品年表"}</h2>
+    {performer.encyclopedia && <p><a href={`${performer.href}works/`}>篩選完整作品目錄</a></p>}
+    <form style="display:flex;flex-wrap:wrap;gap:.75rem" aria-label="篩選作品年表" hidden>
+      {[['year','年份',years], ['maker','片商',makers], ['type','發行性質',types]].map(([key,label,values]) => values.length > 0 &&
+        <label>{label} <select name={key} style="max-width:min(100%,13rem)"><option value="">不限</option>{values.map((value) => <option value={value}>{value}</option>)}</select></label>)}
+    </form>
+    <p data-career-status role="status"></p>
+    <ol>{works.map(({code, href, date, title, maker, label}) => <li data-year={date?.slice(0, 4)} data-maker={maker} data-type={label}>
+      {href ? <a href={href}>{code}</a> : code}{title && <>　{title}</>}
+      {date && <>　<time datetime={date}>{date}</time></>}{maker && <>　{maker}</>}{label && <>　{label}</>}
+    </li>)}</ol>
+  </div>
+  <script is:inline type="module" src="/scripts/performer-career-index.mjs"></script>
+</section>}
+{officialCovers.length > 0 && <section class="selection-analysis" aria-label="官方封面照">
+  <div class="selection-panel">
+    <h2>官方封面照</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr));gap:1rem">
+      {officialCovers.map(({code, cover, href, date, source}) => <figure style="margin:0;min-width:0;overflow-wrap:anywhere">
+        <a href={href}><img src={cover} alt={`${code} 官方封面`} loading="lazy" style="width:100%;height:auto" /></a>
+        <figcaption><a href={href}>{code}</a>　<time datetime={date}>{date}</time>　<a href={source} rel="sponsored noopener noreferrer" target="_blank">來源</a></figcaption>
+      </figure>)}
+    </div>
+  </div>
+</section>}

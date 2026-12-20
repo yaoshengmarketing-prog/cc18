@@ -1,4 +1,10 @@
 ---
+import searchIndex from '../../../data/search-index-v1.json';
+import {batchThreeProtectedPaths} from '../../lib/batch-three-protection.mjs';
+import {performerCareerIndex} from '../../lib/performer-career-index.mjs';
+import PerformerCareerIndex from '../../components/PerformerCareerIndex.astro';
+import PerformerNames from '../../components/PerformerNames.astro';
+import LocalLibraryActions from '../../components/LocalLibraryActions.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PerformerCareerWorks from '../../components/PerformerCareerWorks.astro';
 import {loadPublicReleaseData, performerCollaborations} from '../../lib/public-release-data.mjs';
@@ -86,7 +92,9 @@ export async function getStaticPaths() {
     loadPublicProfiles(), loadPublicWorkProfiles(), loadEditorialCovers(catalog.performers), loadPublicReleaseData(),
   ]);
   const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
   return (catalog.performers as PerformerPageRecord[]).map((performer) => {
+    const enhanced = !batchThreeProtectedPaths.has(performer.href);
     const publicProfile = publicProfiles.get(performer.route_segment) ?? null;
     const officialNames = publicProfile?.rows.find((row: {key: string}) => row.key === 'name_ja')?.items
       .filter((item: {grade: string}) => item.grade === 'A').map((item: {text: string}) => item.text) ?? [];
@@ -102,21 +110,25 @@ export async function getStaticPaths() {
       params: {id: performer.route_segment},
       props: {
         performer,
+        enhanced,
+        nameDetails: enhanced ? namesById.get(performer.stable_performer_id) : undefined,
+        careerIndex: enhanced ? performerCareerIndex(performer, releases, today) : undefined,
         experimentTimeline,
         experimentSocials,
         catalogNames,
         seriesLinks: indexableCrossLinks(performer.href, relatedSeries),
         publicProfile,
         releaseSummary,
-        collaborations: releaseSummary ? performerCollaborations(performer, releases, catalogNames, seriesByWork) : [],
+        collaborations: releaseSummary || enhanced ? performerCollaborations(performer, releases, catalogNames, seriesByWork) : [],
         today,
       },
     };
   });
 }
 
-const releaseSummary = Astro.props.releaseSummary;
+const {releaseSummary, nameDetails, enhanced, careerIndex} = Astro.props;
 const {performer, catalogNames, publicProfile, seriesLinks, experimentTimeline, experimentSocials} = Astro.props as {experimentSocials: Array<{label: string; url: string; source: string; checkedAt: string}>; experimentTimeline?: ReturnType<typeof performerExperimentTimeline>; performer: PerformerPageRecord; catalogNames: Map<string, string>; publicProfile: any; seriesLinks: Array<{href: string; display_name: string}>};
+const publicName = performer.primary_display_name;
 const canonical = new URL(performer.href, Astro.site ?? Astro.url.origin).href;
 const aliasLabels = new Map([
   ['OFFICIAL_JA_NAME', '官方日文藝名'],
@@ -137,7 +149,7 @@ const personSchema: Record<string, unknown> = {
   '@type': 'Person',
   '@id': canonical,
   url: canonical,
-  name: performer.primary_display_name,
+  name: publicName,
 };
 const alternateNames = performer.schema_alternate_names;
 if (alternateNames.length > 0) {
@@ -180,7 +192,7 @@ const structuredData = [
     itemListElement: [
       {'@type': 'ListItem', position: 1, name: '首頁', item: new URL('/', canonical).href},
       {'@type': 'ListItem', position: 2, name: '演員', item: new URL('/actresses/', canonical).href},
-      {'@type': 'ListItem', position: 3, name: performer.primary_display_name, item: canonical},
+      {'@type': 'ListItem', position: 3, name: publicName, item: canonical},
     ],
   },
   personSchema,
@@ -200,11 +212,14 @@ const structuredData = [
   adult={true}
   structuredData={structuredData}
 >
-  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile}>
+  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
+    <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}</Fragment>
+    <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}</Fragment>
     <Fragment slot="release-statistics">{releaseSummary && <PerformerCareerWorks performer={performer} today={Astro.props.today} section="statistics" />}</Fragment>
-    <Fragment slot="collaborations">{releaseSummary && <PerformerCareerWorks performer={performer} collaborations={Astro.props.collaborations} today={Astro.props.today} section="collaborations" />}</Fragment>
+    <Fragment slot="collaborations">{(releaseSummary || enhanced) && <PerformerCareerWorks performer={performer} collaborations={Astro.props.collaborations} today={Astro.props.today} section="collaborations" />}</Fragment>
   </PerformerEncyclopedia>}
   {releaseSummary && <PerformerReleaseSummary summary={releaseSummary} />}
+  {performer.encyclopedia && careerIndex && <PerformerCareerIndex performer={performer} career={careerIndex} />}
   {!performer.encyclopedia && <>
   <article class="performer-page" data-performer-id={performer.stable_performer_id}>
     <nav class="breadcrumbs" aria-label="麵包屑">
@@ -212,10 +227,12 @@ const structuredData = [
     </nav>
     <header class="page-intro performer-intro">
       <p class="eyebrow">ACTRESS PROFILE</p>
-      <h1>{performer.primary_display_name}</h1>
+      <h1>{publicName}</h1>
       {alternateNames.length > 0 && (
         <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}
+      {nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}
+      {enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">
         {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja" data-original-performer-name>{performer.name_ja ?? profile?.name_ja}</dd></div>}
@@ -250,6 +267,8 @@ const structuredData = [
       </ol>
     </section>}
 
+    {careerIndex && <PerformerCareerIndex performer={performer} career={careerIndex} />}
+    {enhanced && <PerformerCareerWorks performer={performer} collaborations={Astro.props.collaborations} today={Astro.props.today} section="collaborations" />}
     {performer.co_performers.length > 0 && <section class="performer-relations" aria-labelledby="performer-co-title">
       <h2 id="performer-co-title">本站收錄共演</h2>
       <p>依本站已發布作品計算，同一作品中出現的演員：</p>

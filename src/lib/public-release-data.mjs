@@ -165,7 +165,7 @@ export function workComparisonRecord(work) {
 }
 
 export function performerCollaborations(performer, records, names, seriesByWork) {
-  const knownKinds = new Map(performer.encyclopedia.filmography.map(({code, kind}) => [code, kind]));
+  const knownKinds = new Map((performer.encyclopedia?.filmography ?? []).map(({code, kind}) => [code, kind]));
   const groups = new Map();
   for (const card of performer.public_works) {
     const work = records.get(card.catalog_code);

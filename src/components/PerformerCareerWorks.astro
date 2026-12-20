@@ -1,7 +1,7 @@
 ---
 // @ts-nocheck
 const {performer, collaborations, today, section} = Astro.props;
-const {filmography, career, sources} = performer.encyclopedia;
+const {filmography = [], career = [], sources = []} = performer.encyclopedia ?? {};
 const released = filmography.filter(({date, upcoming}) => date && date <= today && !upcoming);
 const personal = released.filter(({kind}) => kind === 'lead').sort((a, b) => a.date.localeCompare(b.date));
 const studios = [...new Map([...personal].reverse().filter(({maker}) => maker).map((work) => [work.maker, work])).values()]
