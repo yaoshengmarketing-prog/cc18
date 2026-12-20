@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MTALL-051",
+  "review_sha256": "deba2a4de262a93e6bf23d389fc5a50c987fda7bac5b8c4055ce339a2634cbb5",
+  "selected_thesis": "本作公開設定以白桃花的語音指示與 ASMR 為選片線索；想看人物關係如何推動故事，可轉查她的站內其他評析。",
+  "title_basis": {
+    "performer": "白桃花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白桃花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "想嘗試腦袋高潮嗎",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白桃花",
+    "presentation_feature": "想嘗試腦袋高潮嗎",
+    "editorial_judgment": "比較語音指示企劃與同演員作品的人物關係設定，並分清三種日期與配信版資料。",
+    "source_keywords": [
+      "白桃花",
+      "想嘗試腦袋高潮嗎",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文題名與來源檔簡介分別提到 ASMR、語音指示及不同情境。",
+      "supports": "本作可按語音指示企劃挑選，但不能由文案推論實際聲音或成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端列出演員白桃はな、導演 TAKE-D、系列「最高のオナサポASMR」及配信版資料。",
+      "supports": "作品身分、官方欄位與版本資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIAA-744 的來源設定是公司飲酒會後的同事關係；ROYD-112 的來源設定是舊友重逢。",
+      "supports": "兩部與本作在故事起點上的具體差異及選片取捨。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際語音、聲音效果、畫面、演出表現或影片分段。",
+    "未將來源檔日期改稱官方日期，未推定官方系列的前作或後作。",
+    "未補寫未提供的片商官網、DVD 商品頁、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}
