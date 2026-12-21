@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "movie_id": "SNOS-456",
+  "generated_at": "2026-12-21T16:45:05.059Z",
+  "source_snapshot_hash": "sha256:9b00a8793137cb85b06336147d14eaab93b771c51dd93e2b9e22601f16956667",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看對窗鄰居從注意彼此到登門的故事前提，可選本作；想按五種穿搭挑選可看 SNOS-401，想看秘密關係與末班車限制可看 SNOS-411。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以對面新搬來的模特兒鄰居為故事起點。",
+      "來源簡介寫到社群直播與登門相遇，未提供官方章節表。",
+      "SNOS-401 的公開設定偏向五種穿搭情境。",
+      "SNOS-411 的公開設定有秘密關係與末班車前的時間限制。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先從鄰居身分與登門事件判斷題材是否合意的讀者。",
+      "想比較楓富愛在鄰居故事、穿搭企劃和限時關係中不同設定的讀者。"
+    ],
+    "not_for": [
+      "主要想按多種服裝造型挑片的讀者；SNOS-401 的公開設定更直接。",
+      "偏好末班車倒數與秘密關係作為故事條件的讀者；SNOS-411 更貼近這項需求。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SNOS-401",
+      "relation_type": "same_performer",
+      "reason": "同樣由楓富愛出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楓富愛"
+      ],
+      "contrast_signals": [
+        "美少女設定",
+        "高畫質"
+      ]
+    },
+    {
+      "movie_id": "SNOS-411",
+      "relation_type": "same_performer",
+      "reason": "同樣由楓富愛出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "楓富愛"
+      ],
+      "contrast_signals": [
+        "讓我幹到末班車為止",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員其他已發布評析，具體設定差在哪裡？",
+    "為何來源檔日期與官方配信開始日相同，卻仍分開標示？",
+    "DVD 與配信版片長如何區分，官方評價與章節資料是否已有紀錄？"
+  ]
+}
