@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-602",
+  "review_sha256": "6523f6336064f41bf78e58e8d1ffa2fe4dd10b82fca89e5a364a0288be16524b",
+  "selected_thesis": "本作的選片線索是藏匿關係與被父母發現的風險；公開簡介也寫出父母外出後，人物不再受壁櫥空間限制的設定差異。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "押し入れの家出少女",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "押し入れの家出少女",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用父母是否在家這項可核對的設定差異，說明本作的選片理由，同時分清官方發售、配信及來源檔日期。",
+    "source_keywords": [
+      "押し入れの家出少女",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介分別描述父母在家與外出時的情境。",
+      "supports": "可比較壁櫥藏匿與離開壁櫥兩種設定，作為選片線索；不能據此推論成片節奏。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列出發售日、DVD 版資料、導演與系列。",
+      "supports": "作品身分與實體版本資料可分別核對。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列出配信開始日與配信版片長。",
+      "supports": "配信資料應與 DVD 資料分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定出演者姓名、年齡或經歷。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定系列前後作、影片章節、FANZA 評價或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
