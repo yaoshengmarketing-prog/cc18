@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "SNOS-496",
+  "checked_at": "2026-12-21T08:57:39.703Z",
+  "review_sha256": "e8304d3b8aa59b56fe3055bd1c46a6e31ddeb432eef628cccfcf32fb5608f1ae",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "reader_facing_production_meta",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "本站另有兩篇已發布的村上悠華評析。[SNOS-475](/works/snos-475/) 的公開簡介把人物放在打工場所，以愛捉弄人的前輩與被動的後輩為關係起點；想看職場前後輩互動，可先查那一部。[SNOS-387](/works/snos-387/) 則以 AI 設計的成人企劃"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 2
+  }
+}
