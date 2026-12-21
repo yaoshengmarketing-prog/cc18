@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-698",
+  "generated_at": "2026-12-21T06:08:18.003Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPZZ-698.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "引退作",
+    "premise": "作品以「引退作」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「引退作」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "引退作",
+      "FINAL",
+      "引退"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由桃乃木香奈演出，本作與本站已發布的 OAE-191，哪一種公開設定差異會影響選片？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPZZ698",
+      "supports": "核對本作官方日文原題、演員署名、發售日、實體版本片長、導演、系列與購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對本作配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ah5X7uslz41&cat=19",
+      "supports": "來源檔保留的標題、日期與引退主題簡介；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eK0LVRbJQfr&cat=19",
+      "supports": "已提供的 OAE-191 來源簡介列出偶像、兔女郎與小惡魔三種服裝主題；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以引退主題與多款服裝寫真企劃的設定差異，幫助同演員作品的讀者選片。",
+    "釐清發售、配信與來源檔日期，以及實體版與配信版片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以桃乃木香奈的引退作為公開主題；OAE-191 則以三種服裝主題辨識企劃。想按作品定位選擇本作、想按造型種類挑選則可查 OAE-191，兩者的宣傳設定都不能用來推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "桃乃木香奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "引退作",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "桃乃木香奈的引退作",
+  "display_short_title": "桃乃木香奈引退作",
+  "title": "引退主題與服裝企劃，怎麼選桃乃木香奈作品",
+  "seo_title": "IPZZ-698 桃乃木香奈引退作｜選片評析",
+  "social_title": "IPZZ-698 桃乃木香奈引退作",
+  "short_review": "本作的公開定位是桃乃木香奈引退作；若想找同演員的多款服裝主題，可對照站內 OAE-191。官方發售、配信與來源檔日期各有不同身分，選購版本時也應分別核對片長。",
+  "editorial_angle": "從引退主題和服裝寫真企劃的差異切入，再釐清日期與版本資料，讓讀者依可核對的設定選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列日文原題、桃乃木かな、導演 ZAMPA 與系列「引退作」。",
+      "supports": "本作的官方身分及引退主題。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商頁列官方發售日 2025-11-11、DVD 與 Blu-ray 版各 140 分鐘；FANZA 公開資料列配信開始日 2025-11-07、配信版 144 分鐘。",
+      "supports": "日期與片長須按類型、版本分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以引退及十年集大成作為宣傳主軸；OAE-191 的已提供簡介列出偶像、兔女郎與小惡魔服裝。",
+      "supports": "兩作可依公開企劃設定比較，不能據此判斷實際呈現品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析掃描結果列出 OAE-191。",
+      "supports": "提供可閱讀的站內比較作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源文案中的粉絲數與出道年數當成另經核實的人物資料。",
+    "不推定本作與 OAE-191 的實際畫面、段落安排、演出表現或觀看品質。",
+    "不依品番或引退主題推定官方前作、後作。"
+  ],
+  "decision_guide": {
+    "thesis": "想依引退作品定位挑片，可先看本作；想依已列明的多種服裝主題挑片，可查 OAE-191。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商官方作品頁將本作列入「引退作」系列。",
+      "本作來源簡介以桃乃木香奈引退與十年集大成作為宣傳主題。",
+      "OAE-191 的已提供簡介列出偶像、兔女郎與小惡魔服裝。"
+    ],
+    "audience_for": [
+      "想找桃乃木香奈以引退為明確作品定位的讀者。",
+      "想先分清實體版與配信版資料，再決定購買版本的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想按多種服裝造型挑片的讀者；本站 OAE-191 的公開簡介對此更具體。",
+      "需要官方章節表或既有觀眾評價才能選片的讀者；目前尚無相關紀錄。"
+    ],
+    "questions_answered": [
+      "本作和 OAE-191 的公開設定差在哪裡？",
+      "三種日期各代表什麼？",
+      "實體版與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "引退主題是本作的選片線索",
+      "body": "IPZZ-698 收錄桃乃木香奈，片商 IDEA POCKET 的官方日文演員署名為桃乃木かな，官方日文原題為「－FINAL IMPRESSION－ アイポケレジェンド桃乃木かな、引退。」。片商將系列列為「引退作」，導演署名 ZAMPA，標籤／レーベル列為「ティッシュ」。來源簡介也把引退與「十年集大成」放在中心；其中對年資、人氣與作品效果的形容屬宣傳說法，不能直接當成人物履歷或觀看評價。本作可由『想看以引退為主題的作品』這個需求辨認。官方章節表尚無紀錄，因此不能從文案安排影片分段。官方前作、後作尚無紀錄，不能依品番或主題推算。"
+    },
+    {
+      "heading": "和同演員的服裝寫真企劃怎麼選",
+      "body": "本站已發布的同演員評析有 [OAE-191：從三種服裝主題看這部寫真企劃](/works/oae-191/)。已提供的該作來源簡介列出偶像、兔女郎與小惡魔服裝，選片線索是明確列名的多種造型；本作的片商系列與來源簡介則集中在引退定位。若想先看同一演員的造型企劃，可查 OAE-191；若想找以引退為主題的作品，本作較符合搜尋目的。這項比較只涉及公開設定，不能推論哪部的實際內容或品質更好。兩作也沒有可核對的官方前後作關係。"
+    },
+    {
+      "heading": "三種日期與各版本片長",
+      "body": "片商官方作品頁列官方發售日為 2025 年 11 月 11 日。FANZA 公開資料列官方配信開始日為 2025 年 11 月 7 日。本站來源檔日期原值同為 2025 年 11 月 7 日；來源檔日期類型尚未核實，即使與配信開始日同日，也須分開保留。DVD 品番為 IPZZ698，Blu-ray 品番為 9IPZZ698，FANZA 品番為 ipzz00698。\nDVD 版 140 分鐘。Blu-ray 版 140 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00698)對應配信版 144 分鐘。\n配信版與兩種實體版各相差 4 分鐘；公開數字只能說明版本紀錄不同，不能據此判定差異出現在哪些內容。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "想按桃乃木香奈的引退主題挑選，或想確認 IDEA POCKET 官方列出的導演、系列與版本資料，本作有明確的公開線索。若主要想找多種服裝造型，OAE-191 的簡介對造型種類說得更具體。若購買決定仰賴逐段內容或觀眾口碑，目前官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。女優官方 X 尚無紀錄；本次未用未核對的帳號補足。"
+    },
+    {
+      "heading": "正版連結、常見問題與資料出處",
+      "body": "正版資料可查 [IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ698)、[IDEA POCKET 官方女優頁](https://ideapocket.com/actress/detail/70591)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00698)。片商作品頁另列 [FANZA DVD 購買連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipzz698/)與 [Blu-ray 購買連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9ipzz698/)；本次未開啟這兩個商品頁，因此不引用頁內其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=ah5X7uslz41&cat=19)僅供核對來源檔，不是片商官網。\n問：11 月 7 日和 11 月 11 日為何都出現？答：前者是已核對的官方配信開始日，後者是片商官方發售日；另有同為 11 月 7 日的本站來源檔日期，其類型尚未核實。\n問：不同版本片長差在哪裡？答：DVD 與 Blu-ray 的官方紀錄相同，配信版紀錄多 4 分鐘；目前沒有資料能說明內容差異。\n問：有評價或章節表嗎？答：FANZA 評價分數、評論及官方章節表尚無紀錄。\n上述官方欄位核對自 IDEA POCKET 作品頁、女優頁及 FANZA 公開前端資料；來源設定依本站已提供的來源檔與 OAE-191 關聯資料整理。本次核對日為 2026 年 12 月 21 日，沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "5d498fc20e625785b542e88c5b82489b185a436ba06bd7a91a8a8fb8ca370358",
+    "response_sha256": "5417293460cc65e8e741f0986feb521cfa6ccc2f9e8a104f2b6f81c4149f1724",
+    "research_input_sha256": "88f4288a2aa2fec9c5f370cb64b19c2b180335b5d466ad3dc8e8aa6d87c37aec",
+    "official_facts_sha256": "5769cb87d0730aa73b3ea7337cb080b04229c2432897a1092950120e014b1e3e",
+    "official_listings_sha256": "61fcc63bc29a5cbdd475e8900f4d396342c91ececc72e5204ba3769626a39d46",
+    "related_source_ids": [
+      "OAE-191"
+    ]
+  }
+}
