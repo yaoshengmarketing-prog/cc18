@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "HHF-123",
+  "review_sha256": "ceee3b7db6de4dc46a5f584aa18216a750626a5a433688cb81954e2eef43506c",
+  "selected_thesis": "公開文案以護士主題精選為選片線索，提到檢查與夜班兩種工作情境；資料不足以確認單一病房故事線或實際章節安排。DVD 與配信版的日期、片長也須分開核對。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "先幹一發再幹一發",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "先幹一發再幹一發",
+    "presentation_feature": "企劃片",
+    "editorial_judgment": "以公開文案中的工作情境差異作為選片依據，並釐清官方發售、配信及來源檔日期與兩種版本片長。",
+    "source_keywords": [
+      "先幹一發再幹一發",
+      "企劃片",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題將作品稱為精選，簡介分別提到檢查與夜班。",
+      "supports": "可將護士主題和兩種工作情境作為選片線索，但不能據此編出章節順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列官方發售日及 DVD 版片長。",
+      "supports": "官方發售日為 2026-12-22；DVD 版為 240 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "官方配信開始日為 2026-12-18；配信版為 244 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照另記日期 2026-12-18，日期類型未核實。",
+      "supports": "來源檔日期須保留原值，不能因與配信開始日同日而改稱配信日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "單一病患的完整故事線、實際情節順序與影片章節",
+    "演員姓名、人物經歷及同演員作品番號",
+    "導演、官方系列及前後作推定",
+    "FANZA 評分、評論與觀看品質",
+    "未觀看影片的畫面、聲音、台詞及演出描述"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
