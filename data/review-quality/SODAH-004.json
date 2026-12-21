@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SODAH-004",
+  "review_sha256": "c03bcba4208ce14fc01c8a0888bff4e97903811b154737524536a2c717475dda",
+  "selected_thesis": "本作的選片線索是圖書室相識後，一方為了得到喜愛之人的認同而改變自己；SODAH-002 則以三人心意錯位推動關係。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "倉本堇",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "図書室（青春リクリエイター）",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "倉本堇",
+    "editorial_judgment": "以人物改變自己的動機及回應對方要求時的壓力，和同演員作品的三人關係設定作具體比較。",
+    "source_keywords": [
+      "倉本蓳",
+      "倉本堇",
+      "図書室（青春リクリエイター）",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄圖書室相識、摘下眼鏡後改用隱形眼鏡、改變妝髮，以及因害怕被討厭而回應對方要求。",
+      "supports": "本作以雙人關係中的自我改變與取悅對方作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SODAH-002 的已提供來源簡介記錄文化祭背景，以及三人之間未能交會的心意。",
+      "supports": "兩部同演員作品在人物數量與關係衝突上有可核對的差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "寫稿前核對的 FANZA 官方摘要列官方發售日 2026-11-10、官方配信開始日 2026-11-06、配信版 147 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果包含 SODAH-002、SOAV-107 等同演員作品。",
+      "supports": "可提供已發布頁面的內部連結，不以番號相近推定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員年齡、人物年齡或人物經歷。",
+    "未把宣傳設定推論為成片品質、實際演出或影片分段。",
+    "未將 SODAH-002 稱為本作前作，也未推定系列固定情節。",
+    "未補寫 DVD、Blu-ray 版本片長或未提供的商店連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
