@@ -1,24 +1,60 @@
 {
   "schema_version": 1,
   "id": "XVSR-906",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-21",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "MAX-A",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=xvsr00906",
+    "checked_at": "2026-12-21"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=xvsr00906",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-21",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=1zEaQsWC22F&cat=19",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "xvsr00906",
-    "distribution_start": "2026-10-31",
-    "official_release": "2026-11-03",
-    "minutes": 101,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=xvsr00906",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-21"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-21"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "FTKD-045",
+      "title": "同樣由小鈴蜜柑演出，這次的主動性從哪裡開始？",
+      "path": "/works/ftkd-045/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "JERA-050",
+      "title": "JERA-050 小鈴蜜柑｜初次吞精的打工妹：以企劃設定推動角色變化",
+      "path": "/works/jera-050/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-21"
   }
 }

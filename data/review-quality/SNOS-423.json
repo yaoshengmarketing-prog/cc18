@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-423",
+  "review_sha256": "1548831b92875edd9dd6f6c160491e7f46a0ea4bd582514e9b0f9a79e00b51b9",
+  "selected_thesis": "本作的選片關鍵是水泳部顧問利用指導權力逐步越界；想看同演員其他設定的讀者，可依職場出差、家庭舊識或人像企劃分流。",
+  "title_basis": {
+    "performer": "雛形みくる",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "雛形みくる",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "剛入水泳部的170公分",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "雛形みくる",
+    "presentation_feature": "剛入水泳部的170公分",
+    "editorial_judgment": "以公開設定比較同演員作品中的權力關係與選片取捨，不從宣傳文案推論成片表現。",
+    "source_keywords": [
+      "雛形みくる",
+      "剛入水泳部的170公分",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料",
+      "supports": "官方發售日為 2026-11-10，DVD 版為 150 分鐘，導演列肉尊，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-11-06，配信版為 148 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "故事設定涉及水泳部顧問利用指導關係，並包含性騷擾與偷拍。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源快照與本站已發布評析",
+      "supports": "SNOS-380 是職場出差同房設定，SNOS-363 是家庭舊識設定，FWAY-103 以純白形象及高畫質人像企劃為主。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名升為演員主要名稱。",
+    "未推定角色或演員年齡、官方系列、前後作或影片章節。",
+    "未將宣傳文案當作實際畫面、演出品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
