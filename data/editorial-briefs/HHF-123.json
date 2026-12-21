@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "HHF-123",
+  "generated_at": "2026-12-21T01:44:52.204Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HHF-123.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "先幹一發再幹一發",
+    "premise": "作品以「先幹一發再幹一發」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「先幹一發再幹一發」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "先幹一發再幹一發",
+      "護士"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "企劃片",
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "本作的公開資料，能讓讀者按單一病房故事選片，還是按護士主題精選選片？",
+  "research_sources": [
+    {
+      "url": "https://hhh-av.com/works/detail/HHF123",
+      "supports": "Hunter 官方作品頁列出作品原題、官方發售日、DVD 版片長與 DVD 購買連結；導演及系列未列。核對日為 2026-12-21。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料列出官方配信開始日、配信版片長、品番與 HHHグループ 標示。核對日為 2026-12-21。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=mC5P8D24I4d&cat=19",
+      "supports": "本站已提供的來源快照含護士主題、檢查與夜班兩種宣傳情境，以及來源檔日期；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從護士主題精選的公開定位，說明讀者能確認的情境與不能確認的故事安排。",
+    "分清 DVD 與配信版的片長、日期和正版入口。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開文案以護士主題精選為選片線索，提到檢查與夜班兩種工作情境；資料不足以確認單一病房故事線或實際章節安排。DVD 與配信版的日期、片長也須分開核對。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "先幹一發再幹一發",
+      "source_field": "title"
+    },
+    {
+      "type": "theme",
+      "value": "企劃片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "護士主題的VIP病房精選",
+  "display_short_title": "VIP病房護士精選",
+  "title": "從檢查與夜班設定挑選護士主題精選",
+  "seo_title": "HHF-123 護士主題精選｜VIP病房設定與版本資料",
+  "social_title": "HHF-123｜VIP病房護士主題怎麼選",
+  "short_review": "Hunter 的公開文案將本作定位為護士主題精選，並提到檢查與夜班兩種情境。適合先按職業與情境挑片的讀者；若需要明確的單一故事線或章節表，現有資料尚無法回答。",
+  "editorial_angle": "以公開文案中的工作情境差異作為選片依據，並釐清官方發售、配信及來源檔日期與兩種版本片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題將作品稱為精選，簡介分別提到檢查與夜班。",
+      "supports": "可將護士主題和兩種工作情境作為選片線索，但不能據此編出章節順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列官方發售日及 DVD 版片長。",
+      "supports": "官方發售日為 2026-12-22；DVD 版為 240 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "官方配信開始日為 2026-12-18；配信版為 244 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照另記日期 2026-12-18，日期類型未核實。",
+      "supports": "來源檔日期須保留原值，不能因與配信開始日同日而改稱配信日期。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "單一病患的完整故事線、實際情節順序與影片章節",
+    "演員姓名、人物經歷及同演員作品番號",
+    "導演、官方系列及前後作推定",
+    "FANZA 評分、評論與觀看品質",
+    "未觀看影片的畫面、聲音、台詞及演出描述"
+  ],
+  "decision_guide": {
+    "thesis": "想按護士主題及檢查、夜班兩種宣傳情境找精選作品，可先看本作；若選片依賴單一故事線、章節或評價，現有資料尚不足以判斷。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源將本作定位為護士主題精選。",
+      "公開簡介提到檢查與夜班兩種工作情境。",
+      "官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想以護士職業設定挑選精選作品的讀者。",
+      "想比較檢查與夜班兩種宣傳情境，而不預設完整故事線的讀者。"
+    ],
+    "audience_not_for": [
+      "需要先確認單一病患故事或正式章節安排才選片的讀者。",
+      "必須參考已記錄的 FANZA 分數或評論才決定的讀者。"
+    ],
+    "questions_answered": [
+      "檢查與夜班設定對選片有什麼差別？",
+      "官方發售日、配信開始日與來源檔日期為何不同？",
+      "DVD 和配信版的片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "護士主題精選，能確認哪些設定？",
+      "body": "HHF-123 是 Hunter 的護士主題精選。來源文案提到「檢查」與「夜班」：前者以工作項目作為情境，後者以工作時段作為情境。這是兩個不同的選片線索，適合想看護士設定如何延伸到不同工作場合的讀者。文案沒有提供單一病患的完整故事線，官方章節表也尚無紀錄，因此不能把這兩個詞寫成已確認的影片分段。來源使用的讚美與效果描述屬宣傳說法，不能據此判斷成片品質。"
+    },
+    {
+      "heading": "身分與本站可比較的作品",
+      "body": "片商為 Hunter；FANZA 資料另標示 HHHグループ。來源人物關係與已核對的官方資料均未列出演者姓名，演員主要名稱及官方日文署名尚無紀錄；女優官方 X 也尚無紀錄。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，因此沒有可核對的同演員站內作品連結。導演與系列在官方頁未列，前作、後作尚無紀錄。現有材料也沒有另一部已核對設定的作品可作具體對照，選片比較限於本作公開文案中的檢查與夜班情境。"
+    },
+    {
+      "heading": "三種日期與兩種版本",
+      "body": "Hunter 官方作品頁列官方發售日為 2026-12-22。FANZA 公開前端資料列官方配信開始日為 2026-12-18。本站來源檔日期另記為 2026-12-18；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也不能將兩筆紀錄合併解讀。\nHunter 官方作品頁記錄 DVD 版 240 分鐘。\nFANZA 公開前端資料記錄配信版 244 分鐘。\nDVD 版與配信版相差 4 分鐘；公開資料沒有說明差異原因。DVD 品番為 HHF123，FANZA 品番為 hhf00123。"
+    },
+    {
+      "heading": "適合誰，以及正版資料入口",
+      "body": "若想先按護士職業設定挑片，並把檢查和夜班視為兩種不同的宣傳情境，本作的公開文案提供了明確線索。若希望事前確認完整故事、正式章節或其他同演員作品的設定差異，現有資料不足以支持這些選擇。FANZA 評價分數與評論尚無紀錄，不能據此寫成已有口碑。\n[Hunter 官方作品頁](https://hhh-av.com/works/detail/HHF123)可核對片商資料。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hhf00123)是已提供的正版配信入口。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hhf123/)的網址取自 Hunter 官方作品頁購買連結；本次未開啟該 DVD 頁，未引用其餘欄位。[本站來源頁](https://cc18.tv/player.php?uuid=mC5P8D24I4d&cat=19)用於對照來源檔，並非片商官網。官方資料與來源快照的本次核對日為 2026-12-21；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有三筆日期？** Hunter 記錄的是官方發售日，FANZA 記錄的是官方配信開始日；本站來源檔另有一筆日期，其類型尚未核實。兩筆日期同為 2026-12-18，不代表可以合併。\n\n**兩種片長該看哪一筆？** 選 DVD 時對照 DVD 版 240 分鐘；選 FANZA 配信版時對照配信版 244 分鐘。兩版相差 4 分鐘，差異原因尚無紀錄。\n\n**能按章節或評價挑選嗎？** 官方章節表、FANZA 評價分數與評論目前都尚無紀錄。可先依護士主題，以及文案提到的檢查與夜班情境判斷是否符合偏好。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6e343cd6d2a2f448272823b5b975e717592c53a67b05e3219e6214e9aa640d20",
+    "response_sha256": "4d3c22e46e39eafb0da8c7e5978d07e0ea8fdd14a91547561053ac70946d25c5",
+    "research_input_sha256": "364eb9570df224f0ceb5e1d82ce124e4f344a2fa70ca0f6cef8a96e5d911bc27",
+    "official_facts_sha256": "4f14d827a7e856c41494cc5fb373f2c5413b7e0e55799310dcf6bf55bc060e97",
+    "official_listings_sha256": "f5477b19f260ec1177af32b41458802c3cd35682998d5252afa3ab2c4ffac2fb",
+    "related_source_ids": []
+  }
+}
