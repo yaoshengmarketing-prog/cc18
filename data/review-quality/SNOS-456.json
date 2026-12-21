@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-456",
+  "review_sha256": "5ffe1a9909800381291096dcf8551f69c3dcad1fcc3cc8704fdeae768b3a75bb",
+  "selected_thesis": "SNOS-456 的辨識點是對窗鄰居、社群直播與登門構成的單一故事起點；想按服裝造型挑選可看 SNOS-401，想看秘密關係加時間限制可看 SNOS-411。",
+  "title_basis": {
+    "performer": "楓富愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楓富愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楓富愛",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用「鄰居關係如何啟動故事」回答選片問題，並以同演員已發布評析中的穿搭企劃與限時秘密關係作具體比較。版本資料各按來源標示，不推論影片呈現品質。",
+    "source_keywords": [
+      "楓富愛",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明對面新搬來的模特兒鄰居、社群直播，以及一次登門相遇。",
+      "supports": "本作以鄰居關係與事件轉折作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-401 的關聯作品簡介列出五種穿搭情境；SNOS-411 的簡介設定秘密關係與末班車前的有限時間。",
+      "supports": "三部同演員作品可按造型、鄰居故事、限時關係的公開設定區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列官方發售日 2026-11-10、DVD 版 120 分鐘、導演ドラゴン西川，系列欄未列。",
+      "supports": "實體版本與製作資料的標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-11-06、配信版 116 分鐘。",
+      "supports": "配信版本與 DVD 版本須分開記錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為配信開始日，雖然兩者同為 2026-11-06。",
+    "未由兩種版本的片長差異推論刪減內容、畫面安排或觀看品質。",
+    "未將同演員、相近番號或同片商推定為官方系列或前後作。",
+    "未轉述未開啟的 FANZA DVD 商品頁欄位，也未推定評價分數、評論或章節內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
