@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "RKI-773",
+  "generated_at": "2026-12-21T15:48:32.265Z",
+  "source_snapshot_hash": "sha256:661b5c19659ea11b88515129d8cf9cb28db37d57729ac30beecdd8c500fdd203",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "先看是否接受來源簡介中的非自願情境，再比較同演員作品的具體設定。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以追蹤、偷拍及多人脅迫建立本作情境。",
+      "MUCD-369 的來源快照以成年女性制服造型精選為主。",
+      "DVMM-475 的來源快照從打工後輩錯過末班車、留宿展開。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依花守夏步作品的公開設定，明確辨認非自願題材界線的讀者。",
+      "正在比較校園風格脅迫情境與成年女性制服造型企劃的讀者。"
+    ],
+    "not_for": [
+      "不接受追蹤、偷拍或脅迫情境的讀者。",
+      "只想找制服造型精選，或偏好以留宿關係為起點的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "DLDSS-545",
+      "relation_type": "same_performer",
+      "reason": "同樣由花守夏步出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "花守夏步"
+      ],
+      "contrast_signals": [
+        "人妻女教師",
+        "角奈保"
+      ]
+    },
+    {
+      "movie_id": "SQTE-716",
+      "relation_type": "same_performer",
+      "reason": "同樣由花守夏步出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "花守夏步"
+      ],
+      "contrast_signals": [
+        "放課後はお泊りSEX",
+        "美少女設定"
+      ]
+    },
+    {
+      "movie_id": "MKON-148",
+      "relation_type": "same_performer",
+      "reason": "同樣由花守夏步出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "花守夏步"
+      ],
+      "contrast_signals": [
+        "皆瀨明里",
+        "陰沉的我"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員的制服題材作品差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "DVD 版與配信版的片長紀錄是否相同？"
+  ]
+}
