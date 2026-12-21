@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MKMP-769",
+  "review_sha256": "8292d6323d59623518034c0e50595b60fab57ba27ce72ca5d666c2afbeaf43d5",
+  "selected_thesis": "本作公開文案提供雛乃遇雨、遇見樓上按摩店整骨師的故事起點；想按這段人物與場所關係選片，可先查本作，想按概念咖啡廳競爭或主題精選集選片，則可查沙月恵奈的其他已發布評析。",
+  "title_basis": {
+    "performer": "沙月恵奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "沙月恵奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "人氣社團「imomuya",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "沙月恵奈",
+    "presentation_feature": "人氣社團「imomuya",
+    "editorial_judgment": "以公開文案能確認的故事起點，對照同演員作品的職業設定與精選集形式。",
+    "source_keywords": [
+      "沙月恵奈",
+      "人氣社團「imomuya",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MKMP-769 來源簡介快照",
+      "supports": "文案描述雛乃前往補習班時遇上豪雨，並由樓上按摩店的整骨師搭話；標題與簡介宣傳作品改編及「雛乃篇」收錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員關聯作品快照與本站已發布評析清單",
+      "supports": "MMPB-144 的設定是概念咖啡廳與指名競爭；MKMP-758、FCDSS-117 的公開描述分別指向精選合輯及運動服裝主題精選集，三篇均有本站已發布評析。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料，2026-12-22 核對",
+      "supports": "官方發售日為 2026-11-10，官方配信開始日為 2026-11-07，配信版片長為 149 分鐘；導演為小松セブンティーン，官方系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MKMP-769 來源檔日期",
+      "supports": "來源檔保留 2026-11-07 原值，日期類型尚未核實，不能因與官方配信開始日相同就視為同一欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「首次真人化」的宣傳說法延伸為改編忠實度或成片品質判斷。",
+    "不依「雛乃篇」兩部作品的文案推定影片章節、段落順序或其他版本片長。",
+    "不把來源標題中的「沙月惠奈」升為主要人物名稱，也不推定官方前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
