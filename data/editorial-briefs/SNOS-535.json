@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-535",
+  "generated_at": "2026-12-21T10:45:38.192Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-535.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "美麗",
+    "premise": "作品以「美麗」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「美麗」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "美麗",
+      "與同期渣男的雞巴完美契合",
+      "河北彩花"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "アクメ・オーガズム"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由河北彩花演出的職場關係作品，本作與 SNOS-320 的人物起點有何不同，會怎樣影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS535",
+      "supports": "本作的官方發售日、DVD 與 Blu-ray 版片長、導演、演員署名，以及官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料所列的配信開始日、配信版片長與廠牌標示。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=krAx7xAGvm&cat=19",
+      "supports": "已提供的來源快照記錄同期同事從互不相讓，到約定維持親密關係的故事設定；來源檔日期類型未核實。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1k9I0QRR38B&cat=19",
+      "supports": "已提供的 SNOS-320 來源快照記錄已婚主管與後輩在出差旅館同房的故事起點。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/22486",
+      "supports": "河北彩花的官方日文署名及官方 X 帳號連結。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部職場作品的人物關係起點",
+    "釐清配信與實體版本的日期及片長",
+    "從同期同事的約定與關係變化選片"
+  ],
+  "selected_thesis": "本作的選片線索是兩名同期同事從爭執、約定到關係變化；SNOS-320 則從已婚主管與後輩出差同房開始，兩者的職場關係與衝突前提不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "河北彩花",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "美麗",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "河北彩花｜同期同事的職場關係",
+  "display_short_title": "河北彩花的同期同事企劃",
+  "title": "從同期爭執到私下約定，這部該怎麼選？",
+  "seo_title": "SNOS-535 河北彩花｜同期同事關係選片評析",
+  "social_title": "SNOS-535 河北彩花｜同期同事關係怎麼選",
+  "short_review": "來源簡介以兩名同期同事互不相讓、私下約定維持親密關係為主軸。若想看平級同事之間的關係變化，可先查本作；偏好已婚主管與後輩的出差設定，則可對照 SNOS-320。",
+  "editorial_angle": "用已核對的公開設定比較河北彩花兩部職場題材作品，並分清來源檔日期、官方配信與實體版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄兩名同期同事因戀愛觀分歧而爭執，之後約定維持私下關係。",
+      "supports": "本作適合想從平級同事的對立與約定切入的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-320 的來源快照以已婚主管和後輩出差時同住旅館為起點。",
+      "supports": "兩部作品可依職場身分與關係衝突的不同作選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、導演及兩種實體版本片長；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型、版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期改稱官方配信開始日。",
+    "不把宣傳文案當作成片品質或實際演出的證據。",
+    "不推定官方系列、前作、後作、評價分數或影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看同期同事從爭執走向私下約定，選本作；想看已婚主管與後輩在出差旅館面對關係界線，先查 SNOS-320。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以兩名同期同事的戀愛觀分歧作為故事起點。",
+      "來源簡介寫到兩人約定不接吻，之後因嫉妒與告白而改變關係。",
+      "S1 官方作品頁列導演肉尊，系列欄未列。"
+    ],
+    "audience_for": [
+      "想看平級同事在工作上爭執、私下又維持約定關係的讀者。",
+      "想比較河北彩花不同職場人物設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好上司與後輩、出差旅館作為故事起點的讀者；SNOS-320 的來源設定更符合。",
+      "需要官方章節表或已核對評價分數才選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 SNOS-320 的職場關係差在哪裡？",
+      "三種日期紀錄與不同版本片長該怎麼讀？",
+      "目前有沒有官方章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "同期同事的關係，是本作的選片起點",
+      "body": "SNOS-535 由河北彩花演出，S1 官方作品頁的日文署名同為河北彩花，片商官方名稱為エスワン ナンバーワンスタイル。已提供的本站來源簡介寫的是兩名同期入社的同事：彩花重視道理、工作能力強，葵則被描述為生活散漫；兩人因戀愛觀分歧而互不相讓，後來約定維持私下的親密關係，並訂下不接吻的規則。文案接著以嫉妒、告白及打破約定，說明這段關係可能改變的方向。這些是公開文案中的故事設定，不能用來判斷實際演出或成片品質。本站來源標籤列有 OL、女上司等分類，但簡介明確稱兩人同期入社；若要理解本作的人物起點，以簡介所述的同期關係較準確。官方章節表尚無紀錄，因此無法依文案劃分影片段落。"
+    },
+    {
+      "heading": "和河北彩花其他作品怎麼選",
+      "body": "若選片問題是「想看哪一種職場關係」，本站已發布的 [SNOS-320](/works/snos-320/) 最適合對照。該作的來源快照從已婚主管與後輩出差、被分到同一間旅館房間開始；本作則從兩名同期同事日常爭執、私下訂立關係規則開始。偏好職級與婚姻身分帶來的界線，可先查 SNOS-320；想看平級同事如何在工作關係與私人約定之間拉扯，本作的公開設定更直接。這是故事前提的比較，並非對兩部影片表現的排名。\n\n本站其他已發布的同演員評析還有形象作品 [OAE-228](/works/oae-228/) 與 [OAE-293](/works/oae-293/)、關東走訪企劃 [SNOS-371](/works/snos-371/)、空服員女友企劃 [SNOS-377](/works/snos-377/)、跨不同人生場合的告白企劃 [SNOS-422](/works/snos-422/)、家教關係設定 [SSIS-280](/works/ssis-280/)、主觀視點與角色扮演企劃 [SSIS-984](/works/ssis-984/)，以及以生理反應為題的 [SSNI-309](/works/ssni-309/)。想按風景、職業身分或企劃形式挑選，可由各頁的公開設定繼續比較。S1 官方作品頁未列本作系列；可核對的官方前作、後作尚無紀錄，不能把這些同演員作品寫成同系列。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "S1 官方作品頁列官方發售日為 2026 年 12 月 22 日，導演為肉尊，系列欄官方頁未列。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 18 日。本站來源檔日期另記為 2026 年 12 月 18 日；來源檔日期類型尚未核實，即使與官方配信開始日相同，也須分開保留。\n\nDVD 版片長為 170 分鐘，Blu-ray 版片長為 170 分鐘，均見 S1 官方作品頁。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00535)對應的配信版片長為 164 分鐘，依 FANZA 公開前端資料核對。\n配信版與兩種實體版本各相差 6 分鐘；現有資料沒有解釋差異原因，不能據此推論內容增減。S1 所列 DVD 品番為 SNOS535、Blu-ray 品番為 9SNOS535；FANZA 配信資料的品番為 snos00535。"
+    },
+    {
+      "heading": "正版連結、評價與資料範圍",
+      "body": "正版資料可查 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS535)、上方的 FANZA 配信版商品頁，以及 [S1 官方女優頁](https://s1s1s1.com/actress/detail/22486)。片商作品頁另提供 [FANZA DVD 商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos535/) 與 [Blu-ray 品番商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos535/)；本次未開啟這兩個商品頁，只保留片商官網列出的網址，不引用其頁面欄位。女優頁列有河北彩花的 [官方 X 帳號](https://x.com/Saika_Kawakita)，本文未轉述貼文。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑。\n\n官方欄位於 2026 年 12 月 21 日核對自 S1 作品頁、女優頁及 FANZA 公開前端資料；故事設定與來源檔日期依已提供的 [本站來源快照](https://cc18.tv/player.php?uuid=krAx7xAGvm&cat=19) 整理，該頁不是片商官網。官方簡介的完整內容本次尚無可引用紀錄，因此本文沒有將來源簡介稱作官方簡介。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個不同的日期？答：2026 年 12 月 22 日是 S1 所列官方發售日；2026 年 12 月 18 日是 FANZA 所列官方配信開始日。本站來源檔也記 2026 年 12 月 18 日，但來源檔日期類型尚未核實，不能因同一天就替它改名。\n\n問：為什麼片長有差？答：S1 列 DVD 版與 Blu-ray 版各 170 分鐘；FANZA 資料列配信版 164 分鐘。版本紀錄相差 6 分鐘，原因尚無紀錄。\n\n問：能依評價或章節挑選嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。目前較能核對的選片依據，是來源簡介中的同期同事設定，以及與站內其他河北彩花作品的故事前提差異。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7bdb59c98b50a165ef7be7cc2270d69468638f02e7fd329f00b28150bc31df75",
+    "response_sha256": "bbde6340f8219a16e1fd0c7451d6d5973c4b38cddec543550f0ed706ce4fe18f",
+    "research_input_sha256": "e722a053d289e5e18d094691478af2cad25ec7cedb15b48522149b53aef44bbf",
+    "official_facts_sha256": "1d05a32af45f85e6420e11f3b0a72296bd0a1624bb4516fbd6b8775c1ddfc16f",
+    "official_listings_sha256": "a6005a16917a3d3b0f2216bb39c289701f4c06942559fcf5fb285d2d9ba639eb",
+    "related_source_ids": [
+      "SNOS-320",
+      "SSNI-309",
+      "SSIS-280",
+      "OAE-228",
+      "SSIS-984",
+      "OAE-293"
+    ]
+  }
+}
