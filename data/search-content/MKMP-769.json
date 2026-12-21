@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "movie_id": "MKMP-769",
+  "generated_at": "2026-12-21T20:54:04.499Z",
+  "source_snapshot_hash": "sha256:e0dba6fa8084cd11c241cd4573d71581dabab50d339cb648ea5f74bbc2012329",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "偏好從遇雨與樓上按摩店的人物相遇設定挑片，可先查本作；偏好概念咖啡廳的指名競爭或主題精選集，可查同演員的其他已發布評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源文案以雛乃遇雨及整骨師搭話作為故事起點。",
+      "來源文案宣傳本作改編自「いもむや- Singleton」作品，並提到「雛乃篇」。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先確認人物如何在補習班樓上的按摩店相遇，再決定是否選片的讀者。",
+      "想在沙月恵奈的作品中，挑選有明確故事起點的改編設定的讀者。"
+    ],
+    "not_for": [
+      "主要想找概念咖啡廳服裝與指名競爭設定的讀者；MMPB-144 的公開簡介更貼近此需求。",
+      "主要按多組題材選擇精選集的讀者；可先比較 MKMP-758 與 FCDSS-117。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "FCDSS-117",
+      "relation_type": "same_performer",
+      "reason": "同樣由沙月恵奈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "沙月恵奈"
+      ],
+      "contrast_signals": [
+        "天使萌",
+        "吉高寧寧"
+      ]
+    },
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由沙月恵奈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "沙月恵奈"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "MMPB-144",
+      "relation_type": "same_performer",
+      "reason": "同樣由沙月恵奈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "沙月恵奈"
+      ],
+      "contrast_signals": [
+        "美園和花",
+        "一條美緒"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與沙月恵奈其他已發布評析的設定差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期能否視為同一種日期？",
+    "目前能確認哪個版本的片長，以及是否已有評價或章節表？"
+  ]
+}
