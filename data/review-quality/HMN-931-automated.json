@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "HMN-931",
-  "checked_at": "2026-11-30T15:46:17.140Z",
-  "review_sha256": "ac7658fc19970e87e33c04ba81ab760c451c1c13f5e5f1569ceb3a12bb071210",
+  "checked_at": "2026-12-21T14:24:13.708Z",
+  "review_sha256": "95a0ebdf35d62718d46700127c0ecadce09035f4f5ad88469822df814ad8d578",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "missing_source_specific_title_concept",
     "insufficient_presentation_signals",
@@ -20,6 +21,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -39,7 +45,7 @@
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
