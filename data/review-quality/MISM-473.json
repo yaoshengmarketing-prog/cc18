@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MISM-473",
+  "review_sha256": "165a6f8ec15f16c5e63da3a3d9966f7d440b935fcccd3b772cf20a40a4c7c53e",
+  "selected_thesis": "本作的公開文案以坂本りお一人及強烈身體反應題材為中心；MISM-459 則以兩位演員和女僕主從關係建立設定。選片差異在企劃焦點與人物關係，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": "坂本りお",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "坂本りお",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "大浣腸",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "大浣腸！超ゲロ！痙攣マン！本気絶頂で全穴ジャッバジャバ大量噴",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "坂本りお",
+    "presentation_feature": "大浣腸",
+    "editorial_judgment": "以本作與 MISM-459 的演員配置、人物關係及宣傳焦點作具體比較，並分清三種日期與已核對的配信版本資料。",
+    "source_keywords": [
+      "坂本りお",
+      "大浣腸",
+      "大浣腸！超ゲロ！痙攣マン！本気絶頂で全穴ジャッバジャバ大量噴",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源文案集中在強烈身體反應與極限題材，人物關係交代較少。",
+      "supports": "可將題材偏好作為本作的主要選片線索，但不能由文案推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MISM-459 列有坂本りお與另一位演員，來源設定為女僕主從關係。",
+      "supports": "兩部同演員作品可按演員配置及人物關係作選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對兩種官方日期及配信版片長；來源檔另有未核實類型的日期。",
+      "supports": "三個日期欄位須分開標示，片長須標明版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料列出導演イナバール及官方系列名稱，但沒有章節表、評價分數或可核對的前後作。",
+      "supports": "可交代已知製作資料，同時明示尚無紀錄的項目。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "影片的實際畫面、聲音、台詞、節奏與演出表現",
+    "來源宣傳措辭所暗示的成片品質",
+    "未核對的官方章節、評價、DVD 片長及系列前後作",
+    "來源檔日期的發行或配信類型"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}

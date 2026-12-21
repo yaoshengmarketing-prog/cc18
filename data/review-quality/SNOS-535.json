@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-535",
+  "review_sha256": "18fb43bbb711081b5423dd91761205870aee412c08d33189ed5e84957bdf80cd",
+  "selected_thesis": "本作的選片線索是兩名同期同事從爭執、約定到關係變化；SNOS-320 則從已婚主管與後輩出差同房開始，兩者的職場關係與衝突前提不同。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "美麗",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "美麗",
+    "editorial_judgment": "用已核對的公開設定比較河北彩花兩部職場題材作品，並分清來源檔日期、官方配信與實體版本資料。",
+    "source_keywords": [
+      "河北彩花",
+      "美麗",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄兩名同期同事因戀愛觀分歧而爭執，之後約定維持私下關係。",
+      "supports": "本作適合想從平級同事的對立與約定切入的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-320 的來源快照以已婚主管和後輩出差時同住旅館為起點。",
+      "supports": "兩部作品可依職場身分與關係衝突的不同作選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、導演及兩種實體版本片長；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型、版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源檔日期改稱官方配信開始日。",
+    "不把宣傳文案當作成片品質或實際演出的證據。",
+    "不推定官方系列、前作、後作、評價分數或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}
