@@ -1,46 +1,66 @@
 {
   "schema_version": 2,
   "id": "HEZ-919",
-  "checked_at": "2026-09-16T07:47:38.534Z",
-  "review_sha256": "166129aab119259e2144bd1b7c4ee3b9be02a4808386fa0f116cdbb22be0c9ee",
+  "checked_at": "2026-12-21T02:20:22.621Z",
+  "review_sha256": "055053faf2b617503de7f9c72fe9ad9af1daada5a9de1ce0c5670962711de44b",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_pivot_observed",
-    "source_core_concept_not_developed"
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "repeated_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 10,
-          "excerpt": "其他可作為輔助判斷的訊號，包括來源標示中的「素人企劃」、「高畫質／HD」以及動作標籤「亂交」。不過就選片優先順序來說，這些訊號更像補充，而不是核心。因為標題與系列已經非常強勢地指向『閉經前熟女』這個主概念，所以技術規格與附加標籤較難取代主題本身。實際選片時，可以把它理解成：這不是"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "source_core_concept_not_developed",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "repeated_sentences",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 6,
+    "sections": 9,
     "evidence_items": 10,
     "distinct_video_windows": 0,
-    "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 0
+    "repeated_sentence_groups": 1,
+    "search_questions": 2,
+    "recommendations": 1
   }
 }
