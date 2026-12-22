@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-855",
+  "review_sha256": "7b7698e5e04b8c228b2a8c31146eaf2cd4ac430ff5b22457b8fb71fb06852b0d",
+  "selected_thesis": "本作的選片線索是溫泉巴士旅程與達成條件後取得獎勵的規則；MIDA-819 重在同一主題的多種變化，MIDA-891 重在航空角色與場合。這些差異來自公開簡介，不能推論成片品質。",
+  "title_basis": {
+    "performer": "himari",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "himari",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "中出解禁",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "himari",
+    "presentation_feature": "中出解禁",
+    "editorial_judgment": "比較三部同演員作品時，先看企劃如何成立：本作有旅程與獎勵條件，MIDA-819 強調同一主題的多種變化，MIDA-891 則以長途航班和空姐角色串起設定。",
+    "source_keywords": [
+      "himari",
+      "中出解禁",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄溫泉巴士旅程，並以達成條件後取得獎勵作為宣傳設定。",
+      "supports": "將旅程與條件式企劃作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-819 的來源簡介提到兩名導演與同一主題的多種變化；MIDA-891 的來源簡介以空姐和長途飛行為中心。",
+      "supports": "比較三部同演員作品的具體設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料與 FANZA 公開前端資料分別記錄 DVD、配信版片長及不同類型的日期。",
+      "supports": "分開標示版本與日期，不將來源檔日期改稱官方配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的達成條件寫成已核實的影片段落或實際結果。",
+    "未依番號或相近題材推定官方系列、前作或後作。",
+    "未推論表演、畫面、聲音、節奏或成片品質。",
+    "未引用尚無紀錄的 FANZA 評價、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
