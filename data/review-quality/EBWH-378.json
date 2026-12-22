@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "EBWH-378",
+  "review_sha256": "63c3bd1e5ee7f52c00595ea969ba4d6d9509a8d348d9b218fcd61366a3efd356",
+  "selected_thesis": "本作的選片線索是五位演員共同參與的運動會設定；偏好單一人物關係或寫真題材的讀者，可依本站同演員作品的公開簡介另選。",
+  "title_basis": {
+    "performer": "稻場流花、清宮仁愛、柏木ふみか、東峯日奈子、白石こはる",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "稻場流花",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "清宮仁愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "柏木ふみか",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "東峯日奈子",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "稻場流花",
+    "presentation_feature": "清宮仁愛",
+    "editorial_judgment": "以共演人數和企劃設定，對照同演員作品的人物關係，協助讀者選片。",
+    "source_keywords": [
+      "稻場流花",
+      "清宮仁愛",
+      "柏木ふみか",
+      "東峯日奈子"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介以五位演員、戶外運動會、暖身、防曬與競技作為企劃設定。",
+      "supports": "本作適合想先按多人共演與運動會設定選片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 FANZA 核對紀錄列出官方發售日、官方配信開始日及配信版片長。",
+      "supports": "三種日期紀錄須分列，片長須標明版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析分別記載酒店小姐、返鄉親戚秘密、人妻與電車情境，以及避暑地寫真設定。",
+      "supports": "這些作品可按人物關係與企劃形式，與本作作具體選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、演出或成片品質。",
+    "未把相近番號稱作前後作，也未自行建立官方系列。",
+    "未將來源標題中的翻譯別名升為演員主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
