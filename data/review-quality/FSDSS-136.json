@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "FSDSS-136",
+  "review_sha256": "c122b8c0e98fb3ca59e0d340cf0f20de4ea385892cec67d9e9c067977019c657",
+  "selected_thesis": "本作的選片線索是女友妹妹以高級內衣接近對方的秘密關係設定；同演員的 FSDSS-329 則以泡泡浴店服務者身分為起點。",
+  "title_basis": {
+    "performer": "椎名空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椎名空",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椎名空",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以公開的人物關係作為選片依據，對照同演員作品的角色起點，並分清官方日期與配信版資料。",
+    "source_keywords": [
+      "椎名空",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔簡介記載女友妹妹、高級內衣，以及希望不被他人發現的情境。",
+      "supports": "本作以親近人物之間的秘密關係作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FSDSS-329 的已提供來源快照將椎名空設定為泡泡浴店服務者。",
+      "supports": "兩部作品可依角色身分與人物關係作出具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開資料列出官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為官方配信開始日。",
+    "未推定 DVD 或 Blu-ray 片長、官方章節、評價分數及前後作。",
+    "未由宣傳用語推論影片品質或演出細節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
