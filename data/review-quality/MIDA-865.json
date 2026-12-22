@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-865",
+  "review_sha256": "16ee37558f499b66110267290a29aefd79a723548fd90abd41f6d4c5fa6a1f84",
+  "selected_thesis": "本作的選片關鍵是網紅女友與男友同行參加推廣活動後，故事轉向藥物與非自願情境；它與同演員的鋼琴課人物關係、五情境主觀企劃有明確的設定差異。",
+  "title_basis": {
+    "performer": "UNPAI",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "UNPAI",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在我被酒精灌醉昏迷時",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "UNPAI",
+    "presentation_feature": "在我被酒精灌醉昏迷時",
+    "editorial_judgment": "用邀約目的、情侶關係與非自願情境辨認本作，再對照同演員已發布作品各自以授課關係或主觀形式為重點的公開設定。",
+    "source_keywords": [
+      "UNPAI",
+      "在我被酒精灌醉昏迷時",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到男友陪 UNPAI 前往會員制深夜泳池參加飲料推廣活動，之後出現下藥與非自願情境。",
+      "supports": "本作適合以人物關係與題材界線作選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日、DVD 版片長、導演與 MOODYZ DIVA；FANZA 公開前端資料另列配信開始日及配信版片長。",
+      "supports": "日期須按類型、片長須按版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MIDA-829 簡介以五情境主觀 ASMR 為企劃重點；MIDA-902 以婚禮演奏前的秘密鋼琴課建立人物關係。",
+      "supports": "同演員作品可依公開設定的差異挑選，不能據此比較成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MIZD-559 為多人精選，人物關係中同樣列有 UNPAI。",
+      "supports": "可與本作的單一情境前提比較選片方向。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題或簡介的宣傳敘述當成已觀看、已證實的畫面與演出。",
+    "未由品番或同片商關係推定官方前後作。",
+    "未推論 FANZA 評分、評論、影片章節或實際觀看節奏。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
