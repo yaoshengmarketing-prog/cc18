@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "IPX-582",
+  "review_sha256": "6cc1734ebb6bac530f2cf0eec695ec5c6cf8a8e9c239258f25a114b40e2072c2",
+  "selected_thesis": "本作以桃乃木香奈飾演美容護理者的設定作為選片線索；想看固定情境可從本作查起，想看雙人過夜、債務脅迫劇情或服裝寫真企劃，則可按站內其他作品的公開設定選擇。",
+  "title_basis": {
+    "performer": "桃乃木香奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桃乃木香奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "娘娘貓叫偶像乳頭按摩",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桃乃木香奈",
+    "presentation_feature": "娘娘貓叫偶像乳頭按摩",
+    "editorial_judgment": "用公開設定比較桃乃木香奈的站內作品，並分清官方發售、配信開始與來源檔日期，以及 DVD 和配信版片長。",
+    "source_keywords": [
+      "桃乃木香奈",
+      "娘娘貓叫偶像乳頭按摩",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方題名、系列欄與本站來源簡介都指向美容護理情境。",
+      "supports": "本作可按固定的美容護理設定辨識；來源簡介所寫的是企劃內容，不能據此評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列官方發售日為 2020-12-13、DVD 版片長為 170 分鐘；FANZA 公開前端資料列官方配信開始日為 2020-12-12、配信版片長為 166 分鐘。",
+      "supports": "三種日期須分列，兩個版本的片長相差 4 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPX-968 的來源快照以兩天一夜的雙人過夜為設定；IPZZ-386 以債務脅迫為劇情起點。",
+      "supports": "讀者可依固定護理情境、過夜約會或脅迫劇情的題材差異挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-698 的來源快照以引退為主題；OAE-191 的來源快照描述多種服裝的寫真企劃。",
+      "supports": "兩者提供與本作不同的主題選擇，不能因同演員而視為同系列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為官方發售日或配信開始日。",
+    "未把 DVD 版片長寫成配信版片長。",
+    "未推定同系列前後作、導演、影片章節、實際觀感或 FANZA 評價。",
+    "未把來源標題中的中文別名升為人物主要名稱。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
