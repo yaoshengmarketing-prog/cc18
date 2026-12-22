@@ -1,39 +1,63 @@
 {
   "schema_version": 2,
   "id": "CAWB-040",
-  "checked_at": "2026-11-07T12:47:38.854Z",
-  "review_sha256": "8ee56141237be00d88487efd380fb93755d427ad1b05cef01a163cd03ba86a82",
+  "checked_at": "2026-12-22T01:21:18.235Z",
+  "review_sha256": "75d24cb0559f74f87b45ac0d34352133680d80f6e08f69924939366c2cb48dbd",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_primary_source_adult_topic",
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
-    "insufficient_presentation_signals"
+    "insufficient_audience_fit"
   ],
   "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "這部 kawaii* 作品的辨識點不是租屋場景本身，而是文案先列住戶的生活問題，再讓掌握租屋管理權的房東以此作為施暴藉口。想看人物衝突如何由房東與住戶的權力差距展開，可據此選片；若不願接觸把受害者過失放在前面的敘事，公開簡介已足夠作為避開理由。官方沒有提供章節表，章節安排尚無紀錄"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_presentation_signals",
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 4,
-    "recommendations": 3
+    "recommendations": 1
   }
 }
