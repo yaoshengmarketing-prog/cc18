@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-592",
+  "generated_at": "2026-12-22T15:47:17.850Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MUKD-592.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "單純地隨慾望而玷汙",
+    "premise": "作品以「單純地隨慾望而玷汙」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「單純地隨慾望而玷汙」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "單純地隨慾望而玷汙",
+      "MUKD-592-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "公開資料能否判斷，MUKD-592 應按制服造型挑選，還是按人物關係劇情挑選？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、片商與系列；核對日為 2026-12-22。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mukd00592",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1_u3xQUMmee&cat=19",
+      "supports": "來源檔保存的演員名稱、日期與簡介；本次未另行開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從制服造型線索辨認本作，並說明公開資料未建立具體人物關係。",
+    "釐清官方日期、來源檔日期與配信版片長各自代表什麼。",
+    "單純地隨慾望而玷汙的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "官方標題與來源檔簡介都將制服置於選片中心；現有材料適合用來判斷造型題材，尚不足以判斷人物關係或影片呈現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "柴又しほ",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "單純地隨慾望而玷汙",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "柴又しほ的制服造型題材",
+  "display_short_title": "柴又しほ制服造型題材",
+  "title": "從制服設定辨認這部作品",
+  "seo_title": "MUKD-592 柴又しほ｜制服造型題材選片評析",
+  "social_title": "MUKD-592 柴又しほ制服造型題材｜選片評析",
+  "short_review": "MUKD-592 由柴又しほ演出。官方標題與來源檔簡介都以制服為核心線索；若想先按服裝題材挑選，可以從這部查起。公開資料尚未提供足以比較的同演員或同系列作品設定。",
+  "editorial_angle": "以官方標題和來源檔簡介回答造型與人物關係何者更適合作為事前選片線索，並分清各日期及片長版本。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題含「制服フェティシズム」，官方資料列系列為「制服フェティシズム」。",
+      "supports": "制服是可核對的作品主題與系列名稱；系列名稱不能用來推定固定情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介著重黑色長髮、裙裝及濕制服等造型線索，沒有交代具體人物關係。",
+      "supports": "事前選片較能依造型題材判斷；不能據此斷言影片沒有劇情。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2026-11-17、官方配信開始日 2026-11-13，以及配信版片長 154 分鐘；來源檔另記 2026-11-22。",
+      "supports": "三個日期須依類型分列，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的別名當作演員主要名稱。",
+    "未推測來源檔日期的性質、影片章節、導演或系列前後作。",
+    "未依宣傳形容判斷演出、畫面或影片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想按制服造型題材挑選的讀者，可先看本作；想先確認具體人物關係或章節安排的讀者，現有公開資料仍不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方標題與來源檔簡介都以制服作為主要題材線索。",
+      "來源檔簡介提供裙裝與濕制服等造型線索，未交代具體人物關係。",
+      "FANZA 已核對配信版資料，官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想依制服與裙裝造型線索選片，並希望先核對官方版本資料的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "需要先確認完整人物關係、章節安排或既有觀眾評價才選片的讀者；這些資料目前尚無紀錄。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "這部較適合按什麼公開線索挑選？",
+      "三個日期各代表什麼？",
+      "目前能確認哪個版本的片長與哪些正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部作品的選片線索",
+      "body": "MUKD-592 由柴又しほ演出，官方資料列片商為無垢、系列為「制服フェティシズム」。官方日文標題同樣把制服題材放在中心。來源檔簡介著重黑色長髮、裙裝及濕制服等造型線索，沒有交代具體的人物關係。因此，若問這部應按造型還是按人物關係挑選，目前較有資料支持的是前者。這是對公開文字的判讀，不能推成影片沒有劇情，也不能從宣傳形容判斷成片品質。官方完整簡介尚無紀錄；上述造型細節來自來源檔簡介。"
+    },
+    {
+      "heading": "身分、日期與版本",
+      "body": "本站來源的人物關係記為柴又しほ；本次資料沒有已核准的繁中顯示名，也沒有核對到可另列的官方日文出演署名。FANZA 資料列官方配信開始日為 2026 年 11 月 13 日，官方發售日為 2026 年 11 月 17 日。本站來源檔另記 2026 年 11 月 22 日，來源檔日期類型尚未核實，不能把它改稱為發售日或配信開始日。\n已核對的配信版片長為 154 分鐘。DVD 版與 Blu-ray 版片長尚無紀錄，無從比較版本差距。FANZA 品番為 mukd00592。導演尚無紀錄；官方資料列出系列名稱，但系列前後作尚無紀錄，也沒有官方章節表可供核對。"
+    },
+    {
+      "heading": "適合誰，以及目前無法比較什麼",
+      "body": "偏好先按制服、裙裝等造型題材縮小選片範圍的讀者，可以用本作的官方標題和來源檔簡介作為起點。若希望事前知道明確的職場、家庭或戀人關係，現有簡介沒有提供那種設定；若需要章節安排或觀眾評價才決定，也還缺少資料。程式掃描本站已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此沒有可附的同演員站內作品連結。已核對材料也沒有足以作具體設定比較的同系列作品，本文不按番號或系列名稱推定前後作。"
+    },
+    {
+      "heading": "讀者常問",
+      "body": "配信開始日與發售日為何不同？FANZA 分別記錄了兩種日期，應按原有類型閱讀；本站來源檔的日期又是另一筆類型尚未核實的紀錄。\n能和柴又しほ的其他站內作品比較嗎？目前本站沒有其他已發布的同演員評析頁，尚無可核對的站內設定對照。\n有官方章節或評價可參考嗎？官方章節表、FANZA 評價分數與評論均尚無紀錄，不能據此推論影片分段或口碑。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版商品連結為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mukd00592)。[本站來源頁](https://cc18.tv/player.php?uuid=1_u3xQUMmee&cat=19)用於識別來源檔，並非片商官網，本次未另行開啟。已提供的資料沒有片商作品頁或 FANZA DVD 商品連結，故尚無可列的相應網址。官方欄位依 FANZA 公開前端資料及配信版商品頁核對，核對日為 2026 年 12 月 22 日；來源檔簡介與日期則按所提供的來源快照整理。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "d0dc214fd042e378a1e149f21f6931c8ab6ea36b22ba070dd6086bed1173a1de",
+    "response_sha256": "97ef3cea464af97eb6820a18af87c2f111b99da19051bd2ca843801b1224c12c",
+    "research_input_sha256": "0ca29f534d0b92b9ea96308058fab225ed5b8f74fdb0fef64463606a4738901f",
+    "official_facts_sha256": "9b914906429d37aa929b309a6a36232ad327b8bfd0ee6802a489fd71c1f648cd",
+    "official_listings_sha256": "8ee79bd031bf3d3ac4702df0affb3d8c87782aae9414dc2eed3cdf6e8e02c9b3",
+    "related_source_ids": []
+  }
+}
