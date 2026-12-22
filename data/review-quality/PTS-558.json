@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "PTS-558",
+  "review_sha256": "3d680ca878fc7bcd54d3464cbbb069a64110b1bbd01d8ecce6dd4b3bdd3a4cbb",
+  "selected_thesis": "來源檔的辨識點是航班返程後接受訪談與「集中力訓練」的設定；「空姐」標籤只指出角色職業，無法單獨說明這個選片前提。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "訪談中被濕黏地舔舐生陰蒂",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "空服員設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "訪談中被濕黏地舔舐生陰蒂",
+    "presentation_feature": "空服員設定",
+    "editorial_judgment": "以訪談前提解讀來源簡介，並分清職業標籤、日期類型與配信版片長各能支持的判斷。",
+    "source_keywords": [
+      "訪談中被濕黏地舔舐生陰蒂",
+      "空服員設定",
+      "高畫質",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔快照記錄空服員在航班返程後接受突擊訪談，文案稱其為「集中力訓練」。",
+      "supports": "訪談前提比單一職業標籤提供更具體的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列「空姐」「顏面騎乘」及「放尿・お漏らし」，簡介另提到黑色褲襪。",
+      "supports": "可說明公開文案組合了哪些題材元素，但不能據此評斷成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端 API 記錄官方發售日、官方配信開始日均為 2026-11-15，配信版片長為 286 分鐘。",
+      "supports": "日期與片長須按各自類型、版本標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-15；演員關係與站內同演員已發布評析掃描結果均為空。",
+      "supports": "來源檔日期類型須保留未核實狀態，也無從建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期改稱官方配信開始日。",
+    "不從標題推測演員姓名、人物經歷或實際演出。",
+    "不將來源檔簡介稱為已核對的片商官方簡介。",
+    "不推定導演、系列前後作、影片章節或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
