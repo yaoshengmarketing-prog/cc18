@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "FSDSS-329",
+  "checked_at": "2026-12-22T13:27:03.314Z",
+  "review_sha256": "cc60f0fd9f332023821ead993ceb348d9d0fa7429ee3ea0b6ca83260b0fb865a",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}
