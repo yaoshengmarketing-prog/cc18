@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIBB-090",
+  "checked_at": "2026-12-23",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mibb00090",
+      "checked_at": "2026-12-23",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=Bs0gBkvwJ7Z&cat=19",
+      "checked_at": "2026-12-23",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-23"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-23"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DVAJ-758",
+      "title": "跑者設定與非自願情境，該怎麼選？",
+      "path": "/works/dvaj-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "MIBB-089",
+      "title": "高衩連身衣與情境反轉，怎麼和月野江翠其他作品選？",
+      "path": "/works/mibb-089/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "NACT-182",
+      "title": "NACT-182 月野江翠｜精油主題選片評析",
+      "path": "/works/nact-182/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "NMSL-047",
+      "title": "NMSL-047 月野江翠｜以中出與亂交題材構成的展示型企劃",
+      "path": "/works/nmsl-047/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "SQTE-718",
+      "title": "SQTE-718 月野江翠｜後輩角色系列選片評析",
+      "path": "/works/sqte-718/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-23"
+  }
+}
