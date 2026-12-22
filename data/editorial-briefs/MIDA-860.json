@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-860",
+  "generated_at": "2026-12-22T14:51:21.264Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-860.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "石原希望",
+    "premise": "作品以「石原希望」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「石原希望」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "石原希望",
+      "MIDA-860-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "與本站已發布的石原希望作品相比，本作的公開設定讓讀者如何選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、導演、片商及廠牌標籤；核對日為 2026-12-22。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mida00860",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=7cmy8ZyJeI&cat=19",
+      "supports": "提供的來源檔快照記錄作品簡介與日期；本次未開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9OeULWOwbF&cat=19",
+      "supports": "提供的 MIDA-785 來源快照以感受探索為設定；本次未開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kLcOeBHf8H&cat=19",
+      "supports": "提供的 MIDA-824 來源快照以公寓鄰居間的秘密關係為設定；本次未開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tY7hOaP8u3c&cat=19",
+      "supports": "提供的 MIZD-559 來源快照將其描述為多人精選作品；本次未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以主導與服從的角色扮演設定，對照同演員的感受探索企劃。",
+    "比較本作的單一互動設定、公寓秘密關係與多人精選各適合哪種選片需求。",
+    "石原希望的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開簡介聚焦石原希望主導的角色扮演關係；想依人物互動設定選片，可與她的感受探索、秘密關係及多人精選作品分開考慮。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "石原希望",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "石原希望｜主導角色扮演選片評析",
+  "display_short_title": "石原希望的主導角色扮演",
+  "title": "主導關係，還是故事前提？",
+  "seo_title": "MIDA-860 石原希望｜主導角色扮演選片評析",
+  "social_title": "MIDA-860 石原希望｜主導角色扮演怎麼選",
+  "short_review": "公開簡介以石原希望主導、對方服從的成人角色扮演為中心。若想看公寓鄰居的秘密關係，可對照 MIDA-824；偏好感受探索企劃，則可對照 MIDA-785。",
+  "editorial_angle": "以公開簡介中的人物權力關係作為選片依據，並與本站已發布的同演員作品比較具體設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以石原希望向對方下令、壓制及成人角色扮演為設定。",
+      "supports": "本作可按主導與服從的人物關係辨識，但不能據宣傳文字判斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-785 的提供快照以感受探索為企劃；MIDA-824 以公寓鄰居間的秘密關係為故事前提。",
+      "supports": "三作雖由石原希望演出，選片時可區分企劃主題、人物關係與情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIZD-559 的提供快照為多人精選設定，本站掃描結果列有其已發布評析。",
+      "supports": "想選單一演員設定或多人精選的讀者，可由作品形式先做取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版 152 分鐘、導演五右衛門。",
+      "supports": "官方日期與版本資料須和來源檔日期分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的稱呼升為演員名稱，也未推測人物經歷。",
+    "未推論實際畫面、聲音、表演、節奏或影片章節。",
+    "未依番號推定官方系列或前後作，也未補寫未提供的 DVD、Blu-ray 片長與官方評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想按單一演員主導的角色扮演關係選片，可先看本作；想看感受探索、公寓秘密關係或多人精選，可對照本站其他評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以石原希望主導的成人角色扮演關係為中心。",
+      "MIDA-824 的來源設定是公寓鄰居間的秘密關係。",
+      "MIDA-785 的來源設定偏向感受探索企劃。",
+      "MIZD-559 的來源設定是多人精選。"
+    ],
+    "audience_for": [
+      "想先確認主導與服從的角色扮演設定，再決定是否選本作的讀者。",
+      "想比較石原希望單一作品設定與多人精選作品的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好公寓鄰居與秘密關係故事前提的讀者；MIDA-824 的來源設定更符合這項需求。",
+      "不想選帶有命令及壓制設定的成人題材讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "本作和本站其他石原希望作品的公開設定差在哪裡？",
+      "目前有沒有官方評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先從人物關係選片",
+      "body": "MIDA-860 由石原希望演出，官方日文署名同為石原希望；FANZA 資料列片商為ムーディーズ、廠牌標籤為 MOODYZ DIVA。提供的來源簡介以她向對方下令、由她主導互動的成人角色扮演為中心，並使用壓制與強迫的宣傳語彙。這些文字能說明作品設定，不能推論實際演出或成片品質。若讀者在選片前想知道人物之間由誰主導，本作的公開設定已有明確方向；若不想接觸這類權力關係，便有避開的理由。來源未提供官方章節表，故不把文案中的敘述排成影片段落。"
+    },
+    {
+      "heading": "與石原希望的其他本站作品怎麼選",
+      "body": "本站已發布的[MIDA-785](/works/mida-785/)以感受探索為企劃設定，選片重點是探索主題；[MIDA-824](/works/mida-824/)以公寓鄰居與秘密關係作為故事前提，選片重點是人物處境。本作則把主導與服從的角色扮演放在前面。三者共同點是由石原希望演出，差別在公開資料交代的互動起點：想找明確的主導關係，可先查本作；偏好公寓故事前提，可查 MIDA-824；想看感受探索企劃，可查 MIDA-785。[MIZD-559](/works/mizd-559/)是本站另有評析的多人精選作品，適合先從單一設定與多人精選的差別做選擇。這些比較只涉及提供的來源快照，並非對影片品質的排序。"
+    },
+    {
+      "heading": "官方日期、版本與仍缺的資料",
+      "body": "FANZA 公開前端資料列官方發售日為 2026-11-17，官方配信開始日為 2026-11-13。本站來源檔日期另記為 2026-11-18；來源檔日期類型尚未核實，不能把它改稱發售日或配信開始日。官方列導演五右衛門，官方系列欄未列；可核對的前作、後作尚無紀錄。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。\n配信版片長為 152 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00860)可作正版選片入口。FANZA 品番為 mida00860。"
+    },
+    {
+      "heading": "正版入口、評價與核對範圍",
+      "body": "本次提供的正版外連只有上方 FANZA 配信版商品頁；片商作品頁網址與 DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=7cmy8ZyJeI&cat=19)用於辨識來源檔，並非片商官網或正版購買入口，本次也未開啟該頁。FANZA 官方評價分數與評論尚無紀錄，官方章節表尚無紀錄；石原希望的官方 X 帳號亦尚無紀錄。官方欄位取自已核對的 FANZA 商品資料及公開前端資料，本次核對日為 2026-12-22。本文使用提供的來源快照比較設定，本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期為何不同？答：2026-11-17 是官方發售日，2026-11-13 是官方配信開始日，2026-11-18 是本站來源檔日期；來源檔日期類型尚未核實，三者須分開看。\n問：想看石原希望的作品，該從哪一部選？答：想按主導角色扮演挑選，可先看本作的公開設定；偏好感受探索企劃可查 MIDA-785，偏好公寓秘密關係可查 MIDA-824，想找多人精選可查 MIZD-559。\n問：有官方評價或章節可參考嗎？答：FANZA 評價分數、評論及官方章節表目前都尚無紀錄，不能據此判斷口碑或影片分段。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "3d5b82f7daf5b0072ec1000122a94835fad961dc528a70a470a7aa62a947e69f",
+    "response_sha256": "7f4c878afdc02db098cbc7ad0d9045ebb28fb0d1725d54cef39a940dca153964",
+    "research_input_sha256": "6696c09894e55f38baa010f94b15a2a9791309f5f299bbbac446e95b5698b79f",
+    "official_facts_sha256": "52144a1bacfde8263a9883a82686d42fa4a937ff5e1443177e7041f18ca6e587",
+    "official_listings_sha256": "b505286c33e529f4c2eea3985272b609299563a1b9edf7a5531ed1f792199f71",
+    "related_source_ids": [
+      "MIZD-559",
+      "MIDA-824",
+      "MIDA-785"
+    ]
+  }
+}

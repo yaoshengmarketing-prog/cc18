@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-860",
+  "review_sha256": "2aeae2bc53e783c45491be598f0d72443e361d1b7b2245f68c0549dd2203d759",
+  "selected_thesis": "本作公開簡介聚焦石原希望主導的角色扮演關係；想依人物互動設定選片，可與她的感受探索、秘密關係及多人精選作品分開考慮。",
+  "title_basis": {
+    "performer": "石原希望",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石原希望",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石原希望",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開簡介中的人物權力關係作為選片依據，並與本站已發布的同演員作品比較具體設定。",
+    "source_keywords": [
+      "石原希望",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以石原希望向對方下令、壓制及成人角色扮演為設定。",
+      "supports": "本作可按主導與服從的人物關係辨識，但不能據宣傳文字判斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-785 的提供快照以感受探索為企劃；MIDA-824 以公寓鄰居間的秘密關係為故事前提。",
+      "supports": "三作雖由石原希望演出，選片時可區分企劃主題、人物關係與情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIZD-559 的提供快照為多人精選設定，本站掃描結果列有其已發布評析。",
+      "supports": "想選單一演員設定或多人精選的讀者，可由作品形式先做取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-11-17、配信開始日 2026-11-13、配信版 152 分鐘、導演五右衛門。",
+      "supports": "官方日期與版本資料須和來源檔日期分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的稱呼升為演員名稱，也未推測人物經歷。",
+    "未推論實際畫面、聲音、表演、節奏或影片章節。",
+    "未依番號推定官方系列或前後作，也未補寫未提供的 DVD、Blu-ray 片長與官方評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
