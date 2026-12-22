@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "CEMD-889",
+  "checked_at": "2026-12-23",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=cemd00889",
+      "checked_at": "2026-12-23",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=nk96zNagj45&cat=19",
+      "checked_at": "2026-12-23",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-23"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-23"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "APNS-419",
+      "title": "APNS-419 糸井瑠花｜鄰居家與熟人目擊的選片評析",
+      "path": "/works/apns-419/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "BAGR-092",
+      "title": "BAGR-092｜糸井瑠花：聽見男友想分手後的報復選片評析",
+      "path": "/works/bagr-092/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "BBAN-613",
+      "title": "瑠花想交男朋友，聯誼卻走向另一種情境",
+      "path": "/works/bban-613/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "DRPT-124",
+      "title": "DRPT-124｜擁擠電車中的抹胸服裝與騷擾設定選片評析",
+      "path": "/works/drpt-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "FTKD-041",
+      "title": "FTKD-041 糸井瑠花｜多年後重逢的舊同學選片評析",
+      "path": "/works/ftkd-041/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "NOSKN-104",
+      "title": "NOSKN-104 糸井瑠花｜溫泉攝影會選片評析",
+      "path": "/works/noskn-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "UMD-1019",
+      "title": "UMD-1019｜兄妹練習設定的系列選片評析",
+      "path": "/works/umd-1019/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-23"
+  }
+}
