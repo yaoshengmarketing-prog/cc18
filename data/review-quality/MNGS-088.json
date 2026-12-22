@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MNGS-088",
+  "review_sha256": "2de3160248e8ad9bbff43d9555b668bed31d551e22d4017e0420da3b2495bbf7",
+  "selected_thesis": "本作的選片關鍵是教師藉物品檢查與推薦名額施壓；同演員作品雖也有權力衝突，人物關係與施壓方向並不相同。",
+  "title_basis": {
+    "performer": "新井里真",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新井里真",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "真的最差勁了啦",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新井里真",
+    "presentation_feature": "真的最差勁了啦",
+    "editorial_judgment": "以施壓者身分比較同演員作品：本作是教師利用推薦名額，WAAA-704 是女上司要求部下服從，WAAA-719 則從戀人之間的衝突開始。",
+    "source_keywords": [
+      "新井里真",
+      "真的最差勁了啦",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與本站來源簡介都以物品檢查、推薦名額和教師指導作為設定。",
+      "supports": "本作適合按校園風格與師生權力關係挑選，也須提示脅迫情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日、DVD 版片長、導演及演員日文署名；系列欄未列。",
+      "supports": "版本資料與作品身分分開交代，不建立未經證實的系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料與 DVD 資料分列，來源檔日期保留原值及未核實的類型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 WAAA-704、WAAA-719 與 CJOD-547 評析及所附來源快照，分別記錄職場上司、戀人衝突與偷情誘惑的設定。",
+      "supports": "比較同演員作品中的人物關係與選片取捨。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將公開文案推論為實際演出、畫面、聲音或觀看品質。",
+    "未依番號推定官方系列、前作或後作。",
+    "未補寫 FANZA 評價、評論、官方章節或演員社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
