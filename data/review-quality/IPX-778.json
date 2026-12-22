@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "IPX-778",
+  "review_sha256": "b8c20c7bb172056b62f9d707130f2fca5f6b67ad5553d566432ffde28361875d",
+  "selected_thesis": "本作以女主播在催眠控制下仍須播報的非自願情境為選片線索；想看雙人住宿約會、債務脅迫或服裝主題，可依本站同演員作品的不同設定另選。",
+  "title_basis": {
+    "performer": "桃乃木香奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桃乃木香奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "洗腦",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桃乃木香奈",
+    "presentation_feature": "洗腦",
+    "editorial_judgment": "以角色是否受控制、人物困境從何而起，區分桃乃木香奈的同演員作品。",
+    "source_keywords": [
+      "桃乃木香奈",
+      "洗腦",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的標題與簡介記錄女主播遭洗腦、催眠控制，並在此情境下維持播報工作的設定。",
+      "supports": "以女主播的非自願處境作為本作選片與避開的依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日 2021-12-14、DVD 版 120 分鐘、導演前田文豪及日文演員名桃乃木かな；系列欄未列。",
+      "supports": "區分官方身分、日期、版本片長及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2021-12-10、配信版 118 分鐘。",
+      "supports": "將配信資料與 DVD 資料及來源檔日期分開說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析分別記錄雙人住宿約會、債務脅迫、引退主題與多款服裝企劃。",
+      "supports": "依具體設定差異提供站內選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將催眠或播報文案寫成已觀看的畫面、聲音、台詞或表演評價。",
+    "不依番號推算官方前後作，也不將同演員作品視為同一系列。",
+    "不將來源檔日期改稱配信開始日，不編造 FANZA 評價或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "IPX-778",
+  "checked_at": "2026-12-22T05:27:18.942Z",
+  "review_sha256": "b8c20c7bb172056b62f9d707130f2fca5f6b67ad5553d566432ffde28361875d",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "IPX-778 由桃乃木香奈演出，片商為 IDEA POCKET；片商官方日文署名是「桃乃木かな」。本站來源簡介把一位受歡迎的女主播遭洗腦與催眠控制、仍須維持播報工作，設為本作的角色處境。選片時值得先確認的不是宣傳文案對效果的形容，而是自己是否願意接觸這種非自願設定。來源標籤中的"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
