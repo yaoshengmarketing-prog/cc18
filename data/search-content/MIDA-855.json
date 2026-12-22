@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIDA-855",
+  "generated_at": "2026-12-22T16:48:16.897Z",
+  "source_snapshot_hash": "sha256:c760d5d4f939a19f7de415266049440f96b878434e899062216c86c1f0db4bac",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想依溫泉巴士旅程與獎勵條件選片，可先看本作；偏好單一主題的多種變化可查 MIDA-819，偏好航空角色與長途飛行情境可查 MIDA-891。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以溫泉巴士旅程和達成條件後取得獎勵建立本作設定。",
+      "MIDA-819 的來源簡介突出兩名導演與同一主題的多種變化。",
+      "MIDA-891 的來源簡介突出空姐角色與長途飛行情境。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "偏好有明確參與條件、想依溫泉巴士旅程設定挑選 himari 作品的讀者。",
+      "想比較同演員作品如何分別使用獎勵規則、主題變化與職業角色的讀者。"
+    ],
+    "not_for": [
+      "主要想找空姐角色和長途航班設定的讀者；MIDA-891 的公開簡介更直接。",
+      "主要想找兩名導演圍繞同一主題安排多種變化的讀者；MIDA-819 更符合這項條件。",
+      "需要官方章節表或已核實觀眾評價才決定的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIDA-819",
+      "relation_type": "same_performer",
+      "reason": "同樣由himari出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "himari"
+      ],
+      "contrast_signals": [
+        "凄いパイズリ、凄い挟射",
+        "癡女"
+      ]
+    },
+    {
+      "movie_id": "MIDA-891",
+      "relation_type": "same_performer",
+      "reason": "同樣由himari出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "himari"
+      ],
+      "contrast_signals": [
+        "Himari",
+        "角色扮演"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與另兩部同演員作品的公開設定差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期為何不同？",
+    "DVD 版與配信版片長差多少？",
+    "目前有沒有官方章節表或 FANZA 評價？"
+  ]
+}
