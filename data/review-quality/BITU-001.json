@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "BITU-001",
+  "review_sha256": "703e6a56d1befc275a4c37ad163faf4e4d4dc9abc343c907fe9edd42a129397c",
+  "selected_thesis": "本作的來源簡介以比基尼造型、言語引導與主導式互動為辨識重點；想看明確職場或家庭人物關係的讀者，可從北野未奈的其他已發布評析挑選。",
+  "title_basis": {
+    "performer": "北野未奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北野未奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開設定辨認主導式互動企劃，並與同演員的單人企劃、職場情境劇作具體比較。",
+    "source_keywords": [
+      "北野未奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以比基尼造型、言語引導及主導式互動為重點。",
+      "supports": "本作適合優先按互動設定挑片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CEAD-439 的來源簡介以單人自慰企劃為主；HMN-507 的來源簡介以出差受阻後的上司與下屬同房為起點。",
+      "supports": "三部作品的企劃形式與人物關係不同，可供同演員選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出兩種日期類型、配信版片長、導演，系列欄未列。",
+      "supports": "作品資料可按來源與版本分別標示，不推定系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介當作已核對的片商官方簡介。",
+    "未推論實際畫面、聲音、演出或成片品質。",
+    "未推定官方系列、前後作、評價分數或章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
