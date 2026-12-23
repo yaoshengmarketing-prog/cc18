@@ -2,10 +2,13 @@ import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {relative, resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {load} from 'cheerio';
+import searchIndex from '../data/search-index-v1.json' with {type: 'json'};
 import experiment from '../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
+import {performerPageTitleName} from '../src/lib/performer-title-name.mjs';
+import {formatPageTitle} from '../src/lib/site-brand.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
@@ -127,7 +130,7 @@ function validatePublicProfileSchema({person, html, performer, publicProfile}) {
   }
 }
 
-export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null}) {
+export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null, japaneseName = null}) {
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
   if (canonicalTags.length !== 1) {
     throw new Error(`${performer.stable_performer_id}: performer page requires exactly one canonical link in ${file}`);
@@ -149,14 +152,27 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: thin performer must render noindex,follow`);
   }
 
+  const titleName = performerPageTitleName(performer, japaneseName);
+  const title = performer.encyclopedia
+    ? `${titleName ?? performer.primary_display_name}作品年表與人物資料`
+    : `${titleName ?? performer.metadata_identity_label}作品與人物資料`;
+  const expectedTitle = formatPageTitle(title);
+  const $ = load(html);
+  const expectedH1 = titleName ?? performer.primary_display_name;
+  if ($('h1').length !== 1 || $('h1').text() !== expectedH1) {
+    throw new Error(`${file}: expected performer H1 ${expectedH1}`);
+  }
+  if ($('title').length !== 1 || $('title').text() !== expectedTitle
+    || $('meta[property="og:title"]').attr('content') !== expectedTitle) {
+    throw new Error(`${file}: expected performer title and og:title ${expectedTitle}`);
+  }
+
   if (performer.encyclopedia) {
-    const $ = load(html);
     const records = recordsFromHtml(html, file);
     const person = records.find((record) => record?.['@type'] === 'Person');
     const alternateNames = performer.schema_alternate_names;
     const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
-    if ($('h1').text() !== performer.primary_display_name
-      || $('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
+    if ($('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
       || person?.name !== performer.primary_display_name
       || person?.url !== expectedCanonical
       || !sameOrderedValues(asNameArray(person.alternateName), alternateNames)
@@ -169,16 +185,12 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     return {canonical: expectedCanonical, shouldIndex, alternateNames};
   }
 
-  const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
-  if (h1 !== performer.primary_display_name) throw new Error(`${performer.stable_performer_id}: H1 differs from primary display name`);
   if (!html.includes(`data-performer-id="${performer.stable_performer_id}"`)
     || !new RegExp(`<code(?:\\s[^>]*)?>${performer.stable_performer_id}</code>`, 'u').test(html)) {
     throw new Error(`${performer.stable_performer_id}: visible stable performer identity is missing`);
   }
 
-  const expectedTitle = `${performer.metadata_identity_label}作品與人物資料｜JAV 影格`;
   const expectedDescription = `整理${performer.metadata_identity_label}的日文原名、經核准別名與已發布作品，本站收錄 ${performer.public_work_count} 部。`;
-  if (!html.includes(`<title>${expectedTitle}</title>`)) throw new Error(`${performer.stable_performer_id}: performer title is not neutral and deterministic`);
   if (!html.includes(`<meta name="description" content="${expectedDescription}">`)) {
     throw new Error(`${performer.stable_performer_id}: performer description is not neutral and deterministic`);
   }
@@ -197,7 +209,6 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: Person identity differs from visible stable identity`);
   }
   validatePublicProfileSchema({person, html, performer, publicProfile});
-  const $ = load(html);
   validateVisiblePerformerAliases($, person, performer);
   const alternateNames = asNameArray(person.alternateName);
   const change = performer.profile?.name_change;
@@ -418,6 +429,7 @@ export async function runPostbuildSeo({
   const titles = new Map();
   const descriptions = new Map();
   const [catalog, seriesCatalog] = await Promise.all([loadCatalog(), loadSeries()]);
+  const japaneseNamesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names?.name_ja?.value]));
   const expectedPerformerFiles = new Map(catalog.performers.map((performer) => [
     `actresses/${performer.route_segment}/index.html`, performer,
   ]));
@@ -483,7 +495,13 @@ export async function runPostbuildSeo({
       const performer = expectedPerformerFiles.get(relativePath);
       parsePerformerRouteSegment(performer.route_segment);
       publicProfiles ??= await loadPublicProfiles({root: process.cwd()});
-      const result = validatePerformerPageHtml({performer, html, file: relativePath, publicProfile: publicProfiles.get(performer.route_segment) ?? null});
+      const result = validatePerformerPageHtml({
+        performer,
+        html,
+        file: relativePath,
+        publicProfile: publicProfiles.get(performer.route_segment) ?? null,
+        japaneseName: japaneseNamesById.get(performer.stable_performer_id),
+      });
       performerResults.set(performer.stable_performer_id, result);
     } else if (relativePath === 'series/index.html') {
       if (/name="robots" content="[^"]*noindex/i.test(html)) throw new Error('Series index must remain indexable');
