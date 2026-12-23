@@ -2,6 +2,24 @@ import legacyData from '../../data/cover-comparison-pilot.json' with {type: 'jso
 import verifiedData from '../../data/cover-comparison-verified.json' with {type: 'json'};
 import {editorialPanelWorkEligible} from './batch-editorial-panels.mjs';
 import {batchThreeWorkEligible} from './batch-three-protection.mjs';
+import {normalizeCatalogCode} from './catalog-search.mjs';
+import {additionalPerformerSearchNames} from './performer-multilingual.mjs';
+
+export function coverSearchValues(card, castNames, cast) {
+  const names = cast.flatMap((person) => [
+    person.display_name, person.display_name_zh_tw, person.name_ja, person.source_name,
+    ...(person.searchable_aliases ?? []),
+    ...additionalPerformerSearchNames(person.names ?? {}),
+    ...(person.names?.aliases ?? []).map((alias) => typeof alias === 'string' ? alias : alias?.value),
+    ...(person.sourced_search_names ?? []),
+    ...(person.partial_search_names ?? []),
+  ]);
+  const values = [card.catalog_code, ...castNames, ...card.performers, ...names]
+    .filter((value) => typeof value === 'string')
+    .map(normalizeCatalogCode)
+    .filter(Boolean);
+  return [...new Set(values)];
+}
 
 /** @typedef {{cover: string, sample: string, note: string, checked_at: string, source?: string, source_label?: string}} LegacyComparison */
 /** @typedef {{samples: string[], score: number, conclusion: string, checked_at: string}} VerifiedComparison */

@@ -2,8 +2,7 @@
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import searchIndex from '../../../data/search-index-v1.json';
-import {normalizeCatalogCode} from '../../lib/catalog-search.mjs';
-import {coverGrade, coverGradeBands, getCoverComparison} from '../../lib/cover-check.mjs';
+import {coverGrade, coverGradeBands, coverSearchValues, getCoverComparison} from '../../lib/cover-check.mjs';
 
 const people = new Map(searchIndex.performers.map((person) => [person.stable_actor_id, person]));
 const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
@@ -16,15 +15,12 @@ const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
   const names = cast.map((person) =>
     person.display_name_zh_tw ?? person.names?.display_name_zh_tw?.value ?? person.display_name);
   const castNames = [...new Set(names.length ? names : card.performers)];
-  const searchNames = cast.flatMap((person) => [
-    person.display_name, person.name_ja, ...person.searchable_aliases,
-  ]).filter(Boolean);
   const score = comparison.score;
   const conclusion = comparison.conclusion ?? comparison.note.match(/[^。！？]+[。！？]?$/u)?.[0].trim() ?? comparison.note;
   return [{
     card,
     castNames,
-    searchValues: [...new Set([card.catalog_code, ...castNames, ...searchNames])].map(normalizeCatalogCode),
+    searchValues: coverSearchValues(card, castNames, cast),
     score,
     grade: coverGrade(score),
     cover: comparison.cover,
