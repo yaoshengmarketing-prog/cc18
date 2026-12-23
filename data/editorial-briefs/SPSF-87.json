@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "id": "SPSF-87",
+  "generated_at": "2026-12-23T10:46:26.277Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SPSF-87.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "非変身ヒロイン",
+    "premise": "作品以「非変身ヒロイン」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「非変身ヒロイン」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "非変身ヒロイン",
+      "非變身女主角",
+      "蕾妮·西條",
+      "宇流木沙羅"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由宇流木沙羅演出，本作與本站的 RKI-779 在故事起點和選片界線上有何差別？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=CZKY0l8GeM&cat=19",
+      "supports": "本作來源資料記載 GIGA、宇流木沙羅、玫瑰戰士潛入敵方藏身處及變身道具遭奪的設定；本次依已提供的來源快照判讀，未重新開啟頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=yBJ9vnuvw5e&cat=19",
+      "supports": "RKI-779 的來源快照記載到府瑜伽講師進入住宅後遭偷拍及非自願侵害的設定；用於比較故事起點。"
+    }
+  ],
+  "angle_candidates": [
+    "變身道具遭奪後，英雄身分如何影響選片判斷",
+    "比較同演員作品中的潛入任務與到府教學設定",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以玫瑰戰士單獨潛入、遭捕並試圖奪回變身道具為故事前提；與 RKI-779 的到府教學設定相比，讀者應先依角色任務及非自願情境取捨。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "宇流木沙羅",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "非変身ヒロイン",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "宇流木沙羅｜失去變身道具的玫瑰戰士",
+  "display_short_title": "玫瑰戰士的變身道具爭奪",
+  "title": "潛入任務如何變成奪回變身道具",
+  "seo_title": "SPSF-87 宇流木沙羅｜玫瑰戰士潛入設定選片評析",
+  "social_title": "SPSF-87 宇流木沙羅｜玫瑰戰士與變身道具爭奪",
+  "short_review": "來源簡介以玫瑰戰士單獨潛入、遭捕及試圖奪回變身道具串起故事，並涉及非自願侵害。適合想先確認特攝角色任務設定的讀者；若會避開此類侵害情境，應先留意題材界線。",
+  "editorial_angle": "從潛入任務與變身道具遭奪的因果關係辨識本作，並與同演員的到府瑜伽講師題材比較。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載玫瑰戰士單獨潛入敵方藏身處，遭發現、逮捕，變身道具被奪。",
+      "supports": "本作的故事起點是角色執行任務，變身道具是後續試圖奪回的目標。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載逃脫後試圖奪回道具，卻再次落入陷阱，並涉及非自願侵害。",
+      "supports": "選片時須同時考慮英雄題材與非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "RKI-779 的來源簡介以到府瑜伽教學為進入住宅的原因，並記載偷拍及非自願侵害。",
+      "supports": "兩部都涉及侵害情境，但人物身分、進入事件的原因及故事場域不同。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源系列名稱「非変身ヒロイン」當作已核實的官方系列或作品日文原題。",
+    "未推定官方發售日、配信開始日、任何版本片長、導演或系列前後作。",
+    "未將公開設定推論為成片品質、實際畫面或演出表現。"
+  ],
+  "decision_guide": {
+    "thesis": "想看玫瑰戰士帶著任務潛入、再試圖奪回變身道具的設定，可考慮本作；不接受非自願侵害題材的讀者應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以單獨潛入、道具遭奪和奪回失敗串起角色任務。",
+      "來源標籤列有特攝與動作類別，但未提供可核對的影片章節。"
+    ],
+    "audience_for": [
+      "想按特攝角色任務，而非單靠動作標籤挑片的讀者。",
+      "想比較宇流木沙羅在英雄潛入與到府教學兩種不同人物設定中的作品的讀者。"
+    ],
+    "audience_not_for": [
+      "會避開陷阱及非自願侵害情境的讀者。",
+      "需要先核對官方版本日期、片長或評價才決定的讀者；這些資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 RKI-779 的故事起點有何不同？",
+      "來源檔日期能否當作官方發售日或配信開始日？",
+      "目前能否核對片長、官方評價及章節？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "玫瑰戰士為何要奪回道具",
+      "body": "SPSF-87 的來源資料列出演員宇流木沙羅、片商 GIGA，並把玫瑰戰士／西條蕾妮設為五人戰隊的一員。來源簡介寫她單獨潛入敵方藏身處進行間諜活動，遭發現及逮捕，變身道具也被奪走；她逃脫後試圖取回道具，卻再次落入陷阱。這讓「奪回道具」成為讀者事前能辨識的目標。簡介也涉及非自願侵害，選片時不能只看特攝或動作標籤。官方日文作品原題及演員日文署名尚無紀錄；來源標題中的譯名不作為演員的主要名稱。"
+    },
+    {
+      "heading": "同演員作品怎麼選",
+      "body": "本站另有同樣由宇流木沙羅演出的 [RKI-779](/works/rki-779/) 已發布評析。該作的來源設定從到府瑜伽講師進入住宅開始，接著涉及偷拍與非自願侵害；本作則從戰隊成員主動潛入敵方藏身處開始，變身道具遭奪後又有取回道具的目標。想找英雄身分與任務前提，可先看本作資料；想比較到府教學如何引出住宅內的侵害情境，可查 RKI-779。兩部都涉及非自願題材，差別在人物身分與事件起點，不能據此判斷哪部成片較好。"
+    },
+    {
+      "heading": "日期、版本與系列資料",
+      "body": "本站來源檔日期為 2026 年 11 月 19 日；來源檔日期類型尚未核實。官方發售日尚無紀錄，官方配信開始日尚無紀錄，不能把來源檔日期改稱為其中任何一種。配信版片長尚無紀錄；DVD 版、Blu-ray 版及既有官方頁資料的版本片長也尚無紀錄。導演尚無紀錄。來源資料把「非変身ヒロイン」列為系列關係，但官方系列尚無紀錄，因此不據此認定官方系列身分；官方前作、後作及相鄰作品也尚無紀錄。官方簡介與官方章節表尚無紀錄，本文的情節判讀取自來源簡介，不將它寫成影片分段。"
+    },
+    {
+      "heading": "正版連結、評價與資料範圍",
+      "body": "本次提供的連結只有[本站來源頁](https://cc18.tv/player.php?uuid=CZKY0l8GeM&cat=19)，它供核對來源資料，並非片商官網或已核實的正版購買頁。片商作品頁、FANZA 配信頁及 DVD 商品頁的可用正版連結尚無紀錄。FANZA 官方評價分數與評論尚無紀錄，不能據此描述口碑。上述官方欄位於 2026 年 12 月 23 日核對；本次未能讀取官方作品頁，也沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**2026 年 11 月 19 日是發售日嗎？** 這是本站來源檔日期，類型尚未核實；官方發售日與配信開始日各自尚無紀錄。**為何沒有列出片長或章節？** 配信版片長、其他版本片長及官方章節表都尚無紀錄，不能由情節簡介推定。**兩部宇流木沙羅作品如何取捨？** 本作以戰隊成員潛入及奪回變身道具為前提；[RKI-779](/works/rki-779/)以到府瑜伽教學為故事入口。兩者都涉及非自願侵害，宜依能否接受題材及偏好的角色設定決定。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1bd6295ff09d048908e5805fbca7105430401dd0055c4af7f40424ae12d749e5",
+    "response_sha256": "ad29d8e928d717d1c4d4e92b49a45fbdf65e5239f6864201dcf15dda94746fdd",
+    "research_input_sha256": "131f87b476b1882f14d1cc83d09313c30d8b551cc9bd195a62c3dc099484fb5e",
+    "official_facts_sha256": "1df6c84100d923608a128e6312ffad7755d64645973ba80d0e084819d5564164",
+    "official_listings_sha256": "faefc61e989b2d7c0891f38d8133ece9bd7f7ff68974fe8fd1e8d400ef459ce1",
+    "related_source_ids": [
+      "RKI-779"
+    ]
+  }
+}
