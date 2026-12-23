@@ -126,6 +126,21 @@ test('replaces an empty selected thesis with a non-empty structured fallback', (
   assert.equal(normalized.selected_thesis, '由生疏到掌握節奏的角色成長，是這部作品最清楚的選片切角。');
 });
 
+test('editorial angles and questions do not coerce provider objects into reader-facing text', () => {
+  const result = normalizeEditorialResult({
+    angle_candidates: [{text: '候選結構'}, '保留角度', '[object Object]'],
+    decision_guide: {questions_answered: [{question: '結構化問題'}, '保留問題？', '[object Object]']},
+  }, {
+    movieId: 'TEST-OBJECT',
+    safePublicSource: {safe_title_signals: [{type: 'theme', value: '公開線索'}]},
+    safeVideoAnalysis: {observations: []},
+  });
+  assert.equal(result.angle_candidates[0], '保留角度');
+  assert.equal(result.angle_candidates.length, 3);
+  assert.deepEqual(result.decision_guide.questions_answered, ['保留問題？']);
+  assert.ok(!result.angle_candidates.some((angle) => angle.includes('[object Object]')));
+});
+
 test('expands a short quick-decision thesis into a useful local fallback', () => {
   const normalized = normalizeEditorialResult({
     selected_thesis: '企劃節奏明確',

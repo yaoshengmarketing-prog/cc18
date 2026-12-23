@@ -65,6 +65,13 @@ export const validateSearchIndexCollections = (index, publicCards) => {
   if (missingMovieIds.length > 0) throw new Error(`Missing Search movie IDs: ${missingMovieIds.join(', ')}`);
   for (const performer of index.performers) {
     const id = performer.stable_actor_id;
+    for (const field of ['searchable_aliases', 'sourced_search_names', 'partial_search_names', 'exact_search_names']) {
+      if (performer[field] === undefined) continue;
+      if (!Array.isArray(performer[field]) || performer[field].some((name) =>
+        typeof name !== 'string' || !name.trim() || name.includes('[object Object]'))) {
+        throw new Error(`${id}: ${field} must contain clean name strings`);
+      }
+    }
     if (!Array.isArray(performer.related_movie_ids)) throw new Error(`${id}: related_movie_ids must be an array`);
     const related = performer.related_movie_ids;
     if (new Set(related).size !== related.length) throw new Error(`${id}: duplicate related work`);
@@ -96,6 +103,15 @@ export const validateSearchPerformerIds = (performers, movies = []) => {
 export async function validateSearchPostbuild() {
   const root = resolve(import.meta.dirname, '..');
   const dist = resolve(root, 'dist');
+  for (const [directory, extension] of [[dist, /\.(?:html|json)$/iu], [resolve(root, 'data'), /\.json$/iu]]) {
+    const files = (await readdir(directory, {recursive: true, withFileTypes: true}))
+      .filter((entry) => entry.isFile() && extension.test(entry.name));
+    for (const {parentPath, name} of files) {
+      const file = resolve(parentPath, name);
+      if ((await readFile(file, 'utf8')).includes('[object Object]')) throw new Error(`Object rendered as text: ${file}`);
+    }
+    console.log(`No object-to-text placeholder in ${files.length} files under ${directory}.`);
+  }
   const html = await readFile(resolve(dist, 'search', 'index.html'), 'utf8');
   const index = JSON.parse(await readFile(resolve(dist, 'search-index.json'), 'utf8'));
   const [movieMasterIndex, cardCatalog] = await Promise.all([
