@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "SDJS-388",
+  "generated_at": "2026-12-23T01:45:27.019Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SDJS-388.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "SOD女子社員",
+    "premise": "作品以「SOD女子社員」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「SOD女子社員」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "SOD女子社員",
+      "與田日景"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由与田ひかげ出演，本作與本站已發布的 SDJS-382 在人物設定上有什麼差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://sod-select.com/item/sdjs-388",
+      "supports": "本作的 SOD 官方作品頁；本次官方資料核對日期為 2026-12-23。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、導演、系列、片商及演員日文署名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1sdjs00388",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=205LZJyIxc8&cat=19",
+      "supports": "本站來源檔的標題、簡介、日期與標籤；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kkYpmeTBEo&cat=19",
+      "supports": "SDJS-382 來源簡介中的人事部公司說明會設定，供同演員比較。"
+    }
+  ],
+  "angle_candidates": [
+    "同一位演員從公司說明會企劃轉到家庭危機劇情，該怎麼選？",
+    "來源介紹的職員身分與本作虛構角色，為何需要分開讀？",
+    "紀錄片形式的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開簡介以無業角色面臨被趕出家門的危機推動家庭關係劇情；SDJS-382 則以人事部職員在公司說明會工作的處境為核心。兩部的選片差異在故事場域與人物動機。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "与田ひかげ",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "SOD女子社員",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "紀錄片形式",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "与田ひかげ的家庭危機劇情",
+  "display_short_title": "家庭危機劇情",
+  "title": "從公司說明會到家庭危機，与田ひかげ兩部作品怎麼選",
+  "seo_title": "SDJS-388 与田ひかげ選片評析｜家庭危機劇情",
+  "social_title": "与田ひかげ的家庭危機劇情：與公司說明會企劃有何不同？",
+  "short_review": "SDJS-388 的公開簡介以無業角色為保住住處而改變家庭關係作為劇情起點。想看与田ひかげ出演家庭題材，可與她的公司說明會企劃分開挑選。",
+  "editorial_angle": "分清演員在宣傳中的職員身分與片中虛構角色，再以家庭危機和職場公開場合的設定差異選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介將長期無業、面臨被趕出家門及對父親和哥哥採取色誘之計串成故事前提。",
+      "supports": "本作以家庭危機和親屬關係推動劇情的選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDJS-382 的來源簡介以人事部職員在公司說明會工作為設定。",
+      "supports": "兩部作品的故事場域、角色處境與選片取向比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對官方資料列出發售日、配信開始日、配信版片長、導演與系列。",
+      "supports": "作品資料及版本資訊分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源標題的「與田日景」當作已核准的人物主要顯示名。",
+    "未把來源宣傳的「首次出演劇情片」當作已獨立核實的演員經歷。",
+    "未推測前作、後作、影片章節、實際演出、觀眾評價或 DVD 版片長。"
+  ],
+  "decision_guide": {
+    "thesis": "偏好有家庭危機與親屬關係作為故事前提的讀者可查本作；偏好職員必須維持工作場合秩序的企劃，可查 SDJS-382。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以無業角色可能失去住處，作為本作家庭劇情的起點。",
+      "同演員的 SDJS-382 以人事部公司說明會為企劃場景。",
+      "官方系列列為「SOD女子社員」，導演列為こくもく。"
+    ],
+    "audience_for": [
+      "想看与田ひかげ出演家庭關係劇情，且能接受父親與哥哥被納入成人情境的讀者。",
+      "想按角色面臨的住處危機，而非只按「OL」標籤挑片的讀者。"
+    ],
+    "audience_not_for": [
+      "想看公司說明會、人事工作與外來訪客構成主要場景的讀者；SDJS-382 的公開設定更貼近這項需求。",
+      "不想接觸親屬間成人關係設定的讀者。"
+    ],
+    "questions_answered": [
+      "本作和 SDJS-382 的主要設定差在哪裡？",
+      "三個日期各代表什麼？",
+      "目前有沒有官方評價或章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "家庭危機是本作的故事起點",
+      "body": "SDJS-388 由与田ひかげ出演，官方日文署名同為「与田ひかげ」。來源簡介先以她擔任人事工作的身分介紹演員，接著描述片中的另一個虛構角色：日景長期無業，原本滿足於現狀，卻面臨被趕出家門的危機。簡介說她為了留下，決定向父親和哥哥採取色誘之計。這是作品公開文案交代的人物動機與家庭設定，不能拿來描述演員本人的生活。文案也稱她首次出演劇情片；本文只把這句視為本作的宣傳說法。"
+    },
+    {
+      "heading": "與同演員的公司說明會企劃怎麼選",
+      "body": "本站已發布的[SDJS-382](/works/sdjs-382/)同樣由与田ひかげ出演，但來源簡介把她放在人事部公司說明會，重點是職員在公開工作場合的處境。本作的角色則待在家中，行動原因是住處可能不保。想看工作職責與對外說明會的設定，可先查 SDJS-382；想看家庭危機如何成為角色行動起點，則查本作。兩者同列「SOD女子社員」，不能因此推定劇情相接。官方資料列出本作系列為「SOD女子社員」、導演為こくもく；本次資料對可核實的前作與後作尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "官方發售日是 2026-12-17；官方配信開始日是 2026-11-17。本站來源檔日期另記為 2026-11-17，來源檔日期類型尚未核實，即使與官方配信開始日同天，也仍須分開看。FANZA 品番為 1sdjs00388，官方片商資料列為 SODクリエイト。配信版片長為 106 分鐘；DVD 版片長尚無紀錄，不能以配信版數字代填。正版資料可查[SOD 官方作品頁](https://sod-select.com/item/sdjs-388)。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdjs00388)對應配信版片長 106 分鐘。\n[本站來源頁](https://cc18.tv/player.php?uuid=205LZJyIxc8&cat=19)供核對來源檔，並非片商官網；本次沒有另開該頁。已提供資料沒有 DVD 商品連結。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "若你想找有明確家庭危機、角色為保住住處而改變與家人關係的劇情，本作的公開簡介提供了可辨認的前提。若不想接觸父親與哥哥被納入成人情境的親屬題材，則不適合按本作挑選。來源標籤雖列有「OL」，但它不足以取代簡介中的家庭角色設定；想看職場公開場合，可改查上文的 SDJS-382。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此目前不能按口碑或指定章節做選擇。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "問：為什麼會看到三個日期？答：2026-12-17 是官方發售日，2026-11-17 是官方配信開始日；本站來源檔另有同為 2026-11-17 的日期，但來源檔日期類型尚未核實。問：本作與 SDJS-382 要怎麼選？答：前者的公開簡介是家庭住處危機，後者是人事部公司說明會，依想看的場域與人物動機選擇。問：能先看評分或章節安排嗎？答：FANZA 評價分數、評論及官方章節表目前都尚無紀錄。官方欄位核對自[SOD 官方作品頁](https://sod-select.com/item/sdjs-388)及 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026-12-23。本文沒有觀看影片內容，只依已核對的公開資料與來源簡介判讀設定。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "66d75db7ad11da0f8b5f336324c5e7860bd6cd2d600cd7b58b1078487f075bb3",
+    "response_sha256": "5436fa306c9113176ef210facc5d5b2c5701fa689fa4932d8b680bcd17f62e65",
+    "research_input_sha256": "4bfb744780d9dca330f2ecd069032741de2cbd99c5ecd29d15655a6459c48bec",
+    "official_facts_sha256": "b0e403d516e92484beae02ebb439947a0d0635ca65e153d02473ff79aca7cac9",
+    "official_listings_sha256": "0d1d7f7b24d2076674c7fe6280503ba1f38701b233e5b05b3cba93d2d9841102",
+    "related_source_ids": [
+      "SDJS-389",
+      "SDJS-390",
+      "SDJS-382"
+    ]
+  }
+}
