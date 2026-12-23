@@ -14,7 +14,7 @@ import CoverComparison from '../../components/CoverComparison.astro';
 import searchIndex from '../../../data/search-index-v1.json';
 import {batchThreeWorkEligible} from '../../lib/batch-three-protection.mjs';
 import LocalLibraryActions from '../../components/LocalLibraryActions.astro';
-import coverPilot from '../../../data/cover-comparison-pilot.json';
+import {getCoverComparison} from '../../lib/cover-check.mjs';
 import {editorialPanelWorkEligible, quickCastInfo} from '../../lib/batch-editorial-panels.mjs';
 import experiment from '../../../data/experiments/exp-28pages-20261213.json';
 import {workExperimentStats} from '../../lib/exp-28pages.mjs';
@@ -160,8 +160,7 @@ const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSo
 const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
-const coverComparison = editorialPanelWorkEligible(review.data.id)
-  ? coverPilot[review.data.id as keyof typeof coverPilot] : undefined;
+const coverComparison = getCoverComparison(review.data.id);
 const showPilotBlocks = !isControlWork(review.data.id);
 const showReading = showPilotBlocks && !['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004'].includes(review.data.id);
 const publicHref = publicWorkDataHref(officialFacts, review.data);

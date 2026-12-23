@@ -1,6 +1,7 @@
 ---
 import searchIndex from '../../../data/search-index-v1.json';
 import {batchThreeProtectedPaths} from '../../lib/batch-three-protection.mjs';
+import {performerPageTitleName} from '../../lib/performer-title-name.mjs';
 import {performerCareerIndex} from '../../lib/performer-career-index.mjs';
 import PerformerCareerIndex from '../../components/PerformerCareerIndex.astro';
 import PerformerNames from '../../components/PerformerNames.astro';
@@ -129,6 +130,10 @@ export async function getStaticPaths() {
 const {releaseSummary, nameDetails, enhanced, careerIndex} = Astro.props;
 const {performer, catalogNames, publicProfile, seriesLinks, experimentTimeline, experimentSocials} = Astro.props as {experimentSocials: Array<{label: string; url: string; source: string; checkedAt: string}>; experimentTimeline?: ReturnType<typeof performerExperimentTimeline>; performer: PerformerPageRecord; catalogNames: Map<string, string>; publicProfile: any; seriesLinks: Array<{href: string; display_name: string}>};
 const publicName = performer.primary_display_name;
+const titleName = performerPageTitleName(performer, nameDetails?.name_ja?.value);
+const title = performer.encyclopedia
+  ? `${titleName ?? publicName}作品年表與人物資料`
+  : `${titleName ?? performer.metadata_identity_label}作品與人物資料`;
 const canonical = new URL(performer.href, Astro.site ?? Astro.url.origin).href;
 const aliasLabels = new Map([
   ['OFFICIAL_JA_NAME', '官方日文藝名'],
@@ -206,13 +211,13 @@ const structuredData = [
 ---
 
 <BaseLayout
-  title={performer.encyclopedia ? `${performer.primary_display_name}作品年表與人物資料` : `${performer.metadata_identity_label}作品與人物資料`}
+  title={title}
   description={description}
   robots={performer.index_decision === 'INDEX_READY' ? undefined : 'noindex,follow'}
   adult={true}
   structuredData={structuredData}
 >
-  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
+  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} titleName={titleName} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
     <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources onProfilePage />}</Fragment>
     <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}</Fragment>
     <Fragment slot="release-statistics">{releaseSummary && <PerformerCareerWorks performer={performer} today={Astro.props.today} section="statistics" />}</Fragment>
@@ -227,7 +232,7 @@ const structuredData = [
     </nav>
     <header class="page-intro performer-intro">
       <p class="eyebrow">ACTRESS PROFILE</p>
-      <h1>{publicName}</h1>
+      <h1>{titleName ?? publicName}</h1>
       {alternateNames.length > 0 && (
         <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}

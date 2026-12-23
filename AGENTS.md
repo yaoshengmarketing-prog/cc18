@@ -2,7 +2,7 @@
 
 ## CC18 frontend localization
 
-`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 seoTitle／H1；卡片用的 frontmatter `title` 維持原值，名單外仍凍結，socialTitle 全站沿用既有規則。
+`data/experiments/layout-pilot-20261210.json` 名單內作品依該檔規格改 seoTitle／H1；卡片用的 frontmatter `title` 維持原值，名單外的作品頁仍凍結，作品頁的 socialTitle 沿用既有規則。
 
 - Follow [architecture/cc18-frontend-content-localization-rules-v1.md](architecture/cc18-frontend-content-localization-rules-v1.md) for performer names and frontend titles.
 - Never overwrite source facts with localized display values or infer kanji from kana.
@@ -29,6 +29,6 @@
 
 ## 新文章與舊頁修補的三語名稱及封面還原度（2026-12-23）
 
-1. 新文章與舊頁修補都要核對演員的中文名、日文原名、英文羅馬拼音與常見別名（含已查證的舊藝名）。中文主名沿用既有寫法。片商、事務所及官方作品署名優先，官方缺欄時可採可追溯的公開來源；有歧異時保留可查證的其他寫法。每筆記來源網址、類型（official／public／retained_han）與台灣時間核對日期。可用有來源的假名或明示讀音做赫本式轉寫，並記錄方法及讀音來源。查不到就留空並在回報記原因，禁止從中文漢字猜日文原名或讀音，也不得捏造譯名。以原 stable actor ID 寫入 data/localization/performer-name-evidence.json，新增證據標記 scope: profile_and_search。執行 npm run search-index:build 及 npm run search-index:check，驗證兩種姓名順序都能命中。新增寫法只供女優 H1 下方名稱對照區與搜尋；保留既有 H1、<title>、Person.name 及目錄主顯示名。別名輸出取證據的字串值。
+1. 新文章與舊頁修補都要核對演員的中文名、日文原名、英文羅馬拼音與常見別名（含已查證的舊藝名）。中文主名沿用既有寫法。片商、事務所及官方作品署名優先，官方缺欄時可採可追溯的公開來源；有歧異時保留可查證的其他寫法。每筆記來源網址、類型（official／public／retained_han）與台灣時間核對日期。可用有來源的假名或明示讀音做赫本式轉寫，並記錄方法及讀音來源。查不到就留空並在回報記原因，禁止從中文漢字猜日文原名或讀音，也不得捏造譯名。以原 stable actor ID 寫入 data/localization/performer-name-evidence.json，新增證據標記 scope: profile_and_search。執行 npm run search-index:build 及 npm run search-index:check，驗證兩種姓名順序都能命中。女優頁 title 與 H1 依 `seo/CONTENT-RULES.md` 的 2026-12-23 定案套用核准中文主名與日文原名。英文、假名讀音及別名留在名稱對照欄、`alternateName` 與搜尋索引。`Person.name` 及目錄主顯示名沿用既有值。別名輸出取證據的字串值。
 2. 新文章與舊頁修補都要核對官方封面與同版本的官方樣品圖。說清楚女主角在正片公開畫面與封面像不像，指出可見的妝容、髮型、打光、修圖效果或其他具體差異。正文直接交代觀點，禁止加「依據樣品圖比對」之類的免責套話，也不得聲稱看過正片。沿用 data/cover-comparison-pilot.json 的 source、cover、sample、checked_at 與 note 欄位寫入可顯示的對照。核對同一版本，將版本留在該作品的來源紀錄。缺圖、讀不到或無法確認同版本時，回報缺哪個證據，保留既有已核實內容，禁止補寫推測。
 3. 受保護頁維持原樣。仍可補名稱證據與搜尋索引。
