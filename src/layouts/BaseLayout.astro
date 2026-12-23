@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import {SITE_NAME, formatPageTitle} from '../lib/site-brand.mjs';
 import {publicMetaDescription} from '../lib/meta-description.mjs';
+import {CC18_HOME, CC18_PROMO_REL} from '../lib/cc18-promo-link.mjs';
 
 interface Props {
   title: string;
@@ -85,7 +86,7 @@ const jsonLd = structuredData
         </nav>
         <div class="header-actions">
           <a class="search-link" href="/search/" aria-label="搜尋作品">⌕ <span>搜尋</span></a>
-          <span class="source-pill">來源檔：CC18</span>
+          <a class="source-pill" href={CC18_HOME} target="_blank" rel={CC18_PROMO_REL}>來源檔：CC18 ↗</a>
         </div>
       </div>
       <nav class="topic-nav" aria-label="快速分類">
@@ -104,7 +105,7 @@ const jsonLd = structuredData
       <div>
         <span class="brand-mark small">JAV</span>
         <strong>{SITE_NAME}</strong>
-        <p>整理公開作品資料、題材線索與選片觀點。來源檔來自 CC18；前台只連官方或商品資料頁，沒有合適資料頁就只顯示來源名稱。</p>
+        <p>整理公開作品資料、題材線索與選片觀點。來源檔來自 CC18，可從頁首或作品頁的「前往 CC18 觀看本片」開啟來源。官方或商品資料頁另列於作品資料區。</p>
       </div>
       <nav aria-label="頁尾導覽">
         <a href="/method/">編輯與分析方法</a>
