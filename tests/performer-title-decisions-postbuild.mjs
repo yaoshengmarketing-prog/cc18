@@ -37,6 +37,10 @@ for (const [id, {title_decision: decision}] of decisions) {
     assert.ok(schemas.some((item) => item['@type'] === 'Person'));
     assert.ok(!schemas.some((item) => item['@type'] === 'ProfilePage'));
     const person = schemas.find((item) => item['@type'] === 'Person');
+    for (const name of decision.excluded_aliases ?? []) {
+      assert.ok(!$('main').text().includes(name), name);
+      assert.ok(!searchCatalog(index, name).people.some((item) => item.stable_actor_id === id), name);
+    }
     for (const name of [...(decision.search_only ?? []), ...(decision.excluded_aliases ?? [])]) {
       assert.ok(!(person.alternateName ?? []).includes(name), name);
     }
