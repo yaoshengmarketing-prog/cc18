@@ -93,7 +93,7 @@ export async function getStaticPaths() {
     loadPublicProfiles(), loadPublicWorkProfiles(), loadEditorialCovers(catalog.performers), loadPublicReleaseData(),
   ]);
   const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
-  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
   return (catalog.performers as PerformerPageRecord[]).map((performer) => {
     const enhanced = !batchThreeProtectedPaths.has(performer.href);
     const publicProfile = publicProfiles.get(performer.route_segment) ?? null;

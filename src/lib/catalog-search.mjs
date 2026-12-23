@@ -55,8 +55,9 @@ export const searchableAliasNames = (aliases = []) => aliases
 const nameWithoutParentheses = (value) => compactSearchText(value).replace(/[()]/gu, '');
 
 const matchName = (person, query) => {
-  const detailedChinese = person.names?.display_name_zh_tw?.value ?? person.display_name;
-  const detailedJapanese = person.names?.name_ja?.value;
+  const details = person.profile_names ?? person.names;
+  const detailedChinese = details?.display_name_zh_tw?.value ?? person.display_name;
+  const detailedJapanese = details?.name_ja?.value;
   const names = [
     ['display_name_zh_tw', person.display_name_zh_tw, 4],
     ...(detailedChinese && detailedJapanese

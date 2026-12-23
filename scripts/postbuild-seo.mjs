@@ -429,7 +429,7 @@ export async function runPostbuildSeo({
   const titles = new Map();
   const descriptions = new Map();
   const [catalog, seriesCatalog] = await Promise.all([loadCatalog(), loadSeries()]);
-  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
   const expectedPerformerFiles = new Map(catalog.performers.map((performer) => [
     `actresses/${performer.route_segment}/index.html`, performer,
   ]));

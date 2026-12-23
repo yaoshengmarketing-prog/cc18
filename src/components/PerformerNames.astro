@@ -1,7 +1,7 @@
 ---
 interface NameFact {value: string; source: string; kind: string; checked_at?: string; scope?: string;}
 interface Props {
-  names: {display_name_zh_tw?: NameFact | null; name_ja?: NameFact | null; name_kana?: NameFact | null; name_romaji?: NameFact | null; aliases?: NameFact[]};
+  names: {display_name_zh_tw?: NameFact | null; name_ja?: NameFact | null; name_kana?: NameFact | null; name_romaji?: NameFact | null; aliases?: NameFact[]; former_spellings?: NameFact[]};
   showChinese?: boolean;
   showSources?: boolean;
   onProfilePage?: boolean;
@@ -12,6 +12,7 @@ const entries = [
   {label: '日文名', fact: names.name_ja, lang: 'ja'},
   {label: '假名', fact: names.name_kana, lang: 'ja'},
   {label: '英文名／羅馬拼音', fact: names.name_romaji, lang: 'ja-Latn'},
+  ...(names.former_spellings ?? []).map((fact) => ({label: '既有來源名稱寫法', fact, lang: undefined})),
   ...(names.aliases ?? []).map((fact) => ({label: '又譯／曾用藝名', fact, lang: undefined})),
 ].filter(({fact}) => typeof fact?.value === 'string' && fact.value.trim() && !fact.value.includes('[object Object]')
   && (onProfilePage || fact.scope !== 'profile_and_search'));

@@ -50,20 +50,31 @@ export function performerNames({person, profile, encyclopedia, rows, evidence, o
     ...exactAliases.map(({name, spelling_source}) => field(name, spelling_source, 'public'))]
     .filter((entry) => cleanName(entry?.value) && ![chinese, japanese, reading, romaji].some((main) => normalize(main?.value) === normalize(entry.value)))
     .map((entry) => [normalize(entry.value), entry]));
-  const decision = evidence?.title_decision;
+  return {display_name_zh_tw: chinese, name_ja: japanese, name_kana: reading, name_romaji: romaji, aliases: [...aliases.values()]};
+}
+
+export function approvedPerformerNames(names, decision, actorId) {
+  const actorUrl = 'https://cc18.tv/search.php?s_type=actor&s_tid=' + actorId.split(':').at(-1);
   const approved = (value) => field(value, decision.official_profile ?? actorUrl, 'editorial', decision.checked_at);
-  for (const name of decision?.excluded_aliases ?? []) aliases.delete(normalize(name));
-  for (const name of decision?.aliases ?? []) {
+  const chinese = names.display_name_zh_tw;
+  const japanese = names.name_ja;
+  const romaji = names.name_romaji;
+  const sameName = (fact, name) => normalize(fact?.value) === normalize(name);
+  const decidedChinese = hanOnly(decision.primary) && !sameName(chinese, decision.primary) ? approved(decision.primary) : chinese;
+  const decidedJapanese = sameName(japanese, decision.japanese) ? japanese : approved(decision.japanese);
+  const decidedReading = decision.reading && !sameName(names.name_kana, decision.reading) ? approved(decision.reading) : names.name_kana;
+  const decidedRomaji = romaji && sameName(romaji, decision.primary) ? {...romaji, value: decision.primary} : romaji;
+  const excluded = new Set((decision.excluded_aliases ?? []).map(normalize));
+  const aliases = new Map(names.aliases.filter(({value}) => !excluded.has(normalize(value)))
+    .map((entry) => [normalize(entry.value), entry]));
+  for (const name of decision.aliases ?? []) {
     if (!aliases.has(normalize(name))) aliases.set(normalize(name), {...approved(name), scope: 'profile_and_search'});
   }
-  const decidedChinese = hanOnly(decision?.primary) && decision.primary ? approved(decision.primary) : chinese;
-  const decidedJapanese = decision?.primary ? (normalize(japanese?.value) === normalize(decision.japanese)
-    ? japanese : approved(decision.japanese)) : japanese;
-  for (const main of [decidedChinese, decidedJapanese]) aliases.delete(normalize(main?.value));
-  return {display_name_zh_tw: decidedChinese, name_ja: decidedJapanese, name_kana: decision?.reading ? approved(decision.reading) : reading,
-    name_romaji: decision?.primary && romaji && romaji.value !== decision.primary
-      && normalize(romaji.value) === normalize(decision.primary) ? null : romaji,
-    aliases: [...aliases.values()]};
+  const formerSpellings = [[chinese, decidedChinese], [japanese, decidedJapanese], [names.name_kana, decidedReading]]
+    .filter(([prior, current]) => prior && !sameName(prior, current?.value) && !excluded.has(normalize(prior.value)))
+    .map(([prior]) => prior);
+  return {display_name_zh_tw: decidedChinese, name_ja: decidedJapanese, name_kana: decidedReading,
+    name_romaji: decidedRomaji, aliases: [...aliases.values()], former_spellings: formerSpellings};
 }
 
 export function additionalPerformerSearchNames(names) {
