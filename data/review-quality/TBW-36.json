@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "TBW-36",
+  "review_sha256": "54b44f797bdff94b03c23c7a446133c8b0a6776e70ab6bae76be46b2f9f98ae1",
+  "selected_thesis": "TBW-36 可依來源簡介辨認為以特攝英雄遭設局、正義立場被顛倒為核心的作品；想按造型或家庭關係選片的讀者，可與皆瀨明里的其他站內作品分開挑選。",
+  "title_basis": {
+    "performer": "皆瀨明里",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "皆瀨明里",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "ヒロイン精神支配",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "皆瀨明里",
+    "presentation_feature": "ヒロイン精神支配",
+    "editorial_judgment": "以來源簡介中的設局與正義立場反轉回答選片問題，並將同演員的長靴、長裙及家庭懲罰遊戲作品作具體設定比較；不把宣傳情節當成已觀看的內容。",
+    "source_keywords": [
+      "皆瀨明里",
+      "ヒロイン精神支配",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫凱薩粉紅與波傑克對立，並以同伴疑似殘酷對待敵人、轉而攻擊她及波傑克設局構成情節。",
+      "supports": "本作的選片線索是特攝英雄的信任危機與設局，而非單純的服裝造型。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SYKH-202 的來源簡介集中於黑色騎士穿搭與長靴；SYKH-199 集中於長裙。",
+      "supports": "同演員作品可依劇情衝突或服裝主題分開挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MKON-148 的來源簡介以妹妹、哥哥與朋友之間逐步升級的懲罰遊戲為起點。",
+      "supports": "它與 TBW-36 的英雄組織及敵對勢力設定屬於不同的人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的官方資料摘要未記錄官方日期、版本片長、導演、官方系列、評分或章節表。",
+      "supports": "這些欄位應明示尚無紀錄，不能由來源檔日期、來源系列名稱或片名推補。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期稱為官方發售日或配信開始日。",
+    "未把來源系列名稱或標題中的集數視為已核實的官方系列順序或前後作。",
+    "未推定凱薩紅與凱薩黃確實背叛，也未描述未觀看的畫面、聲音或演出。",
+    "未填入官方未核實的片長、評分、導演、章節或正版商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
