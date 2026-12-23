@@ -1,36 +1,42 @@
 {
   "schema_version": 2,
   "id": "MVSD-700",
-  "checked_at": "2026-09-19T00:34:58.015Z",
-  "review_sha256": "da452bfd48de01355149044e8841ccea81cee7315f19b563a0f9b2b2016fa383",
+  "checked_at": "2026-12-23T05:25:20.789Z",
+  "review_sha256": "f91cec28f17329cbbefdb3e86a6530681b1ef3204d7e5913318cf58e84d17cb3",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice"
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只看目前可追溯的公開資訊，MVSD-700 最明確的選片重點不是角色關係，也不是具體情節，而是「OD」這個核心企劃概念本身。來源中的 core source concept 直接指向 OD，題名相關摘錄又同時出現「TRANS」「CHEMSEX」「尿液狂噴爆速活塞FUCK」「辣"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     }
   ],
   "metrics": {
-    "sections": 6,
+    "sections": 8,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
