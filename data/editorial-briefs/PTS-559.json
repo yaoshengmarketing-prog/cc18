@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "PTS-559",
+  "generated_at": "2026-12-22T23:46:25.110Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/PTS-559.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "剪刀咔嚓咔嚓",
+    "premise": "作品以「剪刀咔嚓咔嚓」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「剪刀咔嚓咔嚓」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "剪刀咔嚓咔嚓",
+      "女職員與野球拳"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "企劃片",
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "這部作品的選片重點是一般職場關係，還是把上司與部下帶入賞金遊戲的設定？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=kqxRzaQ2ap&cat=19",
+      "supports": "來源檔標題與簡介記錄上司、部下、十萬日圓賞金，以及剪掉對方衣服或自行脫衣的遊戲規則；本次未重新開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-23 核對官方發售日、配信開始日、配信版片長、片商、導演與系列欄狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_021pts00559",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從上司與部下平日保持距離，到參與賞金遊戲的人物關係變化",
+    "以剪衣勝負規則辨認本作，而非只看職場題材標籤",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介的辨識點，是平時只談工作的上司與部下，為十萬日圓賞金參與有明確衣著規則的野球拳；偏好這種遊戲前提的讀者，比單純尋找職場關係的讀者更容易據此選片。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "剪刀咔嚓咔嚓",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "企劃片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "剪刀野球拳：女職員與上司的賞金遊戲",
+  "display_short_title": "上司與部下的剪刀野球拳",
+  "title": "十萬日圓賞金如何改變職場關係的選片前提",
+  "seo_title": "PTS-559 剪刀野球拳｜上司與部下的賞金遊戲選片評析",
+  "social_title": "剪刀野球拳：上司與部下的賞金遊戲",
+  "short_review": "來源簡介把平日只談工作的上司與部下，放進爭奪十萬日圓的特殊野球拳。勝負決定由誰剪掉衣服或自行脫衣，是本作比「職場」標籤更具體的選片線索。",
+  "editorial_angle": "以職場距離與賞金遊戲規則的差異，說明這部作品適合怎樣的題材偏好；官方版本資料與來源檔日期分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄上司與部下平時只談工作、保持距離，並為十萬日圓賞金參與特殊野球拳。",
+      "supports": "人物關係與遊戲動機是本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄贏家剪掉對方衣服、輸家自行脫衣的規則。",
+      "supports": "可具體區分本作的遊戲設定與一般職場關係題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-11-15，配信版片長為 247 分鐘，導演為宇品東。",
+      "supports": "日期類型、版本片長與導演署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；本次資料沒有評價分數或章節表，本站掃描結果沒有其他已發布的同演員評析頁。",
+      "supports": "系列、評價、章節及站內比較的資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名、經歷與官方社群帳號尚無紀錄，未由「女職員」設定推定演員身分。",
+    "沒有可核對的同演員、同系列或同片商比較作品，未建立作品間的優劣或前後作關係。",
+    "未把來源簡介的情緒描述當成實際演出或成片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想看明確賞金與勝負規則如何介入上司、部下關係，可優先考慮本作；若只想找不含遊戲前提的日常職場故事，來源簡介不支持那種期待。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以十萬日圓賞金和特殊野球拳，連起上司與部下的職場關係。",
+      "勝負規則涉及剪掉對方衣服或自行脫衣。",
+      "官方章節表尚無紀錄，無法據此判斷內容如何分段。"
+    ],
+    "audience_for": [
+      "想以賞金遊戲及明確勝負規則挑選職場題材的讀者。",
+      "在意上司與部下由平日工作距離進入私下遊戲這項故事前提的讀者。"
+    ],
+    "audience_not_for": [
+      "想找不涉及剪衣與脫衣遊戲的職場關係題材的讀者。",
+      "必須先確認官方章節安排或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "三種相同日期分別代表什麼？",
+      "配信版片長與正版連結在哪裡核對？",
+      "目前能否比較同演員作品，或參考評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從職場距離到賞金遊戲",
+      "body": "PTS-559 的來源簡介設定了兩名平時只談工作、以敬語相待的上司與部下。兩人為爭奪十萬日圓賞金，參與特殊野球拳：贏家剪掉對方衣服，輸家則自行脫衣。這回答了選片前值得先問的問題：本作的重點並非只有「職場」這個場合，而是原本保持距離的兩人，被放進有賞金和衣著規則的勝負關係。想看明確遊戲前提如何連到上司與部下關係的讀者，可依這項設定選片；若期待的是沒有遊戲規則的日常職場故事，來源簡介指向的方向便不同。簡介以羞澀與緊張感描述宣傳設定，不能據此判斷實際演出或影片品質。"
+    },
+    {
+      "heading": "身分、日期與版本",
+      "body": "作品番號為 PTS-559，官方日文題名為「ハサミDEチョキチョキ 女子社員と野球拳 上司と部下が恥じらいと興奮で禁断の一線超え？」。官方片商為ピーターズ，FANZA 品番為 h_021pts00559，導演列宇品東。演員姓名尚無紀錄，不能把標題中的女職員當作已核實的演員姓名；演員官方社群帳號亦尚無紀錄。官方系列欄未列，前作與後作尚無紀錄。官方發售日是 2026 年 11 月 15 日；官方配信開始日另列為 2026 年 11 月 15 日。本站來源檔日期原值也是 2026 年 11 月 15 日，但來源檔日期類型尚未核實。三筆日期雖然同日，仍各有不同的資料身分，不應互相替代。"
+    },
+    {
+      "heading": "配信資料與正版連結",
+      "body": "FANZA 資料記錄配信版片長為 247 分鐘；DVD 與 Blu-ray 版片長尚無紀錄。正版外連目前提供 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_021pts00559)，片商獨立作品頁與 FANZA DVD 商品頁尚無紀錄。另有[本站來源頁](https://cc18.tv/player.php?uuid=kqxRzaQ2ap&cat=19)可對照來源檔資訊，它不是片商官網。來源標籤有「OL」與「企劃片」，可輔助辨認題材；真正說清楚兩人為何開始遊戲、勝負如何進行的，仍是來源簡介。官方章節表尚無紀錄，因此無法列出影片分段，也不能由片長推測各段內容。"
+    },
+    {
+      "heading": "站內比較、評價與選片取捨",
+      "body": "目前本站沒有其他已發布的同演員評析頁；演員姓名本身也尚無紀錄，故沒有可據以建立的同演員選片時間軸。官方系列欄未列，亦沒有已核對的前後作可作設定比較。本作仍有一項可直接比較的公開設定差異：平時只談工作的關係，與為賞金接受剪衣勝負規則的關係，會帶來不同的選片期待。偏好前者的日常職場互動，未必會想看後者的遊戲前提；想找後者的讀者，則可由十萬日圓賞金及勝負規則辨認本作。FANZA 評價分數與評論尚無紀錄，不能以口碑作推薦依據。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為何看到三個相同日期？** 官方發售日、官方配信開始日與本站來源檔日期都記為 2026 年 11 月 15 日；來源檔日期類型尚未核實，不能因為同日就改稱配信開始日。\n\n**在哪裡核對版本片長？** [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_021pts00559)對應的配信版資料記錄為 247 分鐘；其他版本片長尚無紀錄。\n\n**能比較同演員作品或先看評價、章節嗎？** 目前本站沒有其他已發布的同演員評析頁；FANZA 評價分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "資料出處與核對範圍",
+      "body": "官方發售日、配信開始日、配信版片長、片商、導演與系列欄狀態，據 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及[配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_021pts00559)核對，核對日為 2026 年 12 月 23 日。人物關係、賞金與遊戲規則依本站來源檔所收錄的簡介整理；[本站來源頁](https://cc18.tv/player.php?uuid=kqxRzaQ2ap&cat=19)本次未重新開啟。本文沒有觀看影片內容，選片判斷限於上述公開設定與已核對的商品資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c6e1655e33fcf0a5d8c16ac2f5f25c806ab684cee5a6ccabd7c91a3a5b728d90",
+    "response_sha256": "53da9a8bb9f3e119128e8c74c2d87d7f3c9a35213e4ad1ec9122c4ab22e1ce95",
+    "research_input_sha256": "8c0e9059cf24ba2df59faad78543ce55778e646b7d2bd2e56984399eae5b68c4",
+    "official_facts_sha256": "eb96bd78e1fe918e9e0721a6fe878546b64bf4a2e9bf8ef65430aba67833c60a",
+    "official_listings_sha256": "ef7778bf7267f2c54081239b6e125c21f4cc0cdd581de121dfe141fb3d467434",
+    "related_source_ids": []
+  }
+}

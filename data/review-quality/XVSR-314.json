@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "XVSR-314",
+  "review_sha256": "3f86492ede4c52f7d49ec566eecc372a347b168cc3b440b7d5f26c2deb5b9409",
+  "selected_thesis": "本作與 FSDSS-329 都以服務者角色作為選片線索，但來源簡介分別指向男士美容服務與泡泡浴店；想按具體場所挑片，這項差別比共同演員更有用。",
+  "title_basis": {
+    "performer": "椎名空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椎名空",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椎名空",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以來源簡介中的服務者角色與場所，回答同演員作品該如何選；官方日期與配信版資料另行核對。",
+    "source_keywords": [
+      "椎名空",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介設定椎名空飾演服務者，提及男士美容服務。",
+      "supports": "本作可按服務者角色與男士美容服務設定辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FSDSS-329 的來源快照設定泡泡浴店服務者。",
+      "supports": "兩部同演員作品可依公開設定中的服務場所作選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期與片長須按類型和版本標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "程式掃描列出四篇已發布的同演員評析。",
+      "supports": "僅將這四篇連為本站延伸閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論實際演出、畫面、聲音或成片品質。",
+    "不把來源簡介當作官方章節表。",
+    "不依番號推定同系列前作或後作。",
+    "不補寫尚無紀錄的 FANZA 評價、DVD 版資料或片商作品頁。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}
