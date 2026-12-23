@@ -327,7 +327,7 @@ test('Person Schema alternate names use only validated aliases and sourced profi
   for (const performer of catalog.performers) {
     const {profile, encyclopedia, searchable_aliases: aliases} = performer;
     const candidates = [
-      ...aliases.map(({name}) => name),
+      ...aliases.filter(({search_only}) => !search_only).map(({name}) => name),
       ...(profile?.name_source ? [profile.name_ja, profile.name_romaji] : []),
       ...(encyclopedia?.identity.aliases.map(({name}) => name) ?? []),
     ].filter(Boolean);
