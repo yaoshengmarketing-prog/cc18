@@ -108,12 +108,12 @@ test('WA-597 保留評分總分與同演員差異度分項', async () => {
   assert.equal(performerScore.next('dd').children('strong').text(), '6 / 10');
 });
 
-test('名單外作品依原有來源名稱規則輸出 H1，並沿用原版面', async () => {
+test('名單外作品沿用來源名稱與版面，符合資格的主演在 H1 並列日文原名', async () => {
   const id = 'ABF-383';
   assert.ok(!layoutPilotIds.has(id));
   const [$, markdown] = await Promise.all([loadPage(id), read(`content/reviews/${id}.md`)]);
   const frontmatter = markdown.split(/^---\s*$/m)[1];
-  assert.equal($('h1').text(), scalar(frontmatter, 'sourceTitle'));
+  assert.equal($('h1').text(), scalar(frontmatter, 'sourceTitle') + '（涼森れむ）');
   assert.equal($('.work-quick-links').length, 0);
   assert.equal($('.zh-title-note').length, 0);
   assert.equal($('.zh-source-title > span[style], .zh-source-title > b[style]').length, 0);

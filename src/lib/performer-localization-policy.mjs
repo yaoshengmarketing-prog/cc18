@@ -26,7 +26,7 @@ export function publicPerformerAliases(primaryName, aliases, profile, encycloped
   ] : [];
   return [
     // Localization aliases have already passed the type, status and provenance checks.
-    ...aliases.filter(({searchable}) => searchable === true),
+    ...aliases.filter(({searchable, search_only}) => searchable === true && search_only !== true),
     ...sourcedProfileNames,
     ...encyclopediaAliases,
   ].filter(({name}) => {
@@ -240,7 +240,7 @@ export const validatePerformerLocalizationRecord = (record) => {
       }
     }
     return {...alias, name, type, display_as_primary: displayAsPrimary,
-      schema_eligible: alias.searchable === true && !equivalentName(name, primaryDisplayName)};
+      schema_eligible: alias.searchable === true && alias.search_only !== true && !equivalentName(name, primaryDisplayName)};
   });
   return {
     ...record,

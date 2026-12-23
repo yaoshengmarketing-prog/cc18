@@ -53,6 +53,30 @@ export function performerNames({person, profile, encyclopedia, rows, evidence, o
   return {display_name_zh_tw: chinese, name_ja: japanese, name_kana: reading, name_romaji: romaji, aliases: [...aliases.values()]};
 }
 
+export function approvedPerformerNames(names, decision, actorId) {
+  const actorUrl = 'https://cc18.tv/search.php?s_type=actor&s_tid=' + actorId.split(':').at(-1);
+  const approved = (value) => field(value, decision.official_profile ?? actorUrl, 'editorial', decision.checked_at);
+  const chinese = names.display_name_zh_tw;
+  const japanese = names.name_ja;
+  const romaji = names.name_romaji;
+  const sameName = (fact, name) => normalize(fact?.value) === normalize(name);
+  const decidedChinese = hanOnly(decision.primary) && !sameName(chinese, decision.primary) ? approved(decision.primary) : chinese;
+  const decidedJapanese = sameName(japanese, decision.japanese) ? japanese : approved(decision.japanese);
+  const decidedReading = decision.reading && !sameName(names.name_kana, decision.reading) ? approved(decision.reading) : names.name_kana;
+  const decidedRomaji = romaji && sameName(romaji, decision.primary) ? {...romaji, value: decision.primary} : romaji;
+  const excluded = new Set((decision.excluded_aliases ?? []).map(normalize));
+  const aliases = new Map(names.aliases.filter(({value}) => !excluded.has(normalize(value)))
+    .map((entry) => [normalize(entry.value), entry]));
+  for (const name of decision.aliases ?? []) {
+    if (!aliases.has(normalize(name))) aliases.set(normalize(name), {...approved(name), scope: 'profile_and_search'});
+  }
+  const formerSpellings = [[chinese, decidedChinese], [japanese, decidedJapanese], [names.name_kana, decidedReading]]
+    .filter(([prior, current]) => prior && !sameName(prior, current?.value) && !excluded.has(normalize(prior.value)))
+    .map(([prior]) => prior);
+  return {display_name_zh_tw: decidedChinese, name_ja: decidedJapanese, name_kana: decidedReading,
+    name_romaji: decidedRomaji, aliases: [...aliases.values()], former_spellings: formerSpellings};
+}
+
 export function additionalPerformerSearchNames(names) {
   const reverseName = (name) => {
     const parts = name.split(/\s+/u);

@@ -263,6 +263,12 @@ test('unsearchable aliases are excluded and blank, short and missing queries hav
   assert.deepEqual(searchCatalog(index, '<script>alert(1)</script>').people, []);
 });
 
+test('cover comparison navigation aliases lead to the overview', () => {
+  for (const query of ['封面還原度', '封面詐欺', '還原度', '封面還原度總覽', '封面 還原度']) {
+    assert.deepEqual(searchCatalog({}, query).links, [{label: '封面還原度總覽', href: '/cover-check/'}]);
+  }
+});
+
 test('GSC queries return the intended first destination and leave excluded works absent', async () => {
   const index = await buildSearchIndex();
   const fixture = await readFile(new URL('./fixtures/gsc-query-20261218.csv', import.meta.url), 'utf8');
@@ -405,5 +411,13 @@ test('studio aliases share one finder option and both names find works', async (
     assert.deepEqual(filterCatalogClues(index.movies, {studio: name}), expected);
     const found = new Set(searchCatalog(index, name).movies.map(({card}) => card.stable_movie_id));
     assert.ok(expected.every(({card}) => found.has(card.stable_movie_id)), name);
+  }
+});
+
+test('performer search accepts a pasted bilingual heading with fullwidth or ASCII parentheses', async () => {
+  const index = JSON.parse(await readFile(new URL('../data/search-index-v1.json', import.meta.url), 'utf8'));
+  const names = ['西宮夢（西宮ゆめ）', '西宮夢(西宮ゆめ)', ' 西宮夢 ( 西宮ゆめ ) ', '西宮夢', '西宮ゆめ'];
+  for (const query of names) {
+    assert.ok(searchCatalog(index, query).people.some(({stable_actor_id}) => stable_actor_id === 'cc18.tv:actor:13288'), query);
   }
 });
