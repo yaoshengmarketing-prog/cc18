@@ -213,7 +213,7 @@ const structuredData = [
   structuredData={structuredData}
 >
   {performer.encyclopedia && <PerformerEncyclopedia performer={performer} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
-    <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}</Fragment>
+    <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources onProfilePage />}</Fragment>
     <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}</Fragment>
     <Fragment slot="release-statistics">{releaseSummary && <PerformerCareerWorks performer={performer} today={Astro.props.today} section="statistics" />}</Fragment>
     <Fragment slot="collaborations">{(releaseSummary || enhanced) && <PerformerCareerWorks performer={performer} collaborations={Astro.props.collaborations} today={Astro.props.today} section="collaborations" />}</Fragment>
@@ -231,7 +231,7 @@ const structuredData = [
       {alternateNames.length > 0 && (
         <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}
-      {nameDetails && <PerformerNames names={nameDetails} showChinese showSources />}
+      {nameDetails && <PerformerNames names={nameDetails} showChinese showSources onProfilePage />}
       {enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">

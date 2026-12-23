@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-737",
+  "review_sha256": "9f3c490f1a7395d3705b3adb2b3c3072c70368bf0ce8d0db6bfe6687b700cca2",
+  "selected_thesis": "本作的來源簡介以北岡果林主動邀請、場景涵蓋教室與家中為選片線索；《GVH-902》則由哥哥女友提出改善早洩的方案。兩者的人物關係與事件起點不同。",
+  "title_basis": {
+    "performer": "北岡果林",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北岡果林",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "あたしがヌイてあげよっか",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "あたしがヌイてあげよっか？",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北岡果林",
+    "presentation_feature": "あたしがヌイてあげよっか",
+    "editorial_judgment": "用人物關係與邀請動機辨別兩部同演員作品，並分清本作三種日期紀錄。",
+    "source_keywords": [
+      "北岡果林",
+      "あたしがヌイてあげよっか",
+      "あたしがヌイてあげよっか？",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到北岡果林主動邀請，場景包括放學後的教室與家中。",
+      "supports": "本作可按主動邀請與校園風格場景辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "《GVH-902》的關聯作品快照以早洩困擾、向哥哥商量，以及哥哥女友果林提出改善方案為起點。",
+      "supports": "同演員比較可落在人物關係與事件起點，而非演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、配信開始日及配信版片長。",
+      "supports": "日期與片長須按各自類型和版本呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料列出系列名稱，但導演、評價及章節表尚無紀錄。",
+      "supports": "可標示系列身分，不可推定前後作、口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論鏡頭、聲音、表情、節奏或演出實感。",
+    "未將宣傳文案當作影片品質或 FANZA 口碑證據。",
+    "未推定官方系列順序、前作或後作。",
+    "未將來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

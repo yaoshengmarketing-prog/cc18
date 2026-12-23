@@ -2,9 +2,12 @@ const normalize = (name) => name?.normalize('NFKC').replace(/\s/gu, '').toLowerC
 const hanOnly = (name) => /^[\p{Script=Han}・\s]+$/u.test(name ?? '');
 const kanaOnly = (name) => /^[\p{Script=Hiragana}\p{Script=Katakana}ー・\s]+$/u.test(name ?? '');
 const romajiOnly = (name) => /^\p{Script=Latin}[\p{Script=Latin}\p{Mark} .’'-]*$/u.test(name ?? '');
-const field = (value, source, kind, checked_at) => value?.trim() && source?.startsWith('https://')
+const cleanName = (name) => typeof name === 'string' && name.trim() && !name.includes('[object Object]');
+const hasSource = (source) => typeof source === 'string' && source.startsWith('https://');
+const field = (value, source, kind, checked_at) => cleanName(value) && hasSource(source)
   ? {value: value.trim(), source, kind, ...(checked_at ? {checked_at} : {})}
   : null;
+const sourcedName = (entry) => cleanName(entry?.value) && hasSource(entry.source) ? entry : null;
 
 export function performerNames({person, profile, encyclopedia, rows, evidence, officialCast, exactAliases}) {
   const actorUrl = `https://cc18.tv/search.php?s_type=actor&s_tid=${person.stable_actor_id.split(':').at(-1)}`;
@@ -21,38 +24,47 @@ export function performerNames({person, profile, encyclopedia, rows, evidence, o
   const fromEncyclopedia = (value) => field(value, identitySource?.url, 'public', encyclopedia?.checked_at);
   const officialName = fromRow('name_ja');
   const officialRomaji = fromRow('name_romaji');
+  const evidencedJapanese = sourcedName(evidence?.name_ja);
+  const evidencedRomaji = sourcedName(evidence?.name_romaji);
   const credited = officialCast.get(person.stable_actor_id);
-  const japanese = (evidence?.name_ja?.kind === 'official' ? evidence.name_ja : null)
+  const japanese = (evidencedJapanese?.kind === 'official' ? evidencedJapanese : null)
     ?? (officialName?.kind === 'official' ? officialName : null)
     ?? credited ?? fromProfile(profile?.name_ja) ?? fromEncyclopedia(identity?.name_ja)
-    ?? officialName ?? evidence?.name_ja ?? field(person.name_ja, actorUrl, 'public')
+    ?? officialName ?? evidencedJapanese ?? field(person.name_ja, actorUrl, 'public')
     ?? (kanaOnly(person.source_name) || /[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(person.source_name ?? '')
       ? field(person.source_name, actorUrl, 'public') : null);
   const chinese = fromRow('name_official_zh') ?? fromRow('name_tw_market')
-    ?? field(person.display_name_zh_tw, actorUrl, 'public') ?? evidence?.display_name_zh_tw
+    ?? field(person.display_name_zh_tw, actorUrl, 'public') ?? sourcedName(evidence?.display_name_zh_tw)
     ?? fromEncyclopedia(hanOnly(identity?.zh_main) ? identity.zh_main : null)
     ?? (hanOnly(person.source_name) ? field(person.source_name, actorUrl, 'retained_han')
       : hanOnly(japanese?.value) ? {...japanese, kind: 'retained_han'} : null);
   const romaji = [
-    evidence?.name_romaji?.kind === 'official' ? evidence.name_romaji : null, officialRomaji?.kind === 'official' ? officialRomaji : null,
-    fromProfile(profile?.name_romaji), fromEncyclopedia(identity?.romaji), officialRomaji, evidence?.name_romaji,
+    evidencedRomaji?.kind === 'official' ? evidencedRomaji : null, officialRomaji?.kind === 'official' ? officialRomaji : null,
+    fromProfile(profile?.name_romaji), fromEncyclopedia(identity?.romaji), officialRomaji, evidencedRomaji,
   ].find((entry) => romajiOnly(entry?.value)) ?? null;
-  const reading = [evidence?.name_kana, fromEncyclopedia(identity?.ruby),
+  const reading = [sourcedName(evidence?.name_kana), fromEncyclopedia(identity?.ruby),
     kanaOnly(japanese?.value) ? japanese : null].find((entry) => kanaOnly(entry?.value)) ?? null;
   const variants = [...(row('name_tw_market')?.variants ?? []), ...(row('aliases')?.items ?? []), ...(row('aliases')?.variants ?? [])]
     .map(({text, source}) => field(text, source?.url, source?.official ? 'official' : 'public')).filter(Boolean);
-  const aliases = new Map([...variants, ...exactAliases.map(({name, spelling_source}) => field(name, spelling_source, 'public'))]
-    .filter((entry) => entry && ![chinese, japanese, reading, romaji].some((main) => normalize(main?.value) === normalize(entry.value)))
+  const aliases = new Map([...(Array.isArray(evidence?.aliases) ? evidence.aliases.map(sourcedName) : []), ...variants,
+    ...exactAliases.map(({name, spelling_source}) => field(name, spelling_source, 'public'))]
+    .filter((entry) => cleanName(entry?.value) && ![chinese, japanese, reading, romaji].some((main) => normalize(main?.value) === normalize(entry.value)))
     .map((entry) => [normalize(entry.value), entry]));
   return {display_name_zh_tw: chinese, name_ja: japanese, name_kana: reading, name_romaji: romaji, aliases: [...aliases.values()]};
 }
 
 export function additionalPerformerSearchNames(names) {
-  const romaji = names.name_romaji?.value.split(/\s+/u) ?? [];
+  const reverseName = (name) => {
+    const parts = name.split(/\s+/u);
+    return parts.length === 2 ? parts.toReversed().join(' ') : null;
+  };
+  const romaji = names.name_romaji?.value;
+  const aliases = names.aliases.filter(({scope}) => scope === 'profile_and_search').map(({value}) => value);
   return [...new Set([
-    names.display_name_zh_tw?.value, names.name_ja?.value, names.name_kana?.value, names.name_romaji?.value,
-    romaji.length === 2 ? romaji.toReversed().join(' ') : null,
-  ].filter(Boolean))];
+    names.display_name_zh_tw?.value, names.name_ja?.value, names.name_kana?.value, romaji,
+    romaji ? reverseName(romaji) : null,
+    ...aliases.flatMap((name) => romajiOnly(name) ? [name, reverseName(name)] : [name]),
+  ].filter(cleanName))];
 }
 
 export function officialPerformerCredits(bindings, officialFacts, namesByActor) {
