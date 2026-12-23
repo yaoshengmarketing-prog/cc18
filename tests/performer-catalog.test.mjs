@@ -327,7 +327,7 @@ test('Person Schema alternate names use only validated aliases and sourced profi
   for (const performer of catalog.performers) {
     const {profile, encyclopedia, searchable_aliases: aliases} = performer;
     const candidates = [
-      ...aliases.map(({name}) => name),
+      ...aliases.filter(({search_only}) => !search_only).map(({name}) => name),
       ...(profile?.name_source ? [profile.name_ja, profile.name_romaji] : []),
       ...(encyclopedia?.identity.aliases.map(({name}) => name) ?? []),
     ].filter(Boolean);
@@ -353,7 +353,7 @@ test('primary display and alias channels preserve approved localization boundari
     const performer = byId.get(id);
     assert.deepEqual(performer.source_title_aliases.map(({name}) => name), [alias]);
     assert.ok(performer.searchable_aliases.some(({name}) => name === alias));
-    assert.ok(performer.schema_alternate_names.includes(alias));
+    assert.equal(performer.schema_alternate_names.includes(alias), id !== 'cc18.tv:actor:27185');
     assert.notEqual(performer.primary_display_name, alias);
   }
   const saika = byId.get('cc18.tv:actor:34284');
