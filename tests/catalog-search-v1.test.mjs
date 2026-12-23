@@ -10,6 +10,7 @@ import {compareCatalogWorks} from '../src/lib/work-comparison.mjs';
 import {catalogStudioOptions} from '../src/lib/catalog-studios.mjs';
 import {compilationRelations, loadPublicReleaseData, releaseSeriesSummary} from '../src/lib/public-release-data.mjs';
 import {retainOfficialReleaseHistory} from '../src/lib/official-release-history.mjs';
+import {additionalPerformerSearchNames, performerNames} from '../src/lib/performer-multilingual.mjs';
 import {
   catalogMissSuggestions,
   classifySearchQuery,
@@ -29,6 +30,23 @@ const expectedPeople = new Map([
   ['cc18.tv:actor:28722', {movie: 'cc18:SNOS-360', queries: ['浅野こころ', '淺野心']}],
   ['cc18.tv:actor:25389', {movie: 'cc18:SNOS-369', queries: ['七ツ森りり', '七森莉莉']}],
 ]);
+
+test('sourced performer names and aliases project as strings in both romanized name orders', () => {
+  const fact = (value) => ({value, source: 'https://example.com/stage-name', kind: 'public', scope: 'profile_and_search'});
+  const names = performerNames({
+    person: {stable_actor_id: 'cc18.tv:actor:1'}, rows: [], officialCast: new Map(), exactAliases: [],
+    evidence: {
+      display_name_zh_tw: fact('小川花'),
+      name_ja: fact('小川はな'),
+      name_romaji: fact('Ogawa Hana'),
+      aliases: [fact('Ogawa Hanna'), fact('花川ハナ'), fact({nested: '無效'}), fact('[object Object]')],
+    },
+  });
+  assert.deepEqual(names.aliases.map(({value}) => value), ['Ogawa Hanna', '花川ハナ']);
+  assert.deepEqual(additionalPerformerSearchNames(names), [
+    '小川花', '小川はな', 'Ogawa Hana', 'Hana Ogawa', 'Ogawa Hanna', 'Hanna Ogawa', '花川ハナ',
+  ]);
+});
 
 test('search index follows Movie Master publication boundaries and excludes every draft and demo', async () => {
   const [index, movieMasterIndex] = await Promise.all([

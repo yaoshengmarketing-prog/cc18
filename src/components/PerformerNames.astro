@@ -1,18 +1,20 @@
 ---
-interface NameFact {value: string; source: string; kind: string; checked_at?: string;}
+interface NameFact {value: string; source: string; kind: string; checked_at?: string; scope?: string;}
 interface Props {
   names: {display_name_zh_tw?: NameFact | null; name_ja?: NameFact | null; name_kana?: NameFact | null; name_romaji?: NameFact | null; aliases?: NameFact[]};
   showChinese?: boolean;
   showSources?: boolean;
+  onProfilePage?: boolean;
 }
-const {names, showChinese = false, showSources = false} = Astro.props;
+const {names, showChinese = false, showSources = false, onProfilePage = false} = Astro.props;
 const entries = [
   ...(showChinese ? [{label: '中文名', fact: names.display_name_zh_tw, lang: 'zh-Hant'}] : []),
   {label: '日文名', fact: names.name_ja, lang: 'ja'},
   {label: '假名', fact: names.name_kana, lang: 'ja'},
   {label: '英文名／羅馬拼音', fact: names.name_romaji, lang: 'ja-Latn'},
   ...(names.aliases ?? []).map((fact) => ({label: '又譯／曾用藝名', fact, lang: undefined})),
-].filter(({fact}) => fact);
+].filter(({fact}) => typeof fact?.value === 'string' && fact.value.trim() && !fact.value.includes('[object Object]')
+  && (onProfilePage || fact.scope !== 'profile_and_search'));
 ---
 {entries.length > 0 && <dl class="performer-names" style="overflow-wrap:anywhere">
   {entries.map(({label, fact, lang}) => fact && <div><dt>{label}</dt><dd lang={lang}>{fact.value}
