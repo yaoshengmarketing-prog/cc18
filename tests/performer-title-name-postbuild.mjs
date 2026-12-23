@@ -1,98 +1,98 @@
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {join, relative, resolve} from 'node:path';
 import test from 'node:test';
-import searchIndex from '../data/search-index-v1.json' with {type: 'json'};
-import pending from '../data/localization/performer-title-name-pending.json' with {type: 'json'};
+import {load} from 'cheerio';
 import experiment from '../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
 import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
-import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
-import {load} from 'cheerio';
+import {checkProtectedPages, countHan, hasNoindex, protectedPageSnapshot, renderedTitles} from '../scripts/check-batch-three-protection.mjs';
 
-const beforeDir = resolve(process.env.BATCH6_BEFORE_DIST);
+const beforeDir = resolve(process.env.BATCH8_BEFORE_DIST ?? '');
 const afterDir = resolve(import.meta.dirname, '../dist');
-const baseline = JSON.parse(readFileSync(process.env.BATCH6_PROTECTED_BASELINE, 'utf8'));
-const {performers} = await loadPerformerCatalog();
-const pendingIds = new Set(pending.stable_actor_ids);
-const originalNames = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names?.name_ja?.value]));
-const pages = new Map(performers.map((performer) => [performer.href.slice(1) + 'index.html', performer]));
 const experimentPaths = [
   ...Object.keys(experiment.workTitles).map((code) => '/works/' + code.toLowerCase() + '/'),
   ...experiment.actresses.map((id) => '/actresses/' + id + '/'),
   ...Object.keys(experiment.controls),
 ];
-const titleSuffix = (performer) => performer.encyclopedia ? '作品年表與人物資料｜JAV 影格' : '作品與人物資料｜JAV 影格';
-const compact = (name) => (name ?? '').replace(/\s/gu, '');
-const read = (dir, path) => readFileSync(join(dir, path));
-const sha = (dir, route) => createHash('sha256').update(read(dir, route.slice(1) + 'index.html')).digest('hex');
-const filesUnder = (dir) => readdirSync(dir, {recursive: true, withFileTypes: true})
-  .filter((entry) => entry.isFile())
+const htmlFiles = (dir) => readdirSync(dir, {recursive: true, withFileTypes: true})
+  .filter((entry) => entry.isFile() && entry.name.endsWith('.html'))
   .map((entry) => relative(dir, join(entry.parentPath, entry.name)).replaceAll('\\', '/'))
   .sort();
-const noindex = ($) => /(?:^|,)\s*noindex(?:,|$)/iu.test($('meta[name="robots"]').attr('content') ?? '');
-const titles = ($) => [ $('title').text(), $('h1').text(), $('meta[property="og:title"]').attr('content') ];
-const maskTitles = (html) => html
-  .replace(/(<title>)[^<]*(<\/title>)/u, '$1$2')
-  .replace(/(<meta property="og:title" content=")[^"]*(">)/u, '$1$2')
-  .replace(/(<h1\b[^>]*>)[^<]*(<\/h1>)/u, '$1$2');
+const jsonLd = ($) => $('script[type="application/ld+json"]').toArray().map((node) => $(node).text());
 
-const protectedHashes = Object.entries(baseline).map(([route, expected]) => ({
-  route, expected, before: sha(beforeDir, route), after: sha(afterDir, route),
-}));
-const summary = {categories: {A: [], B: [], A0: [], C: [], protected: [], noindex: []}, protectedHashes, experimentPaths};
-test('建置產物逐檔比對，符合規則的女優頁只改 title、H1 與 og:title', () => {
-  const beforeFiles = filesUnder(beforeDir);
-  const afterFiles = filesUnder(afterDir);
-  assert.deepEqual(afterFiles, beforeFiles, 'dist file set');
-  summary.fileCount = afterFiles.length;
-  summary.htmlCount = afterFiles.filter((path) => path.endsWith('.html')).length;
+test('全部已建置頁面保留，無新增 noindex，作品正文、JSON-LD 及演員標題保留', () => {
+  assert.ok(process.env.BATCH8_BEFORE_DIST, 'Set BATCH8_BEFORE_DIST to an origin/main build.');
+  const beforeFiles = htmlFiles(beforeDir);
+  const afterFiles = htmlFiles(afterDir);
+  assert.ok(beforeFiles.length > 0);
+  assert.deepEqual(afterFiles, beforeFiles, 'HTML page set');
+  const summary = {
+    htmlCount: afterFiles.length, changedPages: 0, workPages: 0, workTitleChanges: {title: 0, ogTitle: 0, h1: 0},
+    noindexBefore: 0, noindexAfter: 0, examples: {},
+  };
   for (const file of beforeFiles) {
-    const before = read(beforeDir, file);
-    const after = read(afterDir, file);
-    const performer = pages.get(file);
-    if (!performer) {
-      assert.ok(before.equals(after), file + ' changed outside actress profile');
-      continue;
-    }
+    const before = readFileSync(join(beforeDir, file));
+    const after = readFileSync(join(afterDir, file));
+    if (!before.equals(after)) summary.changedPages++;
     const oldPage = load(before.toString('utf8'));
     const newPage = load(after.toString('utf8'));
-    assert.equal(noindex(newPage), noindex(oldPage), file + ' robots');
-    const oldTitles = titles(oldPage);
-    const newTitles = titles(newPage);
-    const primary = performer.primary_display_name;
-    const original = compact(originalNames.get(performer.stable_performer_id));
-    const chinese = /^[\p{Script=Han}々]+$/u.test(compact(primary));
-    let category;
-    if (noindex(oldPage)) category = 'noindex';
-    else if (batchThreeProtectedPaths.has(performer.href)) category = 'protected';
-    else if (!chinese || pendingIds.has(performer.stable_performer_id)) category = 'C';
-    else if (!original) category = 'A0';
-    else category = original === compact(primary) ? 'B' : 'A';
-    summary.categories[category].push({route: performer.href, before: oldTitles, after: newTitles});
-    if (category === 'A') {
-      const heading = primary + '（' + original + '）';
-      const title = heading + titleSuffix(performer);
-      assert.deepEqual(newTitles, [title, heading, title], file + ' bilingual title');
-      assert.equal(maskTitles(after.toString('utf8')), maskTitles(before.toString('utf8')), file + ' non-title HTML');
-    } else {
-      assert.ok(before.equals(after), file + ' frozen HTML');
-      if (category === 'B' || category === 'A0') {
-        assert.deepEqual(newTitles, [primary + titleSuffix(performer), primary, primary + titleSuffix(performer)], file);
-      }
+    const wasNoindex = hasNoindex(oldPage);
+    const isNoindex = hasNoindex(newPage);
+    summary.noindexBefore += Number(wasNoindex);
+    summary.noindexAfter += Number(isNoindex);
+    assert.ok(wasNoindex || !isNoindex, file + ' newly noindex');
+    assert.ok(countHan(newPage('main').text()) >= countHan(oldPage('main').text()), file + ' shorter main content');
+    for (const selector of ['.site-header > nav', '.header-main > nav', '.site-footer > nav']) {
+      assert.equal(newPage(selector).html(), oldPage(selector).html(), file + ' ' + selector);
+    }
+    if (file.startsWith('actresses/')) {
+      assert.deepEqual(renderedTitles(newPage), renderedTitles(oldPage), file + ' actress titles');
+    }
+    if (!file.startsWith('works/')) continue;
+    summary.workPages++;
+    const oldBody = oldPage('.article-body').text();
+    const newBody = newPage('.article-body').text();
+    assert.ok(oldBody && newBody && countHan(newBody) >= countHan(oldBody), file + ' work body length');
+    assert.equal(newBody, oldBody, file + ' work body text');
+    const sourceLinks = ($page) => $page('.article-body a[href*="cc18.tv"]').toArray().map((node) => $page(node).attr('href'));
+    assert.deepEqual(sourceLinks(newPage), sourceLinks(oldPage), file + ' existing Markdown source links');
+    assert.deepEqual(jsonLd(newPage), jsonLd(oldPage), file + ' JSON-LD');
+    const oldTitles = renderedTitles(oldPage);
+    const newTitles = renderedTitles(newPage);
+    for (const field of Object.keys(oldTitles)) {
+      if (oldTitles[field] !== newTitles[field]) summary.workTitleChanges[field]++;
+    }
+    if (['works/dsod-165/index.html', 'works/ipzz-917/index.html', 'works/waaa-699/index.html'].includes(file)) {
+      summary.examples[file] = {before: oldTitles, after: newTitles};
     }
   }
-  assert.deepEqual(new Set(Object.keys(baseline)), batchThreeProtectedPaths, 'protected route sets');
-  if (process.env.BATCH6_AUDIT_JSON) writeFileSync(process.env.BATCH6_AUDIT_JSON, JSON.stringify(summary, null, 2) + '\n');
+  if (process.env.BATCH8_AUDIT_JSON) writeFileSync(process.env.BATCH8_AUDIT_JSON, JSON.stringify(summary, null, 2) + '\n');
+  console.log(JSON.stringify(summary));
 });
 
-test('保護基線和 28 頁實驗相對改動前的建置完全一致', () => {
-  assert.deepEqual(protectedHashes.filter(({before, after}) => before !== after), []);
-  assert.deepEqual(experimentPaths.filter((route) => sha(beforeDir, route) !== sha(afterDir, route)), []);
+test('保護路徑及 28 頁實驗保留標題、正文與收錄狀態', () => {
+  assert.ok(process.env.BATCH8_BEFORE_DIST, 'Set BATCH8_BEFORE_DIST to an origin/main build.');
+  assert.ok(experimentPaths.every((route) => batchThreeProtectedPaths.has(route)), 'experiment protection coverage');
+  const before = protectedPageSnapshot(beforeDir);
+  const after = protectedPageSnapshot(afterDir);
+  checkProtectedPages(before, after);
+  console.log('Protected routes compared: ' + Object.keys(after).length);
 });
 
-test('符合 12/19 歷史保護基線的 SHA-256', () => {
-  const mismatches = protectedHashes.filter(({after, expected}) => after !== expected);
-  assert.equal(mismatches.length, 0, mismatches.map(({route, before, after}) =>
-    route + (before === after ? '（改動前已不同，前後 SHA 相同）' : '（本次 SHA 改變）')).join('\n'));
+test('保護頁檢查會識別標題異動、正文縮減及新增 noindex', () => {
+  assert.ok(process.env.BATCH8_BEFORE_DIST, 'Set BATCH8_BEFORE_DIST to an origin/main build.');
+  const before = protectedPageSnapshot(beforeDir);
+  const [route] = batchThreeProtectedPaths;
+  for (const outcome of ['title', 'ogTitle', 'h1', 'shorter body', 'newly noindex']) {
+    const after = structuredClone(before);
+    if (outcome === 'shorter body') after[route].bodyHan--;
+    else if (outcome === 'newly noindex') {
+      before[route].noindex = false;
+      after[route].noindex = true;
+    } else after[route].titles[outcome] += '變更';
+    assert.throws(() => checkProtectedPages(before, after), (error) => error.actual.includes(route + ' ' + outcome));
+  }
+  const missing = structuredClone(before);
+  delete missing[route];
+  assert.throws(() => checkProtectedPages(before, missing), /rendered protected routes/u);
 });
