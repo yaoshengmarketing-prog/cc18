@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-474",
+  "review_sha256": "21d4cab52a40c664a9667417ee75cadf466bfd021ac2ccc369b9b84852a86c0f",
+  "selected_thesis": "本作以已有家庭的主角在打工處獲得關注、進而陷入婚外關係為選片核心；它與舊識重逢的戀愛故事、通勤車廂的非自願接觸題材有不同的人物關係與題材界線。",
+  "title_basis": {
+    "performer": "夢乃愛華",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "夢乃愛華",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "不被丈夫在意",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "夢乃愛華",
+    "presentation_feature": "不被丈夫在意",
+    "editorial_judgment": "以婚姻中的疏離、重新工作與婚外關係的形成，對照同演員其他作品不同的關係起點。",
+    "source_keywords": [
+      "夢乃愛華",
+      "不被丈夫在意",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料",
+      "supports": "官方發售日為 2026-11-24，DVD 版為 150 分鐘，導演為前田文豪，演員日文署名為夢乃あいか；官方頁未列系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-11-20，配信版為 146 分鐘，標籤為 S1 NO.1 STYLE。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔的公開簡介",
+      "supports": "主角在婚姻中感到疏離，孩子長大後到便利商店打工，與較年輕的同事建立婚外關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的來源快照與本站已發布評析",
+      "supports": "MIMK-301 的起點是舊識在外送服務中重逢；SNOS-405 的起點涉及通勤車廂的非自願接觸。兩篇均有本站已發布評析頁。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員的真實婚姻、工作經歷或年齡。",
+    "未描述實際影片畫面、台詞、演出表現或節奏。",
+    "未將相近番號或同演員作品稱為官方前後作。",
+    "未推測 FANZA 評分、評論、官方章節或封面與正片的差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

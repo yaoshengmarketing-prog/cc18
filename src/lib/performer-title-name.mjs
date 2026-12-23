@@ -4,7 +4,7 @@ import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 
 const pendingIds = new Set(pending.stable_actor_ids);
 const withoutSpace = (name) => name.replace(/\s/gu, '');
-const isChineseName = (name) => /^[\p{Script=Han}々]+$/u.test(withoutSpace(name));
+export const isChineseName = (name) => /^[\p{Script=Han}々]+$/u.test(withoutSpace(name));
 
 /** @param {string} primaryName @param {string | null} [japaneseName] @param {boolean} [approved] */
 export function formatPerformerTitleName(primaryName, japaneseName = null, approved = false) {
@@ -14,6 +14,11 @@ export function formatPerformerTitleName(primaryName, japaneseName = null, appro
   return compactJapanese && compactJapanese !== withoutSpace(primaryName)
     ? `${primaryName}（${compactJapanese}）`
     : primaryName;
+}
+
+export function canFormatPerformerTitleName(performer) {
+  const {stable_performer_id: id, index_decision: index, primary_display_name: name} = performer;
+  return index === 'INDEX_READY' && !pendingIds.has(id) && isChineseName(name);
 }
 
 /**

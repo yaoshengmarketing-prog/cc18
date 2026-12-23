@@ -69,6 +69,8 @@ jobs:
         run: npm run encyclopedia:postbuild
       - name: Check approved performer titles and search
         run: npm run actress-titles:postbuild
+      - name: Validate work titles and promotion links
+        run: npm run work-links:postbuild
       - name: Validate internal links and anchors
         run: |
           node --test tests/html-link-targets.test.mjs
