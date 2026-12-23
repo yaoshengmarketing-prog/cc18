@@ -5,12 +5,21 @@ import {batchThreeWorkEligible} from './batch-three-protection.mjs';
 import {normalizeCatalogCode} from './catalog-search.mjs';
 import {additionalPerformerSearchNames} from './performer-multilingual.mjs';
 
+// 別名可能缺漏、為空值或不是物件；只保留可讀取的物件，避免三語名稱函式出錯。
+function safeSearchNames(names) {
+  const source = names && typeof names === 'object' ? names : {};
+  const aliases = Array.isArray(source.aliases)
+    ? source.aliases.filter((alias) => alias && typeof alias === 'object')
+    : [];
+  return {...source, aliases};
+}
+
 export function coverSearchValues(card, castNames, cast) {
   const names = cast.flatMap((person) => [
     person.display_name, person.display_name_zh_tw, person.name_ja, person.source_name,
     ...(person.searchable_aliases ?? []),
-    ...additionalPerformerSearchNames(person.names ?? {}),
-    ...(person.names?.aliases ?? []).map((alias) => typeof alias === 'string' ? alias : alias?.value),
+    ...additionalPerformerSearchNames(safeSearchNames(person.names)),
+    ...(Array.isArray(person.names?.aliases) ? person.names.aliases : []).map((alias) => typeof alias === 'string' ? alias : alias?.value),
     ...(person.sourced_search_names ?? []),
     ...(person.partial_search_names ?? []),
   ]);
