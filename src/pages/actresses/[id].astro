@@ -25,7 +25,7 @@ import {loadPublicProfiles} from '../../lib/performer-public-profile.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {indexableCrossLinks} from '../../lib/indexable-cross-links.mjs';
 
-interface SearchableAlias {name: string; type: string; alias_seo_trial?: boolean;}
+interface SearchableAlias {name: string; type: string; alias_seo_trial?: boolean; search_only?: boolean;}
 interface CoPerformer {stable_performer_id: string; name: string; href: string; count: number;}
 interface FrequentStudio {source_id: string; name: string; href: string; count: number;}
 interface TimelineWork {catalog_code: string; release_date: string | null; date_source?: string; href: string; title: string;}
@@ -144,7 +144,7 @@ const aliasLabels = new Map([
 const aliasGroups = [...aliasLabels].map(([type, label]) => ({
   type,
   label,
-  aliases: performer.searchable_aliases.filter((alias) => alias.type === type && !alias.alias_seo_trial),
+  aliases: performer.searchable_aliases.filter((alias) => alias.type === type && !alias.alias_seo_trial && !alias.search_only),
 })).filter(({aliases}) => aliases.length > 0);
 const description = performer.encyclopedia
   ? `整理${performer.primary_display_name}的經歷、入門推薦與作品年表。`
