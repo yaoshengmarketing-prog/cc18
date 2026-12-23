@@ -3,7 +3,7 @@ import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 
 const pendingIds = new Set(pending.stable_actor_ids);
 const withoutSpace = (name) => name.replace(/\s/gu, '');
-const isChineseName = (name) => /^[\p{Script=Han}々]+$/u.test(withoutSpace(name));
+export const isChineseName = (name) => /^[\p{Script=Han}々]+$/u.test(withoutSpace(name));
 
 /** @param {string} primaryName @param {string | null} [japaneseName] */
 export function formatPerformerTitleName(primaryName, japaneseName = null) {
@@ -15,13 +15,18 @@ export function formatPerformerTitleName(primaryName, japaneseName = null) {
     : primaryName;
 }
 
+export function canFormatPerformerTitleName(performer) {
+  const {stable_performer_id: id, index_decision: index, primary_display_name: name} = performer;
+  return index === 'INDEX_READY' && !pendingIds.has(id) && isChineseName(name);
+}
+
 /**
  * @param {{href: string, stable_performer_id: string, index_decision: string, primary_display_name: string, metadata_identity_label?: string}} performer
  * @param {string | null} [japaneseName]
  */
 export function performerPageTitleName(performer, japaneseName = null) {
-  const {href, stable_performer_id: id, index_decision: index, primary_display_name: name} = performer;
-  if (index !== 'INDEX_READY' || batchThreeProtectedPaths.has(href) || pendingIds.has(id) || !isChineseName(name)) {
+  const {href, primary_display_name: name} = performer;
+  if (batchThreeProtectedPaths.has(href) || !canFormatPerformerTitleName(performer)) {
     return undefined;
   }
   const titleName = formatPerformerTitleName(name, japaneseName);
