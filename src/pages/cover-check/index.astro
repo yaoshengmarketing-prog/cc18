@@ -1,0 +1,248 @@
+---
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import searchIndex from '../../../data/search-index-v1.json';
+import {normalizeCatalogCode} from '../../lib/catalog-search.mjs';
+import {coverGrade, coverGradeBands, getCoverComparison} from '../../lib/cover-check.mjs';
+
+const people = new Map(searchIndex.performers.map((person) => [person.stable_actor_id, person]));
+const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
+  const comparison = getCoverComparison(card.catalog_code);
+  if (comparison?.score == null) return [];
+  const cast = performer_ids.flatMap((id) => {
+    const person = people.get(id);
+    return person ? [person] : [];
+  });
+  const names = cast.map((person) =>
+    person.display_name_zh_tw ?? person.names?.display_name_zh_tw?.value ?? person.display_name);
+  const castNames = [...new Set(names.length ? names : card.performers)];
+  const searchNames = cast.flatMap((person) => [
+    person.display_name, person.name_ja, ...person.searchable_aliases,
+  ]).filter(Boolean);
+  const score = comparison.score;
+  const conclusion = comparison.conclusion ?? comparison.note.match(/[^。！？]+[。！？]?$/u)?.[0].trim() ?? comparison.note;
+  return [{
+    card,
+    castNames,
+    searchValues: [...new Set([card.catalog_code, ...castNames, ...searchNames])].map(normalizeCatalogCode),
+    score,
+    grade: coverGrade(score),
+    cover: comparison.cover,
+    sample: comparison.samples?.[0] ?? comparison.sample,
+    conclusion,
+  }];
+}).sort((left, right) => right.score - left.score
+  || left.card.catalog_code.localeCompare(right.card.catalog_code, 'en'));
+
+const title = '封面還原度總覽';
+---
+
+<BaseLayout title={title} description="並排比較官方封面與片內劇照。查詢番號或女優，依還原度百分比排序，也可篩選高還原、微幅修圖及落差明顯的作品。" adult={true}>
+  <section class="cover-check" aria-labelledby="cover-check-heading">
+    <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: title, href: '/cover-check/'}]} />
+    <header class="cover-check-intro">
+      <h1 id="cover-check-heading">{title}</h1>
+      <p>對照官方封面與片內劇照，看看妝容、打光和造型有多少落差。</p>
+    </header>
+
+    <div class="cover-check-filters" hidden>
+      <label>搜尋番號或女優
+        <input id="cover-query" type="search" placeholder="輸入番號或女優名" />
+      </label>
+      <label>還原度分級
+        <select id="cover-grade">
+          <option value="">全部分級</option>
+          {coverGradeBands.map(({label}) => <option value={label}>{label}</option>)}
+        </select>
+      </label>
+      <label>還原度排序
+        <select id="cover-sort">
+          <option value="desc">百分比由高到低</option>
+          <option value="asc">百分比由低到高</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="cover-count" role="status">{entries.length} 部作品</p>
+    <ul class="cover-check-grid" id="cover-list">
+      {entries.map(({card, castNames, searchValues, score, grade, cover, sample, conclusion}) => (
+        <li class="cover-check-card" data-score={score} data-grade={grade ?? ''} data-names={searchValues.join('|')}>
+          <div class="cover-check-card-heading">
+            <div>
+              <h2><a href={`${card.href}#cover-comparison-title`}>{card.catalog_code}</a></h2>
+              <p>{castNames.length ? castNames.join('、') : '演員未收錄'}</p>
+            </div>
+              <p class="cover-check-rating" data-grade={grade}>
+                <strong>{score}%</strong><span>{grade}</span>
+              </p>
+          </div>
+          <div class="cover-check-pair">
+            <figure>
+              <img src={cover} alt={`${card.catalog_code} 官方封面`} loading="lazy" width="360" height="240" />
+              <figcaption>官方封面</figcaption>
+            </figure>
+            <figure>
+              <img src={sample} alt={`${card.catalog_code} 片內劇照`} loading="lazy" width="360" height="240" />
+              <figcaption>片內劇照</figcaption>
+            </figure>
+          </div>
+          <p class="cover-check-conclusion">{conclusion}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>
+
+<style is:inline>
+  .cover-check {
+    width: var(--content);
+    margin: clamp(1.75rem, 4vw, 3.5rem) auto 5rem;
+  }
+  .cover-check-intro {
+    margin-bottom: 1.6rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .cover-check-intro h1 {
+    margin: 0;
+    font: 900 clamp(2rem, 4vw, 3.5rem)/1.12 var(--display);
+  }
+  .cover-check-intro p { color: var(--slate); }
+  .cover-check-filters:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    gap: .75rem 1rem;
+  }
+  .cover-check-filters label {
+    display: grid;
+    min-width: 0;
+    gap: .25rem;
+    color: var(--ink-soft);
+    font-size: .875rem;
+    font-weight: 700;
+  }
+  .cover-check-filters input, .cover-check-filters select {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: .45rem .6rem;
+    border: 1px solid var(--slate);
+    border-radius: 3px;
+    color: var(--ink);
+    background: var(--white);
+    font: inherit;
+    font-weight: 400;
+  }
+  .cover-check-filters :focus-visible {
+    outline: 2px solid var(--apricot-dark);
+    outline-offset: 3px;
+  }
+  #cover-count {
+    margin: 1.25rem 0 .65rem;
+    color: var(--slate);
+    font-size: .875rem;
+  }
+  .cover-check-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: .875rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cover-check-card {
+    min-width: 0;
+    padding: .9rem;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--ink-soft);
+    background: var(--white);
+  }
+  .cover-check-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: .5rem;
+    margin-bottom: .8rem;
+  }
+  .cover-check-card-heading h2 { margin: 0; font: 600 1.03rem/1.35 var(--utility); }
+  .cover-check-card-heading h2 a:hover { text-decoration: underline; }
+  .cover-check-card-heading p { margin: .2rem 0 0; color: var(--slate); font-size: .86rem; }
+  .cover-check-card-heading .cover-check-rating {
+    flex: none;
+    margin: 0;
+    padding: .28rem .45rem;
+    color: var(--ink);
+    background: var(--paper);
+    font-size: .75rem;
+    text-align: center;
+  }
+  .cover-check-rating strong {
+    display: block;
+    font: 600 1.3rem/1.15 var(--utility);
+  }
+  .cover-check-rating[data-grade="高還原"] { background: var(--aqua); }
+  .cover-check-rating[data-grade="落差明顯"] { background: var(--apricot); }
+  .cover-check-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .3rem;
+  }
+  .cover-check-pair figure { min-width: 0; margin: 0; }
+  .cover-check-pair img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/2;
+    object-fit: contain;
+    background: var(--ink);
+  }
+  .cover-check-pair figcaption {
+    padding: .2rem .4rem;
+    color: var(--white);
+    background: var(--ink-soft);
+    font-size: .72rem;
+  }
+  .cover-check-conclusion {
+    margin: .85rem 0 0;
+    color: var(--ink-soft);
+    font-size: .875rem;
+  }
+  @media (max-width: 560px) {
+    .cover-check-filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cover-check-filters label:first-child { grid-column: 1 / -1; }
+  }
+</style>
+
+<script>
+  import {normalizeCatalogCode} from '../../lib/catalog-search.mjs';
+
+  const filters = document.querySelector<HTMLElement>('.cover-check-filters');
+  const list = document.querySelector<HTMLUListElement>('#cover-list');
+  const query = document.querySelector<HTMLInputElement>('#cover-query');
+  const grade = document.querySelector<HTMLSelectElement>('#cover-grade');
+  const sort = document.querySelector<HTMLSelectElement>('#cover-sort');
+  const count = document.querySelector<HTMLElement>('#cover-count');
+
+  if (filters && list && query && grade && sort && count) {
+    const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.cover-check-card'));
+    const ordered = (direction: string) => [...cards].sort((left, right) => {
+      const delta = Number(left.dataset.score) - Number(right.dataset.score);
+      return direction === 'asc' ? delta : -delta;
+    });
+
+    const filter = () => {
+      const term = normalizeCatalogCode(query.value);
+      let matching = 0;
+      for (const card of cards) {
+        const matchesName = !term || card.dataset.names?.split('|').some((name) => name.includes(term));
+        const matchesGrade = !grade.value || card.dataset.grade === grade.value;
+        card.hidden = !(matchesName && matchesGrade);
+        if (!card.hidden) matching++;
+      }
+      count.textContent = matching ? `${matching} 部作品` : '找不到符合的作品。';
+    };
+
+    query.addEventListener('input', filter);
+    grade.addEventListener('change', filter);
+    sort.addEventListener('change', () => list.append(...ordered(sort.value)));
+    filters.hidden = false;
+  }
+</script>

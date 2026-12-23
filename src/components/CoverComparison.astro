@@ -1,21 +1,53 @@
 ---
-interface Props {code: string; comparison: {source?: string; source_label?: string; cover: string; sample: string; note: string; checked_at: string};}
+import {coverGrade, type CoverComparison} from '../lib/cover-check.mjs';
+
+interface Props { code: string; comparison: CoverComparison }
 const {code, comparison} = Astro.props;
+const grade = comparison.score == null ? null : coverGrade(comparison.score);
+const samples = comparison.samples ?? [comparison.sample];
+const hasSeparateFanzaStills = comparison.source_label !== 'FANZA'
+  && samples.some((url) => url.startsWith('https://awsimgsrc.dmm.co.jp/'));
+const images = [
+  {url: comparison.cover, label: '官方封面'},
+  ...samples.map((url, index) => ({
+    url,
+    label: grade ? ['片內劇照 1', '片內劇照 2', '片內劇照 3'][index] : '官方樣品圖',
+  })),
+];
 ---
+
 <section class="selection-analysis" aria-labelledby="cover-comparison-title">
   <div class="selection-panel">
     <h2 id="cover-comparison-title">封面與正片畫面還原度</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;align-items:start">
-      <figure style="margin:0;min-width:0">
-        <img src={comparison.cover} alt={`${code} 官方封面`} loading="lazy" style="display:block;width:100%;height:auto" />
-        <figcaption>官方封面</figcaption>
-      </figure>
-      <figure style="margin:0;min-width:0">
-        <img src={comparison.sample} alt={`${code} 官方樣品圖`} loading="lazy" style="display:block;width:100%;height:auto" />
-        <figcaption>官方樣品圖</figcaption>
-      </figure>
+    {grade && (
+      <div data-cover-score={comparison.score} style="margin-block:.75rem 1rem;max-width:24rem">
+        <p style="display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .75rem;margin-block:0 .3rem">
+          <span>整體還原度</span>
+          <strong style="font-size:1.8rem;line-height:1;font-variant-numeric:tabular-nums">{comparison.score}%</strong>
+          <span>{grade}</span>
+        </p>
+        <meter min="0" max="100" value={comparison.score} aria-label="整體還原度" style="display:block;width:100%;height:.75rem"></meter>
+      </div>
+    )}
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.75rem;align-items:start">
+      {images.map(({url, label}) => (
+        <figure style="margin:0;min-width:0">
+          <img src={url} alt={`${code} ${label}`} loading="lazy" width="480" height="320"
+            style="display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:var(--media-plate,#eee)" />
+          <figcaption>{label}</figcaption>
+        </figure>
+      ))}
     </div>
+    {!samples.includes(comparison.sample) && (
+      <details style="margin-block:1rem">
+        <summary>原收錄的官方樣品圖</summary>
+        <img src={comparison.sample} alt={`${code} 原收錄的官方樣品圖`} loading="lazy" width="480" height="320"
+          style="display:block;width:min(100%,30rem);height:auto;aspect-ratio:3/2;object-fit:contain" />
+      </details>
+    )}
     <p>{comparison.note}</p>
-    <p><small>圖片來源 {comparison.source_label && comparison.source ? <a href={comparison.source} rel="sponsored noopener noreferrer" target="_blank">{comparison.source_label} 官方商品頁</a> : "DEEP’S 官方商品頁"} · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
+    {comparison.conclusion && comparison.conclusion !== comparison.note && <p>{comparison.conclusion}</p>}
+    <p><small>圖片來源 {comparison.source_label && comparison.source ? <a href={comparison.source} rel="sponsored noopener noreferrer" target="_blank">{comparison.source_label} 官方商品頁</a> : "DEEP’S 官方商品頁"}
+      {hasSeparateFanzaStills && ' ／ FANZA 官方劇照'} · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
   </div>
 </section>

@@ -22,6 +22,9 @@ const CATALOG_LINKS = [
 ];
 const catalogNavigation = (query) => {
   if (/^cc18(?:\.?av)?$/u.test(query)) return [{label: 'CC18 首頁', href: '/'}];
+  if (/^(?:封面還原度(?:總覽)?|封面詐欺|還原度)$/u.test(query)) {
+    return [{label: '封面還原度總覽', href: '/cover-check/'}];
+  }
   if (/^(?:av|jav)(?:目錄(?:大全)?)?$/u.test(query)) return CATALOG_LINKS;
   if (/^(?:av|jav)?(?:最新|新)作品$/u.test(query)) return [{label: '最新作品', href: '/latest/'}];
   return CATALOG_LINKS.filter(({label}) => label === query);
