@@ -26,3 +26,9 @@
 - 原因：sitemap lastmod 取自 review／official-facts 檔案的 git committer 時間；squash 會產生新時間的 commit，使 main 的 `lastmod:test` 變紅。PR 內先跑 `npm run lastmod:refresh` 並提交，用 merge commit 合併後 main 會維持一致。
 - 長期方案（改用內容日期產生 lastmod）另案處理。
 - 合併時機（2026-12-03 08:47 台北時間 UTC+8 起）：取消 :50–:10 時段限制。只要四把鎖全空（hourly、backfill、oldfix、editorial）、沒有進行中的 Content pipeline、PR 已是最新 main，且該 head 的 CI 綠，任何時間都可以用 merge commit 合。
+
+## 新文章與舊頁修補的三語名稱及封面還原度（2026-12-23）
+
+1. 新文章與舊頁修補都要核對演員的中文名、日文原名、英文羅馬拼音與常見別名（含已查證的舊藝名）。中文主名沿用既有寫法。片商、事務所及官方作品署名優先，官方缺欄時可採可追溯的公開來源；有歧異時保留可查證的其他寫法。每筆記來源網址、類型（official／public／retained_han）與台灣時間核對日期。可用有來源的假名或明示讀音做赫本式轉寫，並記錄方法及讀音來源。查不到就留空並在回報記原因，禁止從中文漢字猜日文原名或讀音，也不得捏造譯名。以原 stable actor ID 寫入 data/localization/performer-name-evidence.json，新增證據標記 scope: profile_and_search。執行 npm run search-index:build 及 npm run search-index:check，驗證兩種姓名順序都能命中。新增寫法只供女優 H1 下方名稱對照區與搜尋；保留既有 H1、<title>、Person.name 及目錄主顯示名。別名輸出取證據的字串值。
+2. 新文章與舊頁修補都要核對官方封面與同版本的官方樣品圖。說清楚女主角在正片公開畫面與封面像不像，指出可見的妝容、髮型、打光、修圖效果或其他具體差異。正文直接交代觀點，禁止加「依據樣品圖比對」之類的免責套話，也不得聲稱看過正片。沿用 data/cover-comparison-pilot.json 的 source、cover、sample、checked_at 與 note 欄位寫入可顯示的對照。核對同一版本，將版本留在該作品的來源紀錄。缺圖、讀不到或無法確認同版本時，回報缺哪個證據，保留既有已核實內容，禁止補寫推測。
+3. 受保護頁維持原樣。仍可補名稱證據與搜尋索引。
