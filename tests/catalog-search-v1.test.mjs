@@ -263,6 +263,12 @@ test('unsearchable aliases are excluded and blank, short and missing queries hav
   assert.deepEqual(searchCatalog(index, '<script>alert(1)</script>').people, []);
 });
 
+test('cover comparison navigation aliases lead to the overview', () => {
+  for (const query of ['封面還原度', '封面詐欺', '還原度', '封面還原度總覽', '封面 還原度']) {
+    assert.deepEqual(searchCatalog({}, query).links, [{label: '封面還原度總覽', href: '/cover-check/'}]);
+  }
+});
+
 test('GSC queries return the intended first destination and leave excluded works absent', async () => {
   const index = await buildSearchIndex();
   const fixture = await readFile(new URL('./fixtures/gsc-query-20261218.csv', import.meta.url), 'utf8');
