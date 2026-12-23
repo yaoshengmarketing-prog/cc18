@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "MARR-016",
+  "generated_at": "2026-12-23T07:46:11.658Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MARR-016.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "搖曳之夢",
+    "premise": "作品以「搖曳之夢」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「搖曳之夢」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "搖曳之夢",
+      "宇流木沙羅"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "印象寫真",
+      "720p"
+    ]
+  },
+  "research_question": "本作的山間旅館設定，比「印象寫真」標籤多提供了什麼選片線索？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=3Bwbw1QUHaZ&cat=19",
+      "supports": "已核對的來源檔簡介以山間旅館為舞台，標籤含「印象寫真」；來源頁本次未另行開啟。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 23 日核對的官方發售日、配信開始日、配信版片長、演員日文署名、片商、導演與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=5050marr00016",
+      "supports": "已提供的 FANZA 配信版商品連結；本次透過公開前端資料核對。"
+    }
+  ],
+  "angle_candidates": [
+    "山間旅館設定與印象寫真標籤各能回答什麼選片問題",
+    "官方配信資料與來源檔日期如何分開閱讀",
+    "搖曳之夢的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「印象寫真」說明作品類型，山間旅館則是來源簡介提供的具體場景；想按場景選片的讀者應看簡介，不能由宣傳語推論實際呈現品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "宇流木さら (宇流木さらら)",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "搖曳之夢",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "搖曳之夢：宇流木さら",
+  "display_short_title": "宇流木さら的山間旅館企劃",
+  "title": "山間旅館設定能幫讀者判斷什麼",
+  "seo_title": "MARR-016 宇流木さら｜搖曳之夢山間旅館選片評析",
+  "social_title": "MARR-016 宇流木さら：從山間旅館設定選片",
+  "short_review": "來源簡介把山間旅館設為本作舞台，比「印象寫真」標籤提供更具體的場景線索；實際呈現方式尚無觀看資料可判斷。",
+  "editorial_angle": "分清場景設定、類型標籤與官方版本資料各自能支持的選片判斷。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明山間旅館舞台，來源標籤列「印象寫真」。",
+      "supports": "山間旅館可作為場景偏好的選片線索；標籤本身沒有交代具體場景。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係記為宇流木さら（宇流木さらら）；官方演員署名為宇流木さらら。",
+      "supports": "本文使用來源人物關係中的宇流木さら作主要名稱，並列官方日文署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-11-29，配信版片長為 116 分鐘。",
+      "supports": "官方日期須分別標示類型，片長須標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-21，日期類型尚未核實。",
+      "supports": "保留來源檔日期，不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列片商マーレーインターナショナル、導演 BAB、系列ゆらら夢；站內掃描未找到其他已發布的同演員評析。",
+      "supports": "可交代製作資料與站內比較範圍，但不足以指定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "來源標題中的「宇流木沙羅」未升為人物主要名稱。",
+    "未把「首次登場」或「比以往更加過激」當作已核實的人物經歷或成片評價。",
+    "未推定 DVD 版片長、系列前後作、官方章節或 FANZA 評價。",
+    "未描述未觀看的畫面、聲音、台詞與演出。"
+  ],
+  "decision_guide": {
+    "thesis": "想按山間旅館場景挑選印象寫真作品，可從本作的來源簡介入手；公開資料不足以判斷實際呈現。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以寧靜的山間旅館作為作品舞台。",
+      "來源標籤將本作歸入印象寫真。",
+      "官方資料列本作屬於「ゆらら夢」系列。"
+    ],
+    "audience_for": [
+      "偏好山間旅館場景，並想先依公開簡介篩選印象寫真作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "需要先確認具體章節安排或他人評價才選片的讀者；這兩項目前尚無紀錄。",
+      "想比較宇流木さら其他站內評析的讀者；目前本站沒有其他已發布的同演員評析頁。"
+    ],
+    "questions_answered": [
+      "「印象寫真」標籤與山間旅館設定差在哪？前者是作品類型，後者是來源簡介指出的具體舞台。",
+      "三個日期能當成同一個日期嗎？不能；官方發售日、官方配信開始日與來源檔日期須各自保留類型。",
+      "有官方章節與 FANZA 評價可參考嗎？兩者目前均尚無紀錄。"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "山間旅館比類型標籤多說了什麼",
+      "body": "MARR-016 收錄宇流木さら；官方日文演員署名為宇流木さらら。來源簡介把寧靜的山間旅館設為作品舞台，來源標籤則列「印象寫真」。兩項資料回答的問題不同：「印象寫真」有助於辨認作品類型，山間旅館才指出讀者能據以挑選的場景。若想找有明確旅館舞台的作品，本作的簡介比類型標籤更有用；若想先知道完整情節或章節如何安排，現有資料尚無紀錄。簡介中對人物魅力與表現的形容屬於宣傳文案，不能據此判斷成片品質。"
+    },
+    {
+      "heading": "人物、系列與比較範圍",
+      "body": "本作的官方資料列片商為マーレーインターナショナル、導演為 BAB，系列為「ゆらら夢」。這是系列名稱，不是作品日文原題；官方日文作品標題另記為「ゆらら夢 宇流木さらら」。來源標題中的「宇流木沙羅」未核准作為主要人物顯示名，本文依來源人物關係使用宇流木さら，並保留官方署名供核對。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁；可核對材料也沒有足以比較具體設定的同系列或同片商作品。因此，系列前作、後作及相鄰作品尚無紀錄，不能只按系列名或品番推定。"
+    },
+    {
+      "heading": "日期與版本資料怎麼讀",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 11 月 29 日，官方配信開始日也為 2026 年 11 月 29 日；兩者日期相同，資料類型仍須分開。本站來源檔日期為 2026 年 12 月 21 日，來源檔日期類型尚未核實，不能改稱官方發售日或配信開始日。官方資料另列 FANZA 品番 5050marr00016。DVD 版片長尚無紀錄，DVD 商品頁連結亦尚無紀錄。\n配信版片長為 116 分鐘，可由 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=5050marr00016) 對照。"
+    },
+    {
+      "heading": "適合誰，以及目前不能回答什麼",
+      "body": "適合想按山間旅館場景挑選印象寫真作品、並願意先用公開簡介確認設定的讀者。可能不適合必須先掌握章節安排、FANZA 評價或同演員站內作品差異才決定的讀者：官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄，目前本站也沒有其他已發布的同演員評析頁。來源簡介沒有提供可供核對的影片分段，本文因此不替它安排段落。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "問：來源檔日期比官方日期晚，是否代表另一個發售版本？答：尚無資料支持這種解讀；來源檔日期類型尚未核實，官方發售日與官方配信開始日各有獨立紀錄。問：能從「H版本」宣傳語判斷有幾個版本或各版差異嗎？答：不能；目前只有配信版片長的已核對紀錄，其他版本規格尚無紀錄。問：有評價或官方章節表嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄。正版外連目前提供 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=5050marr00016)；片商作品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=3Bwbw1QUHaZ&cat=19)供核對來源檔，並非片商官網。本次官方欄位依 FANZA 公開前端資料與商品連結核對，日期為 2026 年 12 月 23 日；本站來源頁本次未另行開啟。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1b2c76cac44a2d79476b952c032d28ffd9312ac23e3e6fe523f5283a13d35631",
+    "response_sha256": "e4fb67516eaf392ccb1d88e1c89ffe97f5c8a2f068e54d2fb27d60720f061bb1",
+    "research_input_sha256": "bcce7df9b2bb291f1959bc954491fb1aa3d49676f975a1f1f06f5181c3b60090",
+    "official_facts_sha256": "730dc9f6a8e95394317adfde1db85dedc354d348f72a4b01c1a93a21b20c75d7",
+    "official_listings_sha256": "c7f82239554de39a5bdf160efa84c2efb5fb479aa60e11dc8ec22c77ba911982",
+    "related_source_ids": []
+  }
+}
