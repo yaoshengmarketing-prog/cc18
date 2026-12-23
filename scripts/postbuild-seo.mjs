@@ -9,6 +9,7 @@ import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/stati
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
 import {performerPageAliases, performerPageTitleName} from '../src/lib/performer-title-name.mjs';
 import {formatPageTitle} from '../src/lib/site-brand.mjs';
+import {isApprovedSharedPerformerTitle} from './seo/page-title-preflight.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
@@ -467,8 +468,11 @@ export async function runPostbuildSeo({
       throw new Error(`Public canonical origin or path mismatch in ${relativePath}: ${canonical}`);
     }
     if (/name="robots" content="[^"]*noindex/i.test(html)) noindexUrls.add(canonical);
-    if (titles.has(title)) throw new Error(`Duplicate page title: ${title} (${titles.get(title)} and ${canonical})`);
-    titles.set(title, canonical);
+    const firstCanonical = titles.get(title);
+    if (firstCanonical && !isApprovedSharedPerformerTitle({title, paths: [new URL(firstCanonical).pathname, expectedPath]})) {
+      throw new Error(`Duplicate page title: ${title} (${firstCanonical} and ${canonical})`);
+    }
+    if (!firstCanonical) titles.set(title, canonical);
     if (descriptions.has(description)) throw new Error(`Duplicate meta description: ${description} (${descriptions.get(description)} and ${canonical})`);
     descriptions.set(description, canonical);
     const canonicalPathname = new URL(canonical).pathname;
