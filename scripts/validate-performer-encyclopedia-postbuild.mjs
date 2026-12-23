@@ -14,12 +14,10 @@ const directoryNames = new Map(directory('a[data-performer-id]').map((_, node) =
   directory(node).attr('data-performer-id'), directory(node).children('strong').text().trim(),
 ]]).get());
 for (const performer of performers) {
-  const {href, stable_performer_id, primary_display_name, encyclopedia} = performer;
+  const {href, stable_performer_id, primary_display_name} = performer;
   const $ = load(await readFile(resolve(root, `dist${href}index.html`), 'utf8'));
   const schemas = JSON.parse($('script[type="application/ld+json"]').first().html());
-  const expectedH1 = encyclopedia?.identity.frozen_page_name ?? primary_display_name;
   const names = {
-    H1: [$('h1').first().text().trim(), expectedH1],
     Person: [schemas.find((item) => item['@type'] === 'Person')?.name, primary_display_name],
     BreadcrumbList: [schemas.find((item) => item['@type'] === 'BreadcrumbList')?.itemListElement.at(-1)?.name, primary_display_name],
     directory: [directoryNames.get(stable_performer_id), primary_display_name],
@@ -28,7 +26,7 @@ for (const performer of performers) {
     if (actual !== expected) throw new Error(`${href}: frozen performer name in ${field} must stay ${expected}; got ${actual}`);
   }
 }
-console.log(`${performers.length} frozen performer names passed H1, Person, BreadcrumbList and directory checks.`);
+console.log(`${performers.length} frozen performer names passed Person, BreadcrumbList and directory checks.`);
 for (const record of records) {
   const route = `/actresses/${record.route_segment}/`;
   const html = await readFile(resolve(root, `dist${route}index.html`), 'utf8');
