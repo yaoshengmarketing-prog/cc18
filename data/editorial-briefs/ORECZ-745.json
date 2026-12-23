@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-745",
+  "generated_at": "2026-12-23T19:48:43.202Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ORECZ-745.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "花鈴"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "女大學生"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "企劃片",
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "本作可核對的選片線索，是「創立社團的遊戲」這個情境，還是可追看的官方系列？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=y1JFz5BX90&cat=19",
+      "supports": "本站來源檔快照記錄標題、簡介、標籤及來源檔日期；本次未開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-24 核對的官方資料記錄廠牌、配信開始日、配信版片長及系列欄狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=orecz745",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從創立社團的遊戲與搭訕情境辨認本作，不把它寫成官方系列。",
+    "分清配信開始日與來源檔日期，即使兩者同日也不混用。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介提出以創立社團的遊戲接近女性的情境，搭訕與大學生標籤可輔助辨認；官方系列欄未列，現有資料不足以延伸出系列情節或同演員作品比較。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "企劃片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "ORECZ-745｜社團遊戲與搭訕設定",
+  "display_short_title": "社團遊戲與搭訕設定",
+  "title": "從社團遊戲的設定挑片",
+  "seo_title": "ORECZ-745 社團遊戲與搭訕設定選片評析",
+  "social_title": "ORECZ-745｜社團遊戲與搭訕設定怎麼看",
+  "short_review": "來源簡介以創立社團的遊戲作為情境線索，標籤另列搭訕與大學生設定。官方系列欄未列；適合先按這個前提挑片的讀者，不適合想循已確認系列或同演員作品比較的讀者。",
+  "editorial_angle": "比較來源簡介與分類標籤各自能回答的選片問題，並交代官方系列與人物資料的界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到創立社團的遊戲，來源標籤列搭訕及女大學生。",
+      "supports": "可描述公開設定與分類線索；標籤沒有提供完整情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列，導演及出演者日文署名尚無紀錄。",
+      "supports": "不建立系列、前後作或已核實的演員身分關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 資料記錄官方配信開始日為 2026-11-21、配信版片長為 38 分鐘。",
+      "supports": "可標明日期類型及片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題「花鈴」、簡介中的「花凜」或官方日文作品題名「かりんちゃん」認定為已核實的演員姓名。",
+    "未推測官方發售日、導演、前後作、DVD 資料、影片章節或實際演出。",
+    "未把來源標籤當作已觀看內容，也未推論影片品質或口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想按創立社團的遊戲與搭訕情境挑片，可先看本作的公開設定；想追官方系列或比較同演員已發布評析，目前缺少可用對照。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介把創立社團的遊戲放在情境中心。",
+      "搭訕與大學生是來源標籤，未交代完整情節。",
+      "官方系列欄未列，不能據此安排前後作。"
+    ],
+    "audience_for": [
+      "想從社團遊戲與搭訕這兩項公開線索判斷題材是否合意的讀者。",
+      "選片時會先核對配信日期與版本片長的讀者。"
+    ],
+    "audience_not_for": [
+      "想沿著已確認的官方系列順序挑片的讀者；本作官方系列欄未列。",
+      "想依同演員的本站評析比較具體設定的讀者；目前沒有其他已發布的同演員評析頁可對照。"
+    ],
+    "questions_answered": [
+      "社團遊戲是否為已確認的官方系列？",
+      "兩個相同日期各代表什麼？",
+      "目前能否查到同演員評析、評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "公開設定能回答什麼",
+      "body": "ORECZ-745 的來源簡介提到「創立社團的遊戲」，並以接近女性的說法引出情境；來源標籤另列搭訕與女大學生。兩種資料的作用不同：簡介給出社團遊戲這個具體前提，標籤則方便按題材搜尋，沒有交代人物關係如何發展。想找這類企劃起點的讀者，可以據此判斷是否繼續查商品資料；若期待已確認的連續故事，官方系列欄未列，不能把社團設定當作系列名稱。現有資料也不足以拿另一部作品的設定作可靠對照。"
+    },
+    {
+      "heading": "人物名稱與作品身分",
+      "body": "本站來源標題寫「花鈴」，簡介寫「花凜」；兩處寫法不同。來源人物關係沒有演員紀錄，已核對的官方資料也尚無出演者日文署名，因此目前無法確認哪個寫法是演員主要名稱，不將標題或簡介中的名字升為人物署名。官方資料記錄的日文作品題名是「かりんちゃん」，這是作品題名，不能代替演員姓名。已核對的廠牌為俺の素人-Z-，FANZA 品番為 orecz745；導演尚無紀錄，官方頁未列系列，前後作尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開資料記錄的官方配信開始日為 2026 年 11 月 21 日。本站來源檔日期也是 2026 年 11 月 21 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也應各自保留。官方發售日尚無紀錄。FANZA 記錄配信版片長為 38 分鐘；DVD、Blu-ray 及既有官方頁資料的版本片長尚無紀錄，不能據此計算版本差額。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=orecz745)是本次提供的正版商品連結。片商官網作品頁與 FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=y1JFz5BX90&cat=19)供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "怎麼取捨與還缺哪些資料",
+      "body": "本作適合想先按社團遊戲、搭訕及大學生設定篩選題材的讀者。若想從同演員的不同作品中挑選，目前本站沒有其他已發布的同演員評析頁；演員身分也尚未核實，無法做出有根據的作品差異比較。若需要官方章節表來挑段落，章節表尚無紀錄；官方簡介全文尚無紀錄，本文只能使用來源檔中的簡介快照，不補寫情節。FANZA 評價分數與評論尚無紀錄，無法據此判斷口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**同一天出現兩次，是兩個配信日期嗎？**不是。2026 年 11 月 21 日分別是已核對的官方配信開始日與本站來源檔原值；來源檔日期類型尚未核實。\n\n**能按同演員或系列找下一部嗎？**目前本站沒有其他已發布的同演員評析頁，官方頁未列系列，前後作尚無紀錄，無法據此推薦下一部。\n\n**有評價或章節資訊嗎？**FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；現有資料不能回答各段內容或觀看評價。"
+    },
+    {
+      "heading": "資料出處",
+      "body": "官方廠牌、配信開始日、配信版片長及系列欄狀態，依 2026 年 12 月 24 日核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)與[配信版商品資料](https://video.dmm.co.jp/av/content/?id=orecz745)整理。標題、簡介、標籤與來源檔日期取自本站來源檔快照；本次未開啟本站來源頁。本文沒有觀看影片內容，對設定的判斷只及於上述公開資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4c6aef4d75c736ed8a4998d2b64f8b6cdfe573dd3b79cec8ffaf893deba50d5e",
+    "response_sha256": "493b8af1de8b8755f24891f9025fd56e48e0def338cc5b03dda1025be719d592",
+    "research_input_sha256": "943907b032d70807d28022d4b11dc7ccd4feb1b2ce20375ac35fa1c54e97d499",
+    "official_facts_sha256": "911037f122f89adabedfd7cbef2c4785b5d1e9e788ada880024c079a66f55575",
+    "official_listings_sha256": "8b9f0330dc74b60b4a24b44e05f95f6e29feaac52f631b6121b0ce77d573501f",
+    "related_source_ids": []
+  }
+}
