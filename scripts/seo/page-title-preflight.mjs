@@ -2,6 +2,7 @@ import {readdir, readFile} from 'node:fs/promises';
 import {join, relative, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {load} from 'cheerio';
+import {formatPerformerTitleName, performerTitleDecision} from '../../src/lib/performer-title-name.mjs';
 import {formatPageTitle} from '../../src/lib/site-brand.mjs';
 
 const titleKey = (title) => title.normalize('NFC').trim().replace(/\s+/gu, ' ');
@@ -23,10 +24,24 @@ export async function readPageTitleIndex(dist) {
   return titles;
 }
 
+export function isApprovedSharedPerformerTitle({title, paths}) {
+  if (paths.length !== 2) return false;
+  const ids = paths.map((path) => path.match(/^\/actresses\/cc18-tv-actor-(\d+)\/$/u)?.[1])
+    .map((id) => id && 'cc18.tv:actor:' + id);
+  if (ids.some((id) => !id)) return false;
+  return ids.every((id, index) => {
+    const decision = performerTitleDecision(id);
+    if (!decision?.primary || decision.shared_title_with !== ids[1 - index]) return false;
+    const heading = formatPerformerTitleName(decision.primary, decision.japanese, true);
+    return title === formatPageTitle(heading + '作品與人物資料');
+  });
+}
+
 export async function duplicatePageTitles(dist) {
   const titles = await readPageTitleIndex(dist);
   return [...titles].filter(([, paths]) => paths.length > 1)
-    .map(([title, paths]) => ({title, paths: paths.sort()}));
+    .map(([title, paths]) => ({title, paths: paths.sort()}))
+    .filter((collision) => !isApprovedSharedPerformerTitle(collision));
 }
 
 export function disambiguateNewWorkTitle(title, movieId, occupied = new Map()) {

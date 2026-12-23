@@ -18,6 +18,7 @@ const entries = [
 ---
 {entries.length > 0 && <dl class="performer-names" style="overflow-wrap:anywhere">
   {entries.map(({label, fact, lang}) => fact && <div><dt>{label}</dt><dd lang={lang}>{fact.value}
-    {showSources && <small>　<a href={fact.source} target="_blank" rel="sponsored noopener noreferrer">{fact.kind === 'official' ? '官方資料' : '網路公開資料整理'}</a>{fact.checked_at && <>　<time datetime={fact.checked_at}>{fact.checked_at}</time></>}</small>}
+    {showSources && fact.kind === 'editorial' && <small>　本站核對（{fact.checked_at}）</small>}
+    {showSources && fact.kind !== 'editorial' && <small>　<a href={fact.source} target="_blank" rel="sponsored noopener noreferrer">{fact.kind === 'official' ? '官方資料' : '網路公開資料整理'}</a>{fact.checked_at && <>　<time datetime={fact.checked_at}>{fact.checked_at}</time></>}</small>}
   </dd></div>)}
 </dl>}

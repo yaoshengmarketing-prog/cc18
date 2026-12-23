@@ -1,7 +1,7 @@
 ---
 import searchIndex from '../../../data/search-index-v1.json';
 import {batchThreeProtectedPaths} from '../../lib/batch-three-protection.mjs';
-import {performerPageTitleName} from '../../lib/performer-title-name.mjs';
+import {performerPageAliases, performerPageTitleName, performerTitleDecision} from '../../lib/performer-title-name.mjs';
 import {performerCareerIndex} from '../../lib/performer-career-index.mjs';
 import PerformerCareerIndex from '../../components/PerformerCareerIndex.astro';
 import PerformerNames from '../../components/PerformerNames.astro';
@@ -156,7 +156,9 @@ const personSchema: Record<string, unknown> = {
   url: canonical,
   name: publicName,
 };
-const alternateNames = performer.schema_alternate_names;
+const alternateNames = performerPageAliases(performer, titleName, nameDetails?.name_romaji?.value);
+const titleDecision = titleName ? performerTitleDecision(performer.stable_performer_id) : undefined;
+const approvedJapanese = titleDecision?.japanese;
 if (alternateNames.length > 0) {
   personSchema.alternateName = alternateNames;
 }
@@ -217,7 +219,7 @@ const structuredData = [
   adult={true}
   structuredData={structuredData}
 >
-  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} titleName={titleName} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
+  {performer.encyclopedia && <PerformerEncyclopedia performer={performer} titleName={titleName} alternateNames={alternateNames} nameIntro={titleDecision?.intro} approvedJapanese={approvedJapanese} catalogNames={catalogNames} publicProfile={publicProfile} wrapText={enhanced}>
     <Fragment slot="names">{nameDetails && <PerformerNames names={nameDetails} showChinese showSources onProfilePage />}</Fragment>
     <Fragment slot="follow">{enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}</Fragment>
     <Fragment slot="release-statistics">{releaseSummary && <PerformerCareerWorks performer={performer} today={Astro.props.today} section="statistics" />}</Fragment>
@@ -233,6 +235,7 @@ const structuredData = [
     <header class="page-intro performer-intro">
       <p class="eyebrow">ACTRESS PROFILE</p>
       <h1>{titleName ?? publicName}</h1>
+      {titleDecision?.intro && <p data-performer-name-intro>{titleDecision.intro}</p>}
       {alternateNames.length > 0 && (
         <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.join('、')}</p>
       )}
@@ -240,7 +243,7 @@ const structuredData = [
       {enhanced && <LocalLibraryActions href={performer.href} title={publicName} kind="performer" />}
       <p class="performer-stable-id"><span>Stable actor ID</span><code>{performer.stable_performer_id}</code></p>
       <dl class="performer-names">
-        {(performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja" data-original-performer-name>{performer.name_ja ?? profile?.name_ja}</dd></div>}
+        {(approvedJapanese ?? performer.name_ja ?? profile?.name_ja) && <div><dt>日文原名</dt><dd lang="ja" data-original-performer-name>{approvedJapanese ?? performer.name_ja ?? profile?.name_ja}</dd></div>}
         {profile?.name_romaji && <div><dt>羅馬字</dt><dd>{profile.name_romaji}</dd></div>}
         {performer.display_name_zh_tw && <div><dt>繁中名稱</dt><dd>{performer.display_name_zh_tw}</dd></div>}
         <div><dt>來源名稱</dt><dd>{performer.source_name}</dd></div>

@@ -7,7 +7,7 @@ import experiment from '../data/experiments/exp-28pages-20261213.json' with {typ
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {decodePath, internalUrl, matchRedirect, readRedirects} from './seo/static-links.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
-import {performerPageTitleName} from '../src/lib/performer-title-name.mjs';
+import {performerPageAliases, performerPageTitleName} from '../src/lib/performer-title-name.mjs';
 import {formatPageTitle} from '../src/lib/site-brand.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 import {parsePerformerRouteSegment} from '../src/lib/performer-url.mjs';
@@ -52,11 +52,10 @@ const sameOrderedValues = (actual, expected) => (
   actual.length === expected.length && actual.every((value, index) => value === expected[index])
 );
 
-function validateVisiblePerformerAliases($, person, performer) {
-  const expected = performer.schema_alternate_names;
+function validateVisiblePerformerAliases($, person, performer, expected) {
   const line = $('.performer-pilot-aliases');
   const matches = expected.length
-    ? line.length === 1 && $('h1').next().is(line) && line.text() === `又譯／常見寫法：${expected.join('、')}`
+    ? line.length === 1 && $('h1').nextAll().not('[data-performer-name-intro]').first().is(line) && line.text() === `又譯／常見寫法：${expected.join('、')}`
     : line.length === 0 && !Object.hasOwn(person, 'alternateName');
   if (!matches || (expected.length && !Array.isArray(person.alternateName))
     || !sameOrderedValues(asNameArray(person.alternateName), expected)) {
@@ -130,7 +129,7 @@ function validatePublicProfileSchema({person, html, performer, publicProfile}) {
   }
 }
 
-export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null, japaneseName = null}) {
+export function validatePerformerPageHtml({performer, html, file = performer.href, publicProfile = null, japaneseName = null, romaji = null}) {
   const canonicalTags = tagsWithAttribute(html, 'link', 'rel', 'canonical');
   if (canonicalTags.length !== 1) {
     throw new Error(`${performer.stable_performer_id}: performer page requires exactly one canonical link in ${file}`);
@@ -153,6 +152,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   }
 
   const titleName = performerPageTitleName(performer, japaneseName);
+  const expectedAliases = performerPageAliases(performer, titleName, romaji);
   const title = performer.encyclopedia
     ? `${titleName ?? performer.primary_display_name}作品年表與人物資料`
     : `${titleName ?? performer.metadata_identity_label}作品與人物資料`;
@@ -170,7 +170,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
   if (performer.encyclopedia) {
     const records = recordsFromHtml(html, file);
     const person = records.find((record) => record?.['@type'] === 'Person');
-    const alternateNames = performer.schema_alternate_names;
+    const alternateNames = expectedAliases;
     const visibleAliases = $('[data-alias]').map((_, node) => $(node).text()).get();
     if ($('article[data-performer-id]').attr('data-performer-id') !== performer.stable_performer_id
       || person?.name !== performer.primary_display_name
@@ -180,7 +180,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
       || !records.some((record) => record?.['@type'] === 'FAQPage')) {
       throw new Error(`${performer.stable_performer_id}: encyclopedia identity or schema mismatch`);
     }
-    validateVisiblePerformerAliases($, person, performer);
+    validateVisiblePerformerAliases($, person, performer, expectedAliases);
     validatePublicProfileSchema({person, html, performer, publicProfile});
     return {canonical: expectedCanonical, shouldIndex, alternateNames};
   }
@@ -209,7 +209,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
     throw new Error(`${performer.stable_performer_id}: Person identity differs from visible stable identity`);
   }
   validatePublicProfileSchema({person, html, performer, publicProfile});
-  validateVisiblePerformerAliases($, person, performer);
+  validateVisiblePerformerAliases($, person, performer, expectedAliases);
   const alternateNames = asNameArray(person.alternateName);
   const change = performer.profile?.name_change;
   if (change) {
@@ -429,7 +429,7 @@ export async function runPostbuildSeo({
   const titles = new Map();
   const descriptions = new Map();
   const [catalog, seriesCatalog] = await Promise.all([loadCatalog(), loadSeries()]);
-  const japaneseNamesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names?.name_ja?.value]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
   const expectedPerformerFiles = new Map(catalog.performers.map((performer) => [
     `actresses/${performer.route_segment}/index.html`, performer,
   ]));
@@ -500,7 +500,8 @@ export async function runPostbuildSeo({
         html,
         file: relativePath,
         publicProfile: publicProfiles.get(performer.route_segment) ?? null,
-        japaneseName: japaneseNamesById.get(performer.stable_performer_id),
+        japaneseName: namesById.get(performer.stable_performer_id)?.name_ja?.value,
+        romaji: namesById.get(performer.stable_performer_id)?.name_romaji?.value,
       });
       performerResults.set(performer.stable_performer_id, result);
     } else if (relativePath === 'series/index.html') {

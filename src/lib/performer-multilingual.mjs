@@ -50,7 +50,20 @@ export function performerNames({person, profile, encyclopedia, rows, evidence, o
     ...exactAliases.map(({name, spelling_source}) => field(name, spelling_source, 'public'))]
     .filter((entry) => cleanName(entry?.value) && ![chinese, japanese, reading, romaji].some((main) => normalize(main?.value) === normalize(entry.value)))
     .map((entry) => [normalize(entry.value), entry]));
-  return {display_name_zh_tw: chinese, name_ja: japanese, name_kana: reading, name_romaji: romaji, aliases: [...aliases.values()]};
+  const decision = evidence?.title_decision;
+  const approved = (value) => field(value, decision.official_profile ?? actorUrl, 'editorial', decision.checked_at);
+  for (const name of decision?.excluded_aliases ?? []) aliases.delete(normalize(name));
+  for (const name of decision?.aliases ?? []) {
+    if (!aliases.has(normalize(name))) aliases.set(normalize(name), {...approved(name), scope: 'profile_and_search'});
+  }
+  const decidedChinese = hanOnly(decision?.primary) && decision.primary ? approved(decision.primary) : chinese;
+  const decidedJapanese = decision?.primary ? (normalize(japanese?.value) === normalize(decision.japanese)
+    ? japanese : approved(decision.japanese)) : japanese;
+  for (const main of [decidedChinese, decidedJapanese]) aliases.delete(normalize(main?.value));
+  return {display_name_zh_tw: decidedChinese, name_ja: decidedJapanese, name_kana: decision?.reading ? approved(decision.reading) : reading,
+    name_romaji: decision?.primary && romaji && romaji.value !== decision.primary
+      && normalize(romaji.value) === normalize(decision.primary) ? null : romaji,
+    aliases: [...aliases.values()]};
 }
 
 export function additionalPerformerSearchNames(names) {

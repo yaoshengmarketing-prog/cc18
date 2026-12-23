@@ -237,7 +237,11 @@ export async function buildSearchIndex() {
         const exactNames = exactAliases.map(({name}) => clean(name)).filter(Boolean);
         const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
         if (legacyNames.length) current.sourced_search_names = legacyNames;
-        const additional = additionalPerformerSearchNames(current.names).filter((name) => !existing.has(name));
+        const decision = nameEvidence[stableActorId]?.title_decision;
+        const caseVariant = decision?.primary && !current.names.name_romaji ? nameEvidence[stableActorId]?.name_romaji?.value : null;
+        const additional = [...additionalPerformerSearchNames(current.names), ...(decision?.search_only ?? []), caseVariant]
+          .filter((name) => name && !existing.has(name));
+        if (decision?.excluded_search_names) current.excluded_search_names = decision.excluded_search_names;
         if (sourcedNames.length || additional.length) current.partial_search_names = [...new Set([...sourcedNames, ...additional])];
         if (exactNames.length) current.exact_search_names = [...new Set(exactNames)];
       }
