@@ -413,3 +413,11 @@ test('studio aliases share one finder option and both names find works', async (
     assert.ok(expected.every(({card}) => found.has(card.stable_movie_id)), name);
   }
 });
+
+test('performer search accepts a pasted bilingual heading with fullwidth or ASCII parentheses', async () => {
+  const index = JSON.parse(await readFile(new URL('../data/search-index-v1.json', import.meta.url), 'utf8'));
+  const names = ['西宮夢（西宮ゆめ）', '西宮夢(西宮ゆめ)', ' 西宮夢 ( 西宮ゆめ ) ', '西宮夢', '西宮ゆめ'];
+  for (const query of names) {
+    assert.ok(searchCatalog(index, query).people.some(({stable_actor_id}) => stable_actor_id === 'cc18.tv:actor:13288'), query);
+  }
+});

@@ -52,9 +52,16 @@ export const searchableAliasNames = (aliases = []) => aliases
   .map(({name}) => typeof name === 'string' ? name.trim() : '')
   .filter(Boolean);
 
+const nameWithoutParentheses = (value) => compactSearchText(value).replace(/[()]/gu, '');
+
 const matchName = (person, query) => {
+  const details = person.profile_names ?? person.names;
+  const detailedChinese = details?.display_name_zh_tw?.value ?? person.display_name;
+  const detailedJapanese = details?.name_ja?.value;
   const names = [
     ['display_name_zh_tw', person.display_name_zh_tw, 4],
+    ...(detailedChinese && detailedJapanese
+      ? [['combined_name', detailedChinese + detailedJapanese, 4]] : []),
     ['name_ja', person.name_ja, 3],
     ['source_name', person.source_name, 2],
     ...(person.searchable_aliases ?? []).map((name) => ['searchable_alias', name, 1]),
@@ -63,12 +70,14 @@ const matchName = (person, query) => {
       .map((name) => ['exact_search_name', name, 1]),
   ].filter(([, name]) => Boolean(name));
   const normalizedQuery = compactSearchText(query);
+  const queryWithoutParentheses = nameWithoutParentheses(query);
+  if (!queryWithoutParentheses || person.excluded_search_names?.some((name) => nameWithoutParentheses(name) === queryWithoutParentheses)) return null;
   let best = null;
   for (const [field, name, fieldPriority] of names) {
     const normalizedName = compactSearchText(name);
-    const allowsPartial = field !== 'exact_search_name'
+    const allowsPartial = field !== 'exact_search_name' && field !== 'combined_name'
       && (field !== 'sourced_search_name' || [...normalizedQuery].length > 1);
-    const kind = normalizedName === normalizedQuery ? 'exact'
+    const kind = normalizedName === normalizedQuery || normalizedName.replace(/[()]/gu, '') === queryWithoutParentheses ? 'exact'
       : allowsPartial && normalizedName.startsWith(normalizedQuery) ? 'prefix'
         : allowsPartial && normalizedName.includes(normalizedQuery) ? 'partial'
           : null;

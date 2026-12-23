@@ -8,7 +8,7 @@ import {searchableAliasNames} from '../src/lib/catalog-search.mjs';
 import {parsePerformerStableId, performerRouteSegment} from '../src/lib/performer-url.mjs';
 import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from '../src/lib/performer-localization-policy.mjs';
 import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
-import {additionalPerformerSearchNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
+import {additionalPerformerSearchNames, approvedPerformerNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {
   validateCanonicalMovieIdentity,
@@ -237,7 +237,14 @@ export async function buildSearchIndex() {
         const exactNames = exactAliases.map(({name}) => clean(name)).filter(Boolean);
         const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
         if (legacyNames.length) current.sourced_search_names = legacyNames;
-        const additional = additionalPerformerSearchNames(current.names).filter((name) => !existing.has(name));
+        const decision = nameEvidence[stableActorId]?.title_decision;
+        if (decision?.primary) current.profile_names = approvedPerformerNames(current.names, decision, stableActorId);
+        const additional = [
+          ...additionalPerformerSearchNames(current.names),
+          ...(current.profile_names ? additionalPerformerSearchNames(current.profile_names) : []),
+          ...(decision?.search_only ?? []),
+        ].filter((name) => !existing.has(name));
+        if (decision?.excluded_search_names) current.excluded_search_names = decision.excluded_search_names;
         if (sourcedNames.length || additional.length) current.partial_search_names = [...new Set([...sourcedNames, ...additional])];
         if (exactNames.length) current.exact_search_names = [...new Set(exactNames)];
       }

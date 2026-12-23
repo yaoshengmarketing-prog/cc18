@@ -1,3 +1,4 @@
+import evidence from '../../data/localization/performer-name-evidence.json' with {type: 'json'};
 import pending from '../../data/localization/performer-title-name-pending.json' with {type: 'json'};
 import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 
@@ -5,9 +6,9 @@ const pendingIds = new Set(pending.stable_actor_ids);
 const withoutSpace = (name) => name.replace(/\s/gu, '');
 export const isChineseName = (name) => /^[\p{Script=Han}々]+$/u.test(withoutSpace(name));
 
-/** @param {string} primaryName @param {string | null} [japaneseName] */
-export function formatPerformerTitleName(primaryName, japaneseName = null) {
-  if (!isChineseName(primaryName)) return primaryName;
+/** @param {string} primaryName @param {string | null} [japaneseName] @param {boolean} [approved] */
+export function formatPerformerTitleName(primaryName, japaneseName = null, approved = false) {
+  if (/[()（）]/u.test(primaryName) || (!approved && !isChineseName(primaryName))) return primaryName;
 
   const compactJapanese = withoutSpace(japaneseName ?? '');
   return compactJapanese && compactJapanese !== withoutSpace(primaryName)
@@ -25,13 +26,39 @@ export function canFormatPerformerTitleName(performer) {
  * @param {string | null} [japaneseName]
  */
 export function performerPageTitleName(performer, japaneseName = null) {
-  const {href, primary_display_name: name} = performer;
-  if (batchThreeProtectedPaths.has(href) || !canFormatPerformerTitleName(performer)) {
+  const {href, stable_performer_id: id, index_decision: index, primary_display_name: name} = performer;
+  if (index !== 'INDEX_READY' || batchThreeProtectedPaths.has(href)) {
     return undefined;
   }
+  const decision = performerTitleDecision(id);
+  if (decision?.preserve_title || pendingIds.has(id)) return undefined;
+  if (decision?.primary) return formatPerformerTitleName(decision.primary, decision.japanese, true);
+  if (!isChineseName(name)) return undefined;
   const titleName = formatPerformerTitleName(name, japaneseName);
   // The existing metadata label disambiguates names shared by multiple actor IDs.
   return titleName === name && performer.metadata_identity_label !== undefined && performer.metadata_identity_label !== name
     ? undefined
     : titleName;
+}
+
+/** @typedef {{primary?: string, japanese: string, preserve_title?: boolean, intro?: string, aliases?: string[], excluded_aliases?: string[], excluded_search_names?: string[], search_only?: string[], reading?: string, official_profile?: string, shared_title_with?: string, checked_at: string}} PerformerTitleDecision */
+/** @returns {PerformerTitleDecision | undefined} */
+export function performerTitleDecision(id) {
+  return evidence[id]?.title_decision;
+}
+
+/** @param {string | null} [romaji] */
+export function performerPageAliases(performer, titleName, romaji = null) {
+  const existing = performer.schema_alternate_names;
+  const decision = titleName && performerTitleDecision(performer.stable_performer_id);
+  if (!decision?.primary) return existing;
+  const normalize = (name) => withoutSpace(name.normalize('NFKC')).toLowerCase();
+  const seen = new Set([normalize(performer.primary_display_name), ...(decision.excluded_aliases ?? []).map(normalize)]);
+  return [...(decision.aliases ?? []), decision.japanese, romaji, ...existing].filter((name) => {
+    if (!name) return false;
+    const key = normalize(name);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 }
