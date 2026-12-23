@@ -1,0 +1,117 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import legacy from '../data/cover-comparison-pilot.json' with {type: 'json'};
+import verified from '../data/cover-comparison-verified.json' with {type: 'json'};
+import searchIndex from '../data/search-index-v1.json' with {type: 'json'};
+import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
+import {excludedIds} from '../src/lib/exclusions.mjs';
+import {normalizeCatalogCode} from '../src/lib/catalog-search.mjs';
+import {coverGrade, coverSearchValues, getCoverComparison} from '../src/lib/cover-check.mjs';
+
+
+test('cover score grade boundaries and invalid values', () => {
+  for (const [score, grade] of [
+    [0, '落差明顯'], [69, '落差明顯'], [70, '微幅修圖'], [84, '微幅修圖'],
+    [85, '高還原'], [100, '高還原'], [-1, null], [101, null], [84.5, null],
+  ]) assert.equal(coverGrade(score), grade, String(score));
+});
+
+test('cover comparisons stay off protected and excluded work routes', () => {
+  const protectedCodes = [...batchThreeProtectedPaths].flatMap((path) => {
+    const code = /^\/works\/([^/]+)\/$/u.exec(path)?.[1];
+    return code ? [code.toUpperCase()] : [];
+  });
+  for (const code of [...protectedCodes, ...excludedIds()]) {
+    assert.equal(getCoverComparison(code), null, code);
+    assert(!Object.hasOwn(verified, code), code);
+  }
+});
+
+test('verified comparisons use distinct same-product stills and keep legacy content', () => {
+  const officialImage = /^https:\/\/(?:awsimgsrc\.dmm\.co\.jp\/pics_dig\/digital\/video\/|deeps\.net\/item\/|cdn\.up-timely\.com\/image\/)/u;
+  const fanzaImage = /\/video\/([a-z0-9]+)\/\1(?:pl|jp-[1-9]\d*)\.jpg$/u;
+  const notes = new Set();
+  for (const [code, entry] of Object.entries(verified)) {
+    const comparison = getCoverComparison(code);
+    assert(comparison, code);
+    assert(coverGrade(entry.score), code);
+    assert.match(entry.checked_at, /^\d{4}-\d{2}-\d{2}$/u, code);
+    assert(entry.samples.length >= 2 && entry.samples.length <= 3, code);
+    assert.equal(new Set([comparison.cover, ...entry.samples]).size, entry.samples.length + 1, code);
+    assert(entry.conclusion.trim() && !/依據樣品圖比對|僅供參考|未觀看正片/u.test(entry.conclusion), code);
+    assert(!notes.has(entry.conclusion), code);
+    notes.add(entry.conclusion);
+    for (const image of [comparison.cover, ...entry.samples]) assert.match(image, officialImage, code);
+    if (legacy[code]) {
+      for (const key of ['note', 'source', 'cover', 'sample', 'source_label']) {
+        assert.equal(comparison[key], legacy[code][key], code);
+      }
+    } else {
+      const cid = comparison.cover.match(fanzaImage)?.[1];
+      assert(cid, code);
+      assert.equal(new URL(comparison.source).searchParams.get('id'), cid, code);
+      for (const sample of entry.samples) assert.equal(sample.match(fanzaImage)?.[1], cid, code);
+    }
+  }
+});
+
+test('cover search includes every indexed cast name and preserves catalog and display matches', () => {
+  const people = new Map(searchIndex.performers.map((person) => [person.stable_actor_id, person]));
+  const valuesByCode = new Map();
+  const codesByActor = new Map();
+  const missing = [];
+
+  for (const {card, performer_ids} of searchIndex.movies) {
+    if (getCoverComparison(card.catalog_code)?.score == null) continue;
+    const cast = performer_ids.map((id) => {
+      const person = people.get(id);
+      assert(person, `${card.catalog_code}: ${id}`);
+      return person;
+    });
+    const values = new Set(coverSearchValues(card, [], cast));
+    valuesByCode.set(card.catalog_code, values);
+    for (const name of [card.catalog_code, ...card.performers]) {
+      assert(values.has(normalizeCatalogCode(name)), `${card.catalog_code}: ${name}`);
+    }
+
+    for (const person of cast) {
+      const id = person.stable_actor_id;
+      if (!codesByActor.has(id)) codesByActor.set(id, []);
+      codesByActor.get(id).push(card.catalog_code);
+      const {aliases = [], ...fields} = person.names ?? {};
+      const romanized = fields.name_romaji?.value.trim().split(/\s+/u);
+      const expected = [
+        person.display_name, person.display_name_zh_tw, person.name_ja, person.source_name,
+        ...Object.values(fields).map((field) => field?.value),
+        ...aliases.map((alias) => typeof alias === 'string' ? alias : alias?.value),
+        ...(person.searchable_aliases ?? []), ...(person.sourced_search_names ?? []),
+        ...(person.partial_search_names ?? []),
+        romanized?.length === 2 ? romanized.toReversed().join(' ') : null,
+      ].filter(Boolean);
+      for (const name of expected) {
+        if (!values.has(normalizeCatalogCode(name))) missing.push(`${card.catalog_code} ${id}: ${name}`);
+      }
+    }
+  }
+  assert.deepEqual(missing, []);
+
+  for (const [id, names] of [
+    ['cc18.tv:actor:25900', ['白峰ミウ', '白峰美羽', 'Shiromine Miu', 'Miu Shiromine']],
+    ['cc18.tv:actor:16075', ['明里つむぎ']],
+  ]) {
+    const codes = codesByActor.get(id);
+    assert(codes?.length, id);
+    const examples = id === 'cc18.tv:actor:25900' ? ['DSOD-125', 'ADN-814', 'DSOD-096'] : codes;
+    for (const code of new Set([...codes, ...examples.filter((code) => valuesByCode.has(code))])) {
+      for (const name of names) assert(valuesByCode.get(code).has(normalizeCatalogCode(name)), `${code}: ${name}`);
+    }
+  }
+  assert(valuesByCode.get('SNOS-554')?.has(normalizeCatalogCode('snos554')));
+});
+
+test('cover search keeps cast display values and deduplicates normalized string aliases', () => {
+  const values = coverSearchValues({catalog_code: 'AB-001', performers: ['卡片姓名']}, ['主演姓名'], [{
+    names: {aliases: [' Ａｌｉａｓ ', {value: 'alias'}, {value: '另一個別名'}, {}, null, ' ']},
+  }]);
+  assert.deepEqual(values, ['ab001', '主演姓名', '卡片姓名', 'alias', '另一個別名']);
+});

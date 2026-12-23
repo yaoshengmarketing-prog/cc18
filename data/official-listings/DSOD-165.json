@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-165",
+  "checked_at": "2026-12-24",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ダスッ！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dsod00165",
+    "checked_at": "2026-12-24"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dsod00165",
+      "checked_at": "2026-12-24",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=qzeQg34ghao&cat=19",
+      "checked_at": "2026-12-24",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-24"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-24"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-105",
+      "title": "同樣由大槻響演出，老闆娘與女教師如何走進一段關係？",
+      "path": "/works/dsod-105/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "DSOD-138",
+      "title": "與雙人情感故事相比，這部的選片重點在哪裡",
+      "path": "/works/dsod-138/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "DVAJ-759",
+      "title": "從取材動機看故事，也先確認題材界線",
+      "path": "/works/dvaj-759/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "ECB-172",
+      "title": "先看企劃規則，再選人物情境",
+      "path": "/works/ecb-172/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "SDDE-774",
+      "title": "從婚禮中的三人關係，判斷這部是否合你的題材",
+      "path": "/works/sdde-774/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "WAAA-691",
+      "title": "兩對伴侶交換，與旅館接待題材怎麼選",
+      "path": "/works/waaa-691/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "WAAA-705",
+      "title": "WAAA-705 大槻響｜女教師與保險套破裂的關係轉折",
+      "path": "/works/waaa-705/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "ZOOO-311",
+      "title": "四位演員、240分鐘，先分清收錄規模與故事規模",
+      "path": "/works/zooo-311/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-24"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-24"
+  }
+}
