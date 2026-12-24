@@ -1,24 +1,28 @@
 {
   "schema_version": 2,
   "id": "HUBLK-079",
-  "checked_at": "2026-09-22T19:34:43.991Z",
-  "review_sha256": "5fc7b8557af1609da094f7e3fe9fc1a52140f31c172451de0e6b6b92591266f5",
+  "checked_at": "2026-12-24T07:20:32.306Z",
+  "review_sha256": "3b9e1249c45455a10cf218f9967083a96d7581aadaa9068c05d0036468f5b146",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
     "body_lacks_source_adult_vocabulary",
-    "source_core_concept_not_developed",
+    "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
-    "insufficient_sections",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -27,7 +31,7 @@
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "source_core_concept_not_developed",
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -37,16 +41,12 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 9,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
