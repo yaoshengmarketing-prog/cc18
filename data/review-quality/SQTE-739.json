@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-739",
+  "review_sha256": "72c4498f565396e27accfa707756cf41f03a43c951c9c74121ff0f6858cde06a",
+  "selected_thesis": "本作的公開簡介以回家後的問候與吃飯、洗澡兩種日常選項建立情境；DVMM-475 則以職場後輩錯過末班車、到前輩住處留宿作為事件起點。讀者可依偏好的關係前提挑選，無須從宣傳語推論成片表現。",
+  "title_basis": {
+    "performer": "花守夏步",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花守夏步",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "要吃飯",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "「ご飯にする？お風呂にする？それとも私？」を〇〇がやったら想",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花守夏步",
+    "presentation_feature": "要吃飯",
+    "editorial_judgment": "以來源簡介中的日常選擇為辨識線索，對照同演員作品的留宿起點，並將三種日期及配信版資料分開核對。",
+    "source_keywords": [
+      "花守夏步",
+      "要吃飯",
+      "「ご飯にする？お風呂にする？それとも私？」を〇〇がやったら想",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以回家問候、吃飯與洗澡的選擇建立情境。",
+      "supports": "將日常選項視為本作的選片線索，不推論實際段落安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-475 的來源簡介以打工後輩錯過末班車、到前輩住處留宿為起點。",
+      "supports": "兩作可比較人物原有關係與事件起點，供偏好不同設定的讀者選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日 2026-12-01、官方配信開始日 2026-11-28，配信版片長 109 分鐘。",
+      "supports": "日期須按類型分列；片長只歸於配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的宣傳讚語當作演出或成片品質評價。",
+    "不依吃飯與洗澡的選項推定官方章節、影片順序或實際畫面。",
+    "不從品番或系列名稱推定前後作。",
+    "不補寫導演、DVD 版片長、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
