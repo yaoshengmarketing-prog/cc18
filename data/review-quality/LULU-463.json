@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "LULU-463",
+  "review_sha256": "3107c3085e3041f3dd19e7e43f98184b2904cd7c1c3e371dd40499bef510ebeb",
+  "selected_thesis": "本作的可辨識設定是角色扮演者在一對一約拍時遭下藥；相較於債務社團或居家女僕企劃，是否接受非自願情境，是選片時更關鍵的差別。",
+  "title_basis": {
+    "performer": "羽月乃蒼",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "羽月乃蒼",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "羽月乃蒼",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "以人物關係和非自願情境作為選片依據，並將官方版本資料與來源檔紀錄分開說明。",
+    "source_keywords": [
+      "羽月乃蒼",
+      "角色扮演",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與本作來源簡介都提到角色扮演者、約拍及下藥。",
+      "supports": "能確認宣傳設定涉及非自願情境，適合作為選片界線；不能據此推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "USAG-100 來源快照以債務和會員制社團為起點；MKMP-763 以居家女僕與多人企劃為起點。",
+      "supports": "三部同演員作品的人物關係不同，可依題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次 FANZA 官方資料分列發售日、配信開始日及配信版片長。",
+      "supports": "官方日期與來源檔日期須保留各自類型，片長只對應已核對的配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次提供的官方資料列導演為ナガセスウィング，系列欄未列，評價與章節表尚無紀錄。",
+      "supports": "可交代已核對的製作資訊及目前無法回答的問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的誇張反應描述寫成實際觀看結果。",
+    "未推定前後作、影片章節、讀者口碑或 DVD 版片長。",
+    "未依封面推論正片中的外觀；本次沒有同版本官方樣品圖可供核對。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
