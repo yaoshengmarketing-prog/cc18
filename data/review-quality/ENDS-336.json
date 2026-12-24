@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "ENDS-336",
+  "review_sha256": "7b4bbc4a90e0a2f385109ad7ba2422cd774fb0edca45d33da18cd75b9ebd393d",
+  "selected_thesis": "「2」不足以確認官方續作；來源簡介中可供選片的具體線索，是舞蹈引出三人成人情境。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "亂交",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "把可核對的題材設定與尚未證實的系列關係分開，讓讀者知道這部目前能按什麼線索挑選。",
+    "source_keywords": [
+      "獨家",
+      "高畫質",
+      "獨家配信",
+      "亂交"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題含「2」，官方系列欄未列。",
+      "supports": "不能僅憑標題序號稱本作為官方續作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先寫舞蹈吸引男性，再寫三人成人情境。",
+      "supports": "舞蹈與多人設定是目前可辨識的選片線索；簡介沒有提供影片分段或成片品質證據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料記錄配信開始日及配信版片長；來源檔另有同日日期。",
+      "supports": "兩項日期須按各自類型保留，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "演員關係為空，本站同演員已發布評析掃描結果也為空。",
+      "supports": "無法核對演員姓名或建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把標題中的「2」寫成官方續作或推定前作。",
+    "不從來源標題補出演員姓名，也不推測「シズネ」與演員身分的關係。",
+    "不推測官方發售日、DVD 或 Blu-ray 片長、導演、評價、章節及實際演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
