@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "movie_id": "IDPC-039",
+  "generated_at": "2026-12-24T06:48:55.542Z",
+  "source_snapshot_hash": "sha256:e290f6a09f0c01866a294a2b7af3accb843e888e70dd651af270f3d3e144b20e",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按藥物介入的失控反差設定選片，可查本作；想從初次亮相與第一印象企劃認識同演員，可先查 IDPC-001。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作公開簡介以清純形象與藥物介入後的失控反差為設定。",
+      "IDPC-001 的來源簡介著重初次亮相與第一印象。",
+      "官方章節表尚無紀錄，無法據此判斷影片如何分段。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按大原伶菜作品的企劃前提挑片，偏好清純形象與失控設定形成反差的讀者。",
+      "想核對 DVD 與配信版資料，再決定要查哪個版本的讀者。"
+    ],
+    "not_for": [
+      "想看以初次亮相和人物介紹為中心的讀者，可先查 IDPC-001。",
+      "需要官方章節表或 FANZA 評價作為選片依據的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "IDPC-001",
+      "relation_type": "same_performer",
+      "reason": "同樣由大原伶菜出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "大原伶菜"
+      ],
+      "contrast_signals": [
+        "First",
+        "First Impression"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 IDPC-001 的公開設定差在哪裡？",
+    "兩種片長與三項日期各代表什麼？",
+    "目前能否依官方評價或章節表選片？"
+  ]
+}
