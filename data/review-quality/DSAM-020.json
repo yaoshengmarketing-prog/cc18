@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DSAM-020",
+  "review_sha256": "4444c9d5de8209fd02cfd50607a3376ed7e88f3844c76ae930a4ccca7458361f",
+  "selected_thesis": "公開設定的關鍵轉折是常客將店員的親切接待會錯意，並在關店後闖入；選片時應先確認自己是否接受非自願題材，不能只按咖啡店員或眼鏡標籤判斷。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "但接下來要被狠狠侵犯",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "但接下來要被狠狠侵犯",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用接待時與關店後的情境轉折，說明這部作品的題材界線，並分清三種日期與配信版資料。",
+    "source_keywords": [
+      "但接下來要被狠狠侵犯",
+      "素人企劃",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述眼鏡咖啡店員親切接待，常客會錯意，關店後闖入。",
+      "supports": "本作由日常服務情境轉向非自願事件；讀者可據此決定是否避開。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日與官方配信開始日，並標明配信版片長。",
+      "supports": "日期應按類型分讀，片長只可歸於配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "人物與系列關係未列出演者或關聯作品，站內掃描未找到其他已發布的同演員評析。",
+      "supports": "無法建立同演員作品比較，也不能推定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未以來源標題中的身分描述推定演員姓名或經歷。",
+    "未推定影片章節、演出表現、觀眾口碑或系列前後順序。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未把本站來源頁稱為片商官網或正版觀看入口。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
