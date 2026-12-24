@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SAME-710",
+  "review_sha256": "c7988ee1a92497b58ab032d7f7f03efc5894fc21a299e462424c6ea1155f25a9",
+  "selected_thesis": "本作的辨識點是同事在預約服務場合認出會計井上美菜，卻假裝不知情；偏好身分揭露與職場關係衝突的讀者可據此選片，也應留意其中不對等的互動設定。",
+  "title_basis": {
+    "performer": "いいなりなお",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "いいなりなお",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "我就把她變成了我的肉便器",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "いいなりなお",
+    "presentation_feature": "我就把她變成了我的肉便器",
+    "editorial_judgment": "從兩種身分的相遇方式判斷題材，再分辨官方發售、配信及來源檔日期與兩種版本片長。",
+    "source_keywords": [
+      "いいなりなお",
+      "我就把她變成了我的肉便器",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定",
+      "supports": "井上美菜是公司會計，也以「紅葉醬」的別名出現在預約服務情境；認出她的同事假裝不知情。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品資料",
+      "supports": "ATTACKERS 作品頁列出演員いいなりなお、導演大谷卓生、官方發售日及 DVD 版片長，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "配信商品資料",
+      "supports": "FANZA 公開前端資料列出官方配信開始日、配信版片長及品番 same00710。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站收錄範圍",
+      "supports": "已發布評析的掃描結果沒有其他同演員作品，因此沒有可核對的站內作品比較或前後作連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作演員姓名，也未從日文假名推寫漢字姓名。",
+    "未推定官方系列、前後作、影片章節或實際演出效果。",
+    "未推測 FANZA 評分、評論及封面與正片公開畫面的相似度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
