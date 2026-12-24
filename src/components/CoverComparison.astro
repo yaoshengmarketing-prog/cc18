@@ -1,8 +1,9 @@
 ---
 import {coverGrade, type CoverComparison} from '../lib/cover-check.mjs';
+import CoverCheckLink from './CoverCheckLink.astro';
 
-interface Props { code: string; comparison: CoverComparison }
-const {code, comparison} = Astro.props;
+interface Props { code: string; comparison: CoverComparison; sourceUrl?: string }
+const {code, comparison, sourceUrl} = Astro.props;
 const grade = comparison.score == null ? null : coverGrade(comparison.score);
 const samples = comparison.samples ?? [comparison.sample];
 const hasSeparateFanzaStills = comparison.source_label !== 'FANZA'
@@ -49,5 +50,6 @@ const images = [
     {comparison.conclusion && comparison.conclusion !== comparison.note && <p>{comparison.conclusion}</p>}
     <p><small>圖片來源 {comparison.source_label && comparison.source ? <a href={comparison.source} rel="sponsored noopener noreferrer" target="_blank">{comparison.source_label} 官方商品頁</a> : "DEEP’S 官方商品頁"}
       {hasSeparateFanzaStills && ' ／ FANZA 官方劇照'} · <time datetime={comparison.checked_at}>{comparison.checked_at}</time></small></p>
+    <CoverCheckLink sourceUrl={sourceUrl} />
   </div>
 </section>
