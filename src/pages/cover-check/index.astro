@@ -1,10 +1,14 @@
 ---
+import {getCollection} from 'astro:content';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import CoverCheckLink from '../../components/CoverCheckLink.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import searchIndex from '../../../data/search-index-v1.json';
 import {coverGrade, coverGradeBands, coverSearchValues, getCoverComparison} from '../../lib/cover-check.mjs';
 
 const people = new Map(searchIndex.performers.map((person) => [person.stable_actor_id, person]));
+const sourceUrls = new Map((await getCollection('reviews', ({data}) => data.status === 'published'))
+  .map(({data}) => [data.id, data.sourceUrl]));
 const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
   const comparison = getCoverComparison(card.catalog_code);
   if (comparison?.score == null) return [];
@@ -83,6 +87,7 @@ const title = '封面還原度總覽';
             </figure>
           </div>
           <p class="cover-check-conclusion">{conclusion}</p>
+          <CoverCheckLink sourceUrl={sourceUrls.get(card.catalog_code)} />
         </li>
       ))}
     </ul>
