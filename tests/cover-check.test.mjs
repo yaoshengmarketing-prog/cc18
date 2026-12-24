@@ -7,7 +7,15 @@ import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {excludedIds} from '../src/lib/exclusions.mjs';
 import {normalizeCatalogCode} from '../src/lib/catalog-search.mjs';
 import {coverGrade, coverSearchValues, getCoverComparison} from '../src/lib/cover-check.mjs';
+import {cc18WorkPromoHref} from '../src/lib/cc18-promo-link.mjs';
 
+test('cover check uses the exact CC18 work URL and falls back to the CC18 homepage', () => {
+  const source = 'https://cc18.tv/player.php?uuid=example&cat=19';
+  assert.equal(cc18WorkPromoHref(source), source);
+  for (const input of [undefined, '', 'invalid', 'https://example.org/player.php']) {
+    assert.equal(cc18WorkPromoHref(input), 'https://cc18.tv/');
+  }
+});
 
 test('cover score grade boundaries and invalid values', () => {
   for (const [score, grade] of [

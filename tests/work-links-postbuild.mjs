@@ -3,9 +3,17 @@ import {readFileSync, readdirSync} from 'node:fs';
 import test from 'node:test';
 import {load} from 'cheerio';
 import {frontmatterValue} from '../scripts/publish/lib/publisher.mjs';
+import {getCoverComparison} from '../src/lib/cover-check.mjs';
 
 const dist = new URL('../dist/', import.meta.url);
 const readPage = (path) => load(readFileSync(new URL(path, dist), 'utf8'));
+const checkCoverLink = (anchor, href, code) => {
+  assert.equal(anchor.length, 1, code);
+  assert.equal(anchor.text(), '前往 CC18 核對本片 ↗', code);
+  assert.equal(anchor.attr('href'), href, code);
+  assert.equal(anchor.attr('target'), '_blank', code);
+  assert.equal(anchor.attr('rel'), 'sponsored nofollow noopener noreferrer', code);
+};
 const validateLink = ($, selector, href, text) => {
   const anchor = $(selector);
   assert.equal(anchor.length, 1, selector);
@@ -18,15 +26,34 @@ const validateLink = ($, selector, href, text) => {
 test('work templates link the review’s source and retain a text-only H1, including protected works', () => {
   const workDirs = readdirSync(new URL('works/', dist), {withFileTypes: true}).filter((entry) => entry.isDirectory());
   assert.ok(workDirs.length > 0);
+  const coverPage = readPage('cover-check/index.html');
+  const listedCards = new Map(coverPage('.cover-check-card').toArray().map((card) => [
+    coverPage(card).find('h2 a').text(), coverPage(card),
+  ]));
+  assert.ok(listedCards.size > 0);
   for (const {name} of workDirs) {
+    const code = name.toUpperCase();
     const $ = readPage('works/' + name + '/index.html');
-    const review = readFileSync(new URL('../content/reviews/' + name.toUpperCase() + '.md', import.meta.url), 'utf8');
+    const review = readFileSync(new URL('../content/reviews/' + code + '.md', import.meta.url), 'utf8');
     const href = frontmatterValue(review, 'sourceUrl') ?? 'https://cc18.tv/';
     validateLink($, '.work-source-actions > a:first-of-type.work-source-primary', href, /前往 CC18 觀看本片/u);
     validateLink($, 'a.work-cover-link:has(.work-hero-cover img)', href, /點圖前往 CC18 觀看/u);
     validateLink($, '.work-after-article a[href^="https://cc18.tv/"]', href, /CC18 本片頁面/u);
     assert.equal($('h1 a').length, 0, name);
+
+    const comparison = getCoverComparison(code);
+    const workLink = $('section[aria-labelledby="cover-comparison-title"] .cover-check-link');
+    if (comparison) checkCoverLink(workLink, href, code);
+    else assert.equal($('.cover-check-link').length, 0, code);
+    if (comparison?.score != null) {
+      const card = listedCards.get(code);
+      assert.ok(card, code);
+      assert.equal(card.find('h2 a').attr('href'), '/works/' + name + '/#cover-comparison-title', code);
+      checkCoverLink(card.find('.cover-check-link'), href, code);
+      listedCards.delete(code);
+    }
   }
+  assert.deepEqual([...listedCards.keys()], []);
 });
 
 test('header promotion and visible link styles apply outside the works template', () => {

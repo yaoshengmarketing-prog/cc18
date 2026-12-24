@@ -350,7 +350,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       {review.data.ownerNote && <div class="selection-panel"><h2>站長實看短評</h2><p>{review.data.ownerNote}</p></div>}
     </section>}
 
-    {coverComparison && <CoverComparison code={review.data.id} comparison={coverComparison} />}
+    {coverComparison && <CoverComparison code={review.data.id} comparison={coverComparison} sourceUrl={review.data.sourceUrl} />}
     <section class="work-story" aria-label={articleLabel}>
       <div class="article-body">
         <Content />

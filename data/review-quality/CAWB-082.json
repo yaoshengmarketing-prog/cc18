@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-082",
+  "review_sha256": "60001dd3202550c514cb6b5ac39e6c80c0f654e0cfbfc9726b24d349af3f8d12",
+  "selected_thesis": "本作的選片差異在冷淡女僕與主人命令之間的非自願權力設定；單看「女僕」標籤無法看出這層關係。",
+  "title_basis": {
+    "performer": "白間兎花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白間兎花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "讓內心不情願",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白間兎花",
+    "presentation_feature": "讓內心不情願",
+    "editorial_judgment": "用公開簡介補足「女僕」標籤未交代的權力關係，並分列官方日期與 DVD、配信版資料。",
+    "source_keywords": [
+      "白間兎花",
+      "讓內心不情願",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述冷淡、常出錯的女僕，以及主人以命令和懲罰回應。",
+      "supports": "本作涉及非自願的權力設定，選片時不能只按服裝標籤判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁列白間兎花、導演ラムチョップ、官方發售日與 DVD 版片長，系列欄未列。",
+      "supports": "人物署名、製作資料及實體版本資訊可分別交代。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料應與片商頁的 DVD 資料分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音或影片節奏。",
+    "未將來源標題中的「白間兔花」升為主要人物名稱。",
+    "未依品番推定前後作，也未編造評價、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
