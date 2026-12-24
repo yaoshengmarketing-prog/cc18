@@ -1,21 +1,20 @@
 {
   "schema_version": 2,
   "id": "DSOD-078",
-  "checked_at": "2026-09-16T09:08:44.110Z",
-  "review_sha256": "f584bcd22221036b8ebebe203415fe3d4ed8a3bed54a9adbd0d4eacda68becf7",
+  "checked_at": "2026-12-24T03:26:02.576Z",
+  "review_sha256": "2d40dc1be4809a9c64343fc7da37fbfac1cb86a80d89cc37e8aa79eaf0965ff7",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "incomplete_localized_title_roles",
+    "formulaic_machine_voice"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "incomplete_localized_title_roles",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -24,22 +23,18 @@
       "matches": 2,
       "locations": [
         {
-          "paragraph": 8,
-          "excerpt": "幾個最關鍵的來源訊號包括：第一，桃園怜奈是整體辨識核心，這不只是演員欄位資訊，也與 core_source_concept 一致；第二，系列名「【ハイレグ無様特化】おほ声肉便器」顯示出作品有強烈系列定位，對熟悉此類企劃的觀眾會有直接吸引力；第三，topic_elements 提到"
+          "paragraph": 4,
+          "excerpt": "關鍵不是單純的上司身分，而是敘述者把原先的工作糾紛轉成控制他人的復仇。來源標籤「女上司」「角色扮演」能標出人物與造型，卻沒有說明 VR 遊戲如何連到現實。想避開脅迫、人格控制題材的讀者，可從簡介直接排除；只按「女上司」標籤找一般職場互動，也可能選錯方向。完整來源標籤見作品資料區。"
         }
       ]
-    },
-    {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 3,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 0
+    "recommendations": 2
   }
 }
