@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "ENDS-336",
+  "checked_at": "2026-12-24",
+  "title_ja": "シズネ",
+  "performers_ja": [],
+  "dates": [
+    {
+      "type": "distribution_start",
+      "label": "官方配信開始日",
+      "value": "2026-11-25",
+      "source": 1
+    }
+  ],
+  "runtimes": [
+    {
+      "version": "配信版",
+      "minutes": 40,
+      "source": 1
+    }
+  ],
+  "director": null,
+  "director_status": "pending",
+  "series": null,
+  "series_status": "unlisted",
+  "catalog_codes": [
+    {
+      "version": "FANZA 品番",
+      "code": "ends336"
+    }
+  ],
+  "sources": [
+    {
+      "label": "FANZA 商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ends336",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "label": "FANZA 公開前端 API（台灣 IP）",
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "checked_at": "2026-12-24"
+    }
+  ],
+  "pending": [
+    "performers_ja",
+    "director"
+  ],
+  "fetch_status": "read",
+  "maker": "援堂山"
+}
