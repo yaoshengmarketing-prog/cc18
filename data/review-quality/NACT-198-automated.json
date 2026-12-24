@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "NACT-198",
-  "checked_at": "2026-11-09T12:44:42.612Z",
-  "review_sha256": "ef3a344e9351e82e3387bd573228dde2b798b296ce77e46654b3a2f2dbe0f5c8",
+  "checked_at": "2026-12-24T04:21:03.618Z",
+  "review_sha256": "283a808b896708aaf7412a0a349948a9b5f53265b86c5aef0a971d6b2acaf0b6",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,7 +10,6 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
-    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
     "insufficient_search_intents"
@@ -20,11 +19,6 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
-    },
-    {
-      "code": "sitewide_reused_sentences",
-      "scope": "PASS_WITH_NOTES",
-      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -40,7 +34,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 2,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
