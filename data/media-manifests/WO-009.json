@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "WO-009",
+  "artwork_policy": "original_non_explicit_no_real_person_likeness",
+  "generated_at": "2026-12-24T14:26:21.961Z",
+  "assets": [
+    {
+      "role": "article_hero",
+      "path": "/media/works/2022/12/WO-009/hero-v1.jpg",
+      "r2_key": "works/2022/12/WO-009/hero-v1.jpg",
+      "bytes": 639894,
+      "sha256": "be855288d345fc354c60978effaf236d94492ae207266a02ffebd5413891b3cc",
+      "provider": "aitokenking",
+      "model": "seedream-4.5",
+      "provider_task_id": "7c064532453d41288c7bab90f469118a",
+      "source_file": "article_hero.jpg",
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+    },
+    {
+      "role": "vertical_scene",
+      "path": "/media/works/2022/12/WO-009/scene-vertical-v1.jpg",
+      "r2_key": "works/2022/12/WO-009/scene-vertical-v1.jpg",
+      "bytes": 1029963,
+      "sha256": "44db1d6b7e191a8c95fb8c78fe783f29653475e17a8c248eec38feab949df859",
+      "provider": "aitokenking",
+      "model": "seedream-4.5",
+      "provider_task_id": "eff29ccc3d7049539404dc6faef1b310",
+      "source_file": "vertical_scene.jpg",
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+    }
+  ],
+  "video": {
+    "status": "rendered_and_uploaded",
+    "duration_seconds": 9,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "local_path": null,
+    "local_retention_status": "purged_after_r2_hash_verification",
+    "bytes": 2991260,
+    "sha256": "864079893ce627aa6cf5456260c90592ced575042ad04fc907d25885cbb1a547",
+    "target_r2_key": "works/2022/12/WO-009/vertical-v1.mp4",
+    "public_path": "/media/works/2022/12/WO-009/vertical-v1.mp4"
+  }
+}

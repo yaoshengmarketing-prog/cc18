@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "WO-009",
+  "review_sha256": "a3ce5fde1bd8f09c1a4c8c005860848a75148883ec612c00244e784d18f16564",
+  "selected_thesis": "本作的來源簡介把重點放在拜師、練習與向家人展示成果；JUR-111 則由婚約引出身分疑雲。想按人物關係選片，可用這個設定差異區分兩部，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "胸部道",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "胸部道",
+    "editorial_judgment": "以來源簡介中的修行目標與成果發表，對照同演員作品的家庭關係設定，協助讀者按故事前提選片。",
+    "source_keywords": [
+      "小花暖",
+      "胸部道",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述拜師、接受指導、預演及成果發表。",
+      "supports": "將師徒修行與展示成果作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUR-111 的已提供來源簡介描述婚約、父親認可與身分調查。",
+      "supports": "比較兩部作品的家庭關係設定及選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 官方資料分別記錄發售日、配信開始日與配信版片長。",
+      "supports": "按日期類型與商品版本列出資料。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介寫成已觀看的畫面、台詞或演出評價。",
+    "未依品番或系列名稱推定前後作、章節或導演。",
+    "未將來源檔日期改稱為官方配信開始日。",
+    "未補寫 FANZA 評分、評論、DVD 資料或片商官網連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
