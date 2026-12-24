@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDJS-392",
+  "review_sha256": "41d432d82dccfdf49a716513f1c5e0a04bc33484689e35fca083ca3b21777a10",
+  "selected_thesis": "本作的辨識點是九名女職員共同擔任新人男優試鏡考官；同列系列的其他來源作品雖也使用女職員身分，提出的任務與選片理由不同。",
+  "title_basis": {
+    "performer": "月谷あかり、古木薊、北岡愛、真木野夢、鷲頭るり、島本莉々亜、杉内萌奈、宮西貴寧、狩野唯花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "月谷あかり",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "古木薊",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "北岡愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "真木野夢",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "月谷あかり",
+    "presentation_feature": "古木薊",
+    "editorial_judgment": "比較同列女職員系列作品的任務設定，並分清各種官方日期與版本片長。",
+    "source_keywords": [
+      "月谷あかり",
+      "古木薊",
+      "北岡愛",
+      "真木野夢"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定九名女職員對新人男優進行面試與審查。",
+      "supports": "以集體試鏡任務作為本作的選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 SDJS-390 來源快照以三名女職員面對片場臨時支援要求為前提；SDJS-389 則以七名女職員與衣物戀物企劃為前提。",
+      "supports": "三部作品雖同列女職員系列來源關係，企劃任務各異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方頁與 FANZA 公開前端資料分別記錄出品、發售、配信及各自版本片長。",
+      "supports": "日期按類型分列，片長按官方頁資料與配信版分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有把標題中的「第 2 彈」推成已核實的前作番號或系列順序。",
+    "沒有推論實際演出、影片分段或成片品質。",
+    "沒有補寫評價分數、評論、DVD 商品資訊或同演員站內作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
