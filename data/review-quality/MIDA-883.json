@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-883",
+  "review_sha256": "560876a41fdb17e0d4e94d0699990d826727168918eff436203f0f897d411de2",
+  "selected_thesis": "本作的辨識點是校園風格的師生角色關係，以及來源簡介所寫的女方主動邀約；想找同居伴侶關係或多人精選的讀者，可依設定轉向本站其他同演員作品。",
+  "title_basis": {
+    "performer": "八木奈奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "八木奈奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "八木奈奈",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以人物關係為選片依據，區分本作的師生情境、MIDA-846 的同居伴侶設定，以及 MIZD-559 的多人精選形式。",
+    "source_keywords": [
+      "八木奈奈",
+      "美少女設定",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介以老師與學生的角色關係及女方主動邀約構成情境。",
+      "supports": "本作適合按師生設定選片；不據文案推論實際演出或影片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-846 的來源簡介以同居伴侶與聲音企劃為重點。",
+      "supports": "兩部同演員作品的人物關係與企劃訴求不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIZD-559 的來源簡介列出多位演員，屬多人精選，並涉及非自願題材。",
+      "supports": "讀者可在單人師生情境與多人精選之間做題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版資訊。",
+      "supports": "兩種片長與兩種官方日期須按版本及日期類型分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論師生角色的實際年齡或演員本人經歷。",
+    "未推論影片分段、畫面、聲音、表演效果或成片品質。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未依番號推定系列、前作或後作。",
+    "未補寫 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

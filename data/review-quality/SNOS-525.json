@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-525",
+  "review_sha256": "59bbebfd4c6635bd1320786467848c3967d049d7d0f0f637d247993dd372cd03",
+  "selected_thesis": "本作的辨識點是三位演員在同一個二十四小時企劃中競爭；SNOS-384 則以瀨戶環奈單人與一名男子共處為前提。讀者可依想看群像競爭或單人企劃來選。",
+  "title_basis": {
+    "performer": "瀨戶環奈、純白彩永、三澄寧々",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "瀨戶環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最強三位女主角共演解禁",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "純白彩永",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "三澄寧々",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "瀨戶環奈",
+    "presentation_feature": "最強三位女主角共演解禁",
+    "editorial_judgment": "以共演人數與競爭關係，對照同演員的單人二十四小時企劃。",
+    "source_keywords": [
+      "瀨戶環奈",
+      "最強三位女主角共演解禁",
+      "純白彩永",
+      "三澄寧々"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "三人共演與競爭",
+      "supports": "本站來源簡介列出瀨戶環奈、三澄寧々、純白彩永，並以三人在二十四小時內競爭作為企劃前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員企劃差異",
+      "supports": "SNOS-384 的來源簡介以瀨戶環奈和一名男子共處為主軸，可與本作的三人共演設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本與日期",
+      "supports": "已核對的 FANZA 公開前端資料分列官方發售日、官方配信開始日及配信版片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把文案所稱的私下交情、即興或無劇本，當作已核實的人物私生活或拍攝事實。",
+    "不推論實際演出、影片節奏、章節安排或觀看品質。",
+    "不用品番推定前後作，也不把同演員企劃視為官方系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

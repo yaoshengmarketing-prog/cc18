@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "ENDS-336",
+  "generated_at": "2026-12-23T23:46:42.181Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ENDS-336.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "靜音2",
+      "熟女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "亂交",
+      "噴精"
+    ],
+    "presentation": [
+      "720p",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "來源標題中的「2」能否證明本作是官方系列續作？若不能，現有資料能讓讀者依什麼設定選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 24 日核對的官方資料記錄：片商與標籤為援堂山、官方配信開始日為 2026-11-25、配信版片長為 40 分鐘；官方系列欄未列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=ends336",
+      "supports": "已核對的 FANZA 配信版商品入口與品番 ends336。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=xI9Hwxd5G1A&cat=19",
+      "supports": "本站來源檔記錄標題「獨家 靜音2」、日期 2026-11-25，以及以舞蹈引出三人成人情境的簡介；本次未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "辨別標題序號與官方系列身分，依舞蹈引入的題材設定選片。",
+    "分清官方配信日期與來源檔日期，核對目前唯一有紀錄的片長版本。",
+    "獨家的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「2」不足以確認官方續作；來源簡介中可供選片的具體線索，是舞蹈引出三人成人情境。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "act_or_position",
+      "value": "亂交",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "靜音2｜舞蹈引入的三人題材",
+  "display_short_title": "靜音2",
+  "title": "舞蹈設定可辨，續作身分尚無依據",
+  "seo_title": "ENDS-336 靜音2｜舞蹈題材與續作身分選片評析",
+  "social_title": "靜音2｜舞蹈題材與續作身分怎麼看",
+  "short_review": "來源簡介以舞蹈吸引男性、轉入三人成人情境作為設定。標題雖有「2」，官方系列欄未列，前後作也尚無紀錄；適合按題材挑選，不適合只憑序號追續作。",
+  "editorial_angle": "把可核對的題材設定與尚未證實的系列關係分開，讓讀者知道這部目前能按什麼線索挑選。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題含「2」，官方系列欄未列。",
+      "supports": "不能僅憑標題序號稱本作為官方續作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先寫舞蹈吸引男性，再寫三人成人情境。",
+      "supports": "舞蹈與多人設定是目前可辨識的選片線索；簡介沒有提供影片分段或成片品質證據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料記錄配信開始日及配信版片長；來源檔另有同日日期。",
+      "supports": "兩項日期須按各自類型保留，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "演員關係為空，本站同演員已發布評析掃描結果也為空。",
+      "supports": "無法核對演員姓名或建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把標題中的「2」寫成官方續作或推定前作。",
+    "不從來源標題補出演員姓名，也不推測「シズネ」與演員身分的關係。",
+    "不推測官方發售日、DVD 或 Blu-ray 片長、導演、評價、章節及實際演出。"
+  ],
+  "decision_guide": {
+    "thesis": "想依舞蹈引入的三人題材挑片，可參考本作來源簡介；想追有明確前後作的系列，現有資料不足以確認。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以舞蹈吸引男性作為設定起點。",
+      "來源簡介接著描述三人成人情境，未提供可核對的章節安排。",
+      "官方系列欄未列，標題序號不能證明續作關係。"
+    ],
+    "audience_for": [
+      "想先按舞蹈引入、三人互動這兩項公開設定篩選作品的讀者。",
+      "想在選片前確認配信日期與配信版片長的讀者。"
+    ],
+    "audience_not_for": [
+      "需要確認前作與後作關係，才會接續觀看系列的讀者。",
+      "必須先有官方章節表、讀者評價或同演員作品比較才能決定的讀者。"
+    ],
+    "questions_answered": [
+      "標題中的「2」是否代表官方續作？",
+      "來源檔日期與官方配信開始日為何要分開寫？",
+      "目前有哪些片長、評價與章節資料可查？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先弄清楚標題中的「2」",
+      "body": "ENDS-336 的本站來源標題是「獨家 靜音2」，但官方系列欄未列，前作與後作的對應也尚無紀錄。因此，「2」可以幫讀者辨識來源標題，不能單獨證明它是官方系列的第二部。官方資料另記錄日文題名「シズネ」；目前沒有足夠資料說明兩種題名的命名關係。片商為援堂山，FANZA 品番為 ends336。演員官方署名與已核准的繁中顯示名均尚無紀錄，本文不從題名推測人物身分。"
+    },
+    {
+      "heading": "能依什麼設定挑選",
+      "body": "官方簡介尚無紀錄。本站來源簡介把妖豔舞蹈吸引男性，接著轉入三人成人情境，寫成這部作品的設定；來源標籤另將它歸入成熟風格與配信題材。這些文字讓讀者能辨認題材方向，卻沒有交代可供比較的人物背景、情節承接或官方章節。若是在「舞蹈引入的多人設定」與「有明確前作可接續的故事」之間做選擇，本作目前只有前者得到資料支持。想按前一種題材挑片，可以考慮本作；想確認前作情節如何延續，現有材料回答不了。標籤中的獨家字樣也不宜當成各平台供應範圍的證明。"
+    },
+    {
+      "heading": "演員、系列與選片限制",
+      "body": "本站目前沒有其他已發布的同演員評析頁可供對照，演員姓名本身也尚無紀錄，因此無法建立可靠的同演員時間軸。導演尚無紀錄；官方系列欄未列；可核對的前作、後作尚無紀錄。官方女優社群帳號尚無紀錄。若想用導演、系列順序或演員既有作品來篩選，這部目前缺少必要資料。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，不能據此描述影片如何分段或推論口碑。"
+    },
+    {
+      "heading": "日期、版本與正版入口",
+      "body": "官方配信開始日為 2026-11-25。本站來源檔另記 2026-11-25；來源檔日期類型尚未核實，即使兩者同日，也要各自保留。官方發售日尚無紀錄。配信版片長為 40 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄，無從比較版本差額。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ends336)是本次提供的正版外連。片商作品頁與 FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=xI9Hwxd5G1A&cat=19)供核對來源檔，並非片商官網或正版觀看入口。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 標題有「2」，應先找前作嗎？\n目前沒有可核對的官方前後作關係，官方系列欄也未列；可先按本作的舞蹈與三人題材設定判斷，不宜只按序號推定觀看順序。\n\n### 兩個日期相同，為何分開寫？\n2026-11-25 是已核對的官方配信開始日，也是來源檔保存的日期原值；來源檔日期類型尚未核實，不能因此改稱另一筆官方配信日期。\n\n### 能先看評價或章節再決定嗎？\nFANZA 評價分數、評論及官方章節表目前都尚無紀錄。現階段可確認的是公開設定與配信版商品資料。"
+    },
+    {
+      "heading": "資料出處",
+      "body": "上述片商、配信日期、配信版片長、品番及系列狀態，取自已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)與[配信版商品頁](https://video.dmm.co.jp/av/content/?id=ends336)；標題、簡介和來源檔日期取自本站來源快照。官方資料本次核對日為 2026-12-24。來源頁本次未另行開啟；本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0d659517860e6a0d5fc5eb44bc53ba5f5d3b00b49f6f08db35eb800e38553679",
+    "response_sha256": "9e99d57d8264b02cd51f2213d09b96ed5599be08d74972fef102ff050b60c0f7",
+    "research_input_sha256": "58411494e01820a4169995c903588846927a57b58681a2e4f7b38c4b402dadff",
+    "official_facts_sha256": "2293886ab2f6fd0b9947e931f7699db64e5804c63b6bfd5dc1e58a630f24e3cb",
+    "official_listings_sha256": "0c8a4e015b6aa4926cec1a3e12cc0e9894619e3aea26f9c87d18f135147898c2",
+    "related_source_ids": []
+  }
+}
