@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-039",
+  "review_sha256": "51e2d9db0e819ff93e00d994959393c225e4cf20c04a13cf276c396e19a2d796",
+  "selected_thesis": "本作的公開文案以藥物介入後的失控反差為設定；IDPC-001 則以大原伶菜的初次亮相與第一印象為主軸。兩者適合依想看的企劃前提區分，不能由宣傳語推論成片品質。",
+  "title_basis": {
+    "performer": "大原伶菜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "大原伶菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "美女",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "大原伶菜",
+    "presentation_feature": "美女",
+    "editorial_judgment": "以同演員作品的公開設定作選片比較，並分清官方發售、配信與來源檔日期，以及 DVD 和配信版片長。",
+    "source_keywords": [
+      "大原伶菜",
+      "美女",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以藥物介入及形象反差作為宣傳設定。",
+      "supports": "本作適合按失控反差題材篩選，不據此評斷實際演出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDPC-001 來源簡介以初次亮相及第一印象介紹大原伶菜。",
+      "supports": "兩部作品可依初次亮相企劃與藥物介入設定作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日、DVD 版片長、導演與空白的系列欄；FANZA 公開資料列配信開始日及配信版片長。",
+      "supports": "日期按類型、片長按版本分開呈現；不推定官方系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳語當成成片品質或演員實際表現。",
+    "未推定作品章節、系列順序或前後作。",
+    "未補寫 FANZA 評價、評論、女優社群帳號或影片中的畫面與聲音。",
+    "未從來源檔日期推定其日期類型。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}
