@@ -34,31 +34,54 @@ const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
 }).sort((left, right) => right.score - left.score
   || left.card.catalog_code.localeCompare(right.card.catalog_code, 'en'));
 
-const title = '封面還原度總覽';
+const title = '封面還原度總覽｜封面殺手榜與封面詐欺實測';
+const heading = '封面還原度總覽・封面殺手榜與封面詐欺實測';
+const description = '封面還原度實測與封面殺手榜，逐部比對官方封面與片內劇照的五官、臉型、膚質美白與磨皮、妝感睫毛及身材線條，找出修圖過度的封面殺手，幫你避開落差明顯的封面詐欺作品。';
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: heading,
+  url: new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href,
+  description,
+};
 ---
 
-<BaseLayout title={title} description="並排比較官方封面與片內劇照。查詢番號或女優，依還原度百分比排序，也可篩選高還原、微幅修圖及落差明顯的作品。" adult={true}>
+<BaseLayout title={title} description={description} structuredData={structuredData} adult={true}>
   <section class="cover-check" aria-labelledby="cover-check-heading">
-    <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: title, href: '/cover-check/'}]} />
+    <Breadcrumbs items={[{label: '首頁', href: '/'}, {label: '封面還原度總覽', href: '/cover-check/'}]} />
     <header class="cover-check-intro">
-      <h1 id="cover-check-heading">{title}</h1>
-      <p>對照官方封面與片內劇照，看看妝容、打光和造型有多少落差。</p>
+      <h1 id="cover-check-heading">{heading}</h1>
+      <p>封面上的臉蛋漂亮，片內畫面還像本人嗎？從五官和膚質下手，看封面修了多少。</p>
     </header>
 
-    <div class="cover-check-filters" hidden>
+    <section class="cover-check-criteria" aria-labelledby="cover-check-criteria">
+      <h2 id="cover-check-criteria">五大評比核心</h2>
+      <ul>
+        <li><strong>五官輪廓</strong>　眼型、鼻樑、嘴型好認嗎？</li>
+        <li><strong>臉型</strong>　下巴和兩頰有沒有被修尖、修小？</li>
+        <li><strong>膚質、美白與磨皮</strong>　膚色偏深卻被修得特別白，或皮膚細節被磨掉了嗎？</li>
+        <li><strong>妝感與睫毛落差</strong>　封面的濃妝、長睫毛，片內還看得到嗎？</li>
+        <li><strong>身材線條</strong>　肩腰腿的比例和線條接近嗎？</li>
+      </ul>
+    </section>
+
+    <button class="cover-check-quick-sort" id="cover-quick-sort" type="button" aria-pressed="false" disabled>
+      封面殺手榜（還原度由低到高）
+    </button>
+    <div class="cover-check-filters">
       <label>搜尋番號或女優
-        <input id="cover-query" type="search" placeholder="輸入番號或女優名" />
+        <input id="cover-query" type="search" disabled placeholder="輸入番號或女優名" />
       </label>
       <label>還原度分級
-        <select id="cover-grade">
+        <select id="cover-grade" disabled>
           <option value="">全部分級</option>
           {coverGradeBands.map(({label}) => <option value={label}>{label}</option>)}
         </select>
       </label>
       <label>還原度排序
-        <select id="cover-sort">
-          <option value="desc">百分比由高到低</option>
-          <option value="asc">百分比由低到高</option>
+        <select id="cover-sort" disabled>
+          <option value="desc">高還原榜（還原度由高到低）</option>
+          <option value="asc">封面殺手榜（還原度由低到高）</option>
         </select>
       </label>
     </div>
@@ -108,9 +131,47 @@ const title = '封面還原度總覽';
     font: 900 clamp(2rem, 4vw, 3.5rem)/1.12 var(--display);
   }
   .cover-check-intro p { color: var(--slate); }
-  .cover-check-filters:not([hidden]) {
+  .cover-check-criteria {
+    margin-bottom: 1.25rem;
+    padding: 1rem clamp(.9rem, 3vw, 1.5rem);
+    border-inline-start: 3px solid var(--apricot-dark);
+    background: var(--white);
+  }
+  .cover-check-criteria h2 {
+    margin: 0 0 .4rem;
+    color: var(--ink);
+    font-size: 1.125rem;
+  }
+  .cover-check-criteria ul {
+    margin: 0;
+    padding-inline-start: 1.15em;
+    color: var(--ink-soft);
+    font-size: .9375rem;
+  }
+  .cover-check-criteria li + li { margin-top: .2rem; }
+  .cover-check-quick-sort {
+    min-height: 44px;
+    max-width: 100%;
+    margin-bottom: 1rem;
+    padding: .55rem .9rem;
+    border: 1px solid var(--ink);
+    border-radius: 3px;
+    color: var(--white);
+    background: var(--ink);
+    font: inherit;
+    font-size: .9375rem;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .cover-check-quick-sort:hover,
+  .cover-check-quick-sort[aria-pressed="true"] {
+    color: var(--ink);
+    background: var(--apricot);
+  }
+  .cover-check-filters {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(13.5rem, 1fr);
     gap: .75rem 1rem;
   }
   .cover-check-filters label {
@@ -133,7 +194,7 @@ const title = '封面還原度總覽';
     font: inherit;
     font-weight: 400;
   }
-  .cover-check-filters :focus-visible {
+  .cover-check-filters :focus-visible, .cover-check-quick-sort:focus-visible {
     outline: 2px solid var(--apricot-dark);
     outline-offset: 3px;
   }
@@ -207,22 +268,21 @@ const title = '封面還原度總覽';
     font-size: .875rem;
   }
   @media (max-width: 560px) {
-    .cover-check-filters:not([hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .cover-check-filters label:first-child { grid-column: 1 / -1; }
+    .cover-check-filters { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
 
 <script>
   import {normalizeCatalogCode} from '../../lib/catalog-search.mjs';
 
-  const filters = document.querySelector<HTMLElement>('.cover-check-filters');
+  const quickSort = document.querySelector<HTMLButtonElement>('#cover-quick-sort');
   const list = document.querySelector<HTMLUListElement>('#cover-list');
   const query = document.querySelector<HTMLInputElement>('#cover-query');
   const grade = document.querySelector<HTMLSelectElement>('#cover-grade');
   const sort = document.querySelector<HTMLSelectElement>('#cover-sort');
   const count = document.querySelector<HTMLElement>('#cover-count');
 
-  if (filters && list && query && grade && sort && count) {
+  if (quickSort && list && query && grade && sort && count) {
     const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.cover-check-card'));
     const ordered = (direction: string) => [...cards].sort((left, right) => {
       const delta = Number(left.dataset.score) - Number(right.dataset.score);
@@ -243,7 +303,15 @@ const title = '封面還原度總覽';
 
     query.addEventListener('input', filter);
     grade.addEventListener('change', filter);
-    sort.addEventListener('change', () => list.append(...ordered(sort.value)));
-    filters.hidden = false;
+    const applySort = (direction: string) => {
+      sort.value = direction;
+      quickSort.setAttribute('aria-pressed', String(direction === 'asc'));
+      list.append(...ordered(direction));
+    };
+
+    sort.addEventListener('change', () => applySort(sort.value));
+    quickSort.addEventListener('click', () => applySort(sort.value === 'asc' ? 'desc' : 'asc'));
+    applySort(sort.value);
+    for (const control of [query, grade, sort, quickSort]) control.disabled = false;
   }
 </script>
