@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "ROYD-392",
+  "generated_at": "2026-12-25T08:47:17.343Z",
+  "source_snapshot_hash": "sha256:2dbc290a7dae24fa7d802831c4d1762a9f7737f055d3159c4babb15372d22252",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看伴侶安排到府服務後產生關係衝突，可選本作；想看釈アリス擔任男士美容服務者，可查 CJOD-548。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介從伴侶為釈アリス安排到府按摩開始。",
+      "CJOD-548 的來源簡介改由釈アリス提供男士美容服務。",
+      "本作官方系列名稱為「派遣マッサージ」。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按伴侶在場與到府按摩的關係設定挑片的讀者。",
+      "想比較釈アリス在兩部按摩題材中所處角色的讀者。"
+    ],
+    "not_for": [
+      "想看釈アリス主動提供男士美容服務的讀者；CJOD-548 的公開設定更貼近這項需求。",
+      "需要先查到官方章節表或 FANZA 評價才決定的讀者；本次兩項資料尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MVSH-006",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "搬到對面房間的大姊姊",
+        "中出"
+      ]
+    },
+    {
+      "movie_id": "CJOD-548",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "回春アジアンメンズエステ",
+        "癡女"
+      ]
+    },
+    {
+      "movie_id": "DVMM-457",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "釋愛麗絲",
+        "辣妹"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 CJOD-548 的按摩設定差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "目前能否查到配信版片長、評價與章節表？"
+  ]
+}

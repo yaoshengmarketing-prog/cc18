@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-392",
+  "review_sha256": "01d220b3580ad641154c5c48096ae07cf8d343a6158313840c2614985142c2ee",
+  "selected_thesis": "本作的辨識點是伴侶安排按摩師到家中，公開簡介再以伴侶在場時的越界情境推動衝突；CJOD-548 則由釈アリス提供男士美容服務。兩部的服務者、接受者與人物關係不同。",
+  "title_basis": {
+    "performer": "釈アリス",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "釈アリス",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "派遣マッサージ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "釈アリス",
+    "presentation_feature": "派遣マッサージ",
+    "editorial_judgment": "用「誰提供按摩、誰在場」區分本作與同演員的男士美容企劃，並分清官方日期與配信版資料。",
+    "source_keywords": [
+      "釈アリス",
+      "派遣マッサージ",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫伴侶因釈アリス腰痛而安排按摩師到家中，之後出現越界情境。",
+      "supports": "本作的選片重點是原有伴侶關係與到府服務之間的衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CJOD-548 的來源簡介以釈アリス提供男士美容服務為主軸。",
+      "supports": "兩作雖都使用按摩設定，服務提供者與接受者的角色相反。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期須按類型閱讀，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未由來源標題中的中文譯名推定核准中文主名。",
+    "未將來源簡介的「丈夫」與官方日文標題的「男友」自行統一為同一身分。",
+    "未推定系列前後作、影片章節、FANZA 評價或實際演出效果。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
