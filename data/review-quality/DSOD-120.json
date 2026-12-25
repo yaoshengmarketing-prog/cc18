@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-120",
+  "review_sha256": "2470c35d00ff14cb2988096ebb4a39ef7fd574ac825ff2dedf44af02d9880aef",
+  "selected_thesis": "本作以兒子的朋友向母親施壓作為故事前提；與 DSOD-109 的主動接近、DSOD-136 的職場報復及時間停止設定相比，讀者最該先確認的是自己是否接受非自願情境。",
+  "title_basis": {
+    "performer": "桃園怜奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桃園怜奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "求求你原諒我吧",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桃園怜奈",
+    "presentation_feature": "求求你原諒我吧",
+    "editorial_judgment": "用衝突發起者與人物關係，區分三部同演員作品的選片方向。",
+    "source_keywords": [
+      "桃園怜奈",
+      "求求你原諒我吧",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商作品資料",
+      "supports": "ダスッ！官方作品頁列官方發售日、DVD 版片長、導演木村浩之，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 配信資料",
+      "supports": "寫稿前核對的公開前端資料列官方配信開始日與配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作與同演員作品的來源快照",
+      "supports": "本作從針對兒子的報復展開；DSOD-109 是母親主動接近兒子的朋友；DSOD-136 是職場不滿與時間停止設定。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱為官方配信開始日。",
+    "未推定官方系列、前後作、影片分段或實際呈現效果。",
+    "未補寫 FANZA 評分、評論、封面與同版本樣品圖的比較結果。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

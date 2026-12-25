@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-120",
+  "checked_at": "2026-12-25",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ダスッ！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dsod00120",
+    "checked_at": "2026-12-25"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dsod00120",
+      "checked_at": "2026-12-25",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "ダスッ！官方作品頁",
+      "url": "https://dasdas.jp/works/detail/dsod120",
+      "checked_at": "2026-12-25",
+      "opened": true
+    },
+    {
+      "label": "ダスッ！官方女優頁",
+      "url": "https://dasdas.jp/actress/detail/402514",
+      "checked_at": "2026-12-25",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dsod120/",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "listed_on": "https://dasdas.jp/works/detail/dsod120",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=vbeCNuZmP68&cat=19",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": {
+    "url": "https://x.com/momozono_rena",
+    "listed_on": "https://dasdas.jp/actress/detail/402514",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-25"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-078",
+      "title": "DSOD-078 桃園怜奈｜服飾公司與 VR 復仇設定",
+      "path": "/works/dsod-078/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DSOD-109",
+      "title": "DSOD-109｜桃園怜奈的家長參觀日",
+      "path": "/works/dsod-109/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DSOD-136",
+      "title": "職場不滿進了家門，時間停止讓誰掌握權力？",
+      "path": "/works/dsod-136/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "PPPE-453",
+      "title": "PPPE-453｜桃園怜奈進入診所主題企劃",
+      "path": "/works/pppe-453/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "PPPE-456",
+      "title": "同系列兩部作品，姊姊如何介入關係？",
+      "path": "/works/pppe-456/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "PPPE-468",
+      "title": "由誰打破伴侶關係，又由誰掌握後續？",
+      "path": "/works/pppe-468/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-25"
+  }
+}
