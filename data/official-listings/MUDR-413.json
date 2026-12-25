@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-413",
+  "checked_at": "2026-12-26",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "無垢",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mudr00413",
+    "checked_at": "2026-12-26"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mudr00413",
+      "checked_at": "2026-12-26",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "無垢 官方作品頁",
+      "url": "https://muku.tv/works/detail/MUDR413",
+      "checked_at": "2026-12-26",
+      "opened": true
+    },
+    {
+      "label": "無垢 官方女優頁",
+      "url": "https://muku.tv/actress/detail/846270",
+      "checked_at": "2026-12-26",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mudr413/",
+      "checked_at": "2026-12-26",
+      "opened": false,
+      "listed_on": "https://muku.tv/works/detail/MUDR413",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=syQnzxGV32O&cat=19",
+      "checked_at": "2026-12-26",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-26"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-26"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "AARM-381",
+      "title": "先看互動設定，再比較同演員作品",
+      "path": "/works/aarm-381/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "DOKS-690",
+      "title": "DOKS-690｜五位演員的服務主題合輯選片評析",
+      "path": "/works/doks-690/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "NSFS-514",
+      "title": "NSFS-514 虹村ゆみ｜員工旅行劇情選片評析",
+      "path": "/works/nsfs-514/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "REBD-1084",
+      "title": "從單人寫真與造型變化選片",
+      "path": "/works/rebd-1084/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "SQTE-732",
+      "title": "從雙人參與辨認選片方向",
+      "path": "/works/sqte-732/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-26"
+  }
+}
