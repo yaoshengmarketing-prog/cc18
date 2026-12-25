@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "id": "FCDSS-117",
+  "checked_at": "2026-12-25",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "FALENO star",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1fcdss00117",
+    "checked_at": "2026-12-25"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1fcdss00117",
+      "checked_at": "2026-12-25",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=f8_6QxBrQfs&cat=19",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-25"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "BBAN-613",
+      "title": "瑠花想交男朋友，聯誼卻走向另一種情境",
+      "path": "/works/bban-613/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DLDSS-534",
+      "title": "DLDSS-534 美乃雀｜人妻秘書設定下的寂寞轉折想像",
+      "path": "/works/dldss-534/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DLDSS-541",
+      "title": "DLDSS-541 美乃雀｜夫妻財務困境與舊上司選片評析",
+      "path": "/works/dldss-541/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DLDSS-584",
+      "title": "從下屬報復看本作的職場權力關係",
+      "path": "/works/dldss-584/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DLDSS-596",
+      "title": "送餐與接納：再婚家庭如何成為選片線索",
+      "path": "/works/dldss-596/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "FNS-271",
+      "title": "FNS-271 吉高寧寧｜指壓店後的異常設定",
+      "path": "/works/fns-271/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MKMP-769",
+      "title": "從一場豪雨開始，怎麼選這部改編作品",
+      "path": "/works/mkmp-769/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "NGOD-362",
+      "title": "NGOD-362｜房價便宜之後，夫妻要面對怎樣的鄰里？",
+      "path": "/works/ngod-362/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "SYKH-200",
+      "title": "長靴與緊身衣，是這部精選的主要選片線索",
+      "path": "/works/sykh-200/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-25"
+  }
+}
