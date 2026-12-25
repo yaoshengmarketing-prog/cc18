@@ -1,33 +1,50 @@
 {
   "schema_version": 2,
   "id": "ROYD-348",
-  "checked_at": "2026-09-06T19:34:44.655Z",
-  "review_sha256": "c327582bf6e01e900290a2e0ee1152ccc2f01ab6c155328144b5d90ca1d4cceb",
+  "checked_at": "2026-12-24T21:19:22.318Z",
+  "review_sha256": "50d93b06537d2ef727f982da0a9df6ebda831c7a7a43176e836be2bb4e335523",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "formulaic_pivot_observed",
     "body_lacks_source_adult_vocabulary",
-    "sitewide_reused_sentences",
-    "insufficient_sections",
+    "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
+    {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 2,
+          "excerpt": "ROYD-348 是ロイヤル收錄百永さりな的作品。來源設定是辣妹上司以持續鼓勵與肯定的方式照顧部下，讓職場身分和親近互動同時成立。適合希望先確認「誰主動、兩人原本是什麼關係」的讀者：本作的上司不是單純背景職稱，而是企劃成立的核心。來源文案還提到主觀視角，但那是宣傳描述，本文沒有觀"
+        }
+      ]
+    },
     {
       "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "sitewide_reused_sentences",
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
-      "reason": "SITEWIDE_ORIGINALITY_WARNING"
-    },
-    {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -35,7 +52,7 @@
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 10,
     "evidence_items": 8,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
