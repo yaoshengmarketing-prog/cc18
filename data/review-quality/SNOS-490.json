@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-490",
+  "review_sha256": "79aa0281ba451fa13373e3066f7a00eb5afe7a2d65469c8d6363169ef476499b",
+  "selected_thesis": "本作以校園風格泳裝、泳池及師生權力關係構成帶有非自願接觸的宣傳設定；它與安達夕莉在本站其他作品的職場或親密關係題材有明確差別，選片時應先確認自己是否接受這項題材。",
+  "title_basis": {
+    "performer": "安達夕莉",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "安達夕莉",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "安達夕莉",
+    "presentation_feature": "學生設定",
+    "editorial_judgment": "用公開設定比較安達夕莉不同作品的人物關係，並釐清三種日期與兩種版本片長。",
+    "source_keywords": [
+      "安達夕莉",
+      "學生設定",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方原題及本站來源簡介均以泳池與師生關係建立設定。",
+      "supports": "本作可按場景、權力關係及非自願接觸題材辨認；宣傳文案中的情節轉折不能當作實際同意或成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布 SNOS-339、SNOS-404、SNOS-484 的同演員評析；提供的關聯作品簡介分別寫到同住、交往及職場聚會。",
+      "supports": "同演員作品可依人物關係起點做具體選擇，不推定為同一系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列 2026-12-08 發售、DVD 版 160 分鐘及導演肉尊；FANZA 公開前端資料列 2026-12-04 配信開始、配信版 159 分鐘。",
+      "supports": "日期與片長須按各自類型及版本分列，兩種片長相差一分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列系列；已提供資料沒有可對應的官方前後作、評價分數、評論或章節表。",
+      "supports": "不推算系列順序、口碑或影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案所稱的情節轉折解讀為實際同意、演出效果或成片品質。",
+    "未依番號推算官方系列或前後作。",
+    "未補寫評價分數、評論、章節、觀看畫面、聲音或台詞。",
+    "未引用本次未開啟的 FANZA DVD 商品頁之其他欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
