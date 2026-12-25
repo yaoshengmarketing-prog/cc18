@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ABF-407",
+  "review_sha256": "f4f4da7f24bf70f0276424a7f00cd59c3ce2ace012c8cdf5e6eab84b037735e3",
+  "selected_thesis": "本作來源簡介以新聞播報與採訪工作安排為辨識點；ABF-390 則從寄住哥哥夫婦家及婚姻矛盾展開。兩者適合按故事起點選擇，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "野野浦暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "野野浦暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "新人女主播",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "新人女子アナ 『性』いっぱい頑張りますっ…！！",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "野野浦暖",
+    "presentation_feature": "新人女主播",
+    "editorial_judgment": "用主播工作設定與家庭關係設定的差別，回答同演員作品該怎麼選。",
+    "source_keywords": [
+      "野野浦暖",
+      "新人女主播",
+      "新人女子アナ 『性』いっぱい頑張りますっ…！！",
+      "角色扮演"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出晨間直播、新聞播報、貼身採訪與直播突發狀況。",
+      "supports": "本作可按主播工作企劃辨識，但不能據此判斷實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ABF-390 來源簡介以失業後寄住哥哥夫婦家，以及嫂子的婚姻煩惱開場。",
+      "supports": "同演員兩作的人物關係與故事起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的核對紀錄僅確認本作來源檔日期為 2026 年 12 月 10 日；官方日期與各版本片長尚無紀錄。",
+      "supports": "保留日期類型與版本資料的界線，不把來源檔日期改稱官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的譯名當作已核准人物主名，也未推寫官方日文署名。",
+    "未把來源檔日期稱為官方發售日或配信開始日。",
+    "未推定官方系列、前後作、片長、章節、評價或影片實際呈現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
