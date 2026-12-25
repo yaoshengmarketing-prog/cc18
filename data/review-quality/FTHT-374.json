@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "FTHT-374",
+  "review_sha256": "92c8855d54109f21b979861b60d7d59899cb4920bd0f9f41613cfd3d1374ff84",
+  "selected_thesis": "來源簡介以多名女職員試用自家產品為共同前提；想按職場試用企劃選片，比只看畫質與演員類型標籤更容易辨認本作。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "上班時間哦",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "上班時間哦",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以來源簡介中的產品試用安排，說明職場設定、多人企劃與版本資料對選片的意義。",
+    "source_keywords": [
+      "上班時間哦",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到不同部門的女職員為推銷自家產品而試用，並稱有九位女職員。",
+      "supports": "將產品試用與多人職場設定作為選片線索；九位是簡介中的角色說法。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列出演署名雨宮凛、松坂つぐみ、小日向める，片商為 FALENO TUBE，系列為「女子社員にモニター」。",
+      "supports": "核對官方身分與系列名稱，並區分演員署名和簡介中的角色人數。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日與官方配信開始日均為 2026-12-17；來源檔日期為 2026-12-02，類型未核實。",
+      "supports": "三項日期須各按原有類型閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄配信版片長為 121 分鐘，評價與章節資料尚無紀錄。",
+      "supports": "只提供已核對版本的片長，不推論影片安排或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的九位女職員等同於九位已核對演員。",
+    "不從標題的「#01」推定已核實的前作、後作或系列順序。",
+    "不補寫導演、評價、章節、DVD 資料或實際觀看感受。",
+    "官方封面與同版本樣品圖的對照證據尚無紀錄，不描述畫面差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}
