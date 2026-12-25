@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-413",
+  "generated_at": "2026-12-25T21:47:48.912Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MUDR-413.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "虹村由美",
+    "premise": "作品以「虹村由美」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「虹村由美」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "虹村由美",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "淫亂・過激系"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "本作的「暑假日誌」設定，和虹村由美其他已收錄作品相比，會讓讀者做出什麼不同的選擇？",
+  "research_sources": [
+    {
+      "url": "https://muku.tv/works/detail/MUDR413",
+      "supports": "無垢的作品、演員、官方發售日與 DVD 版資料；導演及系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 的官方配信開始日、配信版片長及品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=syQnzxGV32O&cat=19",
+      "supports": "本站來源檔快照中的日期、原作改編標籤與公開簡介；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://muku.tv/actress/detail/846270",
+      "supports": "無垢官方女優頁與日文演員署名。"
+    }
+  ],
+  "angle_candidates": [
+    "從原作改編與日誌式設定辨識本作的題材界線",
+    "比較虹村由美作品中的單一設定、員工旅行劇情與多人企劃",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以原作改編、暑假期間逐步嘗試特殊成人癖好的公開設定作為選片線索；它與同演員的員工旅行劇情、寫真造型及多人企劃有明確差別。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "虹村ゆみ",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "虹村由美",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "虹村由美｜暑假日誌原作改編作品",
+  "display_short_title": "虹村由美的暑假日誌改編",
+  "title": "從暑假日誌設定辨認題材界線",
+  "seo_title": "MUDR-413 虹村由美｜暑假日誌改編選片評析",
+  "social_title": "MUDR-413 虹村由美｜原作改編與同演員作品怎麼選",
+  "short_review": "無垢收錄虹村由美的原作改編作品，以暑假期間逐步嘗試特殊成人癖好作為公開設定。適合先確認題材界線再選片的讀者；若偏好員工旅行劇情、寫真造型或多人互動，本站另有同演員作品可比較。",
+  "editorial_angle": "比較公開設定所建立的選片差異，不將宣傳文案推論為成片表現。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔標示原作改編，簡介以暑假期間逐步嘗試特殊成人癖好為設定。",
+      "supports": "本作的題材判斷與適合、避開的理由。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁列演員虹村ゆみ、官方發售日及 DVD 版片長，導演與系列欄未列。",
+      "supports": "人物署名、發售資訊、實體版本及未列欄位的說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日、配信版片長及品番。",
+      "supports": "將配信資料與 DVD、來源檔日期分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析涵蓋員工旅行劇情、寫真造型、雙人互動及多人企劃。",
+      "supports": "以具體設定差異引導同演員作品的選擇。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源文案對原作排名的宣傳說法寫成已獨立核實的成績。",
+    "未推定影片章節、實際畫面、演出或不同版本的內容差異。",
+    "未從番號或題材推定官方前後作。",
+    "未以來源標題中的翻譯寫法取代已核准的繁中顯示名。"
+  ],
+  "decision_guide": {
+    "thesis": "想按原作改編與特殊成人癖好的日誌式設定挑片，可先查本作；想看員工旅行劇情、寫真造型或多人企劃，可比較本站其他虹村由美作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題以暑假期間的日誌作為設定框架。",
+      "來源簡介將原作改編及逐步嘗試特殊成人癖好列為主軸。",
+      "無垢官方作品頁列虹村ゆみ出演，導演與系列欄未列。"
+    ],
+    "audience_for": [
+      "想先確認原作改編設定與特殊成人癖好題材，再決定是否選片的讀者。",
+      "想比較虹村由美在不同公開企劃中所處人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以員工旅行中的夫妻關係與屈辱情境為主軸的讀者，可先比較 NSFS-514。",
+      "只想依官方章節表或現有評價選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期有什麼差別？",
+      "DVD 版與配信版的片長為何不同？",
+      "本作與虹村由美其他站內作品怎麼選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "暑假日誌設定，和同演員作品差在哪",
+      "body": "MUDR-413 是無垢收錄虹村由美的作品，片商官方日文署名為虹村ゆみ。選片前值得先問：本作的「暑假日誌」和她其他已收錄作品，差別究竟在哪裡？來源標題以一段暑假期間作為日誌框架，來源簡介則把原作改編、逐步嘗試特殊成人癖好放在中心。這讓讀者能先判斷自己是否接受題材，再與她的其他企劃比較。來源標籤也列有原作改編；其餘完整標籤可查作品資料區。片商官方簡介的完整文字未包含在本次提供的摘要中，尚無紀錄，本文不把來源簡介改稱為片商原文。"
+    },
+    {
+      "heading": "日期與版本應分開讀",
+      "body": "[無垢官方作品頁](https://muku.tv/works/detail/MUDR413)列官方發售日為 2026 年 12 月 15 日；FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 11 日。本站來源檔日期原值是 2026 年 12 月 11 日，雖與官方配信開始日同一天，來源檔日期類型尚未核實，仍須分開保留。無垢官方作品頁列 DVD 版 110 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mudr00413)對應的配信版為 111 分鐘。DVD 版與配信版片長相差 1 分鐘；目前資料只能確認版本紀錄不同，不能據此判斷內容差在哪裡。DVD 品番為 MUDR413，FANZA 品番為 mudr00413。"
+    },
+    {
+      "heading": "放進虹村由美的站內作品比較",
+      "body": "本站已發布的同演員評析提供了幾種不同選法。[NSFS-514](/works/nsfs-514/)的來源設定是妻子在員工旅行中面對社長要求與屈辱處境，重點在人際權力關係；本作的公開線索則是原作改編與日誌式的題材推進。想找單人寫真與造型變化，可看[REBD-1084](/works/rebd-1084/)；想找兩位演員共同參與的企劃，可比較[SQTE-732](/works/sqte-732/)。這些差別來自各作公開簡介，不是對演出效果的評語。\n\n站內另有以雙人互動為主的[AARM-381](/works/aarm-381/)、以服務主題集合多位演員的[DOKS-690](/works/doks-690/)，以及以交通事故後的和解要求為故事前提、涉及非自願情境的[DSJH-020](/works/dsjh-020/)。若重視明確的人物衝突，可先讀 NSFS-514 或 DSJH-020 的設定；若希望避開非自願情境，則不宜只憑同演員名稱選片。無垢官方頁未列本作導演，也未列官方系列；可確認的前作與後作尚無紀錄，不能將這些同演員作品當成續作。"
+    },
+    {
+      "heading": "適合誰，以及資料能回答到哪裡",
+      "body": "本作適合願意先了解原作改編前提、並接受特殊成人癖好題材的讀者。來源文案描述的是角色在暑假期間逐步嘗試的設定；「逐步」只說明公開簡介的安排，不能當作已核實的影片分段。若讀者主要想看夫妻關係與員工旅行衝突，NSFS-514 的來源設定更直接；若想看造型為主的寫真企劃，REBD-1084 更符合搜尋方向。官方章節表尚無紀錄，無法按章節預先定位內容。FANZA 評價分數與評論也尚無紀錄，不能據此判斷口碑。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次官方資料核對日為 2026 年 12 月 26 日。作品署名、發售日及 DVD 版資料取自[無垢官方作品頁](https://muku.tv/works/detail/MUDR413)；[無垢官方女優頁](https://muku.tv/actress/detail/846270)可核對虹村ゆみ的官方署名。配信日期、版本資料與無垢標籤取自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。女優官方 X、英文羅馬拼音及其他已查證別名，本次資料尚無紀錄。官方封面與同版本獨立樣品圖的對照也尚無紀錄，因此無法評斷封面還原度。\n\n正版入口包括上方無垢作品頁及 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mudr413/)的網址取自無垢官方作品頁購買連結，本次未開啟該商品頁，故不引用它的其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=syQnzxGV32O&cat=19)只供核對來源檔，不是片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有三個日期？\n官方發售日是 2026 年 12 月 15 日，官方配信開始日是 2026 年 12 月 11 日。本站來源檔也記 2026 年 12 月 11 日，但來源檔日期類型尚未核實，不能因同日就替它改名。\n\n### 兩種版本片長怎麼看？\n無垢官方作品頁記錄 DVD 版 110 分鐘。\nFANZA 公開前端資料記錄配信版 111 分鐘。兩者相差 1 分鐘；現有資料尚無法說明造成差異的內容。\n\n### 有評價或官方章節表可先看嗎？\nFANZA 評價分數、評論及官方章節表均尚無紀錄。現階段可依公開設定與上方同演員作品的題材差異挑選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "13e38ebdd3d8f168c7fa36fe5370f7c8a499f4d0494554d2ec08bd09a203390d",
+    "response_sha256": "82cb83af74ff2e5a082cc5948ef3620df89d098323ec547836806a54da267734",
+    "research_input_sha256": "ce1af265d2dc918e4747169f4ab12dd0d6fd42721faf63744564d1361f999efe",
+    "official_facts_sha256": "e3bb0c0d893a81ed070b58d1e737c31f92b694e7c554768af450659058a7d66a",
+    "official_listings_sha256": "e389a03d6e9d9264027aaae64b11f6852234d756f048ce0e20fd89e573a2f1d3",
+    "related_source_ids": [
+      "REBD-1084",
+      "AARM-381",
+      "SQTE-732",
+      "NSFS-514",
+      "DSJH-020",
+      "DOKS-690"
+    ]
+  }
+}
