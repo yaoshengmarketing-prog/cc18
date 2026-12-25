@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "DSOD-148",
+  "checked_at": "2026-12-25T12:59:27.559Z",
+  "review_sha256": "3167f4d639123fcfaf45a7968238caa32a633ceb5c5941835f866859af61b984",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "選片時，本作值得辨認的不是單一外觀或成人內容標籤，而是兩人原本只有鄰居關係，事件卻從一次走錯門開始。來源簡介接著把反覆見面寫成關係的延續；公開資料沒有提供官方章節表，因此無法據此指定影片段落。完整來源標籤與原始標題可在作品資料區核對。"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
