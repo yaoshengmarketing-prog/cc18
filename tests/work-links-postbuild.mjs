@@ -43,8 +43,13 @@ test('work templates link the review’s source and retain a text-only H1, inclu
 
     const comparison = getCoverComparison(code);
     const workLink = $('section[aria-labelledby="cover-comparison-title"] .cover-check-link');
-    if (comparison) checkCoverLink(workLink, href, code);
-    else assert.equal($('.cover-check-link').length, 0, code);
+    if (comparison) {
+      checkCoverLink(workLink, href, code);
+      const explanation = $('#cover-comparison-title + p').text();
+      for (const term of ['五官', '臉型', '美白', '磨皮', '妝感', '睫毛', '身材', '封面殺手', '封面詐欺']) {
+        assert.ok(explanation.includes(term), code + ' ' + term);
+      }
+    } else assert.equal($('.cover-check-link').length, 0, code);
     if (comparison?.score != null) {
       const card = listedCards.get(code);
       assert.ok(card, code);
@@ -90,4 +95,39 @@ test('the two representative published works show the approved lead in title, og
       }
     }
   }
+});
+
+test('cover overview publishes one page description, two rankings and five visible criteria', () => {
+  const $ = readPage('cover-check/index.html');
+  const title = $('title').text();
+  const heading = $('.cover-check h1').text();
+  const description = $('meta[name="description"]').attr('content');
+  assert.equal($('meta[name="description"]').length, 1);
+  assert.equal($('meta[property="og:description"]').length, 1);
+  assert.equal($('meta[property="og:description"]').attr('content'), description);
+  for (const field of [title, heading, description]) {
+    for (const term of ['封面殺手', '封面詐欺', '封面殺手榜']) assert.ok(field.includes(term), term);
+  }
+  for (const term of ['封面還原度實測', '五官', '臉型', '美白', '磨皮', '妝感', '睫毛', '身材']) {
+    assert.ok(description.includes(term), term);
+  }
+  const schema = $('script[type="application/ld+json"]').toArray().map((script) => JSON.parse($(script).text()));
+  assert.deepEqual(schema.map((node) => node['@type']).sort(), ['BreadcrumbList', 'CollectionPage']);
+  const collection = schema.find((node) => node['@type'] === 'CollectionPage');
+  assert.equal(collection.description, description);
+  assert.equal(collection.url, $('link[rel="canonical"]').attr('href'));
+
+  assert.match($('#cover-sort option[value="asc"]').text(), /封面殺手榜.*由低到高/u);
+  assert.match($('#cover-sort option[value="desc"]').text(), /高還原榜.*由高到低/u);
+  assert.match($('#cover-quick-sort').text(), /封面殺手榜.*由低到高/u);
+  assert.equal($('#cover-check-criteria').text(), '五大評比核心');
+  const criteria = $('[aria-labelledby="cover-check-criteria"] li strong').toArray().map((node) => $(node).text());
+  assert.deepEqual(criteria, ['五官輪廓', '臉型', '膚質、美白與磨皮', '妝感與睫毛落差', '身材線條']);
+  assert.equal($('#cover-count').text(), $('.cover-check-card').length + ' 部作品');
+
+  const hiddenCopy = $('.cover-check').find(
+    '[hidden], [aria-hidden="true"], [style*="display:none"], [style*="display: none"], ' +
+    '[style*="visibility:hidden"], [style*="visibility: hidden"], .sr-only, .visually-hidden',
+  ).text();
+  assert.doesNotMatch(hiddenCopy, /封面殺手|封面詐欺|封面殺手榜/u);
 });
