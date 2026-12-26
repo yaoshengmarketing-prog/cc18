@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DVRT-082",
+  "review_sha256": "cee2a6b1eae47e9c053e0021a71df48fa4fbaa593500b00fede9fa1e458b967a",
+  "selected_thesis": "本作以職場上下級關係和私密弱點被利用為選片重點；同演員的 SAME-244 則從家業變故與施暴者威脅切入，兩者的壓力來源不同。",
+  "title_basis": {
+    "performer": "足立友梨",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "足立友梨",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "工作嚴格卻私處過於敏感",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "足立友梨",
+    "presentation_feature": "工作嚴格卻私處過於敏感",
+    "editorial_judgment": "比較兩部同演員作品的控制關係起點，並將官方日期與版本片長分開核對。",
+    "source_keywords": [
+      "足立友梨",
+      "工作嚴格卻私處過於敏感",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述嚴格的女上司、公司內的偶然目擊，以及此後弱點被利用的關係。",
+      "supports": "本作的選片重點是職場上下級關係與私密弱點造成的控制情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SAME-244 的來源簡介描述家業變故、施暴者索財及影像威脅；本站已有其已發布評析。",
+      "supports": "兩部作品雖由足立友梨演出，壓力來源與人物關係的起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日為 2026-12-15、既有官方頁版本片長為 115 分鐘；FANZA 公開前端資料列配信開始日為 2026-12-11、配信版為 116 分鐘。",
+      "supports": "日期須依類型分列，片長須依版本分列；一分鐘差距不能用來推論內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列導演藍偏太、系列「ディープス２号店」及演員日文署名足立友梨。",
+      "supports": "可核對本作身分，但現有資料不足以指定官方前作或後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的露骨形容當成演員經歷或成片品質。",
+    "未推測兩種版本片長相差一分鐘的原因。",
+    "未依番號或系列名稱推定前作、後作或影片分段。",
+    "未補寫評價分數、評論、演員官方 X 帳號或未核對的封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}
