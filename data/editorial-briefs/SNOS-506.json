@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-506",
+  "generated_at": "2026-12-26T05:14:03.366Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-506.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "快要退休之際",
+    "premise": "作品以「快要退休之際」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「快要退休之際」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "快要退休之際",
+      "完全無處可逃",
+      "淺野心",
+      "淫語"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "淫語",
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由淺野心演出，本作與本站已發布的職場題材作品 SNOS-471，人物關係的起點有何不同？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS506",
+      "supports": "核對日文原題、演員署名、官方發售日、DVD 版片長、導演及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長、FANZA 品番及標籤／レーベル。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=neyBCjjsur&cat=19",
+      "supports": "來源檔記載出差、主管與部下的關係設定，以及日期原值。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9sKckBLlw6b&cat=19",
+      "supports": "SNOS-471 的來源簡介以社會人士工作與下班後的反差為設定，可與本作的出差關係劇比較。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "核對官方人物頁及其列出的 X 帳號位置。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部淺野心職場題材作品的人物關係起點。",
+    "以出差旅館的住宿安排，說明本作與一般辦公室題材的差別。",
+    "整理配信與 DVD 的日期、片長差異，協助讀者對照版本。"
+  ],
+  "selected_thesis": "本作從退休前主管與成年部下一起出差、原訂兩間房卻只以拉門相隔的設定，推進兩人的私下關係；SNOS-471 則以社會人士工作與下班後的反差為主。想按職場人物關係挑片，可先分辨這兩種起點。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "快要退休之際",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "SNOS-506 淺野心｜兩人出差的職場關係",
+  "display_short_title": "出差旅館裡的主管與部下",
+  "title": "從住宿安排看主管與部下的關係轉折",
+  "seo_title": "SNOS-506 淺野心｜出差職場關係選片評析",
+  "social_title": "SNOS-506 淺野心｜兩人出差與職場關係的轉折",
+  "short_review": "來源簡介以退休前主管、久違同行的部下及出差旅館的住宿安排，建立本作的關係劇起點。若想比較淺野心的職場題材，本作側重特定兩人的告白與婚外關係設定；SNOS-471 則側重工作與下班後的反差。",
+  "editorial_angle": "用兩部同演員職場題材作品的人物關係差異，回答讀者該如何選片；官方版本資料則分別對照，不以片長差推測內容。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載主管與部下久違地一起出差，原訂兩間房的旅館實際以拉門隔開。",
+      "supports": "本作以兩人出差及住宿安排作為關係轉折的前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-471 的來源簡介以社會人士的工作與下班後反差為設定。",
+      "supports": "兩部作品雖同有職場元素，讀者可按特定主管與部下關係，或工作與私生活反差來選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長、導演及演員日文署名；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型和版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未由片長差推測配信版與 DVD 版的內容差異。",
+    "未把同演員作品稱為官方系列或本作前後作。",
+    "未依宣傳文案推論影片品質、演員表現或實際段落。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未推測封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "想看退休前主管與部下在兩人出差中改變關係的設定，可先查本作；想看社會人士工作與下班後的反差，可比較 SNOS-471。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以出差旅館的拉門房間，建立主管與部下獨處的前提。",
+      "公開文案將部下告白與主管已有婚姻關係，列為人物關係的轉折。",
+      "官方章節表尚無紀錄，無法按章節預先定位情境。"
+    ],
+    "audience_for": [
+      "想從主管與部下原有的工作關係，看出差如何改變兩人相處前提的讀者。",
+      "想比較淺野心不同職場題材，而偏好明確雙人關係設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以工作與下班後的生活反差為主軸、較不在意特定主管與部下關係的讀者。",
+      "需要先查官方章節或現有讀者評分才能決定的讀者；本次兩項資料均尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 SNOS-471 的職場設定差在哪裡？",
+      "官方發售日、配信開始日及來源檔日期該怎麼分辨？",
+      "DVD 與配信版片長為何分開列？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出差設定如何改變選片方向",
+      "body": "SNOS-506 是 S1 Style 收錄淺野心的作品；S1 官方署名為浅野こころ。來源簡介把一位接近退休的主管與久違同行的成年部下放進出差情境：旅館原本預訂兩間房，抵達後卻發現兩人的空間只以拉門隔開。接待工作結束後，部下在私下飲酒時表達心意，主管起初沒有認真回應。文案也交代主管已有婚姻關係，因此這段互動牽涉婚外關係的取捨。這些是公開設定，足以讓讀者辨認人物關係；它們不能用來推論成片品質。"
+    },
+    {
+      "heading": "和淺野心其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[SNOS-471](/works/snos-471/)也使用職場背景，但來源簡介著重一位社會人士在工作與下班後的反差；本作則從特定主管與部下久違同赴出差、住宿空間出乎預期開始。想看工作與私生活兩面設定，可先查 SNOS-471；想看既有上下級關係如何進入私下告白情境，本作的前提更明確。\n\n其他已發布評析也提供不同起點：[SNOS-029](/works/snos-029/)從影音店租片結帳與店員相遇開始；[SNOS-360](/works/snos-360/)的來源文案集中在近距離呈現的企劃；[SNOS-399](/works/snos-399/)則以大學志工社團認識的伴侶與前輩介入為關係衝突，涉及非自願情境。想避開那類衝突、改找成年職場人物的出差設定，可先比較本作。這些連結都是本站已發布的同演員評析，不代表官方認定它們為同一系列。"
+    },
+    {
+      "heading": "作品資料與版本差異",
+      "body": "S1 官方作品頁列官方發售日為 2026 年 12 月 22 日；FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 18 日。本站來源檔日期原值也是 2026 年 12 月 18 日，但來源檔日期類型尚未核實。即使它與官方配信開始日同日，仍須作為另一筆日期保留。S1 官方作品頁列導演為ドラゴン西川，官方系列欄未列；本作的官方前作、後作尚無紀錄。官方標籤／レーベル為 S1 NO.1 STYLE。DVD 品番為 SNOS506，FANZA 品番為 snos00506。\n\nDVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00506)對應的配信版片長為 117 分鐘。兩版官方紀錄相差 3 分鐘；現有資料不能說明差異出自哪些內容。官方章節表尚無紀錄，不能依簡介自行劃分影片段落。"
+    },
+    {
+      "heading": "適合誰，以及資料的界線",
+      "body": "想按主管與部下的既有關係、出差住宿安排，以及部下告白後的婚外關係設定挑片，本作比單看「OL」或「親吻」等來源標籤更容易辨識。若主要想看社會人士上班與下班後的反差，可先查 SNOS-471；若不想選涉及婚外關係的設定，本作可能不合需求。來源標籤能提示題材，卻不能證明某種互動在影片中的呈現方式。FANZA 評價分數與評論尚無紀錄，無法據此判斷口碑。官方封面與同版本官方樣品圖的對照資料也尚無紀錄，封面還原度無從判斷。"
+    },
+    {
+      "heading": "官方連結與核對範圍",
+      "body": "可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS506)核對作品、發售日、DVD 版資料與導演；[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)可核對演員署名，頁面並列出其[官方 X 帳號](https://x.com/korokorococoroo)，本文不轉述貼文。配信資訊由上述 FANZA 配信版商品頁及[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)核對。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos506/)的網址取自 S1 官方作品頁購買連結；本次未開啟該商品頁，故不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=neyBCjjsur&cat=19)供核對原始標題、簡介及日期原值，並非片商官網。上述官方資料核對日為 2026 年 12 月 26 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2026 年 12 月 22 日是 S1 官方發售日；2026 年 12 月 18 日是 FANZA 官方配信開始日。本站來源檔也記 2026 年 12 月 18 日，但來源檔日期類型尚未核實，不能因同日就改稱為配信開始日。\n\n### 兩種片長代表什麼？\nDVD 版為 120 分鐘，配信版為 117 分鐘。這是各版本的官方片長紀錄，相差 3 分鐘；具體內容差異尚無紀錄。\n\n### 有評價或章節表可以參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。現階段可依公開簡介中的人物關係，與本站同演員作品的設定差異挑選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "812d802a5e2e8c58f0e051e0f598a5720d9fb9e4b193b33ffefd8483c2f6af86",
+    "response_sha256": "f25692fa5f800bb36a5993593e5c6224fa6d43d64e75e0ced107528ad72c0a58",
+    "research_input_sha256": "d9d3158c9ddd16cc11240c1193b71de628b37504a7d62e4dbf31f42b1eda0690",
+    "official_facts_sha256": "7cd6e07eea8d8d696706959ef0f487570a38bcd6a52916bc5f55eb66c5bab37b",
+    "official_listings_sha256": "88985febf3fec40959631b6f4858a8ec7d18433e5ef4d43dccf5337ade5ad581",
+    "related_source_ids": [
+      "SNOS-029",
+      "SNOS-471",
+      "SNOS-399",
+      "SNOS-360"
+    ]
+  }
+}
