@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "id": "SUJI-328",
+  "generated_at": "2026-12-26T15:47:56.963Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SUJI-328.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": null,
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由真宮しおり演出的站內作品，本作的設定有什麼可核對的差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 26 日核對的演員署名、片商、系列、官方日期與配信版片長。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=suji00328",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3OJbYk1wwaN&cat=19",
+      "supports": "提供的來源檔快照記載電車與非自願情境，以及來源檔日期；本次未開啟此頁。"
+    },
+    {
+      "url": "/works/t-3800077/",
+      "supports": "程式掃描到的已發布同演員評析；提供的標題以返鄉探親的人物關係辨認作品。"
+    }
+  ],
+  "angle_candidates": [
+    "以電車場景和非自願情境，對照同演員作品的人物關係設定。",
+    "分清官方發售、配信開始與來源檔三種日期。",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作來源簡介以電車中的非自願情境為核心；站內同演員作品另有以返鄉探親人物關係為辨識點的評析。讀者可先依情境界線與想看的故事前提取捨，不能由文案推論成片品質。",
+  "title_signals": [
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "美少女",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "電車場景與非自願情境",
+  "display_short_title": "電車情境選片",
+  "title": "電車情境與人物關係作品如何取捨",
+  "seo_title": "SUJI-328｜電車情境與同演員作品選片評析",
+  "social_title": "電車情境與同演員作品怎麼選",
+  "short_review": "小日向める、今田光與真宮しおり列於官方演員資料。來源簡介將電車中的非自願情境放在中心；若偏好返鄉探親的人物關係，可比較站內真宮しおり的另一篇已發布評析。",
+  "editorial_angle": "以公開設定辨認本作的非自願情境，並用站內同演員作品的已知標題線索提供選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員、片商、系列、日期與配信版片長。",
+      "supports": "作品身分及各項官方資料須按日期類型和版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的來源檔快照把電車中的侵害與恐懼列為設定。",
+      "supports": "本作適合與否，可由讀者是否接受非自願情境來判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "站內已發布評析的提供標題，以返鄉探親的人物關係辨認 T-3800077。",
+      "supports": "可比較兩作事前可辨認的設定重點；無法據此比較實際呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源簡介稱為片商官方簡介。",
+    "未推定人物年齡、導演、前後作、章節或影片中的實際呈現。",
+    "未補寫未提供的 DVD 連結、片長、評價與評論。"
+  ],
+  "decision_guide": {
+    "thesis": "先確認自己是否接受電車中的非自願情境；若想從返鄉探親的人物關係選片，可轉看站內同演員評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以電車場景和非自願情境建立作品前提。",
+      "官方資料列出三位演員與「制服●女狩り」系列。",
+      "目前沒有官方章節表可供定位特定段落。"
+    ],
+    "audience_for": [
+      "想先確認電車情境、演員署名及配信版資料，再決定是否選片的讀者。",
+      "想比較真宮しおり在不同公開設定中所處情境的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受非自願情境的讀者；來源簡介已明確以此為設定。",
+      "必須依官方章節表或已記錄的讀者評價選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與站內同演員作品的可核對設定差異是什麼？",
+      "三種日期各代表什麼？",
+      "目前有哪些版本、評價與章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定開始選",
+      "body": "SUJI-328 的官方演員署名為小日向める、今田光與真宮しおり；目前提供的資料沒有可核准沿用的繁中主名，因此本文使用已核對的日文署名。官方片商資料為姦乱者/妄想族，標籤／レーベル為姦乱者。來源簡介把電車中的侵害、恐懼與無法反抗設為核心，屬非自願情境。這能幫助讀者先確認題材界線，不能用宣傳敘述判定影片的實際呈現。片商官方簡介尚無紀錄；上述設定來自本站提供的來源檔快照，並非另行讀取的片商文案。"
+    },
+    {
+      "heading": "與同演員作品的差別",
+      "body": "本站已發布的同演員評析中，[T-3800077](/works/t-3800077/)的提供標題以返鄉探親的人物關係作為辨識點；本作可確認的重點則是電車場景與非自願情境。想從返鄉的人物關係挑片，可先讀前者；想確認本作的電車設定，則應先衡量自己是否接受其非自願前提。另可查[T-3800071](/works/t-3800071/)的系列企劃選片評析、[T-3800075](/works/t-3800075/)的到訪動機比較，以及[USBA-092](/works/usba-092/)對壓力來源的討論。這些連結均為程式掃描到的已發布同演員評析；提供的材料不足以進一步比較各片情節或指定它們為本作的前後作。"
+    },
+    {
+      "heading": "官方資料與版本",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 15 日，官方配信開始日為 2026 年 12 月 12 日。本站來源檔日期原值為 2026 年 12 月 15 日；來源檔日期類型尚未核實，即使與官方發售日同日，也須各自保留。FANZA 品番為 suji00328。配信版片長為 133 分鐘；DVD 與 Blu-ray 版片長尚無紀錄，沒有其他版本數字可供比較。官方系列列為「制服●女狩り」，但可確認的系列前後作尚無紀錄。導演尚無紀錄，官方章節表尚無紀錄，不能據此指定影片分段。"
+    },
+    {
+      "heading": "適合與不適合",
+      "body": "若你以電車場景和演員名單篩選作品，且能接受來源簡介明示的非自願情境，本作的公開前提足夠明確。若你希望人物關係以返鄉探親為起點，可先看[T-3800077](/works/t-3800077/)；若不接受侵害設定，本作便不適合。現有資料也無法回答具體段落如何安排，或觀看時的節奏與表現。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "提供的正版外連只有下列 FANZA 配信版商品頁；片商作品頁與 FANZA DVD 商品頁網址尚無紀錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=suji00328)：配信版片長為 133 分鐘。\n[本站來源頁](https://cc18.tv/player.php?uuid=3OJbYk1wwaN&cat=19)供核對來源檔，並非片商官網，本次未開啟該頁。官方日期、演員、系列與版本資料取自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026 年 12 月 26 日。FANZA 評價分數與評論尚無紀錄；女優官方 X 帳號尚無紀錄。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三項日期？\n2026 年 12 月 15 日是官方發售日，2026 年 12 月 12 日是官方配信開始日。本站來源檔也記 12 月 15 日，但來源檔日期類型尚未核實，不能把它改稱官方日期。\n\n### 可以比較不同版本片長嗎？\n目前只有配信版片長紀錄。DVD 與 Blu-ray 版片長尚無紀錄，因此無法計算版本差距。\n\n### 有評價或章節表可參考嗎？\nFANZA 評價分數與評論、官方章節表均尚無紀錄。現階段只能依已核對的作品資料與公開設定取捨。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "356cc0752658b9b71a51daf1d7161f6cb059d4c78372b094b3a771ea501857fe",
+    "response_sha256": "b53d958f6ff666c2b090db9fd88c60ddb33b86f8d9784c45569560ef9c89fb65",
+    "research_input_sha256": "893d6286758112fef70323cd53a59018bd7a4931d3e7c83f7a05a5af37797b68",
+    "official_facts_sha256": "19c72750ffc9b935bf58aaba666d330f1e39bee5943d43c4b022a1086ee09514",
+    "official_listings_sha256": "da803b8ea8ca899706cac394ebfcf8ad3c297fed56a40f702d24d0fb7b3f1159",
+    "related_source_ids": []
+  }
+}
