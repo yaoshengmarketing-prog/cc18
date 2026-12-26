@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIZD-572",
+  "review_sha256": "b90d5397f277c96c89a514a395a5a58c925df3a4555fa2c1198625ac241f4854",
+  "selected_thesis": "本作的可確認特色是多位演員共同構成、以生理反應為主題的精選輯；想追隨單一演員或明確人物關係，應先比較站內其他作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "不行",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "不行",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用公開設定比較多人精選與演員主題作品，避免把宣傳語當成實際觀看評價。",
+    "source_keywords": [
+      "不行",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱本作為以多位演員生理反應為重點的精選輯。",
+      "supports": "以主題挑選，而非預設有單一人物故事。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員、MOODYZ Best 與配信版資料。",
+      "supports": "作品身分、版本與日期的分別記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已有 MIZD-559 與 MIDA-785 的已發布評析。",
+      "supports": "多人精選與演員主題作品的選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將標題中的數量宣傳語當成已核實的影片段落數。",
+    "未推論畫面、演出、節奏、口碑或不同版本的內容差異。",
+    "未按番號推定官方前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}
