@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SUJI-328",
+  "review_sha256": "faec1a2545d53792ba4d50e0f094e04bda0ec8808c3e22116af132db621ffa23",
+  "selected_thesis": "本作來源簡介以電車中的非自願情境為核心；站內同演員作品另有以返鄉探親人物關係為辨識點的評析。讀者可先依情境界線與想看的故事前提取捨，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "美少女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美少女設定",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開設定辨認本作的非自願情境，並用站內同演員作品的已知標題線索提供選片取捨。",
+    "source_keywords": [
+      "美少女設定",
+      "高畫質",
+      "AV女優片",
+      "美少女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員、片商、系列、日期與配信版片長。",
+      "supports": "作品身分及各項官方資料須按日期類型和版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的來源檔快照把電車中的侵害與恐懼列為設定。",
+      "supports": "本作適合與否，可由讀者是否接受非自願情境來判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "站內已發布評析的提供標題，以返鄉探親的人物關係辨認 T-3800077。",
+      "supports": "可比較兩作事前可辨認的設定重點；無法據此比較實際呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介稱為片商官方簡介。",
+    "未推定人物年齡、導演、前後作、章節或影片中的實際呈現。",
+    "未補寫未提供的 DVD 連結、片長、評價與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}
