@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "PPPE-461",
+  "review_sha256": "52ae2da616ad2664df78bd9ab2867bf76b8fab78b2f112d93fb95c032309fa0c",
+  "selected_thesis": "本作的選片關鍵是體育集訓中，女經理原本負責管理部員，卻因部員對部長的不滿而遭遇非自願侵害；這與同演員其他作品的密會或誘惑設定有明確不同。",
+  "title_basis": {
+    "performer": "楪可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楪可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "體育強校集訓住宿的陰暗面",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楪可憐",
+    "presentation_feature": "體育強校集訓住宿的陰暗面",
+    "editorial_judgment": "從女經理的管理職責、部員對部長的不滿與非自願情境，對照同演員作品中不同的人物關係，協助讀者辨認題材界線。",
+    "source_keywords": [
+      "楪可憐",
+      "體育強校集訓住宿的陰暗面",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將女經理隨隊集訓、部長受傷及部員反感連成事件起點。",
+      "supports": "本作可依管理職責與部員衝突辨認，不必只依成人內容標籤挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明示女經理遭部員強行侵害並被威脅保持沉默。",
+      "supports": "適合與不適合的判斷須明確標示非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-905 的已提供來源快照以鄰居之間的婚外密會為起點。",
+      "supports": "兩作可按集訓中的權力衝突與婚外密會設定做選片區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長、兩種官方日期及 OPPAI 資料。",
+      "supports": "作品資訊可按日期類型與版本分開陳列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論角色年齡、演員經歷或影片實際呈現。",
+    "未將來源標題中的版本字樣當作官方商品版本。",
+    "未推定導演、官方系列、前後作、章節、口碑或實體版片長。",
+    "未把宣傳描述當作演出或製作品質評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}
