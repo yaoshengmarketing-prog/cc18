@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDNM-575",
+  "review_sha256": "195bf97c1e6e06f2f37b204f212ebd2dc5017625a41dc1fcaeb6cb4a90e3cd1c",
+  "selected_thesis": "SDNM-571 的公開設定從首次體驗女性專用風俗出發；本作來源文案則把最後一次拍攝的請求放在中心。這是事前可辨識的題材差異，不足以判斷成片品質。",
+  "title_basis": {
+    "performer": "渋谷月季",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "渋谷月季",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "居住在大阪的單親媽媽",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "渋谷月季",
+    "presentation_feature": "居住在大阪的單親媽媽",
+    "editorial_judgment": "以同演員作品的情境起點作比較，並分清不同日期與版本資料。",
+    "source_keywords": [
+      "渋谷月季",
+      "居住在大阪的單親媽媽",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介記錄大阪單親媽媽及最後一次拍攝的宣傳設定。",
+      "supports": "本作以最後請求作為公開文案的選片線索；不將文案視為人物真實經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 SDNM-571 來源快照以首次體驗女性專用風俗為情境起點。",
+      "supports": "兩部同演員作品可按首次體驗與最後請求的不同設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁與 FANZA 公開前端資料分別記錄作品欄位及配信欄位。",
+      "supports": "日期須按類型分列；官方頁版本與配信版各記錄 132 分鐘。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的懷孕說法當作已證實的演員個人事實。",
+    "不推定兩部作品屬於官方系列或互為前後作。",
+    "不描述未觀看的畫面、聲音、台詞或表演，也不推論封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}
