@@ -28,7 +28,7 @@ export const performerFields = {
   name_tw_market: '台灣市場中文主名', name_site_translation: '本站中文主名', aliases: '別名',
   debut: '出道日', debut_work: '出道作', agency: '經紀公司', official_x: '官方 X',
   official_ig: '官方 IG', official_blog: '官方部落格', birth_date: '生日', height_cm: '身高',
-  bust_cm: '胸圍', waist_cm: '腰圍', hip_cm: '臀圍', status: '活動狀態', status_date: '狀態日期',
+  bust_cm: '胸圍', waist_cm: '腰圍', hip_cm: '臀圍', cup: '罩杯', status: '活動狀態', status_date: '狀態日期',
   timeline: '本站作品年表', sources: '人物資料來源與核對日',
   exclusive_studio: '專屬片商', name_change: '改名紀錄',
 };
