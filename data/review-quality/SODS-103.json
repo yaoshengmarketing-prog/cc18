@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SODS-103",
+  "review_sha256": "8b1ff913cf6afb599a071eeac05d1d83bc04c67a292abcc1568ee4d73b359e97",
+  "selected_thesis": "本作的公開設定從製作部助理導演的工作身分與首次出演決定出發；同系列的 SDJS-388 則以人事部職員出演家庭情境劇為重點。讀者可依偏好的企劃起點選片，無須把共同系列名稱當成相同故事。",
+  "title_basis": {
+    "performer": "鶴崎くるみ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "鶴崎くるみ",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "SOD女子社員",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "鶴崎くるみ",
+    "presentation_feature": "SOD女子社員",
+    "editorial_judgment": "比較同系列作品的職員身分與故事起點，並分清三種日期紀錄及配信版本資料。",
+    "source_keywords": [
+      "鶴崎くるみ",
+      "SOD女子社員",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將製作部助理導演的工作、社群發文與首次出演決定串在一起。",
+      "supports": "本作的選片重點是幕後職員轉向出演的公開企劃設定，不據此判斷成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDJS-388 的來源快照寫明人事部職員首次出演家庭情境劇；兩作同屬「SOD女子社員」，演員不同。",
+      "supports": "可比較兩作的企劃起點，不能視為同一人的前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列發售日、配信開始日及配信版片長；來源檔另有日期原值。",
+      "supports": "三種日期紀錄須分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源中文標題中的譯名升為演員主要名稱。",
+    "未將來源簡介所述動機當成已核實的人物經歷。",
+    "未推定前作、後作、實體版片長、影片章節或觀眾評價。",
+    "未依公開文案推論畫面、演出或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

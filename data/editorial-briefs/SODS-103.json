@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "SODS-103",
+  "generated_at": "2026-12-26T13:46:06.398Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SODS-103.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "SOD女子社員",
+    "premise": "作品以「SOD女子社員」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「SOD女子社員」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "SOD女子社員",
+      "製作部",
+      "新進員工第一年",
+      "鶴崎久留美",
+      "19歲"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同屬「SOD女子社員」的作品中，本作與另一部職員首次出演的作品，選片重點有何不同？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對本作發售日、配信開始日、配信版片長、演員署名、導演、系列及品番；核對日為 2026 年 12 月 26 日。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=7CkDUUbgP3I&cat=19",
+      "supports": "本作來源檔的日期、簡介與系列關係；此頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=205LZJyIxc8&cat=19",
+      "supports": "SDJS-388 的來源快照：同屬「SOD女子社員」，以人事部職員首次出演家庭情境劇為設定。"
+    }
+  ],
+  "angle_candidates": [
+    "製作部助理導演決定首次出演，與同系列的職員劇情片有何差別",
+    "把發售、配信與來源檔日期分開，避免把同日紀錄視為同一欄位",
+    "紀錄片形式的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定從製作部助理導演的工作身分與首次出演決定出發；同系列的 SDJS-388 則以人事部職員出演家庭情境劇為重點。讀者可依偏好的企劃起點選片，無須把共同系列名稱當成相同故事。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "鶴崎くるみ",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "SOD女子社員",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "紀錄片形式",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "SODS-103 鶴崎くるみ｜製作部職員首次出演",
+  "display_short_title": "鶴崎くるみ的首次出演",
+  "title": "從幕後工作到首次出演：製作部設定怎麼選",
+  "seo_title": "SODS-103 鶴崎くるみ製作部首次出演選片評析",
+  "social_title": "鶴崎くるみ製作部首次出演｜SODS-103 選片評析",
+  "short_review": "來源簡介以製作部助理導演決定首次出演為主軸。若想看職員身分與出演決定如何連成企劃設定，本作比同系列的家庭情境劇更貼近這項需求。",
+  "editorial_angle": "比較同系列作品的職員身分與故事起點，並分清三種日期紀錄及配信版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將製作部助理導演的工作、社群發文與首次出演決定串在一起。",
+      "supports": "本作的選片重點是幕後職員轉向出演的公開企劃設定，不據此判斷成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDJS-388 的來源快照寫明人事部職員首次出演家庭情境劇；兩作同屬「SOD女子社員」，演員不同。",
+      "supports": "可比較兩作的企劃起點，不能視為同一人的前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列發售日、配信開始日及配信版片長；來源檔另有日期原值。",
+      "supports": "三種日期紀錄須分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源中文標題中的譯名升為演員主要名稱。",
+    "未將來源簡介所述動機當成已核實的人物經歷。",
+    "未推定前作、後作、實體版片長、影片章節或觀眾評價。",
+    "未依公開文案推論畫面、演出或成片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想看製作部職員決定首次出演的企劃起點，可先查本作；想看人事部職員進入家庭情境劇的設定，可比較 SDJS-388。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以製作部助理導演的工作身分與首次出演決定為主軸。",
+      "同系列的 SDJS-388 以人事部職員首次出演家庭情境劇為設定。"
+    ],
+    "audience_for": [
+      "想依職員的工作位置及首次出演設定挑選作品的讀者。",
+      "想比較「SOD女子社員」系列中不同企劃起點的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找家庭情境劇的讀者；已提供的 SDJS-388 來源快照更直接符合這項條件。",
+      "必須先取得官方章節表或觀眾評價才選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同系列的 SDJS-388 差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "目前有沒有其他同演員評析、章節表或評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "製作部職員的首次出演設定",
+      "body": "SODS-103 由 SODクリエイト推出，官方日文演員署名為鶴崎くるみ；目前沒有已核准的繁中顯示名，因此本文沿用此名。來源簡介把她在製作部擔任助理導演、透過個人社群發文，以及決定首次出演，連成作品的公開設定。簡介也說她尚未準備露臉。這些文字足以說明企劃從幕後工作轉向出演的切入點，不能據此認定她的實際經歷或影片呈現效果。片商官方簡介的獨立文字本次尚無紀錄，本文對設定的解讀以來源檔簡介為範圍。"
+    },
+    {
+      "heading": "同系列怎麼比較",
+      "body": "本作的官方系列為「SOD女子社員」，導演列為ゲンスイ水元。已提供的同系列 [SDJS-388 來源頁](https://cc18.tv/player.php?uuid=205LZJyIxc8&cat=19)記述另一位人事部職員首次出演家庭情境劇；本作則從製作部助理導演決定親自出演出發。兩者都使用職員身分，但一部的選片線索是幕後工作與首次出演的連結，另一部是職員進入家庭情境劇。想按工作身分與出演決定挑片，可先查本作；偏好有家庭故事前提的讀者，可比較 SDJS-388。這是來源設定的差異，並非成片品質比較。官方資料及本站已發布頁尚無足夠紀錄指定本作前作或後作；目前本站也沒有其他已發布的同演員評析頁。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 17 日、官方配信開始日為 2026 年 12 月 15 日。本站來源檔日期原值是 2026 年 12 月 15 日；雖與官方配信開始日相同，來源檔日期類型尚未核實，三筆紀錄仍各按原類型保留。FANZA 品番為 1sods00103，配信版片長為 245 分鐘。DVD 與 Blu-ray 版片長尚無紀錄，不能把配信版數字套用到實體版。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sods00103)可供核對配信版；本次提供的正版外連沒有片商作品頁或 FANZA DVD 商品頁，兩者網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=7CkDUUbgP3I&cat=19)供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "選片限制與資料出處",
+      "body": "若讀者想從製作部職員的立場理解這項首次出演企劃，公開簡介已有明確起點。若讀者要先按官方章節定位情境，目前官方章節表尚無紀錄；FANZA 評價分數與評論也尚無紀錄，不能由此判斷口碑。女優官方 X 帳號尚無紀錄。上述官方日期、配信版資料、演員署名、導演與系列由 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)核對，來源簡介與來源檔日期另依本站來源頁保留；本次核對日為 2026 年 12 月 26 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期紀錄？\n2026 年 12 月 17 日是官方發售日，12 月 15 日是官方配信開始日；來源檔也記 12 月 15 日，但來源檔日期類型尚未核實，不能因為同日就改稱配信開始日。\n\n### 和同系列作品怎麼選？\n本作的來源設定聚焦製作部助理導演決定首次出演；SDJS-388 的來源快照則聚焦人事部職員首次出演家庭情境劇。兩者由不同演員出演，不能當作同一人的連續作品。\n\n### 有其他同演員評析、官方章節或評價嗎？\n目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "cc0327c7bc0e1d9f8d211318022de181d9499f7308cd291629fbaf8465b85126",
+    "response_sha256": "43ae7f62f5fb73f4a4df01850bf05c3b4f0136fd5c0fe552eb6efd887d6fc6ff",
+    "research_input_sha256": "e8b32972ab2753d3f3f9b2f2ed52e3500cb20253f9132640207d767803392740",
+    "official_facts_sha256": "41fdef2f86a61e09ba08e77fee94351b6a855acd8d0e3ae20c26e8d12e09edb7",
+    "official_listings_sha256": "8294d574e8fd0849152be0ed11e3f03d03813a1e67d604101610796d73d97cdb",
+    "related_source_ids": [
+      "SDJS-392",
+      "SDJS-388",
+      "SDJS-389",
+      "SDJS-390",
+      "SDJS-382"
+    ]
+  }
+}
