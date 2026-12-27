@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-719",
+  "review_sha256": "eb4f1a0919eec98d01e981143e6b6183e864a2a9841a5af84d1d8f078e2f86cf",
+  "selected_thesis": "本作的公開資料以多種成人主題組成的頻道企劃作為辨識點；本站另外三部櫻空桃評析各有明確的人物關係起點，讀者可按想看的設定選擇。",
+  "title_basis": {
+    "performer": "櫻空桃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻空桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "DIGITAL",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "DIGITAL CHANNEL",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "櫻空桃",
+    "presentation_feature": "DIGITAL",
+    "editorial_judgment": "用公開設定區分多主題頻道企劃與同演員的關係劇，並釐清不同版本與日期。",
+    "source_keywords": [
+      "櫻空桃",
+      "DIGITAL",
+      "DIGITAL CHANNEL",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列演員桜空もも、導演イナバール及系列 DIGITAL CHANNEL。",
+      "supports": "支持本作身分與官方系列的說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照以六類內容介紹本作，包括主觀視角與不同成人主題；官方原題則宣稱系列時隔八年復活。",
+      "supports": "支持以多主題企劃作為選片切角，但不證明影片的實際分段或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 IPZZ-937、IPZZ-965、IPZZ-994 分別有門前照顧、家庭施壓、多年後重逢的公開設定。",
+      "supports": "支持同演員作品之間具體的人物關係比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商記錄 DVD 與 Blu-ray 各 140 分鐘；FANZA 公開前端資料記錄配信版 144 分鐘。",
+      "supports": "支持按版本分列片長及說明四分鐘差額。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方發售日為 2025-12-09；FANZA 官方配信開始日為 2025-12-05；來源檔日期為 2025-12-05。",
+      "supports": "支持三項日期分列，且來源檔日期的類型仍須標為尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把「時隔八年復活」的宣傳說法延伸為已核對的系列沿革。",
+    "不由六類內容推定影片章節、出現順序或觀看節奏。",
+    "不以不同版本的片長差額推定內容差異。",
+    "不依番號指定官方前作或後作，不推論演出品質與口碑。",
+    "未取得同版本官方樣品圖對照，不評斷封面與正片畫面的差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
