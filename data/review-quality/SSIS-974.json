@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-974",
+  "review_sha256": "4c198a6b55f9f7f08decd003f4405a121ca5da0c2e2d27f1287e441380110936",
+  "selected_thesis": "本作的公開設定以多種成人道具為辨識重點；想按明確企劃挑選葵司作品，可與強調人物關係或接觸範圍的站內作品分開看。",
+  "title_basis": {
+    "performer": "葵司",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵司",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵司",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開簡介中的道具企劃，對照葵司其他已發布評析的具體設定，協助讀者按題材選片。",
+    "source_keywords": [
+      "葵司",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出拍攝棚內大量成人道具，並區分熟悉與陌生的道具。",
+      "supports": "本作可按道具企劃辨認，不能由宣傳描述推論實際呈現品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-337、SSNI-645 與 SSNI-940 的來源簡介，分別強調自身技巧、上司妻子的關係及接觸範圍。",
+      "supports": "三部同演員作品與本作的企劃起點不同，可供讀者按需求取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期類型與版本片長應分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁未列系列；已提供資料沒有官方章節表及 FANZA 評價。",
+      "supports": "不能指定系列前後作、影片分段或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳用語寫成演員經歷或影片品質判斷。",
+    "未推測官方系列、前後作、章節、評價或不同版本的內容差異。",
+    "未描述未經觀看核實的畫面、聲音、台詞或演出感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
