@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ROE-589",
+  "review_sha256": "797876e93767c064401839dd87001c09a809e5015b8b80e37e1d0297d7486d35",
+  "selected_thesis": "本作的選片關鍵是葵百合香所飾人物在發現丈夫出軌後，與兒子的友人約定保密；相較之下，本站另兩部同演員作品分別以雙人企劃和服裝主題供讀者辨識。",
+  "title_basis": {
+    "performer": "葵百合香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵百合香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "絕對",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "サレ妻の休日、女性用風俗に現れた息子の友人に溺れる密会逢瀬。",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵百合香",
+    "presentation_feature": "絕對",
+    "editorial_judgment": "比較同演員已發布作品的公開設定，說明保密約定、雙人企劃與服裝主題各自提供什麼選片依據。",
+    "source_keywords": [
+      "葵百合香",
+      "絕對",
+      "サレ妻の休日、女性用風俗に現れた息子の友人に溺れる密会逢瀬。",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明丈夫出軌、女用風俗服務、兒子的友人及保密約定。",
+      "supports": "以人物關係和秘密約定作為本作的選片重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CEAD-763 的來源資料快照列出七組女性的雙人企劃。",
+      "supports": "與本作的單一人物關係前提作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SYKH-200 的來源資料快照以長靴與緊身衣描述精選主題。",
+      "supports": "說明偏好服裝主題的讀者有另一種選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 和配信版本。",
+      "supports": "分開呈現發售、配信日期及各版片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論影片的演出、畫面、聲音或情節分段。",
+    "不將不同版本的片長差異解讀為具體內容差異。",
+    "不將同演員作品稱為本作前作、後作或同系列作品。",
+    "不根據宣傳文字判斷成片品質或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
