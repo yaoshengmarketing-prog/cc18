@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
 import path from 'node:path';
 
 const source = await readFile(new URL('../scripts/editorial/local-codex-bootstrap.mjs', import.meta.url), 'utf8');
@@ -31,4 +32,57 @@ test('falls back to npm bundled with node and pins npm@11.6.2', () => {
 
 test('returns null when nothing is available', () => {
   assert.equal(resolvePackageManager({...win, env, exists: () => false}), null);
+});
+
+const cacheBlock = source.match(/\/\/ <dependency-cache>([\s\S]*?)\/\/ <\/dependency-cache>/u)[1];
+const cacheModule = `import {existsSync, lstatSync, readFileSync, renameSync, statSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
+import {join} from 'node:path';
+${cacheBlock}
+export {dependencyCacheProblem, publishDependencyCache};`;
+const {dependencyCacheProblem, publishDependencyCache} = await import(`data:text/javascript;base64,${Buffer.from(cacheModule).toString('base64')}`);
+
+test('detects incomplete dependencies and replaces only the owned, unhealthy cache', async (t) => {
+  const parent = await mkdtemp(path.join(tmpdir(), 'cc18-cache-test-'));
+  t.after(() => rm(parent, {recursive: true, force: true}));
+  const live = path.join(parent, 'live');
+  const staged = path.join(parent, 'staged');
+  const retired = path.join(parent, 'retired');
+  const expected = {vite: '8.2.2', cheerio: '1.2.0'};
+  const lockHash = 'test-lock';
+  async function put(root, file, contents) {
+    const target = path.join(root, file);
+    await mkdir(path.dirname(target), {recursive: true});
+    await writeFile(target, contents);
+  }
+  async function fixture(root) {
+    await put(root, '.cc18-owner.json', JSON.stringify({lock_sha256: lockHash}));
+    for (const [name, version] of Object.entries(expected)) {
+      await put(root, `node_modules/${name}/package.json`, JSON.stringify({version, main: 'index.js'}));
+    }
+    await put(root, 'node_modules/cheerio/index.js', '');
+    await put(root, 'node_modules/miniflare/index.js', '');
+    await put(root, 'node_modules/workerd/index.js', 'exports.default = process.execPath;');
+    await put(root, 'node_modules/vite/dist/client/client.mjs', 'export {};');
+  }
+
+  assert.equal(dependencyCacheProblem(live, lockHash, expected), 'cache missing');
+  await fixture(live);
+  await fixture(staged);
+  assert.equal(dependencyCacheProblem(live, lockHash, expected), null);
+  assert.throws(() => publishDependencyCache(staged, live, retired, 'foreign-lock', expected), /ownership mismatch/);
+
+  await put(live, 'node_modules/workerd/index.js', 'exports.default = "./missing-workerd";');
+  assert.match(dependencyCacheProblem(live, lockHash, expected), /runtime probe failed.*\bENOENT\b/su);
+  await rm(path.join(live, 'node_modules/cheerio/index.js'));
+  assert.match(dependencyCacheProblem(live, lockHash, expected), /runtime probe failed.*cheerio/su);
+  await rm(path.join(live, 'node_modules/vite/dist/client/client.mjs'));
+  assert.match(dependencyCacheProblem(live, lockHash, expected), /client\.mjs: ENOENT/u);
+
+  publishDependencyCache(staged, live, retired, lockHash, expected);
+  assert.equal(dependencyCacheProblem(live, lockHash, expected), null);
+  assert.match(dependencyCacheProblem(retired, lockHash, expected), /client\.mjs: ENOENT/u);
+  await fixture(staged);
+  publishDependencyCache(staged, live, retired, lockHash, expected);
+  assert.equal(dependencyCacheProblem(staged, lockHash, expected), null);
 });

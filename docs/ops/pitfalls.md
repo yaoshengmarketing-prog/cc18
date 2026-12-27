@@ -451,6 +451,13 @@
 - **現在怎麼擋：** `tests/body-runtime-alignment.test.mjs` 依文字位置略過明載的實體版片長和版本差額，繼續核對同句出現的配信版片長。迴歸案例同時驗證正確寫法會通過，以及把其他數字誤寫成配信版片長仍會被擋。
 - **還缺什麼：** 2026-12-07 的快照保留在 OldFix 的 `round-snapshots`，當時轉入人工池的草稿待人工複核。
 
+### 62. 本機 Editorial 快取版本相符但缺少執行檔（2026-12-27）
+
+- **發生什麼** hourly 自 01:40 起在 Wrangler D1 載入 Miniflare 時失敗。相同快取也缺 Vite 的 `client.mjs`，完整驗證因此無法建置。
+- **根本原因** 快取保留了擁有者標記和套件 manifest，卻缺少 `workerd.exe` 和其他執行所需檔案。Bootstrap 只核對三個 manifest 的版本，於是每輪都重用損毀的快取。
+- **現在怎麼擋** `local-codex-bootstrap.mjs` 在重用前檢查 Vite 的 client 檔、載入 Cheerio 和 Miniflare，並執行 `workerd --version`。損毀時先在暫存目錄安裝並驗證，再交替快取。`--preflight` 則回傳 exit 2 與具體原因。迴歸案例收在 `tests/local-codex-bootstrap-package-manager.test.mjs`。
+- **還缺什麼** 快取的目錄修改時間為 00:56。現有紀錄無法確認是哪個程序移除了檔案。維修紀錄位於 `cc18-ops/briefs/fix-20261227-editorial-deps-DONE.md`。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
