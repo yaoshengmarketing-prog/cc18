@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-260",
+  "generated_at": "2026-12-27T08:46:01.449Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NHDTC-260.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "中出",
+    "premise": "作品以「中出」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「中出」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "中出",
+      "不倫"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "人妻・主婦"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "公開資料能否說明，本作為何把桌球俱樂部的練習設定，放在私下往來之外？",
+  "research_sources": [
+    {
+      "url": "https://www.naturalhigh.co.jp/all/nhdtc-260/",
+      "supports": "核對品番、官方發售日、既有官方頁版本片長、片商與導演；官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對 FANZA 品番、官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=qtXchxQAC2U&cat=19",
+      "supports": "來源檔快照提供日期原值、桌球俱樂部設定與來源標籤；本次未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從私下密會轉到俱樂部練習，說明公開場合如何改變選片重點。",
+    "分清官方頁與配信版的片長，以及三種日期紀錄。",
+    "人妻・主婦的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介把私下往來與俱樂部練習作出區別：後者加入教練指導、其他人在場及難以拒絕要求的壓力。想找明確場地與權力關係設定的讀者，可據此辨認本作；公開資料不足以評斷成片呈現。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "中出",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "人妻・主婦",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "桌球俱樂部練習中的越界指導",
+  "display_short_title": "桌球俱樂部的越界指導",
+  "title": "從私下往來轉向俱樂部練習",
+  "seo_title": "NHDTC-260｜桌球俱樂部越界指導選片評析",
+  "social_title": "NHDTC-260｜俱樂部練習中的越界關係",
+  "short_review": "來源簡介的辨識點，是教練把原本私下的關係帶進桌球俱樂部練習。選片時應留意其中難以拒絕的壓力；演員署名、評價與官方章節表目前尚無紀錄。",
+  "editorial_angle": "以私下往來和公開練習的設定差異，協助讀者判斷是否接受教練利用指導關係越界的題材。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先提私下密會，再提教練於俱樂部活動中提出要求。",
+      "supports": "本作的場地變化與教練、人妻之間的壓力，是可核對的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品頁列發售日、片長與導演；系列欄未列。",
+      "supports": "官方發售日、既有官方頁版本片長及導演可分別記錄，不能自行建立系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料須與官方頁的版本紀錄分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、日文署名、人物經歷或官方女優帳號。",
+    "未將來源簡介當成已核對的官方簡介全文，也未推論影片的實際段落或呈現品質。",
+    "未從番號推定系列、前作或後作。",
+    "未推測兩種版本的內容差異、FANZA 口碑或封面還原度；同版本官方樣品圖尚無紀錄。"
+  ],
+  "decision_guide": {
+    "thesis": "若想找俱樂部練習與教練指導關係交織的不倫設定，可先查本作；若不接受利用指導關係施壓的情境，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介把私下往來轉入桌球俱樂部練習，並設定其他人在場。",
+      "教練提出要求而人妻難以拒絕，是這段公開設定的關係壓力。"
+    ],
+    "audience_for": [
+      "想以桌球俱樂部場地及教練、人妻的關係設定挑片的讀者。",
+      "想先核對發售、配信日期與不同版本片長的讀者。"
+    ],
+    "audience_not_for": [
+      "不接受教練利用指導關係施壓、或不倫題材的讀者。",
+      "必須先有官方章節表或 FANZA 評價才決定的讀者；這些資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "私下往來與俱樂部練習的設定差在哪裡？",
+      "三種日期紀錄和兩種版本片長該怎麼看？",
+      "目前有同演員評析、官方章節表或 FANZA 評價嗎？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "為何把關係帶進俱樂部練習？",
+      "body": "NHDTC-260 是 Natural High 的作品。來源簡介先設定桌球教練與已婚女子私下往來，再寫教練不滿足於私下見面，轉而在俱樂部活動中提出要求。兩種場合的差別，是後者加入指導關係與其他人在場的壓力；這能回答選片問題：想找場地和人物關係同時推動衝突的讀者，可辨認本作的設定。簡介也寫到人妻因迷戀教練而難以拒絕，本文將這視為文案中的越界與施壓情境，不把它美化成雙方毫無顧慮的互動。"
+    },
+    {
+      "heading": "人物、設定與比較範圍",
+      "body": "本次來源檔與已核對的官方資料均未列演員署名，人物主要名稱及官方日文名尚無紀錄，不能從標題替角色補上演員姓名。片商官方作品頁列導演為トレンディ山口；官方系列欄未列，標籤／レーベル尚無紀錄。官方資料與本站已發布頁可核對的前作、後作尚無紀錄，不能按品番推算。官方作品頁的簡介全文本次尚無紀錄，因此設定判讀取自來源簡介：它明確區分私下見面與俱樂部練習，並以教練借指導提出要求作為轉折。來源的『不倫』『人妻・主婦』標籤指出關係類型，卻沒有交代這個場合變化；只看標籤會漏掉本作較具辨識力的設定。目前本站沒有其他已發布的同演員評析頁，也沒有可核對材料支持與同系列或同片商其他作品作具體對照。"
+    },
+    {
+      "heading": "日期與版本怎麼核對",
+      "body": "[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-260/)列官方發售日為 2026 年 12 月 17 日，品番 NHDTC-260。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 17 日，品番 1nhdtc00260。本站來源檔日期原值亦為 2026 年 12 月 17 日；即使三者同日，仍是各自獨立的紀錄，來源檔日期類型尚未核實。\n既有官方頁資料記錄的版本片長為 160 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00260)對應的配信版片長為 165 分鐘。\n兩項版本紀錄相差 5 分鐘；現有資料無法說明差異來自哪些內容，挑選時應按版本對照，不把一個數字改寫成另一版本的片長。"
+    },
+    {
+      "heading": "適合誰，以及正版資料從哪裡看",
+      "body": "想找桌球俱樂部練習、不倫關係及教練越界設定的讀者，可由來源簡介確認本作是否符合需求。不想看指導關係被用來施壓的讀者，則有明確理由避開。若選片必須依官方章節定位情境，官方章節表尚無紀錄；FANZA 評價分數與評論也尚無紀錄，不能據此判斷口碑。官方女優 X 帳號尚無紀錄。正版資料入口為上方的 Natural High 官方作品頁與 FANZA 配信版商品頁；本次沒有提供 DVD 商品頁網址，不另列 DVD 入口。[本站來源頁](https://cc18.tv/player.php?uuid=qtXchxQAC2U&cat=19)供核對來源檔，並非片商官網。本次資料核對日為 2026 年 12 月 27 日：官方發售日、官方頁片長、導演及系列欄取自片商作品頁；配信開始日與配信版片長取自 FANZA 公開前端資料；來源檔日期與設定簡介另行保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 三個日期相同，可以合稱發售日嗎？\n不可以。2026 年 12 月 17 日分別是片商官方發售日、FANZA 官方配信開始日，以及本站來源檔的日期原值；來源檔日期類型尚未核實。\n\n### 為何會看到兩個片長？\n既有官方頁資料記錄的版本片長為 160 分鐘。\n配信版片長為 165 分鐘。兩者相差 5 分鐘，但目前沒有足夠資料指出內容差在哪裡。\n\n### 有同演員作品、章節或評價可參考嗎？\n目前本站沒有其他已發布的同演員評析頁；演員署名、官方章節表，以及 FANZA 評價分數與評論均尚無紀錄。現階段較能支持選片判斷的，是來源簡介所述的場地變化與人物關係。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c0fddb83becf5311ddca616c0747ea22d42d3c0c279e57fc9b9a1016c3fb5d75",
+    "response_sha256": "034d335e82dd8dd2a1b39978456845ab33082ea610065807446fa47055bbe32f",
+    "research_input_sha256": "ce9c86b5c57d9735562a32c4b83979ee571ac107c0097f09ed22e727d5f57667",
+    "official_facts_sha256": "0d9fc9f5d999b91cd7476fcbc0ba36913dc1dd2e17965f04521b962bec5ddb0d",
+    "official_listings_sha256": "8077416538324d4a354a485acf0e57089dadd59b0b9f7fbbdb7410bb4a478309",
+    "related_source_ids": []
+  }
+}
