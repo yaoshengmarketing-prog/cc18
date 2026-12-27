@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-581",
+  "review_sha256": "55a29ffdb56dcc87276590f919650bb676d5b71d52f9fc9e19b1ae1bf01de8b5",
+  "selected_thesis": "本作的可辨識之處，是公開簡介把葵司走訪三名 M 男住處，並為三人安排不同情境；選片時可用這項設定與她的道具或關係題材作品區分。",
+  "title_basis": {
+    "performer": "葵司",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵司",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵司",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以三名對象各自的設定作為選片線索，並對照葵司其他已發布評析的企劃重點。",
+    "source_keywords": [
+      "葵司",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方原題與本站來源簡介都以一日走訪三名 M 男住處為企劃前提。",
+      "supports": "本作的主要選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介分別描述年長姊姊照顧一名 M 男、按摩一名已婚 M 男，以及走訪一名大叔 M 男。",
+      "supports": "三名對象有不同的公開情境設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SSIS-974 評析以熟悉與陌生道具並列為重點，SSNI-645 則以上司妻子關係為起點。",
+      "supports": "同演員作品可按企劃設定與人物關係作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料列導演真咲南朋、系列「M男クンのお宅に●●が緊急突撃！」，並列 DVD 與 Blu-ray 版本資料。",
+      "supports": "官方署名、系列及實體版本資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長；評價分數、評論與官方章節表尚無紀錄。",
+      "supports": "區分版本資料與尚不能回答的選片問題。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把標題中的次數當成已觀察到的結果。",
+    "不推論三種設定在影片中的排列、篇幅或呈現品質。",
+    "不將同演員的其他作品稱為本系列前作或後作。",
+    "不推測 FANZA 評價、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
