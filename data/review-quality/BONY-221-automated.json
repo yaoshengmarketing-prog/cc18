@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "BONY-221",
+  "checked_at": "2026-12-27T13:58:20.801Z",
+  "review_sha256": "37853144a0ed5f9d7f8e0edb8c48d288c2a1f8f645297557e93dedcf76e4a07f",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "BONY-221 由ボニータ/妄想族推出，官方日文演員署名為里美百音。來源簡介把她設定為剛搬入公寓的新婚住戶，丈夫因出差暫時不在。自治會對外說自己管理垃圾場、促進住戶交流，文案接著交代它掌握住戶資訊，並企圖以公寓內的規則控制女性住戶。因此，自治會不是單純交代場景的鄰里組織，而是本"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}
