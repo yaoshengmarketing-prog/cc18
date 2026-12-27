@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "GUN-791",
+  "review_sha256": "d5a84107f7c8f5fe3dcb522f6fbc1b4771316781fa26e6ccfb6f3088dba42937",
+  "selected_thesis": "本作來源簡介以五位演員、穿過的鞋履與足部氣味為選片線索；冬愛琴音另兩部已發布評析分別指向單一演員的深喉題材與婚約背叛故事，適合依題材而非共同演員名單作選擇。",
+  "title_basis": {
+    "performer": "吉澤友貴、冬愛琴音、宮城理惠、小坂日葵、南日菜乃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "吉澤友貴",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "越臭越可愛",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "冬愛琴音",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "宮城理惠",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "吉澤友貴",
+    "presentation_feature": "越臭越可愛",
+    "editorial_judgment": "以公開簡介辨別多人戀物主題與同演員其他作品的設定差異，並清楚保留官方資料缺口。",
+    "source_keywords": [
+      "吉澤友貴",
+      "越臭越可愛",
+      "冬愛琴音",
+      "宮城理惠"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介列出五位演員與長靴、高跟鞋、長筒靴、夾腳拖等鞋款，主題集中於鞋履氣味與足部。",
+      "supports": "本作的選片線索是多人參與的鞋履與足部主題。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 NEO-959 與 NACT-187 關聯資料均標示同演員；兩作簡介分別以深喉題材及婚約背叛故事為主。",
+      "supports": "可比較共同演員之下的具體設定差異，不推論作品品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026 年 12 月 27 日的官方資料摘要未取得官方日期、片長、導演、系列、章節或 FANZA 評價；來源檔日期為 2026 年 12 月 17 日，類型未核實。",
+      "supports": "各項缺口須分別標示，不能把來源檔日期改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的譯名當作官方日文原題或核准人物別名。",
+    "未把來源列出的系列關係認定為已核實的官方系列，也未推定前作或後作。",
+    "未推測官方發售日、配信開始日、各版片長、評價、章節或影片實際呈現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
