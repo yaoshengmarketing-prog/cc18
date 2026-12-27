@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ABF-409",
+  "review_sha256": "c61d4c8242e9bc5d4255c06c8fba9c715dab3e0ee142d17e8fb5a0dbf261ba6c",
+  "selected_thesis": "本作的選片關鍵是來源簡介中的電影院工作地點、突擊造訪與不能出聲的限制；它與河合明日菜其他已發布評析所述的挑戰、潤滑液及按摩企劃，差在情境如何開始。",
+  "title_basis": {
+    "performer": "河合明日菜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河合明日菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在工作地點的電影院裡",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "職場の映画館で周りにバレないように声も出せず何度もイカされた",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河合明日菜",
+    "presentation_feature": "在工作地點的電影院裡",
+    "editorial_judgment": "以工作場所的安靜限制為核心，比較河合明日菜其他企劃的不同起點；只依公開簡介作選片判斷。",
+    "source_keywords": [
+      "河合明日菜",
+      "在工作地點的電影院裡",
+      "職場の映画館で周りにバレないように声も出せず何度もイカされた",
+      "角色扮演"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫河合明日菜在電影院打工，拍攝團隊突然到訪，情境受周圍有人與不能出聲所限制。",
+      "supports": "本作以工作地點和安靜限制建立選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述她表示拒絕，並使用強迫情境的敘述。",
+      "supports": "選片提醒須明確指出非自願設定，不能將其寫成雙方自願互動。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ABF-401、ABF-393 與 ABF-385 的來源簡介分別以十分鐘挑戰、潤滑液及按摩服務為企劃起點。",
+      "supports": "同演員作品可依企劃前提作具體比較，不推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次官方資料摘要未取得官方日期、各版本片長、導演、官方系列、評價或章節表。",
+      "supports": "這些欄位須標示尚無紀錄，不能以來源檔日期或相近番號補值。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把 2026 年 12 月 17 日改稱官方發售日或配信開始日。",
+    "未從來源系列名稱推定官方系列或前後作。",
+    "未推測各版本片長、影片分段、實際演出或 FANZA 口碑。",
+    "未將來源簡介的宣傳身分當作已核實的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
