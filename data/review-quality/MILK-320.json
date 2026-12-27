@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MILK-320",
+  "review_sha256": "3f0ed1fea0c848978db326de67689f09539524afee1a8a5cb1741253b8804ba2",
+  "selected_thesis": "本作從社群徵求借宿的貼文開始，重點是屋主原有期待與借宿者主動表態之間的轉折；HMN-931 則從租屋負擔與隱瞞身分入住合租屋開始。想按人物如何進入住處挑片，這項差異比共同的住處場景更有用。",
+  "title_basis": {
+    "performer": "椿莉香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椿莉香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被這個距離感完全崩壞",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椿莉香",
+    "presentation_feature": "被這個距離感完全崩壞",
+    "editorial_judgment": "以借宿起因和人物預期作為選片線索，對照同演員另一部合租屋設定；僅依公開簡介判斷題材差異。",
+    "source_keywords": [
+      "椿莉香",
+      "被這個距離感完全崩壞",
+      "辣妹風格",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介從社群徵求借宿的貼文開始，屋主隨即回覆並讓對方借宿。",
+      "supports": "社群貼文與臨時借宿是本作可核對的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述屋主原有期待，以及借宿者出乎其預期的主動表態。",
+      "supports": "可將雙方預期的轉折作為選片角度，不據此評斷成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-931 的來源簡介以租屋負擔、女裝身分與入住女性專用合租屋為前提。",
+      "supports": "兩部作品進入住處的理由與人物關係不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員日文名、兩種官方日期與配信版片長。",
+      "supports": "身分、日期及版本資料可以分別標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測導演、官方系列、前後作或影片章節。",
+    "未把宣傳文案寫成觀看心得，也未推論演員私生活或成片品質。",
+    "未推測 DVD 片長、FANZA 評價或封面與正片的相似程度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
