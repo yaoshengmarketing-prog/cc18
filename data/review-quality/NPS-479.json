@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NPS-479",
+  "review_sha256": "61d40fbbe22593423e99856c13126a5198dc14f77b050a051e100fa51664f33e",
+  "selected_thesis": "「搭訕」只指出題材分類；來源標題提出的百萬獎金與姊弟角色對抗，才是目前可辨識的選片前提。公開資料不足以判斷規則在影片中如何呈現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "認真搭訕",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ガチナンパ！（ピーターズ）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "認真搭訕",
+    "presentation_feature": "ガチナンパ！（ピーターズ）",
+    "editorial_judgment": "以來源標題和標籤的資訊差異回答選片問題，並把尚未核實的官方欄位清楚留白。",
+    "source_keywords": [
+      "認真搭訕",
+      "ガチナンパ！（ピーターズ）",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題提出百萬獎金、姊弟角色與雙方不同的獲勝條件。",
+      "supports": "可將競賽規則視為公開文案中比一般題材標籤更具體的選片前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「搭訕」，來源簡介則延續姊弟角色的成人情境。",
+      "supports": "「搭訕」有助於辨識題材，卻未交代標題中的獎金與輸贏條件。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄片商為ピーターズ、日期為 2026 年 12 月 15 日，未記錄演員。",
+      "supports": "片商可按來源檔標示；日期須保留為類型未核實的來源檔日期，人物姓名不能補寫。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、日文原題或人物經歷。",
+    "未將來源系列名稱當作已核實的官方系列或作品原題。",
+    "未推定前後作、實際競賽結果或成片品質。",
+    "未補寫官方日期、版本片長、評價或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
