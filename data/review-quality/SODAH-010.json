@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SODAH-010",
+  "review_sha256": "ce49260a36ac1c5675b9d74635dd8d23ae127483c1e937d71119268ecfd91ac9",
+  "selected_thesis": "本作的選片線索是兩段關係的起點不同：鳳美優是原本親近的青梅竹馬，中森ななみ則以轉學生身分主動接近主角；來源簡介把兩人的競爭寫成故事主軸。",
+  "title_basis": {
+    "performer": "鳳美優、中森ななみ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "鳳美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "奪い合い",
+        "source_field": "series"
+      },
+      {
+        "type": "performer",
+        "value": "中森ななみ",
+        "source_field": "actress"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "鳳美優",
+    "presentation_feature": "奪い合い",
+    "editorial_judgment": "比較青梅竹馬與轉學生各自的關係起點，說明三角關係設定對選片的意義。",
+    "source_keywords": [
+      "鳳美優",
+      "奪い合い",
+      "中森ななみ",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫鳳美優是青梅竹馬，中森ななみ是主動接近主角的轉學生。",
+      "supports": "兩段關係的起點不同，可作為本作最具體的選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄電影約會、鳳美優因嫉妒告白，以及兩人關係繼續交錯。",
+      "supports": "公開文案以關係變化推動三角關係，適合偏好此類故事前提的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分別列出發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型區分，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果沒有其他同演員作品。",
+      "supports": "目前無法以本站其他同演員評析作跨作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推定 DVD 版片長、系列前後作或官方章節安排。",
+    "未依公開文案推論影片品質、實際演出或觀看節奏。",
+    "缺少同版本官方樣品圖，未評斷封面與正片公開畫面的相似度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
