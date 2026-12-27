@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "TLDC-074",
+  "review_sha256": "3c984282244d857eb89570be035cec0e1b0fb331b3ea968fc79c9661298ba23e",
+  "selected_thesis": "來源簡介比題材標籤多交代了服裝設定，但其中關於拍攝方式與購買急迫性的說法未獲證實；選片可依公開設定與已核對的版本資料判斷。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "青年專門男士水療",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "青年專門男士水療",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "把來源簡介中的具體服裝設定與未經證實的宣傳主張分開，讓讀者依可核對資料選片。",
+    "source_keywords": [
+      "青年專門男士水療",
+      "素人企劃",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述男士水療服務，並宣稱服裝為真品、校徽已拆除。",
+      "supports": "可說明服裝是本作的宣傳重點；不能據此確認穿著者身分或拍攝方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列片商 BOTAN、導演二代目モヒカル組、系列「ハメハメ/青」及配信版 78 分鐘。",
+      "supports": "可交代官方署名與版本資料，不能推定系列情節或影片呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日及配信開始日均為 2027 年 1 月 1 日；來源檔日期為 2026 年 12 月 15 日。",
+      "supports": "三項日期須分別標明類型，來源檔日期類型尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源文案中的拍攝方式、回收風險或催促購買說法當成已證實事件。",
+    "不推定演員身分、年齡、影片內容、前後作或評價。",
+    "封面與同版本官方樣品圖的對照尚無紀錄，不評論封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
