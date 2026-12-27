@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-408",
+  "review_sha256": "d1b441c0ce6ac94c1652b0a90e5c4972041f6684a91a95ac5792a5cf4f6fe1d2",
+  "selected_thesis": "本作公開文案集中呈現希望みう的身形主題；若更在意素顏與親吻的設定，可對照本站的 SNOS-349。",
+  "title_basis": {
+    "performer": "希望みう",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希望みう",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "特大號新人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希望みう",
+    "presentation_feature": "特大號新人",
+    "editorial_judgment": "用同演員兩部作品的公開設定回答選片問題，並分開核對三種日期紀錄與各版本片長。",
+    "source_keywords": [
+      "希望みう",
+      "特大號新人",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品標題與本站來源簡介都將身形置於本作宣傳重點。",
+      "supports": "本作可按身形主題辨識，但宣傳用語不足以評斷實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SNOS-349 評析及其來源簡介以素顏、親吻與自然狀態為線索。",
+      "supports": "同演員兩部作品可依公開設定作出具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列 DVD、Blu-ray 資料；FANZA 公開前端資料另列配信日期與片長。",
+      "supports": "日期與片長應按來源、類型和版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源中文標題中的「希望美羽」升為核准的繁中主名。",
+    "未推論官方系列、前後作、影片章節、觀看感受或版本內容差異。",
+    "未引用尚無紀錄的 FANZA 評分與評論，也未引用未開啟的 DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
