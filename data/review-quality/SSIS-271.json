@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-271",
+  "review_sha256": "c09a73c437d230cf0906d7f168bc168191e8aa5faf09eef58cb7058ecbfa879e",
+  "selected_thesis": "本作公開簡介把約定、飯店與退房期限連成同一設定；想按單一關係與場景挑片，可與葵司的多情境或既有人物關係作品區分。",
+  "title_basis": {
+    "performer": "葵司",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵司",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "窈窕",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵司",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較同演員作品的關係起點與場景安排，協助讀者按公開設定選片。",
+    "source_keywords": [
+      "葵司",
+      "高畫質",
+      "AV女優片",
+      "窈窕"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出入住飯店及退房前的款待。",
+      "supports": "本作的選片重點是限定一天的約定與固定飯店場景。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-581 的來源簡介列出三個住處與三種對象情境。",
+      "supports": "可與本作的單一飯店約定比較場景安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSNI-645 的來源簡介以憧憬上司妻子作為人物關係起點。",
+      "supports": "可比較既有人物關係與本作臨時約定的差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料分別記錄實體版及配信版資訊。",
+      "supports": "日期與片長須依來源類型、商品版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的最高級款待當成成片品質評價。",
+    "未推定影片章節、前後作或實際演出細節。",
+    "未引用本次未開啟的 DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}
