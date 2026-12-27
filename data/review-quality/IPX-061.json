@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "IPX-061",
+  "review_sha256": "b0ed5e824cf89c1e472e2218766d2d2a1db55edd77b24c2ceab56850730d97aa",
+  "selected_thesis": "本作以賽車女郎服裝和賽事關係人作為選片線索；若想看明確的職場權力關係或舊識重逢，本站另有設定更直接的櫻空桃作品。",
+  "title_basis": {
+    "performer": "櫻空桃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻空桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "G奶賽車皇后甘美誘惑",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "櫻空桃",
+    "presentation_feature": "G奶賽車皇后甘美誘惑",
+    "editorial_judgment": "從官方簡介可辨識的服裝與人物關係出發，對照同演員已發布作品的具體故事前提，並分清不同日期與版本資料。",
+    "source_keywords": [
+      "櫻空桃",
+      "G奶賽車皇后甘美誘惑",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方簡介以賽車女郎服裝貫穿企劃，列出粉絲、贊助商、車手與經紀人等關係人。",
+      "supports": "本作適合以賽事場合及服裝設定為優先條件的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 IPX-777 以女上司設定為主，IPZZ-994 以舊識重逢及已婚身分為前提。",
+      "supports": "同演員作品可依人物關係，而非只依演員姓名作選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商記錄官方發售日與 DVD 版片長；FANZA 公開前端資料記錄配信開始日與配信版片長。",
+      "supports": "日期與分鐘數須按類型、版本分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商列導演 X（エックス）與系列「RQの甘い誘惑」，現有資料未對上前後作。",
+      "supports": "可交代官方系列身分，但不能指定本作的前作或後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際演出、畫面、聲音或影片節奏。",
+    "未由宣傳文案推論成片品質。",
+    "未指定缺乏對應資料的系列前後作。",
+    "未推測 DVD 與配信版片長差異的內容原因。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
