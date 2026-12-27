@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "OAE-322",
+  "generated_at": "2026-12-27T17:47:01.203Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/OAE-322.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "ALL NUDE",
+    "premise": "作品以「ALL NUDE」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「ALL NUDE」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "ALL NUDE",
+      "ALL",
+      "NUDE",
+      "齋藤芽衣"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "印象寫真",
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣標示「ALL NUDE」的 OAE-322 與 OAE-324，公開簡介各把首次影像企劃的重點放在哪裡，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 28 日已核對的官方發售日、配信開始日、配信版片長、演員署名、導演與系列資料。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1LvzZaNttdn&cat=19",
+      "supports": "本作來源檔的日期、簡介與標籤；本次使用已提供的來源快照，未開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=aVdNFZhTWd4&cat=19",
+      "supports": "OAE-324 的來源簡介與系列標示；本次使用已提供的來源快照，未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從首次寫真企劃的宣傳重點辨認本作。",
+    "比較同樣標示「ALL NUDE」的兩份來源簡介如何引導選片。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作來源簡介以齋藤めい的首次寫真企劃為中心；OAE-324 的來源簡介則集中描述希月天音的身形。兩者可按宣傳焦點選擇，不能據此推論影片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "齋藤めい",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "ALL NUDE",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "ALL NUDE 齋藤めい｜首次寫真企劃",
+  "display_short_title": "齋藤めい的首次寫真企劃",
+  "title": "從首次寫真企劃辨認本作的選片重點",
+  "seo_title": "OAE-322 齋藤めい｜ALL NUDE 首次寫真企劃評析",
+  "social_title": "ALL NUDE 齋藤めい｜首次寫真企劃怎麼選",
+  "short_review": "來源簡介將齋藤めい的首次寫真企劃放在中心；適合想按單一演員與企劃起點選片的讀者。",
+  "editorial_angle": "以來源簡介的企劃焦點比較同系列標示作品，並分清三種日期與配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱這是齋藤めい首次挑戰寫真影片，並以單一演員為宣傳中心。",
+      "supports": "可將首次寫真企劃作為本作的選片線索，但不把宣傳說法當成人物經歷考證。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "OAE-324 的來源簡介同樣使用「ALL NUDE」標示，但著重希月天音的身形與首部影像作品。",
+      "supports": "兩作公開介紹的焦點不同；現有材料不足以指定官方前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日為 2026 年 12 月 22 日、官方配信開始日為 12 月 18 日、配信版片長為 124 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「齋藤芽衣」升為已核准的繁中主名。",
+    "未將宣傳文案對外貌、聲音或表情的描述寫成觀看觀察或品質評價。",
+    "未依番號指定前作、後作，也未推測影片章節與其他版本片長。"
+  ],
+  "decision_guide": {
+    "thesis": "想按齋藤めい的首次寫真企劃挑片，可先看本作；若更在意另一位演員的身形主題，可對照 OAE-324 的來源簡介。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作來源簡介以齋藤めい的首次寫真企劃為主軸。",
+      "OAE-324 的來源簡介以希月天音的身形為宣傳重點。"
+    ],
+    "audience_for": [
+      "想找齋藤めい個人寫真企劃，且能依公開簡介先判斷題材的讀者。",
+      "想比較同一系列標示下，不同演員各自宣傳焦點的讀者。"
+    ],
+    "audience_not_for": [
+      "想先確認完整官方章節表或 FANZA 讀者評價才選片的讀者；這兩項尚無紀錄。",
+      "想找有明確家庭、職場或戀人關係作為故事前提的讀者；現有簡介沒有提供這類設定。"
+    ],
+    "questions_answered": [
+      "三個日期各代表什麼？",
+      "本作與 OAE-324 的公開設定差在哪裡？",
+      "目前有沒有官方章節或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "首次寫真企劃的選片線索",
+      "body": "OAE-322 是 Aircontrol 的「ALL NUDE 齋藤めい」。官方日文演員署名為齋藤めい；本站目前尚無可用來取代此署名的已核准繁中主名，因此本文沿用日文名。來源標題使用的中文寫法不作為人物主名。來源檔簡介稱這是她首次挑戰寫真影片，宣傳焦點放在單一演員及首次企劃。這是作品文案的說法，不能據此認定她的完整工作經歷，也不能從文案推論成片表現。官方簡介的獨立全文本次尚無紀錄；以下題材判斷限於已提供的來源檔簡介。"
+    },
+    {
+      "heading": "同系列標示下，差別在哪裡",
+      "body": "OAE-324 的來源檔也標示「ALL NUDE」，由希月天音演出，其簡介主要以身形特徵介紹首部影像作品。本作的來源簡介則以齋藤めい的首次寫真企劃作為辨識點。若想找齋藤めい的個人企劃，本作的公開設定較直接；若挑選依據是 OAE-324 文案強調的身形主題，應查那一作的資料。這只比較兩份來源簡介的具體焦點，不評斷哪部影片較好。官方資料列本作系列為「ALL NUDE」，但目前沒有足夠的官方資料指定兩作的前後順序或續作關係；前作、後作尚無紀錄。程式掃描後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可列出的同演員站內作品連結。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 已核對資料列 OAE-322 的官方發售日為 2026 年 12 月 22 日，官方配信開始日為 2026 年 12 月 18 日。本站來源檔另記 2026 年 12 月 18 日；即使與官方配信開始日同一天，來源檔日期類型尚未核實，三項紀錄仍須分開閱讀。FANZA 品番為 oae00322，官方資料所列片商為 Aircontrol，導演為 SunsetLee，系列為「ALL NUDE」。標籤／レーベル尚無紀錄；官方女優 X 帳號尚無紀錄。官方章節表尚無紀錄，不能由簡介推定影片分段。\n配信版片長為 124 分鐘。DVD 版與 Blu-ray 版片長均尚無紀錄，因此沒有可核對的版本分鐘差，也不能推斷內容差異。"
+    },
+    {
+      "heading": "適合誰，以及正版資料入口",
+      "body": "本作較適合想從齋藤めい與首次寫真企劃入手、先確認公開設定和配信資料的讀者。若希望作品簡介先交代家庭、職場或戀人關係，現有文案沒有提供這類前提；若必須依章節或讀者評價挑片，現階段也缺少資料。FANZA 評價分數與評論尚無紀錄，不能據此判斷口碑。已提供的正版商品入口只有下列 FANZA 配信版；片商作品頁與 FANZA DVD 商品頁網址尚無紀錄，故不另列。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=oae00322)：配信版 124 分鐘；發售日、配信開始日、品番及官方欄位由本次已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)支持。\n[本站來源頁](https://cc18.tv/player.php?uuid=1LvzZaNttdn&cat=19)供對照來源檔日期、標題與簡介，不是片商官網；本次使用已提供的來源快照，未開啟此頁。OAE-324 的比較也僅依已提供的來源快照。本次官方資料核對日為 2026 年 12 月 28 日，沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有兩個相同的 12 月 18 日？\n2026 年 12 月 18 日一筆是官方配信開始日，另一筆是本站來源檔日期；來源檔日期類型尚未核實。官方發售日另為 2026 年 12 月 22 日。\n\n### 與同樣標示「ALL NUDE」的 OAE-324 怎麼選？\n本作來源簡介聚焦齋藤めい的首次寫真企劃；OAE-324 的來源簡介聚焦希月天音的身形主題。兩者差別是公開宣傳焦點，尚無依據比較實際呈現或指定前後作。\n\n### 有其他版本片長、章節或評價嗎？\n目前只有配信版片長紀錄。DVD 版、Blu-ray 版片長、官方章節表，以及 FANZA 評價分數與評論都尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a4511606523222ba476237be4d6d1a97ea1192372b1c8e639a8e769930bf819c",
+    "response_sha256": "f4ab152a56b69a82ed97b576ffe4cf4d9b095acb0a30b032be912b52ecdc6129",
+    "research_input_sha256": "208915d7cbfe157a2aa7f00ab5a73e56c6409cd97c7d00f0b6352ddcabdba77d",
+    "official_facts_sha256": "bcacdd417d316e82299627029919fc25624d1732e628e4095893a073a796b0c5",
+    "official_listings_sha256": "e1dd32f849a5c4307aa1077d8d7c1babebcfab9bdc37a992f5512e6c6dac805a",
+    "related_source_ids": [
+      "OAE-324"
+    ]
+  }
+}
