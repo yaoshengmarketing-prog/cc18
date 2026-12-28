@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "id": "GNS-169",
+  "generated_at": "2026-12-28T17:47:28.782Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/GNS-169.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": null,
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的沙龍設定，重點是方便下班後上課，還是講師利用信任進行操控？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、片商、系列及品番。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1596gns00169",
+      "supports": "核對 FANZA 配信版商品連結與廠牌標示。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=n7Hi8_876G&cat=19",
+      "supports": "來源檔保存的沙龍設定、標題及日期；該頁不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "沙龍的便利性與講師操控行為之間的設定轉折",
+    "官方系列名稱與來源簡介能回答哪些選片問題",
+    "素人的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開資料先以方便前往的瑜伽沙龍建立情境，再把講師利用信任誘導女性列為衝突；選片關鍵是能否接受這種非自願操控設定。",
+  "title_signals": [
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "素人",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "act_or_position",
+      "value": "中出",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "瑜伽沙龍的心靈控制設定",
+  "display_short_title": "瑜伽沙龍的操控設定",
+  "title": "方便上課的沙龍，為何成了操控故事的起點",
+  "seo_title": "GNS-169｜瑜伽沙龍的心靈控制設定選片評析",
+  "social_title": "瑜伽沙龍的便利外表與操控設定",
+  "short_review": "來源簡介先說沙龍方便下班後或行程空檔前往，再揭露經營者將來訪女性視為獵物；官方日文標題也明示講師以心靈控制誘導。適合想按明確的操控情境挑片、且能接受非自願設定的讀者。",
+  "editorial_angle": "以沙龍的便利性與講師操控行為之間的轉折，辨認本作的題材界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述個人經營沙龍可在下班後或行程空檔前往，並揭露經營者將來訪女性視為獵物。",
+      "supports": "方便上課只是故事入口，講師的操控行為才是選片時需要考慮的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題明示瑜伽講師以心靈控制誘導一般女性。",
+      "supports": "本作涉及非自願誘導，不能只按一般瑜伽課題材理解。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方系列為「ヨガ講師による性交集」，配信版片長為 311 分鐘。",
+      "supports": "可確認官方系列歸屬與配信版本資料，但不能由此推定章節或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、導演、前後作或同系列其他作品。",
+    "未推定影片章節、演出細節、評價與版本內容差異。",
+    "缺少同版本官方樣品圖，未評斷封面與影片畫面的相似度。"
+  ],
+  "decision_guide": {
+    "thesis": "想按瑜伽沙龍與講師操控的明確設定挑片，可考慮本作；不接受非自願誘導題材的讀者應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以方便前往的個人瑜伽沙龍作為故事入口。",
+      "官方日文標題明示講師以心靈控制誘導女性。",
+      "官方章節表尚無紀錄，無法預先按章節篩選。"
+    ],
+    "audience_for": [
+      "想找瑜伽講師與個人沙龍設定，並能接受操控情節的讀者。",
+      "想在選片前先核對官方系列、日期與配信版資料的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸非自願誘導情境的讀者。",
+      "必須先有官方章節表或讀者評價才能決定的讀者。"
+    ],
+    "questions_answered": [
+      "沙龍的便利性與操控設定有何關係？",
+      "三種日期各代表什麼？",
+      "目前能否依章節或評價挑片？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從方便上課到講師操控",
+      "body": "GNS-169 的來源簡介把一間個人經營的瑜伽沙龍描述為下班後或行程空檔也方便前往的地方，接著揭露經營者將來訪女性視為獵物。官方日文標題則明示瑜伽講師以心靈控制誘導一般女性。這回答了選片時最重要的背景問題：便利的上課方式是故事入口，講師利用信任進行操控才是題材轉折。兩者是公開設定中的差異，不能據此推論成片的呈現或品質。"
+    },
+    {
+      "heading": "人物與系列資料",
+      "body": "官方資料列片商為グーニーズ、標籤／レーベル為 GooNiES，官方系列名稱為「ヨガ講師による性交集」。來源檔及本次官方資料均未提供可核對的演員署名，演員主要名稱與官方日文名尚無紀錄；導演尚無紀錄。官方資料與本站已發布頁也尚無足夠依據指定前作或後作，同系列其他作品的可核對比較材料尚無紀錄。目前本站沒有其他已發布的同演員評析頁，因此無法提供同演員作品的站內選片對照。"
+    },
+    {
+      "heading": "公開設定能幫助誰選片",
+      "body": "來源檔的題材標籤只能提示成人內容類型，沒有交代沙龍為何吸引來訪者，也沒有說出經營者在故事中的角色。若想找以個人瑜伽沙龍、講師與來訪者之間的信任落差為前提的作品，本作的標題與簡介提供了明確線索；若不接受非自願誘導情境，這項設定本身就是避開的理由。官方簡介全文與官方章節表尚無紀錄，不能進一步指定影片段落或判斷情節如何展開。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 10 日，官方配信開始日也是 2026 年 12 月 10 日。本站來源檔日期為 2026 年 12 月 21 日；來源檔日期類型尚未核實，三項資料應各按原有類型閱讀，不把來源檔日期改稱為發售日或配信開始日。FANZA 品番為 h_1596gns00169。FANZA 公開前端資料記錄配信版片長為 311 分鐘；DVD、Blu-ray 與既有官方頁版本的片長尚無紀錄，因此也沒有可核對的版本片長差額。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1596gns00169)是本次提供的正版外連。片商作品頁與 FANZA DVD 商品頁網址尚無紀錄，故不另列觀看入口。[本站來源頁](https://cc18.tv/player.php?uuid=n7Hi8_876G&cat=19)只供核對來源檔，不是片商官網。"
+    },
+    {
+      "heading": "評價、封面與資料出處",
+      "body": "FANZA 評價分數與評論尚無紀錄，無法依口碑作選片判斷。官方章節表尚無紀錄；官方封面與同版本獨立樣品圖的對照資料也尚無紀錄，無法評斷封面還原度。本次核對日為 2026 年 12 月 29 日：官方日期、配信版片長、片商、系列與品番取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，沙龍設定與來源檔日期另依本站來源檔保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有不同日期？\n官方發售日與官方配信開始日同為 2026 年 12 月 10 日；本站來源檔另記 2026 年 12 月 21 日，來源檔日期類型尚未核實，不能將三者合併解讀。\n\n### 能和同演員或同系列作品比較嗎？\n目前本站沒有其他已發布的同演員評析頁；可核對的同系列作品設定與前後作對應也尚無紀錄。本作目前只能依已提供的沙龍與操控設定作選片判斷。\n\n### 有章節或評價可參考嗎？\n官方章節表、FANZA 評價分數與評論均尚無紀錄，無法依這些項目預先篩選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7c8fed8311ceab199789d11771a5edea94d4af7a3cc1aeaf3be95b1788adcf91",
+    "response_sha256": "aaf6266b84103aad6d5a9f9f0b2831f70d54dca0275f9e5798e417884ff57f6e",
+    "research_input_sha256": "2e5576b058799cbb44efb1e8ba1918c4fb57b84782cc2579fc15c365c23c7bcc",
+    "official_facts_sha256": "a1cbb03c316b1dd0f5695f602dc1599de09c0c7b2273719e7c35bba1db4b8bc2",
+    "official_listings_sha256": "f44ddc71a40d0ab25bf27ec8de1e3f22e2c4ac6e71a2227e23c3ba386dd0ca03",
+    "related_source_ids": []
+  }
+}
