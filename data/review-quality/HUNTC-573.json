@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-573",
+  "review_sha256": "44fd5d369767de10241eb28ee45b00fd38a03587a00355a73cda33bfd6c46ec2",
+  "selected_thesis": "本作的選片關鍵是親屬關係與連日非自願接觸的設定；系列名稱不足以證明其他集數也有相同情節。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "哥哥",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "お兄ちゃん、私の乳首もっと触って！",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "哥哥",
+    "presentation_feature": "お兄ちゃん、私の乳首もっと触って！",
+    "editorial_judgment": "用單作簡介辨認非自願接觸的設定，並將系列線索、版本資料與未知項目分開說清楚。",
+    "source_keywords": [
+      "哥哥",
+      "お兄ちゃん、私の乳首もっと触って！",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以親屬關係及連日非自願接觸推動設定。",
+      "supports": "選片時須先確認是否接受這類題材，不能只看畫質或一般內容標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列有導演、系列、發售日與 DVD 版片長。",
+      "supports": "可核對單作身分與實體版本資料；現有材料不足以指定前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列有配信開始日與配信版片長。",
+      "supports": "配信版與 DVD 版須各按自己的日期類型和片長閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、人物經歷或官方女優帳號。",
+    "未依系列名稱推定其他集數的情節或本作前後作。",
+    "未描述實際畫面、聲音、演出效果或版本內容差異。",
+    "未推定官方章節、FANZA 評價或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
