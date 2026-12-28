@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-558",
+  "review_sha256": "51005a256e54709e83702dff7c278118dec4cd240cbc6189713dfb86cef32f02",
+  "selected_thesis": "本作可辨識的重點是飯店櫃檯角色在工作場所必須隱瞞同事的設定；「姐姐系」標籤只概括人物形象，無法說明這個情境。",
+  "title_basis": {
+    "performer": "雪野緋七",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "雪野緋七",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "初体験○本番スペシャル",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "雪野緋七",
+    "presentation_feature": "初体験○本番スペシャル",
+    "editorial_judgment": "比較來源標籤與簡介能回答的問題：標籤指出人物形象，簡介才交代飯店工作、私下自炊與同事不得察覺的具體情境。",
+    "source_keywords": [
+      "雪野緋七",
+      "初体験○本番スペシャル",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將角色設定為飯店櫃檯人員，並寫出不能被同事發現的條件。",
+      "supports": "以職場身分及隱瞞條件作為本作的選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「姐姐系」，來源簡介另寫工作接待與回家自炊。",
+      "supports": "區分概括形象標籤與具體生活、職場設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方資料列導演赤井彗星、系列「初体験○本番スペシャル」及實體版本資料。",
+      "supports": "交代官方署名與版本，不推定前後作或影片內容。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長，與 S1 實體版本紀錄分開。",
+      "supports": "按日期類型與版本解讀官方數字。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的學歷、工作年資或年齡設定當成演員本人經歷。",
+    "不從版本片長差異推測刪減或新增了哪些內容。",
+    "不憑系列名稱或品番推定前作、後作及影片章節。",
+    "不依宣傳形容推斷成片品質或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
