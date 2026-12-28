@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "JUR-944",
+  "review_sha256": "5879e174ecc6561813eb2e5f755c75e0b1a1575f736011ad9700f3f293faa9a4",
+  "selected_thesis": "本作公開簡介以嚴格的女教師與另一角色之間的祕密、校園場景為選片線索；ROYD-388 的來源則以多種情境及聆聽形式為線索。兩作的演員署名有歧異，不能據此稱為同演員作品。",
+  "title_basis": {
+    "performer": "久遠美緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "久遠美緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "放課後",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "久遠美緒",
+    "presentation_feature": "放課後",
+    "editorial_judgment": "從公開簡介辨認女教師的公開形象與私下祕密所形成的人物關係，並釐清站內比較作品的演員署名歧異。",
+    "source_keywords": [
+      "久遠美緒",
+      "放課後",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到嚴格的女教師，以及另一角色在放學後發現她的祕密。",
+      "supports": "校園風格與人物關係是本作可核對的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 22 日、官方配信開始日為 2026 年 12 月 18 日、配信版片長為 118 分鐘。",
+      "supports": "日期類型及片長版本須分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-388 的來源標題署名七海那美，與本作官方署名久遠美緒不同。",
+      "supports": "可比較公開設定，但不能確認兩作由同一演員演出。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的譯名或宣傳說法當作人物經歷。",
+    "未推定演員年齡、實際影片段落、演出效果或前後作。",
+    "未將 ROYD-388 寫成已核實的久遠美緒作品；提供的演員署名彼此不符。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
