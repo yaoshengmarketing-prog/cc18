@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "DASS-820",
+  "review_sha256": "e236b44c906275d369ac9c2e7066c73a04d4660118eedd4a2659ab731766f842",
+  "selected_thesis": "本作與 DSOD-101 共享熱瑜珈教室中遭人下藥的非自願前提；可確認的選片差異是演員，以及兩份簡介各自描述的角色與反應，不能由宣傳文字推定成片品質。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被下藥發汗發情",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ガクガク痙攣敏感ホットヨガ教室",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "被下藥發汗發情",
+    "editorial_judgment": "以同系列的共同前提和具體設定差異，協助讀者辨認本作的非自願情境與選片取捨。",
+    "source_keywords": [
+      "白峰美羽",
+      "被下藥發汗發情",
+      "ガクガク痙攣敏感ホットヨガ教室",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "熱瑜珈教室與下藥",
+      "supports": "本作及同系列 DSOD-101 的來源簡介均以熱瑜珈教室中遭人下藥為前提，支持設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "不同演員與簡介細節",
+      "supports": "本作署名白峰美羽，官方日文署名白峰ミウ；DSOD-101 的來源署名善場麻美。兩份簡介對角色及身體異常的描述不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本",
+      "supports": "片商作品頁記錄官方發售日及 DVD 版片長；FANZA 公開前端資料記錄配信開始日及配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站同演員作品",
+      "supports": "已提供的本站發布頁清單包含 ADN-814、DSOD-072、DSOD-096、DSOD-125、PBD-530 與 PBD-532。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期改稱官方配信開始日。",
+    "不由兩版片長差距推定內容差異。",
+    "不由宣傳文案推定演出、畫面或作品品質。",
+    "不憑品番或同系列名稱指定前作、後作。",
+    "不引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
