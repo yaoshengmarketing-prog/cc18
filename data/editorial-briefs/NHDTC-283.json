@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-283",
+  "generated_at": "2026-12-28T15:46:38.855Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NHDTC-283.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "文具店JK羞恥",
+    "premise": "作品以「文具店JK羞恥」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「文具店JK羞恥」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "文具店JK羞恥",
+      "羞恥"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "在缺少演員與系列資料時，本作有哪些可核對的設定，足以幫讀者判斷是否適合選看？",
+  "research_sources": [
+    {
+      "url": "https://www.naturalhigh.co.jp/all/nhdtc-283/",
+      "supports": "2026 年 12 月 28 日已核對的官方作品資料：發售日、既有官方頁版本片長、導演與 SYUCHI 標籤；系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 28 日已核對的 FANZA 公開前端資料：配信開始日、配信版片長與品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1x2oOdydh5i&cat=19",
+      "supports": "本站來源檔快照記錄文具店幫忙、以弱點脅迫及朋友被牽連的設定，另記錄 2026 年 12 月 21 日；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以文具店幫忙為起點，辨認弱點脅迫與朋友被牽連的設定。",
+    "分清官方發售日、配信開始日與來源檔日期，以及兩種版本的片長。",
+    "文具店JK羞恥的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可辨認的選片線索，是文具店幫忙情境轉向以弱點脅迫、牽連朋友的多人設定；現有資料不足以建立演員或系列作品比較。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "文具店JK羞恥",
+      "source_field": "title"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "文具店幫忙與朋友被牽連的脅迫設定",
+  "display_short_title": "文具店脅迫設定",
+  "title": "從文具店情境到朋友被牽連，這部作品該怎麼選？",
+  "seo_title": "NHDTC-283 文具店脅迫設定選片評析",
+  "social_title": "NHDTC-283｜文具店幫忙與朋友被牽連的設定",
+  "short_review": "來源簡介以文具店幫忙、掌握弱點及朋友被牽連構成故事前提。適合想先確認這類脅迫設定的讀者；若希望依演員、系列、章節或評價選片，目前資料不足。",
+  "editorial_angle": "來源標籤只能概括題材，文具店幫忙如何轉為脅迫並牽連朋友，才是本作較具體的選片差異。這是公開設定的判讀，不是成片品質評價。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介記錄文具店幫忙、掌握弱點及要求找來朋友。",
+      "supports": "作品的關係變化與非自願情境是可供選片的具體設定；不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品資料列導演シンメトリー中田、標籤／レーベル SYUCHI，系列欄未列。",
+      "supports": "可交代製作資料，但不能指定官方系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁與 FANZA 公開前端資料分別記錄發售、配信日期及不同版本片長。",
+      "supports": "日期須按類型、片長須按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、年齡、經歷或官方社群帳號。",
+    "未將來源標籤推論為角色年齡。",
+    "未推定官方系列、前後作、影片章節或實際演出。",
+    "未以版本片長差異推論內容差異，也未編造評價分數或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "想看文具店幫忙情境如何牽連朋友的讀者，可由公開設定辨認本作；不接受以弱點脅迫他人的情境者，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以文具店幫忙作為事件起點。",
+      "來源簡介記錄以弱點脅迫，並要求找來朋友。",
+      "官方系列欄未列，官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先確認文具店場景、脅迫關係與朋友被牽連是否符合選片偏好的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "不接受以掌握弱點迫使他人參與之設定的讀者。",
+      "必須先有演員作品對照、官方章節或讀者評價才能決定的讀者。"
+    ],
+    "questions_answered": [
+      "本作公開設定的起點與轉折是什麼？",
+      "三種日期與兩種版本片長應如何區分？",
+      "目前能否依同演員作品、章節或評價比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看能確認的故事前提",
+      "body": "NHDTC-283 的來源簡介從一名在家中文具店幫忙的人物寫起，接著描述有人掌握她的弱點，要求她找來朋友，使原本的店務情境變成朋友也被牽連的非自願情境。這回答了選片時較關鍵的問題：本作的辨識點是脅迫關係如何擴及另一人，而不只是「文具店」這個場景詞。來源標籤提及羞恥與多人題材，卻沒有交代店務、弱點和朋友之間的因果；若只按標籤挑片，會漏掉這項取捨。片商官方原題也指向文具店幫忙及朋友被牽連，但本次提供的核對資料沒有官方簡介全文，故不把來源檔文案冒稱為已讀過的官方全文。演員姓名、官方日文出演署名及已核准繁中顯示名均尚無紀錄，本文不從來源標題的稱呼補出人物身分。"
+    },
+    {
+      "heading": "身分、系列與可比較範圍",
+      "body": "Natural High 官方資料記錄片商為ナチュラルハイ，導演為シンメトリー中田，標籤／レーベル為 SYUCHI；官方系列欄未列。官方資料與本站已發布頁均尚無足夠依據指定本作前作或後作。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此也無法給出具體的同演員作品連結或人物時間軸。現有材料能比較的是本作設定內的兩個階段：文具店幫忙提供場景，掌握弱點並找來朋友才構成關係變化。想找單純店務或日常互動設定的讀者，須留意後者才是來源簡介的主要走向；想確認多人情境如何被引入的讀者，則可從這項公開前提辨認本作。這項差異只說明選片方向，不推論影片如何拍攝或呈現。"
+    },
+    {
+      "heading": "日期與版本資料",
+      "body": "[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-283/)列官方發售日為 2026 年 12 月 17 日。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 17 日；兩者雖同日，仍是不同的日期類型。本站來源檔日期為 2026 年 12 月 21 日，來源檔日期類型尚未核實，不能改稱官方發售日或配信開始日。\n既有官方頁資料記錄的版本片長為 195 分鐘。配信版片長為 197 分鐘。既有官方頁資料記錄的版本與配信版相差 2 分鐘；目前沒有資料說明差異涉及哪些內容。DVD 版片長與 Blu-ray 版片長均尚無紀錄，不能把既有官方頁的版本數字逕自指定為其中一種實體版本。官方頁品番為 NHDTC-283，FANZA 配信品番為 1nhdtc00283。"
+    },
+    {
+      "heading": "適合誰、哪些資料仍缺",
+      "body": "若你想先知道作品是否以文具店場景、弱點脅迫和朋友被牽連為前提，來源簡介已提供足夠線索。若你不接受以脅迫推動關係的成人設定，這項前提本身就是避開的理由。若你的選片方式依賴同演員其他作品、官方系列順序或逐段章節定位，目前都缺少可用對照：演員身分尚無紀錄，官方系列欄未列，前後作及官方章節表尚無紀錄。FANZA 評價分數與評論也尚無紀錄，無法據此判斷口碑。這些缺口限制的是事前能回答的問題，並不能用來評斷成片品質。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "可查看[Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-283/)的作品資料。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00283)：配信版片長為 197 分鐘；配信開始日與品番依 FANZA 公開前端資料核對。本次提供的正版外連沒有 FANZA DVD 商品頁，DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=1x2oOdydh5i&cat=19)供對照來源檔，並非片商官網，本次未開啟該頁。上述官方作品資料與 FANZA 公開前端資料的核對日為 2026 年 12 月 28 日；來源檔的日期與簡介另行保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼會看到三項日期？\n官方發售日與官方配信開始日各為 2026 年 12 月 17 日，但分屬不同類型；本站來源檔另記 2026 年 12 月 21 日，來源檔日期類型尚未核實。\n\n### 兩個片長代表什麼？\n既有官方頁資料記錄的版本片長為 195 分鐘。\n配信版片長為 197 分鐘。這是兩筆版本紀錄，目前無法據此指出內容差異。\n\n### 能和同演員作品比較，或參考章節與評價嗎？\n目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論均尚無紀錄。現階段可依文具店幫忙轉向脅迫、並牽連朋友的公開設定判斷是否符合偏好。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "77029218cf26605f2c952c4f39e5ddfabecb7bf3795fd1bc93732b3539138722",
+    "response_sha256": "436aebbfc21345fcbfc0916ec90d300ce3d8ebf142439e3508bddca758a7ffcd",
+    "research_input_sha256": "ce691c4562f023be477bc834b23af9ee7b5c4723078ca3838ee3bc6357aee790",
+    "official_facts_sha256": "889e57e44dafad2583c8100afc710822ba27a9bd89588430f52353430081736b",
+    "official_listings_sha256": "ed6cf9b49f86b8f1f29ca1121d8923a5b58ccbe066a0a84e2d33f3099ff89062",
+    "related_source_ids": []
+  }
+}
