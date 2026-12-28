@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-151",
+  "review_sha256": "7a4432d73ce6b6bea353c520aaabe5c2ba54764772a97dc82a64890c4b204ce5",
+  "selected_thesis": "本作以惡意逼車後的報復綁架作為選片線索；它與同演員的病房照護及採訪突變作品，差在衝突如何開始、白峰美羽被安排在什麼人物位置。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "乾脆反過來綁架她",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "乾脆反過來綁架她",
+    "editorial_judgment": "以公開設定比較同演員作品：本作由路上衝突引出報復，DSOD-125 從病房照護關係開始，DSOD-096 則從原以為只是受訪的落差切入。",
+    "source_keywords": [
+      "白峰美羽",
+      "乾脆反過來綁架她",
+      "辣妹風格",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商日文原題與本站來源簡介均以惡意逼車後的報復為起點。",
+      "supports": "本作的選片重點是路上衝突轉為綁架的非自願設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-125 的來源簡介設定白峰美羽飾演病房護士，主動接近行動不便的患者。",
+      "supports": "病房照護的人物位置與本作遭報復的女子不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-096 的來源簡介從白峰美羽原以為只是接受採訪開始，隨後轉向強迫情境。",
+      "supports": "兩作皆涉及非自願情境，但事件起點分別是採訪落差與惡意逼車後的報復。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開前端資料分別記錄 DVD 版與配信版片長。",
+      "supports": "兩種版本的片長須分別標示，不能互相代用。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不由報復情節或宣傳措辭推論實際演出、畫面與影片品質。",
+    "不以相近番號指定官方前作或後作。",
+    "不推定兩種版本片長差異對應哪些內容。",
+    "不引用尚無紀錄的 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
