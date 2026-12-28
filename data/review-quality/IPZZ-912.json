@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-912",
+  "review_sha256": "2d0b01e32e3b14be997263710871fc26478d4927ff938ed474782f85919f9198",
+  "selected_thesis": "本作的選片線索是女社長為保住地位而受醜聞施壓；IPX-415 則從搜查官落入組織陷阱開始。兩者都涉及非自願情境，但人物身分與施壓原因不同。",
+  "title_basis": {
+    "performer": "櫻空桃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻空桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最高級M奴隸",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "櫻空桃",
+    "presentation_feature": "最高級M奴隸",
+    "editorial_judgment": "以人物原有的權力位置和受制原因，比較兩部櫻空桃作品的公開設定；版本日期與片長分開核對。",
+    "source_keywords": [
+      "櫻空桃",
+      "最高級M奴隸",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "櫻空桃飾演化妝品品牌創辦人；公開文案以醜聞、保住地位及飯店密室構成受制情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPX-415 來源簡介",
+      "supports": "同演員另一部作品以搜查官落入組織陷阱為起點，足以比較人物身分與施壓原因。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品資料",
+      "supports": "官方發售日為 2026-09-29，DVD 版為 120 分鐘，導演列ドラゴン西川，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-09-25，配信版為 122 分鐘；評價分數與章節表尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為配信開始日。",
+    "未依片長差異推論剪輯或內容差異。",
+    "未把同演員、相近番號或相似題材寫成官方系列或前後作。",
+    "未推論影片畫面、聲音、台詞、演出品質或觀眾口碑。",
+    "缺少同版本獨立樣品圖，未評斷封面與正片公開畫面的還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

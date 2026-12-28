@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-912",
+  "generated_at": "2026-12-28T00:15:41.737Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPZZ-912.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "最高級M奴隸",
+    "premise": "作品以「最高級M奴隸」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「最高級M奴隸」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "最高級M奴隸",
+      "被掌握醜聞",
+      "被威脅",
+      "被玩弄",
+      "被強姦",
+      "櫻空桃"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由櫻空桃演出、同樣以受制於人為前提，本作與 IPX-415 的人物設定有什麼差別，選片時該怎麼取捨？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPZZ912",
+      "supports": "核對官方發售日、DVD 版片長、導演、演員日文署名及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9BWlhNeBd5o&cat=19",
+      "supports": "提供本作來源檔的女社長、醜聞與飯店密室設定；使用本次提供的來源快照。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=cVJgTS9P669&cat=19",
+      "supports": "提供 IPX-415 的搜查官落入組織陷阱設定；使用本次提供的來源快照。"
+    },
+    {
+      "url": "https://ideapocket.com/actress/detail/72858",
+      "supports": "核對官方女優頁及其列出的 X 帳號。"
+    }
+  ],
+  "angle_candidates": [
+    "比較女社長為保住地位而受醜聞施壓，與搜查官落入組織陷阱的不同起點。",
+    "釐清官方發售日、配信開始日與來源檔日期，以及 DVD 和配信版的片長差異。",
+    "最高級M奴隸的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片線索是女社長為保住地位而受醜聞施壓；IPX-415 則從搜查官落入組織陷阱開始。兩者都涉及非自願情境，但人物身分與施壓原因不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "櫻空桃",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "最高級M奴隸",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "櫻空桃｜醜聞施壓下的女社長設定",
+  "display_short_title": "女社長與醜聞施壓",
+  "title": "女社長為何走進密室：和搜查官題材怎麼選",
+  "seo_title": "IPZZ-912 櫻空桃｜女社長醜聞施壓設定選片評析",
+  "social_title": "櫻空桃的女社長設定：醜聞施壓與搜查官題材怎麼選",
+  "short_review": "公開簡介以化妝品品牌創辦人為主角，將醜聞、地位與飯店密室連成施壓情境。想看職業身分成為受制原因，可比較本作；偏好搜查官落入組織陷阱的起點，可查 IPX-415。",
+  "editorial_angle": "以人物原有的權力位置和受制原因，比較兩部櫻空桃作品的公開設定；版本日期與片長分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "櫻空桃飾演化妝品品牌創辦人；公開文案以醜聞、保住地位及飯店密室構成受制情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPX-415 來源簡介",
+      "supports": "同演員另一部作品以搜查官落入組織陷阱為起點，足以比較人物身分與施壓原因。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品資料",
+      "supports": "官方發售日為 2026-09-29，DVD 版為 120 分鐘，導演列ドラゴン西川，系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-09-25，配信版為 122 分鐘；評價分數與章節表尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為配信開始日。",
+    "未依片長差異推論剪輯或內容差異。",
+    "未把同演員、相近番號或相似題材寫成官方系列或前後作。",
+    "未推論影片畫面、聲音、台詞、演出品質或觀眾口碑。",
+    "缺少同版本獨立樣品圖，未評斷封面與正片公開畫面的還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "想看女社長因醜聞而受制的職場身分反轉，可選本作；想看搜查官落入組織陷阱的任務背景，可先查 IPX-415。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以化妝品品牌創辦人和醜聞施壓建立本作的衝突。",
+      "IPX-415 的來源簡介以搜查官落入組織陷阱作為起點。",
+      "片商列出 DVD 版資料，FANZA 公開前端另列配信版資料。"
+    ],
+    "audience_for": [
+      "想看原本掌握企業決策權的人物，因醜聞而陷入受制處境的讀者。",
+      "想比較櫻空桃在女社長與搜查官兩種職業設定中，受制原因有何不同的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸威脅與非自願情境的讀者；本作公開簡介明寫醜聞施壓與違心服從。",
+      "需要先依官方章節表或 FANZA 評分選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同演員的搜查官題材差在哪裡？",
+      "三種日期與兩種版本片長該如何區分？",
+      "目前有沒有官方章節表或 FANZA 評價可參考？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個問題認識這部作品",
+      "body": "同樣由櫻空桃演出、同樣涉及受制於人的情境，這部和 [IPX-415](/works/ipx-415/) 該怎麼選？本作來源簡介把櫻空桃設定為創立化妝品品牌的女社長：她因醜聞遭人施壓，為保住地位而前往飯店密室。IPX-415 的來源簡介則從搜查官落入組織陷阱開始。兩者的共同點是非自願情境；差別在於本作的壓力連著企業地位與醜聞，另一部連著搜查任務與組織陷阱。若你想看原有社會位置如何成為受制原因，本作的公開設定較貼近；若想從任務失利切入，先查 IPX-415。這是劇情前提的比較，不能用來推斷哪部成片較好。"
+    },
+    {
+      "heading": "人物關係與題材界線",
+      "body": "本站沿用來源人物關係中的繁中名稱「櫻空桃」，IDEA POCKET 官方署名為「桜空もも」。來源文案稱她是忙於經營業務、領導員工的化妝品品牌創辦人；這是作品角色設定，不是演員經歷。文案的關鍵轉折並非一般職場競爭，而是他人掌握醜聞後，以她想守住地位為條件施壓。標題中的刺激性形容不宜當成實際呈現或演出品質的證據。想避開威脅、違心服從等非自願題材的讀者，這部的公開設定已足以作為避開理由。官方章節表尚無紀錄，因此無法按章節預先定位情境。"
+    },
+    {
+      "heading": "本站還有哪些櫻空桃作品",
+      "body": "本站已發布的同演員評析中，[IPX-061](/works/ipx-061/)以賽車女郎設定為入口，[IPX-415](/works/ipx-415/)以搜查官落入陷阱為入口；想離開受制題材、改按職業造型找片，可先看前者。[IPX-777](/works/ipx-777/)談女上司與伴侶題材，[IPX-967](/works/ipx-967/)談即時回應的伴侶設定，[IPZZ-407](/works/ipzz-407/)談穿搭與關係劇，[IPZZ-719](/works/ipzz-719/)則是多主題頻道企劃。另有 [IPZZ-937](/works/ipzz-937/) 的照顧與報恩、[IPZZ-965](/works/ipzz-965/) 的婚外情遭施壓，以及 [IPZZ-994](/works/ipzz-994/) 的舊日告白與已婚身分。這些連結是本站已發布的評析，不能因同演員或番號相近就視為本作的續篇；其中與本作最便於直接比較的，仍是受制起點明確不同的 IPX-415。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "IDEA POCKET [官方作品頁](https://ideapocket.com/works/detail/IPZZ912)列官方發售日為 2026 年 9 月 29 日，DVD 品番 IPZZ912，導演為ドラゴン西川，標籤／レーベル為「ティッシュ」；官方系列欄未列。FANZA 公開前端資料列官方配信開始日為 2026 年 9 月 25 日，FANZA 品番 ipzz00912。本站來源檔日期另記 2026 年 9 月 25 日；即使它與配信開始日同日，來源檔日期類型尚未核實，仍須分開閱讀。DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipzz00912)對應的配信版為 122 分鐘。\n兩版紀錄相差 2 分鐘；目前資料不能回答差異來自哪些內容。官方系列欄未列，前作與後作的對應尚無紀錄，不能用品番順序補出關係。"
+    },
+    {
+      "heading": "正版入口、評價與出處",
+      "body": "正版資料可查 [IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPZZ912)、[IDEA POCKET 官方女優頁](https://ideapocket.com/actress/detail/72858)及上方 FANZA 配信版商品頁。片商官網也列出 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipzz912/) 的購買網址；本次未開啟該 DVD 頁，因此不引用其其他欄位。官方女優頁列有 [櫻空桃的 X 帳號](https://x.com/sakumomo1203)，此處僅提供帳號位置，不轉述貼文。FANZA 評價分數與評論尚無紀錄，無法據此判斷口碑；官方封面與同版本獨立樣品圖的對照也尚無紀錄，無法評斷封面還原度。以上官方作品、人物與配信資料核對日為 2026 年 12 月 28 日；人物情境與本站來源檔日期取自提供的[來源頁紀錄](https://cc18.tv/player.php?uuid=9BWlhNeBd5o&cat=19)，它不是片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有三個日期？\n2026 年 9 月 29 日是官方發售日，2026 年 9 月 25 日是官方配信開始日；本站來源檔也記 9 月 25 日，但來源檔日期類型尚未核實，不能因同日就替它改名。\n\n### 為何兩種片長不同？\nDVD 版 120 分鐘。\n配信版 122 分鐘。\n兩者是各自版本的官方紀錄；目前沒有可核對的內容對照，不能推定差在哪些段落。\n\n### 有評價或章節可先看嗎？\nFANZA 評價分數與評論、官方章節表均尚無紀錄。若要在同演員作品間先做選擇，可從本作的女社長醜聞施壓設定，與 [IPX-415](/works/ipx-415/) 的搜查官落入陷阱設定比較。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "560a55ae4888a176857d4d111fb3040cbcbbd8fdf88433b31fbb5d6ab27d481a",
+    "response_sha256": "f8c9999e13aedc51c1517d501707c6d20d4b959efda1e807e28c322f02530b3d",
+    "research_input_sha256": "7557b64ec0650c2bbfa30a7f263d103e9690b46ef817661857c44c078d7fbb82",
+    "official_facts_sha256": "a05c166d0205283edabe47ecd52a15a316a6621b2bde2d150ef9297074fd037b",
+    "official_listings_sha256": "cffaa8d76ca9c81d87f317fedd5713c7dac732cfd860cb07252ed52ff10d4765",
+    "related_source_ids": [
+      "IPX-061",
+      "IPX-415",
+      "IPX-777",
+      "IPX-967",
+      "IPZZ-407",
+      "IPZZ-719"
+    ]
+  }
+}

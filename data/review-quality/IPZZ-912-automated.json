@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "IPZZ-912",
+  "checked_at": "2026-12-28T00:46:43.499Z",
+  "review_sha256": "8ae3ccedf62a35a0b61692023ccecf730be521b8dbf2cdc03889b92525d709f6",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "本站沿用來源人物關係中的繁中名稱「櫻空桃」，IDEA POCKET 官方署名為「桜空もも」。來源文案稱她是忙於經營業務、領導員工的化妝品品牌創辦人；這是作品角色設定，不是演員經歷。文案的關鍵轉折並非一般職場競爭，而是他人掌握醜聞後，以她想守住地位為條件施壓。標題中的刺激性形容不宜"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 9,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
