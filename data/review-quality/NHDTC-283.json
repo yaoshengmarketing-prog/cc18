@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-283",
+  "review_sha256": "0b2bfe37f89a805fe57f35f2bbb39e0ab49184ccb549a232bbbba5e3aa2314ba",
+  "selected_thesis": "本作可辨認的選片線索，是文具店幫忙情境轉向以弱點脅迫、牽連朋友的多人設定；現有資料不足以建立演員或系列作品比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "文具店JK羞恥",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "文具店JK羞恥",
+    "presentation_feature": "學生設定",
+    "editorial_judgment": "來源標籤只能概括題材，文具店幫忙如何轉為脅迫並牽連朋友，才是本作較具體的選片差異。這是公開設定的判讀，不是成片品質評價。",
+    "source_keywords": [
+      "文具店JK羞恥",
+      "學生設定",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介記錄文具店幫忙、掌握弱點及要求找來朋友。",
+      "supports": "作品的關係變化與非自願情境是可供選片的具體設定；不能據此推論實際呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品資料列導演シンメトリー中田、標籤／レーベル SYUCHI，系列欄未列。",
+      "supports": "可交代製作資料，但不能指定官方系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁與 FANZA 公開前端資料分別記錄發售、配信日期及不同版本片長。",
+      "supports": "日期須按類型、片長須按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、年齡、經歷或官方社群帳號。",
+    "未將來源標籤推論為角色年齡。",
+    "未推定官方系列、前後作、影片章節或實際演出。",
+    "未以版本片長差異推論內容差異，也未編造評價分數或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
