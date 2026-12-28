@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "HHF-124",
+  "review_sha256": "6a816c4919fc850506e7461457f2e22d9784cf1745db03fd487d7713b5cabe18",
+  "selected_thesis": "公開簡介把多種既有關係放進換伴精選；選片重點是是否想看不同關係中的交換設定，而非尋找單一伴侶故事。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "濕透換伴精選",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "濕透換伴精選",
+    "presentation_feature": "企劃片",
+    "editorial_judgment": "以來源簡介列出的人物關係，說明精選企劃與單一關係故事在選片時的差別，並分清 DVD 與配信版資料。",
+    "source_keywords": [
+      "濕透換伴精選",
+      "企劃片",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出夫妻、姊妹與戀人等情境，並稱本作為總集篇。",
+      "supports": "本作可按多種人物關係的換伴設定挑選；不能據此推定各情境的篇幅或排列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁記錄 2026 年 12 月 22 日發售、DVD 版 240 分鐘，導演與系列未列。",
+      "supports": "實體版本資料與官方欄位狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄 2026 年 12 月 18 日開始配信、配信版 244 分鐘。",
+      "supports": "配信版日期與片長須和 DVD 版分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026 年 12 月 21 日，日期類型尚未核實；演員關係與已發布的同演員評析清單均為空。",
+      "supports": "保留來源檔日期原值，且不補寫演員姓名或站內比較作品。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介的宣傳語當成影片品質或觀看感受。",
+    "未推定各情境的段落順序、篇幅或官方前後作。",
+    "未補寫演員姓名、官方評價、封面還原度或未提供的章節資訊。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
