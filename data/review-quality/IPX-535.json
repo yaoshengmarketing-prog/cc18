@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IPX-535",
+  "review_sha256": "8d8670aa395d3ec8043ddd3eee90250f81af473b024f3d5af438d6c37f09390b",
+  "selected_thesis": "本作以未事先告知的突發安排和紀錄式宣傳作為選片線索；相較本站櫻空桃的賽車女郎造型或搜查官劇情，讀者首先要決定是否接受這種突發情境，而非據文案推定影片品質。",
+  "title_basis": {
+    "performer": "櫻空桃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻空桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "いきなりsex",
+        "source_field": "series"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "櫻空桃",
+    "presentation_feature": "いきなりsex",
+    "editorial_judgment": "比較突發企劃與既定角色設定的選片差異，並釐清三種日期及不同版本片長。",
+    "source_keywords": [
+      "櫻空桃",
+      "いきなりsex",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱安排未事先告知，並以無劇本、無說明描述企劃；官方原題使用紀錄式與無剪輯語彙。",
+      "supports": "本作的公開選片線索是突發安排，但宣傳說法不能證明成片形式或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日、DVD 與 Blu-ray 版本資料、導演及系列。",
+      "supports": "實體版本資料與官方身分可分項說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "配信資料須與實體版本及來源檔日期分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析分別記錄賽車女郎造型、搜查官落入陷阱等設定。",
+      "supports": "可依突發安排、服裝造型或角色劇情做具體選擇，不將它們稱為本作前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將「無剪輯」「無劇本」等宣傳語當成已驗證的影片製作事實。",
+    "未推測演出、畫面、聲音、實際節奏或影片章節。",
+    "未指定缺乏對應證據的官方前作或後作。",
+    "未推測不同版本的內容差異或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
