@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "YRK-313",
+  "review_sha256": "5d3420e93deeb23e0aa1dccdffba57db218c5abe8be16d605912262a09c5f967",
+  "selected_thesis": "來源簡介以三名不同職業的對象組成社群結識企劃；適合想按人物設定挑選合輯的讀者，無法據此判斷實際內容安排或品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "素人ハメ次郎",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人ハメ次郎",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "回答本作是單一人物故事還是多名對象企劃，並說明職業設定能幫助選片到什麼程度。",
+    "source_keywords": [
+      "素人ハメ次郎",
+      "素人企劃",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出莎拉、里乃、乃亞，分別設定為舞蹈老師、保育員與護理師。",
+      "supports": "本作可按三名對象的不同職業設定辨認，不宜寫成只圍繞單一人物的故事。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源關係將作品歸入「素人ハメ次郎」，來源標籤含「合輯、精選」。",
+      "supports": "可說明來源的分類方式；官方系列身分尚無紀錄，不能據此指定官方前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-25；已核對摘要沒有官方日期、版本片長、出演者署名或評價資料。",
+      "supports": "日期只能保留為類型未核實的來源檔日期，其餘欄位須標明尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把莎拉、里乃、乃亞的簡介稱呼當作已核實的出演者署名。",
+    "未把來源系列分類當作片商核准的官方系列，也未推定前作或後作。",
+    "未由「超過4小時」標籤換算任何版本片長。",
+    "未推論實際章節、拍攝方式、演出表現或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
