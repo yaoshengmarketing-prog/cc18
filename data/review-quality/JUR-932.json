@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "JUR-932",
+  "review_sha256": "d44c2173cd36633383a765df15edabc7df7a4f34cc52da2dff9bdd9e91fa8413",
+  "selected_thesis": "來源簡介的關鍵不是單獨的溫泉場景，而是良和代替父親同行、與阿姨加奈重逢後發展的親戚旅行設定；想按人物關係選片，比只看場景標籤更容易判斷是否合適。",
+  "title_basis": {
+    "performer": "日下部加奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "日下部加奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "日下部加奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以代父同行和久別重逢的人物前提，區分親戚旅行設定與單純按溫泉場景挑片的需求。",
+    "source_keywords": [
+      "日下部加奈",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明良和代替父親，陪母親參加親戚旅行，並與阿姨加奈重逢。",
+      "supports": "本作可從同行原因、親屬關係與重逢前提切入選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介把溫泉相遇放在重逢之後。",
+      "supports": "溫泉是公開設定中的轉折場景，不能取代整段人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端核對結果列出官方發售日、官方配信開始日與配信版片長。",
+      "supports": "三項資料須分別按日期類型及版本呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當成演員主名。",
+    "未推定官方系列的前後作或影片章節。",
+    "未以宣傳文案推論演出、影像或成片品質。",
+    "未將來源檔日期改稱官方發售日或配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}
