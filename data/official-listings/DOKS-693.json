@@ -1,24 +1,109 @@
 {
   "schema_version": 1,
   "id": "DOKS-693",
-  "checked_at": "2026-12-03",
-  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長後寫入 official-facts。不改正文、不改來源檔日期。",
+  "checked_at": "2026-12-29",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "OFFICE K’S",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=36doks00693",
+    "checked_at": "2026-12-29"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=36doks00693",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-29",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=xoJBJKKY9L&cat=19",
+      "checked_at": "2026-12-29",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "36doks00693",
-    "distribution_start": "2026-10-01",
-    "minutes": 125,
-    "checked_at": "2026-12-03",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=36doks00693",
-    "written_to_official_facts_runtime": true,
-    "official_release": "2026-10-01"
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-29"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-29"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DMOW-229",
+      "title": "先選互動主題，還是先選人物故事？",
+      "path": "/works/dmow-229/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "DOKS-691",
+      "title": "從多人造型與人物關係挑片",
+      "path": "/works/doks-691/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "DSOD-101",
+      "title": "熱瑜伽教室與溫泉約會，該怎麼選？",
+      "path": "/works/dsod-101/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "FJIN-169",
+      "title": "FJIN-169 善場麻美(茉城麻美)｜偽記憶與原有身分的拉扯選片評析",
+      "path": "/works/fjin-169/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "HEZ-933",
+      "title": "明明不是誤送，為何仍用配送說關係？",
+      "path": "/works/hez-933/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "SNOS-358",
+      "title": "SNOS-358 三田真鈴等｜酒店紀錄企劃選片評析",
+      "path": "/works/snos-358/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "SQTE-717",
+      "title": "SQTE-717｜善場麻美的溫泉旅館假日",
+      "path": "/works/sqte-717/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    },
+    {
+      "id": "SUJI-324",
+      "title": "被發現風險背後的人物關係差異",
+      "path": "/works/suji-324/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-29"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-29"
   }
 }
