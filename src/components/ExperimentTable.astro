@@ -7,7 +7,7 @@ const {title, rows, valueHeading = '資料'} = Astro.props;
 const hasStatus = rows.some((row) => row.status);
 const hasSources = rows.some((row) => row.sources?.length);
 ---
-<div class="experiment-table" role="region" aria-label={title} tabindex="0">
+<div class="experiment-table table-scroll" role="region" aria-label={title} tabindex="0">
   <table>
     <caption>{title}</caption>
     <thead><tr><th scope="col">項目</th><th scope="col">{valueHeading}</th>{hasStatus && <th scope="col">核對狀態</th>}{hasSources && <th scope="col">出處</th>}</tr></thead>
@@ -24,7 +24,7 @@ const hasSources = rows.some((row) => row.sources?.length);
   </table>
 </div>
 <style>
-  .experiment-table { min-width: 0; max-width: 100%; overflow-x: auto; margin-block: 1rem; }
+  .experiment-table { margin-block: 1rem; }
   table { width: 100%; border-collapse: collapse; text-align: left; table-layout: auto; }
   caption { text-align: left; font-size: 1.12rem; font-weight: 750; margin-block-end: .55rem; }
   th, td { border-bottom: 1px solid var(--line, #d4d4d4); padding: .6rem .55rem; vertical-align: top; overflow-wrap: anywhere; }

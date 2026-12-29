@@ -51,10 +51,12 @@ test('verified comparisons use distinct same-product stills and keep legacy cont
     notes.add(entry.conclusion);
     for (const image of [comparison.cover, ...entry.samples]) assert.match(image, officialImage, code);
     if (legacy[code]) {
-      for (const key of ['note', 'source', 'cover', 'sample', 'source_label']) {
-        assert.equal(comparison[key], legacy[code][key], code);
+      for (const key of ['note', 'sample']) assert.equal(comparison[key], legacy[code][key], code);
+      for (const key of ['source', 'cover', 'source_label']) {
+        assert.equal(comparison[key], entry[key] ?? legacy[code][key], code);
       }
-    } else {
+    }
+    if (entry.cover || !legacy[code]) {
       const cid = comparison.cover.match(fanzaImage)?.[1];
       assert(cid, code);
       assert.equal(new URL(comparison.source).searchParams.get('id'), cid, code);
