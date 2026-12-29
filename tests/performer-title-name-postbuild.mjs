@@ -4,6 +4,7 @@ import {join, relative, resolve} from 'node:path';
 import test from 'node:test';
 import {load} from 'cheerio';
 import experiment from '../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
+import {approvedPerformerTitleNames, formatPerformerTitleName} from '../src/lib/performer-title-name.mjs';
 import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {checkProtectedPages, countHan, hasNoindex, protectedPageSnapshot, renderedTitles} from '../scripts/check-batch-three-protection.mjs';
 
@@ -28,6 +29,7 @@ test('全部已建置頁面保留，無新增 noindex，作品正文、JSON-LD �
   assert.deepEqual(afterFiles, beforeFiles, 'HTML page set');
   const summary = {
     htmlCount: afterFiles.length, changedPages: 0, workPages: 0, workTitleChanges: {title: 0, ogTitle: 0, h1: 0},
+    actressPages: 0, actressTitleChanges: {title: 0, ogTitle: 0, h1: 0},
     noindexBefore: 0, noindexAfter: 0, examples: {},
   };
   for (const file of beforeFiles) {
@@ -45,8 +47,28 @@ test('全部已建置頁面保留，無新增 noindex，作品正文、JSON-LD �
     for (const selector of ['.site-header > nav', '.header-main > nav', '.site-footer > nav']) {
       assert.equal(newPage(selector).html(), oldPage(selector).html(), file + ' ' + selector);
     }
-    if (file.startsWith('actresses/')) {
-      assert.deepEqual(renderedTitles(newPage), renderedTitles(oldPage), file + ' actress titles');
+    const actress = /^actresses\/cc18-tv-actor-(\d+)\/index\.html$/u.exec(file);
+    if (actress) {
+      const route = '/' + file.replace(/index\.html$/u, '');
+      const oldTitles = renderedTitles(oldPage);
+      const newTitles = renderedTitles(newPage);
+      const approved = approvedPerformerTitleNames('cc18.tv:actor:' + actress[1]);
+      if (batchThreeProtectedPaths.has(route)) {
+        assert.equal(newPage('main').text(), oldPage('main').text(), file + ' protected profile body');
+      }
+      if (!approved || wasNoindex || batchThreeProtectedPaths.has(route)) {
+        assert.deepEqual(newTitles, oldTitles, file + ' preserved profile titles');
+      } else if (Object.keys(oldTitles).some((field) => newTitles[field] !== oldTitles[field])) {
+        const heading = formatPerformerTitleName(approved.display_name_zh_tw, approved.name_ja, true);
+        assert.equal(newTitles.h1, heading, file + ' approved profile H1');
+        assert.match(newTitles.title.slice(heading.length), /^作品(?:年表)?與人物資料｜JAV 影格$/u, file + ' profile title suffix');
+        assert.ok(newTitles.title.startsWith(heading), file + ' approved profile title');
+        assert.equal(newTitles.ogTitle, newTitles.title, file + ' profile og:title');
+        summary.actressPages++;
+        for (const field of Object.keys(oldTitles)) {
+          if (newTitles[field] !== oldTitles[field]) summary.actressTitleChanges[field]++;
+        }
+      }
     }
     if (!file.startsWith('works/')) continue;
     summary.workPages++;

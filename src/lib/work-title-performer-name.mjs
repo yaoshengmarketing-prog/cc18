@@ -1,5 +1,5 @@
 import {batchThreeWorkEligible} from './batch-three-protection.mjs';
-import {canFormatPerformerTitleName, formatPerformerTitleName} from './performer-title-name.mjs';
+import {approvedPerformerTitleNames, canFormatPerformerTitleName, formatPerformerTitleName} from './performer-title-name.mjs';
 import {formatPageTitle} from './site-brand.mjs';
 
 // Chinese titles commonly join cast names and phrases without whitespace.
@@ -8,9 +8,12 @@ const nameEnd = /^(?:$|[^\p{L}\p{N}]|[與和及的])/u;
 const openingParenthesis = /^\s*[（(]/u;
 
 export function workTitlePerformerName({code, performer, japaneseName}) {
-  if (!performer || !japaneseName || !batchThreeWorkEligible(code) || !canFormatPerformerTitleName(performer)) return undefined;
-  const name = performer.primary_display_name;
-  const formatted = formatPerformerTitleName(name, japaneseName);
+  if (!performer || !batchThreeWorkEligible(code)) return undefined;
+  const approved = approvedPerformerTitleNames(performer.stable_performer_id);
+  const name = approved?.display_name_zh_tw ?? performer.primary_display_name;
+  const original = approved?.name_ja ?? japaneseName;
+  if (!original || !canFormatPerformerTitleName(performer, name)) return undefined;
+  const formatted = formatPerformerTitleName(name, original);
   return formatted === name ? undefined : {name, formatted};
 }
 
