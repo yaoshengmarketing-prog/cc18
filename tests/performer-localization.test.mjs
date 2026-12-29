@@ -120,7 +120,7 @@ test('localized display names preserve legacy approvals and require evidence for
   }
   for (const [id, approved] of buildApprovedPerformerTitleNames(localization)) {
     for (const key of ['display_name_zh_tw', 'name_ja']) {
-      const proof = evidence[id]?.[key];
+      const proof = evidence[id]?.approved_profile_names?.[key] ?? evidence[id]?.[key];
       assert.ok(proof, id + ' missing ' + key + ' evidence');
       assert.equal(proof.value, approved[key], id + ' ' + key);
       assert.equal(new URL(proof.source).protocol, 'https:', id);

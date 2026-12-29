@@ -65,15 +65,23 @@ export function performerTitleDecision(id) {
 /** @param {string | null} [romaji] */
 export function performerPageAliases(performer, titleName, romaji = null) {
   const existing = performer.schema_alternate_names;
-  const decision = titleName && performerTitleDecision(performer.stable_performer_id);
-  if (!decision?.primary) return existing;
+  const id = performer.stable_performer_id;
+  const decision = titleName && performerTitleDecision(id);
+  const approved = titleName && approvedPerformerTitleNames(id);
+  if (!decision?.primary && !approved) return existing;
   const normalize = (name) => withoutSpace(name.normalize('NFKC')).toLowerCase();
-  const seen = new Set([normalize(performer.primary_display_name), ...(decision.excluded_aliases ?? []).map(normalize)]);
-  return [...(decision.aliases ?? []), decision.japanese, romaji, ...existing].filter((name) => {
+  const seen = new Set([normalize(performer.primary_display_name), ...(decision?.excluded_aliases ?? []).map(normalize)]);
+  if (!decision?.primary) existing.forEach((name) => seen.add(normalize(name)));
+  const aliases = decision?.primary
+    ? [...(decision.aliases ?? []), decision.japanese, romaji, ...existing]
+    : [approved.display_name_zh_tw, approved.name_ja, romaji,
+      ...approved.aliases.filter(({search_only}) => !search_only).map(({name}) => name)];
+  const unique = aliases.filter((name) => {
     if (!name) return false;
     const key = normalize(name);
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
   });
+  return decision?.primary ? unique : [...existing, ...unique];
 }
