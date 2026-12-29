@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "BEAF-228",
+  "review_sha256": "3b4a378d4cf656bb9e50825c6be136f49f2873d49e12229cdbb544ade4f6b240",
+  "selected_thesis": "來源簡介除了殭屍造型，也設定了因原有約見關係感到乏味而另行聯繫對方；想按人物關係挑片的讀者，應看這個起點，而非只看角色扮演標籤。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "クセ凄アヘり素人",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "クセ凄アヘり素人○○",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "クセ凄アヘり素人",
+    "presentation_feature": "クセ凄アヘり素人○○",
+    "editorial_judgment": "把來源簡介中的造型與約見動機分開閱讀，協助讀者按自己重視的設定選片。",
+    "source_keywords": [
+      "クセ凄アヘり素人",
+      "クセ凄アヘり素人○○",
+      "角色扮演",
+      "自拍形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到殭屍裝扮，以及因既有約見關係感到乏味而另行聯繫對方。",
+      "supports": "本作可從造型和人物關係兩個不同線索辨認；兩者的選片意義不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔列有角色扮演與自拍標籤，但演員關係欄為空。",
+      "supports": "標籤可輔助辨認題材，不能用來補定演員身分或推論影片如何呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的譯名當成已核准的演員主名。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未將來源檔的系列關係當成已核實的官方系列，也未推定前後作。",
+    "未推測片長、章節、評價、影片畫面或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
