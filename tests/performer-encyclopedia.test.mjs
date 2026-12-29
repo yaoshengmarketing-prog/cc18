@@ -7,7 +7,7 @@ import {loadPerformerCatalog, performerIndexDecision} from '../src/lib/performer
 const forbidden = /線上看|免費看|幼女|蘿莉|ロリ|JK|像學生/u;
 
 test('verified encyclopedias preserve their routes and lead picks', async () => {
-  const records = await loadPerformerEncyclopedias();
+  const records = await loadPerformerEncyclopedias({includeProtectedSupplements: true});
   const files = (await readdir(new URL('../data/performer-encyclopedia/', import.meta.url))).filter((name) => name.endsWith('.json'));
   assert.ok(records.length >= 10);
   assert.equal(records.length, files.length);
@@ -80,5 +80,5 @@ test('encyclopedia index path leaves ordinary performer decisions intact', async
     assert.deepEqual({decision: person.index_decision, reason: person.index_reason}, performerIndexDecision(person.public_work_count));
   }
   const page = await readFile(new URL('../src/pages/actresses/[id].astro', import.meta.url), 'utf8');
-  assert.match(page, /performer\.encyclopedia && <PerformerEncyclopedia/u);
+  assert.match(page, /performer\.encyclopedia && encyclopediaPage && <PerformerEncyclopedia/u);
 });
