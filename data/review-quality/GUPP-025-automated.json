@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "GUPP-025",
-  "checked_at": "2026-12-02T12:56:17.846Z",
-  "review_sha256": "e2512c39536707a10a5e515c6cc880b9a3a3fe2ce225e479ec6f10e7d257fbf8",
+  "checked_at": "2026-12-29T19:20:43.574Z",
+  "review_sha256": "40ab1be0a20ccd7e8388d9d36a5dccdf0d3afc7707a08dc773e704cd5401f02f",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
@@ -18,6 +19,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -29,7 +35,7 @@
     }
   ],
   "metrics": {
-    "sections": 6,
+    "sections": 7,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
