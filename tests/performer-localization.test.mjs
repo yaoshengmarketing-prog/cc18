@@ -1,3 +1,4 @@
+import {buildApprovedPerformerTitleNames} from '../src/lib/performer-title-name.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -107,12 +108,27 @@ test('published performer relations accept optional localization without weakeni
   assert.notEqual('cc18.tv:actor:3', 'cc18.tv:tag:3');
 });
 
-test('only legacy approvals, retained 花宮京子, and the five trial displays project Traditional Chinese names', async () => {
-  const localization = await readJson('data/localization/performers-zh-tw.json');
-  const actual = new Map(localization.performers
-    .filter(({display_name_zh_tw: displayName}) => displayName !== null)
-    .map(({source_actor_id: id, display_name_zh_tw: displayName}) => [id, displayName]));
-  assert.deepEqual(actual, new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]));
+test('localized display names preserve legacy approvals and require evidence for new approvals', async () => {
+  const [localization, evidence] = await Promise.all([
+    readJson('data/localization/performers-zh-tw.json'),
+    readJson('data/localization/performer-name-evidence.json'),
+  ]);
+  const legacy = new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]);
+  const localized = buildPerformerLocalizationMap(localization);
+  for (const [id, name] of legacy) assert.equal(localized.get(id)?.display_name_zh_tw, name, id);
+  for (const [id, record] of localized) {
+    if (!legacy.has(id)) assert.equal(record.display_name_zh_tw, null, id);
+  }
+  for (const [id, approved] of buildApprovedPerformerTitleNames(localization)) {
+    for (const key of ['display_name_zh_tw', 'name_ja']) {
+      const proof = evidence[id]?.approved_profile_names?.[key] ?? evidence[id]?.[key];
+      assert.ok(proof, id + ' missing ' + key + ' evidence');
+      assert.equal(proof.value, approved[key], id + ' ' + key);
+      assert.equal(new URL(proof.source).protocol, 'https:', id);
+      assert.match(proof.checked_at, /^\d{4}-\d{2}-\d{2}$/u, id);
+      assert.equal(proof.scope, 'profile_and_search', id);
+    }
+  }
 });
 
 test('work aliases retain original credits on protected pages and follow the full catalog elsewhere', async () => {

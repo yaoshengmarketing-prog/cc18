@@ -61,7 +61,8 @@ const matchName = (person, query) => {
   const names = [
     ['display_name_zh_tw', person.display_name_zh_tw, 4],
     ...(detailedChinese && detailedJapanese
-      ? [['combined_name', detailedChinese + detailedJapanese, 4]] : []),
+      ? [['combined_name', detailedChinese + detailedJapanese, 4],
+        ['combined_name', detailedJapanese + detailedChinese, 4]] : []),
     ['name_ja', person.name_ja, 3],
     ['source_name', person.source_name, 2],
     ...(person.searchable_aliases ?? []).map((name) => ['searchable_alias', name, 1]),

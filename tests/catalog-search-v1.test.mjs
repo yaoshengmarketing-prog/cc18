@@ -21,7 +21,7 @@ import {
 } from '../src/lib/catalog-search.mjs';
 
 const expectedPeople = new Map([
-  ['cc18.tv:actor:54454', {movie: 'cc18:SNOS-409', queries: ['星空ねる', '星空音琉', 'ねる', '音琉', '星空']}],
+  ['cc18.tv:actor:54454', {movie: 'cc18:SNOS-409', queries: ['星空ねる', '星空音琉', '星空音琉（星空ねる）', '星空ねる（星空音琉）', 'ねる', '音琉', '星空']}],
   ['cc18.tv:actor:27185', {movie: 'cc18:DSOD-006', queries: ['一ノ瀬ラム', '一之瀨蘭', 'ラム', '瀨蘭']}],
   ['cc18.tv:actor:29885', {movie: 'cc18:DSOD-006', queries: ['柚木れんか', '柚木蓮花', 'れんか', '蓮花']}],
   ['cc18.tv:actor:54025', {movie: 'cc18:DSOD-006', queries: ['柊もみじ', '柊紅葉', 'もみじ', '紅葉']}],
