@@ -496,7 +496,21 @@ body { background: var(--paper); }
   border-color: var(--apricot-dark);
   background: #ffe1ed;
 }
-.article-body .work-comparison { overflow-x: auto; margin: 20px 0 28px; }
+:where(.table-scroll, .article-body .work-comparison) { min-width: 0; max-width: 100%; overflow-x: auto; }
+:where(.table-scroll, .article-body .work-comparison) thead th { white-space: nowrap; }
+@media (max-width: 768px) {
+  :where(.table-scroll, .article-body .work-comparison)[data-table-overflow]::before {
+    content: "← 左右滑動查看完整表格 →";
+    position: sticky;
+    inset-inline-start: 0;
+    display: block;
+    margin-block-end: .5rem;
+    color: var(--slate);
+    font-size: .875rem;
+    font-weight: 700;
+  }
+}
+.article-body .work-comparison { margin: 20px 0 28px; }
 .article-body .work-comparison table { width: 100%; border-collapse: collapse; min-width: 540px; }
 .article-body .work-comparison th, .article-body .work-comparison td { border-bottom: 1px solid var(--line); padding: 12px; text-align: left; vertical-align: top; }
 .work-details .fact-sheet { margin: 0; border: 0; border-top: 1px solid var(--line); }
