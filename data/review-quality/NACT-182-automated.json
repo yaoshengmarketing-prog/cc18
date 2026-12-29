@@ -1,22 +1,38 @@
 {
   "schema_version": 2,
   "id": "NACT-182",
-  "checked_at": "2026-09-07T10:24:05.615Z",
-  "review_sha256": "3e8f424e7a305c21ce39d5df2c8e3d830c83501d00e40b0a10bf5c2509d4d8ba",
+  "checked_at": "2026-12-29T13:30:11.666Z",
+  "review_sha256": "9706d938ce81a85675e9b4c51f82bb5508ca5fa358c7c823c8ff8905e3161d55",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
     "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
-    "insufficient_sections",
+    "repeated_sentences",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
     {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
@@ -26,7 +42,7 @@
       "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "repeated_sentences",
       "scope": "PASS_WITH_NOTES"
     },
     {
@@ -35,11 +51,11 @@
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 8,
     "evidence_items": 8,
     "distinct_video_windows": 0,
-    "repeated_sentence_groups": 0,
+    "repeated_sentence_groups": 1,
     "search_questions": 3,
-    "recommendations": 0
+    "recommendations": 1
   }
 }
