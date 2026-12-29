@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DDH-454",
+  "review_sha256": "aa02ae550c38808f7ad49e05cf2ffae3a7581397cdb21b233adc2259d181c301",
+  "selected_thesis": "來源簡介的辨識點是瑜珈教練受邀訪談，再被提議體驗新課程；只看「健身教練」標籤，會漏掉這個企劃起點。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "人妻設定",
+    "editorial_judgment": "以公開簡介中的訪談邀約和課程提議，說明本作比「健身教練」標籤更具體的選片線索，並釐清配信版資料的範圍。",
+    "source_keywords": [
+      "獨家",
+      "人妻設定",
+      "企劃片",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定現役瑜珈教練受邀到工作室訪談，並被提議體驗新課程。",
+      "supports": "以訪談與課程提議作為本作的主要選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「健身教練」，但未交代訪談邀約。",
+      "supports": "說明標籤與簡介提供的設定細節不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026 年 9 月 27 日、配信版片長為 70 分鐘。",
+      "supports": "按日期類型與版本呈現官方資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期同為 2026 年 9 月 27 日，但日期類型尚未核實。",
+      "supports": "保留來源檔日期，不將其改稱官方配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「千早」當作已核准的演員中文主名。",
+    "不把簡介中的年資、婚姻與家庭設定當作演員本人經歷。",
+    "不推定導演、前後作、影片章節、觀眾口碑或實際演出效果。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
