@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SVMGM-057",
+  "review_sha256": "6c362657ccb454e034a3e971613c4f8b174a33c0e4d10925e754a803fce295f4",
+  "selected_thesis": "本作以海灘搭訕、比基尼對象與獎金條件作為公開設定；相較之下，SDMM-245 以回答一百個問題作為條件。讀者可按偏好的企劃前提選片，不能由文案推斷成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "マジックミラー号",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "マジックミラー号",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以挑戰條件比較同系列作品，並分清官方日期、來源檔日期與配信版片長。",
+    "source_keywords": [
+      "マジックミラー号",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的官方日文標題列出海灘、比基尼對象與獎金挑戰；來源簡介提及五位泳裝女性。",
+      "supports": "將海灘獎金挑戰視為本作的選片線索，但不推論實際段落安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品 SDMM-245 的來源簡介以回答一百個問題取得獎金為企劃條件。",
+      "supports": "比較兩部作品各自的公開挑戰條件及讀者取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日、配信版片長、導演與系列。",
+      "supports": "分開標示日期類型與片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與同演員作品均無可列紀錄。",
+    "沒有根據指定本作的前作、後作或官方章節。",
+    "不由宣傳文案推斷畫面、演出、節奏或作品品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
