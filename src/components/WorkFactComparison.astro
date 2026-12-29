@@ -13,7 +13,7 @@ const sourceDate = (work: Work) => work.source_release_date === undefined ? work
 {rows.length > 0 && <section class="verified-work-comparison" aria-label={heading}>
   <h2>{heading}</h2>
   <p>只列本站已發布、且有已核對官方資料的作品。CC18 來源檔日期與官方版本日期分列；空白欄位不推測。</p>
-  <div class="comparison-scroll">
+  <div class="table-scroll" role="region" aria-label={heading + "表格"} tabindex="0">
     <table>
       <thead><tr><th scope="col">本站評析</th><th scope="col">CC18 來源檔日期</th><th scope="col">官方日期</th><th scope="col">官方片長</th><th scope="col">導演</th><th scope="col">官方系列</th><th scope="col">核對來源</th></tr></thead>
       <tbody>{rows.map(({work, facts}) => <tr>
@@ -32,7 +32,6 @@ const sourceDate = (work: Work) => work.source_release_date === undefined ? work
 <style>
   .verified-work-comparison { margin-block: 24px; }
   .verified-work-comparison p { color: #68686f; }
-  .comparison-scroll { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; min-width: 780px; text-align: left; }
   th, td { border-bottom: 1px solid #d7d7dc; padding: 10px; vertical-align: top; }
   th { font-weight: 700; }

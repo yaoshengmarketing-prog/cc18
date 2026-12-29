@@ -59,7 +59,16 @@ export function getCoverComparison(code) {
   const existing = legacy[code];
   const entry = verified[code];
   if (!entry) return existing ?? null;
-  if (existing) return {...existing, samples: entry.samples, score: entry.score, conclusion: entry.conclusion, checked_at: entry.checked_at};
+  if (existing) return {
+    ...existing,
+    cover: entry.cover ?? existing.cover,
+    source: entry.source ?? existing.source,
+    source_label: entry.source_label ?? existing.source_label,
+    samples: entry.samples,
+    score: entry.score,
+    conclusion: entry.conclusion,
+    checked_at: entry.checked_at,
+  };
   const {cover, samples, conclusion} = entry;
   return cover ? {...entry, cover, sample: samples[0], note: conclusion} : null;
 }
