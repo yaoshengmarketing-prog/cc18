@@ -499,7 +499,7 @@ body { background: var(--paper); }
 :where(.table-scroll, .article-body .work-comparison) { min-width: 0; max-width: 100%; overflow-x: auto; }
 :where(.table-scroll, .article-body .work-comparison) thead th { white-space: nowrap; }
 @media (max-width: 768px) {
-  :where(.table-scroll, .article-body .work-comparison)::before {
+  :where(.table-scroll, .article-body .work-comparison)[data-table-overflow]::before {
     content: "← 左右滑動查看完整表格 →";
     position: sticky;
     inset-inline-start: 0;
