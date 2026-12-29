@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIZD-553",
+  "review_sha256": "1f59daaf270244ee03f7840fd2f6cc5cfd1119ed92c3c61c054f5960502b9ccb",
+  "selected_thesis": "本作以多位演員與單一成人主題組成精選企劃；同樣由宮下玲奈演出的 MIDA-859 則以重逢後的兩人關係為故事起點。讀者可依想找主題精選或人物敘事來選擇，不能由宣傳文案推斷成片品質。",
+  "title_basis": {
+    "performer": "櫻井萌、白石桃、星乃櫻、七澤美亞、神宮寺奈緒、小野六花、石原希望、成宮惠梨香、久保凛、琴音華、石川澪、倉本蓳、宍戶里帆、宮下玲奈、五十嵐清華、清水杏奈、一宮希帆、波島穗花、九野雛乃、五芭、月雲夜、百田光希、瀧冬煇、春陽モカ、千川永遠、泉ももか、白岩冬萌、野宮杏、桜ゆの、真白楓羽理、八坂凪、芦田希空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "櫻井萌",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "白石桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "星乃櫻",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "七澤美亞",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "櫻井萌",
+    "presentation_feature": "白石桃",
+    "editorial_judgment": "用主題精選與單一人物關係的差別，幫讀者辨認本作的位置。",
+    "source_keywords": [
+      "櫻井萌",
+      "白石桃",
+      "星乃櫻",
+      "七澤美亞"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方原題含「ベスト」，官方標籤為 MOODYZ BEST；本站來源簡介稱本作為多人主題精選。",
+      "supports": "本作可按主題精選企劃介紹，但不據此推論實際編排或觀感。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作與 MIDA-859 的已提供資料均列宮下玲奈；MIDA-859 來源簡介以同學會重逢及告白建立兩人關係。",
+      "supports": "兩作可比較主題精選與人物故事的設定差異及選片用途。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄實體版和配信版片長，且日期欄位類型不同。",
+      "supports": "日期與片長須依來源及版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不以來源宣傳的數量與形容詞推論實際內容品質或每段呈現方式。",
+    "不把同演員作品稱作官方系列、前作或後作。",
+    "不補寫未提供的評分、評論、章節、女優官方 X 或影片觀察。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
