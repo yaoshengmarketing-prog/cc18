@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IPX-771",
+  "review_sha256": "004b6dda1a945f4cdef55de369b944eb589241e89a705a45b1e90fd14cee1f74",
+  "selected_thesis": "本作的辨識點是白峰美羽在與未婚夫同居後，發現未婚夫的哥哥是過去傷害自己的人。想看既有親密關係遭過往威脅侵入的劇情設定，可優先考慮本作；偏好主動表白、較少脅迫設定的讀者，可比較同演員的 PRED-542。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "喜歡的未婚夫哥哥",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "大好きな婚約者の兄は、昔私を犯し続けた粘着ストーカーだった",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "喜歡的未婚夫哥哥",
+    "editorial_judgment": "以同居關係中的危險重逢為核心，對照同演員作品的主動表白與報復綁架起點，說明題材取捨及版本資料。",
+    "source_keywords": [
+      "白峰美羽",
+      "喜歡的未婚夫哥哥",
+      "大好きな婚約者の兄は、昔私を犯し続けた粘着ストーカーだった",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介列出同居、未婚夫哥哥與過去跟蹤者的關係",
+      "supports": "本作選片重點在過往威脅進入現有家庭關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品 PRED-542 的來源簡介以青梅竹馬主動表白為起點",
+      "supports": "兩部作品可按人物是否主動建立親密關係、是否涉及過往傷害來區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 作品頁與 FANZA 公開前端資料分列發售、配信及不同版本片長",
+      "supports": "日期與片長須按類型、版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定影片的畫面、聲音、台詞、演出效果或故事分段。",
+    "未推定官方系列的前作、後作或固定情節。",
+    "未由不同版本片長推定內容差異。",
+    "未由宣傳設定推定成片品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
