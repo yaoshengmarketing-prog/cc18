@@ -1,6 +1,6 @@
 ---
 // @ts-nocheck
-const {performer, career} = Astro.props;
+const {performer, career, showEncyclopediaLink = Boolean(performer.encyclopedia)} = Astro.props;
 const {works, latest, latestSolo, latestCompilation, upcoming, officialCovers} = career;
 const debut = performer.profile?.debut_work;
 const years = [...new Set(works.map(({date}) => date?.slice(0, 4)).filter(Boolean))];
@@ -26,8 +26,8 @@ const types = [...new Set(works.map(({label}) => label).filter(Boolean))];
 </section>}
 {works.length > 0 && <section class="selection-analysis" aria-label="完整作品年表">
   <div class="selection-panel" data-career-index style="overflow-wrap:anywhere">
-    <h2>{performer.encyclopedia ? "本站作品年表" : "完整作品年表"}</h2>
-    {performer.encyclopedia && <p><a href={`${performer.href}works/`}>篩選完整作品目錄</a></p>}
+    <h2>{showEncyclopediaLink ? "本站作品年表" : "完整作品年表"}</h2>
+    {showEncyclopediaLink && <p><a href={`${performer.href}works/`}>篩選完整作品目錄</a></p>}
     <form style="display:flex;flex-wrap:wrap;gap:.75rem" aria-label="篩選作品年表" hidden>
       {[['year','年份',years], ['maker','片商',makers], ['type','發行性質',types]].map(([key,label,values]) => values.length > 0 &&
         <label>{label} <select name={key} style="max-width:min(100%,13rem)"><option value="">不限</option>{values.map((value) => <option value={value}>{value}</option>)}</select></label>)}
