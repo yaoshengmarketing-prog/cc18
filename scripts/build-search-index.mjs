@@ -185,7 +185,8 @@ export async function buildSearchIndex() {
 
   const officialFacts = await Promise.all(authorityBindings.map(({entry}) =>
     readOptionalJson(`data/official-facts/${entry.catalog_code}.json`)));
-  const encyclopediaById = new Map(encyclopedias.map((record) => [record.stable_performer_id, record]));
+  const encyclopediaById = new Map(encyclopedias.filter((record) => !record.preserve_profile)
+    .map((record) => [record.stable_performer_id, record]));
   const namesByActor = new Map([...localizedById].map(([id, localized]) => [
     id, [localized.name_ja, ...(localized.aliases ?? []).filter(({type}) => type === 'OFFICIAL_JA_NAME').map(({name}) => name)],
   ]));

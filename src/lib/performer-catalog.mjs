@@ -17,6 +17,7 @@ import {
   validateCanonicalMovieMasterIndexEntry,
   validateMovieMasterAgainstIndexEntry,
 } from './movie-master-identity.mjs';
+import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
 import {allowsWorkSeoNames} from './work-display-titles.mjs';
 import {encyclopediaIndexDecision, loadPerformerEncyclopedias, validatePerformerEncyclopedia} from './performer-encyclopedia.mjs';
@@ -267,7 +268,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
     const sourceTitleAliases = searchableAliases.filter(({type}) => type === 'SOURCE_TITLE_ALIAS');
     const encyclopedia = encyclopediaById.get(id) ?? null;
     // The frozen page name may differ from the catalog's main display name.
-    const pageName = encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName;
+    const pageName = encyclopedia?.preserve_profile ? primaryDisplayName
+      : encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName;
     const profile = profileById.get(id) ?? null;
     const publicAliases = publicPerformerAliases(pageName, localized.aliases, profile, encyclopedia?.identity.aliases);
     const index = encyclopedia ? encyclopediaIndexDecision(encyclopedia) : performerIndexDecision(publicWorks.length);
@@ -284,6 +286,9 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       source_title_aliases: sourceTitleAliases,
       public_aliases: publicAliases,
       schema_alternate_names: publicAliases.map(({name}) => name),
+      ...(encyclopedia?.preserve_profile && {
+        profile_alternate_names: publicPerformerAliases(pageName, localized.aliases, profile).map(({name}) => name),
+      }),
       profile,
       encyclopedia,
       public_work_count: publicWorks.length,
@@ -356,6 +361,11 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
     performers: master.source.performer_relations.map(({stable_source_id: id}) => {
       const performer = performerById.get(id);
       if (!performer) throw new Error(`${master.source.catalog_code}: ordered performer ${id} is absent from catalog`);
+      const code = master.source.catalog_code;
+      const protectedWork = batchThreeProtectedPaths.has('/works/' + code.toLowerCase() + '/');
+      // Keep the pre-supplement credits on protected work pages.
+      const aliases = protectedWork && performer.profile_alternate_names
+        ? performer.profile_alternate_names : performer.schema_alternate_names;
       return {
         stable_performer_id: performer.stable_performer_id,
         primary_display_name: performer.primary_display_name,
@@ -364,8 +374,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
         ...(legacyCreditAliasIds.has(id) ? {
           pilot_alias_names: performer.searchable_aliases.filter(({alias_seo_trial}) => alias_seo_trial).map(({name}) => name),
         } : {}),
-        public_alias_names: allowsWorkSeoNames(master.stable_movie_id.slice('cc18:'.length))
-          ? performer.schema_alternate_names : [],
+        public_alias_names: allowsWorkSeoNames(code) ? aliases : [],
       };
     }),
   }));
