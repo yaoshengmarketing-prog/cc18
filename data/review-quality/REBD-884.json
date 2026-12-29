@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "REBD-884",
+  "review_sha256": "3d3aa8bf55446e4087137e0d72c1d3cdceceb99d0022d5dcdfaa7ceee7772a02",
+  "selected_thesis": "本作適合想按夏日戶外場景挑選河合明日菜作品的讀者；若更在意明確的任務規則或人物處境，本站其他已發布作品有更直接的設定。",
+  "title_basis": {
+    "performer": "河合明日菜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河合明日菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Asuna7",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "Asuna（河合あすな）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河合明日菜",
+    "presentation_feature": "Asuna7",
+    "editorial_judgment": "從公開簡介的場景安排出發，對照同演員作品中可核實的任務規則與人物處境。",
+    "source_keywords": [
+      "河合明日菜",
+      "Asuna7",
+      "Asuna（河合あすな）",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以度假村、泳池、淋浴及夏日戶外場景介紹企劃。",
+      "supports": "以場景作為本作的選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ABF-401 的已提供簡介設定十分鐘挑戰；ABF-409 設定在工作地點的電影院，並強調不能出聲的處境。",
+      "supports": "比較同演員作品的具體設定及選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料列出兩種官方日期及配信版片長。",
+      "supports": "分別標明日期類型與片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案的讚語當成成片品質或演員表現的結論。",
+    "未依系列名稱或番號推定官方前後作。",
+    "未推寫影片章節、實際畫面、聲音或觀眾評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
