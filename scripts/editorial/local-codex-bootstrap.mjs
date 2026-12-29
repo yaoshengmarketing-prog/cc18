@@ -1,5 +1,5 @@
 import {spawn, spawnSync} from 'node:child_process';
-import {existsSync} from 'node:fs';
+import {existsSync, lstatSync, readFileSync, renameSync, statSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {copyFile, mkdir, mkdtemp, readFile, rename, rm, symlink, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
@@ -73,6 +73,70 @@ const removeTempTree = async (dir, {label = 'temp', delaysMs = [200, 400, 800, 1
 };
 // </temp-tree-cleanup>
 
+// <dependency-cache>
+function dependencyCacheProblem(root, lockHash, expected) {
+  let checkedPath = root;
+  const readJson = (file) => {
+    checkedPath = file;
+    return JSON.parse(readFileSync(file, 'utf8'));
+  };
+  try {
+    if (!lstatSync(root).isDirectory()) throw new Error(`Editorial dependency cache is not a directory: ${root}`);
+    const owner = readJson(join(root, '.cc18-owner.json'));
+    if (owner?.lock_sha256 !== lockHash) throw new Error('Editorial dependency cache ownership mismatch');
+    for (const [name, version] of Object.entries(expected)) {
+      const installed = readJson(join(root, 'node_modules', name, 'package.json'));
+      if (!version || installed?.version !== version) return `${name} differs from package-lock`;
+    }
+    checkedPath = join(root, 'node_modules/vite/dist/client/client.mjs');
+    const client = statSync(checkedPath);
+    if (!client.isFile() || !client.size) return 'Vite client.mjs is not a nonempty file';
+  } catch (error) {
+    if (error.code === 'ENOENT' && checkedPath === root) return 'cache missing';
+    if (error.code === 'ENOENT' || error instanceof SyntaxError) return `${checkedPath}: ${error.code ?? 'invalid JSON'}`;
+    throw error;
+  }
+
+  const probe = spawnSync(process.execPath, ['--input-type=module', '-e', `
+    import {spawnSync} from 'node:child_process';
+    import 'cheerio';
+    import 'miniflare';
+    import workerd from 'workerd';
+    const result = spawnSync(workerd.default, ['--version'], {windowsHide: true, stdio: 'inherit', timeout: 10_000});
+    if (result.error) throw result.error;
+    process.exitCode = result.status ?? 1;
+  `], {cwd: root, encoding: 'utf8', windowsHide: true, timeout: 20_000});
+  if (probe.status === 0) return null;
+  const detail = probe.error?.message || probe.stderr?.trim() || `exit ${probe.status}`;
+  return `editorial runtime probe failed: ${detail.slice(0, 1500)}`;
+}
+
+function publishDependencyCache(installRoot, dependencyRoot, retiredRoot, lockHash, expected) {
+  // Install and validate before touching the live cache. Recheck in case another bootstrap repaired it.
+  const live = () => lstatSync(dependencyRoot, {throwIfNoEntry: false, bigint: true});
+  const before = live();
+  if (!dependencyCacheProblem(dependencyRoot, lockHash, expected)) return;
+  const after = live();
+  if (before?.ino !== after?.ino || before?.birthtimeNs !== after?.birthtimeNs) {
+    const error = new Error('Editorial dependency cache changed during repair');
+    error.code = 'EBUSY';
+    throw error;
+  }
+  let retired = false;
+  if (after) {
+    renameSync(dependencyRoot, retiredRoot);
+    retired = true;
+  }
+  try {
+    renameSync(installRoot, dependencyRoot);
+  } catch (error) {
+    if (!dependencyCacheProblem(dependencyRoot, lockHash, expected)) return;
+    if (retired && !existsSync(dependencyRoot)) renameSync(retiredRoot, dependencyRoot);
+    throw error;
+  }
+}
+// </dependency-cache>
+
 const git = (args) => {
   const result = spawnSync('git', args, {cwd: repositoryRoot, encoding: 'utf8', windowsHide: true});
   if (result.status !== 0) throw new Error(result.stderr?.trim() || `git ${args.join(' ')} failed`);
@@ -90,26 +154,17 @@ try {
   const lockHash = createHash('sha256').update(lockBytes).digest('hex');
   const lock = JSON.parse(lockBytes.toString('utf8'));
   const dependencyRoot = join(systemTemp, 'cc18-local-editorial-deps', lockHash);
-  const expected = Object.fromEntries(['typescript', 'astro', 'wrangler'].map((name) =>
+  const expected = Object.fromEntries(['typescript', 'astro', 'wrangler', 'vite', 'cheerio'].map((name) =>
     [name, lock.packages?.[`node_modules/${name}`]?.version]));
-  const cacheReady = async () => {
-    let owner;
-    try { owner = JSON.parse(await readFile(join(dependencyRoot, '.cc18-owner.json'), 'utf8')); }
-    catch (error) { if (error?.code === 'ENOENT') return false; throw error; }
-    if (owner.lock_sha256 !== lockHash) throw new Error('Editorial dependency cache ownership mismatch');
-    for (const [name, version] of Object.entries(expected)) {
-      const installed = JSON.parse(await readFile(join(dependencyRoot, 'node_modules', name, 'package.json'), 'utf8'));
-      if (!version || installed.version !== version) throw new Error(`Editorial dependency cache ${name} differs from package-lock`);
-    }
-    return true;
-  };
-  if (!await cacheReady()) {
+  const problem = dependencyCacheProblem(dependencyRoot, lockHash, expected);
+  if (problem) {
     if (preflightOnly) {
       console.log(JSON.stringify({event: 'local_codex_bootstrap_preflight', main_sha: main,
         worktree_clean: !git(['-C', worktree, 'status', '--porcelain', '--untracked-files=no']),
-        dependencies_ready: false, lock_sha256: lockHash}));
+        dependencies_ready: false, lock_sha256: lockHash, reason: problem}));
       process.exitCode = 2;
     } else {
+      console.log(JSON.stringify({event: 'local_codex_bootstrap_dependency_rebuild', lock_sha256: lockHash, reason: problem}));
       const installParent = await mkdtemp(join(systemTemp, 'cc18-local-editorial-deps-build-'));
       const installRoot = join(installParent, 'cache');
       try {
@@ -129,8 +184,18 @@ try {
         if (code !== 0) throw new Error(`Editorial dependency install exited with ${code}`);
         await mkdir(dirname(dependencyRoot), {recursive: true});
         await writeFile(join(installRoot, '.cc18-owner.json'), `${JSON.stringify({lock_sha256: lockHash})}\n`);
-        try { await rename(installRoot, dependencyRoot); }
-        catch (error) { if (error?.code !== 'EEXIST' || !await cacheReady()) throw error; }
+        const stagedProblem = dependencyCacheProblem(installRoot, lockHash, expected);
+        if (stagedProblem) throw new Error(`Editorial dependency install is unusable: ${stagedProblem}`);
+        const retiredRoot = join(installParent, 'retired');
+        for (const delay of [250, 500, 1000, 2000, 4000, 0]) {
+          try {
+            publishDependencyCache(installRoot, dependencyRoot, retiredRoot, lockHash, expected);
+            break;
+          } catch (error) {
+            if (!delay || !(TEMP_TREE_BUSY.has(error.code) || ['EEXIST', 'ENOENT'].includes(error.code))) throw error;
+            await new Promise((resume) => setTimeout(resume, delay));
+          }
+        }
       } finally {
         const rel = relative(systemTemp, installParent);
         if (!rel || rel.startsWith('..')) throw new Error('Unsafe dependency install cleanup path');
@@ -138,7 +203,6 @@ try {
       }
     }
   }
-  if (process.exitCode !== 2 && !await cacheReady()) throw new Error('Editorial dependency cache is not ready');
   if (process.exitCode !== 2) await symlink(resolve(dependencyRoot, 'node_modules'), resolve(worktree, 'node_modules'),
     process.platform === 'win32' ? 'junction' : 'dir');
   if ((preflightOnly || prepareDepsOnly) && process.exitCode !== 2) {
