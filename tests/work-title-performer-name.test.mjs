@@ -31,6 +31,17 @@ test('same name, missing evidence, pending, noindex, and protected works keep th
   }
 });
 
+test('approved spelling expands without dropping the previously rendered original name', () => {
+  const candidate = workTitlePerformerName({
+    code: 'DASS-737',
+    performer: {...performer, stable_performer_id: 'cc18.tv:actor:26800', primary_display_name: '倉本蓳'},
+    japaneseName: '倉本すみれ',
+  });
+  assert.equal(expandWorkTitle('DASS-737 倉本蓳｜作品評析', candidate, {maxLength: 70}),
+    'DASS-737 倉本蓳（倉本すみれ）｜作品評析');
+  assert.equal(expandWorkTitle('倉本堇｜作品評析', candidate, {maxLength: 70}), '倉本堇（倉本すみれ）｜作品評析');
+});
+
 test('limits count complete rendered titles, including the brand affix and Unicode characters', () => {
   const short = '大槻響｜' + '𠮷'.repeat(43);
   const long = short + '字';
