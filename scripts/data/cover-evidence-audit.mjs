@@ -38,7 +38,7 @@ export function auditCoverMetadata(index, pilot, verified, facts) {
       const direct=sourceCid(source);
       if (direct) mapping=found.length===all.length&&found.every(x=>x===direct)?'direct_source_id_match':'direct_source_id_mismatch';
       else if (found.length) {
-        const codes=(facts[id]??[]).filter(x=>/^FANZA (?:品番|CID)$/iu.test(x.version??'')).map(x=>String(x.code??'').toLowerCase());
+        const codes=(Array.isArray(facts[id])?facts[id]:[]).filter(x=>/^FANZA (?:品番|CID)$/iu.test(x.version??'')).map(x=>String(x.code??'').toLowerCase());
         mapping=!codes.length?'mixed_catalog_id_unavailable':found.every(x=>codes.includes(x))&&new Set(found).size===1?'mixed_catalog_id_match':'mixed_catalog_id_mismatch';
       }
     }
@@ -66,7 +66,7 @@ async function run() {
     // Only open the saved product identifier metadata when a mixed record has
     // a DMM reference. Do not open or retrieve the URL itself.
     const old = pilot[id], current = verified[id];
-    const refs = [old?.cover ?? current?.cover, ...(current?.samples ?? [old?.sample])];
+    const refs = [old?.cover ?? current?.cover, ...(current ? (Array.isArray(current.samples) ? current.samples : []) : [old?.sample])];
     return /^[A-Za-z0-9-]+$/.test(id)
       && refs.some(value => typeof value === 'string' && value.includes('awsimgsrc.dmm.co.jp/pics_dig/digital/video/'))
       && !/^https:\/\/video\.dmm\.co\.jp\//i.test(old?.source ?? current?.source ?? '');
@@ -93,7 +93,7 @@ function selfTest() {
     'A-3':{source:source('test2'),cover:cover('test2'),samples:[cdn('test3')]},
     'A-4':{source:source('test2'),cover:cover('test2'),samples:[cdn('test2')]},
     'A-5':{samples:[cdn('test4')]},
-    'A-6':{source:'',cover:'',samples:[]},
+    'A-6':{source:'',cover:'',samples:{invalid:true}},
     'A-7':{samples:[cdn('test8')]},
   };
   const facts = {'A-2':[{version:'FANZA 品番',code:'test1'}], 'A-7':[{version:'FANZA CID',code:'test7'}]};
