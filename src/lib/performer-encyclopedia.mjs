@@ -1,5 +1,6 @@
 import {readdir, readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
 import {parsePerformerStableId, performerRouteSegment} from './performer-url.mjs';
 
@@ -36,7 +37,10 @@ export const validatePerformerEncyclopedia = (record) => {
   return record;
 };
 
-export async function loadPerformerEncyclopedias() {
+export const isProtectedEncyclopediaSupplement = (record) => record.preserve_profile === true
+  && batchThreeProtectedPaths.has(`/actresses/${record.route_segment}/`);
+
+export async function loadPerformerEncyclopedias({includeProtectedSupplements = false} = {}) {
   const files = (await readdir(directory)).filter((name) => name.endsWith('.json')).sort();
   const records = await Promise.all(files.map(async (name) => {
     const record = validatePerformerEncyclopedia(JSON.parse(await readFile(resolve(directory, name), 'utf8')));
@@ -45,5 +49,5 @@ export async function loadPerformerEncyclopedias() {
   }));
   const ids = records.map((record) => record.stable_performer_id);
   if (new Set(ids).size !== ids.length) throw new Error('Duplicate encyclopedia performer ID');
-  return records;
+  return includeProtectedSupplements ? records : records.filter((record) => !isProtectedEncyclopediaSupplement(record));
 }
