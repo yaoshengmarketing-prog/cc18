@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OAE-329",
+  "review_sha256": "a421ee935b07884a9c48b4230d38b1a4aa4aa650936ed862c79c0583d026aa97",
+  "selected_thesis": "本作的來源文案以桐谷艾瑪的個人寫真與冷艷形象為選片線索；站內另兩篇同演員評析則分別指向多種初次設定與過夜約會設定。差別在公開題材的起點，不能據此判斷成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "ALL",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "印象寫真",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ALL",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以公開文案能確認的企劃重點，比較個人寫真與同演員關係題材的選片差異，並分清三種日期紀錄。",
+    "source_keywords": [
+      "ALL",
+      "高畫質",
+      "AV女優片",
+      "印象寫真"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔文案稱本作為桐谷艾瑪的首次寫真影片，著重冷艷形象與個人外觀。",
+      "supports": "本作可按個人寫真企劃辨識；文案中的外貌讚語不能當成觀看評價。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄官方發售日為 2026 年 12 月 22 日、官方配信開始日為 2026 年 12 月 18 日，配信版片長為 107 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析題名分別指向五種初次設定與過夜約會設定。",
+      "supports": "可比較選片線索的差異，但不能從題名補寫兩部作品的情節細節。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "來源文案提及的血統、身材數字及「首次」說法未當作已獨立核實的人物資料或完整作品年表。",
+    "未推定官方前後作、影片章節、實際畫面、聲音、演出表現或觀眾口碑。",
+    "未把本站來源頁當作片商官網或正版觀看入口。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}
