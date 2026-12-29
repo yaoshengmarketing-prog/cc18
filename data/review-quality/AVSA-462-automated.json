@@ -1,23 +1,41 @@
 {
   "schema_version": 2,
   "id": "AVSA-462",
-  "checked_at": "2026-11-09T03:48:05.018Z",
-  "review_sha256": "2a50132025eeacda25e90cb372e262d230dc71f3261099558692ee262f83de41",
+  "checked_at": "2026-12-28T05:23:20.225Z",
+  "review_sha256": "cc2a2f4af0ddeb881b7d2963512bd2fdf166497396a9b5f1541cae15f8df162f",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
   "findings": [
     {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 2,
+          "excerpt": "AVSA-462 是 AVS collector’s 收錄波多野結衣的高筒襪主題作品。來源簡介刻意說它不是褲襪，也不是連褲襪，而是高筒襪，並預告四種情境。若挑片時對襪款已有明確要求，這個區分比「美腿」標籤更直接；若想先知道角色的來歷與關係，簡介沒有逐一交代四種情境的人物設定。"
+        }
+      ]
+    },
+    {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -29,11 +47,11 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 1,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 3
+    "recommendations": 2
   }
 }

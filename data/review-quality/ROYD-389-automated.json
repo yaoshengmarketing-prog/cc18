@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "id": "ROYD-389",
+  "checked_at": "2026-12-28T05:15:29.302Z",
+  "review_sha256": "6e89edc91f8234a5e036b8221249b68cdac87c05234d4244629509e1f5e0ec6b",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "ROYD-389 由北野未奈演出，官方日文署名同為北野未奈，片商為ロイヤル。來源簡介說，男主角租屋處離公司近，女同事美奈因此常來喝酒並留下過夜；她已有男友，男主角則一直猶豫是否跨越同事界線。公開文案後續寫到兩人關係發生轉變。選片時，值得先辨認的不是單一職場標籤，而是「反覆借宿」與"
+        }
+      ]
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

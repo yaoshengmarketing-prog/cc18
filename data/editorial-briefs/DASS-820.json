@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "id": "DASS-820",
+  "generated_at": "2026-12-28T17:13:20.326Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DASS-820.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "被下藥發汗發情",
+    "premise": "作品以「被下藥發汗發情」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「被下藥發汗發情」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "被下藥發汗發情",
+      "自然地下流開腳潮吹",
+      "顫抖痙攣敏感熱瑜珈教室",
+      "白峰美羽"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同系列的熱瑜珈教室設定已有善場麻美出演的作品，本作換成白峰美羽後，讀者能根據公開資料辨認什麼差異？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dass820",
+      "supports": "核對本作的演員署名、發售日、DVD 版片長、導演、系列，以及官網列出的 DVD 購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對配信開始日、配信版片長、品番與標籤／レーベル。"
+    },
+    {
+      "url": "https://dasdas.jp/actress/detail/798158",
+      "supports": "核對白峰ミウ的官方人物頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2caVEcx5M3O&cat=19",
+      "supports": "本作來源檔的日期、人物關係與簡介；該頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=AKG4EmqMH8A&cat=19",
+      "supports": "同系列 DSOD-101 的來源設定與善場麻美署名，僅用於設定比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較同系列兩部作品的共同前提，以及演員與簡介細節的差異。",
+    "比較白峰美羽在本作的非自願情境，與本站其他已發布評析中的病房照護、調查員題材。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作與 DSOD-101 共享熱瑜珈教室中遭人下藥的非自願前提；可確認的選片差異是演員，以及兩份簡介各自描述的角色與反應，不能由宣傳文字推定成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白峰美羽",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "被下藥發汗發情",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "ガクガク痙攣敏感ホットヨガ教室",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白峰美羽的熱瑜珈教室設定",
+  "display_short_title": "白峰美羽的熱瑜珈教室",
+  "title": "同系列換了演員，選片差異在哪裡？",
+  "seo_title": "DASS-820 白峰美羽熱瑜珈教室設定｜選片評析",
+  "social_title": "DASS-820｜白峰美羽與同系列作品怎麼選？",
+  "short_review": "白峰美羽出演的熱瑜珈教室題材。公開簡介以遭人下藥、身體異常為起點，屬非自願情境；同系列另有善場麻美出演的相近設定，選片時宜先分辨演員與各自的簡介。",
+  "editorial_angle": "以同系列的共同前提和具體設定差異，協助讀者辨認本作的非自願情境與選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "熱瑜珈教室與下藥",
+      "supports": "本作及同系列 DSOD-101 的來源簡介均以熱瑜珈教室中遭人下藥為前提，支持設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "不同演員與簡介細節",
+      "supports": "本作署名白峰美羽，官方日文署名白峰ミウ；DSOD-101 的來源署名善場麻美。兩份簡介對角色及身體異常的描述不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本",
+      "supports": "片商作品頁記錄官方發售日及 DVD 版片長；FANZA 公開前端資料記錄配信開始日及配信版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站同演員作品",
+      "supports": "已提供的本站發布頁清單包含 ADN-814、DSOD-072、DSOD-096、DSOD-125、PBD-530 與 PBD-532。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期改稱官方配信開始日。",
+    "不由兩版片長差距推定內容差異。",
+    "不由宣傳文案推定演出、畫面或作品品質。",
+    "不憑品番或同系列名稱指定前作、後作。",
+    "不引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "decision_guide": {
+    "thesis": "想選白峰美羽出演、以熱瑜珈教室遭人下藥為前提的作品，可查本作；若排斥非自願情境，這項公開設定已足以作為避開理由。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作簡介以熱瑜珈教室遭人下藥及身體異常為起點。",
+      "同系列 DSOD-101 使用相近前提，由善場麻美出演。"
+    ],
+    "audience_for": [
+      "想依白峰美羽的演員署名，在同系列熱瑜珈教室題材中挑選作品的讀者。",
+      "想先核對配信版與 DVD 版資料，再選擇商品版本的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸下藥與非自願設定的讀者；這是本作公開簡介的核心前提。",
+      "必須先取得官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同系列 DSOD-101 有何可確認的差異？",
+      "官方發售日、配信開始日和來源檔日期如何區分？",
+      "DVD 版與配信版的片長紀錄為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "熱瑜珈教室設定怎麼選",
+      "body": "DASS-820 由ダスッ！推出，本站使用白峰美羽作為主要名稱；片商官方日文署名為白峰ミウ。來源簡介把她在熱瑜珈教室遭人於飲水中下藥、隨後出現身體異常，設為故事前提。這是非自願情境，選片時應先確認自己是否接受這類設定。文案對身體反應的形容屬宣傳內容，不能拿來判定實際演出或影片品質。"
+    },
+    {
+      "heading": "與同系列、同演員作品的差別",
+      "body": "官方系列名稱為「ガクガク痙攣敏感ホットヨガ教室」。同系列 DSOD-101 的來源簡介也寫到熱瑜珈教室中有人在飲水下藥，但該作署名善場麻美，並以她感到暈眩、發熱作為起點；本作則由白峰美羽出演，來源簡介先寫異常出汗與身體疼痛。兩部共享非自願前提，選片差異首先是演員與各自文案描述的角色，不能據此推論哪部呈現得更好。DSOD-101 目前不在提供的本站同演員已發布評析清單中，因此不建立本站作品連結。\n\n若想沿著白峰美羽的其他設定挑選，本站已發布的 [DSOD-125](/works/dsod-125/)以病房照護為前提，[ADN-814](/works/adn-814/)則以不倫調查員與委託人的關係為主；兩者都不是本作的熱瑜珈教室前提。另可查 [DSOD-072](/works/dsod-072/)、[DSOD-096](/works/dsod-096/)、[PBD-530](/works/pbd-530/)與[PBD-532](/works/pbd-532/)的已發布評析。這些連結用於比較白峰美羽的不同作品，不表示它們是本系列作品。"
+    },
+    {
+      "heading": "日期、片長與官方欄位",
+      "body": "[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass820)記錄官方發售日為 2025 年 12 月 9 日、DVD 版片長為 180 分鐘，DVD 品番為 DASS820；導演列ジャケン小玉，系列列「ガクガク痙攣敏感ホットヨガ教室」。\nFANZA 公開前端資料記錄官方配信開始日為 2025 年 12 月 5 日，配信版片長為 178 分鐘，FANZA 品番為 dass00820，標籤／レーベル為ダスッ！。兩版片長相差 2 分鐘；目前沒有可核對的資料解釋差距來自哪些內容。本站來源檔日期同為 2025 年 12 月 5 日，但來源檔日期類型尚未核實，仍須與官方配信開始日分開保留。官方章節表尚無紀錄，前作與後作的官方對應也尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及正版資料從哪裡查",
+      "body": "想看白峰美羽出演、並願意接受熱瑜珈教室遭人下藥這一非自願前提的讀者，可以先查本作的官方資料。若想避開下藥或強迫情境，本作的公開簡介已提供明確理由。若主要想找病房照護或調查員與委託人的人物關係，前述同演員作品更貼近相應設定；這是題材取捨，不是品質排名。\n\n正版資料可查[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass820)與[官方女優頁](https://dasdas.jp/actress/detail/798158)。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dass00820)：配信版片長為 178 分鐘。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass820/)網址取自片商官網的購買連結；本次未開啟該商品頁，因此不引用其其他欄位。FANZA 評價分數與評論尚無紀錄，不能據此判斷口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2025 年 12 月 9 日是片商記錄的官方發售日；2025 年 12 月 5 日是 FANZA 公開前端資料記錄的官方配信開始日。本站來源檔也記 2025 年 12 月 5 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### 兩個版本的片長為什麼不同？\nDVD 版片長為 180 分鐘。\n配信版片長為 178 分鐘。兩筆紀錄相差 2 分鐘，差異原因尚無紀錄，應依所選版本核對。\n\n### 有章節或評價可以參考嗎？\n官方章節表、FANZA 評價分數與評論目前均尚無紀錄。可先根據公開簡介確認是否接受本作的非自願設定，再查各版本商品資料。"
+    },
+    {
+      "heading": "資料範圍",
+      "body": "官方作品頁、官方女優頁與 FANZA 公開前端資料的本次核對日為 2026 年 12 月 29 日；本作與 DSOD-101 的來源頁用於核對公開簡介。本站來源頁不是片商官網。本次沒有觀看影片內容，也沒有同版本封面與官方獨立樣品圖的可核對對照資料，因此封面還原度尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "4e5727b1cba1d8038c67d6cb8e1751bfa0613b5e586a5fc9ca6627e61e81d0d8",
+    "response_sha256": "db43e31dd122755adbae50ea45c4ad30140c5dfcbffb57473ae845151c33675b",
+    "research_input_sha256": "d6f69ffccb3d43cc3fb2fbb05db4bb5a1aa1763eb4bf67f30193b8f1fece2a2b",
+    "official_facts_sha256": "7f828971ad4c540ea756913d3fd636bed6fd8994b7e406b126843f0bbd3245f1",
+    "official_listings_sha256": "ed1aa07d23bf392e5d2d7c0515138f8b4a2e36e6744a76e54df0b0cded5e06b2",
+    "related_source_ids": [
+      "PBD-532",
+      "DSOD-101",
+      "PBD-530",
+      "DSOD-125",
+      "DSOD-096",
+      "ADN-814"
+    ]
+  }
+}

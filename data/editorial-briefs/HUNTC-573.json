@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-573",
+  "generated_at": "2026-12-28T12:45:48.858Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HUNTC-573.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "哥哥",
+    "premise": "作品以「哥哥」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「哥哥」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "哥哥",
+      "我的乳頭請再多摸一下",
+      "她竟然豹變成了會流著口水"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "口交"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "官方系列名稱與本作簡介，分別能幫讀者確認哪些選片資訊？",
+  "research_sources": [
+    {
+      "url": "https://hhh-av.com/works/detail/HUNTC573",
+      "supports": "核對 Hunter、官方發售日、DVD 版片長、導演及系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長、品番及標籤／レーベル。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=8sfUGsjUZ2y&cat=19",
+      "supports": "對照來源檔保留的日期、簡介與標籤；此連結不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "系列名稱提供題材線索，單作簡介才說明本作涉及親屬關係中的非自願接觸。",
+    "分清 DVD 與配信版的日期及片長，再按題材界線選擇。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片關鍵是親屬關係與連日非自願接觸的設定；系列名稱不足以證明其他集數也有相同情節。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "哥哥",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "お兄ちゃん、私の乳首もっと触って！",
+      "source_field": "series"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "親屬關係中的越界接觸｜選片評析",
+  "display_short_title": "親屬關係與越界接觸",
+  "title": "系列題材線索之外，先看本作的人物界線",
+  "seo_title": "HUNTC-573｜親屬關係與非自願接觸選片評析",
+  "social_title": "親屬關係中的越界接觸：設定與版本資料",
+  "short_review": "Hunter 將親屬關係中的連日非自願接觸設為本作前提。適合願意先確認這項題材界線的讀者；若想避開親屬或強迫設定，便不適合選這部。",
+  "editorial_angle": "用單作簡介辨認非自願接觸的設定，並將系列線索、版本資料與未知項目分開說清楚。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以親屬關係及連日非自願接觸推動設定。",
+      "supports": "選片時須先確認是否接受這類題材，不能只看畫質或一般內容標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列有導演、系列、發售日與 DVD 版片長。",
+      "supports": "可核對單作身分與實體版本資料；現有材料不足以指定前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列有配信開始日與配信版片長。",
+      "supports": "配信版與 DVD 版須各按自己的日期類型和片長閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定演員姓名、人物經歷或官方女優帳號。",
+    "未依系列名稱推定其他集數的情節或本作前後作。",
+    "未描述實際畫面、聲音、演出效果或版本內容差異。",
+    "未推定官方章節、FANZA 評價或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "先看是否接受親屬關係與非自願接觸的設定，再按 DVD 或配信版核對商品資料。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介將親屬關係中的連日非自願接觸設為故事前提。",
+      "官方系列名稱提供題材線索，現有資料不足以比較其他集數。",
+      "Hunter 與 FANZA 分別記錄 DVD 版及配信版的商品資訊。"
+    ],
+    "audience_for": [
+      "想先確認本作人物關係及題材界線，再決定是否選片的讀者。",
+      "需要區分 DVD 與配信版日期、片長及購買連結的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開親屬關係或非自願接觸設定的讀者。",
+      "必須先看到官方章節表或讀者評價才會選片的讀者；這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "系列名稱和單作簡介各能確認什麼？",
+      "三種日期與兩種片長為何要分開看？",
+      "目前能否查到同演員評析、官方章節或評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "系列線索與本作設定",
+      "body": "HUNTC-573 是 Hunter 的作品。寫作前要回答的問題是：官方系列名稱與本作簡介，分別能幫讀者確認什麼？Hunter 官方作品頁列有系列；系列名稱指出親屬稱呼與身體接觸這項題材線索。來源簡介進一步將連日非自願接觸及人物態度轉變設為本作前提。對選片而言，後者才讓讀者知道需要面對的關係界線；不能只憑系列名稱推定其他集數有相同安排。來源標籤另有畫質及題材分類，但無法代替簡介說明人物是否願意。完整原題與標籤可在作品資料區核對。"
+    },
+    {
+      "heading": "人物與系列能確認到哪裡",
+      "body": "來源人物關係沒有列出演員，已核對資料中的官方演員署名也尚無紀錄，因此本篇不自行補上姓名或別名；女優官方 X 尚無紀錄。Hunter 官方作品頁列導演為モリキ，並列有官方系列。官方資料與本站已發布頁目前都尚無可核對的前作、後作對應。本站作品掃描結果為空，目前本站沒有其他已發布的同演員評析頁，因而也無法做有根據的同演員作品比較。這些缺口不影響辨認本作已公開的題材前提，但無法支持演員作品時間軸或系列順序的說法。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC573)列官方發售日為 2026 年 12 月 22 日，DVD 品番為 HUNTC573。DVD 版 170 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00573)對應的公開前端資料列官方配信開始日為 2026 年 12 月 18 日，FANZA 品番為 huntc00573，配信版片長為 172 分鐘。兩版片長相差 2 分鐘；這只是商品版本紀錄的差異，尚無資料可說明內容差在哪裡。本站來源檔日期另記為 2026 年 12 月 18 日。它雖與官方配信開始日同日，來源檔日期類型尚未核實，仍須分開保留。FANZA 資料另列標籤／レーベル為 HHHグループ。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=huntc573/)的網址取自 Hunter 官方作品頁購買連結；本次未開啟該商品頁，不引用其其他欄位。"
+    },
+    {
+      "heading": "適合誰，以及資料界線",
+      "body": "若你會先依人物關係挑片，並能接受親屬關係及非自願接觸作為作品設定，本作的公開簡介足以讓你辨認題材。若想避開這兩種設定，這部便不適合；若希望先按讀者口碑或官方章節定位內容，目前也無法這樣篩選。官方章節表尚無紀錄，因此不推寫影片分段。FANZA 評價分數與評論尚無紀錄，不能據此判斷口碑。這些選片判斷只根據公開簡介與商品資料，本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "### 為什麼有三個日期？\nHunter 的 2026 年 12 月 22 日是官方發售日；FANZA 的 2026 年 12 月 18 日是官方配信開始日。本站來源檔也記 2026 年 12 月 18 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### 兩版片長不同，能知道少了什麼嗎？\n不能。DVD 版與配信版各有自己的片長紀錄，現有資料沒有說明內容差異，選購時應按商品版本核對。\n\n### 能和同演員作品比較，或參考章節及評價嗎？\n目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論也尚無紀錄。現階段可確認的是本作的公開設定與版本資料。\n\n官方資料於 2026 年 12 月 28 日核對：發售、DVD 版、導演與系列取自 Hunter 官方作品頁；配信開始、配信版與標籤／レーベル取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。[本站來源頁](https://cc18.tv/player.php?uuid=8sfUGsjUZ2y&cat=19)供對照來源檔，不是片商官網。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "3195d78b4faab8e217e26e7a201ad72e7daf1abd3a52b46de4480998aba8dbed",
+    "response_sha256": "7d520abb5ea9a47f12f92bbed65f654cfb247273304ae9dcad59654ee04ad5f9",
+    "research_input_sha256": "d85b3ca80f294326301f99565db5d260955d4c72ce59ea37d0ca2caad834e606",
+    "official_facts_sha256": "ed5ebeba80c809f675b45eb5cdd2f51127496aba2564c2a3def7a86b33da07bd",
+    "official_listings_sha256": "98d64c9b54d7f9b22ce46a6a1817d3d324b9eb54e8a8bbdd058058ef09df0823",
+    "related_source_ids": []
+  }
+}

@@ -1,19 +1,31 @@
 {
   "schema_version": 2,
   "id": "NGOD-365",
-  "checked_at": "2026-12-07T12:49:12.231Z",
-  "review_sha256": "fb92daf5a4c528a33c17ae0e48f1a6a5275ff7d981b9579959e7e7ce7119c91d",
+  "checked_at": "2026-12-28T12:20:16.246Z",
+  "review_sha256": "93bc371a1229b0e7ebcab8ca5afae25a193ef16e1a6f0802923c7009ece1d53d",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
     "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "公開文案的重點不在兩人如何相識，而在健人已經有女友，卻把難以向伴侶開口的煩惱交給女友母親。讀者若只按「家庭」或「人妻」標籤找片，容易忽略這個相談關係會牽動原本的戀人關係；本頁據以比較的是故事前提，並不把宣傳設定延伸成未經公開資料證實的後續情節。"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
@@ -30,7 +42,7 @@
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 6,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
