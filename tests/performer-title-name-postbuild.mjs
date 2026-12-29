@@ -69,6 +69,8 @@ test('全部已建置頁面保留，無新增 noindex，作品正文、JSON-LD �
           if (newTitles[field] !== oldTitles[field]) summary.actressTitleChanges[field]++;
         }
       }
+    } else if (file.startsWith('actresses/')) {
+      assert.deepEqual(renderedTitles(newPage), renderedTitles(oldPage), file + ' actress directory or works titles');
     }
     if (!file.startsWith('works/')) continue;
     summary.workPages++;
