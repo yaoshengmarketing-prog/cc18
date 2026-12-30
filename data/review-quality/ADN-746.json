@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ADN-746",
+  "review_sha256": "c53594dab70b728a4db814a50e6312bedc4ad30cbcd3e927c753ea2f6b15f582",
+  "selected_thesis": "本作的選片關鍵是關係逆轉：告白遭拒、開始與別人交往後，白峰美羽飾演的造型師才表現嫉妒；這與 PRED-542 由青梅竹馬主動告白的起點不同。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "對我沒興趣的神秘大姐姐",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "對我沒興趣的神秘大姐姐",
+    "editorial_judgment": "以告白遭拒後的關係逆轉為主軸，對照同演員作品中由青梅竹馬主動告白的不同起點。",
+    "source_keywords": [
+      "白峰美羽",
+      "對我沒興趣的神秘大姐姐",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "古著店常客兼造型師拒絕告白；男方與別人交往後，她表現嫉妒並重新靠近。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源簡介",
+      "supports": "PRED-542 以青梅竹馬主動告白為起點，與本作的先拒絕、後嫉妒形成可核對的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁與 FANZA 公開前端資料",
+      "supports": "分別支持官方發售日、DVD 版資料，以及官方配信開始日、配信版資料；兩種日期與版本分開記錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論嫉妒設定在成片中的呈現方式或演出品質。",
+    "不把同演員作品視為本作的官方前後作。",
+    "不由不同版本片長推論具體內容差異。",
+    "不補寫尚無紀錄的評價、評論、章節或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
