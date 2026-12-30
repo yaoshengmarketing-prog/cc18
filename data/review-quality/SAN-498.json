@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SAN-498",
+  "review_sha256": "ca03efee00b021041df6b599263adf55ab116f9e241fc7b1f52f06a74e723666",
+  "selected_thesis": "來源簡介明列兩部不同設定的作品；選片關鍵是讀者想看帶有房租壓力的關係衝突，還是概念咖啡廳店員的人物設定。",
+  "title_basis": {
+    "performer": "有馬美玖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有馬美玖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "NTR",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有馬美玖",
+    "presentation_feature": "NTR",
+    "editorial_judgment": "用兩部作品的人物關係差異解讀合輯，避免把混合標籤當成個別作品的情節表。",
+    "source_keywords": [
+      "有馬美玖",
+      "NTR",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明寫收錄兩部作品，分別涉及房租壓力下的人妻關係與概念咖啡廳店員。",
+      "supports": "可依兩種故事前提提供具體選片取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係記錄有馬美玖，片商欄記錄マザー，來源檔日期為 2026-10-06。",
+      "supports": "作品身分與來源檔日期的陳述；日期類型仍未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料摘要未記錄發售日、配信開始日、各版片長、導演、系列、評價或章節表。",
+      "supports": "明列資料缺口，不以來源標題或番號推算官方欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的數字當成任何版本的片長。",
+    "不把來源標籤逐一分配給兩部作品，也不推定影片章節。",
+    "不推定官方日文署名、前後作、口碑或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
