@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "START-646",
+  "review_sha256": "5614e9e295370150180da4d49ffe5eed0acc9c7bcc267dd33da05268a20ddeaa",
+  "selected_thesis": "官方原題與來源簡介都把自家汽修廠及男性同事放在設定中心；選片關鍵是春如何被安排在同事關係中，而非從職業標籤推測維修過程或影片品質。",
+  "title_basis": {
+    "performer": "柴崎春",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柴崎春",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在自家汽車維修廠工作",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柴崎春",
+    "presentation_feature": "在自家汽車維修廠工作",
+    "editorial_judgment": "從官方原題與來源簡介釐清汽修職務和同事關係各自提供的選片線索。",
+    "source_keywords": [
+      "柴崎春",
+      "在自家汽車維修廠工作",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方原題列出自家汽車整備工場、女性整備士及男性員工。",
+      "supports": "汽修廠是本作可核對的職場設定，男性同事關係也是標題明示的重點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介稱春在自家汽修廠工作，受到男性維修員信任，並以照顧同事需求推進設定。",
+      "supports": "選片解讀可聚焦同事關係，但不能將宣傳設定寫成演員經歷或已觀看的情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁列導演麒麟，系列欄未列；FANZA 公開前端資料列配信日期與版本片長。",
+      "supports": "作品資料可按來源及版本分開呈現，無法指定官方前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測維修工作的具體過程、影片分段或演出效果。",
+    "未將官方原題中的角色年齡當作演員本人年齡。",
+    "未指定同演員其他本站作品、官方前後作或 FANZA 口碑。",
+    "未評斷封面還原度；同版本官方樣品圖對照尚無紀錄。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
