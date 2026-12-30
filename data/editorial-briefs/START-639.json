@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "START-639",
+  "generated_at": "2026-12-29T23:46:33.552Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/START-639.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "紗倉真菜",
+    "premise": "作品以「紗倉真菜」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「紗倉真菜」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "紗倉真菜",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "騎乘位"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由紗倉真菜演出的本站作品，本作與 START-658 在人物設定上有什麼差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://sod-select.com/video/30711",
+      "supports": "核對本作品番、日文演員署名、出品日、既有官方頁版本片長、導演與系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長及 SODSTAR 標籤。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1f7ufZel7fC&cat=19",
+      "supports": "保留本作來源檔的日期、簡介與人物設定；本站來源頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=shOlgq4fqdA&cat=19",
+      "supports": "核對 START-658 來源簡介中的女講師與講座設定，供同演員作品比較。"
+    }
+  ],
+  "angle_candidates": [
+    "從房產經紀人復職與看房情侶的關係設定切入。",
+    "比較本作的職場情境與 START-658 的女講師企劃。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以復職的房產經紀人遇上看房情侶為故事前提；START-658 則以女講師帶領講座為企劃形式。兩者的選片差別在人物關係與設定起點，不能由文案推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "紗倉真菜",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "内見にきたカップルの彼氏を寝取って中出しさせる不動産レディ",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "紗倉真菜｜復職房產經紀人與看房情侶",
+  "display_short_title": "紗倉真菜的房產經紀人設定",
+  "title": "從復職經紀人與看房情侶的關係挑片",
+  "seo_title": "START-639 紗倉真菜｜復職房產經紀人與看房情侶選片評析",
+  "social_title": "START-639 紗倉真菜｜房產經紀人設定與同演員作品比較",
+  "short_review": "本作的公開簡介以復職房產經紀人和看房情侶建立關係衝突。若想找紗倉真菜的職場人物設定，可與本站以女講師和講座為主軸的 START-658 對照。",
+  "editorial_angle": "回答同演員兩部作品該怎麼選：本作看房產經紀人、復職背景與看房情侶的關係前提；START-658 看女講師帶領講座的企劃形式。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記述房產經紀人離職約八年後復職，並以看房情侶為故事對象。",
+      "supports": "本作可按職場身分與三人關係的設定挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-658 的來源簡介以女講師及五個講座主題介紹企劃。",
+      "supports": "同演員兩作在人物身分與企劃形式上有可核對的差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁及 FANZA 公開前端資料分別列出作品欄位與配信欄位。",
+      "supports": "日期須按類型、片長須按版本分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論復職背景如何在影片中呈現。",
+    "未推論演出、畫面、聲音、節奏或觀眾口碑。",
+    "未把 START-658 稱為本作的前作、後作或同系列作品。"
+  ],
+  "decision_guide": {
+    "thesis": "想看復職房產經紀人與看房情侶之間的關係前提，可選本作；想看女講師帶領講座的企劃設定，可比較 START-658。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以房產經紀人復職，以及看房情侶到訪作為本作設定。",
+      "START-658 的來源簡介以女講師和五個講座主題介紹企劃。",
+      "官方章節表尚無紀錄，不能按章節預先定位內容。"
+    ],
+    "audience_for": [
+      "偏好有職場身分與既有經歷作為人物起點的讀者。",
+      "想比較紗倉真菜在房產經紀人與女講師兩種公開設定中的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找講座式企劃的讀者；START-658 的公開簡介更直接符合這項需求。",
+      "必須先依官方章節或讀者評價選片的讀者；這兩項資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 START-658 的設定差在哪裡？",
+      "官方日期與來源檔日期該怎麼分辨？",
+      "有哪些已核對的版本片長與正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先從人物關係辨認本作",
+      "body": "START-639 由紗倉真菜演出，SOD 官方作品頁的日文署名為「紗倉まな」。來源簡介將她設定為離開房產工作約八年後復職的經紀人；一對為將來同居而看房的情侶，則是故事關係的另一端。這個前提同時給出職場身分、過去經歷與當下的看房情境。簡介把她對情侶關係的介入寫成故事衝突，選片時可先判斷自己是否想看這類涉及不忠的成人設定。文案沒有提供足以判斷實際演出或敘事效果的資料。"
+    },
+    {
+      "heading": "和紗倉真菜另一部本站作品怎麼選",
+      "body": "本站已發布的同演員評析有 [START-658](/works/start-658/)。該作來源簡介把紗倉真菜設定為女講師，以五個講座主題介紹企劃；本作則從經紀人復職及情侶看房建立人物關係。兩部共同點是由紗倉真菜演出，具體差別是讀者先接觸到職場關係衝突，還是講座式企劃。想按人物背景與看房情境挑片，本作的簡介較直接；想按講座主題挑選，可先讀 START-658 的評析。這是公開設定的比較，沒有把兩作視為官方前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "SOD 官方作品頁列本作官方出品日為 2026 年 9 月 29 日；FANZA 公開前端資料列官方發售日為 2026 年 10 月 22 日、官方配信開始日為 2026 年 9 月 29 日。本站來源檔日期另記為 2026 年 9 月 29 日；即使與配信開始日同日，來源檔日期類型尚未核實，不能將它改稱為官方配信開始日。\n既有官方頁資料記錄的版本片長為 140 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00639)對應的配信版片長為 140 分鐘。兩筆版本紀錄相同，不能據此推論內容完全相同；DVD 版與 Blu-ray 版片長尚無紀錄。\n官方片商資料列 SODクリエイト、導演犬神涼，FANZA 資料列 SODSTAR 標籤。官方系列欄列有「内見にきたカップルの彼氏を寝取って中出しさせる不動産レディ」；本站目前沒有可由已發布評析對上的同系列前後作。官方章節表尚無紀錄，不按簡介推寫影片分段。"
+    },
+    {
+      "heading": "適合誰，以及目前不能用什麼條件篩選",
+      "body": "本作適合想從紗倉真菜的職場角色出發，並接受看房情侶關係受到介入這項故事前提的讀者。若偏好以明列講座主題作為挑片依據，START-658 的來源介紹更貼近這種需求。若需要先看官方章節安排或讀者口碑再決定，本作目前無法提供這兩項依據：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。來源標籤可協助辨認題材，卻不能代替人物關係或影片內容的證據。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "可查 [SOD 官方作品頁](https://sod-select.com/video/30711)與 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1start00639)。本次提供的正版外連沒有 DVD 商品頁網址，因此不另列 DVD 購買入口。[本站來源頁](https://cc18.tv/player.php?uuid=1f7ufZel7fC&cat=19)供對照來源檔，並非片商官網。\n上述官方資料核對日為 2026 年 12 月 30 日：作品、人物署名、出品日、導演、系列及既有官方頁版本資料取自 SOD 作品頁；發售日、配信開始日、配信版資料與標籤取自 FANZA 公開前端資料。本站來源檔的日期與簡介另行保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼同一天出現兩個日期？\n2026 年 9 月 29 日分別是 SOD 所列官方出品日、FANZA 所列官方配信開始日，也是本站來源檔記錄的日期；三者各有自己的欄位。來源檔日期類型尚未核實。官方發售日另為 2026 年 10 月 22 日。\n\n### 官方頁和配信版片長有差嗎？\n既有官方頁資料記錄的版本片長為 140 分鐘。\n配信版片長為 140 分鐘。兩筆數字沒有差距；其他版本片長尚無紀錄。\n\n### 有評價或章節表可先參考嗎？\nFANZA 評價分數、評論與官方章節表均尚無紀錄。目前可據以比較的是公開簡介中的設定、已核對的官方欄位，以及本站的同演員作品評析。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "76fae79a61275009a913971c476fcf777390e9d17bdb1bd5bb1cdbb9f105e059",
+    "response_sha256": "56c0715b841814463f5896a361562aa65718d236761b8767c57b9937f659b5ea",
+    "research_input_sha256": "457a321897815a012d63b07508eea643ed3bdfb93f51bb0a4d0fce80a620edb0",
+    "official_facts_sha256": "737135fc9b9d904c813648848c8c6e5919fd97194f023680388504aa522cd135",
+    "official_listings_sha256": "df6aaf5638fac953d371879bee3470d723a02aab235f1c61c37849822e101600",
+    "related_source_ids": [
+      "START-658"
+    ]
+  }
+}
