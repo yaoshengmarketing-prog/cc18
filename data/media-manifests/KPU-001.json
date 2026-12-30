@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "KPU-001",
+  "artwork_policy": "original_non_explicit_no_real_person_likeness",
+  "generated_at": "2026-12-30T00:59:41.282Z",
+  "assets": [
+    {
+      "role": "article_hero",
+      "path": "/media/works/2026/09/KPU-001/hero-v1.jpg",
+      "r2_key": "works/2026/09/KPU-001/hero-v1.jpg",
+      "bytes": 711783,
+      "sha256": "f392c6a97b925f5de25e2f82d4005b37d5ed0d54b6bc47790228251ab6a9a105",
+      "provider": "aitokenking",
+      "model": "seedream-4.5",
+      "provider_task_id": "80c4f625715040828ca7987ba232f127",
+      "source_file": "article_hero.jpg",
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+    },
+    {
+      "role": "vertical_scene",
+      "path": "/media/works/2026/09/KPU-001/scene-vertical-v1.jpg",
+      "r2_key": "works/2026/09/KPU-001/scene-vertical-v1.jpg",
+      "bytes": 950558,
+      "sha256": "adac759ed5e34ae71f106b1f0cd12bfa5d3fec5d17b296e071c84bf45304cf22",
+      "provider": "aitokenking",
+      "model": "seedream-4.5",
+      "provider_task_id": "f11eac5bd2d74dfb87202dd91378c6fa",
+      "source_file": "vertical_scene.jpg",
+      "prompt_summary": "Original cinematic editorial artwork inspired by 企劃設定, 角色變化, 互動節奏. Setting: a modern neutral interior. Show fictional East Asian adults around age 28, fully clothed, with a clear sense of coaching, progression and changing confidence. Premium photorealistic editorial photography, realistic materials, sophisticated ligh"
+    }
+  ],
+  "video": {
+    "status": "rendered_and_uploaded",
+    "duration_seconds": 9,
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "local_path": null,
+    "local_retention_status": "purged_after_r2_hash_verification",
+    "bytes": 2734529,
+    "sha256": "ea3e569088c3c6643330410dd48d07ec6fa24c5193a3a664edffe9b220d705eb",
+    "target_r2_key": "works/2026/09/KPU-001/vertical-v1.mp4",
+    "public_path": "/media/works/2026/09/KPU-001/vertical-v1.mp4"
+  }
+}
