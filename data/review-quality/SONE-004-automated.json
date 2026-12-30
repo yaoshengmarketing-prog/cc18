@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SONE-004",
-  "checked_at": "2026-12-03T07:06:24.761Z",
-  "review_sha256": "70c2596ca8ed98479a1d5b0a4658e69358c33e515eaa854875857c1a148a593e",
+  "checked_at": "2026-12-30T21:20:36.905Z",
+  "review_sha256": "fcbc33193958b91dde2f0fe6439dae3dd5e77b96c820663dc2ce1784abd58375",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
@@ -18,6 +19,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
