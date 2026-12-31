@@ -1,18 +1,30 @@
 {
   "schema_version": 2,
   "id": "MKON-121",
-  "checked_at": "2026-12-23T13:26:59.630Z",
-  "review_sha256": "9cca462410a3d5ea1e35192544048cdba63db9a560cdeb0f0e929438bf57f59d",
+  "checked_at": "2026-12-31T05:21:32.697Z",
+  "review_sha256": "d9061e960d03f5bdc2d4b1f51a9a14d5054911b9751748c27285f82c53e3dc6b",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_machine_voice",
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
+    {
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "同樣由北岡果林演出，本作與女僕、按摩題材的關係衝突由誰發起？本站來源簡介記載，男主角伊都紀與同公司同期的北岡果林開始交往；入職後兩人分屬不同部門，果林被分配到營業部。伊都紀擔心她參加應酬及與人往來時可能發生的事，公開文案接著寫他決定讓第三人介入兩人的關係。這是男主角由擔心走向主動"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
