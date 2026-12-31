@@ -591,7 +591,19 @@ async function main() {
     try { existing = JSON.parse(await readFile(existingPath, 'utf8')); }
     catch (error) { if (error.code !== 'ENOENT') throw error; }
     const save = async (record) => {
-      if (write) await writeFile(existingPath, `${JSON.stringify(retainOfficialReleaseHistory(existing, record), null, 2)}\n`);
+      if (!write) return;
+      const updated = retainOfficialReleaseHistory(existing, record);
+      if (existing?.cover_comparison) {
+        const rating = existing.cover_comparison;
+        const previousSource = existing.sources.find(({url, label}) => url === rating.source && label === rating.source_label);
+        if (previousSource && !updated.sources.some(({url, label}) => url === rating.source && label === rating.source_label)) {
+          updated.sources.push(previousSource);
+        }
+        updated.cover_comparison = rating;
+        // An incompatible cast correction must not silently invalidate or remove a rating.
+        validateOfficialFacts(updated, id);
+      }
+      await writeFile(existingPath, `${JSON.stringify(updated, null, 2)}\n`);
     };
     if (!studio) {
       if (fanzaOnlyCache) {
