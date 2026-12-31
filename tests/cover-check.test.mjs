@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import legacy from '../data/cover-comparison-pilot.json' with {type: 'json'};
+import supplements from '../data/cover-comparison-supplements.json' with {type: 'json'};
 import verified from '../data/cover-comparison-verified.json' with {type: 'json'};
 import searchIndex from '../data/search-index-v1.json' with {type: 'json'};
 import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
@@ -70,6 +71,32 @@ test('verified comparisons use distinct same-product stills and keep legacy cont
       for (const sample of entry.samples) assert.equal(sample.match(fanzaImage)?.[1], cid, code);
     }
   }
+});
+
+test('every visible pilot note has a reviewed supplement or a documented missing review', () => {
+  const awaitingReview = new Set(['ADN-810', 'SNOS-422']);
+  const hanCount = (value) => (value.match(/\p{Script=Han}/gu) ?? []).length;
+  const supplemented = [];
+
+  for (const [code, original] of Object.entries(legacy)) {
+    const comparison = getCoverComparison(code);
+    if (!comparison || comparison.note !== original.note) continue;
+    if (awaitingReview.has(code)) {
+      assert.equal(comparison.conclusion, undefined, code);
+      assert.equal(comparison.score, undefined, code);
+      continue;
+    }
+
+    const supplement = supplements[code];
+    assert(comparison.conclusion && supplement, code);
+    assert(hanCount(supplement) >= hanCount(original.note), code);
+    assert(!supplement.includes(comparison.conclusion) && supplement !== original.note, code);
+    assert.doesNotMatch(supplement, /服裝|衣料|配件|髮型|瀏海|打光|色調|背景|布景|道具/u, code);
+    assert.deepEqual(supplement.match(/\d+/gu), original.note.match(/\d+/gu), code);
+    supplemented.push(code);
+  }
+
+  assert.deepEqual(Object.keys(supplements).sort(), supplemented.sort());
 });
 
 test('cover search includes every indexed cast name and preserves catalog and display matches', () => {
