@@ -3,7 +3,6 @@ import PerformerNames from '../../components/PerformerNames.astro';
 import searchIndex from '../../../data/search-index-v1.json';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
-import {approvedPerformerChineseName} from '../../lib/performer-title-name.mjs';
 
 interface PerformerIndexRecord {
   stable_performer_id: string;
@@ -27,7 +26,7 @@ const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, p
       const names = namesById.get(performer.stable_performer_id);
       return (
         <a href={performer.href} data-performer-id={performer.stable_performer_id}>
-          <strong>{approvedPerformerChineseName(performer.stable_performer_id) ?? performer.primary_display_name}</strong>
+          <strong>{performer.primary_display_name}</strong>
           {names && <PerformerNames names={{...names, aliases: []}} />}
           <span>本站收錄 {performer.public_work_count} 部作品</span>
         </a>
