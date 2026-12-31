@@ -20,7 +20,8 @@ export function workTitlePerformerName({code, performer, japaneseName}) {
   const current = primary && officialName && !performerTitleDecision(performer.stable_performer_id)?.preserve_title
     ? formatWorkPerformerName({...performer, index_decision: 'INDEX_READY'}, primary, officialName, Boolean(approved))
     : undefined;
-  if (!current || (existing?.name === current.name && existing.formatted === current.formatted)) return existing;
+  if (!current) return existing;
+  if (existing?.name === current.name && existing.formatted === current.formatted) return current;
   return {...current, fallback: existing};
 }
 

@@ -62,6 +62,7 @@ test('approved cast names expand in order beside another name, including a Roman
   const second = workTitlePerformerName({
     code: 'DSOD-134',
     performer: {...performer, stable_performer_id: 'cc18.tv:actor:29933', primary_display_name: '百永紗里奈'},
+    japaneseName: '百永さりな',
   });
   const formatted = [first, second].reduce((text, candidate) => expandWorkTitle(text, candidate, {maxLength: 70}),
     '有岡美羽與百永紗里奈，親友聚會後的獨占心');
