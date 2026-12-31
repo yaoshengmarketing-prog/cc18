@@ -286,7 +286,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       href: performerHref(id),
       // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
       primary_display_name: pageName,
-      display_name_zh_tw: approvedChinese(id) ?? localized.display_name_zh_tw,
+      display_name_zh_tw: preservePerformerNames ? localized.display_name_zh_tw
+        : approvedChinese(id) ?? localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,
       searchable_aliases: searchableAliases,
@@ -315,7 +316,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       href: performerHref(id),
       primary_display_name: (preservePerformerNames || batchThreeProtectedPaths.has(performerHref(id))
         ? null : approvedChinese(id)) ?? encyclopedia.identity.zh_main,
-      display_name_zh_tw: approvedChinese(id) ?? encyclopedia.identity.zh_main,
+      display_name_zh_tw: preservePerformerNames ? encyclopedia.identity.zh_main
+        : approvedChinese(id) ?? encyclopedia.identity.zh_main,
       name_ja: encyclopedia.identity.name_ja,
       source_name: encyclopedia.identity.name_ja,
       searchable_aliases: [], source_title_aliases: [],
