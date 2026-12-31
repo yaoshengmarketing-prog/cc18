@@ -465,6 +465,13 @@
 - **現在怎麼擋：** 自動產生的檔案（例如 `data/search-index-v1.json`、`data/localization/pending-actress-names.json`）有合併衝突時，先合妥雙方的來源資料、姓名證據、程式與測試，再依序執行 `npm run search-index:build` 和 `npm run localization:pending`。禁止手動挑選 ours 或 theirs。PR #609 的背景腳本即使沒有衝突也重跑這兩個指令，並在推送前執行 `npm run search-index:check`。
 - **還缺什麼：** 目前由 PR #609 的腳本處理。若其他 PR 遇到同類衝突，仍須按本條重建並驗證。
 
+### 64. 舊頁補強 CI 的待補姓名測試有時無法讀取結果（2026-12-31）
+
+- **發生什麼** PR #658 的 CI run 52853638982 在 `pending-actress-names.test.mjs` 報 `Unable to deserialize cloned data`。
+- **根本原因** Node 22 的測試子程序以同一條 stdout 傳送測試結果與普通輸出。收集器在測試程序中印出中文狀態，可能觸發 runner 的訊息解析問題。相關紀錄見 [Node.js #64061](https://github.com/nodejs/node/issues/64061)。
+- **現在怎麼擋** 直接呼叫收集器時以回傳值提供筆數與更新狀態，命令列照常印摘要。測試仍核對兩次寫入的結果及穩定性。
+- **還缺什麼** 仍由 CI 驗證各舊頁分支的內容檢查。#493 的 DLDSS-581 另有對照組內容凍結限制。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
