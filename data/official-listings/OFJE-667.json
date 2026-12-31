@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "id": "OFJE-667",
+  "checked_at": "2027-01-01",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "S1 NO.1 STYLE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=ofje00667",
+    "checked_at": "2027-01-01"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=ofje00667",
+      "checked_at": "2027-01-01",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "S1 官方作品頁",
+      "url": "https://s1s1s1.com/works/detail/OFJE667",
+      "checked_at": "2027-01-01",
+      "opened": true
+    },
+    {
+      "label": "S1 官方女優頁",
+      "url": "https://s1s1s1.com/actress/detail/851980",
+      "checked_at": "2027-01-01",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ofje667/",
+      "checked_at": "2027-01-01",
+      "opened": false,
+      "listed_on": "https://s1s1s1.com/works/detail/OFJE667",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9ofje667/",
+      "checked_at": "2027-01-01",
+      "opened": false,
+      "listed_on": "https://s1s1s1.com/works/detail/OFJE667",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=yWqXe09_ge4&cat=19",
+      "checked_at": "2027-01-01",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2027-01-01"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2027-01-01"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "EMBM-055",
+      "title": "EMBM-055｜六位已婚演員的黑絲襪主題選片評析",
+      "path": "/works/embm-055/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "FWAY-103",
+      "title": "FWAY-103 雛形みくる｜純白形象與高畫質人像企劃選片評析",
+      "path": "/works/fway-103/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "FWAY-104",
+      "title": "從度假設定挑選瀨戶環奈作品",
+      "path": "/works/fway-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "FWAY-106",
+      "title": "FWAY-106 木村愛心｜木村愛心的形象展示企劃選片評析",
+      "path": "/works/fway-106/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-794",
+      "title": "雙視點三角關係，怎麼和鋼琴課設定選？",
+      "path": "/works/mida-794/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-829",
+      "title": "MIDA-829 UNPAI｜五情境主觀 ASMR 企劃",
+      "path": "/works/mida-829/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-850",
+      "title": "MIDA-850｜禁慾一個月的企劃前提",
+      "path": "/works/mida-850/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-865",
+      "title": "從情侶同行到非自願情境，怎麼選這部？",
+      "path": "/works/mida-865/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-866",
+      "title": "MIDA-866｜渡部ほの的禁慾企劃",
+      "path": "/works/mida-866/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-902",
+      "title": "婚禮演奏前的鋼琴課，選片重點在人物關係",
+      "path": "/works/mida-902/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIDA-903",
+      "title": "婚姻背叛、禁慾企劃與借宿關係怎麼選",
+      "path": "/works/mida-903/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIMK-301",
+      "title": "從客人到戀人：舊識重逢如何影響選片",
+      "path": "/works/mimk-301/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MIZD-559",
+      "title": "多人精選與單人情境作品，該怎麼選？",
+      "path": "/works/mizd-559/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "MKMP-763",
+      "title": "從南國寫真到居家女僕，羽月乃蒼兩部作品怎麼選？",
+      "path": "/works/mkmp-763/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "OAE-320",
+      "title": "四國取景與度假村設定，怎麼選瀨戶環奈的形象作品",
+      "path": "/works/oae-320/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "PPBD-325",
+      "title": "群像姿勢主題，怎麼和九井珠奈緒的角色造型作品選？",
+      "path": "/works/ppbd-325/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "REBD-1081",
+      "title": "REBD-1081｜從租借女友設定，轉向介紹夏生なつ本人",
+      "path": "/works/rebd-1081/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SDMM-247",
+      "title": "從夏祭企劃挑片：和田野憂其他作品差在哪",
+      "path": "/works/sdmm-247/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNIS-786",
+      "title": "「出道作」標籤下，該從哪一部看起？",
+      "path": "/works/snis-786/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-313",
+      "title": "SNOS-313｜瀨戶環奈的訪談與多主題企劃",
+      "path": "/works/snos-313/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-334",
+      "title": "從職場權力關係挑選瀨戶環奈作品",
+      "path": "/works/snos-334/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-336",
+      "title": "SNOS-336 田野憂｜異世界女僕的五種服務設定",
+      "path": "/works/snos-336/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-339",
+      "title": "SNOS-339｜安達夕莉與同住好友的三角關係",
+      "path": "/works/snos-339/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-344",
+      "title": "SNOS-344 渡部ほの｜末班車借宿選片評析",
+      "path": "/works/snos-344/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-345",
+      "title": "SNOS-345 鷲尾芽衣｜樸素巨乳的美容院乳頭開發",
+      "path": "/works/snos-345/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-363",
+      "title": "SNOS-363 雛形みくる｜舊識重逢選片評析",
+      "path": "/works/snos-363/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-366",
+      "title": "從矯正駝背到越界指導：這堂瑜伽課的轉折",
+      "path": "/works/snos-366/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-367",
+      "title": "SNOS-367｜不起眼同事的外形反差",
+      "path": "/works/snos-367/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-372",
+      "title": "SNOS-372 清原美優｜母性滿滿的溫柔大姊姊",
+      "path": "/works/snos-372/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-375",
+      "title": "SNOS-375 夏生なつ｜租借女友的約會規則轉折",
+      "path": "/works/snos-375/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-380",
+      "title": "SNOS-380 雛形みくる｜出差同房的職場權力選片評析",
+      "path": "/works/snos-380/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-384",
+      "title": "從24小時共處設定挑選瀨戶環奈作品",
+      "path": "/works/snos-384/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-396",
+      "title": "SNOS-396｜南羽琉的九種情境展示",
+      "path": "/works/snos-396/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-398",
+      "title": "SNOS-398 鷲尾めい｜OL與重視規律的反差魅力",
+      "path": "/works/snos-398/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-404",
+      "title": "SNOS-404｜安達夕莉與交往後的比較壓力",
+      "path": "/works/snos-404/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-405",
+      "title": "SNOS-405 夢乃愛華｜通勤電車劇情選片評析",
+      "path": "/works/snos-405/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-415",
+      "title": "SNOS-415｜同樣由夏生なつ演出，誰在推動情節？",
+      "path": "/works/snos-415/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-419",
+      "title": "從三重關係讀懂這部作品的選片重點",
+      "path": "/works/snos-419/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-423",
+      "title": "從顧問與隊員的關係看選片界線",
+      "path": "/works/snos-423/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-431",
+      "title": "從女僕的五種情境，到反覆加碼的刺激設定",
+      "path": "/works/snos-431/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-461",
+      "title": "行程中的突襲設定，與訪談企劃怎麼選",
+      "path": "/works/snos-461/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-463",
+      "title": "從社團關係挑片：田野憂這部作品與其他企劃差在哪",
+      "path": "/works/snos-463/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-474",
+      "title": "從便利商店的相遇，看婚姻疏離如何成為選片線索",
+      "path": "/works/snos-474/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-476",
+      "title": "「媽媽系」標籤之外，這部作品的起點是什麼",
+      "path": "/works/snos-476/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-483",
+      "title": "SNOS-483｜繼親關係與百日控制設定",
+      "path": "/works/snos-483/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-484",
+      "title": "從旁觀到加入，三人設定改變了什麼？",
+      "path": "/works/snos-484/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-490",
+      "title": "泳池設定如何改變安達夕莉作品的選片方向？",
+      "path": "/works/snos-490/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-513",
+      "title": "辭職信之後，職場關係如何改變選片判斷",
+      "path": "/works/snos-513/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SNOS-525",
+      "title": "三人競爭與單人共處，怎麼選這部共演作",
+      "path": "/works/snos-525/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SONE-912",
+      "title": "從單一主題挑選瀨戶環奈作品",
+      "path": "/works/sone-912/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SONE-974",
+      "title": "以接吻為中心，怎麼選瀨戶環奈這部作品",
+      "path": "/works/sone-974/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SONE-991",
+      "title": "從半同居關係挑選瀨戶環奈作品",
+      "path": "/works/sone-991/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SSIS-270",
+      "title": "單一主題與引退紀錄設定怎麼選",
+      "path": "/works/ssis-270/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SSIS-541",
+      "title": "婚約之後，急診室重逢如何改變選片方向",
+      "path": "/works/ssis-541/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SSIS-795",
+      "title": "引退倒數與秘密下藥，如何影響選片？",
+      "path": "/works/ssis-795/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "SSIS-834",
+      "title": "從轉至 S1 到最後一天：兩種企劃怎麼選",
+      "path": "/works/ssis-834/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "TEK-067",
+      "title": "一部限定的出道安排，後來如何延續",
+      "path": "/works/tek-067/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2027-01-01"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2027-01-01"
+  }
+}
