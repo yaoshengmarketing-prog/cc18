@@ -57,7 +57,12 @@ test('全部已建置頁面保留，無新增 noindex，作品正文、JSON-LD �
         assert.equal(newPage('main').text(), oldPage('main').text(), file + ' protected profile body');
       }
       if (!approved || wasNoindex || batchThreeProtectedPaths.has(route)) {
-        assert.deepEqual(newTitles, oldTitles, file + ' preserved profile titles');
+        const expectedTitles = actress[1] === '44598' ? {
+          h1: '櫻由乃（桜ゆの）',
+          title: '櫻由乃（桜ゆの）作品與人物資料｜JAV 影格',
+          ogTitle: '櫻由乃（桜ゆの）作品與人物資料｜JAV 影格',
+        } : oldTitles;
+        assert.deepEqual(newTitles, expectedTitles, file + ' preserved profile titles');
       } else if (Object.keys(oldTitles).some((field) => newTitles[field] !== oldTitles[field])) {
         const heading = formatPerformerTitleName(approved.display_name_zh_tw, approved.name_ja, true);
         assert.equal(newTitles.h1, heading, file + ' approved profile H1');

@@ -176,7 +176,7 @@ const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
 const displayTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 60}), titleSubject);
 const displaySocialTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 70}), socialTitleSubject);
-const displayHeading = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, maxLength: 70}), heading);
+const displayHeading = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, maxLength: 70}), displayOverride?.h1 ?? heading);
 const {zhTitle, alternateNames} = workDisplayTitles({
   id: review.data.id,
   sourceTitle: displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle,
