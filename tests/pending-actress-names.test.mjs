@@ -50,11 +50,11 @@ test('generated JSON is byte-stable regardless of input order', async (t) => {
   fixtureFile(path, 'data/localization/performers-zh-tw.json', JSON.stringify(localization));
   fixtureFile(path, 'data/localization/performer-title-name-pending.json', JSON.stringify(pending));
   fixtureFile(path, 'data/search-index-v1.json', JSON.stringify(index));
-  await writePendingActressNames(base);
+  assert.deepEqual(await writePendingActressNames(base), {count: 3, changed: true});
   const output = join(path, 'data/localization/pending-actress-names.json');
   const first = readFileSync(output);
   fixtureFile(path, 'data/search-index-v1.json', JSON.stringify({performers: [...index.performers].reverse(), movies: [...index.movies].reverse()}));
-  await writePendingActressNames(base);
+  assert.deepEqual(await writePendingActressNames(base), {count: 3, changed: false});
   assert.deepEqual(readFileSync(output), first);
 });
 

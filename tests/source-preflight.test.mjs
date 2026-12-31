@@ -5,6 +5,7 @@ import {validateSourceForPublication, restoreSourceRelations} from '../scripts/p
 
 const source = JSON.parse(await readFile(new URL('../data/source-records/DSOD-067.json', import.meta.url), 'utf8'));
 const localization = JSON.parse(await readFile(new URL('../data/localization/performers-zh-tw.json', import.meta.url), 'utf8'));
+const ofjeCredit = JSON.parse(await readFile(new URL('./fixtures/source-preflight/ofje-667-performer.json', import.meta.url), 'utf8'));
 const check = (record) => validateSourceForPublication({movieId: source.id, source: record, localization});
 test('excluded source fails publication preflight', () => {
   assert.throws(() => validateSourceForPublication({movieId: 'DSOD-093', source: {id: 'DSOD-093'}, localization}), /excluded work/);
@@ -18,6 +19,20 @@ test('missing performer identities fail early instead of reaching image generati
   const invalid = structuredClone(source);
   invalid.source_relations.performers = [];
   assert.throws(() => check(invalid), /performer relation count mismatch/);
+});
+test('OFJE-667 accepts the recorded actor credit and rejects an unlisted spelling', () => {
+  const record = {...structuredClone(source), id: 'OFJE-667'};
+  const relation = {...ofjeCredit, observed_at: record.fetched_at};
+  record.actress = [relation.source_name];
+  record.source_relations.performers = [relation];
+  const preflight = () => validateSourceForPublication({movieId: record.id, source: record, localization});
+  const before = structuredClone(record);
+  preflight();
+  assert.deepEqual(record, before);
+
+  relation.source_name = '未核對姓名';
+  record.actress = [relation.source_name];
+  assert.throws(preflight, /localization source_name differs from the source relation/);
 });
 test('legacy missing series array fails early and cannot be guessed from a name', () => {
   const invalid = structuredClone(source);
