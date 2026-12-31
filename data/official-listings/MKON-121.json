@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "id": "MKON-121",
+  "checked_at": "2026-12-23",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mkon00121",
+      "checked_at": "2026-12-23",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=2hpINrCV81H&cat=19",
+      "checked_at": "2026-12-23",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-23"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-23"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "ATID-666",
+      "title": "丈夫的前女友，為何讓這段新婚關係多了一層牽連？",
+      "path": "/works/atid-666/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "BBAN-604",
+      "title": "BBAN-604｜為掩蓋過去而維持辣妹形象選片評析",
+      "path": "/works/bban-604/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "CJOD-490",
+      "title": "太太旅行留下的空檔，如何改變女僕與主人的關係？",
+      "path": "/works/cjod-490/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "GVH-902",
+      "title": "哥哥女友的提案，與丈夫前女友來訪怎麼選？",
+      "path": "/works/gvh-902/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "IESP-764",
+      "title": "後輩背叛後，臥底任務變成脫身難題",
+      "path": "/works/iesp-764/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "LOL-249",
+      "title": "相近的藥物設定，人物架構有何不同？",
+      "path": "/works/lol-249/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "MDBK-432",
+      "title": "四人褲襪企劃，怎麼和北岡果林的劇情作品選？",
+      "path": "/works/mdbk-432/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "MIMK-291",
+      "title": "MIMK-291 北岡果林｜援交企劃外殼下，以系列累計突破10萬部為主軸的展示型作品",
+      "path": "/works/mimk-291/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "PBD-530",
+      "title": "多人題材精選，還是單人職場故事？",
+      "path": "/works/pbd-530/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "SDDE-770",
+      "title": "遊戲終端機與公寓結界，兩種支配設定怎麼選？",
+      "path": "/works/sdde-770/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "SQTE-729",
+      "title": "按摩師與顧客的設定，和女僕題材怎麼選？",
+      "path": "/works/sqte-729/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "SQTE-737",
+      "title": "主動邀請與哥哥女友的提案，人物關係怎麼選？",
+      "path": "/works/sqte-737/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-23"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-23"
+  }
+}

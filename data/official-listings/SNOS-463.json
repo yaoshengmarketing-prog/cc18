@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-463",
+  "checked_at": "2026-12-14",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "S1 NO.1 STYLE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=snos00463",
+    "checked_at": "2026-12-14"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=snos00463",
+      "checked_at": "2026-12-14",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=86MuMS7W2dt&cat=19",
+      "checked_at": "2026-12-14",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-14"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-14"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "SDMM-247",
+      "title": "從夏祭企劃挑片：和田野憂其他作品差在哪",
+      "path": "/works/sdmm-247/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    },
+    {
+      "id": "SNOS-336",
+      "title": "SNOS-336 田野憂｜異世界女僕的五種服務設定",
+      "path": "/works/snos-336/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    },
+    {
+      "id": "SNOS-431",
+      "title": "從女僕的五種情境，到反覆加碼的刺激設定",
+      "path": "/works/snos-431/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-14"
+  }
+}

@@ -1,44 +1,61 @@
 {
   "schema_version": 2,
   "id": "MNGS-077",
-  "checked_at": "2026-09-16T07:22:03.898Z",
-  "review_sha256": "440ff8755cc3f3f28875d0ca3f67403146865f9de502ab1eee4e984be4025289",
+  "checked_at": "2026-12-23T09:21:32.972Z",
+  "review_sha256": "a38f85711c0a339606861ced4d1535a6a8823acd0e8f18526b2bddb5799c7054",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice"
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "missing_quick_decision",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "最直接的理由，是它有一個非常明確而且帶刺激性的來源概念：\"散發異味的臭大叔\"。在目前可追溯的公開資料裡，這不是附帶標籤，而是最能區分作品的核心企劃。也因為這個設定本身就具有強烈排斥感與題材辨識度，它會直接影響觀眾是否願意進場。若你本來就會被極端設定、單點概念或企劃鉤子吸引，這類作"
-        },
-        {
-          "paragraph": 4,
-          "excerpt": "依現有來源判斷，它更接近企劃展示型作品，而不是以完整敘事見長的劇情片。原因很單純：可確認的資料集中在標題概念、演出者、行為標籤與配信資訊，卻沒有足夠的公開內容支持更細的劇情分析。creative_seed_brief 雖然另列出\"監禁家族計畫\"與\"監禁\"等概念，但同時也明確指出未"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "missing_quick_decision",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 6,
+    "sections": 8,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }

@@ -1,36 +1,63 @@
 {
   "schema_version": 2,
   "id": "EBWH-366",
-  "checked_at": "2026-09-16T06:56:16.698Z",
-  "review_sha256": "348082c14e4ddcb5744f41644022f072495e9da83ccbc91fc669d06044beed35",
+  "checked_at": "2026-12-12T08:24:35.345Z",
+  "review_sha256": "67a303f8f6b2ef249663c169eeb21dfca0beee5cbb3286f50ee7d27c2727da22",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "formulaic_pivot_observed",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "最明確的切入點，是作品把「暑假回鄉下老家」放在核心概念上。這不是單純堆疊演員標籤或規格字眼，而是一個足以先決定觀看預期的企劃前提：它先給出季節感、地點感與返鄉情境，再由這個設定去包住整體內容。對選片者來說，若你在意的是帶有情境入口的作品，而不是只看單一身材或畫質標示，這類型會更有"
-        }
-      ]
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 1,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

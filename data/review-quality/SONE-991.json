@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SONE-991",
+  "review_sha256": "065fe76db9f973308d3cb502a9743d287f81952cf9134bba6d5117d24b093a19",
+  "selected_thesis": "本作的選片線索是剛交往的戀人與半同居關係；想看度假、訪談或行程突襲設定的讀者，可依本站同演員評析分別查找。",
+  "title_basis": {
+    "performer": "瀨戶環奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "瀨戶環奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最強女主角變成我的女朋友",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "瀨戶環奈",
+    "presentation_feature": "最強女主角變成我的女朋友",
+    "editorial_judgment": "以公開簡介中的戀人關係為比較軸，說明本作與同演員已發布評析的設定差異，並分清配信與實體版本資料。",
+    "source_keywords": [
+      "瀨戶環奈",
+      "最強女主角變成我的女朋友",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定兩人剛開始交往，並以甜蜜相處和半同居作為主軸。",
+      "supports": "本作適合優先按戀人關係選片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FWAY-104 的公開簡介設定在度假村；SNOS-313 提及訪談與多主題企劃；SNOS-461 以繁忙行程中的突襲拍攝為前提。",
+      "supports": "同演員作品可依人物關係、場景與企劃起點做具體取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列官方發售日、實體版本片長及導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須分別標示類型及版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的讚語當成演出或成片品質評價。",
+    "未推定官方系列、前作、後作或影片章節。",
+    "未補寫影片畫面、聲音、台詞、實際節奏及 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}

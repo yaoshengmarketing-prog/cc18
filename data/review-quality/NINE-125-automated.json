@@ -1,39 +1,52 @@
 {
   "schema_version": 2,
   "id": "NINE-125",
-  "checked_at": "2026-11-06T22:51:54.424Z",
-  "review_sha256": "4316ea429832df0db651ba06186a770120a655e624aa700d4e1cd806cbd45c8e",
+  "checked_at": "2026-12-23T21:26:06.716Z",
+  "review_sha256": "875075e291ff1bac63f4c7712060fb465aa42731e1002ca1351229479f5887b9",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "reader_facing_production_meta",
     "title_lacks_source_core_concept",
-    "missing_creative_reconstruction_audit",
-    "insufficient_search_intents"
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
   ],
   "findings": [
+    {
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 14,
+          "excerpt": "MOMONA 是標題使用的人物稱呼，來源演員關係沒有對應的 stable ID，因此本站收錄範圍內不能列同演員時間軸。文案同時訴諸 OL 角色、豐滿外形及主動人物形象，最適合的判讀是看這三項是否符合偏好。拿 [DOKS-693](/works/doks-693/) 的 OL 後輩"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "missing_creative_reconstruction_audit",
-      "scope": "PASS_WITH_NOTES"
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
-      "code": "insufficient_search_intents",
+      "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 5,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 2,
-    "recommendations": 0
+    "search_questions": 3,
+    "recommendations": 1
   }
 }

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "movie_id": "BBAN-610",
+  "generated_at": "2026-12-18T07:02:25.614Z",
+  "source_snapshot_hash": "sha256:492dc942b82754229d2466d42b1a58173b14a29c9414db4464ecc9339f847ee3",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按公寓鄰居、長洋裝與跟蹤情境選片，可先看本作；想找以姿態為中心的同演員企劃，可查 NEO-856。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以搬入公寓的丸最稀有與鄰居西野繪美之間的關係為起點。",
+      "長洋裝是引出鄰居注意的服裝線索，跟蹤則是選片時應留意的情境。",
+      "NEO-856 的公開簡介聚焦姿態企劃，與本作的人物關係設定不同。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想看服裝線索如何連到公寓鄰居關係設定的讀者。",
+      "想在丸最稀有的站內作品中，挑選有明確人物關係前提的讀者。"
+    ],
+    "not_for": [
+      "不想接觸跟蹤與越界情境的讀者。",
+      "只想找以單一姿態概念為中心、較少依賴人物關係前提的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "NEO-856",
+      "relation_type": "same_performer",
+      "reason": "同樣由丸最稀有出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "丸最稀有"
+      ],
+      "contrast_signals": [
+        "イク時はいつも足ピン",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 NEO-856 的公開設定差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "DVD 與配信版片長是否相同？"
+  ]
+}

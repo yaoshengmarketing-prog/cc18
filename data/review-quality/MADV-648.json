@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MADV-648",
+  "review_sha256": "204a16541c96ea5cfd575a8cd876629a2a8dadd62751ed787eacb7629d7493b9",
+  "selected_thesis": "本作的公開文案以柏木小夏、競賽泳衣及已婚者受到誘惑的關係為選片線索；PPBD-325 則以多位演員共享的姿勢主題為線索。兩者的差別在人物關係與企劃範圍，不能據此評斷成片品質。",
+  "title_basis": {
+    "performer": "柏木小夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柏木小夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柏木小夏",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從公開文案的人物關係與企劃範圍，區分本作和同演員的群像作品。",
+    "source_keywords": [
+      "柏木小夏",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定住在附近的柏木小夏穿著競賽泳衣，主動接近一位已婚者。",
+      "supports": "本作可依服裝與婚外關係前提挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 PPBD-325 公開資料列有柏木小夏，並以多位演員及共同姿勢主題為企劃線索。",
+      "supports": "兩作可比較單人關係設定與群像共同主題的選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期須依類型分開記錄，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測影片章節、畫面、聲音、表演或觀看節奏。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未推定系列前後作、導演、官方評價或 DVD 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

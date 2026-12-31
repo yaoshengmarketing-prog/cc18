@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "APAK-342",
+  "generated_at": "2026-12-23T20:45:39.192Z",
+  "source_snapshot_hash": "sha256:291ce44224ac908a80be1e5681536e677b40eb687c1db29eb83be8a56de09968",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看相約到飯店的女職員設定，可選本作；想看職場上下級權力衝突或男士美容服務，可先比較站內同演員作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以女職員赴飯店相約作為人物關係的起點。",
+      "WAAA-704 的來源設定集中在雙人女上司與部下的權力關係。",
+      "CJOD-548 的來源設定以男士美容服務為主。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按飯店相約與女職員身分挑選釈アリス作品的讀者。",
+      "想比較同演員在不同人物關係設定中的作品起點的讀者。"
+    ],
+    "not_for": [
+      "專找女上司與部下權力衝突設定的讀者；WAAA-704 更直接。",
+      "專找男士美容服務企劃的讀者；CJOD-548 更符合該條件。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MVSH-006",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "搬到對面房間的大姊姊",
+        "中出"
+      ]
+    },
+    {
+      "movie_id": "CJOD-548",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "回春アジアンメンズエステ",
+        "癡女"
+      ]
+    },
+    {
+      "movie_id": "DVMM-457",
+      "relation_type": "same_performer",
+      "reason": "同樣由釈アリス出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "釈アリス"
+      ],
+      "contrast_signals": [
+        "釋愛麗絲",
+        "辣妹"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員的職場題材差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期各是什麼？",
+    "目前有哪些已核對的版本、連結與評價資料？"
+  ]
+}

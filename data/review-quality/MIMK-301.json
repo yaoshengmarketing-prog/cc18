@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIMK-301",
+  "review_sha256": "bbf736a200da4b68e04b7b8b03a375f48bb9920d7e31a0b405a5c57701a90a97",
+  "selected_thesis": "本作的可辨識之處，是前同班同學在成人服務情境重逢，公開文案再把關係推向告白與交往；選片時可與 SNOS-405 的公共場所非自願騷擾題材明確區分。",
+  "title_basis": {
+    "performer": "夢乃愛華",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "夢乃愛華",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "系列累計突破20萬部",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "夢乃愛華",
+    "presentation_feature": "系列累計突破20萬部",
+    "editorial_judgment": "以舊識重逢、再次見面與交往後的關係界線作為選片線索，並對照同演員另一部作品的非自願題材。",
+    "source_keywords": [
+      "夢乃愛華",
+      "系列累計突破20萬部",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方標題與來源檔簡介都以舊識重逢、客人轉為戀人為主軸。",
+      "supports": "本作可依人物原有關係及後續關係變化辨識，不能只按成人內容標籤選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介寫到再次指名、告白、交往及交往後的嫉妒。",
+      "supports": "適合想看關係逐步改變的讀者；不適合排斥服務與客人關係界線及嫉妒情節的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SNOS-405 評析與其來源簡介以通勤電車上的非自願騷擾事件為起點。",
+      "supports": "兩部雖同由夢乃愛華演出，選片時須區分舊識戀愛設定與公共場所非自願題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版片長，且日期欄位類型不同。",
+      "supports": "版本片長與日期須分別標示，不把來源檔日期改稱官方配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將標題中的系列累計銷量宣傳語解讀為本片銷量或成片品質。",
+    "不推論兩種版本片長差異對應哪些畫面。",
+    "不依番號或宣傳用語推定官方系列、前作或後作。",
+    "不補寫影片畫面、聲音、台詞呈現、觀看感受或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

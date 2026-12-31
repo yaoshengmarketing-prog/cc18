@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "STCV-615",
+  "review_sha256": "2ecd0374113b7ac13110b55d121f520ab0872741333b8faf91799ee2cfac7c7b",
+  "selected_thesis": "來源簡介以健談的妃真主導對話、逐步得知便利商店店長小栗先生的感情經歷為起點；這比來源標籤更能幫讀者辨認題材，但目前沒有足夠材料比較其他作品或判斷成片呈現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人企劃",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從來源簡介中的對談主導者與人物關係切入，說明它能回答的選片問題，以及官方資料缺漏造成的限制。",
+    "source_keywords": [
+      "素人企劃",
+      "高畫質",
+      "AV女優片",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫小栗先生是便利商店店長，並由妃真主導兩人的對話。",
+      "supports": "可將跨世代對談與逐漸談及感情經歷，作為本作的設定線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期為 2026-12-15，但未核實日期類型。",
+      "supports": "只能保留為來源檔日期，不能稱作官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料核對紀錄標示頁面未能讀取，日期、片長、導演與系列均無已核實數值。",
+      "supports": "相關欄位須明寫尚無紀錄，不能推算版本或系列順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站同演員已發布評析的掃描結果為空，FANZA 評分與章節資料也尚無紀錄。",
+      "supports": "目前不能建立同演員作品連結，也不能引用評價或安排影片章節。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題或簡介中的「妃真」升為已核實的演員主要名稱。",
+    "不把來源檔日期改稱官方發售日或配信開始日。",
+    "不推算片長、導演、系列、前後作或 FANZA 評價。",
+    "不從宣傳描述推論實際畫面、演出或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

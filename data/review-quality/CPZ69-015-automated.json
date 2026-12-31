@@ -1,35 +1,21 @@
 {
   "schema_version": 2,
   "id": "CPZ69-015",
-  "checked_at": "2026-10-31T12:08:40.663Z",
-  "review_sha256": "b0a5db6b5cce1441f8b2f0663bfd1d429e85efb4305c0bc9cc2c2d601d116625",
+  "checked_at": "2026-12-24T20:25:37.096Z",
+  "review_sha256": "a2bc96092384e1418953117f3d302057df27fe42ff3565977fa030ebdfd17a85",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_movie_id_in_titles",
-    "title_lacks_source_signals",
-    "missing_decision_value",
     "formulaic_pivot_observed",
-    "body_lacks_source_adult_vocabulary",
     "title_lacks_source_core_concept",
-    "insufficient_sections"
+    "sitewide_reused_sentences",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
-    {
-      "code": "missing_movie_id_in_titles",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "title_lacks_source_signals",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "missing_decision_value",
-      "scope": "PASS_WITH_NOTES"
-    },
     {
       "code": "formulaic_pivot_observed",
       "scope": "PASS_WITH_NOTES",
@@ -42,26 +28,30 @@
       ]
     },
     {
-      "code": "body_lacks_source_adult_vocabulary",
-      "scope": "PASS_WITH_NOTES",
-      "reason": "COVERAGE_WARNING"
-    },
-    {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 1,
+    "sections": 7,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }

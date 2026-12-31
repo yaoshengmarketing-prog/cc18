@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SONE-337",
+  "review_sha256": "d1bdf0a650b67f7305c22dc0076731c739e402c24a223e63078bfa07fb03fed6",
+  "selected_thesis": "本作的公開文案以葵司的從業經驗和單人企劃為主軸；SSNI-645 有明確的上司妻子關係前提，SSNI-940 則著重接觸範圍。讀者可依想找的設定挑選，無須把宣傳詞當成演出品質的評價。",
+  "title_basis": {
+    "performer": "葵司",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵司",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "豪華新鮮",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵司",
+    "presentation_feature": "豪華新鮮",
+    "editorial_judgment": "比較同演員作品公開設定的差別，並分清三種日期紀錄與兩個版本的片長。",
+    "source_keywords": [
+      "葵司",
+      "豪華新鮮",
+      "自拍形式",
+      "紀錄片形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介與 S1 官方原題都以葵司的從業經驗作為宣傳重點。",
+      "supports": "本作可從演員經驗主題切入，但宣傳用語不能證明實際演出品質或個人經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSNI-645 的來源簡介設定為與上司妻子之間的秘密關係。",
+      "supports": "偏好明確人物關係前提的讀者，可用它與本作比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSNI-940 的來源簡介把接觸範圍放在重點。",
+      "supports": "偏好按具體互動主題挑選的讀者，可用它與本作比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 記錄 DVD 版 150 分鐘；FANZA 公開前端資料記錄配信版 147 分鐘。",
+      "supports": "兩個版本的片長相差 3 分鐘，應按版本分開閱讀；現有資料不能解釋內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的從業年數當作已獨立核實的人物履歷。",
+    "未推論實際畫面、聲音、演出品質或兩個版本的內容差異。",
+    "未將同演員作品稱為官方前作、後作或同系列作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}

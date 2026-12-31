@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "SPSF-79",
+  "review_sha256": "e3185cca0c533cbdc1037adf8d544b67fedd92f93e4124a2750ef9d14d4f498c",
+  "selected_thesis": "本作來源簡介以春華追查奪走父親性命的王、潛入地下格鬥大會為主線；相較於 SPSF-63 的超級女俠對抗多方敵人，選片差異在追查對象與故事起點，而非可由文案判定的成片品質。",
+  "title_basis": {
+    "performer": "光",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "光",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "秘経穴破壊ドミネーション",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "光",
+    "presentation_feature": "秘経穴破壊ドミネーション",
+    "editorial_judgment": "以公開簡介中的追查動機與對手關係，說明本作和光的另一部站內評析有何選片差異。",
+    "source_keywords": [
+      "光",
+      "秘経穴破壊ドミネーション",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明春華追查王，並進入地下格鬥大會。",
+      "supports": "以追查動機、格鬥大會及王的對立關係作為本作選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯資料確認 SPSF-63 同樣由光演出；其來源簡介寫到超級女俠與多方敵人的衝突。",
+      "supports": "比較兩作的故事起點與對手配置，並連向已發布的站內評析。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-20 的官方資料紀錄未取得日期、版本片長、導演與官方系列；FANZA 評價和章節亦尚無紀錄。",
+      "supports": "將未核實欄位明確留空，不以來源檔日期推定官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為官方發售日或配信開始日。",
+    "未從來源系列名稱推定片商已確認官方系列或前後作。",
+    "未補寫任何版本片長、FANZA 評分、評論或影片章節。",
+    "未將來源簡介寫成已觀看的畫面、聲音、台詞或演出評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDNM-571",
+  "review_sha256": "05b5df81e63b1527188dc13d5b78595c5a2adfb2ce794b5bbaef13a4e0f3cf2e",
+  "selected_thesis": "公開簡介把母親身分帶來的顧慮，連到首次體驗女性專用風俗的選擇；這個人物動機比單看廠牌標籤更能幫讀者判斷題材。",
+  "title_basis": {
+    "performer": "渋谷月季",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "渋谷月季",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "想一直對兒子當個好母親",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "渋谷月季",
+    "presentation_feature": "想一直對兒子當個好母親",
+    "editorial_judgment": "以公開簡介中的母親身分、原先顧慮與初次體驗三個線索解讀選片方向，並分列不同日期類型與片長版本。",
+    "source_keywords": [
+      "渋谷月季",
+      "想一直對兒子當個好母親",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄大阪單親媽媽首次前往東京，並初次體驗女性專用風俗；她原先因母親身分而有所顧慮。",
+      "supports": "人物動機與初次體驗共同構成本作的題材辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁列出品日、導演及既有官方頁片長，系列欄未列。",
+      "supports": "作品資料及系列狀態須按官方欄位陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列發售日、配信開始日與配信版片長。",
+      "supports": "發售、配信及片長版本可分別核對。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將簡介中的人物設定寫成演員的真實家庭經歷。",
+    "不依廠牌標籤推定婚姻狀態、官方系列或前後作。",
+    "不推論影片的實際演出、視聽呈現或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

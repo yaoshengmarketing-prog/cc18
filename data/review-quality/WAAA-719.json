@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-719",
+  "review_sha256": "d5780fe625b544cf42e846b393b45f6f694fce44d08ab4a52408eb452dc749d8",
+  "selected_thesis": "本作的選片線索是既有戀人因風俗店之事起爭執，女友再以多種服裝角色扮演表達不滿；它與職場上下級或秘密關係題材的差別，在於衝突從原有伴侶關係開始。",
+  "title_basis": {
+    "performer": "新井里真",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新井里真",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "唾液潑精",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新井里真",
+    "presentation_feature": "唾液潑精",
+    "editorial_judgment": "比較同演員作品的人物關係起點，讓讀者依戀人衝突、職場權力或秘密關係選片。",
+    "source_keywords": [
+      "新井里真",
+      "唾液潑精",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明女友因男友出入角色扮演風俗店而生氣，並列出兔女郎、貓耳與女僕等服裝。",
+      "supports": "本作以既有戀人的衝突和服裝角色扮演作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WAAA-704 來源簡介設定雙人女上司與犯錯部下；CJOD-547 來源簡介設定女友朋友介入秘密關係。",
+      "supports": "同演員作品可依人物原本的關係與衝突起點區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁列官方發售日與 DVD 版片長；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須按來源類型及版本分開記錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為配信開始日。",
+    "未由宣傳文字推論實際畫面、聲音、演出或作品品質。",
+    "未由相近番號或同一片商推定官方系列及前後作。",
+    "未引用尚無紀錄的 FANZA 評價、評論或官方章節表。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

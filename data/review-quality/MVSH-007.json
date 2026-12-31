@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MVSH-007",
+  "review_sha256": "e58bc0266560634bf47826478a1dc0267463dd2907e4490cfda4f7802fc20b93",
+  "selected_thesis": "本作的來源簡介集中於強制性的口部題材；DSOD-085 則以豪雨中斷出差後的上司與部屬關係作為故事起點。兩部的選片差異在題材核心，而非可由文案判定的成片品質。",
+  "title_basis": {
+    "performer": "葉月なぎさ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葉月なぎさ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "喉犯",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葉月なぎさ",
+    "presentation_feature": "喉犯",
+    "editorial_judgment": "以強制題材與職場關係的設定差異，協助讀者在兩部同演員作品間選擇。",
+    "source_keywords": [
+      "葉月なぎさ",
+      "喉犯",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介集中於強制性的口部題材。",
+      "supports": "支持將題材本身視為本作的主要選片線索；不據此推論畫面或演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-085 的來源快照以豪雨中斷出差、與上司同房作為情境。",
+      "supports": "支持兩部作品在人物關係與故事起點上的比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日與配信版片長。",
+      "supports": "支持將官方日期與來源檔日期分列，並明確標示片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「葉月渚」升為人物主要名稱；已核對的人物關係與官方日文署名均為葉月なぎさ。",
+    "未將來源檔日期推定為配信開始日。",
+    "未推定 DVD 版片長、官方系列、前後作、評價分數或影片章節。",
+    "未根據宣傳文案描述實際畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

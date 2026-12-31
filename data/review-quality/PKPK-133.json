@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PKPK-133",
+  "review_sha256": "5940eb29f6af9755f7001a073cbf3b6b185dced8dde18235ad9e85a10fc8421c",
+  "selected_thesis": "來源簡介先寫俱樂部邂逅與到家相聚，再讓兩名後輩加入；想按人物組合挑片，這個轉折比外觀標籤更有辨識力。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以來源簡介中的人物組合變化，區分兩人相約與多人聚會兩種選片需求。",
+    "source_keywords": [
+      "獨家",
+      "美少女設定",
+      "自拍形式",
+      "辣妹風格"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源快照的簡介先寫俱樂部邂逅與到家相聚，之後寫兩名後輩加入。",
+      "supports": "本作的設定由兩人相約轉向多人聚會，可作為選片取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026-08-21，配信版片長為 45 分鐘。",
+      "supports": "配信日期與版本資料可分別核對，不能取代來源檔日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料未列系列，導演尚無紀錄；本站掃描未找到其他已發布的同演員評析頁。",
+      "supports": "目前沒有足夠依據建立系列前後作或同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「詩織」認定為已核實的演員姓名。",
+    "未推定官方發售日、導演、系列前後作或影片章節。",
+    "未將來源文案對人物意願的說法當作已核實的畫面事實，也未推論成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

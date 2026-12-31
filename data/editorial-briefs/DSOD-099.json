@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-099",
+  "generated_at": "2026-12-17T14:49:39.347Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DSOD-099.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "痴女POV",
+    "premise": "作品以「痴女POV」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「痴女POV」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "痴女POV",
+      "彩月七緒",
+      "青梅竹馬"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "騎乘位"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "這部的青梅竹馬家教設定，與彩月七緒其他已發布評析及同系列作品相比，讓讀者如何選片？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dsod099",
+      "supports": "官方日文原題、發售日、DVD 版片長、導演、系列與演員署名。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "官方配信開始日、配信版片長及品番；資料已於 2026-12-17 由既有流程核對。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ab1H0eaIXbg&cat=19",
+      "supports": "本站來源檔的日期、人物關係、家教情境與故事起點；該頁本次未另行開啟。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=snN9PvyNk1&cat=19",
+      "supports": "同演員 MNGS-087 的來源設定，供比較人物關係。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hZbCfcfga13&cat=19",
+      "supports": "同系列 DSOD-089 的來源設定，供比較故事場景。"
+    }
+  ],
+  "angle_candidates": [
+    "青梅竹馬受託擔任家教，如何成為本作的選片線索",
+    "同系列的家庭場景與醫院場景有何差別",
+    "配信版與 DVD 版的日期、片長應如何分辨"
+  ],
+  "selected_thesis": "本作以青梅竹馬受託擔任家教、在房間發現成人雜誌後提出好奇問題為起點；想按熟人關係與家庭場景選片，可與同系列的醫院照護設定及同演員的單人支援企劃分開看。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "彩月七緒",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "痴女POV",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "彩月七緒的青梅竹馬家教邀約",
+  "display_short_title": "青梅竹馬的家教邀約",
+  "title": "家教關係如何轉成青梅竹馬的好奇提問",
+  "seo_title": "DSOD-099 彩月七緒｜青梅竹馬家教設定選片評析",
+  "social_title": "彩月七緒的青梅竹馬家教邀約｜痴女POV 選片",
+  "short_review": "彩月七緒出演的這部ダスッ！作品，以青梅竹馬受託擔任家教為起點。選片時可先看自己偏好熟人間的家庭情境，還是同系列另一部的醫院照護設定。",
+  "editorial_angle": "以家教委託和青梅竹馬關係辨識本作，再用同演員、同系列的具體設定差異協助選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明貴志的母親請七緒擔任家教，兩人原是青梅竹馬；七緒在房間發現成人雜誌後提出好奇問題。",
+      "supports": "本作的選片重點是既有熟人關係與家教委託交會。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演三島六三郎、系列「痴女POV」；同系列 DSOD-089 的來源簡介以醫院照護為設定。",
+      "supports": "兩作可按家庭家教與醫院照護的情境差異選擇，不能據此推論成片品質或系列順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日 2026-10-13、DVD 版 120 分鐘；FANZA 公開前端資料列官方配信開始日 2026-10-09、配信版 124 分鐘。",
+      "supports": "日期類型與片長版本須分別標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定兩種版本相差的內容。",
+    "未將同系列作品稱為前作或後作。",
+    "未推論影片章節、實際演出、聲音或觀看品質。",
+    "未補寫 FANZA 評分、評論或女優官方 X。"
+  ],
+  "decision_guide": {
+    "thesis": "想看青梅竹馬因家教委託重新相處的設定，可先查本作；想看同系列的醫院照護設定，則可查 DSOD-089。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以母親委託家教，帶出貴志與青梅竹馬七緒的再次相處。",
+      "本作來源標籤列第一人稱視點，官方系列名稱為「痴女POV」。",
+      "官方章節表尚無紀錄，不能依公開資料描述影片分段。"
+    ],
+    "audience_for": [
+      "想依青梅竹馬、家教委託與家庭場景挑選彩月七緒作品的讀者。",
+      "想比較「痴女POV」系列中家庭情境與醫院照護情境的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好沒有既有人物關係、直接以單人支援企劃作為設定的讀者；站內 MNGS-087 更接近這項需求。",
+      "需要官方章節表或既有觀眾評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同系列 DSOD-089 的公開設定差在哪？",
+      "官方發售日、配信開始日與來源檔日期各指什麼？",
+      "DVD 版與配信版的片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從家教委託看本作設定",
+      "body": "DSOD-099 由彩月七緒出演，片商為ダスッ！；片商官方日文署名同為「彩月七緒」。本站來源簡介寫貴志與母親同住，母親因擔心他的成績，請青梅竹馬七緒擔任家教。七緒答應後，兩人在貴志房間一起溫習；她發現成人雜誌，進而提出對成人話題的好奇問題。這個起點同時包含母親的委託、兩人原有的熟人關係，以及家教情境的轉折，比單看「青梅竹馬」標籤更能說明本作適合誰。片商官方日文原題也明列青梅竹馬與提問設定；片商作品頁簡介的其他細節尚無可引用紀錄，因此上述事件順序依本站來源簡介敘述，不延伸成實際影片分段。"
+    },
+    {
+      "heading": "與同演員、同系列作品怎麼選",
+      "body": "若想看彩月七緒出演、但人物關係較少依賴既有故事前提的企劃，可比較[MNGS-087](/works/mngs-087/)：它的來源簡介以單人支援企劃為中心；本作則先交代青梅竹馬及家教委託。若要沿同系列挑片，本站已發布的[DSOD-089](/works/dsod-089/)同列「痴女POV」，來源設定是醫院中的照護關係；本作發生在貴志家中，以原本相識的兩人開始。家庭熟人關係與醫院照護，是選擇這兩部時可直接核對的差異，不能據此判斷哪部演出較好。官方資料列本作導演三島六三郎、系列「痴女POV」；可核對的前作、後作關係尚無紀錄，不依番號推算。"
+    },
+    {
+      "heading": "彩月七緒的其他站內評析",
+      "body": "本站程式掃描到的其他已發布同演員評析，除上述 MNGS-087 外，還有[ADN-821](/works/adn-821/)、[CAWB-040](/works/cawb-040/)、[DSOD-060](/works/dsod-060/)、[JUR-897](/works/jur-897/)、[MNGS-070](/works/mngs-070/)、[MNGS-079](/works/mngs-079/)、[MNGS-094](/works/mngs-094/)、[MUCD-369](/works/mucd-369/)、[MUKD-586](/works/mukd-586/)、[NSODN-025](/works/nsodn-025/)、[PPPE-449](/works/pppe-449/)、[PRED-907](/works/pred-907/)及[SODAH-012](/works/sodah-012/)。其中[ADN-821](/works/adn-821/)的來源設定是已婚上班族與後輩的職場關係；想看家庭中的青梅竹馬與家教委託，則從本作查起。這些連結代表本站已發布評析，不代表作品間有官方續作關係。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "本作官方發售日為 2026 年 10 月 13 日，見[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod099)。官方配信開始日為 2026 年 10 月 9 日，據本次已核對的 FANZA 公開前端資料。本站來源檔日期另記為 2026 年 10 月 9 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也保留為另一筆紀錄。DVD 品番為 DSOD099，FANZA 品番為 dsod00099。片商官方作品頁記錄 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dsod00099)對應的配信版片長為 124 分鐘。兩版紀錄相差 4 分鐘；現有資料不能說明差異來自哪些內容。正版資料另可查[ダスッ！官方女優頁](https://dasdas.jp/actress/detail/867786)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dsod099/)的網址取自片商官方作品頁購買連結，本次未開啟該 DVD 頁，因此不引用其欄位。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "常見問題與資料範圍",
+      "body": "問：10 月 9 日與 10 月 13 日哪天是發售日？答：片商列 2026 年 10 月 13 日為官方發售日；FANZA 資料列 2026 年 10 月 9 日為官方配信開始日。本站來源檔也記 10 月 9 日，但其日期類型尚未核實。問：為何看到兩種片長？答：它們分屬 DVD 與配信版本，不能互相替代；版本差異的具體內容尚無紀錄。問：有官方章節或 FANZA 評價可參考嗎？答：官方章節表、FANZA 評價分數與評論均尚無紀錄。本文所用片商作品頁、女優頁及 FANZA 公開前端資料的核對日均為 2026 年 12 月 17 日；故事起點及比較作品設定取自本次提供的來源快照與本站已發布評析名單。本次沒有觀看影片內容，以上判斷只涉及公開設定與版本資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "f8996168e881f68f926728f3364b33d5994fe14c3eed2493012d5ad9cef5dd96",
+    "response_sha256": "79fc8e9b62a87c5fb7a9d1589479269bbf2ce17526174a9d10143e3b194032b9",
+    "research_input_sha256": "41e25acb34075cbdf273e076bb978006d62ca1aff4f3cd71a1115cf5f2d5e019",
+    "official_facts_sha256": "a2d9536b64453ea0f1f88bbc2acbc1120ea78a6529a0ad6bfe39553d187f2972",
+    "official_listings_sha256": "105dd012f718731f8ee5f9d35b60be44ebf3c4613acd5b741beac83540237a07",
+    "related_source_ids": [
+      "MNGS-094",
+      "MUCD-369",
+      "ADN-821",
+      "MNGS-087",
+      "MUKD-586",
+      "DSOD-089"
+    ]
+  }
+}

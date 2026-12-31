@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-156",
+  "checked_at": "2026-12-25",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ダスッ！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dsod00156",
+    "checked_at": "2026-12-25"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dsod00156",
+      "checked_at": "2026-12-25",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=aJOxXKfT7a7&cat=19",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-25"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DLDSS-456",
+      "title": "從店內偶遇到職場保密，這部怎麼選",
+      "path": "/works/dldss-456/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DOGG-004",
+      "title": "緊縛關係設定與精選輯，該怎麼選",
+      "path": "/works/dogg-004/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "EMBM-055",
+      "title": "EMBM-055｜六位已婚演員的黑絲襪主題選片評析",
+      "path": "/works/embm-055/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "JUQ-494",
+      "title": "深吻主軸與關係劇情，該怎麼選",
+      "path": "/works/juq-494/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "JUR-111",
+      "title": "婚事將近，身分疑雲從兩人之間延伸到家族",
+      "path": "/works/jur-111/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MUCD-372",
+      "title": "從精選輯與單人設定的差別選片",
+      "path": "/works/mucd-372/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "WO-009",
+      "title": "從拜師到家人面前的預演，這部怎麼選",
+      "path": "/works/wo-009/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-25"
+  }
+}

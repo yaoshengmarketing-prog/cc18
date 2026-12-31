@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "HMN-934",
+  "generated_at": "2026-12-24T20:48:12.972Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-934.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "香水純",
+    "premise": "作品以「香水純」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「香水純」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "香水純",
+      "HMN-934-LTX",
+      "中出",
+      "女教師",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由香水純演出的兩部本站作品，人物面對的權力關係有什麼差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN934",
+      "supports": "本作的片商、官方發售日、DVD 版片長、導演、日文署名與官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本作的官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=oUSy97YPr9Q&cat=19",
+      "supports": "本作來源檔的女教師、介入霸凌與遭設陷阱的設定；此頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1Gpwng7JJ9U&cat=19",
+      "supports": "同演員作品 HMN-911 來源簡介中的店內女王與公司職員設定。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部同演員作品中，誰掌握人物關係的主導權。",
+    "從女教師介入霸凌後遭設陷阱的起點，判斷本作是否符合讀者的題材界線。",
+    "香水純的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以女教師介入霸凌後遭設陷阱為起點；HMN-911 則以同一人在店內與公司呈現不同權力位置為核心。兩者適合的讀者取向不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "香水純",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "香水純｜女教師介入霸凌後的陷阱",
+  "display_short_title": "女教師介入霸凌後的陷阱",
+  "title": "女教師的正義感如何成為陷阱起點",
+  "seo_title": "HMN-934 香水純｜女教師介入霸凌後的陷阱選片評析",
+  "social_title": "HMN-934 香水純｜女教師介入霸凌後的陷阱",
+  "short_review": "香水純在本作的公開設定中飾演介入霸凌事件的女教師，隨後遭對方設陷阱。若想看她處於受制位置的校園風格劇情，可先查本作；偏好她掌握主導權的職場角色，則可比較站內的 HMN-911。",
+  "editorial_angle": "以女教師介入霸凌後遭設陷阱的人物關係，對照同演員另一部作品的主導權設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明女教師介入霸凌事件後遭設陷阱。",
+      "supports": "本作的衝突起點及適合、避開的題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-911 的來源簡介將香水純設定為店內女王，並寫出她與公司職員身分的反差。",
+      "supports": "同演員兩部作品的人物位置比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日、DVD 版片長、導演與演員日文署名；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "分別標示日期類型與商品版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "沒有推定演員年齡、人物真實經歷或影片中的實際演出。",
+    "沒有把 HMN-911 稱為本作的前作、後作或同系列作品。",
+    "沒有根據宣傳文案推論成片品質、實際節奏或章節安排。",
+    "官方封面與同版本樣品圖的可比證據尚無紀錄，因此沒有撰寫外觀還原度判斷。"
+  ],
+  "decision_guide": {
+    "thesis": "想看女教師介入霸凌後反遭設陷阱的校園風格劇情，可考慮本作；想看香水純掌握主導權、並連結店內與公司身分的設定，可比較 HMN-911。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女教師介入霸凌、隨後遭設陷阱建立衝突。",
+      "本作涉及受制與非自願情境，選片時應先確認題材界線。",
+      "官方章節表尚無紀錄，無法依章節挑選。"
+    ],
+    "audience_for": [
+      "偏好以女教師正義感與介入霸凌事件作為劇情起點的讀者。",
+      "想比較香水純在不同作品中處於主導或受制位置的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸陷阱、受制與非自願情境的讀者。",
+      "只想依已公布章節表或讀者評價選片的讀者；這兩類資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 HMN-911 的人物權力關係有何不同？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 版與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從介入事件到受制",
+      "body": "HMN-934 由本中推出，本站來源人物關係記錄的演員主名為香水純；本中官方日文署名為香水じゅん。來源簡介把她設定為正義感強烈的女教師：她介入霸凌事件後，遭對方盯上並設下陷阱。這個起點讓選片重點落在「原本試圖制止事件的人，如何成為受制的一方」。文案涉及強迫情境，適合與否應先從這條題材界線判斷。來源標籤的「女教師」指出角色，卻不足以交代介入事件與陷阱之間的關係；完整標題與標籤可在作品資料區查看。"
+    },
+    {
+      "heading": "與香水純另一部作品怎麼選",
+      "body": "本站另有已發布的同演員評析：[HMN-911｜店內女王與公司職員是同一人](/works/hmn-911/)。該作來源簡介將香水純設定為在店內掌握主導權的人，同時具有公司職員身分，衝突來自兩種場合的身分交錯。本作則從女教師介入霸凌、隨後遭設陷阱展開。想看角色掌握局面的職場身分反差，可先查 HMN-911；想看正義感與受制處境形成衝突，則本作的公開設定更直接。這是兩份簡介所能支持的人物關係比較，無法據此判斷哪部的實際演出較好。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本中官方作品頁列官方發售日為 2026 年 12 月 22 日，DVD 品番為 HMN934，導演為 TAKE-D，標籤／レーベル為本中。DVD 版片長為 120 分鐘。\nFANZA 公開前端資料列官方配信開始日為 2026 年 12 月 18 日，FANZA 品番為 hmn00934；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00934)對應的配信版片長為 122 分鐘。\nDVD 版與配信版相差 2 分鐘，應按各自商品版本閱讀，不能互相替代。本站來源檔日期另記為 2026 年 12 月 22 日；來源檔日期類型尚未核實，即使與官方發售日同日，也仍保留為獨立紀錄。官方系列欄未列；前後作對應尚無紀錄，不能用品番推定。官方章節表尚無紀錄，因此無法依公開資料說明影片分段。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "若你想找以女教師介入霸凌事件為起點、並接受人物隨後遭設陷阱的非自願情境，本作的公開簡介提供了明確線索。若偏好香水純飾演掌握主導權的角色，HMN-911 的店內女王與公司職員設定更貼近需求。若會避開強迫題材，本作的文案已足以構成先跳過的理由；不必等到觀看後才確認這項界線。FANZA 評價分數與評論尚無紀錄，不能用口碑替這項取捨背書。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次官方欄位核對日為 2026 年 12 月 25 日。可查[本中官方作品頁](https://honnaka.jp/works/detail/HMN934)、[本中官方女優頁](https://honnaka.jp/actress/detail/806744)及上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn934/)的網址取自本中官方作品頁購買連結；本次未開啟該 DVD 頁，因此不引用其餘欄位。女優官方 X 尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=oUSy97YPr9Q&cat=19)供核對來源檔，並非片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有不同日期？\n官方配信開始日是 2026 年 12 月 18 日，官方發售日是 2026 年 12 月 22 日。本站來源檔日期也是 2026 年 12 月 22 日，但來源檔日期類型尚未核實，三筆紀錄應分開看。\n\n### 兩種片長該看哪個？\nDVD 版片長為 120 分鐘。\n配信版片長為 122 分鐘。兩版相差 2 分鐘，選購時請按商品版本核對。\n\n### 能先看評價或章節再決定嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。現有資料可協助判斷題材與人物關係，無法回答各章節內容或實際觀看感受。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a84569ff81cba9781e7dcb2824138187eb2c21f480d3ca35f3dcb997464a19cf",
+    "response_sha256": "8e4f0b4e02a20ddc393449ed06dbaf6b31b14301fff68c730d6be379bd133466",
+    "research_input_sha256": "8b80a69581c3c7045b01a19918d0ae0ee62dcf19d9da7a70603808bb2d354525",
+    "official_facts_sha256": "f4a731482b232c9f6689900acf458f93ed2a711f4b65588a45faf8b96605c01a",
+    "official_listings_sha256": "6f0e3fa94af1c84230cbdb3d88abcd1c2a44bdfe54b72b62d3febd2256859923",
+    "related_source_ids": [
+      "HMN-911"
+    ]
+  }
+}

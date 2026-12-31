@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "HEYZO-3990",
+  "review_sha256": "ac47f32c3a62f150cd545203c06696927b853c62ee5aaba2bc156e672ff2da40",
+  "selected_thesis": "來源題名提供信用卡透支與年長男子兩個情境線索，但缺少可核對的官方簡介與關聯作品，無法進一步判定劇情走向或作具體作品比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "高畫質",
+    "presentation_feature": "720p",
+    "editorial_judgment": "區分題名已透露的情境與尚無紀錄的劇情、人物及版本資訊。",
+    "source_keywords": [
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源題名提及信用卡刷爆與年長男子。",
+      "supports": "可將兩者視為題名提供的情境線索；不足以推定債務如何影響人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-10-01，官方日期與各版本片長均尚無紀錄。",
+      "supports": "來源檔日期須獨立標示，不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係為空，本站同演員其他已發布評析的掃描結果亦為空。",
+      "supports": "不能把題名中的「愛理」認定為已核實的演員主要名稱，也無法建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將題名中的「愛理」升為演員主要名稱。",
+    "未推定債務與年長男子之間的因果、交易或強迫關係。",
+    "未推定官方發售日、配信開始日、片長、導演、系列、前後作或影片分段。",
+    "未將來源標籤「720p」解讀為已核實的正版發行規格或觀看品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

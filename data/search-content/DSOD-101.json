@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "DSOD-101",
+  "generated_at": "2026-12-17T23:52:04.571Z",
+  "source_snapshot_hash": "sha256:bacb2291066c26b7f51ac0d1a6844c157b6649439899f01782901106eaca5994",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按善場麻美作品的人物處境挑片，本作對應熱瑜伽教室中的非自願投藥設定；偏好既有戀人約會關係，可查 SQTE-717。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以熱瑜伽教室上課及水瓶遭人投藥作為故事起點。",
+      "SQTE-717 的來源簡介以女友和溫泉旅館約會為前提。",
+      "片商列出本作的導演與正式系列名稱。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想比較善場麻美在不同人物處境中所屬作品設定的讀者。",
+      "能接受非自願投藥作為故事前提，並希望先核對官方版本資料的讀者。"
+    ],
+    "not_for": [
+      "想找既有戀人共同出遊設定的讀者；SQTE-717 的公開簡介更符合這項需求。",
+      "不想接觸非自願投藥情境的讀者。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "DSOD-067",
+      "relation_type": "same_series",
+      "reason": "同屬「ガクガク痙攣敏感ホットヨガ教室」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "ガクガク痙攣敏感ホットヨガ教室"
+      ],
+      "contrast_signals": [
+        "宍戸里帆",
+        "被下媚藥發汗發情"
+      ]
+    },
+    {
+      "movie_id": "SQTE-717",
+      "relation_type": "same_performer",
+      "reason": "同樣由善場麻美(茉城麻美)出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "善場麻美(茉城麻美)"
+      ],
+      "contrast_signals": [
+        "假日與女友",
+        "假日與女友。"
+      ]
+    },
+    {
+      "movie_id": "FJIN-169",
+      "relation_type": "same_performer",
+      "reason": "同樣由善場麻美(茉城麻美)出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "善場麻美(茉城麻美)"
+      ],
+      "contrast_signals": [
+        "洗腦啟發Mind",
+        "洗脳啓発まいんどふぁっかー"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與善場麻美的溫泉約會作品有何設定差異？",
+    "官方發售日、官方配信開始日與來源檔日期各是什麼？",
+    "DVD 與配信版片長為何不同，現有資料能說明什麼？"
+  ]
+}

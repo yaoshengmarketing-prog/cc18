@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "HND-611",
+  "generated_at": "2026-12-18T13:06:42.308Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HND-611.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "有坂深雪",
+    "premise": "作品以「有坂深雪」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「有坂深雪」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "有坂深雪",
+      "有坂深雪"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "親吻"
+    ],
+    "presentation": []
+  },
+  "research_question": "同樣由有坂深雪演出，本作與本站的暑假重逢作品，人物關係從哪裡開始不同？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HND611",
+      "supports": "核對本作日文原題、演員、片商、官方發售日、DVD 版片長、導演與未列系列的狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=uIxYaFE5F2Z&cat=19",
+      "supports": "來源檔的中文簡介與日期；此頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3RBUVxQh5f7&cat=19",
+      "supports": "同演員作品 SDMUA-040 的返鄉、表妹重逢設定。"
+    },
+    {
+      "url": "/works/sdmua-040/",
+      "supports": "本站已發布的同演員評析連結。"
+    }
+  ],
+  "angle_candidates": [
+    "兒時玩伴與父親的秘密關係，對照表妹返鄉重逢",
+    "分清官方發售、配信開始與來源檔日期",
+    "分清 DVD 與配信版片長"
+  ],
+  "selected_thesis": "本作以兒時玩伴常到家中過夜、敘事者發現她與父親的秘密關係為選片線索；同演員的 SDMUA-040 則從返鄉後與表妹重逢開始。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "有坂深雪",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "有坂深雪｜兒時玩伴與父親的秘密關係",
+  "display_short_title": "有坂深雪的兒時玩伴設定",
+  "title": "從人物關係辨認兒時玩伴題材",
+  "seo_title": "HND-611 有坂深雪｜兒時玩伴與父親的秘密關係選片評析",
+  "social_title": "有坂深雪的兒時玩伴設定｜HND-611 選片評析",
+  "short_review": "來源簡介以兒時玩伴常到家中過夜，以及敘事者發現她與父親的秘密關係為起點。若想比較有坂深雪作品中的人物關係，可與本站的表妹返鄉重逢作品分開選。",
+  "editorial_angle": "以敘事者、兒時玩伴與父親的三人關係辨認本作，並對照同演員作品的重逢起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方日文原題指出父親與兒時玩伴的關係；來源簡介寫她常到敘事者家中過夜，敘事者其後發現兩人的秘密。",
+      "supports": "本作的選片重點是原本熟悉的家庭關係出現變化。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDMUA-040 的來源簡介寫男子暑假返鄉，與久未見面的表妹深雪重逢。",
+      "supports": "兩部同由有坂深雪演出，但一部從兒時玩伴與父親的秘密關係開始，另一部從親屬重逢開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列發售日、DVD 版片長與導演；FANZA 公開資料列配信開始日與配信版片長。",
+      "supports": "日期與片長須按各自類型、版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、演出表現或影片節奏。",
+    "未把相近題材或品番當成官方系列、前作或後作。",
+    "未從宣傳設定推論成片品質或演員私人經歷。"
+  ],
+  "decision_guide": {
+    "thesis": "想看熟悉的家庭關係因兒時玩伴與父親的秘密而改變，可查本作；想看返鄉後與表妹重逢的起點，可查 SDMUA-040。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作來源簡介由兒時玩伴常到家中過夜，以及敘事者發現她與父親的秘密關係展開。",
+      "本站另一部有坂深雪作品從暑假返鄉與表妹重逢展開。"
+    ],
+    "audience_for": [
+      "想以兒時玩伴、父親與敘事者之間的關係變化挑選題材的讀者。",
+      "想比較有坂深雪在兩部作品中不同人物關係起點的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好返鄉後與表妹重逢設定的讀者；本站 SDMUA-040 的公開簡介更符合這個方向。",
+      "需要官方章節表或已記錄的觀眾評價才能選片的讀者；本次資料尚未提供。"
+    ],
+    "questions_answered": [
+      "本作與同演員站內作品的設定差異是什麼？",
+      "三個日期與兩種片長各指什麼？",
+      "目前有沒有官方章節表或 FANZA 評價紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "兒時玩伴的關係為何成了選片重點",
+      "body": "HND-611 由有坂深雪演出，片商為本中；官方日文署名同為「有坂深雪」。本中官方日文原題指出父親與兒時玩伴之間的關係，本站來源簡介則以她常到敘事者家中過夜、敘事者發現她與父親的秘密為故事起點。讀者事前能辨認的重點，是原本熟悉的三人關係發生變化，以及敘事者如何面對這項發現。這些是公開文字提供的設定，無法據此判斷成片如何呈現。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "本站已發布的同演員評析有[SDMUA-040](/works/sdmua-040/)。那部的來源簡介寫男子暑假返鄉，與久未見面的表妹深雪重逢；本作則是兒時玩伴已經常到家中過夜，衝突來自她與敘事者父親的秘密關係。想看返鄉後的親屬重逢，可先查 SDMUA-040；想看熟人往來牽動家庭關係，本作的前提更直接。這是兩份簡介的具體差異，並非兩部作品品質的比較。本中官方頁未列本作系列，前作與後作也尚無可核對紀錄，不能把這兩部同演員作品視為同一系列。"
+    },
+    {
+      "heading": "適合誰，哪些資料還不能回答",
+      "body": "本作適合先按人物關係挑片、對兒時玩伴與家庭秘密設定有興趣的讀者。若偏好的是久別重逢後才展開的親屬關係，SDMUA-040 的公開前提更貼近需求。來源標籤可輔助辨認題材與畫質，卻沒有交代這段關係如何發展；完整標籤可見作品資料區。官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄，因此目前無法依章節安排或觀眾口碑協助選片。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本中官方作品頁列官方發售日為 2018 年 12 月 25 日；FANZA 公開資料列官方配信開始日為 2018 年 12 月 16 日。本站來源檔另記 2018 年 12 月 25 日，來源檔日期類型尚未核實；即使它與官方發售日相同，仍保留為獨立紀錄。官方導演署名為 HiroA，官方頁未列系列；可核對的前作與後作尚無紀錄。官方女優頁的 X 帳號尚無紀錄。\n本中官方作品頁列 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hnd00611)對應配信版 115 分鐘。\n兩版紀錄相差 5 分鐘；現有資料不能說明差異來自哪些內容，也不能將一版片長改寫成另一版。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到三個日期？答：它們分別是官方發售日、官方配信開始日與本站來源檔日期；最後一項的日期類型尚未核實。問：兩種片長該看哪一個？答：先確認要查的是 DVD 還是配信版，兩個數字各屬不同版本。問：能按評價或章節挑選嗎？答：FANZA 分數、評論與官方章節表目前都尚無紀錄。"
+    },
+    {
+      "heading": "資料來源與核對範圍",
+      "body": "官方欄位據[本中作品頁](https://honnaka.jp/works/detail/HND611)、[本中女優頁](https://honnaka.jp/actress/detail/608895)及 FANZA 公開前端資料核對，本次核對日為 2026 年 12 月 18 日。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hnd611/)網址取自本中作品頁的購買連結，本次未打開該 DVD 頁，也未引用該頁其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=uIxYaFE5F2Z&cat=19)供核對原始簡介與來源檔資料，並非片商官網。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b9bc76969fad1ab2210c7c36f579f4c9e73021678958d6db41cd1a1995b8eb13",
+    "response_sha256": "f77b5cd546a96c6eecba205424d652390ff37903db272217467beeafb428ae1a",
+    "research_input_sha256": "5c8e01de2c810b24fa7fc8dcee4e3073689aace5c0bccb4fb66e2af7fad38f02",
+    "official_facts_sha256": "b5a754827459247011e4e9877773ed9fac524d01b3805797c752c87a75f0982f",
+    "official_listings_sha256": "ee520a5d50855b42177e5799729e98e5d2b1dbe5d6262a7769e7b6a996043c38",
+    "related_source_ids": [
+      "SDMUA-040"
+    ]
+  }
+}

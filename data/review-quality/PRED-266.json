@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PRED-266",
+  "review_sha256": "6fb553bf974744f6dce13b3549a10658a7956fb6d34d3f84004ab729eaa6acce",
+  "selected_thesis": "本作公開資料的辨識點是星奈愛的耳語企劃；想按互動方式選片可先看本作，想看明確的人物關係起點則可比較本站另外兩部評析。",
+  "title_basis": {
+    "performer": "星奈愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "星奈愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "專屬決定・獨占發售",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "星奈愛",
+    "presentation_feature": "專屬決定・獨占發售",
+    "editorial_judgment": "以公開文案中的互動前提，區分耳語企劃、主動邀約與婚內控制三種選片方向。",
+    "source_keywords": [
+      "星奈愛",
+      "專屬決定・獨占發售",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商日文題名含「囁き淫語スペシャル」，來源簡介也以耳邊呢喃為重點。",
+      "supports": "本作可按耳語設定辨識，但不能據此描述實際聲音或演出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-357 來源簡介以主動搭訕與邀約開場；PRED-429 以外遇猜疑和婚內控制開場。",
+      "supports": "三部同演員作品可依人物關係與企劃起點作選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列發售日及 DVD 版資料；FANZA 公開前端資料列配信開始日及配信版資料。",
+      "supports": "日期類型和片長版本應分別標示，來源檔日期另保留原值。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將題名中的「專屬決定・獨占發售」推論為已核實的人物合約經歷。",
+    "未推論影片畫面、聲音、台詞、節奏、演出表現或成片品質。",
+    "未把同演員作品稱為官方系列、前作或後作，也未編造 FANZA 評價與影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

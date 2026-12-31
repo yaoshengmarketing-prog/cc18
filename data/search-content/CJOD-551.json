@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "CJOD-551",
+  "generated_at": "2026-12-21T12:46:45.450Z",
+  "source_snapshot_hash": "sha256:11639aa516e827f7b0e756bb6dd901c253feb43d797b64188e503c634143b852",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按按摩服務情境選幸村泉希的作品，可先查本作；想看技巧教學或青梅竹馬衝突，可分別查 PRED-909、PRED-915。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以幸村泉希主導的按摩服務作為本作設定。",
+      "PRED-909 的來源簡介以學習前戲與溝通為企劃重點。",
+      "PRED-915 的來源簡介從青梅竹馬的嫉妒衝突開始。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想依明確的按摩服務場景挑選幸村泉希作品的讀者。",
+      "想比較同演員在服務企劃與教學企劃中不同設定的讀者。"
+    ],
+    "not_for": [
+      "主要想看青梅竹馬之間既有感情與嫉妒衝突的讀者；PRED-915 的公開前提更貼近這項需求。",
+      "需要先確認官方章節安排或 FANZA 評價才選片的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "CJOD-548",
+      "relation_type": "same_series",
+      "reason": "同屬「回春アジアンメンズエステ」系列，可用來比較相同公式在不同作品中的角色設定與推進差異。",
+      "shared_signals": [
+        "回春アジアンメンズエステ"
+      ],
+      "contrast_signals": [
+        "釈アリス",
+        "癡女"
+      ]
+    },
+    {
+      "movie_id": "SNOS-358",
+      "relation_type": "same_performer",
+      "reason": "同樣由幸村泉希出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "幸村泉希"
+      ],
+      "contrast_signals": [
+        "久和原聖羅",
+        "三田真鈴"
+      ]
+    },
+    {
+      "movie_id": "NSODN-023",
+      "relation_type": "same_performer",
+      "reason": "同樣由幸村泉希出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "幸村泉希"
+      ],
+      "contrast_signals": [
+        "久和原聖羅",
+        "日向由奈"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "與同演員作品相比，設定差在哪裡？",
+    "目前能確認哪個版本的片長、章節與評價？"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "JIMMY-011",
+  "review_sha256": "32c4b17df909fc84420dc898532d76f034c061a996a6d6fb351b6d3d1f1672aa",
+  "selected_thesis": "本作的選片關鍵是分手代理人以促成他人分手為目的，將誘惑與揭露藉口當成工作手段；公開資料不足以判斷實際演出或敘事節奏。",
+  "title_basis": {
+    "performer": "青嶋なづき",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "青嶋なづき",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "分手代理屋",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "青嶋なづき",
+    "presentation_feature": "分手代理屋",
+    "editorial_judgment": "以分手代理人的工作目的解讀公開設定，並分清來源檔日期與官方配信資料。",
+    "source_keywords": [
+      "青嶋なづき",
+      "分手代理屋",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介以代理分手、引人落入陷阱及聽取藉口作為角色的營業方式。",
+      "supports": "本作的關係衝突由促成分手的職業目的推動，適合用這個前提選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-10-22，配信版片長為 119 分鐘。",
+      "supports": "官方日期、版本片長須與來源檔原值分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的站內掃描結果沒有其他青嶋なづき已發布評析。",
+      "supports": "目前無法用本站同演員作品作具體對照，也不能補列未核對的番號。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有將來源檔日期推定為發售日或配信開始日。",
+    "沒有補寫導演、前後作、其他版本片長、官方評分或影片章節。",
+    "沒有根據宣傳文案評斷成片品質，也沒有描述未觀看的畫面、聲音或台詞。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

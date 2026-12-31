@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-598",
+  "review_sha256": "06748207f27c0ba5c19ee44df7a4c41044f670e9a3668428b5b088d9a352b43b",
+  "selected_thesis": "校園風格提供場景線索；來源簡介中的非自願與多人設定，才是讀者需要先確認能否接受的選片分界。",
+  "title_basis": {
+    "performer": "来栖唯希",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "来栖唯希",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "大排長龍的喉凹肉便器",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "来栖唯希",
+    "presentation_feature": "大排長龍的喉凹肉便器",
+    "editorial_judgment": "以公開設定辨別校園風格與非自願多人情境的選片差異，並分開核對日期和版本資料。",
+    "source_keywords": [
+      "来栖唯希",
+      "大排長龍的喉凹肉便器",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁列来栖唯希、官方發售日與 DVD 版片長；導演及系列未列。",
+      "supports": "人物身分、實體版本資料與未列欄位的說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日、配信版片長與品番。",
+      "supports": "配信版資料須與 DVD 版分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介描述校園風格、排隊、非自願與多人情境。",
+      "supports": "選片判斷應納入非自願設定，不能只按服裝或場景挑選。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測演員年齡、經歷或其他姓名寫法。",
+    "未把不同版本的片長差額解釋為內容差異。",
+    "未推定前後作、影片章節、觀眾口碑或實際演出品質。",
+    "缺少同版本官方樣品圖對照，未評斷封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

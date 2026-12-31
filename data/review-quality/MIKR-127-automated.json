@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "MIKR-127",
-  "checked_at": "2026-11-30T11:46:06.838Z",
-  "review_sha256": "a463dff2a4ab957b05334857c3e254a2f0bd5500e785867827fbbdb0e5cc8c0b",
+  "checked_at": "2026-12-17T21:21:20.541Z",
+  "review_sha256": "84f95bb163c58bfd41e378b7029e474fe1b9797e276e40d4e1253a47902e5709",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
@@ -18,6 +19,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -29,7 +35,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 5,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

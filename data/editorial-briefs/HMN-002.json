@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "HMN-002",
+  "generated_at": "2026-12-16T17:11:42.744Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-002.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "目標上班族",
+    "premise": "作品以「目標上班族」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「目標上班族」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "目標上班族",
+      "說出這種話你會怎麼做",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的選片重點是下班後的主動搭話，還是到家後的「新娘」設定？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN002",
+      "supports": "核對本中作品的標題、演員、發售日、DVD 版片長、導演與系列欄。"
+    },
+    {
+      "url": "https://honnaka.jp/actress/detail/606839",
+      "supports": "核對本中女優頁；本次沒有取得可引用的官方 X 紀錄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對 FANZA 配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=12FyGZf0n7n&cat=19",
+      "supports": "對照本站來源檔的標題、簡介、演員關係與日期原值；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從下班後主動搭話與到家後的新娘設定，分辨本作的兩層前提。",
+    "釐清發售、配信及來源檔日期，並對照 DVD 與配信版資料。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開資料把「下班後由麻里梨夏主動搭話」設為相遇起點，官方標題再把重點帶向到家後的整晚新娘設定；讀者可依自己較在意哪一層前提選片，不能據此推論成片表現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "麻里梨夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "目標上班族",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "今日は朝まで一晩中、キミの自宅でずーっとお嫁さん気分で中出し",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "麻里梨夏主動搭話後，今晚能去你家嗎？",
+  "display_short_title": "麻里梨夏的到家邀約",
+  "title": "從下班邀約到新娘設定，這部該怎麼選",
+  "seo_title": "HMN-002 麻里梨夏｜下班邀約與新娘設定選片評析",
+  "social_title": "HMN-002 麻里梨夏｜下班後的到家邀約",
+  "short_review": "本中作品以麻里梨夏向下班上班族主動搭話為起點，官方標題接著提出到家後的整晚新娘設定。想找明確邀約前提的讀者可留意；實際情節安排與觀看感受，公開資料尚無法確認。",
+  "editorial_angle": "對照來源簡介與本中官方標題各自強調的設定，並把三種日期、兩種片長分開說明。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫麻里梨夏針對下班上班族主動搭話，官方標題提出到家邀約與新娘設定。",
+      "supports": "本作可從相遇起點與到家後的角色前提兩方面判斷是否合意。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日、DVD 版資料、導演與系列；FANZA 公開前端資料列配信開始日及配信版資料。",
+      "supports": "日期與片長須按類型和版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描沒有找到同演員其他作品；官方章節表與 FANZA 評價均尚無紀錄。",
+      "supports": "不建立同演員作品比較，也不推測章節或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為發售日或配信開始日。",
+    "未推定系列前後作、官方章節、FANZA 評分或實際影片內容。",
+    "未把來源簡介的宣傳說法當成影片品質或演員經歷的證據。"
+  ],
+  "decision_guide": {
+    "thesis": "若想先確認下班後主動搭話如何引出到家邀約，本作的公開前提清楚；若需要實際章節或評價再決定，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以麻里梨夏向下班上班族主動搭話作為起點。",
+      "本中官方標題把到家邀約及整晚的新娘設定放在題目中。",
+      "官方章節表尚無紀錄，不能據標題推定影片如何分段。"
+    ],
+    "audience_for": [
+      "想找成人職場背景、由麻里梨夏主動提出到家邀約的讀者。",
+      "偏好先從明確的相遇方式與角色設定挑片的讀者。"
+    ],
+    "audience_not_for": [
+      "只想看已確認章節安排才選片的讀者；官方章節表尚無紀錄。",
+      "需要先參考 FANZA 評分或評論的讀者；相關紀錄目前缺乏。"
+    ],
+    "questions_answered": [
+      "下班邀約與新娘設定各出自哪份公開資料？",
+      "官方發售、配信開始及來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "下班邀約，接到哪一種設定？",
+      "body": "HMN-002 是本中推出、由麻里梨夏演出的作品；本中官方日文署名同為「麻里梨夏」。選片前值得問的是：它主要提供一個偶然搭話的起點，還是以到家後的角色設定為核心？本站來源簡介寫她向下班的上班族主動搭話，並提出回家的邀約。本中官方標題則進一步點出「能去你家嗎」及整晚以新娘心情相處的設定。兩份文字著眼的位置不同：前者交代兩人如何開始接觸，後者說明邀約之後的題材方向。若你在找從下班相遇延伸到居家情境的作品，這些公開文字提供了明確線索；它們沒有提供足以判斷實際情節密度或呈現方式的資料。"
+    },
+    {
+      "heading": "系列與站內比較的界線",
+      "body": "本中官方作品頁列有正式系列名稱，主題指向整晚在對方家中、以新娘心情相處；系列日文原名保留在作品資料區。這項欄位能確認本作的系列歸屬，卻不能單靠名稱推算固定情節或集數。官方資料列導演為タイガー小堺；可核對的前作、後作尚無紀錄。程式掃描本站已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此這裡沒有可供連結的同演員作品，也不把未核對的番號寫成比較對象。現有材料能做的具體對照，是來源簡介強調『誰先提出邀約』，官方標題強調『邀約通往什麼設定』：重視相遇起點的讀者可先看前者，重視居家角色前提的讀者可看後者；兩者描述的是同一部作品的不同選片線索。"
+    },
+    {
+      "heading": "三種日期與兩種版本",
+      "body": "本中[官方作品頁](https://honnaka.jp/works/detail/HMN002)列官方發售日為 2021 年 6 月 25 日。FANZA 公開前端資料列官方配信開始日為 2021 年 6 月 19 日。本站來源檔另存 2021 年 6 月 25 日；來源檔日期類型尚未核實，即使數值與官方發售日相同，也各自保留，不能把它改標為另一種日期。品番方面，本中作品頁列 DVD 品番 HMN002，FANZA 品番為 hmn00002。DVD 版 120 分鐘，依據本中官方作品頁。\n配信版 119 分鐘，依據 FANZA 公開前端資料；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00002)可供查找。\n兩版的官方紀錄相差 1 分鐘；公開資料沒有說明差異原因，不能據此推定增刪了哪些內容。"
+    },
+    {
+      "heading": "誰適合先查這部？",
+      "body": "想看麻里梨夏在成人上班族的下班情境中主動提出邀約，並偏好到家後帶有新娘角色前提的讀者，可以把本作列入候選。若只想找單純的職場同事關係，公開簡介並沒有把兩人設定為同事，本作未必符合那種需求。若選片必須先知道每段安排、實際節奏或觀眾口碑，也應留意官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄。來源標籤可協助辨識內容類型與畫質，卻沒有交代邀約之後的完整情節；完整標籤仍以作品資料區為準。"
+    },
+    {
+      "heading": "正版連結、出處與核對範圍",
+      "body": "正版資料可查[本中官方作品頁](https://honnaka.jp/works/detail/HMN002)、[本中官方女優頁](https://honnaka.jp/actress/detail/606839)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00002)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn002/)的網址取自本中官方作品頁的購買連結；本次未開啟該 DVD 頁，本文沒有引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=12FyGZf0n7n&cat=19)僅供對照來源檔，並非片商官網。上述官方資料與 FANZA 公開前端資料的本次核對日為 2026 年 12 月 17 日。女優官方 X 尚無紀錄。本次沒有觀看影片內容，文中的選片判斷僅根據已核對的公開設定與作品資料。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有三個日期？** 本中列的是官方發售日，FANZA 資料列的是官方配信開始日，本站來源檔另有一筆日期原值；來源檔日期類型尚未核實，不能與前兩者合併解讀。\n\n**兩個版本片長差在哪裡？** DVD 版 120 分鐘，配信版 119 分鐘，官方紀錄相差 1 分鐘；差異原因尚無紀錄。\n\n**能先查章節或評價嗎？** 官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄；目前不能據此判斷分段或口碑。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b2ac896e2cf9a0d5e62a794be463cb4128b7dd0375c76796cd01377aa2a79165",
+    "response_sha256": "06c32da29189d3359e7f0abd994c6018d8428751601edf9dba3b56b3b8fac376",
+    "research_input_sha256": "2f9109a6c624ef49c41d49750f5c841d72c3aa2541a850f36a0f6802c2da47e4",
+    "official_facts_sha256": "8f9e7f7df345e566eec739305cb535a7c966bb167144c21bd9916ae956f53141",
+    "official_listings_sha256": "b9cfd0f8c32338069e2008ed677f32ef3c5b96f37f2c182a8c65e91604fea51c",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "HMN-930",
+  "generated_at": "2026-12-25T18:47:47.118Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HMN-930.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "月雲夜",
+    "premise": "作品以「月雲夜」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「月雲夜」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "月雲夜",
+      "幸村泉希",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "癡女",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由幸村泉希演出、同樣涉及校園權力關係，本作與 GVH-895 的衝突起點有何不同，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://honnaka.jp/works/detail/HMN930",
+      "supports": "本作的演員署名、官方發售日、DVD 版片長、導演、片商及官方系列欄位。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對的官方配信開始日、配信版片長及 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kmQVQu1Ty6S&cat=19",
+      "supports": "本站來源檔的日期、人物關係與故事設定；本次使用已提供的來源快照，未開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=u1blP9qBVaP&cat=19",
+      "supports": "已提供的 GVH-895 來源快照記載校園權勢與教育實習生的衝突設定。"
+    },
+    {
+      "url": "https://honnaka.jp/actress/detail/861055",
+      "supports": "本次已核對的片商官方女優頁。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部同演員作品中，權力壓力各從何處開始。",
+    "以保密條件促成的伴侶交換，辨認本作的人物關係。",
+    "分開核對發售、配信與來源檔日期，以及兩種版本片長。"
+  ],
+  "selected_thesis": "本作以秘密師生關係被主管目擊後的保密要求，推動兩組人物的伴侶交換；GVH-895 的已提供簡介則以校園權勢與教育實習生出面制止惡行為起點。兩者都涉及權力不對等，但適合的選片方向不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "幸村泉希",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "月雲夜",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "月雲夜與幸村泉希｜保密條件下的伴侶交換",
+  "display_short_title": "師生秘密與伴侶交換",
+  "title": "保密要求如何改變兩組人物的關係？",
+  "seo_title": "HMN-930 月雲夜、幸村泉希｜師生秘密與伴侶交換選片評析",
+  "social_title": "月雲夜、幸村泉希｜從師生秘密看伴侶交換設定",
+  "short_review": "本中的 HMN-930 由月雲夜與幸村泉希演出。公開簡介以一段秘密師生關係被年級主任目擊為起點，接著提出附帶保密條件的伴侶交換。想看人物如何受秘密與職位牽制，可先查本作；若偏好從校園權勢與出面制止衝突開始的故事，可比較幸村泉希演出的 GVH-895。",
+  "editorial_angle": "從保密要求與校園權勢兩種不同壓力來源，協助讀者比較幸村泉希的站內作品。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載寺橋與月雲秘密交往，佐田目擊後以保密為條件提出伴侶交換。",
+      "supports": "本作的衝突由秘密曝光及主管提出的條件開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 GVH-895 來源簡介記載校園受理事長之子的權勢影響，教育實習生幸村泉希出面制止惡行。",
+      "supports": "兩作可按權力壓力的起點與幸村泉希的角色設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁與 FANZA 公開前端資料分別記載發售、DVD 與配信資料。",
+      "supports": "三種日期須分開標示；DVD 與配信版各有可核對的片長紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站已發布評析掃描清單包含 GVH-895、PRED-909、PRED-915 等同演員頁。",
+      "supports": "可提供有頁面的同演員選片連結，不據此推定官方系列或續作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推定兩個版本的影片內容完全相同。",
+    "不將保密要求或權力不對等寫成值得讚賞的關係。",
+    "不推定官方系列、前作或後作。",
+    "不補寫評價分數、評論、章節、實際演出或觀看感受。",
+    "不從來源檔日期推定其日期類型。"
+  ],
+  "decision_guide": {
+    "thesis": "偏好秘密曝光後，兩組人物因保密條件而被迫重新協商關係，可查本作；想看校園權勢與出面制止惡行的衝突起點，可比較 GVH-895。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以秘密師生關係被目擊，帶出附帶保密條件的伴侶交換。",
+      "兩位女演員在公開設定中的處境不同，選片時可留意權力不對等的題材。",
+      "官方章節表尚無紀錄，無法按章節預先定位情境。"
+    ],
+    "audience_for": [
+      "想以兩組人物如何受到秘密與保密要求牽制，挑選校園風格劇情的讀者。",
+      "想比較幸村泉希在本作與 GVH-895 中不同衝突起點的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸師生權力關係與附帶保密條件的伴侶交換設定的讀者。",
+      "必須先有官方章節表或讀者評價，才決定是否選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 GVH-895 的權力衝突從何處開始？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版的片長紀錄是否不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "秘密被發現後，故事如何轉向？",
+      "body": "HMN-930 是本中推出、由月雲夜與幸村泉希演出的作品。片商官方署名將月雲夜寫作「月雲よる」，另一位演員的官方日文名為「幸村泉希」；本文以本站來源人物關係中的名稱稱呼兩人。來源簡介設定教師寺橋與月雲秘密交往，年級主任佐田目擊後，以保守秘密為條件要求兩組人物交換伴侶。月雲對安排有所抗拒，幸村則在簡介中被描述為順從佐田。這些人物立場使本作的選片線索落在秘密、職位與不對等條件如何牽動關係，而不只是「伴侶交換」這個標籤。公開文案涉及師生關係及施壓情境；若不想接觸這類設定，這部就不適合列為優先選擇。"
+    },
+    {
+      "heading": "同演員的校園題材，差別在哪裡？",
+      "body": "已提供的來源快照顯示，[GVH-895](/works/gvh-895/)同樣由幸村泉希演出，也涉及校園權力關係，但其起點是理事長之子帶來的壓力，以及教育實習生出面制止惡行。本作的轉折則從一段秘密關係被年級主任目擊開始，主管提出保密條件，將兩組人物拉入伴侶交換。想看公開權勢與反抗的衝突，可先讀 GVH-895 的評析；想看秘密曝光後的條件如何改變兩組關係，本作的簡介更貼近這個需求。這是公開設定的比較，不能由文案推論哪部成片較好。本站另有幸村泉希的已發布評析：[PRED-915](/works/pred-915/)以青梅竹馬得知對方出入風俗店為衝突起點，[PRED-909](/works/pred-909/)則是前戲教學企劃。偏好熟人關係衝突或教學形式的讀者，可分別查閱；它們並非本作的官方前後作。"
+    },
+    {
+      "heading": "官方資料、版本與日期",
+      "body": "本次核對日為 2026 年 12 月 26 日。[本中官方作品頁](https://honnaka.jp/works/detail/HMN930)列官方發售日為 2026 年 12 月 15 日，DVD 品番 HMN930，導演為加州夏，片商及標籤／レーベル為本中。官方頁未列系列；可核對的前作、後作也尚無紀錄。[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)列官方配信開始日為 2026 年 12 月 11 日，FANZA 品番為 hmn00930。本站來源檔另記 2026 年 12 月 11 日；即使與官方配信開始日同日，來源檔日期類型尚未核實，兩筆紀錄仍須分開看。\n本中官方作品頁列 DVD 版 170 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=hmn00930)所對應的配信版為 170 分鐘，日期、品番與片長由 FANZA 公開前端資料核對。兩版片長紀錄相同，但現有資料不能回答影片內容是否完全一致。官方章節表尚無紀錄，不能依簡介推寫影片分段。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "想從月雲夜與幸村泉希的雙演員設定出發，並接受師生關係、保密要求與伴侶交換構成故事前提的讀者，可先查本作。若較在意明確反抗校園權勢的起點，GVH-895 的公開簡介更符合那種選片方向；若不願接觸本作涉及的權力不對等與施壓設定，也可避開。正版資料入口包括上方的本中官方作品頁與 FANZA 配信版商品頁；[本中官方女優頁](https://honnaka.jp/actress/detail/861055)可供核對人物。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn930/)的網址取自本中官方作品頁購買連結，本次未開啟該 DVD 頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=kmQVQu1Ty6S&cat=19)僅供核對來源檔，並非片商官網。官方女優 X 帳號、封面與同版本官方樣品圖的對照尚無紀錄；FANZA 評價分數與評論也尚無紀錄，不能據此判斷口碑。本文依上述已核對官方資料及已提供的來源快照整理，本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2026 年 12 月 15 日是本中列出的官方發售日；2026 年 12 月 11 日是 FANZA 資料列出的官方配信開始日。本站來源檔也記 2026 年 12 月 11 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### DVD 與配信版片長有差嗎？\n本中列 DVD 版 170 分鐘。\nFANZA 公開前端資料列配信版 170 分鐘。兩種版本的片長數字相同；是否有內容差異，現有資料無法回答。\n\n### 有評價或章節表可先參考嗎？\nFANZA 評價分數、評論及官方章節表均尚無紀錄。選片目前只能依公開簡介、人物設定與已核對的版本資料判斷。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1e476699826944f153656e4eaf9d5182eaac39847e78c064701831fe392afc22",
+    "response_sha256": "f38f203b98e8d40d9f04c72dd69205af62ad344a64f0683603db616c68b08c6f",
+    "research_input_sha256": "eb22d6c7924258e28b925d3bd59e9e0abf74aa2872501c348c5efc3e9b553cec",
+    "official_facts_sha256": "43d56a8c01150db30b1e5232d54604306738ee7c08293c81eba4d959ac0e3f81",
+    "official_listings_sha256": "343e0b8340e7cf39d4318c25f4a383981bc82ea72c1a40a18cd41895556fb72d",
+    "related_source_ids": [
+      "CJOD-551",
+      "PRED-915",
+      "PRED-909",
+      "GVH-895",
+      "SAME-230",
+      "PRED-900"
+    ]
+  }
+}

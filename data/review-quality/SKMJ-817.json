@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-817",
+  "review_sha256": "9eccbffb9c0c9448d1d8d1fa2f91d84543474e6c0d061e6c30ef0a942462e7b8",
+  "selected_thesis": "本作的辨識點是姊弟關係與相隔十年再次共浴的前提；「浴室」只指出場景，無法替讀者判斷是否接受家庭禁忌設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "感情融洽的姊姊",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "感情融洽的姊姊",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用來源簡介補足場景標籤沒有交代的人物關係，並將已核對的日期、版本與資料缺口分開呈現。",
+    "source_keywords": [
+      "感情融洽的姊姊",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明姊弟關係、相隔十年再次共浴與浴室情境。",
+      "supports": "本作的選片關鍵是人物關係和重逢前提，不能只由浴室標籤概括。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤包含浴室及親屬關係類別，來源人物關係與演員欄均未列姓名。",
+      "supports": "可說明題材取捨，但不能替演員補上姓名或建立同演員比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、官方配信開始日與配信版片長；官方系列欄未列。",
+      "supports": "日期與版本須各按原類型呈現，也不能推定系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析的同演員掃描結果為空，FANZA 評價與官方章節表尚無紀錄。",
+      "supports": "不建立未核實的作品連結，也不以評分或章節作選片依據。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未補寫演員姓名、官方女優社群帳號或人物經歷。",
+    "未推定官方系列、前後作、影片章節或實際演出。",
+    "未把宣傳設定當作成片品質或觀看感受。",
+    "未評斷封面還原度；官方封面與同版本樣品圖的可核對對照尚無紀錄。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

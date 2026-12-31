@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FNS-279",
+  "review_sha256": "3e5950e2c595f9ec07f6f13125abf1b4ef40c57f19c58fdf4fbb2281e3c6492d",
+  "selected_thesis": "本作的選片線索是丈夫與妻妹之間的家庭關係及隱瞞風險；它與同演員作品的友人家中、網路炎上或旅館形象設定，差在關係起點與題材界線。",
+  "title_basis": {
+    "performer": "八蜜凛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "八蜜凛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "八蜜凜",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "八蜜凛",
+    "presentation_feature": "八蜜凜",
+    "editorial_judgment": "以人物原本的關係和衝突起點比較同演員作品，並分清官方日期、配信版片長與來源檔欄位。",
+    "source_keywords": [
+      "八蜜凛",
+      "八蜜凜",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定丈夫受到妻妹誘惑，並提到擔心被發現。",
+      "supports": "家庭關係與秘密風險是本作可供事前判斷的題材線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-268 的來源簡介設定友人姊姊在家健身；FNS-261 設定網路炎上後的住處曝光與非自願情境。",
+      "supports": "三部雖由同一演員演出，人物關係及題材界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-12-17，配信版片長為 103 分鐘，導演為 U吉，系列未列。",
+      "supports": "可標明日期類型、片長版本及官方欄位狀態。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片畫面、聲音、台詞、表演或實際節奏。",
+    "未把相近番號稱為前後作，也未建立官方系列。",
+    "未將來源簡介的宣傳措辭當成成片品質或觀眾評價。",
+    "未補寫未核對的 DVD 版片長、官方評分、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}

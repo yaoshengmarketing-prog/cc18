@@ -74,4 +74,4 @@ SKTH-007 的來源簡介把一位後輩與前輩的互動放在中心：後輩�
 ### 正版連結與資料出處
 
 已核對的正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1skth00007)，其配信版片長為 133 分鐘。
-廠牌獨立作品頁及 FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=enaXxhesZ2V&cat=19)用於追溯來源檔，並非片商官網；本次未重新開啟該頁。官方欄位依 2026 年 12 月 5 日已核對的 FANZA 商品資料與[公開前端資料](https://api.video.dmm.co.jp/graphql)整理；職場設定及同演員作品比較依已提供的來源快照與本站已發布評析。本次沒有觀看影片內容。
+廠牌獨立作品頁及 FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=enaXxhesZ2V&cat=19)用於追溯來源檔，並非片商官網；本次未重新開啟該頁。官方欄位依 2026 年 12 月 5 日已核對的 FANZA 商品資料與[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=1skth00007)整理；職場設定及同演員作品比較依已提供的來源快照與本站已發布評析。本次沒有觀看影片內容。

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "OTIM-705",
+  "review_sha256": "917bc77abf13391474bfd06146b2459bcac4da47bab2221d920b7eb6c11f973d",
+  "selected_thesis": "標題以造人概念吸引注意，來源簡介則明確提供成人制服角色扮演與旅館約會兩項選片線索；目前沒有足夠資料比較同演員或同系列作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "オナホ娘と子作り性交",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "オナホ娘と子作り性交",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "把標題概念與來源簡介的具體設定分開閱讀，讓讀者按成人制服角色扮演及旅館約會選片，不把宣傳文字當成觀看評價。",
+    "source_keywords": [
+      "オナホ娘と子作り性交",
+      "美少女設定",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明示成人制服角色扮演與旅館約會",
+      "supports": "這兩項設定比單看標題中的造人概念，更能幫讀者判斷是否符合場景偏好。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介出現 IROHA，人物關係欄為空",
+      "supports": "可交代文案中的署名，但不能據此建立已核實的演員主要名稱或同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-11-20，官方日期與各版本片長尚無紀錄",
+      "supports": "日期須保留為來源檔原值，不能改稱官方發售日或配信開始日，也不能填入版本片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源有系列分類，但官方系列與關聯作品尚無紀錄",
+      "supports": "目前不能推定官方系列身分、集數或前後作，也無從提出有根據的跨作品設定差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的 IROHA 升為已核實的演員主要名稱或官方日文署名。",
+    "未把來源檔日期推定為官方發售日或配信開始日。",
+    "未依來源系列分類推定官方系列、前後作或固定情節。",
+    "未從來源簡介的宣傳形容推論成片品質，也未使用其中的時間標記描述影片分段。",
+    "未補造配信版、DVD 或 Blu-ray 片長、官方評價與正版商品連結。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

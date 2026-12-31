@@ -11,7 +11,7 @@
 - 排程與 Codex 不得自行排除、刪除或下架任何作品頁。被標「不碰／待審」的頁維持原樣，只是這輪不改稿。
 - 不准改 `functions/exclusion-ids.js`，不准動 slothub。
 - 合併只用 merge commit，不用 squash 或 rebase，一次一包（一張一張依序合，不是別張開著就不能合；排程自己的 PR 由排程合併流程處理，不要代為合併）。2026-12-03 08:47（台北時間 UTC+8）起取消 :50–:10 時段限制：四把鎖全空、沒有進行中或排隊中的 Content pipeline、PR 已是最新 main 且該 head CI 綠，任何時間都可以合。
-- 正文漢字只增不減；title、seoTitle、socialTitle、H1 凍結。
+- 正文漢字只增不減。作品頁 title、seoTitle、socialTitle、H1 沿用凍結規則。可索引女優頁依 2026-12-23 定案處理 title 與 H1。保護頁及 28 頁實驗頁在 12/29 實驗結算前維持凍結。
 - 日本 IP 額度上限 US$4.75。官方資料對不上時，保留已驗證的資料，不要把錯誤結果寫進去。
 
 ---
@@ -444,9 +444,47 @@
 - **現在怎麼擋：** 日期檢查辨認「不可理解為」，搜尋內容先解析 JSON，外連檢查解析 `//` 網址並依 HTML 的 rel 詞元比對。案例收在 `tests/fixtures/publish-check/`，由 `content-fail-soft.test.mjs` 與 `outbound-link-policy.test.mjs` 執行。
 - **還缺什麼：** 付費網域與聯盟參數仍依第 54 條的清單維護。此次驗證範圍為本機測試與建置。
 
+### 61. 舊頁片長檢查把版本差額和實體版片長算進配信版
+
+- **發生什麼：** 2026-12-07 OldFix 的兩輪全站驗證分別在 SSIS-270、PRIAN-058 的片長檢查失敗。兩輪各以 exit 3 結束，第二輪觸發 AUTO STOP。
+- **根本原因：** 句子含 FANZA 時，舊檢查會把未辨識的分鐘數當成配信版。DVD 與 Blu-ray 的合併標示，以及「相差 19 分鐘」的版本差額都被誤算。舊檢查還會依數值排除已標版本的片長，可能連同句內錯引的同一個數字一起略過。
+- **現在怎麼擋：** `tests/body-runtime-alignment.test.mjs` 依文字位置略過明載的實體版片長和版本差額，繼續核對同句出現的配信版片長。迴歸案例同時驗證正確寫法會通過，以及把其他數字誤寫成配信版片長仍會被擋。
+- **還缺什麼：** 2026-12-07 的快照保留在 OldFix 的 `round-snapshots`，當時轉入人工池的草稿待人工複核。
+
+### 62. 本機 Editorial 快取版本相符但缺少執行檔（2026-12-27）
+
+- **發生什麼** hourly 自 01:40 起在 Wrangler D1 載入 Miniflare 時失敗。相同快取也缺 Vite 的 `client.mjs`，完整驗證因此無法建置。
+- **根本原因** 快取保留了擁有者標記和套件 manifest，卻缺少 `workerd.exe` 和其他執行所需檔案。Bootstrap 只核對三個 manifest 的版本，於是每輪都重用損毀的快取。
+- **現在怎麼擋** `local-codex-bootstrap.mjs` 在重用前檢查 Vite 的 client 檔、載入 Cheerio 和 Miniflare，並執行 `workerd --version`。損毀時先在暫存目錄安裝並驗證，再交替快取。`--preflight` 則回傳 exit 2 與具體原因。迴歸案例收在 `tests/local-codex-bootstrap-package-manager.test.mjs`。
+- **還缺什麼** 快取的目錄修改時間為 00:56。現有紀錄無法確認是哪個程序移除了檔案。維修紀錄位於 `cc18-ops/briefs/fix-20261227-editorial-deps-DONE.md`。
+
+### 63. 產生的搜尋索引與待補姓名清單發生合併衝突
+
+- **發生什麼：** 2026-12-29，PR #609 一天內多次與 main 的搜尋索引發生合併衝突。
+- **根本原因：** 主線每次發布新文章都會更新搜尋索引。PR #609 也會依核准姓名更新同一份索引，兩邊同時寫入產物。
+- **現在怎麼擋：** 自動產生的檔案（例如 `data/search-index-v1.json`、`data/localization/pending-actress-names.json`）有合併衝突時，先合妥雙方的來源資料、姓名證據、程式與測試，再依序執行 `npm run search-index:build` 和 `npm run localization:pending`。禁止手動挑選 ours 或 theirs。PR #609 的背景腳本即使沒有衝突也重跑這兩個指令，並在推送前執行 `npm run search-index:check`。
+- **還缺什麼：** 目前由 PR #609 的腳本處理。若其他 PR 遇到同類衝突，仍須按本條重建並驗證。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
 2. 新踩到的坑：補一條，寫清四段，並註明日期與 PR／紀錄檔。
 3. 修好程式擋之後：把「修正中」或「還缺什麼」改成測試名稱或腳本名稱，不要刪掉歷史。
 4. 能小範圍安全補檢查時就補；不要改排程時刻，不要動 `functions/exclusion-ids.js`，不要動 slothub。
+
+
+## 2026-12-12 三條排程的單件失敗
+
+單部異常只隔離該部，排程繼續。只有系統性錯誤才停機。
+
+- 整點發文反覆試同一篇，整輪顯示失敗。發布前檢查必須有能歸給本部的診斷，涉及全站檢查時，同一檢查還要在原始 commit 跑綠。若來源標籤等其他頁變紅，留給全站排查。首筆經確認的作品錯誤寫入 D1 的 `last_error_code`，前綴為 `PUBLISH_WORK:`，第二次連續的作品錯誤轉 `blocked`。已隔離的作品從自動候選查詢消失，排程摘要列番號與原因。站主確認 checkpoint 修正後，可用 `node scripts/publish/requeue-quarantined.mjs <番號>` 重設該筆 publish job。Git、部署與無法歸因的檢查錯誤仍讓排程顯示失敗。
+- Backfill 單次入隊前缺欄造成 1/1 的錯誤率。 `enqueue-one.mjs` 先用本站及 FANZA 資料補日期，單筆缺項以 exit 7 寫入 `manual-pool.json`。快取和新選片都跳過人工池。作品資料錯誤不列入系統錯誤率。
+- OldFix 把已還原、已移到人工池的頁面算成系統失敗，兩次便寫 STOP。 `checkAndIsolatePages` 只隔離明確造成檢查失敗的頁面，重驗其餘頁面，exit 6 由 wrapper 記入警報與 heartbeat。無法歸因、Git 與開 PR 失敗仍走原有故障處理。
+- `page-title-preflight.mjs` 在完整 postbuild 驗證前比對實際渲染的作品、標籤、系列和演員頁標題，列出撞題路徑。作品產稿沿用番號識別，已有渲染索引時會先用番號調整新稿撞題。來源標籤同名的修正由 PR #439 負責。
+
+### 2026-12-23 女優頁同名與站內搜尋
+
+- **發生什麼** 巴煇的兩個人物頁依站主定案使用相同 title，直接貼含括號的中日名稱也曾搜不到人物。
+- **根本原因** 標題預檢會擋下所有撞題，搜尋原先逐一比對單一名稱欄位。
+- **現在怎麼擋** 撞題例外只接受核准的兩個人物網址和指定標題。站內搜尋用去括號的中日名稱比對，合併搜尋結果時仍使用 stable actor ID。
+- **還缺什麼** 兩頁身分留待站主決定。部署後抽查排程頁面與站內搜尋。

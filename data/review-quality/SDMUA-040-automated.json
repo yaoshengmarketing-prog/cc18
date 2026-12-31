@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "SDMUA-040",
+  "checked_at": "2026-12-18T10:25:32.353Z",
+  "review_sha256": "e83cdabed56a5c7c0cad17c76c7a9c8fb3b9fabfa6d9376c14e581c04b61ebed",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

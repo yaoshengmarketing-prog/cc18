@@ -27,7 +27,7 @@ test('publisher permits only files belonging to one work plus the shared registr
 test('publisher commits one work and its generated projections while ignoring pre-existing untracked drafts', () => {
   const result = selectPublishChanges({
     movieId: 'TEST-001',
-    trackedPaths: ['data/movie-registry.json', 'data/movie-master/index.json', 'data/search-index-v1.json'],
+    trackedPaths: ['data/movie-registry.json', 'data/movie-master/index.json', 'data/search-index-v1.json', 'data/localization/pending-actress-names.json'],
     untrackedPaths: [
       'content/reviews/TEST-001.md',
       'data/movie-master/test-001.json',
@@ -37,6 +37,7 @@ test('publisher commits one work and its generated projections while ignoring pr
   });
   assert.deepEqual(result.selected, [
     'content/reviews/TEST-001.md',
+    'data/localization/pending-actress-names.json',
     'data/movie-master/index.json',
     'data/movie-master/test-001.json',
     'data/movie-registry.json',

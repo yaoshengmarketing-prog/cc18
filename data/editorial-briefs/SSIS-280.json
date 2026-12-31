@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-280",
+  "generated_at": "2026-12-13T16:11:31.206Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SSIS-280.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "河北彩花",
+    "premise": "作品以「河北彩花」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「河北彩花」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "河北彩花",
+      "家教"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "親吻"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p"
+    ]
+  },
+  "research_question": "同樣由河北彩花演出，SSIS-280 的家教設定與本站其他已發布作品有什麼可核對的差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SSIS280",
+      "supports": "核對日文原題、演員、片商、官方發售日、DVD 與 Blu-ray 版片長、導演及系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及廠牌標籤。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/22486",
+      "supports": "核對河北彩花的官方人物頁及該頁列出的官方 X 帳號位置。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1HSzrhux5o&cat=19",
+      "supports": "本站來源檔保留的中文標題、家教簡介與日期；本次未重新開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以考前家教關係，對照同演員作品的其他人物設定。",
+    "釐清配信與實體版本的日期、片長差異。",
+    "河北彩花的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作適合想按考前家教關係選片的讀者；與河北彩花的形象、同居角色扮演及女友題材相比，差別在公開文案建立的人物關係，而非可推測的成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "河北彩花",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "河北彩花的考前家教設定",
+  "display_short_title": "河北彩花的家教設定",
+  "title": "從考前家教關係，怎麼選河北彩花的作品？",
+  "seo_title": "SSIS-280 河北彩花｜家教設定與版本資料評析",
+  "social_title": "SSIS-280 河北彩花：考前家教設定怎麼選？",
+  "short_review": "SSIS-280 以考前聘請家教彩花為故事起點。想看明確的家教人物關係，可先查本作；偏好形象企劃、同居角色扮演或既有女友關係，本站另有不同設定的河北彩花作品。",
+  "editorial_angle": "用考前家教的人物起點，對照同演員已發布評析中的形象、同居角色扮演與女友題材，並分清各版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫明為大考聘請家教彩花，敘事者在意這位老師。",
+      "supports": "本作的可辨識起點是考前家教關係，適合據此與同演員其他人物設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁列河北彩花、導演嵐山みちる及官方發售資料，系列欄未列。",
+      "supports": "可交代官方身分與版本資料；不能據此建立系列或前後作關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "配信資料須與 S1 實體版本及本站來源檔日期分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析與所附來源簡介，分別記錄河北彩花的形象、關東走訪、空服員女友、跨人生場合告白及同居角色扮演企劃。",
+      "supports": "比較可落在公開設定與選片需求，不延伸為演出或觀看品質評語。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推測家教與敘事者的年齡、實際互動細節或文案所暗示轉折的原因。",
+    "未將同演員或相近番號作品稱為官方系列、前作或後作。",
+    "未依宣傳文案推論畫面、聲音、演出表現或成片品質。",
+    "未將未開啟的 FANZA 實體商品頁當作獨立查證來源。"
+  ],
+  "decision_guide": {
+    "thesis": "想按考前家教關係挑選河北彩花作品，可先看本作的公開設定；若想找形象企劃、同居角色扮演或既有女友關係，站內有更貼近的選項。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本站來源簡介以大考前聘請家教彩花，建立兩人的人物關係。",
+      "片商日文原題也以家庭教師為題，官方系列欄未列。",
+      "本站其他已發布評析涵蓋形象、同居角色扮演與女友等不同設定。"
+    ],
+    "audience_for": [
+      "想從家教與考前相處的故事前提出發，挑選河北彩花作品的讀者。",
+      "想先核對配信與實體版本資料，再決定購買版本的讀者。"
+    ],
+    "audience_not_for": [
+      "主要尋找海景形象企劃的讀者；本站的 OAE-228、OAE-293 更貼近此需求。",
+      "主要尋找同居角色扮演或既有女友關係的讀者；可分別查 SSIS-984、SNOS-377。"
+    ],
+    "questions_answered": [
+      "本作與河北彩花其他站內作品的設定差在哪裡？",
+      "三種日期紀錄各代表什麼？",
+      "配信版與實體版本的片長為何不同？",
+      "目前有沒有官方評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "家教關係是本作的選片起點",
+      "body": "SSIS-280 由河北彩花演出，片商為 S1 Style；S1 官方頁署名同為「河北彩花」，片商資料記作「エスワン ナンバーワンスタイル」。片商日文原題與本站來源簡介都指向家庭教師題材：敘事者為了大考聘請彩花擔任家教，並逐漸在意她。這個「先有考前聘請關係，再發展對老師的關注」的起點，比單看「家教」標籤更能說明本作的選片方向。來源簡介後段暗示氣氛有變，但沒有足夠資料說明轉折的原因或實際呈現，本文不替它補寫情節。"
+    },
+    {
+      "heading": "與河北彩花其他作品怎麼選",
+      "body": "本站已發布的同演員評析提供幾種不同入口。[OAE-228](/works/oae-228/)與[OAE-293](/works/oae-293/)的來源簡介以形象與景色為主；若要的是明確的家教人物關係，本作更符合公開設定。[SSIS-984](/works/ssis-984/)的來源設定是坦承喜好後展開同居角色扮演，重點在已開始共同生活的互動；本作則從考前聘請家教起步。[SNOS-377](/works/snos-377/)以空服員女友及既有親密關係為前提，與本作尚待建立的人物關係不同。[SNOS-422](/works/snos-422/)把告白放進多個人生場合；[SNOS-371](/works/snos-371/)則是關東走訪三人的紀錄片企劃。想選哪一部，關鍵是偏好單一的家教前提、既有關係、多場合告白，還是走訪企劃。這些是公開設定的差異，不能拿來推論哪部成片較好。"
+    },
+    {
+      "heading": "官方日期、版本與系列資料",
+      "body": "S1 官方作品頁列官方發售日為 2021 年 12 月 28 日；FANZA 公開前端資料列官方配信開始日為 2021 年 12 月 24 日。本站來源檔另存 2021 年 12 月 28 日，來源檔日期類型尚未核實。即使它與官方發售日同一天，也應保留為獨立紀錄，不替它改名。S1 官方頁列 DVD 版 170 分鐘、Blu-ray 版 170 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ssis00280)對應的配信版為 168 分鐘。\n兩種實體版本與配信版的官方紀錄相差 2 分鐘；現有資料無法解釋差異來自何處。S1 官方頁列導演嵐山みちる，官方系列欄未列；可核對的前作、後作尚無紀錄，不能依番號或同演員關係推定。官方章節表尚無紀錄，因此不把作品寫成已核實的分段內容。"
+    },
+    {
+      "heading": "適合誰，以及購買前可核對什麼",
+      "body": "偏好有明確人物身分與故事起點、想看考前家教題材的讀者，可以從本作查起。若選片時優先尋找海景形象、同居角色扮演，或一開始已是女友的關係，上述站內作品的公開設定更接近需求。本作的來源標籤能提示家教題材，卻無法補足後續情節；FANZA 評價分數及評論目前尚無紀錄，也不能代替讀者判斷口碑。正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SSIS280)、[S1 官方女優頁](https://s1s1s1.com/actress/detail/22486)及上方 FANZA 配信版商品頁。S1 官網另列兩個 FANZA 實體商品購買網址：[SSIS280](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ssis280/)與[9SSIS280](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9ssis280/)；本次未開啟這兩個商品頁，因此不引用其頁內欄位。女優官方 X 帳號位置可由 S1 人物頁核對；本文未引用貼文。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到不同日期？答：2021 年 12 月 28 日是 S1 所列官方發售日，2021 年 12 月 24 日是 FANZA 所列官方配信開始日；本站來源檔另記 2021 年 12 月 28 日，來源檔日期類型尚未核實。\n問：不同片長該看哪個？答：應依購買版本對照上方官方紀錄。配信版與 DVD、Blu-ray 版的紀錄不同，目前尚無資料可解釋差異原因。\n問：有評價或章節表嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄，無法據此評論口碑或列出分段。"
+    },
+    {
+      "heading": "資料出處與核對日",
+      "body": "官方身分、發售日、實體版本及導演核對自[S1 作品頁](https://s1s1s1.com/works/detail/SSIS280)；配信開始日、配信版資料與廠牌標籤「S1 NO.1 STYLE」核對自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。家教故事起點、本站來源檔日期及同演員比較，依本次提供的來源快照與本站已發布評析整理；[本站來源頁](https://cc18.tv/player.php?uuid=1HSzrhux5o&cat=19)供對照，並非片商官網。本次核對日為 2026 年 12 月 14 日。本次沒有觀看影片內容，以上判斷只涉及公開設定與官方版本紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "a189a6e9e3a9edfe04bdbecf37f039bfec1c4db2e4a3356c1048cd9393fd0207",
+    "response_sha256": "d2cdb1c8c46331e4c5feba499701b903e2ddc8629d7ec0b191048ab2137b56fd",
+    "research_input_sha256": "76ee3fbbdd64ef73698f8c866eecb98a348dffab7dc0b28e4a659af1df2ffbaa",
+    "official_facts_sha256": "841a44742de15bcca5c998386323a51ff6df177622bb3faae6af35bdfe972341",
+    "official_listings_sha256": "e540913b4a5369711ac1640829e5ca56ca6fac2cbbaeb0bd5a171af7c8ea6de0",
+    "related_source_ids": [
+      "OAE-228",
+      "SSIS-984",
+      "OAE-293",
+      "SNOS-422",
+      "SNOS-377",
+      "SNOS-371"
+    ]
+  }
+}

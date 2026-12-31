@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-289",
+  "checked_at": "2026-12-12",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "無垢",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mudr00289",
+    "checked_at": "2026-12-12"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mudr00289",
+      "checked_at": "2026-12-12",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "無垢 官方作品頁",
+      "url": "https://muku.tv/works/detail/MUDR289",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "無垢 官方女優頁",
+      "url": "https://muku.tv/actress/detail/810400",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mudr289/",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "listed_on": "https://muku.tv/works/detail/MUDR289",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=rvD8VQaGBal&cat=19",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-12"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-12"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-031",
+      "title": "DSOD-031 倉本蓳｜霸凌證據與報復設定選片評析",
+      "path": "/works/dsod-031/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "HMN-632",
+      "title": "造型轉換如何成為這部作品的選片線索？",
+      "path": "/works/hmn-632/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "HMN-775",
+      "title": "買錯型號之後，這部機器人題材怎麼選？",
+      "path": "/works/hmn-775/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "HMN-905",
+      "title": "一個轉校設定，如何帶出全班的反應？",
+      "path": "/works/hmn-905/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "MUDR-348",
+      "title": "她想守住母親的關注，與倉本蓳其他作品怎麼選？",
+      "path": "/works/mudr-348/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "MUDR-390",
+      "title": "匿名衝突與霸凌證據，兩種報復題材怎麼選",
+      "path": "/works/mudr-390/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "WAAA-706",
+      "title": "WAAA-706 倉本蓳｜淫亂・過激系的原點即頂點，主打企劃展示",
+      "path": "/works/waaa-706/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-12"
+  }
+}

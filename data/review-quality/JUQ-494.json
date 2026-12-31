@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "JUQ-494",
+  "review_sha256": "5c612a7c2656ead572445df8f539aadb73934bf12a953dfbbe5a0a9930890a3c",
+  "selected_thesis": "本作的公開文案集中在小花暖的深吻與親密互動；想看婚約身分疑雲或職場保密關係，本站另有設定更明確的同演員作品。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Madonna衝擊專屬",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "Madonna衝擊專屬",
+    "editorial_judgment": "用公開設定區分本作的深吻企劃與同演員作品中的人物關係劇情，並釐清三種版本的日期與片長。",
+    "source_keywords": [
+      "小花暖",
+      "Madonna衝擊專屬",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁以深吻為標題與簡介重點，署名小花のん，列導演豆沢豆太郎。",
+      "supports": "本作設定、官方日文署名與導演資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品頁列發售日為 2023-12-26，DVD 與 Blu-ray 各為 160 分鐘；FANZA 公開資料列配信開始日為 2023-12-22，配信版為 156 分鐘。",
+      "supports": "日期類型與版本片長須分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUR-111 的來源簡介以婚約及身分調查推動故事，DLDSS-456 的來源簡介以店內偶遇後的職場保密關係為起點。",
+      "supports": "同演員作品之間可按人物關係與設定選片。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把「專屬」宣傳詞推論為可核實的合約起迄日或個人經歷。",
+    "未推論實際演出、影像呈現、影片分段或觀看品質。",
+    "未以品番推定官方系列或前後作。",
+    "未補寫 FANZA 評分、評論、女優官方 X 或未核實的姓名拼音。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

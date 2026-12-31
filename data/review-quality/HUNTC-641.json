@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-641",
+  "review_sha256": "e4d26d56e6e8b7ecbb66916980c731d38f32f430ea375e0dcbb2c6e76c52989a",
+  "selected_thesis": "公開簡介最能辨識本作的是繼妹與敘事者的接觸界線逐漸改變；校園風格標籤不足以取代這項家庭關係設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "痴女デビューした",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "痴女デビューした…",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "痴女デビューした",
+    "presentation_feature": "痴女デビューした…",
+    "editorial_judgment": "以官方簡介中的接觸界線變化回答選片問題，並分清三種日期與兩種版本片長。",
+    "source_keywords": [
+      "痴女デビューした",
+      "痴女デビューした…",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫出繼妹先拒絕被觸碰，之後逐漸接受接觸。",
+      "supports": "作品的關係變化可作為選片主軸，但不能據此推論成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列官方發售日、DVD 版片長、導演與系列。",
+      "supports": "可核對實體版本資料與作品身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料須與 DVD 資料分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未指定演員姓名或補寫人物經歷。",
+    "未把校園風格標籤推論成實際場景或人物年齡。",
+    "未推定系列前後作、官方章節、觀眾評價或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}

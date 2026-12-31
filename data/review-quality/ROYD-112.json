@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-112",
+  "review_sha256": "ca12378a7e14af7fc2104055e11da89008bff3a0639be9a850382c08c7c457f5",
+  "selected_thesis": "本作的選片線索，是原本像朋友般自在的青梅竹馬，在畢業後重逢時，外貌印象變了，相處方式卻仍親近；公開簡介所說的尷尬與焦躁由此而來。",
+  "title_basis": {
+    "performer": "白桃花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白桃花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "淫蕩地看著我嗎",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白桃花",
+    "presentation_feature": "淫蕩地看著我嗎",
+    "editorial_judgment": "以重逢前後「外貌印象改變、原有相處方式延續」的落差，說明本作的人物關係與選片取捨。",
+    "source_keywords": [
+      "白桃花",
+      "淫蕩地看著我嗎",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫兩人原本像男性友人般自在，畢業後久違重逢，花變得可愛，對對方仍像從前不設防。",
+      "supports": "重逢前後的具體差異，以及舊交情仍在的選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、官方配信開始日與配信版片長。",
+      "supports": "將不同日期類型與版本資料分開說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演コンニャック神野，系列欄未列；程式掃描未找到本站其他已發布的同演員評析。",
+      "supports": "交代可核對的人員資料與目前無法建立的作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推測重逢後的具體場面、對白、表演或拍攝方式。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未憑番號推定系列、前作或後作，也未補寫 FANZA 評價與章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

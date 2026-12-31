@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "MIAA-744",
+  "review_sha256": "7117785e86930c3a9e80b2525b6bfcbb417ae5db9196414ae5aca1c53249e886",
+  "selected_thesis": "本作從後輩同事與公司飲酒會出發；若想看既有交情重新變化，白桃花的站內重逢題材更貼近需求。",
+  "title_basis": {
+    "performer": "白桃花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白桃花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白桃花",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以人物原本是否熟識作為選片依據，並分清官方日期與 DVD、配信兩種版本資料。",
+    "source_keywords": [
+      "白桃花",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定後輩同事、公司飲酒會與錯過末班車。",
+      "supports": "本作可按職場關係及聚會後的情境挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIAA-788 的來源快照寫舊識再會；ROYD-112 的來源快照寫青梅竹馬久別重逢。",
+      "supports": "同演員作品可以依人物是否已有舊交情作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期類型與片長版本須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從宣傳文案推論成片品質、實際段落或演出感受。",
+    "不把同演員作品稱為官方前後作或同系列。",
+    "不補寫尚無紀錄的 FANZA 評分、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

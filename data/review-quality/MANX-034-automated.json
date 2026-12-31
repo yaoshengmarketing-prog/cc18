@@ -1,41 +1,45 @@
 {
   "schema_version": 2,
   "id": "MANX-034",
-  "checked_at": "2026-09-16T06:48:10.009Z",
-  "review_sha256": "4dc4093a62dbf0d891bcc3932e93a457cb3c5e80c71f2175cfcd25942fd2a2eb",
+  "checked_at": "2026-12-12T07:22:47.942Z",
+  "review_sha256": "6da40f300fb2538304d34e078097d42a21d92f799a025260df9d86beb4e39f68",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
+    "title_lacks_source_core_concept",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 6,
-          "excerpt": "來源標籤中可見「AV女優片」「巨乳」「中出」，以及動作面向的「淫亂・過激系」「アクメ・オーガズム」。這些資訊能幫助判斷作品的市場定位：它不是主打日常感、戀愛鋪陳或關係細節的公開介紹，而是偏向以強烈成人題材訊號來快速界定受眾。其中又以「監禁絶叫部屋」這個核心概念最具區別性，「中出」"
-        }
-      ]
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 2,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

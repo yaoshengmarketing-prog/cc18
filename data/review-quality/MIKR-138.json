@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-138",
+  "review_sha256": "f6f027698e4df2e970d481dbce1e645a2d27f3160841da4b9b745bcaf5183dc3",
+  "selected_thesis": "本作以鄰居察覺異狀及犯罪者濫用職權為故事起點；若讀者在意非自願與藥物情境，這項公開設定比演員或片商相同更值得先確認。",
+  "title_basis": {
+    "performer": "白岩冬萌",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白岩冬萌",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "白羅冬萌",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白岩冬萌",
+    "presentation_feature": "白羅冬萌",
+    "editorial_judgment": "以人物關係和題材界線比較同演員作品，不從宣傳文案推論成片表現。",
+    "source_keywords": [
+      "白岩冬萌",
+      "白羅冬萌",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明冬萌遭貪污麻藥搜查官誣陷，大學生鄰居肇在察覺異狀後前去查看。",
+      "supports": "本作的起點是鄰居關係、犯罪者控制及藥物情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-127 的來源簡介以男裝求職及公司宿舍合住為前提；MIKR-121 以十二小時企劃為前提。",
+      "supports": "三部同演員作品可依故事前提與企劃形式區分選片需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版資訊。",
+      "supports": "日期與片長須按來源及版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「白羅冬萌」升為主要中文顯示名。",
+    "未把來源檔日期推定為配信開始日。",
+    "未推定官方系列、前作、後作、影片章節、觀眾評價或實際觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

@@ -1,24 +1,157 @@
 {
   "schema_version": 1,
   "id": "MIAB-677",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-12",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "みんなのキカタン",
+    "source_url": "https://moodyz.com/works/detail/MIAB677",
+    "checked_at": "2026-12-12",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=miab00677",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-12",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "MOODYZ 官方作品頁",
+      "url": "https://moodyz.com/works/detail/MIAB677",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "MOODYZ 官方女優頁",
+      "url": "https://moodyz.com/actress/detail/832803",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=miab677/",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "listed_on": "https://moodyz.com/works/detail/MIAB677",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=9hR3nGqqy1&cat=19",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "miab00677",
-    "distribution_start": "2026-09-11",
-    "official_release": "2026-09-15",
-    "minutes": 185,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=miab00677",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-12"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-12"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DASS-562",
+      "title": "從酒會到旅館：辨認這部出差題材的界線",
+      "path": "/works/dass-562/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "EKDV-801",
+      "title": "從受託照顧看人物關係的轉折",
+      "path": "/works/ekdv-801/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "EMBM-055",
+      "title": "EMBM-055｜六位已婚演員的黑絲襪主題選片評析",
+      "path": "/works/embm-055/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "HMN-647",
+      "title": "從人物關係辨認這部解禁題材",
+      "path": "/works/hmn-647/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "HNMG-002",
+      "title": "從公開設定辨認本作的題材界線",
+      "path": "/works/hnmg-002/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "NGOD-365",
+      "title": "從求助對象辨認這部家庭關係題材",
+      "path": "/works/ngod-365/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "ROYD-380",
+      "title": "從家庭關係辨認這部黑絲襪題材",
+      "path": "/works/royd-380/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "SONE-004",
+      "title": "從出道企劃設定挑選逢澤美優作品",
+      "path": "/works/sone-004/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "SQTE-732",
+      "title": "從雙人參與辨認選片方向",
+      "path": "/works/sqte-732/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "SQTE-738",
+      "title": "從按摩服務關係挑選逢澤美優作品",
+      "path": "/works/sqte-738/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "SUJI-323",
+      "title": "從人物關係辨認禁忌兄妹題材",
+      "path": "/works/suji-323/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-12"
   }
 }

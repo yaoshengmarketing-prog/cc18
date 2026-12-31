@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "MIDA-892",
+  "generated_at": "2026-12-15T10:46:20.991Z",
+  "source_snapshot_hash": "sha256:7c6a0bc8a8673470d6223645cde465986ded79270dace603fbf5516ce0e7a33f",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想從圖書室邂逅與校園風格設定選片，可先看本作；想按泡泡浴服務場景或家庭角色關係選片，可分別對照 MIDA-856、MIDA-781。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以圖書室的意外接觸作為兩名同班人物互動的起點。",
+      "MIDA-856 的來源設定集中於泡泡浴服務場景。",
+      "MIDA-781 的來源設定以家庭角色關係與角色扮演為前提。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "適合想按圖書室邂逅與校園風格設定，和奥井千晴其他作品作選擇的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "not_for": [
+      "不適合主要想找泡泡浴服務場景的讀者；本站的 MIDA-856 更直接對應這項需求。",
+      "不適合主要想找家庭角色關係與角色扮演前提的讀者；可先查本站的 MIDA-781。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MIDA-781",
+      "relation_type": "same_performer",
+      "reason": "同樣由奥井千晴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "奥井千晴"
+      ],
+      "contrast_signals": [
+        "奧井千晴",
+        "角色扮演"
+      ]
+    },
+    {
+      "movie_id": "MIDA-856",
+      "relation_type": "same_performer",
+      "reason": "同樣由奥井千晴出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "奥井千晴"
+      ],
+      "contrast_signals": [
+        "高畫質",
+        "獨家配信"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與同演員兩部已發布評析的設定差在哪裡？",
+    "兩種片長及三項日期各代表什麼？",
+    "目前有沒有可核對的官方評價或章節表？"
+  ]
+}

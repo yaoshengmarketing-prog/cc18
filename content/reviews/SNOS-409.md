@@ -88,7 +88,7 @@ SNOS-409 由 S1 Style 收錄星空ねる。來源稱她大學畢業後進入成�
 
 S1 官方作品頁記錄 DVD 版 140 分鐘、Blu-ray 版 140 分鐘。FANZA 公開前端資料記錄配信版 140 分鐘，三種版本的紀錄片長相同。DVD 品番為 SNOS409、Blu-ray 品番為 9SNOS409，FANZA 品番為 snos00409；FANZA 所列標籤／レーベル為 S1 NO.1 STYLE。來源原題與完整標籤留在作品資料區。
 
-本次於 2026-12-06 核對 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS409)、[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及[本站來源頁](https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19)。本站來源頁供核對來源檔，並非片商官網；本次沒有觀看影片內容。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。FANZA 評價分數與評論尚無紀錄。
+本次於 2026-12-06 核對 [S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS409)、[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=snos00409)及[本站來源頁](https://cc18.tv/player.php?uuid=awsq946Wq1V&cat=19)。本站來源頁供核對來源檔，並非片商官網；本次沒有觀看影片內容。評分依公開資料評估，不代表觀看品質；方法見[編輯方法](/method/)。FANZA 評價分數與評論尚無紀錄。
 
 ## 正版哪裡看得到
 

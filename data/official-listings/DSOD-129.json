@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-129",
+  "checked_at": "2026-12-12",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ダスッ！",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dsod00129",
+    "checked_at": "2026-12-12"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=dsod00129",
+      "checked_at": "2026-12-12",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "ダスッ！官方作品頁",
+      "url": "https://dasdas.jp/works/detail/dsod129",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "ダスッ！官方女優頁",
+      "url": "https://dasdas.jp/actress/detail/828357",
+      "checked_at": "2026-12-12",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dsod129/",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "listed_on": "https://dasdas.jp/works/detail/dsod129",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=2roVDEEWmb4&cat=19",
+      "checked_at": "2026-12-12",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-12"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-12"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "BBAN-604",
+      "title": "BBAN-604｜為掩蓋過去而維持辣妹形象選片評析",
+      "path": "/works/bban-604/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "DSOD-069",
+      "title": "DSOD-069｜豪雨出差迫使上司與部下同房",
+      "path": "/works/dsod-069/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "EKDV-828",
+      "title": "EKDV-828 響蓮｜拍攝計畫受阻後的主動邀約",
+      "path": "/works/ekdv-828/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "EKDV-830",
+      "title": "交了女友之後，為什麼才開始留意青梅竹馬？",
+      "path": "/works/ekdv-830/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "NGOD-359",
+      "title": "NGOD-359｜丈夫之外，為何還有一名不知情的暗戀社員？",
+      "path": "/works/ngod-359/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-12"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-12"
+  }
+}

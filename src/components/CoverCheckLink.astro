@@ -1,0 +1,10 @@
+---
+import {cc18WorkPromoHref} from '../lib/cc18-promo-link.mjs';
+
+interface Props { sourceUrl?: string }
+const {sourceUrl} = Astro.props;
+---
+
+<a class="button work-source-link work-source-primary cover-check-link" href={cc18WorkPromoHref(sourceUrl)}
+  target="_blank" rel="sponsored nofollow noopener noreferrer"
+  style="margin-top:.75rem;white-space:nowrap">前往 CC18 核對本片 ↗</a>

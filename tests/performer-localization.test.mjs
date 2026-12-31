@@ -1,8 +1,10 @@
+import {buildApprovedPerformerTitleNames} from '../src/lib/performer-title-name.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildPerformerLocalizationMap, publicPerformerAliases, resolvePerformerDisplayRecord, validatePerformerLocalizationRecord} from '../src/lib/performer-localization-policy.mjs';
 import {loadPerformerCatalog} from '../src/lib/performer-catalog.mjs';
+import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {allowsWorkSeoNames} from '../src/lib/work-display-titles.mjs';
 
 const readJson = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), 'utf8'));
@@ -106,15 +108,30 @@ test('published performer relations accept optional localization without weakeni
   assert.notEqual('cc18.tv:actor:3', 'cc18.tv:tag:3');
 });
 
-test('only legacy approvals, retained 花宮京子, and the five trial displays project Traditional Chinese names', async () => {
-  const localization = await readJson('data/localization/performers-zh-tw.json');
-  const actual = new Map(localization.performers
-    .filter(({display_name_zh_tw: displayName}) => displayName !== null)
-    .map(({source_actor_id: id, display_name_zh_tw: displayName}) => [id, displayName]));
-  assert.deepEqual(actual, new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]));
+test('localized display names preserve legacy approvals and require evidence for new approvals', async () => {
+  const [localization, evidence] = await Promise.all([
+    readJson('data/localization/performers-zh-tw.json'),
+    readJson('data/localization/performer-name-evidence.json'),
+  ]);
+  const legacy = new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]);
+  const localized = buildPerformerLocalizationMap(localization);
+  for (const [id, name] of legacy) assert.equal(localized.get(id)?.display_name_zh_tw, name, id);
+  for (const [id, record] of localized) {
+    if (!legacy.has(id)) assert.equal(record.display_name_zh_tw, null, id);
+  }
+  for (const [id, approved] of buildApprovedPerformerTitleNames(localization)) {
+    for (const key of ['display_name_zh_tw', 'name_ja']) {
+      const proof = evidence[id]?.approved_profile_names?.[key] ?? evidence[id]?.[key];
+      assert.ok(proof, id + ' missing ' + key + ' evidence');
+      assert.equal(proof.value, approved[key], id + ' ' + key);
+      assert.equal(new URL(proof.source).protocol, 'https:', id);
+      assert.match(proof.checked_at, /^\d{4}-\d{2}-\d{2}$/u, id);
+      assert.equal(proof.scope, 'profile_and_search', id);
+    }
+  }
 });
 
-test('the original trial aliases remain public and work projections follow the full catalog', async () => {
+test('work aliases retain original credits on protected pages and follow the full catalog elsewhere', async () => {
   const catalog = await loadPerformerCatalog();
   const localizations = buildPerformerLocalizationMap(await readJson('data/localization/performers-zh-tw.json'));
   for (const [id, [name, aliases]] of pilotAliases) {
@@ -127,8 +144,15 @@ test('the original trial aliases remain public and work projections follow the f
   for (const {stable_movie_id: workId, performers} of catalog.ordered_performers_by_work) {
     for (const performer of performers) {
       assert.deepEqual(performer.pilot_alias_names, pilotAliases.get(performer.stable_performer_id)?.[1]);
-      assert.deepEqual(performer.public_alias_names, allowsWorkSeoNames(workId.slice(5))
-        ? byId.get(performer.stable_performer_id).schema_alternate_names : []);
+      const person = byId.get(performer.stable_performer_id);
+      const code = workId.slice(5);
+      const protectedSupplement = batchThreeProtectedPaths.has('/works/' + code.toLowerCase() + '/')
+        && person.encyclopedia?.preserve_profile;
+      const aliases = protectedSupplement
+        ? publicPerformerAliases(person.primary_display_name, localizations.get(person.stable_performer_id)?.aliases ?? [], person.profile)
+          .map(({name}) => name)
+        : person.schema_alternate_names;
+      assert.deepEqual(performer.public_alias_names, allowsWorkSeoNames(code) ? aliases : [], code);
     }
   }
   const nameChange = catalog.performers.find(({stable_performer_id: id}) => id === 'cc18.tv:actor:28382').profile.name_change;

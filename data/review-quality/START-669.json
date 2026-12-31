@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "START-669",
+  "review_sha256": "d6b445de46ed899b4e8029f51284ab226458fb3d52b1743ca48ad38f93bd77cd",
+  "selected_thesis": "本作與 START-621 都使用溫泉場景，但本作的公開簡介以「原以為是一般拍攝，現場卻是有入浴客的男湯」為起點；START-621 則以溫泉旅行及旅館內的安排為主軸。選片差異在企劃前提，不能據此判斷成片表現。",
+  "title_basis": {
+    "performer": "新川空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "新川空",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "HARD",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "タオル一枚男湯入ってみませんか？",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "新川空",
+    "presentation_feature": "HARD",
+    "editorial_judgment": "以公開簡介比較同演員兩種溫泉企劃的起點，並分清官方發售、配信與來源檔日期。",
+    "source_keywords": [
+      "新川空",
+      "HARD",
+      "タオル一枚男湯入ってみませんか？",
+      "溫泉場景"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明，演員原以為參與一般拍攝，現場設定卻是有普通入浴客的男湯。",
+      "supports": "本作的選片重點是突發現場安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "START-621 的已提供來源簡介以溫泉旅行、抵達旅館後的館內安排為主軸。",
+      "supports": "兩作雖同有溫泉場景，企劃起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-12-17、官方配信開始日 2026-11-17，以及配信版片長 162 分鐘。",
+      "supports": "日期須依類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演 CHAIN宗、系列「タオル一枚男湯入ってみませんか？」；本站已發布的同演員評析為 START-621 與 START-657。",
+      "supports": "可交代官方身分，並建立有具體設定差異的站內選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題所載年齡當成已核實的官方人物資料。",
+    "未推定男湯安排在成片中的實際反應、畫面、聲音或段落順序。",
+    "未以番號或系列名稱推定前作、後作及系列固定內容。",
+    "未補寫 DVD 版片長、FANZA 評分或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}

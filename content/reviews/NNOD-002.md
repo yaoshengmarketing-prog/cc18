@@ -74,4 +74,6 @@ NNOD-002 的柏木因工作繁重、常錯過末班車而決定離職。他把�
 
 ## 作品資料與出處
 
-來源檔日期 2026-09-04（日期類型未核實）；官方發售日 2026-09-08；FANZA 配信版片長 134 分鐘；導演署名尚未核實（[FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=nnod00002)）。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tlBGwJuTpev&cat=19)可供核對。 評分方式見[編輯方法](/method/)。
+來源檔日期 2026-09-04（日期類型未核實）；[DVD 版來源](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=nnod002/)列官方發售日 2026-09-08、官方頁片長 130 分鐘；導演署名尚未核實。
+
+[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=nnod00002)列配信開始日 2026-09-04、配信版片長 134 分鐘。原始標題、片商、演員、系列與完整來源標籤見作品資料區；[本站來源頁](https://cc18.tv/player.php?uuid=tlBGwJuTpev&cat=19)可供核對。 評分方式見[編輯方法](/method/)。

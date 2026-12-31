@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "FNS-263",
+  "generated_at": "2026-12-16T18:47:16.286Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FNS-263.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "柏木雫",
+    "premise": "作品以「柏木雫」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「柏木雫」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "柏木雫",
+      "柏木雫"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由柏木雫演出，FNS-263 與本站另兩部已發布評析的作品，公開設定有什麼差異？這些差異如何幫助選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-17 核對本作的官方發售日、配信開始日、配信版片長、演員署名、片商、廠牌與導演。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1fns00263",
+      "supports": "本作的 FANZA 配信版商品連結；商品資料已透過公開前端核對。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=AN8HNZWPEW&cat=19",
+      "supports": "本站來源檔所記的標題、簡介、演員與日期；本次未重新開啟此頁，依已核對的來源快照使用。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=7d2jHbocC7S&cat=19",
+      "supports": "FNS-272 的來源快照描述女友外出後，來訪者與女友妹妹留在家中的人物關係設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2NqIV8Y9k36&cat=19",
+      "supports": "REBD-1069 的來源快照以柏木雫的作品介紹、服裝體驗與訪談主題為重點。"
+    }
+  ],
+  "angle_candidates": [
+    "以身體反應為主題的宣傳企劃，與有明確人物關係的故事設定如何區分",
+    "柏木雫的三部站內作品，分別適合按題材、人物關係或訪談主題挑選",
+    "柏木雫的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "FNS-263 的來源簡介集中在柏木雫與身體反應的企劃主題；想先掌握人物關係與事件起點，可比較 FNS-272，想找演員介紹及訪談主題，則可比較 REBD-1069。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "柏木雫",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "柏木雫｜以身體反應為主題的企劃",
+  "display_short_title": "柏木雫的身體反應企劃",
+  "title": "從公開設定選柏木雫的作品",
+  "seo_title": "FNS-263 柏木雫影評｜身體反應企劃與站內作品比較",
+  "social_title": "柏木雫的三種作品設定，該怎麼選？",
+  "short_review": "FNS-263 的來源簡介把焦點放在柏木雫與身體反應，未建立可供追蹤的人物關係或事件起點。若想按明確的家中獨處情境挑片，可比較 FNS-272；若想找演員介紹與訪談主題，可比較 REBD-1069。",
+  "editorial_angle": "回答同演員作品該如何選：把本作的企劃主題，與另兩部的家中獨處設定及訪談主題作具體對照。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FNS-263 的來源標題與簡介",
+      "supports": "文案以柏木雫及身體反應為主題，沒有交代固定角色關係或故事事件。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-272 的來源簡介",
+      "supports": "文案先交代女友、女友妹妹與來訪者，再以女友外出後的家中獨處建立情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "REBD-1069 的來源簡介",
+      "supports": "文案以演員介紹、服裝體驗及訪談主題作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "核對本作的官方發售日、配信開始日、配信版片長、導演、片商與廠牌；官方系列未列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源文案對身體反應的形容寫成已觀看的演出觀察或成片品質評語。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未按番號推定前後作，也未將同演員作品視為同一官方系列。"
+  ],
+  "decision_guide": {
+    "thesis": "想按柏木雫與身體反應的企劃主題挑片，可先看本作的公開資料；想先確認人物關係或訪談主題，可分別比較 FNS-272 與 REBD-1069。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以柏木雫及身體反應為主題，未交代固定角色關係。",
+      "來源標籤記有 720p，但不足以判斷實際呈現效果。"
+    ],
+    "audience_for": [
+      "想從柏木雫的站內作品中，選擇以身體反應為主要宣傳主題的讀者。",
+      "願意依公開簡介區分企劃主題、人物關係故事與訪談內容的讀者。"
+    ],
+    "audience_not_for": [
+      "想在選片前先知道角色之間如何相識、事件如何開始的讀者；本作來源簡介沒有提供這類前提。",
+      "主要想找演員訪談或服裝體驗主題的讀者；REBD-1069 的來源簡介提供了更直接的線索。"
+    ],
+    "questions_answered": [
+      "本作與柏木雫另兩部站內作品的公開設定有何差異？",
+      "來源檔日期與官方日期各代表什麼？",
+      "目前能核對哪個版本的片長、評價與章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看本作的選片線索",
+      "body": "FNS-263 由柏木雫演出。來源標題與簡介把汗水等身體反應放在企劃中心，並以強烈的宣傳語氣形容作品；它沒有像人物關係故事那樣，先交代角色如何相識、身處何處或因什麼事件開始互動。因此，本作較明確的選片線索是宣傳主題，而非可核對的情節走向。FANZA 資料列出的官方日文演員名同為「柏木雫」，片商為 FALENO，廠牌為 FALENO star。片商官網本次無法讀取，官方簡介尚無紀錄；上述設定判讀依據的是本站已核對的來源簡介，不是對影片內容的觀察。"
+    },
+    {
+      "heading": "與柏木雫的站內作品怎麼選",
+      "body": "本站另有兩篇已發布的同演員評析。[FNS-272](/works/fns-272/)的來源簡介先建立女友、女友妹妹與來訪者的關係，再以女友外出、兩人留在家中作為事件起點；想找明確人物關係的讀者，可以先看那部的設定。[REBD-1069](/works/rebd-1069/)則以柏木雫參與作品的介紹、服裝體驗及訪談主題作為線索，適合優先尋找演員介紹內容的讀者。本作的來源簡介集中在身體反應，沒有提供前兩部各自強調的關係或訪談前提。這些差異能協助按公開設定挑選，不能據此比較三部作品的實際品質。"
+    },
+    {
+      "heading": "官方日期、版本與尚缺資料",
+      "body": "FANZA 公開前端資料列本作的官方發售日為 2026 年 11 月 5 日，官方配信開始日也為 2026 年 11 月 5 日；兩者是各自標示的日期類型。本站來源檔日期保留原值 2026 年 10 月 1 日，來源檔日期類型尚未核實，不能把它改稱為前述任一日期。FANZA 品番為 1fns00263，導演署名為ストロベリー豆蔵。系列在官方頁未列；可核對的官方前作、後作尚無紀錄，也沒有依番號推算。DVD 版與 Blu-ray 版片長尚無紀錄。官方章節表尚無紀錄，因此目前不能列出影片分段；女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與評價",
+      "body": "配信版片長為 122 分鐘；可由 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fns00263) 查找本作。此次提供的正版外連只有這個 FANZA 配信版商品頁，沒有可列的片商作品頁或 FANZA DVD 商品頁。[本站來源頁](https://cc18.tv/player.php?uuid=AN8HNZWPEW&cat=19)供對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄，故不以口碑作選片理由。上述官方欄位取自 2026 年 12 月 17 日以台灣 IP 核對的 FANZA 公開前端資料；本站來源簡介與關聯作品比較依已核對的來源快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "「為什麼來源檔日期和官方日期不同？」來源檔記的是 2026 年 10 月 1 日，但其日期類型尚未核實；FANZA 另列官方發售日與官方配信開始日，不能將三者合併解讀。\n\n「同樣由柏木雫演出，該先看哪篇？」想看身體反應的宣傳主題，可從本作開始；想先確認家中獨處的人物關係，看 [FNS-272](/works/fns-272/)；想找演員介紹和訪談線索，看 [REBD-1069](/works/rebd-1069/)。\n\n「有其他版本片長、章節或評價嗎？」目前核對到配信版片長；DVD 版與 Blu-ray 版片長、官方章節表，以及 FANZA 評價分數與評論均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1f5f5296520bc4031b199cfe8f3dfa2153b6f37129a0486e3798d374577dc6bc",
+    "response_sha256": "97bee4053abfbfda373bfbec524f17d0754ab3ed2a42295e43dd95d5ba2439fb",
+    "research_input_sha256": "4fc4ed6b671fdbd5d4ed8ed6d2b25030b910b2b7a2859e06b301bde59d583a30",
+    "official_facts_sha256": "cf4885251f5a60d1572003e476bc1648a928aad60c839969f1c19145958a6022",
+    "official_listings_sha256": "3b8f83fd885f0c678ab7adf1f052133d625b2279a0470613ee62cbc667803b19",
+    "related_source_ids": [
+      "REBD-1069",
+      "FNS-272"
+    ]
+  }
+}

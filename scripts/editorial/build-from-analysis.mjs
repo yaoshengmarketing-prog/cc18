@@ -13,6 +13,7 @@ import {auditWriterSource} from './lib/source-context.mjs';
 import {loadBridgeConfig} from '../bridge/lib/config.mjs';
 import {createTaxonomyHelpers} from '../tags/taxonomy.mjs';
 import {loadEditorialKnowledge} from './lib/editorial-knowledge.mjs';
+import {readPageTitleIndex, disambiguateNewWorkTitle} from '../seo/page-title-preflight.mjs';
 import {layoutPilotIds} from '../../src/lib/layout-pilot.mjs';
 
 const movieId = process.argv.slice(2).find((argument) => !argument.startsWith('--'))?.trim().toUpperCase();
@@ -360,6 +361,13 @@ if (!codexTitles && signalValues.length && !signalValues.some((value) => result.
 }
 for (const tag of result.editorial_tag_ids) {
   if (!providerTagIds.includes(tag)) throw new Error(`Unknown generated editorial tag: ${tag}`);
+}
+if (!registry.records.some(({id, review_status}) => id === movieId && review_status !== 'draft')) {
+  const titles = await readPageTitleIndex(resolve(root, 'dist')).catch((error) => {
+    if (error.code === 'ENOENT') return new Map();
+    throw error;
+  });
+  result.seo_title = disambiguateNewWorkTitle(result.seo_title, movieId, titles);
 }
 const publishedVideoAnalysis = publicationProjection.safeVideoAnalysis;
 const publishedAnalysis = publishVideoEvidence ? analysis : {...analysis, job_id: null};

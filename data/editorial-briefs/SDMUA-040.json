@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "SDMUA-040",
+  "generated_at": "2026-12-18T10:09:25.861Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SDMUA-040.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "有坂深雪",
+    "premise": "作品以「有坂深雪」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「有坂深雪」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "有坂深雪",
+      "有坂深雪"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "口交"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "這部作品的暑假設定，具體是靠什麼人物關係推動？只看來源標籤能否辨認？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=3RBUVxQh5f7&cat=19",
+      "supports": "已提供的來源檔記錄演員、片商、日期、標籤，以及返鄉後與表妹重逢的簡介；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、導演、片商與演員署名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1sdmua00040",
+      "supports": "已提供的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "返鄉重逢與表妹的親屬關係，比一般內容標籤更能說明本作的選片方向。",
+    "官方發售日與配信開始日不同，選片時須分清日期類型與版本資料。",
+    "有坂深雪的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介以暑假返鄉、與表妹重逢及隨後形成的親密關係為主軸；只看一般內容標籤，無法辨認這個故事前提。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "有坂深雪",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "SDMUA-040 有坂深雪｜返鄉重逢的暑假",
+  "display_short_title": "有坂深雪的返鄉暑假",
+  "title": "從表妹重逢設定辨認這部暑假作品",
+  "seo_title": "SDMUA-040 有坂深雪｜返鄉重逢設定選片評析",
+  "social_title": "有坂深雪的返鄉暑假｜SDMUA-040 選片評析",
+  "short_review": "來源簡介把暑假返鄉、與表妹深雪重逢，以及兩人後續的親密關係連成故事起點。想按人物關係挑片，這些資訊比一般內容標籤更有用；實際呈現與觀眾評價尚無紀錄。",
+  "editorial_angle": "以返鄉重逢和親屬關係辨認題材，並分開說明官方日期、配信版片長與來源檔紀錄。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄暑假返鄉、與表妹深雪久別重逢，並發展出親密關係。",
+      "supports": "本作可按明確的人物關係與重逢前提選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤主要列成人內容、演員類型與畫質資訊，沒有交代返鄉重逢的前提。",
+      "supports": "只看標籤不足以辨認本作的故事設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期應按類型分述，片長應標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞、表演或節奏。",
+    "未把番號相近的作品推定為前後作，也未補造同演員作品。",
+    "未推論 FANZA 評分、評論、章節或其他版本片長。"
+  ],
+  "decision_guide": {
+    "thesis": "想看暑假返鄉後與表妹重逢的人物關係設定，可先查本作；若需要已核實的觀眾評價或章節資訊，現有資料尚不能回答。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以暑假返鄉、表妹重逢及兩人關係變化作為故事起點。",
+      "來源標籤未交代返鄉與重逢的前提，選片時宜一併閱讀簡介。"
+    ],
+    "audience_for": [
+      "想按返鄉重逢與親屬關係這兩項具體設定挑片的讀者。",
+      "想先核對官方日期與配信版資料，再決定是否查看商品頁的讀者。"
+    ],
+    "audience_not_for": [
+      "不想選親屬關係題材的讀者。",
+      "必須先有觀眾評價或官方章節表才能選片的讀者；這兩類資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "返鄉重逢的設定與一般內容標籤有何差別？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "目前有哪些已核對的版本、評價與正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "返鄉重逢為何是選片線索",
+      "body": "SDMUA-040 由有坂深雪演出，官方日文署名同為「有坂深雪」；片商資料列 SODクリエイト，標籤為 SOD。來源簡介寫一名男子暑假回到鄉下老家，與許久未見的表妹深雪重逢，兩人其後發展出親密關係。這讓作品的辨識點落在返鄉、重逢與親屬關係，而非單一成人內容標籤。若想找人物原本已共同生活的設定，這段簡介並未提供那樣的前提；若想看久別後關係改變的設定，本作的公開描述較直接。這是對故事起點的比較，不是對成片品質的判斷。"
+    },
+    {
+      "heading": "公開文案能說到哪裡",
+      "body": "官方日文題名同樣指向表妹、約束關係與暑假，但本次提供的官方資料沒有可逐項核對的簡介全文，也沒有官方章節表。來源簡介另以表妹較強勢的態度描述兩人關係；這些都是公開文案所寫的設定，不能據此推定實際場面如何安排。來源標籤含演員類型、內容與畫質分類，完整標籤可見作品資料區；標籤沒有說明兩人為何重逢，按題材挑選時仍須看簡介。"
+    },
+    {
+      "heading": "日期、版本與人物資料",
+      "body": "FANZA 已核對資料列官方發售日為 2022 年 12 月 8 日，官方配信開始日為 2022 年 12 月 6 日。本站來源檔日期為 2022 年 12 月 8 日；來源檔日期類型尚未核實，即使與官方發售日相同，也不能替它補上日期類型。FANZA 記錄的配信版片長為 128 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，因此目前不能比較版本長短。官方資料列導演為大崎広浩治；系列為官方頁未列，前作、後作均尚無紀錄。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "同演員作品與選片取捨",
+      "body": "依本站已發布評析的掃描結果，目前本站沒有其他已發布的同演員評析頁，因此沒有可核對設定差異的同演員作品連結。若偏好有明確返鄉理由、久別重逢及表妹關係的故事前提，本作值得列入候選；若不想選親屬關係題材，這項設定已足以作為避開的理由。系列欄未列，不能用片商或相近番號替它建立系列順序。"
+    },
+    {
+      "heading": "正版連結、評價與出處",
+      "body": "已提供的正版外連是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdmua00040)，其 FANZA 品番為 1sdmua00040。片商官網作品頁尚無紀錄，FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=3RBUVxQh5f7&cat=19)僅供對照來源檔，不是片商官網。FANZA 評價分數與評論均尚無紀錄，不能據此評斷口碑。官方欄位依 FANZA 商品資料及公開前端資料核對，本次核對日為 2026 年 12 月 18 日；本文沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：發售日與配信開始日為何不同？答：已核對資料將兩者列為不同日期類型，分別是 2022 年 12 月 8 日與 12 月 6 日；來源檔另記 12 月 8 日，但其日期類型尚未核實。問：能與有坂深雪在本站的其他作品比較嗎？答：目前本站沒有其他已發布的同演員評析頁，無法提出有證據的作品對照。問：有評價或章節可先看嗎？答：FANZA 評價分數、評論及官方章節表都尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "56e1d1ef27877eebf4677bafb63105f8c9ad2e538f7ad4de9f2009bb98aedff7",
+    "response_sha256": "acce74da307888f0afe7b3ed94f8182a7fd9db396cd9a9b20ea77c7becd487e3",
+    "research_input_sha256": "4ec0b420380b4c385e5f249407ad480db5b41bc09048d5fc164ddb34f2f267ed",
+    "official_facts_sha256": "a73f5e5c9836cad9bdd4b935d88dbd17c07d159bf025697c10d67bb59c727932",
+    "official_listings_sha256": "8ed178853d83c8fe280d2977f832a1df09294cc1851ab844d0ce4b4a86b4f0ba",
+    "related_source_ids": []
+  }
+}

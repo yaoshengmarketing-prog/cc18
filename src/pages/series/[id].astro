@@ -6,6 +6,7 @@ import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {officialSeriesFor} from '../../lib/official-series';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {indexableCrossLinks} from '../../lib/indexable-cross-links.mjs';
+import {loadPublicReleaseData, releaseSeriesSummary, taipeiToday} from '../../lib/public-release-data.mjs';
 
 interface PublicWorkCard {
   stable_movie_id: string;
@@ -31,21 +32,36 @@ interface SeriesPageRecord {
 }
 
 export async function getStaticPaths() {
-  const [catalog, performerCatalog] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog()]);
-  const peopleById = new Map(performerCatalog.performers.map((person: {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string}) => [person.stable_performer_id, person]));
+  const [catalog, performerCatalog, releases] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog(), loadPublicReleaseData()]);
+  type Person = {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string};
+  const peopleById = new Map<string, Person>(performerCatalog.performers.map((person: Person) => [person.stable_performer_id, person]));
   const peopleByWork = new Map(performerCatalog.ordered_performers_by_work.map(record => [record.stable_movie_id, record.performers]));
   return (catalog.series as SeriesPageRecord[]).map((series) => {
+    const official = officialSeriesFor(series.stable_series_id);
+    const acceptedNames = new Set([series.source_name, official?.official_name].filter(Boolean).map((name) => name!.normalize('NFKC').trim()));
+    const seriesWorks = series.public_works.flatMap(({catalog_code}) => {
+      const row = releases.get(catalog_code);
+      return row?.series && acceptedNames.has(row.series.normalize('NFKC').trim()) ? [row] : [];
+    });
+    const castCounts = [...Map.groupBy(seriesWorks.filter((work) => !work.compilation)
+      .flatMap(({performerIds}) => performerIds), (id) => id)]
+      .flatMap(([id, entries]) => {
+        const person = peopleById.get(id);
+        return person ? [{name: person.primary_display_name, count: entries.length}] : [];
+      }).sort((a, b) => b.count - a.count);
     const relatedPerformers = series.public_works
       .flatMap(card => peopleByWork.get(card.stable_movie_id) ?? [])
       .map((person: {stable_performer_id: string}) => peopleById.get(person.stable_performer_id));
     return {
       params: {id: series.route_segment},
-      props: {series, performerLinks: indexableCrossLinks(series.href, relatedPerformers)},
+      props: {series, performerLinks: indexableCrossLinks(series.href, relatedPerformers),
+        releases: releaseSeriesSummary(seriesWorks, taipeiToday()), castCounts},
     };
   });
 }
 
 const {series, performerLinks} = Astro.props as {series: SeriesPageRecord; performerLinks: Array<{href: string; primary_display_name: string}>};
+const {releases, castCounts} = Astro.props;
 const canonical = new URL(series.href, Astro.site ?? Astro.url.origin).href;
 const official = officialSeriesFor(series.stable_series_id);
 const slashDate = (value: string) => value.replaceAll('-', '/');
@@ -101,6 +117,27 @@ const structuredData = [
       <p>依 CC18 來源系列身分整理本站已發布作品，目前收錄 {series.public_work_count} 部；卡片依本站來源檔日期新到舊；若與官方發售日不同，以各作品頁分列為準。本頁不代表來源市場的完整系列或官方集數順序。</p>
     </header>
     {performerLinks.length > 0 && <section aria-label="系列演員"><h2>系列演員</h2><ul>{performerLinks.map(link => <li><a href={link.href}>{link.primary_display_name}</a></li>)}</ul></section>}
+    {releases.entries.length > 0 && <section class="official-series" aria-label="系列發行紀錄">
+      <h2>系列發行紀錄</h2>
+      <p>以下統計涵蓋本站有官方系列名稱及發售日可核對的作品。</p>
+      <ul>
+        {releases.first && <li>最早發行　<a href={releases.first.href}>{releases.first.code}</a>　<time>{releases.first.releaseDate}</time></li>}
+        {releases.latest && <li>最近發行　<a href={releases.latest.href}>{releases.latest.code}</a>　<time>{releases.latest.releaseDate}</time>（距今 {releases.elapsed} 天）</li>}
+        {releases.median !== null && <li>最近 {releases.recentCount} 個發行間隔的中位數 {releases.median} 天，最長間隔 {releases.max} 天</li>}
+        {releases.next && <li>官方已列的下次發售　<a href={releases.next.href}>{releases.next.code}</a>　<time>{releases.next.releaseDate}</time></li>}
+      </ul>
+      {releases.yearly.length > 0 && <p>歷年發行量　{releases.yearly.map(({year, count}: {year: string; count: number}) => `${year} 年 ${count} 部`).join('、')}</p>}
+      {castCounts.length > 0 && <details><summary>歷代演員與列名次數</summary>
+        <p>依可核對的非合集作品計算，次數由多到少。</p>
+        <ul>{castCounts.map(({name, count}: {name: string; count: number}) => <li>{name}　{count} 部</li>)}</ul>
+      </details>}
+      {releases.entries.some(({cover}: {cover: string}) => cover) && <ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,8rem),1fr));gap:1rem;padding:0;list-style:none">
+        {releases.entries.filter(({cover}: {cover: string}) => cover).map(({href, code, cover, releaseDate}: {href: string; code: string; cover: string; releaseDate: string}) => <li>
+          <a href={href}><img src={cover} alt={`${code} 官方封面`} loading="lazy" style="display:block;max-width:100%;height:auto" />{code}</a>
+          <time datetime={releaseDate} style="display:block;white-space:nowrap">{releaseDate}</time>
+        </li>)}
+      </ul>}
+    </section>}
     <WorkFactComparison works={series.public_works} heading="本站作品的官方資料對照" />
     {official && (
       <section class="official-series" aria-labelledby="official-series-title">

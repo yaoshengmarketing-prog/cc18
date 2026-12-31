@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-596",
+  "review_sha256": "de446c21e03889b12c4ca33c68c3f0914f6424293d84a8df9c8879354727b5b2",
+  "selected_thesis": "本作的公開簡介從再婚後的新家庭出發：繼母每天送餐給不出房門的繼子，希望獲得接納。想看家庭身分與相處界線的讀者，可與美乃雀其他以職場權力或夫妻經濟壓力為起點的作品區分。",
+  "title_basis": {
+    "performer": "美乃雀",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美乃雀",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "不知不覺已經過了兩個月了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美乃雀",
+    "presentation_feature": "不知不覺已經過了兩個月了",
+    "editorial_judgment": "以繼母送餐、希望獲得接納的故事起點，對照同演員作品中不同的壓力來源；日期與片長依各來源、各版本分列。",
+    "source_keywords": [
+      "美乃雀",
+      "不知不覺已經過了兩個月了",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載再婚、繼子長期不出房門，以及繼母每天送餐。",
+      "supports": "家庭身分與希望獲得接納，是本作可供讀者辨認的故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-534、DLDSS-541 與 DLDSS-584 的來源簡介分別記載秘書獲提拔、夫妻財務困境與下屬設局報復。",
+      "supports": "同演員作品的壓力來源不同，可依家庭相處、經濟困境或職場權力衝突選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料分別列出日期及不同版本的片長。",
+      "supports": "日期須保留各自類型與來源；片長須標明版本，不可混用。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推測繼子年齡、人物後續選擇或影片中的具體場面。",
+    "不把片商與 FANZA 所列配信開始日合併為單一日期，也不推測差異原因。",
+    "不把相近番號或同演員作品稱為官方前後作。",
+    "不以公開文案推論演出、拍攝或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

@@ -26,7 +26,7 @@ jobs:
       - run: npm run content:validate
       - run: node --test tests/typo-tigong.test.mjs
       - name: Run scheduled pipeline regression tests
-        run: node --test tests/canary-drain.test.mjs tests/github-canary-workflow.test.mjs
+        run: node --test tests/canary-drain.test.mjs tests/canary-queue.test.mjs tests/github-canary-workflow.test.mjs
       - run: npm run source:test
       - name: Run series relation tests
         run: npm run series:test
@@ -58,7 +58,7 @@ jobs:
       - run: npm run build
         env:
           CC18_CHECK_REVIEW_LINKS: '1'
-      - run: node --test tests/layout-pilot.test.mjs
+      - run: node --test tests/layout-pilot.test.mjs tests/exp-28pages.test.mjs
       - name: Validate Evidence notice output
         run: npm run evidence:postbuild
       - name: Validate Movie Master preview surfaces
@@ -67,6 +67,10 @@ jobs:
         run: npm run exclusions:postbuild
       - name: Validate performer encyclopedia output
         run: npm run encyclopedia:postbuild
+      - name: Check approved performer titles and search
+        run: npm run actress-titles:postbuild
+      - name: Validate work titles and promotion links
+        run: npm run work-links:postbuild
       - name: Validate internal links and anchors
         run: |
           node --test tests/html-link-targets.test.mjs

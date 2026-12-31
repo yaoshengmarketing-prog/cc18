@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MGNL-210",
+  "review_sha256": "edc87927a7227fdf8368359afb3975109264b9ee7bc01b4f72e1a5a72b5bdfde",
+  "selected_thesis": "街頭邀請只是開端；獎金、耐受挑戰與失敗懲罰，才是來源簡介中足以影響選片的具體設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "這位笑容燦爛",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "這位笑容燦爛",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "從獎金與失敗條件，而非籠統的「素人」分類，辨識本作的選片取向。",
+    "source_keywords": [
+      "這位笑容燦爛",
+      "素人企劃",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄街頭邀請參與者前往工作室。",
+      "supports": "街頭邀請是企劃起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出耐受挑戰、獎金及失敗後的懲罰條件。",
+      "supports": "挑戰規則比單一題材標籤更能說明選片取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-15；官方日期與各版本片長均尚無紀錄。",
+      "supports": "只能保留來源檔日期原值，不能將其稱為官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「由奈」認定為已核實的演員主名；簡介使用的 Yuna 也不足以確認演員身分。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推測片長、導演、系列、前後作、官方評價或影片章節。",
+    "未從宣傳文案推論成片品質或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

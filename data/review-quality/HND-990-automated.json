@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "id": "HND-990",
+  "checked_at": "2026-12-18T04:26:40.897Z",
+  "review_sha256": "53a64dcac6d67f8fd84b074df5a7252aaff579459331a334be713e768937df91",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit",
+    "non_specific_evidence"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "non_specific_evidence",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

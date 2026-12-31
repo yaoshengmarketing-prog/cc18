@@ -6,10 +6,25 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import TagList from '../../components/TagList.astro';
 import VideoPlayer from '../../components/VideoPlayer.astro';
 import WorkFacts from '../../components/WorkFacts.astro';
+import WorkExperiment from '../../components/WorkExperiment.astro';
+import QuickCastInfo from '../../components/QuickCastInfo.astro';
+import WorkReleaseDetails from '../../components/WorkReleaseDetails.astro';
+import {loadPublicReleaseData} from '../../lib/public-release-data.mjs';
+import CoverComparison from '../../components/CoverComparison.astro';
+import searchIndex from '../../../data/search-index-v1.json';
+import {batchThreeWorkEligible} from '../../lib/batch-three-protection.mjs';
+import LocalLibraryActions from '../../components/LocalLibraryActions.astro';
+import {getCoverComparison} from '../../lib/cover-check.mjs';
+import {editorialPanelWorkEligible, quickCastInfo} from '../../lib/batch-editorial-panels.mjs';
+import experiment from '../../../data/experiments/exp-28pages-20261213.json';
+import {workExperimentStats} from '../../lib/exp-28pages.mjs';
 import WorkPublicData from '../../components/WorkPublicData.astro';
 import {officialFactsFor} from '../../lib/official-facts';
+import {loadPublicProfiles} from '../../lib/performer-public-profile.mjs';
 import {isControlWork} from '../../lib/control-group.mjs';
-import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../../lib/public-outbound.mjs';
+import {publicWorkDataHref, publicWorkDataLabel} from '../../lib/public-outbound.mjs';
+import {CC18_PROMO_REL, cc18WorkPromoHref} from '../../lib/cc18-promo-link.mjs';
+import {expandWorkTitle, workTitlePerformerName} from '../../lib/work-title-performer-name.mjs';
 import {namesMatch} from '../../lib/official-facts-match.mjs';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
 import DecisionGuide from '../../components/DecisionGuide.astro';
@@ -44,38 +59,73 @@ interface OrderedSeriesRecord {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
     loadPublishedWorkEvidenceCatalog(),
     loadAggregateCatalog(),
     loadPublicWorkProfiles(),
+    loadPublicProfiles(),
+    loadPublicReleaseData(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
-  return reviews.map((review) => ({
-    params: {id: review.data.id.toLowerCase()},
-    props: {
-      review,
-      reading: readingLinks.get(review.data.id) ?? [],
-      performers: (performerCatalog.ordered_performers_by_work as Array<{
-        stable_movie_id: string;
-        performers: OrderedPerformerRecord[];
-      }>).find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.performers ?? [],
-      series: (seriesCatalog.ordered_series_by_work as Array<{
-        stable_movie_id: string;
-        series: OrderedSeriesRecord[];
-      }>).find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.series ?? [],
-      evidence: evidenceCatalog.records.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`),
-      aggregates: aggregateCatalog.ordered_by_work.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.links ?? [],
-      workPublicProfile: attachWorkCatalogLinks(
-        attachWorkPerformerLinks(workPublicProfiles.get(review.data.id) ?? null, performerCatalog.performers),
-        reviews.map((item) => ({id: item.data.id, href: `/works/${item.data.id.toLowerCase()}/`})),
-      ),
-    },
-  }));
+  const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
+  const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+  const knownPerformerNames = new Set(searchIndex.performers.flatMap((person) => [
+    person.display_name, person.name_ja, ...person.searchable_aliases,
+  ].filter((name): name is string => Boolean(name))));
+  return reviews.map((review) => {
+    const cast = castByWork.get(`cc18:${review.data.id}`) ?? [];
+    const leadId = cast[0]?.stable_performer_id;
+    const titlePerformer = workTitlePerformerName({
+      code: review.data.id,
+      performer: leadId ? peopleById.get(leadId) : undefined,
+      japaneseName: leadId ? namesById.get(leadId)?.name_ja?.value : undefined,
+    });
+    const titleNames = [titlePerformer?.name, titlePerformer?.fallback?.name].filter((name) => name !== undefined);
+    const overlappingNames = titleNames.length > 0 ? [...knownPerformerNames]
+      .filter((name) => titleNames.some((candidate) => name !== candidate && name.includes(candidate))) : [];
+    return {
+      params: {id: review.data.id.toLowerCase()},
+      props: {
+        review,
+        titlePerformer,
+        overlappingNames,
+        castNames: batchThreeWorkEligible(review.data.id) ? cast.map((person) => ({
+          href: person.href, names: namesById.get(person.stable_performer_id),
+        })) : [],
+        releaseData: editorialPanelWorkEligible(review.data.id) ? releases.get(review.data.id) : undefined,
+        quickCast: quickCastInfo({
+          cast,
+          peopleById,
+          publicProfiles,
+          code: review.data.id,
+          maker: officialFactsFor(review.data.id)?.maker,
+          factsFor: officialFactsFor,
+        }),
+        experimentTitle: Object.entries(experiment.workTitles).find(([id]) => id === review.data.id)?.[1],
+        experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
+          review, reviews, cast.map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
+        ) : undefined,
+        reading: readingLinks.get(review.data.id) ?? [],
+        performers: cast,
+        series: (seriesCatalog.ordered_series_by_work as Array<{
+          stable_movie_id: string;
+          series: OrderedSeriesRecord[];
+        }>).find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.series ?? [],
+        evidence: evidenceCatalog.records.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`),
+        aggregates: aggregateCatalog.ordered_by_work.find(({stable_movie_id: stableMovieId}) => stableMovieId === `cc18:${review.data.id}`)?.links ?? [],
+        workPublicProfile: attachWorkCatalogLinks(
+          attachWorkPerformerLinks(workPublicProfiles.get(review.data.id) ?? null, performerCatalog.performers),
+          reviews.map((item) => ({id: item.data.id, href: `/works/${item.data.id.toLowerCase()}/`})),
+        ),
+      },
+    };
+  });
 }
-const {review, performers, series, evidence, aggregates, reading, workPublicProfile} = Astro.props;
+const {review, titlePerformer, overlappingNames, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
 const {Content} = await render(review);
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
@@ -89,6 +139,8 @@ const rawSourceTags = sourceTagItems(review.data.sourceTags, source?.source_rela
 const hasPerformerNames = performers.length > 0 || review.data.actress.length > 0;
 const trialIds = new Set(['ORECS-725', 'DVMM-457', 'MMPB-144', 'MVSH-006', 'CNSTV-044', 'RKI-750', 'HUBLK-081', 'MNGS-079', 'DAM-067', 'MVG-171']);
 const isLayoutPilot = layoutPilotIds.has(review.data.id);
+const expandWorkLayout = batchThreeWorkEligible(review.data.id) && Boolean(releaseData);
+const releaseLayoutPilot = Boolean(releaseData && (expandWorkLayout || ['DVMM-457', 'MMPB-144', 'MVSH-006', 'DAM-067', 'MVG-171'].includes(review.data.id)));
 const isOriginalBestAnswerTrial = trialIds.has(review.data.id);
 const isBestAnswerTrial = isOriginalBestAnswerTrial || isLayoutPilot;
 const hasComparisonTable = isBestAnswerTrial && (review.body ?? '').includes('id="work-comparison"');
@@ -110,6 +162,9 @@ const heading = (isLayoutPilot ? review.data.workTitle : displayOverride?.headin
   ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
+const displayTitle = expandWorkTitle(titleSubject, titlePerformer, {overlappingNames, branded: true, maxLength: 60});
+const displaySocialTitle = expandWorkTitle(socialTitleSubject, titlePerformer, {overlappingNames, branded: true, maxLength: 70});
+const displayHeading = expandWorkTitle(heading, titlePerformer, {overlappingNames, maxLength: 70});
 const {zhTitle, alternateNames} = workDisplayTitles({
   id: review.data.id,
   sourceTitle: displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle,
@@ -123,11 +178,12 @@ const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSo
 const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
+const coverComparison = getCoverComparison(review.data.id);
 const showPilotBlocks = !isControlWork(review.data.id);
 const showReading = showPilotBlocks && !['WAAA-699', 'CEAD-763', 'ORECS-725', 'TKG-003', 'TKG-004'].includes(review.data.id);
 const publicHref = publicWorkDataHref(officialFacts, review.data);
 const publicLabel = publicWorkDataLabel(officialFacts, review.data) ?? '官方或商品資料頁';
-const sourceName = sourceSiteDisplayName(review.data.sourceSite);
+const cc18Href = cc18WorkPromoHref(review.data.sourceUrl);
 const officialCast = (officialFacts?.performers_ja ?? []).filter(Boolean);
 const sourceCast = review.data.actress ?? [];
 const pilotNames = new Set<string>((performers as OrderedPerformerRecord[])
@@ -215,7 +271,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
   isFamilyFriendly: false,
 });
 ---
-<BaseLayout title={titleSubject} socialTitle={socialTitleSubject} description={metaDescription} image={review.data.heroUrl ?? review.data.coverUrl} video={hasPublishedVideo ? review.data.videoUrl : undefined} releaseId={quality.review_sha256} adult={true} structuredData={structuredData}>
+<BaseLayout title={displayTitle} socialTitle={displaySocialTitle} description={metaDescription} image={review.data.heroUrl ?? review.data.coverUrl} video={hasPublishedVideo ? review.data.videoUrl : undefined} releaseId={quality.review_sha256} adult={true} structuredData={structuredData}>
   <article class="review-page">
     <nav class="breadcrumbs" aria-label="麵包屑">
       <a href="/">首頁</a><span>／</span><a href="/latest/">作品影評</a><span>／</span><b>{review.data.id}</b>
@@ -223,7 +279,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     <header class="work-page-hero">
       <div class="work-hero-copy">
         <p class="work-identity"><span class="mono-value">{review.data.id}</span>{isBestAnswerTrial && <span class="mono-value">／ {review.data.id.replace('-', '')}</span>}<span class="work-material-label">{articleLabel}</span></p>
-        <h1>{heading}</h1>
+        <h1>{displayHeading}</h1>
         {zhTitle && (
           <p class="work-name-line zh-source-title" lang="zh-Hant">
             <span style={isLayoutPilot ? 'white-space:nowrap' : undefined}>中文片名：</span>
@@ -233,6 +289,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         {!isOriginalBestAnswerTrial && titleJa && <p class="work-name-line"><span>日文原題</span><b lang="ja">{titleJa}</b></p>}
         {!isBestAnswerTrial && review.data.translatedTitleZhTw && review.data.translatedTitleZhTw !== heading && !repeatsZhTitle(review.data.translatedTitleZhTw) && <p class="work-name-line"><span>繁中直譯</span><b>{review.data.translatedTitleZhTw}</b></p>}
         {!isBestAnswerTrial && showSourceName && <p class="work-name-line"><span>來源名稱</span><b>{visibleSourceTitle}</b></p>}
+        {experimentTitle && <p class="work-name-line" data-exp28-title><span>本站繁中譯名</span><b>{review.data.id}（{review.data.id.replaceAll('-', '')}）｜{experimentTitle}</b></p>}
         {showPilotBlocks && (officialCastText || sourceCastText || hasPerformerNames) && (
           <p class="work-cast-line">
             {officialCastText
@@ -242,7 +299,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
                   : sourceCastText}。官方演出署名尚未核對官方頁。</>}
           </p>
         )}
-        <p class="lead">{lead}</p>
+        <p class="lead">{lead}{experimentTitle && <span data-exp28-lead> 查詢寫法 {review.data.id.replaceAll('-', '')}。本站繁中譯名《{experimentTitle}》依片商日文原題整理。</span>}</p>
         {isBestAnswerTrial && !hasPerformerNames && <p class="source-name">來源檔未列演員署名；標題或簡介中的稱呼不作演員姓名。</p>}
         {isBestAnswerTrial && <nav class="work-quick-links" aria-label="查資料捷徑"><a href="#work-facts">作品資料</a><a href="#source-record">來源原文</a>{hasComparisonTable && <a href="#work-comparison">與其他作品比較</a>}</nav>}
         {(hasPerformerNames || series.length > 0 || aggregates.length > 0) && <div class="work-identity-links">
@@ -250,17 +307,32 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
             ? performers.map((performer, index) => <>{index > 0 && '、'}<a href={performer.href} data-performer-id={performer.stable_performer_id}>{performer.primary_display_name}</a></>)
             : review.data.actress.join('、')}</div>}
           {series.length > 0 && <div>系列 {series.map((item: OrderedSeriesRecord, index: number) => <>{index > 0 && '、'}<a href={item.href}>{item.display_name}</a></>)}</div>}
-          {aggregates.map((item: {type: string; label: string; href: string}) => <div><a href={item.href}>{item.label}作品</a></div>)}
+          {aggregates.map((item: {type: string; label: string; href: string}) => <div><a class="work-lookup-tag" href={item.href}>{item.label}作品</a></div>)}
         </div>}
-        {publicHref
-          ? <a class="button work-source-link" href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel} ↗</a>
-          : <p class="source-name">來源：{sourceName}</p>}
+        <div class="work-source-actions">
+          <a class="button work-source-link work-source-primary" href={cc18Href} target="_blank" rel={CC18_PROMO_REL}>前往 CC18 觀看本片 ↗</a>
+          {publicHref && <a class="button work-source-link work-source-secondary" href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel} ↗</a>}
+        </div>
       </div>
-      <figure class="work-hero-cover">
-        <img src={review.data.coverUrl} alt={`${review.data.id} 來源作品封面`} loading="eager" />
-        <figcaption>來源作品封面</figcaption>
-      </figure>
+      <a class="work-cover-link" href={cc18Href} target="_blank" rel={CC18_PROMO_REL}>
+        <figure class="work-hero-cover">
+          <img src={review.data.coverUrl} alt={`${review.data.id} 來源作品封面`} loading="eager" />
+          <figcaption>來源作品封面 · <span>點圖前往 CC18 觀看 ↗</span></figcaption>
+        </figure>
+      </a>
     </header>
+
+    {quickCast.length > 0 && <QuickCastInfo cast={quickCast} maker={officialFacts?.maker} series={series} namesByHref={new Map(castNames.map(({href, names}) => [href, names]))} />}
+    {batchThreeWorkEligible(review.data.id) && <div>
+      <LocalLibraryActions href={reviewHref(review)} title={`${review.data.id}　${heading}`} kind="work" />
+      <nav aria-label="作品查找工具" style="display:flex;flex-wrap:wrap;gap:.75rem">
+        {(!releaseLayoutPilot || !releaseData.codes.some(({code}: {code: string}) => code.toUpperCase() !== review.data.id)) && <a href={`/compare/?a=${encodeURIComponent(review.data.id)}`}>比較作品</a>}
+        {aggregates.filter(({type}: {type: string}) => type === 'studios').map(({href, label}: {href: string; label: string}) => <a href={href}>片商作品：{label}</a>)}
+      </nav>
+    </div>}
+    {experimentTitle && <WorkExperiment id={review.data.id} facts={officialFacts} stats={experimentStats} sourceDate={review.data.releaseDate.toISOString().slice(0, 10)} />}
+    {releaseLayoutPilot && workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
+    {releaseData && (releaseLayoutPilot || releaseData.related.length > 0 || releaseData.compilation) && <WorkReleaseDetails work={releaseData} showVersions={releaseLayoutPilot} />}
 
     {isSelectionAnalysis && !isOriginalBestAnswerTrial && <section class="selection-analysis" aria-label="選片補充資料">
       <div class="selection-panel">
@@ -279,14 +351,13 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       {review.data.ownerNote && <div class="selection-panel"><h2>站長實看短評</h2><p>{review.data.ownerNote}</p></div>}
     </section>}
 
+    {coverComparison && <CoverComparison code={review.data.id} comparison={coverComparison} sourceUrl={review.data.sourceUrl} />}
     <section class="work-story" aria-label={articleLabel}>
       <div class="article-body">
         <Content />
       </div>
       <div class="work-after-article">
-        <p>{isSelectionAnalysis ? '資料來源：' : '本作來源　'}{publicHref
-          ? <a href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel}</a>
-          : <>{sourceName}（內部溯源網址不公開）</>}{isSelectionAnalysis && <>；詳見 <a href="/method/">編輯方法</a>。</>}</p>
+        <p>{isSelectionAnalysis ? '資料來源：' : '本作來源　'}<a href={cc18Href} target="_blank" rel={CC18_PROMO_REL}>CC18 本片頁面 ↗</a>{publicHref && <>・<a href={publicHref} target="_blank" rel="noopener noreferrer">{publicLabel}</a></>}{isSelectionAnalysis && <>；詳見 <a href="/method/">編輯方法</a>。</>}</p>
         {(performers.length > 0 || series.length > 0) && <nav aria-label="延伸閱讀">
           <strong>延伸閱讀</strong>
           {performers.map((performer: OrderedPerformerRecord) => <a href={performer.href}>看{performer.primary_display_name}的站內作品</a>)}
@@ -309,11 +380,11 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       <VideoPlayer src={review.data.videoUrl} poster={review.data.heroUrl ?? review.data.coverUrl} publicHref={publicHref} publicLabel={publicLabel} title={review.data.id} />
     </section>}
 
-    {workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
+    {!releaseLayoutPilot && workPublicProfile?.rows?.length ? <WorkPublicData profile={workPublicProfile} /> : null}
 
     <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
-      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} />
+      <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} showExperimentTable={Boolean(experimentTitle)} />
     </details>
     <EvidenceNotice evidence={evidence} />
     {review.data.heroUrl && (
@@ -334,9 +405,22 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
         <p class="eyebrow">SUPPLEMENT</p>
         <h2>選片資料評分{showTotalScore && `：${totalScore.toFixed(1)} / 10`}</h2>
         <p>這是依公開資料做的選片資訊評分，不代表觀看品質，也不用來排列作品好不好看。<a href="/method/">查看評分公式</a></p>
+        {releaseLayoutPilot && <p>本站資料包含 {releaseData.performerIds.length} 位可對應人物、{releaseData.editions} 種已知版本及 {releaseData.sources.length} 個來源。{releaseData.series && <>官方系列 {releaseData.series}。</>}</p>}
         <dl>{scoreFields.map(([label, weight, item]) => <div><dt>{label}（{Math.round(weight * 100)}%）</dt><dd><strong>{item.score} / 10</strong>　{item.reason}</dd></div>)}</dl>
       </div>
     </section>}
+    {releaseData?.changes.length > 0 && <section class="selection-analysis" aria-label="公開資料異動紀錄">
+      <div class="selection-panel">
+        <h2>公開資料異動紀錄</h2>
+        <p>自本站保存的官方資料快照起記錄，日期為資料核對日。</p>
+        <ul>{releaseData.changes.map(({observed, label, detail, source}: {observed: string; label: string; detail: string; source: string}) => <li>
+          <time datetime={observed}>{observed}</time>　{label}。{detail}<br />
+          <small style="overflow-wrap:anywhere">來源　{source}</small>
+        </li>)}</ul>
+      </div>
+    </section>}
+    {releaseLayoutPilot && releaseData.codes.some(({code}: {code: string}) => code.toUpperCase() !== review.data.id) && <p>
+      <a class="button" href={`/compare/?a=${encodeURIComponent(review.data.id)}`}>比較官方商品識別碼</a>
+    </p>}
   </article>
 </BaseLayout>
-

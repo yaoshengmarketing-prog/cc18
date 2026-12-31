@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "TENN-056",
+  "review_sha256": "acc14a48c35249cb48d5a3307809c143a872dd6e0c55e016fa1ccdbe73d87d72",
+  "selected_thesis": "本作的公開簡介集中在胡桃櫻一人主導、輪換護士與黑兔女郎造型的情境；MMPB-144 則以概念咖啡廳的多人服務與指名競爭為前提。兩者都用造型變換，選片差別在人物配置與企劃起點。",
+  "title_basis": {
+    "performer": "胡桃櫻",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "胡桃櫻",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "痴女辣妹SEX",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "胡桃櫻",
+    "presentation_feature": "痴女辣妹SEX",
+    "editorial_judgment": "用人物配置與企劃起點比較同演員的造型題材，並分清配信版資料、來源檔日期與尚缺的官方欄位。",
+    "source_keywords": [
+      "胡桃櫻",
+      "痴女辣妹SEX",
+      "角色扮演",
+      "辣妹風格"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述胡桃櫻主導情境，並輪換護士與黑兔女郎造型。",
+      "supports": "本作以單一演員的主導角色和造型切換作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MMPB-144 的來源簡介描述概念咖啡廳、多人造型與爭取客人指名。",
+      "supports": "兩部雖都有角色扮演元素，人物配置與企劃起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MKMP-758 的來源簡介及已發布評析標題均將其定位為精選合輯。",
+      "supports": "想選單部情境或精選合輯的讀者，可先按作品形式區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "寫稿前已核對的 FANZA 公開前端資料列出演員日文署名、日期、配信版片長及品番。",
+      "supports": "作品身分、官方日期與配信版本資料可以分項列明。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從宣傳文案推論成片品質、實際演出或影片分段。",
+    "不將同演員作品視為官方系列或前後作。",
+    "不將來源檔日期改稱官方配信開始日。",
+    "不補寫未提供的片商作品頁、實體版片長、評價或評論。",
+    "沒有同版本官方封面與獨立樣品圖的核對資料，故不評斷封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

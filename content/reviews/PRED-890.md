@@ -96,7 +96,7 @@ PREMIUM 官方作品頁記錄的官方發售日為 2026-09-15。FANZA 公開前�
 DVD 版 120 分鐘。
 FANZA 配信版 121 分鐘。兩種版本的紀錄相差 1 分鐘，不能互相替代。
 
-以上官方資料於 2026-12-04 核對自 [PREMIUM 官方作品頁](https://premium-beauty.com/works/detail/PRED890)及 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；[本站來源頁](https://cc18.tv/player.php?uuid=4AZlBtF74g&cat=19)僅供核對來源檔，並非片商官網。本次沒有觀看影片內容。資料整理方式見[本站方法](/method/)。
+以上官方資料於 2026-12-04 核對自 [PREMIUM 官方作品頁](https://premium-beauty.com/works/detail/PRED890)及 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=pred00890)；[本站來源頁](https://cc18.tv/player.php?uuid=4AZlBtF74g&cat=19)僅供核對來源檔，並非片商官網。本次沒有觀看影片內容。資料整理方式見[本站方法](/method/)。
 
 ### 正版哪裡看得到
 

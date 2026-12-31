@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "CJOD-490",
+  "review_sha256": "0b3192804ccf49ba32f24cd96c92e4ee49a89184267db55080e6bd489b40c3d5",
+  "selected_thesis": "本作的選片重點是太太旅行期間，主人與女僕的關係越過婚姻界線；《GVH-902》則從求助與改善提案建立人物關係。兩者的起點不同，適合的題材偏好也不同。",
+  "title_basis": {
+    "performer": "北岡果林",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北岡果林",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "主人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北岡果林",
+    "presentation_feature": "主人",
+    "editorial_judgment": "用婚姻中的暫時空檔與求助後的提案，區分兩部北岡果林作品的公開設定。",
+    "source_keywords": [
+      "北岡果林",
+      "主人",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定太太旅行，女僕在主人身邊主動越過原有界線。",
+      "supports": "婚姻關係與女僕身分共同構成本作的選片前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "《GVH-902》的來源簡介從康太向哥哥求助，再由哥哥女友果林提出方案開始。",
+      "supports": "兩部作品可按人物關係的起點比較，而不必推論成片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、官方配信開始日及配信版片長；來源檔另有日期原值。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介當成已觀看的畫面、聲音、台詞或演出評價。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定 DVD、Blu-ray 版本片長、官方系列或前後作。",
+    "未以宣傳用語推論 FANZA 評價或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

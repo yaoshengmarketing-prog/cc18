@@ -1,20 +1,38 @@
 {
   "schema_version": 2,
   "id": "ORECZ-741",
-  "checked_at": "2026-11-28T07:40:10.043Z",
-  "review_sha256": "4a176a4509662107cf50e6ff8d372a54701e5c5d4ee5c3d3e86722a10adf4b05",
+  "checked_at": "2026-12-24T05:27:27.651Z",
+  "review_sha256": "a289b67d1f519afd495d48545720ff7dd1d28dd511a1c5d83c31ec3171c535ff",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "reader_facing_production_meta",
     "title_lacks_source_core_concept",
-    "missing_creative_reconstruction_audit",
-    "insufficient_presentation_signals",
-    "insufficient_search_intents"
+    "missing_creative_reconstruction_audit"
   ],
   "findings": [
+    {
+      "code": "reader_facing_production_meta",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "CONTENT_QUALITY_WARNING",
+      "locations": [
+        {
+          "paragraph": 15,
+          "excerpt": "來源檔與本次官方商品資料都未列演員姓名，中文主名、日文原名、英文羅馬拼音、別名及可核對的演員 stable ID 均尚無紀錄；不能以文案中的「女主播」代替姓名。女優官方 X 尚無紀錄。依本次站內已發布評析掃描，目前本站沒有其他已發布的同演員評析頁，也就沒有可核對的同演員時間軸或前"
+        },
+        {
+          "paragraph": 17,
+          "excerpt": "同樣未列演員姓名的[OREMO-621](/works/oremo-621/)只以「S 桑」、前辣妹的疑問式稱呼介紹人物；本作則明寫女主播與搭話。想按職業設定挑片，本作線索較明確；若想核實真實身分，兩頁都沒有足夠資料。女主播是這頁文案給出的角色身分，來源未提供演員 stable "
+        },
+        {
+          "paragraph": 18,
+          "excerpt": "來源給出 25 歲與女主播身分，讓偶遇設定比單純的外形標籤具體；但「任職於某北海道電視台」仍是公開簡介的說法，不能當作獨立核實的人物履歷。若與其他素人題材比較，本作更偏向職業形象與搭話相遇，重視身分可追溯性的讀者則應留意來源沒有演員 stable ID。這也限制了日後按同一人物追"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
@@ -23,22 +41,14 @@
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "insufficient_presentation_signals",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "insufficient_search_intents",
-      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 5,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 2,
-    "recommendations": 0
+    "search_questions": 3,
+    "recommendations": 1
   }
 }

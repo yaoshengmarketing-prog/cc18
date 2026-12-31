@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FSBK-029",
+  "review_sha256": "bbfa20e256c86b6ab1674a962a6f4e545ea8f716dff342a897ec2ea8cfac873c",
+  "selected_thesis": "本作的公開設定以校園風格、教師命令及逐步加深的支配關係為核心；想避開權力不對等與非自願情境的讀者，應據此排除，而不能只按演員或片商選片。",
+  "title_basis": {
+    "performer": "鳥羽いく",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "鳥羽いく",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "無論去了多少次都停不下來",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "鳥羽いく",
+    "presentation_feature": "無論去了多少次都停不下來",
+    "editorial_judgment": "以教師如何取得支配位置為背景問題，對照同演員其他已發布評析的人物起點，協助讀者辨認本作的題材界線。",
+    "source_keywords": [
+      "鳥羽いく",
+      "無論去了多少次都停不下來",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以教師發現角色的私密行為，作為支配關係的起點。",
+      "supports": "本作的選片重點是校園風格下的權力不對等，而非單純的場景標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-931 的來源簡介從女裝入住合租屋展開；MVG-172 的來源簡介聚焦宅居角色與臉部造型。",
+      "supports": "同演員作品有不同的人物起點，可按想看的設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列出官方發售日、官方配信開始日、配信版片長與導演；官方系列未列。",
+      "supports": "版本資料可以明確記錄，但不能由番號或題材推定系列與前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介寫成已讀取的片商官方簡介。",
+    "未推論影片的實際畫面、聲音、節奏、演出品質或章節順序。",
+    "未推定角色或演員年齡、官方系列、前後作、DVD 片長與 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

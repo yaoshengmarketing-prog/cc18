@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MISM-474",
+  "review_sha256": "d2fc590a71825dcf94a9c271e4b548fe12f0c397922cbaecc3712cbe2248079a",
+  "selected_thesis": "本作的公開設定集中於拘束及無法逃離的非自願情境；與同演員另一部以食物、飲料遭暗中動手腳為起點的作品相比，選片關鍵是能否接受本作更直接的控制關係。",
+  "title_basis": {
+    "performer": "白鳥怜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白鳥怜",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "斯巴達拘束深喉",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白鳥怜",
+    "presentation_feature": "斯巴達拘束深喉",
+    "editorial_judgment": "比較同演員已刊作品的情境起點，並把官方日期與配信版資料分開交代。",
+    "source_keywords": [
+      "白鳥怜",
+      "斯巴達拘束深喉",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列出演員白鳥怜、片商えむっ娘ラボ及導演黒心愛，系列欄未列。",
+      "supports": "作品身分與官方欄位說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與本站來源簡介均以拘束、自由剝奪和無法抵抗為設定重點。",
+      "supports": "本作的選片主軸及不適合偏好自願互動者的判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PIYO-240 的來源設定以食物、飲料遭暗中動手腳為起點，本站已有同演員評析。",
+      "supports": "兩作情境起點的比較及站內連結。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 資料分列官方發售日、配信開始日及配信版片長。",
+      "supports": "日期類型與片長版本的核對。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論演出、畫面、聲音、節奏或成片品質。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不推定官方系列、前作、後作或影片章節。",
+    "不補寫 FANZA 評分、評論、實體版片長、女優官方 X 或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

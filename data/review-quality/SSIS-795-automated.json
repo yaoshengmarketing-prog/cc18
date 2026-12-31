@@ -1,18 +1,24 @@
 {
   "schema_version": 2,
   "id": "SSIS-795",
-  "checked_at": "2026-11-30T06:55:26.400Z",
-  "review_sha256": "80d5c316fcf44cd86455ab0a643244dca8ae8ec8c715ccec2b58a4bb0e51942d",
+  "checked_at": "2026-12-16T18:25:22.055Z",
+  "review_sha256": "db1e7dd2ed5d818ee3ef9c2b792a0beab760bec80bf63a3b3d61a63dc98d4fc6",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
@@ -23,7 +29,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "HEZ-932",
+  "generated_at": "2026-12-22T01:50:41.856Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/HEZ-932.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "未亡人のアナル",
+    "premise": "作品以「未亡人のアナル」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「未亡人のアナル」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "未亡人のアナル",
+      "脫下喪服的未亡人",
+      "川越唯"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "本作的選片線索，除了未亡人身分，還有哪些能從公開資料確認的人物關係與轉折？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=D7e8eFsny3K&cat=19",
+      "supports": "來源檔記載川越唯、片商與系列名稱；來源簡介描述美緒喪偶、手部受傷後由義父慎也照顧，以及她拒絕提議的情節。該來源頁本次未重新開啟。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-22 已核對官方發售日、配信開始日、配信版片長、導演、系列、片商與演員日文署名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=59hez00932",
+      "supports": "2026-12-22 已核對的 FANZA 配信版商品連結與廠牌資料。"
+    }
+  ],
+  "angle_candidates": [
+    "從喪偶後的照護與人物界線辨認本作",
+    "釐清三種日期紀錄與配信版規格",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的具體設定是美緒受傷後由義父慎也照顧，照護關係逐漸轉為帶有性意圖的提議；選片時應留意她在來源簡介中曾明確拒絕。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "川越唯",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "未亡人のアナル",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "川越唯｜喪偶後的照護與人物界線",
+  "display_short_title": "喪偶後的照護與界線",
+  "title": "從照護關係看美緒的拒絕與慎也的提議",
+  "seo_title": "HEZ-932 川越唯｜喪偶後的照護與人物界線選片評析",
+  "social_title": "HEZ-932 川越唯｜喪偶後的照護與界線",
+  "short_review": "來源簡介以美緒喪偶後受傷、義父慎也接手照護為起點，接著寫到她拒絕他的性提議。這段人物界線比單看「未亡人」身分更能幫助讀者判斷題材是否合意。",
+  "editorial_angle": "以來源簡介中的照護起點、拒絕與提議，說明本作的人物關係和選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載丈夫週年忌日、手部受傷與義父提出照顧。",
+      "supports": "喪偶與受傷後的照護共同構成故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載美緒拒絕慎也的性提議，慎也另提出一種方式。",
+      "supports": "選片時須留意人物拒絕與照護關係轉向性提議的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列出官方日期、配信版片長、導演、系列及演員日文署名。",
+      "supports": "作品身分與版本資訊可分別標示，不必由來源檔日期推測版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的翻譯別名當作演員主要名稱。",
+    "未推定同系列前後作、DVD 或 Blu-ray 片長、官方評價與影片章節。",
+    "未依宣傳設定推論成片品質或描述未觀看的內容。"
+  ],
+  "decision_guide": {
+    "thesis": "想按人物關係選片，可留意本作從喪偶後照護轉向性提議的設定，以及來源簡介寫明的拒絕。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以美緒受傷後由義父慎也照顧作為情節起點。",
+      "來源簡介寫明美緒拒絕慎也的性提議。"
+    ],
+    "audience_for": [
+      "想找以喪偶、受傷後照護及家庭人物關係為設定的讀者。",
+      "選片前會先確認人物是否有拒絕情節的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸義父與義女之間性提議設定的讀者。",
+      "希望事先依官方章節表挑選內容的讀者；目前尚無章節紀錄。"
+    ],
+    "questions_answered": [
+      "來源檔日期與兩項官方日期是否相同？數值相同，但三者類型必須分開記載。",
+      "目前能核對哪個版本的片長？僅有配信版紀錄。",
+      "能否與本站其他同演員評析比較？目前沒有其他已發布的同演員評析頁。"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從照護起點辨認本作",
+      "body": "HEZ-932 由川越唯演出；已核對的官方日文署名為川越ゆい，片商為ホットエンターテイメント。來源簡介稱，丈夫的週年忌日過後，美緒仍在面對喪偶之痛，後因手部受傷，義父慎也主動提出照顧。故事線索因此不只是一個「未亡人」身分，還有受傷後由誰照顧、兩人的關係如何轉變。這些是公開文案中的設定，不能據此判斷成片呈現或品質。"
+    },
+    {
+      "heading": "人物界線如何影響選片",
+      "body": "來源簡介接著寫到，慎也的照護產生性意圖，美緒則因自身觀念拒絕他的提議；慎也隨後提出另一種方式。前段的生活照護與後段的性提議，是同一段文案裡兩個不同的關係狀態。想看以家庭照護引出人物衝突的讀者，可據此辨認本作；不想接觸義父與義女關係，或不願閱讀拒絕後仍持續提出性要求的設定者，則可避開。來源標籤能指出寡婦等題材，卻沒有交代這項拒絕與提議的差別。詳細情節來自來源簡介；片商官方簡介全文尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "作品身分、日期與版本",
+      "body": "官方資料列導演為ひでモンク，系列為「未亡人のアナル」，廠牌標籤為「熟女（ホットエンターテイメント）」。同系列的官方集數與可核對的前後作尚無紀錄，不能只憑系列名稱推定順序。FANZA 品番為 59hez00932。官方發售日為 2026-11-10；官方配信開始日另列為 2026-11-10。本站來源檔日期原值同樣是 2026-11-10，但來源檔日期類型尚未核實，不能因三個日期相同就合併解讀。配信版片長為 120 分鐘。DVD 版與 Blu-ray 版片長尚無紀錄，故目前沒有可核對的版本片長差異。"
+    },
+    {
+      "heading": "同演員作品與正版連結",
+      "body": "目前本站沒有其他已發布的同演員評析頁，因此無法用站內另一部川越唯作品比較人物設定；同系列或同片商作品也沒有提供足以逐項核對的對照材料。本作可先依喪偶後受傷、義父接手照護及美緒拒絕提議這三項公開設定判斷是否合意。正版配信資料可見 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=59hez00932)。片商作品頁網址與 FANZA DVD 商品頁網址尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=D7e8eFsny3K&cat=19)用於核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為何同一天要列三次？** 官方發售日、官方配信開始日與本站來源檔日期各有不同欄位；來源檔日期類型尚未核實，不能替它改名。\n\n**能用片長比較配信版與 DVD 版嗎？** 目前僅核對到配信版片長；DVD 版片長尚無紀錄，無法計算差距。\n\n**已有評價或章節可參考嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "出處與核對範圍",
+      "body": "官方發售日、配信開始日、配信版規格、導演、系列與日文署名，依 [FANZA 商品頁](https://video.dmm.co.jp/av/content/?id=59hez00932)及其已讀取的公開資料核對；本次核對日為 2026-12-22。人物關係與故事起點依本站來源檔所附簡介整理。本次沒有觀看影片內容，故不評述實際畫面、聲音或演出。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "09737764bcc8c4fbf2fc20c2d7e10e5732b3162ecc879a0bc1c8bd58689174a7",
+    "response_sha256": "d8d4004d6575018de0cbac0b387e5cdd689fe006b221303bf74e9048090f9e22",
+    "research_input_sha256": "d53f798586a93cb2660295d4c867bb2b7e989e95b30b19f12509ab63e8b84530",
+    "official_facts_sha256": "7f917e428dc8a01b121ef552383a0dec0a3cd58ba5b2aa806901dc4ffe879030",
+    "official_listings_sha256": "56c4a88897f0543a7b09ee0dd9b0075ca56f7231f49e1f3415113cf49312841e",
+    "related_source_ids": []
+  }
+}

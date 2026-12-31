@@ -21,6 +21,7 @@ export const allowedPublishPaths = (movieId) => {
     `data/movie-master/${slug}.json`,
     'data/movie-master/index.json',
     'data/search-index-v1.json',
+    'data/localization/pending-actress-names.json',
     'data/tag-candidates.json',
     'data/work-lastmod.json',
     `video/examples/${slug}.json`,

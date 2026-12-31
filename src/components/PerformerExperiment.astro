@@ -1,0 +1,88 @@
+---
+import ExperimentTable from './ExperimentTable.astro';
+import {isPublicDataUrl, isPlaybackOrInternalSourceUrl} from '../lib/public-outbound.mjs';
+
+interface Source {url: string; label: string; title?: string;}
+interface Item {text: string; href?: string; grade?: string; source: Source;}
+interface Profile {
+  rows: Array<{key: string; label: string; items: Item[]; variants: Item[]}>;
+}
+interface Work {catalog_code: string; href: string; category: string; release_date: string | null; officialDate?: string; officialLabel?: string; source?: Source; creditSource?: Source | false; verified?: boolean;}
+interface Performer {
+  href: string;
+  primary_display_name: string;
+  name_ja: string | null;
+  source_name: string;
+  display_name_zh_tw: string | null;
+  profile?: {
+    name_ja: string | null;
+    name_romaji: string | null;
+    name_source: Source | null;
+    debut: {year_month: string; source: Source} | null;
+  } | null;
+  frequent_studios: Array<{name: string; count: number; href: string}>;
+  co_performers: Array<{name: string; count: number; href: string}>;
+}
+interface Props {
+  performer: Performer;
+  profile: Profile | null;
+  socials: Array<{label: string; url: string; displayText?: string; source: string; checkedAt: string}>;
+  timeline: {works: Work[]; latest?: Work; upcoming: Work[]; externalCount: number};
+}
+const {performer, profile, timeline, socials} = Astro.props;
+const fields = [
+  ['name_ja', '日文藝名'], ['name_tw_market', '繁中常用名'], ['name_romaji', '讀音（羅馬字）'],
+  ['aliases', '別名與舊藝名'], ['status', '活動狀態'], ['debut', '出道年月'],
+];
+const safeSource = (source: Source) => ({...source, url: isPlaybackOrInternalSourceUrl(source.url) ? undefined : source.url});
+const rows = fields.map(([key, label]) => {
+  const row = profile?.rows.find((entry) => entry.key === key);
+  const item = row?.items[0];
+  const original = performer.profile;
+  const known = key === 'name_ja' ? original?.name_ja ?? performer.name_ja
+    : key === 'name_romaji' ? original?.name_romaji
+    : key === 'name_tw_market' ? performer.display_name_zh_tw : null;
+  const month = original?.debut?.year_month.replace(/^(\d{4})-0?(\d{1,2})$/u, '$1年$2月');
+  const text = (key === 'debut' ? item?.text.match(/^\d{4}年\d{1,2}月/u)?.[0] ?? month : item?.text ?? known) ?? '待補';
+  const source = key === 'debut' && month && text === month ? original?.debut?.source : item?.source ?? original?.name_source;
+  return {label, entries: [{text, href: undefined as string | undefined}],
+    sources: source && text !== '待補' ? [safeSource(source)] : []};
+});
+rows.push(...socials.map(({label, url, displayText, source, checkedAt}) => ({
+  label: '官方 ' + label, entries: [{text: displayText ?? url.replace(/^https:\/\/(www\.)?/u, ''), href: url}],
+  sources: [safeSource({label: '事務所官方頁', url: source, title: '核對日 ' + checkedAt})],
+})));
+const differences = (profile?.rows ?? []).filter((row) => ['name_ja', 'name_official_zh', 'name_tw_market', 'aliases', 'name_change'].includes(row.key)).flatMap((row) => {
+  const values = row.key === 'aliases' || row.key === 'name_change' ? [...row.items, ...row.variants] : row.variants;
+  return values.map((item) => ({label: row.label, value: item.text, sources: [safeSource(item.source)]}));
+});
+if (performer.source_name !== performer.primary_display_name) {
+  differences.push({label: '來源名稱', value: performer.source_name, sources: [{label: '本站來源檔', url: undefined}]});
+}
+const categories = ['單體', '共演', '合集', 'VR', '類型待補'];
+---
+<section class="performer-relations" aria-label="人物基本檔案與作品分類" data-exp28="actress">
+  <ExperimentTable title="基本檔案" rows={rows} />
+  <ExperimentTable title="名稱資料差異" rows={differences.length ? differences : [{label: '另有說法', value: '待補', sources: []}]} />
+  <p>藝名優先採官方署名，台灣常用名依公開來源交叉核對。官方沒有寫法時，採公開來源中最多家使用的寫法。</p>
+  <h2>作品分類年表</h2>
+  <p>本站收錄範圍內共 {timeline.works.length} 部，其中 {timeline.externalCount} 部的演員署名可與外部官方作品資料核對。</p>
+  {categories.map((category) => {
+    const works = timeline.works.filter((work) => work.category === category);
+    return works.length > 0 && <div><h3>{category}</h3><ul>{works.map((work) => <li>
+      <a href={work.href}>{work.catalog_code}</a>　{work.officialDate ? work.officialLabel + ' ' + work.officialDate
+        : work.release_date ? '本站來源檔日期 ' + work.release_date : '日期待補'}
+      {work.source && isPublicDataUrl(work.source.url) && <a href={work.source.url} rel="nofollow noopener noreferrer">（{work.source.label}）</a>}
+      {work.creditSource && isPublicDataUrl(work.creditSource.url) && <a href={work.creditSource.url} rel="nofollow noopener noreferrer">（核對出演署名）</a>}
+    </li>)}</ul></div>;
+  })}
+  <h2>本站收錄作品近況</h2>
+  <p>最新已發行：{timeline.latest ? <><a href={timeline.latest.href}>{timeline.latest.catalog_code}</a>（{timeline.latest.officialLabel} {timeline.latest.officialDate}）</> : '官方發行日期待補'}</p>
+  <p>預定發行：{timeline.upcoming.length > 0 ? timeline.upcoming.map((work, index) => <>{index > 0 && '、'}<a href={work.href}>{work.catalog_code}</a>（{work.officialLabel} {work.officialDate}）</>) : '本站已收錄作品沒有已核實的預定發行日期。'}</p>
+  <p>常合作片商：{performer.frequent_studios.length
+    ? performer.frequent_studios.map((studio, index) => <>{index > 0 && '、'}<a href={studio.href}>{studio.name}</a>（{studio.count} 部）</>)
+    : '本站收錄的各片商均不足兩部。'}</p>
+  <p>共演：{performer.co_performers.length
+    ? performer.co_performers.map((person, index) => <>{index > 0 && '、'}<a href={person.href}>{person.name}</a>（{person.count} 部）</>)
+    : '本站收錄資料未列其他演員。'}</p>
+</section>

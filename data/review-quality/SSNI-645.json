@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "SSNI-645",
+  "review_sha256": "62ec814571fd152942a4df735bd225b165c44a694b02f5483c8e57b8f9328bac",
+  "selected_thesis": "本作的選片線索是上司與其妻子之間的禁忌關係，以及飲酒邀約後在棉被裡秘密靠近的情境；本站同演員作品 SSNI-940 則以全身親密接觸的企劃範圍為重點。",
+  "title_basis": {
+    "performer": "葵司",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葵司",
+        "source_field": "actress"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葵司",
+    "presentation_feature": "人妻設定",
+    "editorial_judgment": "比較同演員兩部作品的公開設定：本作以既有人際關係和秘密情境引導選片，SSNI-940 以接觸範圍作為企劃線索；版本日期與片長另按官方資料分列。",
+    "source_keywords": [
+      "葵司",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方原題指出對象是上司的妻子，情境位於棉被裡。",
+      "supports": "本作可從人物關係及秘密靠近的設定辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介提到受邀飲酒、上司睡著，以及拿出棉被後靠近其妻子。",
+      "supports": "飲酒邀約與上司在場構成這部作品特有的情境前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSNI-940 的來源簡介聚焦全身親密接觸。",
+      "supports": "兩部同演員作品的公開選片線索不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁及 FANZA 公開前端資料分別記錄實體與配信版本。",
+      "supports": "日期與片長須按類型、版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "影片的實際情節發展、畫面、聲音、台詞與演出表現",
+    "兩種版本片長不同的具體內容原因",
+    "未經官方資料確認的系列前作或後作",
+    "未有紀錄的 FANZA 評價與官方章節安排",
+    "未有同版本官方樣品圖佐證的封面還原度"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}

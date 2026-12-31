@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "START-667",
+  "review_sha256": "3026ae85c3880934c07b57c10d87b26586f8ca4d89b9ef79d41b6d5a24c869cb",
+  "selected_thesis": "來源簡介以隱居寫作的小說家、三名負有特殊職責的編輯，以及小說大賞提名後的變化建立本作前提；這些線索比單看職業或戲劇類標籤更能幫助讀者判斷題材。",
+  "title_basis": {
+    "performer": "宮島芽衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宮島芽衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "全裸小說家與全身舔舐編輯",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宮島芽衣",
+    "presentation_feature": "全裸小說家與全身舔舐編輯",
+    "editorial_judgment": "以三名編輯和小說大賞提名作為選片線索，區分具體故事前提與籠統的職業、戲劇類標籤。",
+    "source_keywords": [
+      "宮島芽衣",
+      "全裸小說家與全身舔舐編輯",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱月詠乙女是深居簡出的小說家，宅邸中有三名編輯，並提到她獲小說大賞提名。",
+      "supports": "本作可依作家、編輯群與提名事件辨認設定；提名不能寫成得獎。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤含「戲劇、連續劇」，但未提供官方章節表。",
+      "supports": "標籤可提示題材方向，不能據此推定影片如何分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料分別記錄官方出品日、官方發售日、官方配信開始日與來源檔日期。",
+      "supports": "四項日期須各按原有類型呈現；來源檔日期的類型尚未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方作品頁記錄版本片長為 120 分鐘；FANZA 公開資料記錄配信版片長為 120 分鐘。",
+      "supports": "兩筆片長數值相同，但仍須分開標示版本與來源。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演きとるね川口，系列欄未列；本站掃描結果沒有其他已發布的同演員評析。",
+      "supports": "可交代導演及目前可比較的站內範圍，不建立未核實的系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將小說大賞提名寫成得獎。",
+    "不推測三名編輯各自的性格、出場順序或影片章節。",
+    "不以來源標籤推論實際畫面、演出或作品品質。",
+    "不依番號推定前作、後作或官方系列。",
+    "不把尚無紀錄的 FANZA 評分與評論寫成觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

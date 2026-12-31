@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "DROP-144",
+  "checked_at": "2026-12-15T11:54:33.848Z",
+  "review_sha256": "bc19c75013d59c6596f8e2b3f605b2770d4b0f3298e41b3f84b505401c8367ec",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

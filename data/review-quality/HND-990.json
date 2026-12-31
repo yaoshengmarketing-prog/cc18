@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HND-990",
+  "review_sha256": "a72198b444de0953f8043900c794440d0019a17c18093533a7000e63d2b5a87d",
+  "selected_thesis": "本作的辨識點是姪女重提童年婚約，並向叔叔提出成家與生育要求；想找兒時玩伴之間的關係，可改看 HND-615。",
+  "title_basis": {
+    "performer": "麻里梨夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "麻里梨夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "麻里梨夏",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以親屬重逢和童年約定解讀本作，再用同演員已發布作品的具體設定幫讀者選片。",
+    "source_keywords": [
+      "麻里梨夏",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中作品資料列麻里梨夏出演、豆沢豆太郎執導，官方系列欄未列。",
+      "supports": "身分、導演及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方簡介與來源簡介以姪女重提童年約定、要求成家與生育為設定。",
+      "supports": "本作的人物關係及選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HND-615 的來源簡介以兒時玩伴為關係起點。",
+      "supports": "同演員作品之間可核對的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁與 FANZA 公開資料分別記錄發售、配信日期及各版本片長。",
+      "supports": "日期類型與片長版本的分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論麻里梨夏的個人經歷，也不把作品中的親屬關係寫成演員的真實關係。",
+    "不以宣傳文案推論成片品質、演出表現或實際片段安排。",
+    "不以相近番號或同一演員推定官方系列及前後作。",
+    "FANZA 評分、評論及官方章節表尚無紀錄，不補寫口碑或分段。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

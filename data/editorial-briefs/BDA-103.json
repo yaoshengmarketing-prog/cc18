@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "BDA-103",
+  "generated_at": "2026-12-19T02:09:06.126Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/BDA-103.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "恥辱の教室",
+    "premise": "作品以「恥辱の教室」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「恥辱の教室」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "恥辱の教室",
+      "恥辱教室",
+      "實習教師調教",
+      "有坂深雪",
+      "調教",
+      "女教師"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "妄想族"
+    ]
+  },
+  "research_question": "有坂深雪這部教室題材，與本站已發布的同演員作品相比，人物關係和選片取向有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-19 已核對官方發售日、配信開始日、配信版片長、演員、片商、導演與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=bda00103",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=Wj2MEkApeK&cat=19",
+      "supports": "本站來源檔保存的中文標題、簡介、日期與人物關係；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=uIxYaFE5F2Z&cat=19",
+      "supports": "已提供的 HND-611 來源快照，以兒時玩伴與父親的關係作為故事起點。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3RBUVxQh5f7&cat=19",
+      "supports": "已提供的 SDMUA-040 來源快照，以返鄉後與表妹重逢作為故事起點。"
+    }
+  ],
+  "angle_candidates": [
+    "從實習女教師遭控制的教室設定，辨認本作與同演員關係劇的差別。",
+    "分清官方發售、配信開始與來源檔日期，再核對配信版資料。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定集中在實習女教師於教室遭控制與威脅；選片時應先確認能否接受非自願情境，再與有坂深雪其他以家庭或舊識關係開場的作品比較。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "有坂深雪",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "恥辱の教室",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "有坂深雪｜實習女教師的教室困境",
+  "display_short_title": "有坂深雪的教室困境",
+  "title": "從教室裡的權力關係辨認這部作品",
+  "seo_title": "BDA-103 有坂深雪｜實習女教師教室題材選片評析",
+  "social_title": "有坂深雪的教室困境｜BDA-103 選片評析",
+  "short_review": "公開簡介以實習女教師在教室遭控制、拍照威脅為起點。偏好明確權力衝突設定的讀者可據此辨認本作；不想接觸非自願情境的讀者應避開。",
+  "editorial_angle": "比較同一演員在教室權力衝突、兒時玩伴秘密關係與返鄉重逢設定中的不同故事起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫實習女教師有坂深雪在教室遭控制，並受到拍照威脅。",
+      "supports": "教室權力衝突是本作可核對的選片線索，也支持非自願題材的提醒。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分別列出發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長只能標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 HND-611 以兒時玩伴與父親的秘密關係開場；SDMUA-040 以返鄉後與表妹重逢開場。",
+      "supports": "同演員作品可依人物原本的關係及衝突起點作具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推定影片的章節、畫面、聲音、演出或故事比重。",
+    "不把來源檔日期改稱為官方日期。",
+    "不依番號或系列名稱推定前作、後作與系列順序。",
+    "不補寫尚無紀錄的 FANZA 評價或片商作品頁。"
+  ],
+  "decision_guide": {
+    "thesis": "先看是否接受實習女教師在教室遭控制與威脅的非自願設定，再按人物關係與有坂深雪其他作品比較。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以實習女教師在教室遭控制、拍照威脅作為設定。",
+      "FANZA 官方資料列出導演あばしり一姦及系列「恥辱の教室」。",
+      "官方章節表尚無紀錄，無法確認各設定的分段。"
+    ],
+    "audience_for": [
+      "想先確認教室權力衝突是否為選片主軸，並能接受非自願情境的讀者。",
+      "想比較有坂深雪在不同作品中人物關係起點的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸控制、威脅或非自願情境的讀者。",
+      "偏好以舊識秘密關係或返鄉重逢為故事起點的讀者。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "本作和有坂深雪在本站的其他作品怎麼選？",
+      "目前有沒有可核對的評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看這部的故事起點",
+      "body": "BDA-103 由有坂深雪演出，官方日文署名同為「有坂深雪」，官方日文原題為「女教師飼育 恥辱の教室 有坂深雪」。片商資料列為バミューダ/妄想族。本站保存的公開簡介將她設定為實習女教師：教室裡的其他角色控制她，並以拍照威脅推動後續情境。這段文字足以辨認本作涉及非自願的權力關係；它沒有提供成片如何呈現衝突的證據。來源標籤中的「女教師」說明角色身分，卻無法單獨交代威脅如何成為故事起點。片商另行發布的完整官方簡介，本次尚無紀錄。"
+    },
+    {
+      "heading": "與有坂深雪的其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[HND-611](/works/hnd-611/)從兒時玩伴常到家中過夜，以及她與父親的秘密關係開場；[SDMUA-040](/works/sdmua-040/)則從男子返鄉、與許久未見的表妹重逢開場。三部同樣由有坂深雪演出，但讀者事前可辨認的關係不同：本作先給出教室裡的控制與威脅，HND-611 著重熟人之間的秘密，SDMUA-040 著重親屬重逢後的關係變化。想找明確的教室權力衝突，可查本作；想從舊識或返鄉關係進入故事，可查後兩部。站內另有以四種情境為賣點的[PRED-034](/works/pred-034/)，以及以引退紀念並列多種題材的[SSPD-172](/works/sspd-172/)；兩者的公開起點也不同於本作。這些比較只涉及文案可核對的設定，不能用來評斷成片品質。"
+    },
+    {
+      "heading": "版本、日期與系列資料",
+      "body": "FANZA 已核對資料列官方發售日為 2019 年 11 月 19 日，官方配信開始日為 2019 年 11 月 15 日。本站來源檔另記 2019 年 11 月 19 日；來源檔日期類型尚未核實，即使與官方發售日同一天，也須保留為獨立紀錄。配信版片長為 153 分鐘；DVD 版及 Blu-ray 版片長尚無紀錄。官方資料列導演為あばしり一姦、系列為「恥辱の教室」。可核對的官方前作、後作尚無紀錄，不能由系列名稱或番號推算順序。官方章節表尚無紀錄，因此公開簡介提到的設定不應被寫成影片分段。"
+    },
+    {
+      "heading": "適合誰，以及哪些資料還缺",
+      "body": "若選片時會先確認角色身分與衝突方式，本作的實習女教師、教室場景及拍照威脅提供了具體線索。能接受非自願題材、並想比較有坂深雪不同人物關係設定的讀者，可以由此判斷是否繼續查閱。若不想接觸控制與威脅情境，這部不適合；若偏好返鄉重逢或兒時玩伴關係，前述站內作品的公開設定更貼近需求。FANZA 評價分數與評論尚無紀錄，女優官方 X 帳號也尚無紀錄，不能據此補寫口碑或人物近況。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為何發售日與配信開始日不同？答：官方資料將兩者列為不同日期類型，分別是 2019 年 11 月 19 日與 11 月 15 日；本站來源檔另記 11 月 19 日，來源檔日期類型尚未核實。\n問：片長能與 DVD 版直接比較嗎？答：目前只核對到配信版片長，DVD 版片長尚無紀錄，無法計算版本差額。\n問：已有評價或章節可以參考嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "本次官方欄位依[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=bda00103)及其公開前端資料核對，核對日為 2026 年 12 月 19 日。作品設定依本站保存的[來源作品頁](https://cc18.tv/player.php?uuid=Wj2MEkApeK&cat=19)資料整理；該頁並非片商官網，本次未重新開啟。片商作品頁網址與 FANZA DVD 商品連結尚無紀錄，故不另列。本文沒有觀看影片內容；以上判斷限於已核對的官方欄位、來源快照與本站已發布評析。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "e639700c618ae8f4ae6e01c2b68e72cd588b3ec93a2f7092b984d771368c9ced",
+    "response_sha256": "7dbed7e97a8e5188a7065255f3fedd84950e6090c8e8e3f4d8bb72b2a0a5737b",
+    "research_input_sha256": "f839de7961767044da4c5070955295029b164cb3fecdfeb5e9828c1dd0235842",
+    "official_facts_sha256": "d9cb486d00f044e9a6ccb4fe56ec710fd4d7d7eeafe802a313b0d7c7a5354290",
+    "official_listings_sha256": "2bf3c8616a862b146af4863d1765e7111369fe65cb8cea9a64235bcfab5928e2",
+    "related_source_ids": [
+      "SSPD-172",
+      "PRED-034",
+      "HND-611",
+      "SDMUA-040"
+    ]
+  }
+}

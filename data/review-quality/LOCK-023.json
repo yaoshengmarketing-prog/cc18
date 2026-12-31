@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "LOCK-023",
+  "review_sha256": "58a828513d629f5fe480521e1a866116de6976a989f3dbd10b7ff5df4ab72547",
+  "selected_thesis": "來源簡介以歡迎服務作為起點，來源標題與簡介則把關係延伸至住宿最後一天；選片重點是持續多日的飯店情境，而非單次接待。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "LOCK-ON@光希",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "癡女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "LOCK-ON@光希",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以歡迎服務和住宿最後一天之間的時間跨度，說明本作的人物關係與選片取捨。",
+    "source_keywords": [
+      "LOCK-ON@光希",
+      "高畫質",
+      "AV女優片",
+      "癡女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以飯店房間、禮賓小姐送酒及歡迎服務作為開端。",
+      "supports": "飯店房客與禮賓小姐的服務關係是可辨認的故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題寫三泊四日，簡介寫互動延續至最後一天。",
+      "supports": "選片時可將多日住宿設定與開場的一次歡迎接待分開理解。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介使用帶有非自願意味的措辭。",
+      "supports": "不想接觸此類成人設定的讀者有明確的避開理由。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的人名當作已核實的出演者或官方日文署名。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推測片長、導演、官方系列、前後作、章節或評價。",
+    "未描述未經觀看核實的畫面、聲音、台詞或演出品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

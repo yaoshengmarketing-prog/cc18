@@ -1,24 +1,116 @@
 {
   "schema_version": 1,
   "id": "UMD-1019",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-13",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "LEO",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=125umd01019",
+    "checked_at": "2026-12-13"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=125umd01019",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-13",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=kWGNHOGjN8b&cat=19",
+      "checked_at": "2026-12-13",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "125umd01019",
-    "distribution_start": "2026-09-09",
-    "official_release": "2026-09-09",
-    "minutes": 123,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=125umd01019",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-13"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-13"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "APNS-419",
+      "title": "APNS-419 糸井瑠花｜鄰居家與熟人目擊的選片評析",
+      "path": "/works/apns-419/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "BAGR-092",
+      "title": "BAGR-092｜糸井瑠花：聽見男友想分手後的報復選片評析",
+      "path": "/works/bagr-092/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "BBAN-613",
+      "title": "瑠花想交男朋友，聯誼卻走向另一種情境",
+      "path": "/works/bban-613/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "CEMD-889",
+      "title": "CEMD-889 糸井瑠花｜繁華街約會與羞辱設定選片評析",
+      "path": "/works/cemd-889/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "DRPT-124",
+      "title": "DRPT-124｜擁擠電車中的抹胸服裝與騷擾設定選片評析",
+      "path": "/works/drpt-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "FTKD-041",
+      "title": "FTKD-041 糸井瑠花｜多年後重逢的舊同學選片評析",
+      "path": "/works/ftkd-041/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "MXGS-1451",
+      "title": "MXGS-1451｜由衣陽菜的咖啡廳熟客規則",
+      "path": "/works/mxgs-1451/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "NOSKN-104",
+      "title": "NOSKN-104 糸井瑠花｜溫泉攝影會選片評析",
+      "path": "/works/noskn-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "T-3800073",
+      "title": "T-3800073｜從丈夫缺席到熟客上門，同一位演員的兩種選片理由",
+      "path": "/works/t-3800073/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-13"
   }
 }

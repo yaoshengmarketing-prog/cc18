@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "STCVS-060",
+  "review_sha256": "d7a366a12bfea0f5e0ed0288591b55cc4b223371fa65906498fa9022548e0761",
+  "selected_thesis": "本作來源簡介以修補、雨中拾得與垃圾場帶回三個起點，串起道具化身報恩的幻想；SDDE-771 則從訂單與控制他人展開。選片時，兩者最值得區分的是人物關係的前提。",
+  "title_basis": {
+    "performer": "巴光莉、廣瀨美結",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "巴光莉",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "玩具",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "廣瀨美結",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "巴光莉",
+    "presentation_feature": "玩具",
+    "editorial_judgment": "比較道具如何進入人物生活，以及這個起點與同演員其他道具題材的人物關係有何不同。",
+    "source_keywords": [
+      "巴光莉",
+      "玩具",
+      "廣瀨美結",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介分別描述修補、雨中拾得與從垃圾場帶回道具，之後由化身人物表達謝意。",
+      "supports": "三則設定共享報恩前提，但各有不同的事件起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDDE-771 的關聯作品簡介以訂製道具、綁架與控制他人為前提。",
+      "supports": "兩作雖都涉及成人道具，人物關係與應留意的題材界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CEAD-763 的關聯作品簡介列出多組女性的雙人互動企劃。",
+      "supports": "想選多組雙人企劃的讀者，可與本作的三則奇幻前提區分。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推定片商、日文原題、演員日文署名、官方系列或前後作。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推定任何版本片長、FANZA 分數、評論或影片章節。",
+    "未把來源簡介當成實際觀看後的畫面或演出評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

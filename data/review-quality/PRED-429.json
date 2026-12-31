@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "PRED-429",
+  "review_sha256": "d2b95863336fa0aa87296686cf55413d126e706b17b58b945ebb9a31b70af054",
+  "selected_thesis": "來源簡介以妻子疑似外遇開場，敘述重心卻轉向丈夫不顧她反感的控制行動；選片時應先辨認這項非自願設定，而非只憑「人妻」標籤判斷。",
+  "title_basis": {
+    "performer": "星奈愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "星奈愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "星奈愛",
+    "presentation_feature": "人妻設定",
+    "editorial_judgment": "把「不倫對象」與「丈夫」在公開簡介中的位置分開：前者是丈夫猜疑的對象，後者的控制行動才是簡介具體描述的衝突。",
+    "source_keywords": [
+      "星奈愛",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以丈夫口吻描述妻子晚歸，並將此解讀為外遇。",
+      "supports": "能說明故事起點是婚姻中的猜疑，但不能據此核實妻子的私生活或補寫不倫對象的情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述妻子明顯反感，丈夫仍持續施加控制。",
+      "supports": "選片判斷應明確標出非自願情境，不能將其寫成雙方自願的親密互動。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品資料與 FANZA 配信資料分別記錄不同版本的日期和片長。",
+      "supports": "發售日、配信開始日、來源檔日期及兩種版本片長須各自標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定妻子確實外遇，也不補寫不倫對象的身分或互動。",
+    "不推論實際畫面、表演、敘事節奏或成片品質。",
+    "不把官方系列欄空白解讀為任何前作或後作關係。",
+    "不以尚無紀錄的 FANZA 分數或評論概括口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

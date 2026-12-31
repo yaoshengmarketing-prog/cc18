@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "NGOD-363",
+  "review_sha256": "794510bbc82306308dcaea106267fe1edf198256b23c7779e4834016be67855d",
+  "selected_thesis": "本作以妻子出軌離家、丈夫向岳母抗議及岳母提出暫代家務為前提；相較同演員其他已婚角色作品，選片差異在於介入家庭衝突的人物是岳母。",
+  "title_basis": {
+    "performer": "森澤佳奈(飯岡加奈子)",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "森澤佳奈(飯岡加奈子)",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "岳母",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "嫁の母親 バカ嫁が浮気して出てったので嫁の母親を呼びつけて抗",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "森澤佳奈(飯岡加奈子)",
+    "presentation_feature": "岳母",
+    "editorial_judgment": "以公開標題與來源簡介中的人物關係，辨別岳母介入家庭衝突和同演員其他已婚角色作品的差異。",
+    "source_keywords": [
+      "森澤佳奈(飯岡加奈子)",
+      "岳母",
+      "嫁の母親 バカ嫁が浮気して出てったので嫁の母親を呼びつけて抗",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與來源簡介都寫到妻子離家、丈夫向岳母抗議，以及岳母提出代處家務。",
+      "supports": "本作的選片重心是岳母介入既有家庭衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ALDN-107 的來源簡介從同棟公寓的鄰居相遇開始；SKMN-014 的來源簡介以丈夫經常出差及另一段關係為前提。",
+      "supports": "三部同演員作品可按人物與既有家庭的關係起點區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日為 2026-10-13、官方配信開始日為 2026-10-09、配信版片長為 152 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員的實際演出、影片畫面、聲音、台詞或節奏。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推算系列集數、前後作、DVD 或 Blu-ray 版片長。",
+    "未以宣傳文案推論影片品質或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

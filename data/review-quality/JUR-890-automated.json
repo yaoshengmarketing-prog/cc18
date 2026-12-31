@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "JUR-890",
-  "checked_at": "2026-11-09T20:45:04.510Z",
-  "review_sha256": "adc60fa95fe2f235c9e202c65ca4cff90fade85c90b47c9a1cba68f36016ebf4",
+  "checked_at": "2026-12-16T20:21:11.891Z",
+  "review_sha256": "ce545749028c59b4bfd47c7c0a45acdbdd77f24774ac0a109e549c0284b94269",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -12,6 +12,7 @@
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
@@ -29,12 +30,16 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 7,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

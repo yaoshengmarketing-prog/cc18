@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "JUR-111",
+  "review_sha256": "10e23ac265e1ac87785596fda9079b99a0189f9c6b3e5f06413524cd8cf503d4",
+  "selected_thesis": "本作的選片線索是未婚妻的過往身分與婚事所需的家族認可；想看職場熟人之間的保密關係，則可先查同演員的 DLDSS-456。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "「風俗経験なし」と言っていた婚約者が凄テク過ぎて疑心暗鬼にヌ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "「風俗経験なし」と言っていた婚約者が凄テク過ぎて疑心暗鬼にヌ",
+    "editorial_judgment": "以保密的壓力來源比較同演員作品，並分清日期與片長的版本資料。",
+    "source_keywords": [
+      "小花暖",
+      "「風俗経験なし」と言っていた婚約者が凄テク過ぎて疑心暗鬼にヌ",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介寫到暖準備嫁入和菓子店家族，未婚夫起疑，父親委託私家偵探調查。",
+      "supports": "家庭認可是本作身分疑雲的具體壓力來源。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-456 的公開簡介從店內偶遇轉向兩人在公司的保密關係。",
+      "supports": "同演員作品可依家庭與職場兩種人物關係做選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁與 FANZA 公開前端資料分別記錄發售、配信及對應版本的片長。",
+      "supports": "三種日期類型須分列，DVD 與配信版片長須按版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有根據公開簡介推論成片品質、演出細節或影片分段。",
+    "沒有按品番或系列名稱推定前作、後作。",
+    "沒有補寫尚無紀錄的 FANZA 評分、評論或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

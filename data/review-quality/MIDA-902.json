@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-902",
+  "review_sha256": "38b865c0501cf5298d00d078b0c8bdc82fcbd8cbff9b69885764517d6430e5f7",
+  "selected_thesis": "本作以瞞著妻子準備婚禮演奏、並由 UNPAI 飾演鋼琴老師的設定為核心；想選有明確婚姻關係與授課前提的作品，可與 MIDA-829 的五情境主觀 ASMR 企劃區分。",
+  "title_basis": {
+    "performer": "UNPAI",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "UNPAI",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "Unpai",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "UNPAI",
+    "presentation_feature": "Unpai",
+    "editorial_judgment": "以婚禮演奏的準備理由和隱瞞妻子的關係前提，辨認本作與同演員其他企劃的差異。",
+    "source_keywords": [
+      "UNPAI",
+      "Unpai",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫明丈夫瞞著妻子練習鋼琴，目的是在婚禮上演奏，並請來鋼琴老師。",
+      "supports": "本作可按婚姻關係、婚禮準備與授課設定挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-829 的來源簡介以五種情境及主觀 ASMR 規格介紹企劃；本站已發布該作評析。",
+      "supports": "兩部同由 UNPAI 演出，但公開設定提供不同的選片方向。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 DVD 版 120 分鐘；FANZA 公開前端資料列配信版 124 分鐘。",
+      "supports": "兩個片長屬於不同版本，須分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 2026-12-15 為發售日；FANZA 公開前端資料列 2026-12-11 為配信開始日；本站來源檔另記 2026-12-11。",
+      "supports": "三筆日期應依各自類型列出，不能替來源檔日期推定類型。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將鋼琴或音樂文案推論成實際畫面、聲音、演出節奏或成片品質。",
+    "未將 MOODYZ DIVA 標籤當作官方系列，也未依番號推定前後作。",
+    "未引用尚無紀錄的 FANZA 評分、評論或官方章節表。",
+    "未從官方日文署名推造繁中姓名。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "NSFS-524",
+  "review_sha256": "329e5cd6c176a723ef5a0683591848e4fd27d04bf78cd451870cdda979ada23b",
+  "selected_thesis": "來源簡介讓本作的選片重點落在餐車經營危機、丈夫求助與阿部提出的債務要求；這些人物關係比單看題材標籤更能說明讀者將接觸的設定。",
+  "title_basis": {
+    "performer": "北村海智",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北村海智",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "人妻餐車",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北村海智",
+    "presentation_feature": "人妻餐車",
+    "editorial_judgment": "以餐車的經營困境和債務要求解讀公開設定，並分清各類日期與配信版資料。",
+    "source_keywords": [
+      "北村海智",
+      "人妻餐車",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄夫妻經營餐車、丈夫向阿部求助，以及阿部提出以身體關係抵債的要求。",
+      "supports": "故事起點是經營與債務困境，選片時應留意其中的權力壓力。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日與官方配信開始日；本站來源檔另有日期原值。",
+      "supports": "三筆日期須分別標示，不能因兩筆同日就視為同一種日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料記錄配信版片長，未提供其他版本片長。",
+      "supports": "只能將已核對的分鐘數標為配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員作品掃描結果為空，官方系列欄未列。",
+      "supports": "目前無從建立同演員站內作品比較或官方系列前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介當成已核對的片商官方簡介。",
+    "未推測 DVD、Blu-ray 版本片長或前後作。",
+    "未依宣傳文字推論影片品質、實際段落或演出表現。",
+    "未編造 FANZA 評分、評論或同演員站內作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

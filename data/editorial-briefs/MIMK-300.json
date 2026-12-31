@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "MIMK-300",
+  "generated_at": "2026-12-20T11:46:29.997Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIMK-300.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "多虧了大雞巴",
+    "premise": "作品以「多虧了大雞巴」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「多虧了大雞巴」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "多虧了大雞巴",
+      "等一下w",
+      "真人版",
+      "FANZA同人日間第1名",
+      "銷量約6萬部的超人氣作品",
+      "福田悠亞"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女",
+      "辣妹"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "アクメ・オーガズム"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的真人化設定，除了「辣妹」標籤，還提供什麼選片線索？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIMK300",
+      "supports": "MOODYZ 官方作品資料：發售日、DVD 版片長、導演、廠牌標籤與演員署名；官方標題標示真人版。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料：配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1AcmBKo03a3&cat=19",
+      "supports": "本站提供的來源檔快照：故事前提、題材標籤與來源檔日期；本次未重新開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從已有男友的椎名主動接近另一人，辨認本作的關係衝突。",
+    "釐清真人化宣傳、版本片長與不同日期的資料界線。",
+    "辣妹風格的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片重點是椎名已有男友，卻主動接近另一人的校園風格出軌設定；「辣妹」與「原作改編」標籤各只能說明其中一部分。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "福田ゆあ",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "多虧了大雞巴",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "辣妹風格",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "福田ゆあ的校園風格真人化改編",
+  "display_short_title": "福田ゆあ的真人化改編",
+  "title": "從人物關係看真人化改編的選片重點",
+  "seo_title": "MIMK-300 福田ゆあ｜校園風格真人化改編選片評析",
+  "social_title": "MIMK-300 福田ゆあ｜已有男友的椎名為何主動接近另一人？",
+  "short_review": "MOODYZ 推出的福田ゆあ真人化作品。來源簡介以椎名已有男友、卻主動接近另一人為故事起點；適合按人物關係與出軌題材挑片的讀者。",
+  "editorial_angle": "以公開故事前提辨認人物關係，並分清官方日期、兩種版本片長與尚無紀錄的評價資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方標題標示真人版；來源簡介寫椎名已有男友，並主動接近另一人。",
+      "supports": "真人化與出軌關係是本作可核對的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列「辣妹」與「原作改編」，來源簡介另交代男友、椎名與另一人的關係。",
+      "supports": "只看標籤無法辨認椎名已有伴侶及主動推動事件的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與已核對的 FANZA 公開資料分別記錄 DVD 與配信版資訊。",
+      "supports": "日期須按類型、片長須按版本分別閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將宣傳標題中的銷量與排行當成本次獨立核實的數字或影片品質證據。",
+    "未推論原作與影片的情節忠實度、演出效果或實際觀看節奏。",
+    "未將來源標題中的「福田悠亞」升為演員主要名稱。",
+    "未推算官方系列、前後作、FANZA 評分或影片章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看已有伴侶的人主動展開另一段關係的校園風格設定，可從本作查起；只想按「辣妹」標籤挑片，仍應先讀人物關係。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "MOODYZ 官方標題將本作標為真人版。",
+      "來源簡介以椎名已有男友、又主動接近另一人作為故事起點。",
+      "來源標籤有「辣妹」與「原作改編」，但人物關係需由簡介補足。"
+    ],
+    "audience_for": [
+      "想找已有男友的角色主動展開另一段關係，並以此作為選片依據的讀者。",
+      "想先分清真人化宣傳、官方版本資料與來源檔紀錄的讀者。"
+    ],
+    "audience_not_for": [
+      "不想看出軌關係或校園風格設定的讀者。",
+      "需要原作與影片逐段對照，或依現成評分決定是否選片的讀者；這兩類資料尚無紀錄。"
+    ],
+    "questions_answered": [
+      "來源檔日期、官方配信開始日與官方發售日各是什麼？",
+      "DVD 與配信版的片長為何不同？",
+      "目前有沒有同演員站內評析、官方章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "人物關係比題材標籤多說了什麼",
+      "body": "MIMK-300 是 MOODYZ 收錄福田ゆあ的作品；MOODYZ 官方署名同為「福田ゆあ」。官方日文標題將它標為真人版，本站來源簡介則把椎名已有男友、卻主動接近另一人的關係設為故事起點。來源標籤雖列有「辣妹」與「原作改編」，單看這兩個詞，仍看不出已有伴侶與主動追求是如何構成選片差異。若想找的是伴侶關係之外另起互動的出軌題材，本作的公開前提很明確；若想避開這類關係，標籤也不足以替代簡介。真人化是官方標題中的宣傳定位，目前尚無原作內容的核對材料，不能據此判斷改編是否忠實。"
+    },
+    {
+      "heading": "與哪種選片需求相符",
+      "body": "來源簡介把椎名對現有關係的不滿，以及她主動接近另一人的動機連在一起；相較於只按外型或「辣妹」分類搜尋，這裡可供選擇的是一個具體的人物關係。偏好這種明確出軌前提、也接受校園風格設定的讀者，可以先查本作。若偏好沒有既有伴侶牽涉其中的關係，或希望先比較真人版與原作的細節，現有材料無法讓本作符合這些需求。官方章節表尚無紀錄，因此不按片段安排描述內容。"
+    },
+    {
+      "heading": "同演員、系列與製作資料",
+      "body": "經程式掃描已發布頁面，目前本站沒有其他已發布的同演員評析頁，故沒有可建立的站內同演員作品連結。MOODYZ 官方作品頁列導演為「きとるね川口」、廠牌標籤為「まんきつ」；官方系列欄未列。可核對的前作、後作尚無紀錄，不能依品番或相近題材推算。官方女優頁可核對演員資料，但官方 X 帳號尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "本作官方發售日為 2026 年 11 月 3 日，見 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIMK300)。官方配信開始日為 2026 年 10 月 30 日，見本次已核對的 FANZA 公開資料。本站來源檔日期原值也是 2026 年 10 月 30 日；來源檔日期類型尚未核實，不能因同日便改稱官方配信開始日。\nMOODYZ 記錄 DVD 版片長為 120 分鐘。\nFANZA 配信版片長為 121 分鐘，可由 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mimk00300)對照。兩個版本的紀錄相差 1 分鐘；這只是版本資料差異，不能推論內容如何剪輯。DVD 品番為 MIMK300，FANZA 品番為 mimk00300。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mimk300/)的網址取自片商官方作品頁購買連結，本次未開啟該 DVD 頁，也未引用其其他欄位。[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/860464)另供核對演員署名。"
+    },
+    {
+      "heading": "常見問題與資料範圍",
+      "body": "**為何有兩個日期？** 10 月 30 日是官方配信開始日，也是本站來源檔保存的日期原值；後者的日期類型尚未核實。11 月 3 日是 MOODYZ 列出的官方發售日，三筆資料各自保留。\n\n**兩種片長該看哪一個？** 選 DVD 時對照 DVD 版紀錄，選 FANZA 配信時對照配信版紀錄，不把兩者合稱單一片長。\n\n**能參考同演員站內作品或現成評價嗎？** 目前本站沒有其他已發布的同演員評析頁；FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。\n\n官方欄位取自 [MOODYZ 作品頁](https://moodyz.com/works/detail/MIMK300)、[MOODYZ 女優頁](https://moodyz.com/actress/detail/860464)及本次已核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)，核對日為 2026 年 12 月 20 日。故事前提與來源檔日期取自本站提供的來源檔快照；本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "94fe4f6e00418ee35d443428a5f34ca500ffee521b5daa6ac9fa24e4f1aa6427",
+    "response_sha256": "6521d22cf0d92eea1603bddabeb0848fe52fb5f31e0995a594f9c13b0d7109ed",
+    "research_input_sha256": "7fdf07a0be3700292bf13764509c8bb86484633b6a74bc6babf3bd20afe06b9b",
+    "official_facts_sha256": "622eaf400056a8ff4a94b2fb85edc237d1c3d4b7a2f0444004c687e09d95eb76",
+    "official_listings_sha256": "2b366371b9be8c1ea1e83d37d437c461d0ce4b3f157fdacdf73b939b375e9a11",
+    "related_source_ids": []
+  }
+}

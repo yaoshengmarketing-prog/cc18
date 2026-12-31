@@ -1,36 +1,33 @@
 {
   "schema_version": 2,
   "id": "START-632",
-  "checked_at": "2026-11-05T19:47:01.320Z",
-  "review_sha256": "6ad1541cfaa648701d893b6b15a7b613e6a6dd08666fde589df533cab28e1101",
+  "checked_at": "2026-12-21T01:26:37.665Z",
+  "review_sha256": "d757f21802867ad6e84c0861ae81f027a9468085741c641c3e06b1c762712f67",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "body_lacks_source_adult_vocabulary",
-    "insufficient_sections",
-    "insufficient_evidence"
+    "formulaic_machine_voice",
+    "sitewide_reused_sentences"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "body_lacks_source_adult_vocabulary",
+      "code": "formulaic_machine_voice",
       "scope": "PASS_WITH_NOTES",
-      "reason": "COVERAGE_WARNING"
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "官方日文演員署名為渚恋生；本站沿用渚戀生作中文主名。公開文案的重點不是把採訪當成真實事件，而是先揭露「設局」前提，再把不同工作地點串向最後的揭曉。想以假紀錄片形式挑片，比只看失禁題材標籤更能辨認本作。"
+        }
+      ]
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
-    },
-    {
-      "code": "insufficient_evidence",
-      "scope": "PASS_WITH_NOTES"
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     }
   ],
   "metrics": {
@@ -39,6 +36,6 @@
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 0
+    "recommendations": 1
   }
 }

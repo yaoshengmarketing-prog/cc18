@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-389",
+  "review_sha256": "8d684386997ee604a3c23e4c10bdbcb7bec0cf46d8f1a01614ce6a0f3ec14e3e",
+  "selected_thesis": "本作的辨識點是有男友的女同事因住處便利而頻繁借宿；想看一次出差意外造成上司與下屬同房，可比較 HMN-507。",
+  "title_basis": {
+    "performer": "北野未奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北野未奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "毎日泊まりに来る彼氏持ちの女友達から無自覚に誘惑され…",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北野未奈",
+    "presentation_feature": "毎日泊まりに来る彼氏持ちの女友達から無自覚に誘惑され…",
+    "editorial_judgment": "以借宿是否反覆發生、兩人是否為上下級，區分北野未奈的職場關係作品。",
+    "source_keywords": [
+      "北野未奈",
+      "毎日泊まりに来る彼氏持ちの女友達から無自覚に誘惑され…",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱住處靠近公司，女同事美奈經常來喝酒並過夜；她已有男友。",
+      "supports": "頻繁借宿與既有伴侶關係構成本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-507 來源簡介設定為女上司與下屬出差，交通受阻後住進同一間房。",
+      "supports": "兩作可比較平級同事的反覆借宿與上下級的單次出差情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026 年 12 月 29 日、配信開始日 2026 年 12 月 25 日，配信版片長 161 分鐘。",
+      "supports": "日期依類型分列，片長只歸於配信版。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的章節、節奏、演出或成片品質。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未依番號或系列名稱指定前作、後作。",
+    "未推測 DVD 版片長、FANZA 評價或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

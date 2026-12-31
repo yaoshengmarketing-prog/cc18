@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "DASS-737",
+  "generated_at": "2026-12-12T15:10:14.673Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DASS-737.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "惡即拔",
+    "premise": "作品以「惡即拔」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「惡即拔」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "惡即拔",
+      "倉本蓳"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由倉本蓳演出的奇想題材，本作與 HMN-775 的故事起點有何不同，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dass737",
+      "supports": "核對本作的官方日文標題、演員署名、發售日、DVD 版片長、導演及系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對本作的配信開始日、配信版片長與廠牌資料。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9YfRsM4pDfo&cat=19",
+      "supports": "來源檔記錄本作的魔法之國與阻止崩壞設定；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vzW_n73P_2q&cat=19",
+      "supports": "已提供的 HMN-775 來源快照記錄買錯型號的機器人設定；本次未另開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從魔法之國因人類惡意面臨崩壞的任務，辨認本作的奇想設定。",
+    "比較本作的受派遣任務與 HMN-775 的買錯機器人設定，協助同演員作品選片。",
+    "惡即拔的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以阻止魔法之國崩壞的任務帶出倉本蓳飾演的魔法少女；想找由外部危機推動的奇想設定，可優先看本作的公開資料。HMN-775 則從個人購買機器人的錯誤訂單出發，選片重點是人與機器人的關係。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "倉本蓳",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "惡即拔",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "DASS-737 倉本蓳｜魔法少女對抗惡意的任務設定",
+  "display_short_title": "魔法少女與崩壞危機",
+  "title": "奇想題材從拯救世界開始，還是從買錯機器人開始？",
+  "seo_title": "DASS-737 倉本蓳｜魔法少女任務設定選片評析",
+  "social_title": "倉本蓳的魔法少女任務如何選？｜DASS-737",
+  "short_review": "來源簡介以魔法之國面臨崩壞、使者選中倉本蓳飾演的角色為起點。與同演員的機器人題材相比，本作更適合想先看明確外部任務的讀者；實際呈現方式尚無觀影資料可判斷。",
+  "editorial_angle": "用故事起點比較同演員的兩種奇想題材：一邊是阻止魔法之國崩壞，一邊是買錯機器人後建立關係。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記錄魔法之國因人類惡意增加而面臨崩壞，使者選中倉本蓳飾演的魔法少女。",
+      "supports": "本作的選片線索是帶有外部危機的任務設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-775 的已提供來源快照以買錯型號的機器人，以及購買者與機器人的關係為故事起點。",
+      "supports": "兩部雖同由倉本蓳演出且都採奇想設定，人物處境與選片方向不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開前端資料分別記錄 DVD 與配信版本資訊。",
+      "supports": "發售日、配信開始日及兩種版本片長須分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為官方配信開始日。",
+    "未推定官方系列、前後作、影片章節或 FANZA 評價。",
+    "未根據宣傳文字推論影片品質、演出表現或實際觀看節奏。"
+  ],
+  "decision_guide": {
+    "thesis": "想找由魔法世界危機推動的角色任務，可先查本作；想看購買錯誤如何展開人與機器人的關係，可比較 HMN-775。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以魔法之國面臨崩壞及使者選中角色作為故事起點。",
+      "同演員的 HMN-775 以買錯機器人作為故事起點。"
+    ],
+    "audience_for": [
+      "偏好魔法少女角色接下阻止世界崩壞任務的奇想題材讀者。",
+      "想按故事起點比較倉本蓳不同作品的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找購買機器人後發展雙方關係設定的讀者；HMN-775 的公開簡介更直接對應這項需求。",
+      "需要官方章節表或既有觀眾評價才能決定的讀者；本次資料尚無這兩項紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 HMN-775 的奇想設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "魔法少女的任務從哪裡開始",
+      "body": "DASS-737 由ダスッ！推出，倉本蓳演出；片商官方日文署名為倉本すみれ。來源簡介說，魔法之國因人類惡意增加而面臨崩壞，為了阻止危機，從仙境派來的使者選中了她飾演的魔法少女。片商核對到的日文標題也以魔法少女對付不良人為題。這些公開文字足以指出故事的任務起點，卻沒有提供可據以描述實際場面、台詞或情節順序的章節表。選片時可先問自己：想看的是否是角色被賦予任務、面對外部危機的奇想設定？若是，本作的公開前提相當明確。"
+    },
+    {
+      "heading": "與同演員奇想題材怎麼選",
+      "body": "本站已有[HMN-775 評析](/works/hmn-775/)；其來源快照從一名購買者買錯機器人型號開始，後續關注購買者與機器人的關係。本作的起點則是魔法之國的危機，以及使者選中倉本蓳飾演的角色。兩者共同點是採用現實之外的角色設定，差別在推動故事的問題：想看角色承接阻止崩壞的任務，可先查本作；想看個人購買失誤引出的機器人關係，可先查 HMN-775。這只是公開設定的比較，不能據此判定哪部成片更精彩。\n本站另有以接吻互動為線索的[HMN-072](/works/hmn-072/)與[MUDR-289](/works/mudr-289/)、以婚後壓力為起點的[SOAV-107](/works/soav-107/)，以及以家庭關係衝突為起點的[MUDR-348](/works/mudr-348/)。這些已發布評析可幫助讀者按題材篩選，不應因同一演員出演就視為相同故事。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本站來源檔日期為 2025 年 12 月 5 日，來源檔日期類型尚未核實。ダスッ！[官方作品頁](https://dasdas.jp/works/detail/dass737)列官方發售日為 2025 年 12 月 9 日；FANZA 公開前端資料列官方配信開始日為 2025 年 12 月 5 日。後兩項各有明確類型，不能因來源檔日期與配信開始日相同，就把來源檔日期改稱配信開始日。\nDVD 版 150 分鐘，資料來自片商官方作品頁。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dass00737)對應的配信版為 155 分鐘，資料由 FANZA 公開前端核對。\n兩版紀錄相差 5 分鐘；公開資料尚無紀錄可解釋差異原因。片商列導演為コスモアタック渡辺；系列為官方頁未列，前後作尚無紀錄。官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。官方女優頁列於[ダスッ！人物資料](https://dasdas.jp/actress/detail/810406)；官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "適合的讀者與正版資料",
+      "body": "若偏好魔法少女受選中、以阻止世界崩壞為目標的成人奇想設定，本作的簡介提供了清楚的選片理由。若偏好機器人與購買者之間的關係變化，同演員的 HMN-775 更貼近該需求。需要按實際情節段落或觀眾評價選片的人，目前仍缺少可核對的章節與評價資料。\n正版資料可查[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dass737)與[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dass00737)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dass737/)的網址取自片商官方作品頁的購買連結，本次沒有打開該 DVD 頁，也沒有引用其其他欄位。本站[來源作品頁](https://cc18.tv/player.php?uuid=9YfRsM4pDfo&cat=19)用於追溯來源檔，並非片商官網。上述官方欄位與來源快照於 2026 年 12 月 12 日核對；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：兩個片長數字哪個對應配信？答：配信版記錄為 155 分鐘，DVD 版記錄為 150 分鐘；兩者是不同版本，差異原因尚無紀錄。\n問：來源檔日期與官方配信開始日相同，能當作同一欄位嗎？答：不能。兩者都記錄 2025 年 12 月 5 日，但來源檔日期類型尚未核實；官方發售日另為 2025 年 12 月 9 日。\n問：有官方章節表或 FANZA 評價可參考嗎？答：官方章節表、FANZA 評價分數與評論目前均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7777b1ebac729985e2daa574854f6e1a778f54f4815471d183914426c0f01ee3",
+    "response_sha256": "da637d5f28e8a12eeaada725a122e8d8f2cab010b37ea0c26a2859d8e7110e6c",
+    "research_input_sha256": "174a7ab3891c19767fa7b7fecf681e99b4f15ecec7be4b554bd4734239cd2d81",
+    "official_facts_sha256": "7773f2c663c3938221fa8b5775a01d8c34edf2d5f387eafde97f24a6457a3d0f",
+    "official_listings_sha256": "a0d7abd2a1fa7cc5b62821b14980b6f31b2de79a71ce714b4e68c0b5bea3a284",
+    "related_source_ids": [
+      "HMN-072",
+      "SOAV-107",
+      "MUDR-289",
+      "MUDR-348",
+      "HMN-632",
+      "HMN-775"
+    ]
+  }
+}

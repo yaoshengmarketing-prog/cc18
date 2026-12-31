@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-745",
+  "review_sha256": "07322e775289849f749bc6f3066415d3133eeb1e13dfd63ab54b64c265a96fe8",
+  "selected_thesis": "來源簡介提出以創立社團的遊戲接近女性的情境，搭訕與大學生標籤可輔助辨認；官方系列欄未列，現有資料不足以延伸出系列情節或同演員作品比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較來源簡介與分類標籤各自能回答的選片問題，並交代官方系列與人物資料的界線。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "企劃片",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到創立社團的遊戲，來源標籤列搭訕及女大學生。",
+      "supports": "可描述公開設定與分類線索；標籤沒有提供完整情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列，導演及出演者日文署名尚無紀錄。",
+      "supports": "不建立系列、前後作或已核實的演員身分關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 資料記錄官方配信開始日為 2026-11-21、配信版片長為 38 分鐘。",
+      "supports": "可標明日期類型及片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題「花鈴」、簡介中的「花凜」或官方日文作品題名「かりんちゃん」認定為已核實的演員姓名。",
+    "未推測官方發售日、導演、前後作、DVD 資料、影片章節或實際演出。",
+    "未把來源標籤當作已觀看內容，也未推論影片品質或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

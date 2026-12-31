@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "ABF-398",
-  "checked_at": "2026-11-27T11:22:34.348Z",
-  "review_sha256": "b4969643d6cb28cf6ba9fd8bdd3c795b3646cf9d8fe2a9346a1cd89eeaa11e25",
+  "checked_at": "2026-12-18T08:27:31.903Z",
+  "review_sha256": "a3c7e2750f847b0af6298095d6180606fef45c955bfc1b731c4c2ff46b7f1cf7",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -12,6 +12,7 @@
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
@@ -29,12 +30,16 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

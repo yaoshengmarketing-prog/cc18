@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-061",
+  "generated_at": "2026-12-24T16:48:12.731Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/CAWB-061.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "保險套用完了",
+    "premise": "作品以「保險套用完了」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「保險套用完了」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "保險套用完了",
+      "本間亞紗美",
+      "中出",
+      "巨乳"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女",
+      "OL"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "只看「職場同事」標籤，能否看出本作真正影響選片的人物關係？",
+  "research_sources": [
+    {
+      "url": "https://kawaiikawaii.jp/works/detail/CAWB061",
+      "supports": "核對片商、演員署名、官方發售日、DVD 版片長、導演、系列與官方購買連結。"
+    },
+    {
+      "url": "https://kawaiikawaii.jp/actress/detail/868377",
+      "supports": "核對本間あさ美的片商人物頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=faT6yb5nadj&cat=19",
+      "supports": "對應本站來源檔中的標題、簡介、標籤與日期；此頁不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "從末班車錯過後的借宿邀請，看職場關係如何轉成婚外關係設定。",
+    "分清官方發售日、配信開始日與來源檔日期，按版本核對片長。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "「職場同事」只標出人物的工作關係；本作更具體的選片線索，是已婚上司錯過末班車後，接受後輩女職員邀請到她家過夜。婚姻與臨時借宿形成的越界，才是公開簡介的情節重心。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "本間あさ美",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "保險套用完了",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "チラつく妻の存在が吹き飛ぶほど一晩中モウレツにハメ狂った…",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "CAWB-061 本間あさ美｜末班車後的職場越界",
+  "display_short_title": "本間あさ美｜末班車後的借宿邀請",
+  "title": "一場借宿邀請，如何改變職場同事的關係",
+  "seo_title": "CAWB-061 本間あさ美｜末班車後的職場關係選片評析",
+  "social_title": "CAWB-061｜本間あさ美與末班車後的借宿設定",
+  "short_review": "本作以已婚上司、後輩女職員與錯過末班車後的借宿邀請為起點。若想按明確的人物關係挑片，婚姻界線比單看職場標籤更有辨識力。",
+  "editorial_angle": "以公開簡介中的已婚身分和借宿轉折，解釋本作與一般職場同事題材的選片差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明男主角已有妻子，因加班錯過末班車，接受後輩女職員到她家過夜的邀請。",
+      "supports": "人物關係與借宿轉折是本作的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤含職場身分，但簡介另交代婚姻、末班車與借宿情境。",
+      "supports": "單看標籤不足以辨識具體設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開前端資料分別提供官方發售日及配信開始日，並列出各自版本片長。",
+      "supports": "日期與片長須依類型和版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的中文譯名當作已核准的演員主名。",
+    "不推定同系列前後作或本站尚未找到的同演員作品。",
+    "不推論實際演出、影片節奏、畫面內容或觀眾口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看婚姻界線與職場上下級關係交錯的讀者，可從本作的公開設定判斷；若只想找沒有婚外關係的同事題材，這部不符合該條件。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以加班、錯過末班車和借宿邀請串起人物關係。",
+      "男主角已有妻子，後輩女職員的邀請使婚姻界線成為設定重點。"
+    ],
+    "audience_for": [
+      "想看已婚上司與後輩女職員之間，因臨時借宿而越過職場界線的設定讀者。",
+      "挑片時重視人物原有關係與事件起點，而不只依職業標籤篩選的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開婚外關係題材的讀者；公開簡介明確寫出男主角已有妻子。",
+      "需要先查到官方章節表或 FANZA 評價再選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "職場標籤之外，本作有什麼具體設定？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長是否不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從職場標籤看不出的借宿轉折",
+      "body": "CAWB-061 由本間あさ美演出，片商為 kawaii。來源簡介的起點是已婚上司與後輩女職員一起加班；男主角錯過末班車後，接受對方到她家過夜的邀請。只看「職場同事」一類的標籤，能知道兩人如何相識，卻看不出婚姻與臨時借宿帶來的關係界線。想選明確帶有婚外關係設定的作品，這個前提比外觀或職業標籤更有用；想避開該題材的讀者，也能據此排除。簡介後續圍繞兩人在屋內的親密關係，以及妻子仍在男主角生活中的設定展開。這些是公開文案所述的情節，不據此推論成片品質。"
+    },
+    {
+      "heading": "人物、系列與站內對照",
+      "body": "本站目前沒有已核准可用於此篇的繁中人物主名，因此沿用來源人物關係中的本間あさ美；片商官方日文署名也是本間あさ美。官方作品頁列導演ラムチョップ，系列為「チラつく妻の存在が吹き飛ぶほど一晩中モウレツにハメ狂った…」，標籤／レーベル為 kawaii*。系列名稱是資料欄位，並非本作日文原題。可核對的前作、後作尚無紀錄，不能用品番推定順序。程式掃描後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可供比較的站內作品連結。同演員作品的具體設定差異尚無紀錄；本篇的取捨只根據本作簡介與資料欄位。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "三種日期與兩種版本",
+      "body": "kawaii 官方作品頁列官方發售日為 2026 年 12 月 1 日。FANZA 公開前端資料列官方配信開始日為 2026 年 11 月 27 日。本站來源檔日期原值也是 2026 年 11 月 27 日，但來源檔日期類型尚未核實；即使與官方配信開始日同日，兩筆仍須各自保留。片商資料的 DVD 品番為 CAWB061，FANZA 品番為 cawb00061。\nDVD 版片長為 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=cawb00061)所對應的配信版片長為 120 分鐘。兩版紀錄的片長相同，不能因此把其中一版的資料改稱另一版。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查 [kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB061)、[kawaii 官方女優頁](https://kawaiikawaii.jp/actress/detail/868377)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=cawb00061)。片商作品頁另列 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cawb061/)作為購買連結；本次未打開該 DVD 頁，不引用其餘欄位。[本站來源頁](https://cc18.tv/player.php?uuid=faT6yb5nadj&cat=19)供核對來源檔，並非片商官網。官方資料本次核對日為 2026 年 12 月 25 日。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此無法按評價或章節挑選。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n官方發售日是 2026 年 12 月 1 日，官方配信開始日是 2026 年 11 月 27 日；本站來源檔日期也寫 2026 年 11 月 27 日，但來源檔日期類型尚未核實，不能將它改稱官方配信開始日。\n\n### DVD 與配信版片長有差嗎？\nDVD 版片長為 120 分鐘。\n配信版片長為 120 分鐘。兩版紀錄相同，選購時仍應核對商品版本。\n\n### 能和本間あさ美在本站的其他作品比較嗎？\n目前本站沒有其他已發布的同演員評析頁。若想先靠讀者評價或官方章節表比較，這兩項資料也尚無紀錄；目前較可靠的選片依據是本作公開簡介中的職場關係、借宿轉折與婚姻設定。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "eb5532b008fe38d03885f1243974e0dd8182734a50407ce3b3c58f9d5116346a",
+    "response_sha256": "8cc2fd240ad1e98ee7c97280303aa85d15102ed88241510e58193df8556a84a9",
+    "research_input_sha256": "a7c75744d80753eb1672e25f61d4a707b1be7b9a1c8f0b55936404503b2235a1",
+    "official_facts_sha256": "d9b2b8b0e292544d852cffe727a6cc1f7b5b08e26545690cad949e1dfdff8c34",
+    "official_listings_sha256": "3e97aed3574d052edb569285ea41bcc2a365b173ac7779b957418d6e05780d06",
+    "related_source_ids": []
+  }
+}

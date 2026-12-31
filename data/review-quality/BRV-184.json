@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "BRV-184",
+  "review_sha256": "beebcbc5edd40c13614c376f103337e70277be40b8bc5b181a8c84c06ecbb0c1",
+  "selected_thesis": "來源簡介以四位人物不同的介紹重點組成企劃；讀者可以據此選擇是否想看多人物設定，但不能把文案當成實際呈現的評價。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "ヘンタイ女紹介チャンネル",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ヘンタイ女紹介チャンネル",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以來源簡介中的四人設定作選片依據，並清楚區分來源分類與未核實的官方欄位。",
+    "source_keywords": [
+      "ヘンタイ女紹介チャンネル",
+      "素人企劃",
+      "角色扮演",
+      "紀錄片形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "隨附來源檔的簡介分別介紹四位人物，著重初始反應、性格及外在形象與設定的反差。",
+      "supports": "本作可按四人介紹企劃解讀；各段文案提供不同的事前選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-11-09；已核對的官方資料沒有發售日、配信開始日或片長。",
+      "supports": "來源檔日期須保留原值及未核實狀態，不得改稱官方日期或推定版本片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔列有系列分類「ヘンタイ女紹介チャンネル」，官方系列資料尚無紀錄；本站同演員已發布評析掃描結果為空。",
+      "supports": "可以交代來源分類，但不能確認官方系列、前後作或建立同演員作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介中的宣傳描述寫成已觀看的畫面、聲音或演出評價。",
+    "未將來源標題的「＃7」推定為已核實的官方集數或前後作順序。",
+    "未補寫演員正式署名、片商、官方日期、版本片長、導演、評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

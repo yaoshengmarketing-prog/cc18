@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-891",
+  "generated_at": "2026-12-15T07:46:03.857Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-891.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "Himari",
+    "premise": "作品以「Himari」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「Himari」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "Himari",
+      "中出",
+      "空姐"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由 himari 演出，MIDA-891 與本站已發布的 MIDA-819，公開資料顯示的企劃重點有何不同，讀者該怎麼選？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA891",
+      "supports": "本作的官方發售日、DVD 版片長、導演與 MOODYZ DIVA 標示；官方頁未列系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本作的官方配信開始日與配信版片長，已於 2026-12-15 透過公開前端資料核對。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=bI8n3jevw2y&cat=19",
+      "supports": "本站來源檔保存的航空服務設定、演員關係與日期原值；該日期的類型尚未核實。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=8vBSc10mkdb&cat=19",
+      "supports": "MIDA-819 來源簡介以兩名導演、單一身體主題的多種變化為企劃重點，供同演員作品比較。"
+    }
+  ],
+  "angle_candidates": [
+    "從長途飛行的航空服務角色設定，辨認本作的選片重點。",
+    "比較 himari 的航空服務情境企劃與雙導演主題企劃。",
+    "空服員設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "MIDA-891 的公開設定圍繞長途飛行中的空姐服務；本站同演員的 MIDA-819 則以兩名導演和單一身體主題的多種變化為重點。兩者適合依想看的情境或企劃形式選擇。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "himari",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "Himari",
+      "source_field": "title"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "setting",
+      "value": "空服員設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "himari 的長途飛行航空服務企劃",
+  "display_short_title": "himari 的航空服務企劃",
+  "title": "航空服務情境與雙導演主題企劃怎麼選",
+  "seo_title": "MIDA-891｜himari 航空服務企劃選片評析",
+  "social_title": "MIDA-891｜himari 的航空服務企劃",
+  "short_review": "MIDA-891 以長途飛行中的空姐服務為公開設定；想看 himari 的多種主題變化，可對照本站的 MIDA-819。",
+  "editorial_angle": "來源簡介用長途航班、緊身制服與隨時提供服務，建立本作的角色與場合。比較 MIDA-819 時，選片差異在於航空情境與雙導演主題企劃各自被放在中心，而非對成片表現的判斷。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的來源標題、簡介與空姐、角色扮演標籤都指向長途飛行中的航空服務設定。",
+      "supports": "以航空情境作為本作的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-819 的來源簡介列出兩名導演與單一身體主題的多種變化；本站已有該作的已發布評析。",
+      "supports": "同演員作品可依情境設定與主題企劃的差異比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列官方發售日、DVD 版片長、導演與廠牌標示；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "將不同類型的日期與不同版本的片長分別標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案中的服務次數當成已核實的影片分段或觀看紀錄。",
+    "未推測演員表現、影像聲音、影片節奏或作品口碑。",
+    "未依番號或相近題材推定官方系列及前後作。"
+  ],
+  "decision_guide": {
+    "thesis": "想按長途飛行與空姐服務的角色場合選片，可先看 MIDA-891；想按雙導演、單一主題的多種變化選片，可對照 MIDA-819。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以長途航班和空姐服務建立本作的角色場合。",
+      "MIDA-819 的來源簡介以兩名導演及同一主題的多種變化建立企劃重點。"
+    ],
+    "audience_for": [
+      "偏好有明確職業角色與長途飛行場合設定，並想先依公開簡介挑選 himari 作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "主要想找雙導演圍繞單一身體主題安排多種變化的讀者；本站的 MIDA-819 更直接對應這項需求。",
+      "必須先知道官方評價或逐段章節安排才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 MIDA-819 的公開設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版片長是否相同？",
+      "目前能否查到官方評價及章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "長途飛行是這部作品的選片線索",
+      "body": "MIDA-891 是 MOODYZ 收錄 himari 的作品；MOODYZ 官方日文演員署名為 Himari。本站來源簡介把長途航班、穿緊身制服的空姐，以及飛行途中提供服務，組成一個持續的航空情境。來源標籤中的「空姐」與「角色扮演」有助辨識題材，但簡介比標籤更清楚交代了服務與長途旅行如何連在一起。這些都是公開文案所說的設定，不能據此判斷成片品質或實際段落安排。"
+    },
+    {
+      "heading": "和 himari 的另一部本站作品怎麼選",
+      "body": "本站目前掃描到另一篇已發布的同演員評析：[MIDA-819](/works/mida-819/)。該作來源簡介將兩名導演與單一身體主題的多種變化放在中心；本作來源則以空姐身分和長途飛行場合串起宣傳設定。想先選明確的職業角色與旅行情境，可看本作；想先選圍繞一個主題展開多種變化的企劃，可查 MIDA-819。這是兩份公開簡介的重點差異，不表示其中一部的實際內容較豐富。"
+    },
+    {
+      "heading": "版本、日期與官方欄位",
+      "body": "MOODYZ 官方作品頁列官方發售日為 2026-12-15、導演為トレンディ山口，標籤／レーベル為 MOODYZ DIVA；官方頁未列系列。FANZA 公開前端資料列官方配信開始日為 2026-12-11。本站來源檔日期原值也是 2026-12-11，但來源檔日期類型尚未核實，須與官方配信開始日各自保留。官方系列既未列出，本次也沒有可核對的前後作紀錄。\nMOODYZ 官方作品頁列 DVD 版 140 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00891)所對應的配信版為 140 分鐘。兩版紀錄的片長相同，無版本片長差額；這不代表已核對兩版的內容是否完全相同。DVD 品番為 MIDA891，FANZA 品番為 mida00891。"
+    },
+    {
+      "heading": "適合誰，以及目前查不到什麼",
+      "body": "偏好先按空姐角色、航空服務與長途旅行場合挑選作品的讀者，可由本作的公開簡介判斷題材是否合意。若選片時更在意雙導演與單一主題的多種變化，MIDA-819 的來源設定較符合需求。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此不能提供口碑判斷，也不將宣傳文案拆成影片章節。女優官方 X 尚無紀錄；本作是否另有官方前作或後作，也尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "本作的正版資料可查[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA891)、[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/838922)及[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00891)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida891/)的網址來自片商官方作品頁的購買連結，本次未打開該 DVD 頁，本文沒有引用其中的其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=bI8n3jevw2y&cat=19)供核對來源檔，並非片商官網。官方作品與女優頁，以及 FANZA 公開前端資料的本次核對日為 2026-12-15；本站來源檔的日期與設定依所提供紀錄整理。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：來源檔日期與配信開始日同一天，能當成同一欄嗎？答：不能。官方配信開始日已由 FANZA 公開前端資料核對，來源檔日期類型尚未核實，兩項各自保留。\n問：DVD 與配信版的片長不同嗎？答：MOODYZ 的 DVD 版紀錄與 FANZA 的配信版紀錄數值相同；資料沒有說明兩版內容是否完全一致。\n問：能先參考評價或章節挑選嗎？答：FANZA 評價分數、評論與官方章節表目前都尚無紀錄，可先按公開設定及同演員作品的企劃差異篩選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "fcc125677acf5ab76398f345fa8268e61bfd26f04f9bc61778a22e4c89df96af",
+    "response_sha256": "84517af46b9142c46c0ffda719698d1f09232ab5b175f33be54c74c499928a6e",
+    "research_input_sha256": "29c47badcf11b06aa94d49fdf03e212477289e614930a82f72d486677088c648",
+    "official_facts_sha256": "6c6237e2adc7cf548c25f9ed85255ab7cbaddfdb97d93317ca5bb4c0f5d50aa7",
+    "official_listings_sha256": "523ab09ef0530a4aeb5e968068da1940cd1f215c860f711fc3000b1b26c94e24",
+    "related_source_ids": [
+      "MIDA-819"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SODAH-002",
+  "review_sha256": "ac6d1a3802811db3af8b8702efab28f4d73fb512efe5368546e17ffff8bdd9ae",
+  "selected_thesis": "本作的選片關鍵是三人各自喜歡不同對象，並試圖維持原有友誼；想看關係錯位可選本作，想看婚後秘密關係或集訓中的權力衝突則有更直接的同演員作品。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "片想いループ",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "片想いループ",
+    "editorial_judgment": "從三人的單戀方向與維持友誼的約定切入，對照同演員其他作品的人物關係。",
+    "source_keywords": [
+      "倉本蓳",
+      "片想いループ",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介交代敘事者喜歡蓳、蓳喜歡陽平、陽平喜歡敘事者。",
+      "supports": "三人心意錯位是本作可核對的核心設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫出文化祭告白受挫，以及三人試圖維持朋友關係。",
+      "supports": "選片重點包括告白後如何面對既有友誼，而不只是校園風格場景。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 官方資料分別列出發售日、配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型、版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員關聯作品快照分別記錄婚後秘密關係與集訓中的教練權力關係。",
+      "supports": "可按人物關係及題材界線比較選片，不能據此比較成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有推定片商作品頁、DVD 或 Blu-ray 版本資料。",
+    "沒有按系列名或番號推定前作、後作與固定情節。",
+    "沒有推定 FANZA 評分、評論、官方章節或影片實際呈現。",
+    "沒有把來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

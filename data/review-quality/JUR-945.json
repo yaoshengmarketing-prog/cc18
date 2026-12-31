@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "JUR-945",
+  "review_sha256": "3aa961d9718cda25b18a9fc7f6e6010586f498de56f3eeaaf85d2332e7bcfd4b",
+  "selected_thesis": "公開設定的辨識點是丈夫出軌後，玉井晴香飾演的角色與兒子的友人北山維持五年秘密關係；人物起點與關係長度，比單一題材標籤更能幫助選片。",
+  "title_basis": {
+    "performer": "玉井晴香",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "玉井晴香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "沉溺於中出情事的我",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "與兒子朋友5年之間持續著砲友關係。",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "玉井晴香",
+    "presentation_feature": "沉溺於中出情事的我",
+    "editorial_judgment": "比較題材標籤與公開簡介能提供的資訊：標籤指出婚外關係，簡介則交代關係如何開始、對象是誰，以及秘密持續了多久。",
+    "source_keywords": [
+      "玉井晴香",
+      "沉溺於中出情事的我",
+      "與兒子朋友5年之間持續著砲友關係。",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介交代丈夫出軌、北山告白及其後維持五年的秘密關係。",
+      "supports": "以人物關係的起點和持續時間作為選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「不倫」「人妻・主婦」，官方資料另列系列名稱。",
+      "supports": "標籤能指出題材類型，但簡介提供更具體的人物設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期依類型、片長依版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有把來源檔日期改稱為官方配信開始日。",
+    "沒有推定系列前後作、影片章節、實際演出或兩種版本的內容差異。",
+    "沒有補寫 FANZA 評分、評論、同演員站內作品或未核對的官方簡介細節。",
+    "缺少同版本官方樣品圖，未評斷封面與影片畫面的相似度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

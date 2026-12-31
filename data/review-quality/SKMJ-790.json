@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-790",
+  "review_sha256": "c2782c3119ffa18b917986dd6d1821b95fbb5b595c12765920df9f32a8c6766a",
+  "selected_thesis": "「女大學生」只標出角色身分；來源簡介與官方系列名稱共同指出，在住處協助一名受性健康困擾男性的企劃起點。偏好明確情境的讀者可據此選片，但現有資料不足以比較演員或判斷實際呈現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "能不能請妳在妳家幫幫我",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "「あなたの自宅で早漏に悩む童貞君の暴発改善のお手伝いしてくれ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "能不能請妳在妳家幫幫我",
+    "presentation_feature": "「あなたの自宅で早漏に悩む童貞君の暴発改善のお手伝いしてくれ",
+    "editorial_judgment": "比較角色身分標籤與公開簡介中的具體情境，讓讀者依企劃起點選片；日期和片長則按各自類型及版本核對。",
+    "source_keywords": [
+      "能不能請妳在妳家幫幫我",
+      "「あなたの自宅で早漏に悩む童貞君の暴発改善のお手伝いしてくれ",
+      "素人企劃",
+      "企劃片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔標籤列「女大學生」，簡介則將協助男性困擾的情境設在女性大學生自己的住處。",
+      "supports": "角色身分標籤不足以概括本作的居家協助設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列赤面女子、導演 XYZ，以及與居家協助設定相符的官方系列名稱。",
+      "supports": "可核對片商、導演與系列，但不能由系列名稱推定影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、官方配信開始日及配信版片長；來源檔另有同日日期。",
+      "supports": "三種日期紀錄須分別標示，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與已核對的官方演員欄均無署名，本站同演員已發布評析的掃描結果為空。",
+      "supports": "目前不能作具名演員比較，也沒有可列的同演員本站評析連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的描述當成演員姓名或人物經歷。",
+    "未推定前後作、章節安排、實際畫面或演出品質。",
+    "未將來源檔日期改稱官方配信開始日。",
+    "未補寫 DVD 版片長、商品連結或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

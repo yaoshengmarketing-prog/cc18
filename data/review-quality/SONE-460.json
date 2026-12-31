@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SONE-460",
+  "review_sha256": "1fdff53173ab0c65ef41c7c973c7e14b765bed5905f5b18492963224ea350e46",
+  "selected_thesis": "本作的辨識點是妹妹已將照顧哥哥視為日常，卻開始面對自己的未來；想看家庭責任與去留選擇的讀者，可與淺野心其他從相遇或職場事件開始的作品分開挑選。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "沉溺在性欲的哥哥",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "沉溺在性欲的哥哥",
+    "editorial_judgment": "以家庭照顧關係中的去留問題，對照同演員其他作品的人物起點。",
+    "source_keywords": [
+      "淺野心",
+      "沉溺在性欲的哥哥",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以妹妹照顧哥哥的日常及是否繼續照顧的猶豫為主軸。",
+      "supports": "本作可依既有家庭關係與去留選擇辨識，不必只靠內容標籤挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-029 的來源簡介從租片結帳時遇見店員開始；SNOS-506 從主管與部下出差時的住宿安排開始。",
+      "supports": "三部作品的人物關係起點不同，可供偏好家庭、偶遇或職場設定的讀者取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別記錄不同日期類型及版本片長。",
+      "supports": "選購時須分別核對官方發售、配信開始、來源檔日期，以及 DVD 與配信版資料。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的稱呼或宣傳語當作淺野心的個人經歷。",
+    "未推定官方系列、前作、後作、影片章節或版本內容差異。",
+    "官方封面與同版本獨立樣品圖的對照資料尚無紀錄，未評斷封面還原度。",
+    "未依公開文案推論實際演出、影像、聲音或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

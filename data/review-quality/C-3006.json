@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "C-3006",
+  "review_sha256": "1b895a1e8dacb859dde1165cd37f3fa8140365b4cbec27ce27b25c8a7aaf7787",
+  "selected_thesis": "目前可核對的選片線索是暗處情境與系列精選標示；標題中的［001-003］不足以證明章節安排或各部收錄內容。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "ほの暗い性と恍惚",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ほの暗い性と恍惚",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "釐清系列精選標示能回答什麼選片問題，以及哪些收錄細節仍無資料可核對。",
+    "source_keywords": [
+      "ほの暗い性と恍惚",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列出ゴーゴーズ、系列「ほの暗い性と恍惚」及標籤／レーベル「CORE（ゴーゴーズ）」。",
+      "supports": "本作的片商與系列身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題含「薄暗い場所」與「THE BEST［001-003］」；本站來源標籤含「合輯、精選」及「制服」。",
+      "supports": "暗處情境與精選形式是事前可辨認的線索；標題及標籤未提供章節或具體人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-09-25、官方配信開始日 2026-12-25、配信版片長 200 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-12-25，日期類型尚未核實；演員關係與已發布的同演員評析掃描結果均為空。",
+      "supports": "來源檔日期不能改稱官方配信日期，也無從建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把［001-003］解讀為已核實的三部完整作品或官方章節表。",
+    "不推測演員、導演、前後作及各段實際內容。",
+    "不以宣傳標題或標籤評斷成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

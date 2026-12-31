@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "START-647",
+  "review_sha256": "6f1e4d52d90f817d5ab12308d3be155d89a1f5a74fbb4be255d2ab37324599c5",
+  "selected_thesis": "START-647 的公開主軸是一宮留衣的 SODSTAR 畢業企劃；START-601 則以大學選美、利益交換與社群傳播後果建立劇情，兩者適合不同的選片需求。",
+  "title_basis": {
+    "performer": "一宮留衣",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "一宮留衣",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "SODSTAR畢業",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "一宮留衣",
+    "presentation_feature": "SODSTAR畢業",
+    "editorial_judgment": "以畢業企劃對照同演員的選美劇情，說明公開設定如何影響選片。",
+    "source_keywords": [
+      "一宮留衣",
+      "SODSTAR畢業",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的 SODSTAR 畢業定位",
+      "supports": "SOD 官方原題與本站來源簡介均以畢業作為本作主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的設定差異",
+      "supports": "本站提供的 START-601 來源快照以大學選美、利益交換及社群傳播後果為劇情起點；本作來源簡介集中於畢業企劃。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本資料",
+      "supports": "SOD 官方作品頁及已核對的 FANZA 公開資料分別支持出品日、發售日、配信開始日與各版本片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介對一宮留衣經歷與表現的宣傳說法寫成已核實的人物經歷或觀影評語。",
+    "未依品番推定前後作，也未推定官方系列或影片章節。",
+    "未補寫 FANZA 評分、評論、DVD 資料或影片中的畫面與聲音。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}

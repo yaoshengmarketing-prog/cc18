@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-716",
+  "review_sha256": "a0553574c89e1c786a6e0e4ce6d5ca323bfc19362c6e5022b61cebdc73ab0fd0",
+  "selected_thesis": "本作的選片線索是大槻響與逢澤美優首次共演、共同主導的雙人企劃；想看婚禮前的關係衝突或熟識對象的邀約設定，站內另有更直接的同演員作品。",
+  "title_basis": {
+    "performer": "大槻響、逢澤美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "大槻響",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "蛇舌螺旋M性感",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "逢澤美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "大槻響",
+    "presentation_feature": "蛇舌螺旋M性感",
+    "editorial_judgment": "以兩位演員共同主導互動的設定，對照同演員作品中由婚禮身分或既有人物關係推動的情境。",
+    "source_keywords": [
+      "大槻響",
+      "蛇舌螺旋M性感",
+      "逢澤美優",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介稱大槻響與逢澤美優首次共演，並以兩人共同主導的互動為主軸。",
+      "supports": "本作的雙人企劃切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRPM-001 的來源快照設定兩位婚禮策劃師與新郎在婚禮前互動。",
+      "supports": "比較本作與婚禮身分題材的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SQTE-732 的來源快照設定兩位演員邀來熟識對象。",
+      "supports": "比較兩部雙人企劃的人物關係起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品資料與 FANZA 公開前端資料分別記錄 DVD、配信版的日期及片長。",
+      "supports": "分開說明版本資訊，不混用日期與分鐘數。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳語當成影片品質或實際演出評價。",
+    "未推定導演、官方系列、前後作、章節安排或 FANZA 評分。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未描述未觀看的畫面、聲音或台詞。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

@@ -1,24 +1,116 @@
 {
   "schema_version": 1,
   "id": "DVMM-445",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-21",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "DEEP’S",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=dvmm00445",
+    "checked_at": "2026-12-21"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=dvmm00445",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-21",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "DEEP'S 官方作品頁",
+      "url": "https://deeps.net/item/detail.php?dvmm-445",
+      "checked_at": "2026-12-21",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "http://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dvmm445/deeps-001",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "listed_on": "https://deeps.net/item/detail.php?dvmm-445",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=tcml2ghQ946&cat=19",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "dvmm00445",
-    "distribution_start": "2026-09-11",
-    "official_release": "2026-09-15",
-    "minutes": 157,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=dvmm00445",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-21"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-21"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "FJIN-171",
+      "title": "FJIN-171 天馬唯｜天馬唯與清潔代行的舊識重逢",
+      "path": "/works/fjin-171/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MDBK-429",
+      "title": "MDBK-429｜三位貓咪扮裝者的居家企劃",
+      "path": "/works/mdbk-429/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MILK-318",
+      "title": "從伴侶與職場關係，挑選天馬唯作品",
+      "path": "/works/milk-318/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NACT-225",
+      "title": "從前後輩關係看新居受困設定",
+      "path": "/works/nact-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NGOD-371",
+      "title": "從清潔工作中的重逢，看兩種不同的衝突起點",
+      "path": "/works/ngod-371/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "OTIN-029",
+      "title": "從前部下設定看天馬唯的職場關係作品",
+      "path": "/works/otin-029/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-21"
   }
 }

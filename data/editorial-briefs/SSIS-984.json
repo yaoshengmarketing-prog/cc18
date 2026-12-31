@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-984",
+  "generated_at": "2026-12-13T14:09:49.988Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SSIS-984.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "河北彩花",
+    "premise": "作品以「河北彩花」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「河北彩花」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "河北彩花",
+      "口交",
+      "顏射",
+      "角色扮演"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交",
+      "顏射"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由河北彩花演出的本站作品中，哪一部較適合想從主觀視點與角色扮演設定選片的讀者？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SSIS984",
+      "supports": "核對日文原題、演員、官方發售日、DVD 與 Blu-ray 版本片長、導演及系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對配信開始日、配信版片長與廠牌標示。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=kgt9iHw3_di&cat=19",
+      "supports": "使用已提供的本站來源檔快照，核對日期原值、簡介與設定標籤；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/22486",
+      "supports": "核對官方人物頁及其列出的公開 X 帳號。"
+    }
+  ],
+  "angle_candidates": [
+    "從主觀視點與角色扮演的組合，區分本作和同演員的關係劇情。",
+    "釐清發售、配信與來源檔三種日期，以及各版本片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定集中在主觀視點、角色扮演與同居情境；想選跨越人生場合的告白或空服員女友關係設定，可對照河北彩花的其他站內評析。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "河北彩花",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "河北彩花的主觀視點角色扮演企劃",
+  "display_short_title": "河北彩花的主觀角色扮演",
+  "title": "主觀視點與角色扮演，和河北彩花其他作品怎麼選？",
+  "seo_title": "SSIS-984 河北彩花｜主觀視點角色扮演選片評析",
+  "social_title": "河北彩花的主觀視點角色扮演，和其他作品怎麼選？",
+  "short_review": "SSIS-984 以主觀視點和角色扮演構成可辨識的選片線索。來源簡介另以坦承彼此喜好、開始同居生活串起設定；若想看跨越不同人生場合的告白或空服員女友關係，可對照本站其他河北彩花作品。",
+  "editorial_angle": "以公開設定比較河北彩花作品中的視點、造型與人物關係，並分清官方日期及片長版本。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文原題及本站來源檔標籤均指向主觀視點與角色扮演。",
+      "supports": "本作可供優先按視點和造型設定選片的讀者參考。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以雙方坦承喜好及開始同居生活作為設定起點。",
+      "supports": "可將本作與以告白、職業身分或走訪企劃為起點的同演員作品區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 列官方發售日、DVD 與 Blu-ray 版本片長；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "三種日期紀錄應分開標示，所有片長均須附版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果列出四篇河北彩花已發布評析。",
+      "supports": "可提供站內比較連結，不推定這些作品屬於同一官方系列或互為前後作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源簡介所稱章節數寫成已核實的官方章節表。",
+    "未推論實際畫面、聲音、表演、觀看品質或作品口碑。",
+    "未依番號或共同演員推定官方系列及前後作。"
+  ],
+  "decision_guide": {
+    "thesis": "優先按主觀視點與角色扮演選片，可先看本作；若重點是跨場合告白、空服員女友或走訪企劃，本站另有對應的河北彩花評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "S1 日文原題與本站來源資料都指向主觀視點及角色扮演。",
+      "來源簡介以坦承喜好後開始同居生活作為設定起點。"
+    ],
+    "audience_for": [
+      "想先確認主觀視點與角色扮演是否為作品主軸的讀者。",
+      "想比較河北彩花在不同人物關係與企劃設定中如何選片的讀者。"
+    ],
+    "audience_not_for": [
+      "優先尋找跨越多個人生場合的告白設定的讀者；本站 SNOS-422 的來源簡介更貼近這項需求。",
+      "優先尋找空服員女友關係設定的讀者；本站 SNOS-377 有相應的公開簡介。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日和來源檔日期各是什麼？",
+      "DVD、Blu-ray 與配信版片長是否不同？",
+      "本站有哪些可比較的河北彩花已發布評析？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部作品的選片線索",
+      "body": "SSIS-984 由河北彩花演出，片商來源名稱為 S1 Style；S1 官方作品頁的日文署名同為河北彩花。官方日文原題與本站來源資料都指向主觀視點和角色扮演。來源簡介把雙方坦承喜好、河北彩花換上角色扮演服裝並開始同居生活，寫成企劃起點。這些資料足以回答開頭的問題：若選片時最在意視點與造型設定，本作比本站另外幾部以告白、職業身分或走訪為線索的同演員作品更直接。簡介中的親密關係是作品設定，不能據此推論實際呈現。"
+    },
+    {
+      "heading": "和河北彩花其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[SNOS-422](/works/snos-422/)的來源設定跨越不同人生場合，以告白及關係變化吸引讀者；本作則把主觀視點、角色扮演與同居設定放在前面。想按人物關係的變化挑片，可先讀前者；想按視點與造型挑片，可先查本作。[SNOS-377](/works/snos-377/)以空服員女友及雙方信任為公開設定，適合優先尋找明確職業身分與伴侶關係的讀者。[SNOS-371](/works/snos-371/)採關東走訪三人的紀錄片企劃，[OAE-293](/works/oae-293/)則以海景形象為來源宣傳重點；兩者和本作的企劃起點也不同。這些連結是同演員的站內比較，並非官方系列或前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "S1 官方作品頁列官方發售日為 2023 年 12 月 26 日；FANZA 公開前端資料列官方配信開始日為 2023 年 12 月 22 日。本站來源檔另記 2023 年 12 月 26 日，來源檔日期類型尚未核實，即使與官方發售日相同，也須保留為獨立紀錄。S1 官方作品頁列 DVD 版 180 分鐘、Blu-ray 版 180 分鐘；FANZA 公開前端資料列配信版 180 分鐘。三個版本的已核對數字相同，沒有可據此說明的版本片長差額。S1 列導演為赤井彗星；系列為官方頁未列，前後作尚無紀錄。FANZA 標示廠牌為 S1 NO.1 STYLE。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "偏好先從主觀視點和角色扮演設定縮小選擇的讀者，可以把本作放在候選名單；偏好跨場合告白或空服員女友關係的讀者，可先看上面的同演員比較。來源簡介雖提及章節數，官方章節表仍尚無紀錄，因此無法核對各段內容或順序。FANZA 評價分數與評論尚無紀錄，也無從據此判斷口碑。本站標籤可協助辨認視點和題材，不能代替官方章節資料。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期為何分開？答：官方發售日、官方配信開始日各有不同的核對來源；本站來源檔日期是另一筆原值，日期類型尚未核實。問：各版本片長有差嗎？答：已核對的 DVD、Blu-ray 與配信版片長相同，但仍須按版本分開記錄。問：能先看評分或官方章節表嗎？答：FANZA 評價分數、評論及官方章節表目前都尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與核對範圍",
+      "body": "官方欄位於 2026 年 12 月 13 日核對自 [S1 官方作品頁](https://s1s1s1.com/works/detail/SSIS984)、[S1 官方女優頁](https://s1s1s1.com/actress/detail/22486)及 FANZA 公開前端資料；人物頁列有[河北彩花的官方 X 帳號](https://x.com/Saika_Kawakita)，本文未轉述貼文。來源簡介及來源檔日期依本次提供的[本站來源檔快照](https://cc18.tv/player.php?uuid=kgt9iHw3_di&cat=19)整理。本次沒有觀看影片內容。\n[DVD 購買連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ssis984/)與[另一個實體版購買連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9ssis984/)取自 S1 官網；本次未開啟這兩個商品頁，也未引用其欄位。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ssis00984)對應配信版 180 分鐘。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ecf6b8c49e28a3aadfd1285c2f0163850c364feb81036d5adcfae67a0d975358",
+    "response_sha256": "196c6bdd4e7d153ba20bc4bf4613aba1adee4c71795cb3cce94404b77d023442",
+    "research_input_sha256": "6e24e552136e3d726e9dbee08738cec003711087c30c96f6002ea25d25a57ee8",
+    "official_facts_sha256": "f3a59274520c889eecfa33b4a474f80cb7dffcd99c309cc718a3eb64021088e5",
+    "official_listings_sha256": "3d9dde501896bc10b111406b45cd50058aa345710fa7fdbab2d2cc9971016c84",
+    "related_source_ids": [
+      "OAE-293",
+      "SNOS-422",
+      "SNOS-377",
+      "SNOS-371"
+    ]
+  }
+}

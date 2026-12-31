@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "movie_id": "WAAA-719",
+  "generated_at": "2026-12-12T19:49:28.619Z",
+  "source_snapshot_hash": "sha256:30681cf819e46aa4681544d6da83b32b7f9ddd65a26ccdce865d08fde6ee3e49",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看既有戀人因風俗店之事起衝突，可選本作；想看職場上下級或秘密關係，可先比較同演員的其他評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女友質問男友出入角色扮演風俗店為故事起點。",
+      "來源簡介列出兔女郎、貓耳與女僕等服裝設定。",
+      "官方日文題名標榜主觀視角與雙耳收音。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按既有戀人之間的衝突挑選新井里真作品的讀者。",
+      "想先從公開簡介確認服裝角色扮演設定的讀者。"
+    ],
+    "not_for": [
+      "偏好雙人女上司與職場上下級設定的讀者；WAAA-704 更切題。",
+      "偏好女友朋友介入秘密關係設定的讀者；CJOD-547 更切題。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "MKMP-758",
+      "relation_type": "same_performer",
+      "reason": "同樣由新井里真出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "新井里真"
+      ],
+      "contrast_signals": [
+        "篠田優",
+        "濱崎真緒"
+      ]
+    },
+    {
+      "movie_id": "CJOD-547",
+      "relation_type": "same_performer",
+      "reason": "同樣由新井里真出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "新井里真"
+      ],
+      "contrast_signals": [
+        "跟我的話",
+        "辣妹風格"
+      ]
+    },
+    {
+      "movie_id": "WAAA-704",
+      "relation_type": "same_performer",
+      "reason": "同樣由新井里真出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "新井里真"
+      ],
+      "contrast_signals": [
+        "釈アリス",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作和同演員其他評析的關係設定差在哪裡？",
+    "兩種片長與三筆日期各代表什麼？",
+    "目前能否查到官方評價或章節表？"
+  ]
+}

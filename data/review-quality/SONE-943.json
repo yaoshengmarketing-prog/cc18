@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "SONE-943",
+  "review_sha256": "db8df58bd88c6392d42b777c96f3c1ceec1b3a8ee9a453cfefd34839aa1c0ff0",
+  "selected_thesis": "本作公開簡介以粉絲受邀參加兩天一夜的款待合宿為起點；與淺野心其他以職場出差或家庭照顧關係推動的作品相比，選片差別在於讀者想看哪一種人物關係設定。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用粉絲合宿與職場、家庭題材的人物關係差異，幫讀者選擇淺野心作品。",
+    "source_keywords": [
+      "淺野心",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "粉絲限定兩天一夜的款待合宿",
+      "supports": "本作的選片起點是粉絲與受邀參加者的關係，文案並列出親近互動與休息兩種需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員已發布評析",
+      "supports": "本站的 SNOS-506 與 SSIS-992 以職場出差為故事前提，SONE-460 則以家庭照顧關係為前提，可比較人物關係的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本與日期資料",
+      "supports": "官方發售、配信開始及來源檔日期分屬不同紀錄；DVD、Blu-ray 與配信版各有標明版本的片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論合宿中的實際畫面、對白、演出或影片節奏。",
+    "未把相近番號或同演員作品稱為官方前後作。",
+    "未以宣傳文案推論成片品質或 FANZA 口碑。",
+    "未將來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

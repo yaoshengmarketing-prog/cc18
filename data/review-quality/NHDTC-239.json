@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-239",
+  "review_sha256": "50ccd298106ec339928c3a544c4c72bcfe4540fd77946e69f9f9a04cec336ddf",
+  "selected_thesis": "本作的辨識點是公開簡介所述的騷擾從下班巴士延伸至工作場所；讀者可據此判斷是否接受這種持續侵擾的成人劇情設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "OK娘",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "OK娘",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以巴士和便利商店的場景差異解讀故事前提，並分清官方頁與配信版的資料。",
+    "source_keywords": [
+      "OK娘",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方原題提及滿員巴士與便利商店店員，本站來源簡介另寫到騷擾延伸至工作場所。",
+      "supports": "場景轉換是本作可供選片的具體設定，但不能據此推論實際呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品頁列官方發售日、導演、系列及既有官方頁版本片長。",
+      "supports": "作品身分與官方頁版本資料可分項核對。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料應與官方頁資料分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員署名、中文顯示名及女優官方 X 尚無紀錄，因此未補寫人物姓名或帳號。",
+    "官方前後作、章節表及 FANZA 評價尚無紀錄，因此未推定系列順序、影片分段或口碑。",
+    "沒有同版本官方封面與樣品圖的核對紀錄，因此未評論畫面中的外貌或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

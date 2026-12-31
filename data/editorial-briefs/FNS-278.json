@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "FNS-278",
+  "generated_at": "2026-12-16T17:47:34.767Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FNS-278.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "明里紬",
+    "premise": "作品以「明里紬」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「明里紬」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "明里紬",
+      "明里紬"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由明里紬演出，FNS-278 與本站已發布的 FNS-257，分別以什麼人物關係作為選片線索？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開資料記錄本作的演員日文署名、日期、配信版片長、導演、片商與廠牌；核對日為 2026-12-17。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=e2nAFTZccj&cat=19",
+      "supports": "提供的本作來源檔快照記錄鄰居、掉落鑰匙與褲襪邀約的設定；本次未開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=x2cmZb8OY9Z&cat=19",
+      "supports": "提供的 FNS-257 來源快照記錄兩位遭戀人背叛的朋友關係轉變設定；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從隔壁鄰居主動設下邀約的設定，辨認本作的人物關係。",
+    "對照同演員作品中，鄰居邀約與朋友共同遭背叛這兩種不同起點。",
+    "明里紬的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以鄰居刻意掉落鑰匙、藉褲襪偏好發出邀約為設定；FNS-257 則從朋友各自遭戀人背叛後的關係變化開始。兩者的選片差別在人物關係的起點。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "明里紬",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "明里紬與隔壁鄰居的褲襪邀約",
+  "display_short_title": "隔壁鄰居的褲襪邀約",
+  "title": "從一把鑰匙開始的鄰居邀約",
+  "seo_title": "FNS-278 明里紬｜隔壁鄰居褲襪邀約選片評析",
+  "social_title": "FNS-278 明里紬｜隔壁鄰居的邀約",
+  "short_review": "來源檔把刻意掉落鑰匙寫成鄰居發起邀約的契機。若想比較明里紬在不同人物關係中的作品設定，本作與 FNS-257 有清楚的選片差異。",
+  "editorial_angle": "以鄰居刻意製造接觸的設定，對照同演員作品中朋友遭背叛後關係轉變的起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔簡介記錄鄰居刻意掉落鑰匙，並以對方的褲襪偏好發起邀約。",
+      "supports": "本作的主要選片線索是鄰居間主動製造接觸，而非單靠服裝標籤辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-257 來源快照記錄兩位原本是朋友的人各自遭戀人背叛。",
+      "supports": "同演員兩作可比較人物關係起點，供讀者按偏好的設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開資料列出官方發售日、配信開始日、配信版片長、導演及廠牌。",
+      "supports": "版本與官方欄位可分別標示；來源檔日期仍須保留其未核實的類型。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [
+    "交付自查：已對照要求檢查正文、FAQ、連結、日期與版本數字；已通讀全文並逐項核對人物、官方欄位及來源快照。最容易誤讀的五處是三種日期、配信版片長、FNS-257 的關係、官方系列狀態，以及來源頁與正版商品頁的區別，均已分開表述。本次交付僅為 JSON 稿件，無頁面預覽或上線畫面可檢查。"
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推定 DVD 或 Blu-ray 版片長、系列前後作及官方章節。",
+    "未把來源宣傳設定寫成已觀看的畫面、表演或品質評價。",
+    "未補寫 FANZA 評分、評論或女優官方 X 帳號。"
+  ],
+  "decision_guide": {
+    "thesis": "想看鄰居主動製造接觸，可先查本作；想看朋友遭背叛後的關係轉變，可查 FNS-257。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源檔以隔壁鄰居刻意掉落鑰匙作為邀約的起點。",
+      "來源標籤列有褲襪，但沒有提供官方章節表。",
+      "FNS-257 的來源設定從兩位朋友各自遭戀人背叛開始。"
+    ],
+    "audience_for": [
+      "偏好鄰居主動邀約，且想按褲襪題材挑片的讀者。",
+      "想比較明里紬在鄰居與朋友兩種人物關係設定中的作品的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找朋友共同面對戀人背叛、再發展關係的讀者；該設定屬於 FNS-257。",
+      "必須先有官方章節表或已記錄的使用者評價才能選片的讀者；本作目前尚無這兩項紀錄。"
+    ],
+    "questions_answered": [
+      "三個相同日期各代表什麼？",
+      "已核對的片長屬於哪個版本？",
+      "本作與站內另一部明里紬作品怎麼選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從鄰居的邀約認識本作",
+      "body": "FNS-278 由明里紬演出；已核對的官方日文署名為明里つむぎ，片商為 FALENO，廠牌為 FALENO star。提供的來源檔簡介寫道，隔壁鄰居刻意掉落鑰匙，藉對方留意褲襪的契機發起邀約。這是公開文案中的故事設定，不足以判斷實際演出或成片品質。來源標籤也列有褲襪，但只看標籤，讀者仍不會知道鄰居如何開始接觸。官方作品簡介本次尚無紀錄，因此本文對情境的解讀限於來源檔快照；官方章節表亦尚無紀錄，無從據此描述影片分段。"
+    },
+    {
+      "heading": "和明里紬的另一部站內作品怎麼選",
+      "body": "本站已發布的同演員評析有 [FNS-257](/works/fns-257/)。該作的來源簡介從兩位原本是朋友的人各自遭戀人背叛開始，重點在朋友關係發生轉變；本作則從隔壁鄰居刻意製造接觸開始，邀約的契機是褲襪偏好。想找原有友情受到事件推動的設定，可以先看 FNS-257；想找鄰居主動提出邀約、服裝偏好直接參與故事起點的設定，本作更貼近。這項比較只涉及兩份公開簡介所寫的人物關係，並非對哪部較好看的判斷。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "已核對的 FANZA 公開資料列本作官方發售日為 2026 年 12 月 17 日，官方配信開始日也為 2026 年 12 月 17 日。本站來源檔日期另記為 2026 年 12 月 17 日；來源檔日期類型尚未核實，即使與官方日期同一天，也不能據此改稱配信開始日。FANZA 品番為 1fns00278，導演列為 U吉，系列為官方頁未列。官方系列前後作尚無紀錄；FNS-257 是同演員比較作品，不能因此稱為本作前作。配信版片長為 126 分鐘，可由 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fns00278)查閱。DVD 與 Blu-ray 版片長尚無紀錄，因此也無從比較版本時長差異。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "如果選片時看重人物如何開始接觸，本作的鄰居與鑰匙設定提供了明確線索；如果更在意朋友因共同遭遇而改變關係，FNS-257 的公開設定較符合需求。想依已公布章節或使用者口碑挑片的讀者，目前還缺資料：官方章節表尚無紀錄，FANZA 評價分數與評論尚無紀錄。本文沒有觀看影片內容，無法由簡介推論實際呈現方式。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**三個日期相同，是否代表同一欄資料？** 不是。官方發售日、官方配信開始日各有明確類型；本站來源檔另保留同日原值，來源檔日期類型尚未核實。\n\n**片長是哪個版本？** 目前核對到的是配信版 126 分鐘；DVD 與 Blu-ray 版片長尚無紀錄。\n\n**有評分或逐段章節可參考嗎？** FANZA 評價分數與評論、官方章節表目前都尚無紀錄，不能據此推測口碑或內容順序。"
+    },
+    {
+      "heading": "資料出處與核對範圍",
+      "body": "官方日期、配信版片長、導演、廠牌及日文署名依 2026 年 12 月 17 日已核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)整理；正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fns00278)。[本站來源頁](https://cc18.tv/player.php?uuid=e2nAFTZccj&cat=19)提供本作來源檔對照，並非片商官網；本次使用的是已提供的來源快照，沒有開啟該頁。FALENO 官網本次未能讀取，因此沒有列出未核對的片商作品連結，也沒有可列的 DVD 商品連結。同演員比較依 FNS-257 的已提供來源快照及本站已發布評析。以上材料均不包含實際觀影紀錄；本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "270ff17e5b5ce16e09c23292c1a9c7b1ae1b66f3eb2c8c69e079ee3987db6a1c",
+    "response_sha256": "a93f474ac938c7938b9ceddf195583e0a3240244f21fb7d79028b28d7faba3c0",
+    "research_input_sha256": "33dcf82f46b9b87882d6dcfccf14ccfd68f904cac6f00d2c7b4fc0658f3bc217",
+    "official_facts_sha256": "33b3572d21b9a40b2d4767f78dea6badc2b7cbab4693e4a23ceecfe4c197e3f6",
+    "official_listings_sha256": "efcb0d5b0d241802d433b2b4fde364797bf3eda131207493fd28bb34332aed1c",
+    "related_source_ids": [
+      "FNS-257"
+    ]
+  }
+}

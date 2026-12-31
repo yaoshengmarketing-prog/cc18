@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HMN-002",
+  "review_sha256": "a11781ebcd82ff163067a3572ee3ae152a1d9e5fb195f1d5b831b17131a5c5e3",
+  "selected_thesis": "公開資料把「下班後由麻里梨夏主動搭話」設為相遇起點，官方標題再把重點帶向到家後的整晚新娘設定；讀者可依自己較在意哪一層前提選片，不能據此推論成片表現。",
+  "title_basis": {
+    "performer": "麻里梨夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "麻里梨夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "目標上班族",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "今日は朝まで一晩中、キミの自宅でずーっとお嫁さん気分で中出し",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "麻里梨夏",
+    "presentation_feature": "目標上班族",
+    "editorial_judgment": "對照來源簡介與本中官方標題各自強調的設定，並把三種日期、兩種片長分開說明。",
+    "source_keywords": [
+      "麻里梨夏",
+      "目標上班族",
+      "今日は朝まで一晩中、キミの自宅でずーっとお嫁さん気分で中出し",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫麻里梨夏針對下班上班族主動搭話，官方標題提出到家邀約與新娘設定。",
+      "supports": "本作可從相遇起點與到家後的角色前提兩方面判斷是否合意。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日、DVD 版資料、導演與系列；FANZA 公開前端資料列配信開始日及配信版資料。",
+      "supports": "日期與片長須按類型和版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描沒有找到同演員其他作品；官方章節表與 FANZA 評價均尚無紀錄。",
+      "supports": "不建立同演員作品比較，也不推測章節或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為發售日或配信開始日。",
+    "未推定系列前後作、官方章節、FANZA 評分或實際影片內容。",
+    "未把來源簡介的宣傳說法當成影片品質或演員經歷的證據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "DOCM-006",
+  "checked_at": "2026-12-14",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=27aQxFOVh2g&cat=19",
+      "checked_at": "2026-12-14",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-14"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-14"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-097",
+      "title": "從讓對方看，到別讓家人看穿",
+      "path": "/works/dsod-097/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    },
+    {
+      "id": "EKDV-831",
+      "title": "拍攝取消後，天川空走出同居題材的日常",
+      "path": "/works/ekdv-831/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    },
+    {
+      "id": "GVH-891",
+      "title": "GVH-891 天川空｜嘲諷與立場反轉的角色設定選片評析",
+      "path": "/works/gvh-891/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-14"
+    }
+  ],
+  "japan_ip": {
+    "id": "DOCM-006",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-14",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}

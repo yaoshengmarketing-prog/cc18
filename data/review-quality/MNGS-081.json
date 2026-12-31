@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MNGS-081",
+  "review_sha256": "edc5acdc179984ad973c0e65b5fdfbee82fb4917f3a7a657cbb0d2703733f801",
+  "selected_thesis": "本作的辨識點是女僕遭指控偷錢後，被家族權勢迫使道歉的非自願情境；想看金錢權力如何改變原有欺負關係，可比較 DASS-812，偏好舊識重逢則可查 MNGS-089。",
+  "title_basis": {
+    "performer": "美園和花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美園和花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美園和花",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以偷錢指控及雇傭權力為核心，對照同演員作品中不同的人物關係起點。",
+    "source_keywords": [
+      "美園和花",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將女僕和花遭指控偷錢、被迫道歉設為情境起點。",
+      "supports": "支持以權力壓迫作為本作的選片線索；指控本身不寫成已證實的偷竊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-812 來源快照設定中獎者利用金錢力量報復欺負者。",
+      "supports": "兩作都涉及金錢權力，但本作從雇傭關係與偷錢指控開始，DASS-812 從原有欺負關係的權力逆轉開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MNGS-089 來源快照設定舊識重逢後發展婚外關係。",
+      "supports": "支持區分本作的被迫道歉情境與舊識間的情感關係題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁及 FANZA 公開前端資料分別記錄不同日期與版本片長。",
+      "supports": "支持將官方發售日、配信開始日、來源檔日期及兩個版本的片長分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有把女僕遭指控偷錢寫成偷竊已獲證實。",
+    "沒有推論演員的實際表現、影片品質或未提供的畫面與台詞。",
+    "沒有依番號或同片商關係推定官方系列、前作或後作。",
+    "沒有編造 FANZA 評分、評論或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

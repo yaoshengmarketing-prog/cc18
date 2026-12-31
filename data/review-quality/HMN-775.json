@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HMN-775",
+  "review_sha256": "59e715babc2d2e4499a0227efe4df78db15b65d08c8f12b8739b258351193b75",
+  "selected_thesis": "本作的辨識點是獨居者買錯機器人後，公開簡介把可調整功能與逐漸改變的相處關係連在一起；想看這種科幻伴侶前提的讀者，可將它與同演員的體能企劃或報復劇情分開選。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "濕潤感・溫度・緊度",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "濕潤感・溫度・緊度",
+    "editorial_judgment": "用「買錯型號後如何相處」辨認本作，並以同演員作品的不同起點協助選片。",
+    "source_keywords": [
+      "倉本蓳",
+      "濕潤感・溫度・緊度",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明獨居者原想買另一型號，卻收到不合預期的機器人；文案續寫功能調整與學習後的相處變化。",
+      "supports": "本作以買錯型號和人造伴侶關係作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WAAA-706 的來源簡介主打體能企劃；DSOD-031 的來源簡介由霸凌證據和報復推動。",
+      "supports": "三部同演員作品的公開設定有具體差異，可依想看的題材前提選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期須按類型、片長須按版本分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將宣傳文案的功能數字當成已驗證的技術或觀看效果。",
+    "不推論實際畫面、演出表現、影片節奏或章節安排。",
+    "不依番號或共同片商推定官方系列與前後作。",
+    "不將來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

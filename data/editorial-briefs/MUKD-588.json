@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "MUKD-588",
+  "generated_at": "2026-12-19T10:46:14.612Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MUKD-588.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "成為目標的兩名少女",
+    "premise": "作品以「成為目標的兩名少女」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「成為目標的兩名少女」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "成為目標的兩名少女",
+      "成為目標的兩名少女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "亂交"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同演員的站內作品各有不同的多人設定；本作的選片關鍵是什麼？",
+  "research_sources": [
+    {
+      "url": "https://muku.tv/works/detail/MUKD588",
+      "supports": "無垢作品頁的官方發售日、DVD 版片長、演員署名，以及導演與系列欄位狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料的配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=DZbPaOCNS7t&cat=19",
+      "supports": "本站來源檔的日期、人物關係與校園風格集體霸凌設定；本次未重新開啟來源頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vBckbWdyR5f&cat=19",
+      "supports": "ECB-172 來源簡介以快感控制規則為主軸。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=p9z8cIy_E4W&cat=19",
+      "supports": "MVG-177 來源簡介以三人團體內的前後輩衝突為起點。"
+    }
+  ],
+  "angle_candidates": [
+    "從集體霸凌與被迫互動的設定，辨認本作和同演員作品的差異。",
+    "分清來源檔日期、官方配信開始日與官方發售日。",
+    "以配信版和 DVD 版資料選擇要查核的商品頁。"
+  ],
+  "selected_thesis": "本作的公開設定把兩名角色遭集體針對、被迫在旁人面前互動放在中心；它與 ECB-172 的企劃規則、MVG-177 的團體內前後輩衝突，提供了不同的選片方向。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "姬野蘭",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "成為目標的兩名少女",
+      "source_field": "title"
+    },
+    {
+      "type": "performer",
+      "value": "花鳥斗架",
+      "source_field": "actress"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "MUKD-588 姬野蘭、花鳥斗架｜校園風格集體霸凌設定",
+  "display_short_title": "姬野蘭、花鳥斗架的集體霸凌設定",
+  "title": "被迫互動如何成為這部作品的選片界線",
+  "seo_title": "MUKD-588 姬野蘭、花鳥斗架｜校園風格集體霸凌選片評析",
+  "social_title": "姬野蘭、花鳥斗架：從集體霸凌設定判斷是否適合",
+  "short_review": "公開簡介以兩名角色遭集體針對、被迫在旁人面前互動為核心。想避開非自願與羞辱設定的讀者，可直接排除本作；同演員的站內評析另有不同的企劃起點可比較。",
+  "editorial_angle": "用人物受到針對的原因與互動是否出於自願，區分本作和同演員其他作品；版本與日期各按官方欄位核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述兩名角色遭集體報復與威脅，並被迫在旁人面前互動。",
+      "supports": "本作的核心是校園風格的集體霸凌與非自願情境，適合與不適合的判斷可由此前提提出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢官方作品頁列官方發售日 2026-10-20、DVD 版 140 分鐘；FANZA 公開前端資料列官方配信開始日 2026-10-16、配信版 144 分鐘。",
+      "supports": "日期與片長須按類型及版本分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析包含 ECB-172 與 MVG-177；兩作來源簡介分別以快感控制規則、三人團體的前後輩衝突為主軸。",
+      "supports": "三部作品可依公開設定的衝突起點作具體選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作人物主要名稱。",
+    "未由宣傳簡介推論影片品質、實際演出或章節安排。",
+    "未依品番或相近題材推定官方前後作。",
+    "未補寫 FANZA 評分、評論或未核對的人物經歷。"
+  ],
+  "decision_guide": {
+    "thesis": "想看兩名角色遭集體針對、被迫互動的校園風格設定，可先查本作；若排斥非自願與羞辱情境，應避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以兩名角色遭集體針對作為事件起點。",
+      "來源簡介明寫威脅下的被迫互動，屬非自願設定。",
+      "官方章節表尚無紀錄，不能據此判斷影片如何分段。"
+    ],
+    "audience_for": [
+      "想依明確的人物衝突，挑選校園風格與群體施壓題材的讀者。",
+      "想比較同演員作品中，集體霸凌、企劃規則與團體內衝突三種不同起點的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸非自願、集體霸凌或羞辱設定的讀者。",
+      "需要先知道實際章節安排或已有觀眾評價才決定的讀者；這兩類資料尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與站內同演員作品的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "配信版與 DVD 版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看設定，再決定是否點開",
+      "body": "MUKD-588 由無垢推出，本站人物關係記錄姬野蘭與花鳥斗架演出；官方日文署名為姫野らん、花鳥斗架。來源簡介把兩名角色遭集體針對、在威脅下被迫於旁人面前互動，設為故事的中心。這是校園風格與非自願情境並行的作品設定。選片時最有用的問題是：你是否願意接觸以集體霸凌和羞辱為主要衝突的題材？若答案是否定的，來源簡介已足以讓你排除本作。本文僅依公開文字與官方欄位判讀，沒有觀看影片內容。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "本站已發布的同演員評析有 [ECB-172](/works/ecb-172/) 與 [MVG-177](/works/mvg-177/)。ECB-172 的來源簡介先建立快感控制的企劃規則，再談參與者的互動；想先理解一項規則如何推動設定，可查那篇。MVG-177 從三人團體中的前後輩關係與衝突開場；想看人物原有關係如何引出懲罰設定，可查該篇。本作則是兩名角色成為集體報復目標，被迫在旁人面前互動。三者的差異在衝突起點及人物關係，不能由共同演員推論影片呈現或品質相同。無垢官方頁未列導演及系列；可核對的前作、後作尚無紀錄。"
+    },
+    {
+      "heading": "三種日期與兩種片長",
+      "body": "無垢官方作品頁列官方發售日為 2026 年 10 月 20 日。FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 16 日。本站來源檔日期原值也是 2026 年 10 月 16 日，但來源檔日期類型尚未核實；同日不能因此把它改稱為官方配信開始日。既有官方頁資料記錄的 DVD 版片長為 140 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mukd00588)所對應的配信版片長為 144 分鐘。\n兩版相差四分鐘；現有資料沒有說明差異原因，選擇版本時應各看其商品資料。DVD 品番為 MUKD588，FANZA 品番為 mukd00588。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "若你會先按明確的故事前提挑片，且能接受來源簡介明寫的非自願、集體施壓與羞辱情境，本作的題材方向清楚。若你想避開這些設定，便不適合選本作；可依前段連結，另查同演員作品各自的公開前提。來源標籤包含校園與同性互動線索，但單靠標籤看不出兩名角色為何成為目標，也無法替代簡介對威脅關係的說明。官方章節表尚無紀錄，不能把文案排列當成影片分段。FANZA 評價分數與評論尚無紀錄，因此也沒有可核對的觀眾口碑可供比較。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "正版資料可查 [無垢官方作品頁](https://muku.tv/works/detail/MUKD588)、[無垢官方女優頁](https://muku.tv/actress/detail/822286)與 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mukd00588)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mukd588/)的網址取自無垢官方作品頁購買連結，本次未打開該 DVD 頁，因此不引用其頁面欄位。[本站來源頁](https://cc18.tv/player.php?uuid=DZbPaOCNS7t&cat=19)用於對照來源檔，並非片商官網。官方發售與 DVD 資料據無垢作品頁，配信開始日與配信版片長據 FANZA 公開前端資料；本次核對日為 2026 年 12 月 19 日。官方女優 X 帳號尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：來源檔日期和官方配信開始日相同，可以視為同一欄位嗎？答：不可以。來源檔日期類型尚未核實，兩個日期仍須分別保留；官方發售日又是另一項資料。\n問：為什麼商品資料有不同片長？答：官方紀錄分屬 DVD 版與配信版，數值不同；目前尚無差異原因的紀錄，應按準備選購的版本查核。\n問：有官方章節或 FANZA 評價可參考嗎？答：官方章節表、FANZA 評價分數與評論都尚無紀錄，不能據此推測分段或口碑。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1031e2d60ab0756d22cde54b26814333e352c3ec98173ee970f6e27ad5ac28db",
+    "response_sha256": "ea5be851937f1ed5646586ef81e94f89fc3d0068c666c120a458fbb6d7b3505e",
+    "research_input_sha256": "c5cdda4191f44e48c5b5ade7d5e46edf31cccbb99f100c64baec806d9ba16cd3",
+    "official_facts_sha256": "cf89f550d9e3dc011a8d761f6ac5b2e260315fdfb87ad915ca764a916bbc52b1",
+    "official_listings_sha256": "c79c60704dc091caf068af494e4de0d84a9c653a924bb52bbb00a45a7097f509",
+    "related_source_ids": [
+      "ECB-172",
+      "MVG-177"
+    ]
+  }
+}

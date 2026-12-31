@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "id": "MFYD-230",
+  "generated_at": "2026-12-26T10:46:07.450Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MFYD-230.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "直到早晨來臨",
+    "premise": "作品以「直到早晨來臨」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「直到早晨來臨」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "直到早晨來臨",
+      "直到雞巴變得沒反應為止",
+      "被她瘋狂強暴",
+      "凪明日香",
+      "MFYD-230-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的女上司設定，如何從白天的職場關係延伸到下班後，並影響選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對演員日文署名、片商、導演、系列、官方發售日、官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mfyd00230",
+      "supports": "核對 FANZA 配信版商品連結與品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=e8TYHMM4X27&cat=19",
+      "supports": "本站來源檔記錄的日期、標題與公開簡介；此連結不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "白天的工作關係與下班後的權力越界",
+    "辦公室、居酒屋與飯店串起的夜間設定",
+    "直到早晨來臨的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是女上司下班後態度轉變，並將職場權力關係帶往辦公室以外的場合；選片時應留意公開簡介所寫的非自願情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "凪あすか",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "直到早晨來臨",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "MFYD-230 凪あすか｜下班後豹變的女上司",
+  "display_short_title": "下班後豹變的女上司",
+  "title": "從職場上下級到夜間權力越界",
+  "seo_title": "MFYD-230 凪あすか｜女上司豹變設定選片評析",
+  "social_title": "凪あすか《下班後豹變的女上司》選片評析",
+  "short_review": "公開簡介以女上司下班後態度轉變為起點，將職場上下級關係延伸至居酒屋與飯店。適合想按明確人物關係挑片、且能接受非自願設定的讀者。",
+  "editorial_angle": "比較同一設定中的白天職場身分與夜間越界情境，說明場合變化為何比單看題材標籤更有選片價值。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以白天認真能幹、下班後態度轉變描述女上司。",
+      "supports": "本作以同一人物在工作時間內外的反差作為設定起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出加班辦公室、居酒屋與飯店等場合。",
+      "supports": "選片差異可落在職場關係如何延伸至不同場合。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出兩種官方日期、配信版片長、導演與系列。",
+      "supports": "作品資訊須按日期類型及版本分別閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推定系列前作或後作。",
+    "不由公開簡介推論成片品質、實際段落或演員表現。",
+    "不把來源標題中的翻譯稱呼當作演員核准中文名。",
+    "不評斷封面與正片的相似度；同版本官方樣品圖對照尚無紀錄。"
+  ],
+  "decision_guide": {
+    "thesis": "想看女上司在下班後越過職場界線、且情境跨越數個場合的設定，可考慮本作；不接受非自願情境的讀者則不適合。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以女上司下班後態度轉變為故事起點。",
+      "簡介將職場上下級關係延伸至辦公室、居酒屋與飯店。",
+      "公開設定涉及權力越界與非自願情境。"
+    ],
+    "audience_for": [
+      "想按女上司與部下的關係挑片，並偏好設定從職場延伸至下班後場合的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "不想接觸職場權力越界或非自願情境的讀者。",
+      "必須先取得官方章節表或讀者評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "這部的核心人物關係是什麼？",
+      "三種日期各代表什麼？",
+      "目前有哪些已核對的版本與評價資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從白天的上司到下班後的越界",
+      "body": "MFYD-230 由凪あすか演出，官方日文署名同為凪あすか；目前沒有已核准的繁中顯示名，因此沿用來源人物關係中的原名。片商官方資料記為 TAMEIKE，標籤／レーベル記為溜池ゴロー。來源簡介先建立白天認真、工作能力強的女上司形象，再以她下班後態度轉變，作為事件的起點。\n\n這個前提回答了本作最有用的選片問題：讀者要找的是單純的辦公室題材，還是職場上下級關係在下班後持續越界？簡介把加班辦公室、居酒屋與飯店都放進同一設定，並寫到部下的未婚妻；場合與人物關係的變化，比來源檔中的畫質和版本標籤更能說明題材。文案涉及非自願情境，本文只將它作為選片界線，不將宣傳措辭當作成片品質或觀看感受。"
+    },
+    {
+      "heading": "能比較到哪裡，該怎麼選",
+      "body": "本作官方系列欄已有名稱，開頭為「豹變」，其設定同樣指向夜晚態度轉變的女上司。導演署名為真咲南朋。官方資料與本站已發布頁目前都沒有足以對應的系列前作或後作，前後作尚無紀錄；不能只憑系列名稱推定作品順序。程式掃描後，目前本站沒有其他已發布的同演員評析頁，因此也沒有可提供的同演員站內作品連結。\n\n就本作已知材料而言，白天是工作中的上下級，夜間文案則將關係帶到辦公室以外，這是同一作品內可以核對的具體差異。想看這種人物身分與場合一同轉變的設定，選本作有明確理由；若只想看平等的同事關係，或不接受權力越界與非自願情境，這份公開簡介已足以提示它可能不合適。官方章節表尚無紀錄，不能把文案列出的場合寫成影片分段。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 11 日，官方發售日為 2026 年 12 月 15 日。本站來源檔日期為 2026 年 12 月 14 日；來源檔日期類型尚未核實，三個日期各自保留，不合併解讀。\n\nFANZA 公開前端資料記錄的配信版片長為 173 分鐘。DVD 版與 Blu-ray 版片長尚無紀錄，因此無從比較版本的分鐘差，也不能推論內容差異。FANZA 品番為 mfyd00230。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mfyd00230)可供查詢配信版；配信版片長為 173 分鐘。\n\n本次提供的正版外連只有 FANZA 配信版商品頁；片商作品頁與 FANZA DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=e8TYHMM4X27&cat=19)供核對來源檔，並非片商官網或正版觀看入口。"
+    },
+    {
+      "heading": "資料出處與目前的限制",
+      "body": "上述官方日期、配信版片長、導演、系列、片商及演員日文署名，核對自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；公開設定與來源檔日期取自本站來源紀錄。本次核對日為 2026 年 12 月 26 日。女優官方 X、FANZA 評價分數與評論、官方章節表均尚無紀錄。官方封面與同版本樣品圖的可用對照尚無紀錄，因此不評斷封面還原度。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "三個日期為什麼不同？2026 年 12 月 11 日是官方配信開始日，12 月 15 日是官方發售日，12 月 14 日是本站來源檔日期；來源檔日期類型尚未核實。\n\n能用片長比較配信與實體版嗎？目前只有配信版片長為 173 分鐘的紀錄；DVD 版與 Blu-ray 版片長尚無紀錄，無法計算版本差距。\n\n有章節或評價可參考嗎？官方章節表、FANZA 評價分數與評論都尚無紀錄。現階段可依公開簡介中的女上司設定、場合變化與非自願情境判斷是否符合自己的選片需求。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b9d9cab480759e104b84db47042b2a6e74b1e5eb305b51926975a29573f107a5",
+    "response_sha256": "831313c49804153782dcc3ac0ed57ba51ae62b0fd16287f12c9495d36cdc4e0b",
+    "research_input_sha256": "5a19cf3c417e5c360c58429b6969ab68509f9d7e790bcbe2664572a3e50062cc",
+    "official_facts_sha256": "86f68f82f7728f20c5a8dd25e8a89e249e80d7ae5707443c5375fe3e2d168681",
+    "official_listings_sha256": "5f9d7e475569e0b126373ba6a75fec9bc3a0c9c3fe556e810072b3aa96a3a548",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "ZODY-002",
+  "generated_at": "2026-12-14T21:44:59.137Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ZODY-002.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "1本限定デビュー",
+    "premise": "作品以「1本限定デビュー」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「1本限定デビュー」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "1本限定デビュー",
+      "絕版BODY",
+      "限定新人",
+      "僅拍一部",
+      "無SNS",
+      "本名不公開"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "「僅拍一部」是這部作品的哪一層設定？公開資料能否確認演員身分與後續作品？",
+  "research_sources": [
+    {
+      "url": "https://av-e-body.com/works/detail/ZODY002",
+      "supports": "核對 E-BODY 作品標題、官方發售日、DVD 版片長、系列、廠牌標籤與導演欄位。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rl8BeuKOLP&cat=19",
+      "supports": "來源檔保留的標題、公開簡介、標籤及日期；本次未重新開啟頁面。"
+    }
+  ],
+  "angle_candidates": [
+    "以氣象預報員能預測天氣、卻想做一次無法預報的選擇，解讀公開簡介的故事前提。",
+    "分清「限定新人、僅拍一部」的作品宣傳說法，與目前可核對的演員及系列紀錄。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作可辨識的選片線索，是氣象預報員暫離慣常選擇的公開設定；「僅拍一部」屬作品標題與宣傳說法，現有資料不足以確認演員往後的活動。",
+  "title_signals": [
+    {
+      "type": "series",
+      "value": "1本限定デビュー",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "絕版BODY｜氣象預報員的一次限定企劃",
+  "display_short_title": "氣象預報員的未知選擇",
+  "title": "從氣象預報員的「明天」讀懂限定企劃",
+  "seo_title": "ZODY-002 氣象預報員限定企劃｜E-BODY 選片評析",
+  "social_title": "ZODY-002｜氣象預報員的一次未知選擇",
+  "short_review": "E-BODY 以氣象預報員想做一次無法預報的選擇，作為本作的公開設定。適合想按職業與人物動機選片的讀者；演員署名及官方章節表目前尚無紀錄。",
+  "editorial_angle": "把「預報別人的明天」與「無法預報自己的選擇」視為宣傳文案的對照，並區分作品設定、版本資料與尚無紀錄的人物資訊。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品標題列有氣象預報員、限定新人、一本限り、SNSなし及本名非公開；來源簡介以無法預報自己的選擇為主軸。",
+      "supports": "作品的職業設定與限定企劃說法，以及本文的選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁列官方發售日 2026-12-15、DVD 版 150 分鐘、系列「1本限定デビュー」及廠牌標籤「絶版BODY」；導演欄未列。",
+      "supports": "實體版本資料及系列、廠牌、導演狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-12-11、配信版 153 分鐘及品番 zody00002。",
+      "supports": "配信資料與 DVD 資料分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-11，日期類型未核實；演員關係為空，本站同演員其他已發布評析掃描結果也為空。",
+      "supports": "保留來源日期原值，並說明目前無法建立同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介註明作品包含 AI 加工內容；現有官方資料未提供評價分數或章節表。",
+      "supports": "選片前可確認的製作資訊及資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的職業、年齡或人生經歷寫成演員本人的已核實資料。",
+    "不將「僅拍一部」推論為已確認的演員生涯紀錄，也不依 vol.002 推定前作或後作。",
+    "不推測影片畫面、聲音、表演、段落順序或成片品質。",
+    "不補寫演員姓名、官方社群帳號、FANZA 分數或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "若選片重點是帶有職業背景與一次未知選擇的人物前提，本作的公開簡介提供了明確線索；若需要演員作品時間軸或章節資訊，現有資料尚不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以氣象預報員想做一次無法預報的選擇，建立作品設定。",
+      "來源簡介註明作品包含 AI 加工內容。",
+      "官方列有系列「1本限定デビュー」與廠牌標籤「絶版BODY」。"
+    ],
+    "audience_for": [
+      "想依氣象預報員的職業設定，以及「預報明天」與「未知選擇」的文案對照來挑片的讀者。",
+      "選片前會區分配信版與 DVD 版資料，並留意 AI 加工註記的讀者。"
+    ],
+    "audience_not_for": [
+      "希望先按已確認的演員姓名與本站同演員作品比較的讀者；目前沒有可用的演員關係紀錄。",
+      "需要官方章節表或已核實觀眾評價才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "官方發售日、配信開始日和來源檔日期分別是什麼？",
+      "DVD 版與配信版片長為何不同？",
+      "能否確認演員的其他作品或本作評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "氣象預報員的設定，能回答什麼選片問題",
+      "body": "ZODY-002 是 E-BODY 的作品。官方日文標題寫作「【絶版BODY vol.002】気象予報士（23） 限定新人 一本限り SNSなし 本名非公開」；來源中文標題則稱「氣象預報員」。來源簡介描寫一名在地方電視台工作的氣象預報員：她習慣準備預報、撰寫原稿與開會，卻想做一次不知道結果的選擇。這些是作品的公開敘事設定，不能據此確認演員本人的職業或經歷。簡介把日常工作中對明天的預測，和這次無法預測的決定放在一起；若你想先看人物動機是否合胃口，這比單看職業標籤更有用。它仍只說明宣傳前提，不能回答成片如何呈現。"
+    },
+    {
+      "heading": "「限定」與演員資料的界線",
+      "body": "官方標題中的「限定新人」「一本限り」和「本名非公開」，說明本作如何對外介紹這名出演者；來源簡介也沿用僅拍一部、沒有社群帳號的說法。目前官方出演姓名尚無紀錄，來源人物關係亦未列出演者，不能替她建立姓名或同演員作品時間軸。官方女優頁及官方 X 資料尚無紀錄。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁。這使本作較適合按氣象預報員的設定挑選；想先比較同演員在不同作品中扮演何種角色的讀者，現階段沒有可核對的對照頁。來源簡介另註明作品包含 AI 加工內容，介意這項處理的讀者可將它列入選片考量。"
+    },
+    {
+      "heading": "系列、版本與日期怎麼分",
+      "body": "E-BODY 官方資料列系列為「1本限定デビュー」，廠牌標籤為「絶版BODY」。標題中的 vol.002 與系列名稱，各有其標示用途；現有材料沒有足以核對前作或後作的官方資料，前後作尚無紀錄。導演則是官方頁未列。官方發售日為 2026-12-15；FANZA 資料列官方配信開始日為 2026-12-11。本站來源檔日期另記 2026-12-11，來源檔日期類型尚未核實。後兩者雖然同日，仍須分別保留，不能把來源檔日期改稱配信開始日。DVD 版 150 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=zody00002)所對應的配信版為 153 分鐘。\n兩版紀錄相差 3 分鐘；公開數字本身沒有說明差異原因，不宜據此推測內容增減。DVD 品番為 ZODY002，FANZA 品番為 zody00002。"
+    },
+    {
+      "heading": "適合誰，哪些問題仍答不了",
+      "body": "想找一部以職業日常作為人物起點、再由「能預報天氣卻無法預報自己的選擇」推動文案的作品，本作有清楚的題材線索。若偏好先知道演員姓名、比較她的其他已發布評析，或依官方章節表確認內容安排，這些資料目前都尚無紀錄。FANZA 評價分數與評論亦尚無紀錄，不能把宣傳語氣當成觀眾口碑。以上取捨只根據公開設定及版本資料；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼看到兩個日期？答：2026-12-15 是官方發售日，2026-12-11 是官方配信開始日；本站來源檔另記 2026-12-11，來源檔日期類型尚未核實。\n問：DVD 與配信版長度為何不同？答：兩個版本各有自己的官方紀錄，相差 3 分鐘；差異原因尚無紀錄。\n問：能查到同演員評析、評分或章節嗎？答：目前本站沒有其他已發布的同演員評析頁；FANZA 評價分數、評論及官方章節表尚無紀錄。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次資料核對日為 2026-12-15。[E-BODY 官方作品頁](https://av-e-body.com/works/detail/ZODY002)支持發售、DVD 版本、系列及廠牌資料；配信日期與版本資料依已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，正版配信入口為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=zody00002)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=zody002/)的網址取自 E-BODY 官方作品頁購買連結，本次未打開該 DVD 頁，因此不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=rl8BeuKOLP&cat=19)對應原始標題與簡介，並非片商官網；本次依已保留的來源快照核對，沒有重新開啟，也沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "1fcf83973fadfe49555155c0009bc0c31da1b3ba707ec78eed73461559c6f409",
+    "response_sha256": "cae33ee0f049a664f45e6be6eccfa5b8bc777943ba8450aa4149c7cce0368d1d",
+    "research_input_sha256": "7c9e76b366f8b15faec3f3f964ea3f8b6ad72667d13515fd1a93ec5474b51177",
+    "official_facts_sha256": "e0568c218d94f5cfeef7def7498c56d6995eea7787c2c8e807119bb746fc3bb7",
+    "official_listings_sha256": "66c08635cffc4e8c612d7f48f7722071ae22b63032285282e8692e6a723b64bd",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "ORECS-700",
+  "generated_at": "2026-12-17T07:55:10.680Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ORECS-700.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "有紗和輝莉",
+      "女大學生"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "美少女",
+      "女大學生"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "企劃片",
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "兩位參與者的公開設定有什麼差別，足以幫讀者判斷本作是否符合想看的共浴企劃？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=iPCSfODE65G&cat=19",
+      "supports": "來源檔標題、簡介、標籤及日期原值；本次未重新開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、片商、系列與品番。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1732orecs00700",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "兩位參與者的公開設定如何影響選片",
+    "共浴場景與人物背景，哪項資訊更有辨識力",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介為第一位參與者交代狹窄浴缸中的兩人獨處，也為兩人分別列出不同科系；第二位沒有同等具體的場景補充。讀者可據此選擇是否想看以共浴企劃為主、但人物故事資料有限的作品。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "企劃片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "兩位女大學生的共浴體驗",
+  "display_short_title": "雙人共浴企劃",
+  "title": "兩位參與者的設定，能幫你選到什麼",
+  "seo_title": "ORECS-700｜兩位女大學生共浴企劃選片評析",
+  "social_title": "ORECS-700 兩位女大學生的共浴體驗",
+  "short_review": "來源簡介以兩位成人大學生參與共浴體驗為主軸。第一位有狹窄浴缸、兩人獨處的明確場景設定；第二位的場景細節較少。適合先按企劃前提挑片的讀者，人物故事與實際呈現則無法由現有資料判斷。",
+  "editorial_angle": "用來源簡介中兩位參與者的背景與場景資訊，說明這部共浴企劃能支持的選片判斷及資料界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出兩位 22 歲、大學四年級的參與者，分屬商學部與經濟學部。",
+      "supports": "本作採兩位參與者的企劃設定，背景資料可區分兩人。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介明寫第一位參與者與對方在狹窄浴缸裡兩人獨處，未為第二位提供同樣具體的場景補充。",
+      "supports": "第一位的場景前提比第二位更容易從文字辨認；不能據此推論實際片段安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日與配信開始日均為 2026-10-03，配信版片長 105 分鐘，系列為「うぶな女子大生が〇〇イケメンと混浴体験」。",
+      "supports": "分別標示日期類型、片長版本及官方系列名稱。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的譯名當作已核對的演員署名。",
+    "未推論兩位參與者的真實經歷、影片分段或實際演出。",
+    "未把系列名稱推算成前作、後作或系列固定內容。",
+    "未推測 FANZA 評分、評論或影片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想找兩位成人大學生參與共浴體驗、且第一位有明確狹窄浴缸設定的企劃，可先看本作；若需要完整人物故事或已核對的評價，現有資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以兩位成人大學生的共浴體驗作為企劃前提。",
+      "第一位參與者另有狹窄浴缸、兩人獨處的場景設定。",
+      "第二位的科系有紀錄，場景細節則尚無同等具體的說明。"
+    ],
+    "audience_for": [
+      "想按雙人共浴企劃挑片，並希望先知道兩位參與者公開背景的讀者。",
+      "特別在意狹窄浴缸、兩人獨處這項文字設定的讀者。"
+    ],
+    "audience_not_for": [
+      "想先確認兩位參與者各有完整故事線的讀者；現有簡介沒有提供這種資料。",
+      "需要官方章節表或 FANZA 評價才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "兩位參與者的公開設定有何差異？",
+      "三個同日日期分別代表什麼？",
+      "配信版片長、章節與評價有哪些已核對資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看這部的企劃前提",
+      "body": "ORECS-700 的來源簡介以兩位成人大學生和男性參與共浴體驗為中心。簡介分別稱兩人為 22 歲的大學四年級生，第一位就讀商學部，第二位就讀經濟學部；這些是作品文字中的人物設定，不作為演員本人經歷。來源人物關係沒有列出演員，官方演員日文署名也尚無紀錄，因此本文以「第一位參與者」與「第二位參與者」區分，不把來源標題的譯名當作已核准的人物名稱。"
+    },
+    {
+      "heading": "兩位設定差在哪裡",
+      "body": "第一位除了科系，來源簡介還交代她與對方在狹窄浴缸裡兩人獨處；第二位列有科系，卻沒有同樣具體的場景補充。這回答了選片前能確認什麼：若你在找共浴企劃，並特別在意空間狹窄、兩人獨處的前提，第一位的文字設定提供了明確線索；若你希望事先分辨兩人各自的完整情節，現有簡介不足以支持。標籤列有「女大學生」「搭訕」「企劃片」等分類，但沒有補足第二位的場景資訊，也不能當成實際內容的章節表。"
+    },
+    {
+      "heading": "版本、日期與系列資料",
+      "body": "FANZA 已核對資料列官方發售日為 2026 年 10 月 3 日，官方配信開始日也是 2026 年 10 月 3 日。本站來源檔日期原值另為 2026 年 10 月 3 日；來源檔日期類型尚未核實，即使三者同日，仍須分開看待。配信版片長為 105 分鐘；DVD 與 Blu-ray 版片長尚無紀錄，不能拿配信版數字代替。官方系列名稱為「うぶな女子大生が〇〇イケメンと混浴体験」，這是系列名，並非本作日文原題；本作日文原題另有官方紀錄。導演尚無紀錄，能核對的前作與後作也尚無紀錄，因此不按番號推定系列順序。"
+    },
+    {
+      "heading": "同演員作品與選片取捨",
+      "body": "本站已發布評析的掃描結果沒有找到可確認的同演員作品，目前本站沒有其他已發布的同演員評析頁可連結比較。這部可依來源簡介辨認為雙人共浴企劃，且第一位有較明確的浴缸場景前提。它適合想先用這些公開設定篩選作品的讀者；若偏好能事先比較人物關係轉折、逐段安排或兩位參與者各自的完整故事，現有材料不能回答。系列名稱本身也不足以證明其他作品採用相同安排。"
+    },
+    {
+      "heading": "正版連結、評價與資料來源",
+      "body": "已提供的正版外連是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1732orecs00700)，對應 FANZA 品番 h_1732orecs00700。廠牌獨立作品頁與 FANZA DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=iPCSfODE65G&cat=19)只供核對來源檔，並非片商官網。FANZA 評價分數及評論尚無紀錄，官方章節表也尚無紀錄。官方日期、配信版片長、片商「俺の素人-Z- SECOND IMPACT」及系列名稱取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；配信商品連結亦已核對。本次核對日為 2026 年 12 月 17 日。本文沒有觀看影片內容，判斷只涵蓋上述公開資料。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期相同，是否就是同一種日期？答：不是。官方發售日與官方配信開始日各有明確類型；本站來源檔日期雖同為 2026 年 10 月 3 日，來源檔日期類型尚未核實。問：配信版與 DVD 版片長能比較嗎？答：配信版有 105 分鐘的官方紀錄，DVD 版片長尚無紀錄，目前無法計算差距。問：能先看評價或章節再選嗎？答：FANZA 評價分數、評論與官方章節表目前都尚無紀錄；可先依來源簡介中的雙人設定與第一位的浴缸場景前提判斷。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "67096f7463ffd59fd4252e3d5ac3b5f5bc4008b805daa76ab12d1c752caab71b",
+    "response_sha256": "f5b0b775de413f116f272b4c0590e89f47f464438f0bcfc491539f10c36aa27a",
+    "research_input_sha256": "25e56903916222136cc655e4f5d1acde4ee424b4901808bf9148762063027030",
+    "official_facts_sha256": "05371b78023bd826e95386f1846a0d1b89bb6e692f3045bac9417849a8963831",
+    "official_listings_sha256": "b95d7b8b9bd83b6392e4f4933bedcaac868511108248fd0fc68e2da632e1b6f3",
+    "related_source_ids": []
+  }
+}

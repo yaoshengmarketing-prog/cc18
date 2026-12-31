@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "STCV-615",
+  "generated_at": "2026-12-16T05:45:13.940Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/STCV-615.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": null,
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作的人物關係如何開始，讀者能否據此選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=jVBV8JfwXcZ&cat=19",
+      "supports": "提供的來源檔快照記錄作品標題、日期、標籤，以及便利商店店長小栗先生與妃真的對談設定；本次未另行開啟該頁。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=stcv615",
+      "supports": "本次核對紀錄標為未能讀取，不能用來確認官方日期、片長或演員署名。"
+    }
+  ],
+  "angle_candidates": [
+    "以跨世代對談作為選片線索",
+    "釐清人物設定與演員身分的界線",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介以健談的妃真主導對話、逐步得知便利商店店長小栗先生的感情經歷為起點；這比來源標籤更能幫讀者辨認題材，但目前沒有足夠材料比較其他作品或判斷成片呈現。",
+  "title_signals": [
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "素人",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "便利商店店長與健談女子的對談設定",
+  "display_short_title": "店長與健談女子",
+  "title": "從對談開始的人物關係，適合怎麼選？",
+  "seo_title": "STCV-615｜店長與健談女子的對談設定選片評析",
+  "social_title": "STCV-615｜從對談開始的人物關係",
+  "short_review": "來源簡介把便利商店店長小栗先生與妃真的跨世代對談放在故事起點。適合想先按人物互動設定選片的讀者；演員身分、官方版本資料與評價目前尚無紀錄。",
+  "editorial_angle": "從來源簡介中的對談主導者與人物關係切入，說明它能回答的選片問題，以及官方資料缺漏造成的限制。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫小栗先生是便利商店店長，並由妃真主導兩人的對話。",
+      "supports": "可將跨世代對談與逐漸談及感情經歷，作為本作的設定線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期為 2026-12-15，但未核實日期類型。",
+      "supports": "只能保留為來源檔日期，不能稱作官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料核對紀錄標示頁面未能讀取，日期、片長、導演與系列均無已核實數值。",
+      "supports": "相關欄位須明寫尚無紀錄，不能推算版本或系列順序。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站同演員已發布評析的掃描結果為空，FANZA 評分與章節資料也尚無紀錄。",
+      "supports": "目前不能建立同演員作品連結，也不能引用評價或安排影片章節。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源標題或簡介中的「妃真」升為已核實的演員主要名稱。",
+    "不把來源檔日期改稱官方發售日或配信開始日。",
+    "不推算片長、導演、系列、前後作或 FANZA 評價。",
+    "不從宣傳描述推論實際畫面、演出或影片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "若想按兩名角色從對談建立關係的設定選片，本作的來源簡介提供了明確起點；若選片必須依官方版本、評價或同演員作品比較，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以便利商店店長小栗先生與妃真獨處對談作為起點。",
+      "簡介寫妃真主導話題，談話逐漸轉向小栗先生的感情經歷。",
+      "來源標籤只記錄作品類型與畫質，未交代兩人的人物關係。"
+    ],
+    "audience_for": [
+      "想先確認作品是否以陌生角色的對談與關係變化為設定的讀者。",
+      "對便利商店店長與健談女子之間的文化差異設定有興趣的讀者。"
+    ],
+    "audience_not_for": [
+      "需要先核對官方發售日、配信日期或版本片長才決定的讀者。",
+      "想依同演員其他評析、官方評分或章節表比較作品的讀者。"
+    ],
+    "questions_answered": [
+      "兩名角色的關係從什麼設定開始？",
+      "來源檔日期是否等於官方發售或配信日期？",
+      "目前能否依版本、評價或同演員作品比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看人物關係",
+      "body": "STCV-615 的來源簡介以便利商店店長小栗先生與健談的妃真獨處對談為起點。簡介寫兩人感受到世代間的流行與文化差異，話題在妃真的主導下轉向感情經歷。這回答了本篇的背景問題：讀者事前能確認的重點，是兩名角色如何從交談建立關係。來源標籤記有「AV女優片」「素人」與「720p」，卻沒有說明對談中的人物位置；若要按設定選片，簡介比這些標籤更有用。小栗先生與妃真在此都只是來源簡介中的角色稱呼。來源人物關係未列演員，官方日文署名也尚無紀錄，因此不能把來源標題中的稱呼當成已核實的演員名稱。"
+    },
+    {
+      "heading": "這個設定適合誰",
+      "body": "若你想找以兩人初次交談、文化差異及感情話題推進為宣傳起點的作品，本作有可辨認的選片線索。若你偏好先確認既有伴侶關係、明確的職場衝突或完整章節安排，現有簡介不足以支持那種選擇；便利商店店長是小栗先生的角色身分，簡介沒有把兩人的工作關係寫成故事前提。這些取捨只根據公開文字，不代表成片的敘事密度或觀看感受。目前本站沒有其他已發布的同演員評析頁，也沒有可核對的同系列、同片商作品供具體比較，因此不建立前後作關係或另列番號。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "本站來源檔日期為 2026-12-15；來源檔日期類型尚未核實。官方發售日尚無紀錄，官方配信開始日也尚無紀錄，三者不能合併解讀。配信版片長尚無紀錄；DVD 版、Blu-ray 版與既有官方頁資料的版本片長也都尚無紀錄。導演、官方系列、廠牌及標籤／レーベル尚無紀錄；本次未能讀取官方作品頁，無法判定頁面是否列出這些欄位。官方前作、後作尚無紀錄。官方簡介與章節表同樣尚無紀錄，本文的人物設定取自來源簡介，不將它稱為已核實的官方簡介，也不按描述自行劃分影片段落。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**來源檔日期是發售日或配信日嗎？** 尚不能確定。2026-12-15 僅是來源檔日期原值，日期類型尚未核實；兩種官方日期各自尚無紀錄。\n\n**可以按片長挑版本嗎？** 目前不行。配信版片長尚無紀錄，DVD 版、Blu-ray 版與既有官方頁資料的版本片長也尚無紀錄，無從比較差距。\n\n**有同演員評析、官方評價或章節表可參考嗎？** 本站目前沒有其他已發布的同演員評析頁；FANZA 評價分數、評論及官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "來源與核對範圍",
+      "body": "資料核對日為 2026-12-16。人物設定與來源檔日期依提供的[本站來源頁快照](https://cc18.tv/player.php?uuid=jVBV8JfwXcZ&cat=19)整理；該連結是來源頁，並非片商官網或已核實的正版購買連結。本次[官方頁核對網址](https://video.dmm.co.jp/av/content/?id=stcv615)未能讀取，因此沒有可確認的廠牌作品頁、FANZA 配信頁或 DVD 商品頁可列為正版外連。FANZA 分數與評論尚無紀錄，不能據此描述口碑。本次沒有觀看影片內容；上述判斷僅限已提供的來源快照與官方資料核對紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "2025539fb0b1887f7891900afe38810c3224b89d8976cba1b8f8ac31a17dfe39",
+    "response_sha256": "793b004c68b4178e8b0d332822045d7106628866487a13149a99c4f4d02d7450",
+    "research_input_sha256": "72701cb2a9668ce851cea39f0de3f000e591475fb6e4db0f50613ab7c137798a",
+    "official_facts_sha256": "6a1180b53bca851c70626ea81dac3260615c2355b165e6214741fa5f2ee985f6",
+    "official_listings_sha256": "36a10aad29880da2e4820997d65d1a6730c1c35f0523e76746fc808765d96fd1",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ROE-587",
+  "review_sha256": "704e35341d6b2ee4f91a92c1205b656d201e802bb38e33e28f9d512d9b017cc3",
+  "selected_thesis": "來源標籤「人妻・主婦」不足以交代故事：公開簡介明寫主角獨自扶養女兒，選片關鍵是她與女兒男友之間的關係衝突。簡介對女兒婚姻狀態與「男友」的用語仍有疑點，不宜自行補出時間順序。",
+  "title_basis": {
+    "performer": "杉咲穂果",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "杉咲穂果",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "沉溺於大痙攣弓身性交的我",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "人妻・主婦",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "杉咲穂果",
+    "presentation_feature": "沉溺於大痙攣弓身性交的我",
+    "editorial_judgment": "把來源標籤與故事簡介分開讀：主角的單親經歷有明文，女兒的婚姻狀態與男友稱呼則未交代清楚。選片可以依已寫明的家庭關係衝突，不必替文案補情節。",
+    "source_keywords": [
+      "杉咲穂果",
+      "沉溺於大痙攣弓身性交的我",
+      "高畫質",
+      "人妻・主婦"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫主角獨自工作扶養女兒，後來與女兒男友發生關係。",
+      "supports": "文章以家庭關係衝突為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列「人妻・主婦」，簡介卻稱主角是單親母親。",
+      "supports": "不能只憑標籤認定主角已有婚姻關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、配信開始日與配信版片長。",
+      "supports": "日期按類型、片長按版本分別陳述。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的中文譯名當成已核准的演員主名。",
+    "未推定女兒結婚與「男友」稱呼之間的時間順序。",
+    "未由家庭題材標籤推定主角已婚，也未推測影片情節、演出或品質。",
+    "未推定系列前後作、實體版片長、官方章節或觀眾評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

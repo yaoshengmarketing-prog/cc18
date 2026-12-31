@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ZODY-002",
+  "review_sha256": "4df0de97a90cf32a64ce2b6a07e8e44e500b17022120777681ad35dbcab2670a",
+  "selected_thesis": "本作可辨識的選片線索，是氣象預報員暫離慣常選擇的公開設定；「僅拍一部」屬作品標題與宣傳說法，現有資料不足以確認演員往後的活動。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "1本限定デビュー",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "1本限定デビュー",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "把「預報別人的明天」與「無法預報自己的選擇」視為宣傳文案的對照，並區分作品設定、版本資料與尚無紀錄的人物資訊。",
+    "source_keywords": [
+      "1本限定デビュー",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品標題列有氣象預報員、限定新人、一本限り、SNSなし及本名非公開；來源簡介以無法預報自己的選擇為主軸。",
+      "supports": "作品的職業設定與限定企劃說法，以及本文的選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁列官方發售日 2026-12-15、DVD 版 150 分鐘、系列「1本限定デビュー」及廠牌標籤「絶版BODY」；導演欄未列。",
+      "supports": "實體版本資料及系列、廠牌、導演狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-12-11、配信版 153 分鐘及品番 zody00002。",
+      "supports": "配信資料與 DVD 資料分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-11，日期類型未核實；演員關係為空，本站同演員其他已發布評析掃描結果也為空。",
+      "supports": "保留來源日期原值，並說明目前無法建立同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介註明作品包含 AI 加工內容；現有官方資料未提供評價分數或章節表。",
+      "supports": "選片前可確認的製作資訊及資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介中的職業、年齡或人生經歷寫成演員本人的已核實資料。",
+    "不將「僅拍一部」推論為已確認的演員生涯紀錄，也不依 vol.002 推定前作或後作。",
+    "不推測影片畫面、聲音、表演、段落順序或成片品質。",
+    "不補寫演員姓名、官方社群帳號、FANZA 分數或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

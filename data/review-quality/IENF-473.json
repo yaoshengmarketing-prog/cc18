@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "IENF-473",
+  "review_sha256": "03680835fc6c5b2169e654760e2ca41c43cc63bf3eb99bc5eb40308478e3338c",
+  "selected_thesis": "本作可辨認的選片線索，是哥哥輔導妹妹功課後，由尷尬處境與同情引出親密約定；系列名稱本身無法交代這段人物關係。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "素股生挿入",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素股生挿入",
+    "presentation_feature": "學生設定",
+    "editorial_judgment": "用來源簡介補足系列名稱沒有交代的人物關係，並區分三種日期的資料身分。",
+    "source_keywords": [
+      "素股生挿入",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄哥哥輔導妹妹功課，以及妹妹出於同情提出約定。",
+      "supports": "本作以家中親屬關係和一次約定為情節起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列系列「素股生挿入」，來源檔另列親屬關係與校園風格相關標籤。",
+      "supports": "系列與標籤提供分類線索，但具體人物關係須回到簡介辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期與片長可以按類型、版本分別陳述。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、導演、系列前後作及官方章節安排均未補造。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推論實際畫面、演出表現或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

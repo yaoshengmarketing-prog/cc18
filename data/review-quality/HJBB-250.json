@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HJBB-250",
+  "review_sha256": "8ab26244ee1c090221755970fffc893ea014e3cbe1455f1947ab74478f1615a7",
+  "selected_thesis": "公開簡介把護士身分放進醫院以外的特設舞台企劃；想按醫院職場劇情選片的讀者，應先辨清這項設定差異。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "護士",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "護士",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從公開簡介區分護士的職業身分與實際設定的院外舞台，並把日期及配信版片長按資料類型分開核對。",
+    "source_keywords": [
+      "護士",
+      "高畫質",
+      "獨家配信",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到護士參與はじめ企畫的羞恥遊戲特設舞台，並提及醫院以外的場合。",
+      "supports": "本作可核對的企劃場景是院外特設舞台；「護士」標籤本身不足以證明故事以醫院工作為主。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日 2026-12-15、官方配信開始日 2026-12-11，以及配信版片長 223 分鐘。",
+      "supports": "日期與片長須依類型及版本呈現，不能合併為單一發行日或未標版本的片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與官方出演欄均無可用姓名；已發布評析掃描結果亦無同演員作品。",
+      "supports": "不補寫演員姓名，也不建立缺乏依據的同演員比較或站內作品連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "護士是演員現實職業的說法",
+    "醫院內具體情節、影片章節與觀看感受",
+    "未核對的演員、導演、前後作及同片商比較作品",
+    "FANZA 評分、評論與 DVD 版片長"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

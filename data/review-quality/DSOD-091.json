@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-091",
+  "review_sha256": "2d0729f4fffbbe014c3f27b5d20dfd3f090905132330b4e3e65dab92532507aa",
+  "selected_thesis": "本作以債務交換和荷官的言語施壓建立互動前提；想選日常關係逐步靠近的讀者，可先看同演員的鄰居或室友題材。",
+  "title_basis": {
+    "performer": "木下日葵（花澤日葵）",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "木下日葵（花澤日葵）",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "木下日葵",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "木下日葵（花澤日葵）",
+    "presentation_feature": "木下日葵",
+    "editorial_judgment": "從人物關係的起點比較本作與木下日葵的鄰居、室友題材，並分清官方日期和版本片長。",
+    "source_keywords": [
+      "木下日葵（花澤日葵）",
+      "木下日葵",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介設定私人罵倒賭場，由荷官以債務交換推動互動。",
+      "supports": "本作適合想找明確賭場情境與言語施壓題材的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-381 的來源簡介以鄰居看見漫畫原稿為起點；ROYD-370 以招募室友後同住為起點。",
+      "supports": "三部作品可按人物如何相識、互動如何開始來選，不能只因同演員而視為相同題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁記錄官方發售日與 DVD 版片長；FANZA 公開前端資料記錄配信開始日與配信版片長。",
+      "supports": "日期和分鐘數須按類型及版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片章節、實際表演或成片品質。",
+    "未將同片商、同演員或相近番號推定為官方系列或前後作。",
+    "未把來源檔日期改稱為配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

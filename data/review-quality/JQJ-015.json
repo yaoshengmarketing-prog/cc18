@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "JQJ-015",
+  "review_sha256": "7feeb2e24757d6dadb48cff7abefa02585d5452d7a8cf01bcdf6cb650671ad6a",
+  "selected_thesis": "「專屬第2章」是標題中的說法；官方系列欄未列，也沒有足以指定前作的資料。選片時更有用的是來源簡介明寫的婚外關係、罪惡感與親吻主題。",
+  "title_basis": {
+    "performer": "生田澪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "生田澪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "行走的人體費洛蒙炸彈",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "生田澪",
+    "presentation_feature": "行走的人體費洛蒙炸彈",
+    "editorial_judgment": "區分宣傳標題的章節說法與正式系列資料，並用簡介中的人物關係說明選片理由。",
+    "source_keywords": [
+      "生田澪",
+      "行走的人體費洛蒙炸彈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商作品標題寫「專屬第2章」，官方系列欄未列。",
+      "supports": "可以討論標題的章節說法，不能據此建立正式系列或指定前作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介把距首次拍攝約一個月、婚外關係中的罪惡感及親吻主題放在同一敘述中。",
+      "supports": "本作可依公開的人物關係設定與題材重點選片；簡介說法不等於已核實的人物經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商記錄 DVD 版 140 分鐘，FANZA 公開前端資料記錄配信版 142 分鐘。",
+      "supports": "兩個片長屬於不同版本，不能互相替代或推論內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商記錄官方發售日為 2026 年 12 月 22 日；FANZA 記錄官方配信開始日為 2026 年 12 月 18 日；本站來源檔另記 2026 年 12 月 18 日。",
+      "supports": "三筆日期須按各自類型保留，來源檔日期類型尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將「專屬第2章」寫成官方系列名稱，也未指定前作或後作。",
+    "未依宣傳簡介推論演出、畫面或影片品質。",
+    "未以兩個版本的片長差推論增刪內容。",
+    "未補寫 FANZA 評分、評論、官方章節或其他同演員作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

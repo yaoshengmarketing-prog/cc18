@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "CJOD-551",
+  "review_sha256": "05e43f67ca0377ca869aa04d7686b7b5b4357ac90f8f0d206321bd00a97b7b98",
+  "selected_thesis": "本作以幸村泉希主導的按摩服務為選片線索；想看技巧教學或既有關係引發衝突的讀者，可分別對照她的 PRED-909 與 PRED-915。",
+  "title_basis": {
+    "performer": "幸村泉希",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "幸村泉希",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "回春アジアンメンズエステ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "幸村泉希",
+    "presentation_feature": "回春アジアンメンズエステ",
+    "editorial_judgment": "用公開設定辨別同演員作品的企劃前提，並分清來源檔日期、官方日期與配信版片長。",
+    "source_keywords": [
+      "幸村泉希",
+      "回春アジアンメンズエステ",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以按摩服務及由幸村泉希主動帶領的情境為重點。",
+      "supports": "本作適合按服務場景選片，不能由文案推論實際演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-909 來源簡介主打前戲學習與溝通；PRED-915 從青梅竹馬的嫉妒衝突開場。",
+      "supports": "三部作品可依服務情境、教學企劃及人物關係衝突分開選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列官方發售日 2026-12-22、官方配信開始日 2026-12-18、配信版 161 分鐘。",
+      "supports": "官方日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CJOD-548 的來源資料列同一系列與相近的按摩服務設定，但演員為釋愛麗絲。",
+      "supports": "目前可確認兩作設定相近、演員不同；不能推定它們是相鄰作品。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案宣稱的環節數當成官方章節表。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推定同系列前後作、DVD 版片長、FANZA 評分或影片實際呈現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}

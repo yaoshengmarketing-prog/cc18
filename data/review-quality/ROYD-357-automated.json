@@ -1,49 +1,79 @@
 {
   "schema_version": 2,
   "id": "ROYD-357",
-  "checked_at": "2026-09-16T08:12:04.755Z",
-  "review_sha256": "54ca5e730176956b74dc2e9baed0a389a830f4a22ade97d4db7a759882c9ec1e",
+  "checked_at": "2026-12-20T21:25:46.063Z",
+  "review_sha256": "b443575ff0bfeb7492ff0c4adc9463db7327461d6bfe43938cda2d0301295ac9",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "formulaic_pivot_observed",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "formulaic_pivot_observed",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
+      "matches": 1,
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "如果只根據目前可追溯的公開資料來判斷，這部作品最明確的吸引點不是已知情節細節，而是系列核心概念本身：\"人生初の彼氏ができた\"。這種企劃設定天然帶有一個很清楚的觀看入口，也就是把注意力放在角色狀態的改變，以及「第一次擁有男友」這個前提可能帶出的互動氣氛。對選片來說，這比單純堆疊動作"
-        },
-        {
-          "paragraph": 4,
-          "excerpt": "公開來源已確認演出者為音無鈴，因此這部片在選片上也具備明確的演員辨識度。只是就目前資料範圍，我們能安全談的不是她在具體橋段中的表現，而是她與這個系列概念的搭配方式：當作品主打的是「人生初の彼氏ができた」這種角色狀態變化時，觀眾通常會更在意整體企劃是否能成立，而不是只看單一刺激元素"
+          "paragraph": 5,
+          "excerpt": "公開簡介還交代：鈴為了新交的男友向裕太提出練習請求，裕太先拒絕，後來因嫉妒而用錯誤說法引導她。選片時值得留意的不是單純的舊識重逢，而是她已有交往對象、裕太又沒有坦白自己動機的關係衝突。這是簡介中的劇情設定，不代表本文已核實影片呈現方式。"
         }
       ]
     },
     {
-      "code": "insufficient_sections",
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 9,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 0
+    "search_questions": 2,
+    "recommendations": 1
   }
 }

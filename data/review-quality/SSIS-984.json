@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-984",
+  "review_sha256": "e9f174fa34d7053638a92b0c6f437cb549d2e67c8c92fc289ee0a8a8c1794a78",
+  "selected_thesis": "本作的公開設定集中在主觀視點、角色扮演與同居情境；想選跨越人生場合的告白或空服員女友關係設定，可對照河北彩花的其他站內評析。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "以公開設定比較河北彩花作品中的視點、造型與人物關係，並分清官方日期及片長版本。",
+    "source_keywords": [
+      "河北彩花",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文原題及本站來源檔標籤均指向主觀視點與角色扮演。",
+      "supports": "本作可供優先按視點和造型設定選片的讀者參考。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以雙方坦承喜好及開始同居生活作為設定起點。",
+      "supports": "可將本作與以告白、職業身分或走訪企劃為起點的同演員作品區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 列官方發售日、DVD 與 Blu-ray 版本片長；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "三種日期紀錄應分開標示，所有片長均須附版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站掃描結果列出四篇河北彩花已發布評析。",
+      "supports": "可提供站內比較連結，不推定這些作品屬於同一官方系列或互為前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介所稱章節數寫成已核實的官方章節表。",
+    "未推論實際畫面、聲音、表演、觀看品質或作品口碑。",
+    "未依番號或共同演員推定官方系列及前後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

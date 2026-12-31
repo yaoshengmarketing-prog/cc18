@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-024",
+  "review_sha256": "7a0cff10320824bb2fb44d5aa8eca40a85f4c3a245072147b607110388f2eead",
+  "selected_thesis": "官方標題確立辻みいな到訪粉絲住處的企劃；來源簡介進一步列出四類受訪者。選片重點是多戶到訪與參與者身分的變化，而非已核實的劇情段落或觀看品質。",
+  "title_basis": {
+    "performer": "辻みいな",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "辻みいな",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "突擊訪問真實粉絲的家中",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "辻みいな",
+    "presentation_feature": "突擊訪問真實粉絲的家中",
+    "editorial_judgment": "以官方標題和來源簡介回答「到訪哪些人」，把四種參與者設定、版本差異及資料缺口轉成可用的選片依據。",
+    "source_keywords": [
+      "辻みいな",
+      "突擊訪問真實粉絲的家中",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "到訪粉絲住處",
+      "supports": "IDEA POCKET 官方日文標題將辻みいな穿著角色扮演服裝到訪粉絲住處列為企劃起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "四類受訪者",
+      "supports": "本站來源簡介列出缺乏性經驗者、自信型參與者、一般粉絲，以及經試鏡選出者，共四戶住處。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "版本資料分列",
+      "supports": "IDEA POCKET 官方作品頁記錄 DVD 資料；FANZA 公開前端資料記錄配信版資料，兩者日期類型與片長版本須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員比較範圍",
+      "supports": "本站已發布評析的掃描結果沒有其他同演員頁面，因此無法提出具體的站內作品對照。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「辻美衣奈」升為已核准的中文主名。",
+    "不推論四戶到訪的實際順序、對話、鏡頭或演出效果。",
+    "不把「紀錄片」來源標籤解讀為已核實的拍攝手法。",
+    "不憑品番推定官方前作、後作或系列關係。",
+    "不編造 FANZA 評價、評論、章節或同演員站內作品。",
+    "缺少同版本官方樣品圖的核對紀錄，不判斷封面與正片公開畫面的還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

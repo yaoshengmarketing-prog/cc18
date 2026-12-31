@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "IPX-758",
+  "generated_at": "2026-12-19T15:05:50.757Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IPX-758.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "老公不在家時從早到晚",
+    "premise": "作品以「老公不在家時從早到晚」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「老公不在家時從早到晚」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "老公不在家時從早到晚",
+      "楓可憐"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "親吻"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p"
+    ]
+  },
+  "research_question": "同樣由楓可憐演出、也以公公與媳婦的關係為設定，本作與 IDPC-013 的故事起點有何差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://ideapocket.com/works/detail/IPX758",
+      "supports": "核對本作的官方發售日、DVD 與 Blu-ray 版片長、導演、系列、演員日文署名及購買連結。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對本作的官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=xXBW6itkib4&cat=19",
+      "supports": "本站來源檔所記錄的家庭關係設定、日期與標籤；該頁並非片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ucYNAUjS03T&cat=19",
+      "supports": "IDPC-013 的來源簡介以家族旅行、丈夫提前返家及公公掌握把柄為故事起點，供設定比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部公公與媳婦題材的故事起點，協助讀者按情境選片。",
+    "釐清本作配信版與實體版本的片長，以及三種日期的不同性質。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定集中在丈夫不在家時，公公與媳婦在家中的關係越界；IDPC-013 則從家族旅行、丈夫提前返家與把柄開始。偏好哪一種衝突起點，是兩部作品最有根據的選片差異。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "楓可憐",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "老公不在家時從早到晚",
+      "source_field": "title"
+    },
+    {
+      "type": "character",
+      "value": "人妻設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "IPX-758 楓可憐｜丈夫不在家時的家庭關係題材",
+  "display_short_title": "楓可憐的家庭關係題材",
+  "title": "同是公公與媳婦題材，衝突從哪裡開始？",
+  "seo_title": "IPX-758 楓可憐｜家庭關係設定與版本資料選片評析",
+  "social_title": "楓可憐｜丈夫不在家時的家庭關係設定",
+  "short_review": "本作以丈夫不在家時公公與媳婦的關係越界為公開設定。與從家族旅行和把柄展開的 IDPC-013 相比，兩部作品可按故事起點選擇；公開文案不足以判斷實際呈現品質。",
+  "editorial_angle": "以家庭關係衝突的起點作為選片依據，並分清官方發售、配信開始與來源檔日期，以及各版本片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的標題與簡介將丈夫不在家、公公與媳婦的關係越界列為本作設定。",
+      "supports": "本作的情境起點與適合讀者的判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDPC-013 的來源簡介列出家族旅行、丈夫提前返家及公公掌握把柄。",
+      "supports": "兩部同演員、相近家庭關係題材作品的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列官方發售日、DVD 與 Blu-ray 版片長、導演及系列。",
+      "supports": "本作身分與實體版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料須與實體版本及來源檔日期分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未依相近題材推定 IDPC-013 為同系列或前後作。",
+    "未推論影片章節、演出表現、觀看感受或 FANZA 口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想按公公與媳婦題材挑選楓可憐作品，可先分辨本作的居家關係越界設定，與 IDPC-013 的家族旅行及把柄設定。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本站來源簡介以丈夫不在家時的家庭關係越界作為本作前提。",
+      "IDPC-013 的來源簡介從家族旅行與丈夫提前返家展開。",
+      "片商官方頁列有本作導演及系列名稱。"
+    ],
+    "audience_for": [
+      "想看丈夫不在家這項條件如何構成家庭關係衝突起點的讀者。",
+      "想在楓可憐的站內作品中，按居家設定與旅行設定作選擇的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸公公與媳婦關係越界設定的讀者。",
+      "偏好由美容沙龍或教師職場事件展開故事的讀者。"
+    ],
+    "questions_answered": [
+      "本作與 IDPC-013 的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "配信版、DVD 版與 Blu-ray 版的片長是否相同？",
+      "目前有沒有可核對的評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "丈夫不在家，如何成為本作的故事起點",
+      "body": "IPX-758 是 IDEA POCKET 推出的楓可憐作品；片商官方日文署名為楓カレン。本站來源標題與簡介把丈夫不在家、公公開始將媳婦視為親密對象，以及她難以拒絕這段關係，放在故事中心。這是公開文案所描述的非自願情境，不能由文案推論實際畫面或演出品質。若讀者在意人物關係從何處失去界線，本作可辨識的條件是丈夫缺席與原有的家庭身分，而不只是來源標籤中的「人妻」。"
+    },
+    {
+      "heading": "和楓可憐其他作品怎麼選",
+      "body": "最接近的站內對照是[IDPC-013](/works/idpc-013/)：兩部都由楓可憐演出，來源都涉及公公與媳婦，但 IDPC-013 從家族旅行、丈夫因急務提前返家，以及公公掌握把柄展開；本作的公開設定則集中在丈夫不在家的居家情境。想按旅行與把柄造成的壓力選片，可先看 IDPC-013；想按丈夫缺席時的家庭關係越界設定挑選，則看本作。這項比較只涉及公開故事前提，不表示兩部是官方前後作。\n\n本站另有已發布的同演員評析：[IPX-867](/works/ipx-867/)以女教師與校園風格情境為題，[IPZZ-435](/works/ipzz-435/)則以教師在旅行中與討厭的同行教師同房、受到把柄威脅為前提；偏好教師角色的讀者可從這兩部比較。[IPZZ-655](/works/ipzz-655/)從夫妻關係降溫與美容沙龍事件開始，[IPZZ-172](/works/ipzz-172/)的來源設定則由楓可憐主動推動賓館情境。這些差別提供了人物處境的選片線索，不能當作實際內容或品質的評語。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "IDEA POCKET [官方作品頁](https://ideapocket.com/works/detail/IPX758)列出的片商名稱為アイデアポケット，導演為ドラゴン西川，官方系列名為「お義父さんのベロ舐め舌技にイカされ続け…」，標籤／レーベル為「ティッシュ」。官方資料與本站已發布頁目前沒有足夠依據指認本作的官方前作或後作，前後作尚無紀錄。片商官方發售日為 2021 年 11 月 9 日；FANZA 公開前端資料所列的官方配信開始日為 2021 年 11 月 5 日。本站來源檔另記 2021 年 11 月 9 日，來源檔日期類型尚未核實；即使它與官方發售日相同，也各自保留原來的標示。\n\nDVD 版片長為 120 分鐘，Blu-ray 版片長為 120 分鐘，均見片商官方作品頁。FANZA 公開前端資料所列配信版片長為 123 分鐘，比兩種實體版本各多 3 分鐘。這些是版本資料差異，不能據此推斷影片內容差在哪裡。DVD 品番為 IPX758，Blu-ray 品番為 9IPX758，FANZA 品番為 ipx00758。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "本作適合想依丈夫缺席與家庭身分衝突挑片，或想與 IDPC-013 的旅行設定作比較的讀者。若不想接觸難以拒絕、關係越界的非自願情境，這部的公開簡介已足以作為避開理由；若想找由美容沙龍事件展開的夫妻關係題材，可改查[IPZZ-655](/works/ipzz-655/)。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此目前無法按口碑或章節安排提供選片判斷。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有三個日期？** 2021 年 11 月 9 日是片商列出的官方發售日；2021 年 11 月 5 日是 FANZA 資料列出的官方配信開始日；本站來源檔也記 2021 年 11 月 9 日，但來源檔日期類型尚未核實，不能替它改名。\n\n**為什麼片長不同？** DVD 版與 Blu-ray 版各有自己的官方片長紀錄；配信版另有 FANZA 的版本片長紀錄。現有資料沒有說明差異對應哪些內容。\n\n**有評價或章節可先參考嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與核對範圍",
+      "body": "本次核對日為 2026 年 12 月 19 日。作品身分、導演、系列、發售及實體版本資料取自[IDEA POCKET 官方作品頁](https://ideapocket.com/works/detail/IPX758)；官方日文演員名另可由[官方女優頁](https://ideapocket.com/actress/detail/74589)核對，該頁列有其[官方 X 帳號](https://x.com/karenkaede_)，本文不轉述貼文。配信開始日與配信版片長取自 FANZA 已核對的公開前端資料；本站設定與來源檔日期見[來源作品頁](https://cc18.tv/player.php?uuid=xXBW6itkib4&cat=19)。本文沒有觀看影片內容。\n\n配信版片長為 123 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ipx00758)。\nDVD 版片長為 120 分鐘。\n[FANZA DVD 商品連結（IPX758）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=ipx758/)及[FANZA Blu-ray 商品連結（9IPX758）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9ipx758/)均取自片商官方作品頁的購買連結；本次未打開這兩個商品頁，也未引用其頁面欄位。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "89edc71dff087c7e66afe41511fd0f54afd93bb7e8063eb542fc3f518b9fa24d",
+    "response_sha256": "1b571b549604245a79a61a6e6755bd731605bee63bc04df38155e5735af86415",
+    "research_input_sha256": "bf971882b711dd6aa0e2acdcd0de65e667e0b456b078a508b6e496e66e5a5cdb",
+    "official_facts_sha256": "5275eef3301999279a8b29137919a144795aece90096858a4ef005e6297971e0",
+    "official_listings_sha256": "903bc4bc0be306865cb60cc7d34283cda15afdba352b12dfa86b6efb3c023d76",
+    "related_source_ids": [
+      "IPX-867",
+      "IPZZ-172",
+      "IPZZ-435",
+      "IPZZ-655",
+      "IDPC-013"
+    ]
+  }
+}

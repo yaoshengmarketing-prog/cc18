@@ -3,7 +3,7 @@ import {resolve} from 'node:path';
 
 export function assertNoInternalCopy({movieId, review, search}) {
   for (const [path, content] of Object.entries({'content/reviews': review, 'data/search-content': search})) {
-    if (content.includes('題供')) throw new Error(`${movieId}: INTERNAL_TIGONG_COPY in saved ${path} draft`);
+    if (content.includes('題供')) throw Object.assign(new Error(`${movieId}: INTERNAL_TIGONG_COPY in saved ${path} draft`), {workFailure: {code: 'SAVED_DRAFT_COPY', message: 'Saved draft contains internal wording'}});
   }
 }
 

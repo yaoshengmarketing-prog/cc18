@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "RKI-771",
+  "generated_at": "2026-12-25T04:48:06.903Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/RKI-771.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "如果是我的菜",
+    "premise": "作品以「如果是我的菜」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「如果是我的菜」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "如果是我的菜",
+      "姬咲華",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由姬咲華演出的男士按摩題材，本作與 DSOD-144 的接待設定有什麼差別，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=3dVIcK0oB2c&cat=19",
+      "supports": "來源檔記錄本作演員、片商、日期與改編宣傳設定；本次使用的是已提供的來源快照，未重新讀取頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ojPI4FlIL5B&cat=19",
+      "supports": "已提供的關聯作品快照記錄 DSOD-144 的客訴、店長與接待手冊設定；本次未重新讀取頁面。"
+    },
+    {
+      "url": "https://rookie-av.jp/works/detail/rki771",
+      "supports": "已核對的官方摘要記錄發售日、DVD 版片長、導演、演員日文署名及系列欄狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的公開前端資料記錄配信開始日、配信版片長及品番。"
+    }
+  ],
+  "angle_candidates": [
+    "以按摩店「表面規則」與額外接待的落差辨識本作。",
+    "對照 DSOD-144 的客訴與接待手冊，按故事起點選片。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定著重按摩店既有規則與額外服務之間的落差；DSOD-144 則以客訴促成店長交出接待手冊。兩部同演員、同樣借用男士按摩場所，選片差別在於讀者想看哪一種接待前提。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "姬咲華",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "如果是我的菜",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "姬咲華｜男士按摩的表裡接待設定",
+  "display_short_title": "姬咲華的表裡按摩設定",
+  "title": "按摩店規則與額外接待，這部該怎麼選？",
+  "seo_title": "RKI-771 姬咲華｜男士按摩表裡設定選片評析",
+  "social_title": "RKI-771｜姬咲華的男士按摩表裡設定",
+  "short_review": "ROOKIE 將同人作品改編為男士按摩題材，公開文案以店內規則和額外接待的落差為主軸。若想看客訴推動接待方式改變，可對照同演員的 DSOD-144。",
+  "editorial_angle": "從公開設定區分兩種男士按摩題材的故事起點，並分清 DVD 與配信版的日期、片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介稱改編自同人作品，標題與簡介以按摩場所的規則和額外接待形成落差。",
+      "supports": "本作可按「店內規則與額外接待」的設定選片，不能據此評斷成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-144 的關聯作品簡介以客訴、店長交出接待手冊作為故事起點。",
+      "supports": "兩部雖同演員且同為男士按摩題材，推動接待設定的原因不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROOKIE 官方作品頁與 FANZA 公開前端資料分別記錄 DVD、配信版的日期及片長。",
+      "supports": "兩種版本資料應分列；本站來源檔日期另保留其未核實的類型。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未採用來源簡介中的排行榜名次作為已獨立核實的成績。",
+    "未推論實際畫面、演出表現、影片分段或同系列前後作。",
+    "未把本站來源檔日期改稱官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想看按摩店規則與額外接待的落差，可查本作；想看客訴後由接待手冊改變工作方式，可查 DSOD-144。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作的公開文案以男士按摩店的規則和額外接待作為設定。",
+      "來源簡介稱本作改編自同人作品；官方系列欄未列。"
+    ],
+    "audience_for": [
+      "想按按摩店的表面規則與額外接待這項設定挑片的讀者。",
+      "想比較姬咲華兩部男士按摩題材故事起點的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好由客訴和接待手冊推動故事的讀者；DSOD-144 的公開設定更貼近這項需求。",
+      "必須先有官方章節表或 FANZA 評價才能選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作和 DSOD-144 的男士按摩設定差在哪？",
+      "官方發售日、配信開始日與本站來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看按摩店的哪一面",
+      "body": "RKI-771 是 ROOKIE 推出的姬咲華作品；片商日文署名為姫咲はな。本站來源簡介稱它改編自同人作品，公開設定是在原本不提供額外服務的男士按摩場所，出現超出店內規則的接待。標題中的「表與裏」呼應這項落差，但不能據此推定影片如何分段或實際呈現。想從明確的場所規則與例外情境挑片，這是本作最可辨識的線索。簡介中的讚語屬於宣傳說法，不能當作演出或成片品質的評價。"
+    },
+    {
+      "heading": "與姬咲華其他作品怎麼選",
+      "body": "最接近的站內對照是同樣由姬咲華演出的 [DSOD-144](/works/dsod-144/)：它的關聯作品簡介先寫按摩工作遭客訴，再由店長交出接待手冊，讓接待方式改變。本作的來源簡介則直接將既有規則與額外接待並置。想看工作困境如何促成改變，可先查 DSOD-144；想看規則與例外的題材前提，可先查本作。這是公開設定的差別，不是兩部影片完成度的比較。\n\n本站另有已發布的同演員評析：[DSOD-117](/works/dsod-117/)的來源設定圍繞瑜伽工作室營業權遭威脅，涉及非自願情境；[MUKA-011](/works/muka-011/)以成年人的制服造型為題材。也可查 [MUCD-372](/works/mucd-372/)與 [PPBD-325](/works/ppbd-325/) 的站內評析。這些連結是同演員延伸閱讀，並非本作的官方系列或前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "ROOKIE [官方作品頁](https://rookie-av.jp/works/detail/rki771)列官方發售日為 2026 年 12 月 8 日，DVD 品番為 RKI771，導演為九十九究太；官方系列欄未列。前後作對應尚無紀錄，不能按番號推定。DVD 版 130 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=rki00771)對應的公開前端資料列官方配信開始日為 2026 年 12 月 4 日、FANZA 品番為 rki00771，配信版片長為 128 分鐘。DVD 版與配信版的片長相差 2 分鐘，選片時應按商品版本核對，不將一版數字覆蓋另一版。\n\n本站來源檔日期另記為 2026 年 12 月 4 日；來源檔日期類型尚未核實。它雖與官方配信開始日同一天，仍是獨立的來源紀錄。ROOKIE 與 FANZA 資料的本次核對日皆為 2026 年 12 月 25 日。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "偏好先看場所規則，再看公開文案如何設置例外接待的讀者，可以從本作查起。若更在意人物為何改變工作方式，DSOD-144 的客訴與接待手冊提供了不同的故事起點。若選片必須依靠章節表、讀者評分或評論，本作目前不適合只用這些項目篩選：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查 [ROOKIE 官方作品頁](https://rookie-av.jp/works/detail/rki771)、[ROOKIE 官方女優頁](https://rookie-av.jp/actress/detail/797454)及上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=rki771/)的網址取自 ROOKIE 官方作品頁購買連結；本次未打開該 DVD 頁，因此不引用其頁面欄位。[本站來源頁](https://cc18.tv/player.php?uuid=3dVIcK0oB2c&cat=19)供對照來源檔，並非片商官網。以上判讀使用本次已核對的官方資料與提供的來源快照；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有兩個日期？\n\n官方配信開始日是 2026 年 12 月 4 日，官方發售日是 2026 年 12 月 8 日。本站來源檔也記 2026 年 12 月 4 日，但來源檔日期類型尚未核實，不能因同日就替它更名。\n\n### 片長要看哪個數字？\n\nDVD 版 130 分鐘；配信版 128 分鐘。兩版相差 2 分鐘，請依打算選購的版本核對。\n\n### 有評價或章節表可參考嗎？\n\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。若想先按故事起點比較，可閱讀同演員的 [DSOD-144 評析](/works/dsod-144/)。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "d428281ecf4ee8cb3b3092fb2c8b0d0ee395a407c2281e351e0f029162c51c63",
+    "response_sha256": "323d54c93604044d90625a3d9353bd62b0faf604c0674011cafd7ed137ccec5d",
+    "research_input_sha256": "8e5fb9b392f33f152a10981d2f83bb79efaab6554186c6dfc4df28058d2b9aa8",
+    "official_facts_sha256": "1cb0f7b33670f2746e22b385486112d6e84c0339b7a46e7495c7058016cb85b9",
+    "official_listings_sha256": "d5a903b72732534dbf89bbedfe377210b48bb4ffac1cd51cb5d38c8e6e5dd406",
+    "related_source_ids": [
+      "DSOD-144",
+      "MUCD-372",
+      "PPBD-325",
+      "MUKA-011",
+      "DSOD-117",
+      "DSOD-074"
+    ]
+  }
+}

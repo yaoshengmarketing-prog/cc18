@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-387",
+  "review_sha256": "a4e45e19e7bc0061fbbe50381b9d26511255a629380e44cf8538f8cfb64866a3",
+  "selected_thesis": "本作的可辨識之處，是交往一個月的情侶把首次過夜安排在逛街、煮咖哩等日常約會之後；選片差異在人物關係的起點，而非宣傳文案能證明的成片品質。",
+  "title_basis": {
+    "performer": "杏津杏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "杏津杏",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "着衣からは想像できないほどの…",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "杏津杏",
+    "presentation_feature": "着衣からは想像できないほどの…",
+    "editorial_judgment": "用人物原本是否交往、是否有預設角色，區分本作與杏津杏其他已發布評析；日期與片長則按官方類型及版本分開閱讀。",
+    "source_keywords": [
+      "杏津杏",
+      "着衣からは想像できないほどの…",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄交往一個月、逛街、煮咖哩與首次過夜。",
+      "supports": "本作以既有戀人關係和日常約會安排作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-132 的來源簡介以無劇本雙人企劃為主；DSOD-108 明列母親與姊姊角色。",
+      "supports": "三部作品的人物關係或企劃前提不同，可供同演員作品比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日與配信版片長。",
+      "supports": "官方日期應分列，片長只對應已核對的配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不由公開簡介推論影片的實際節奏、演出或畫面。",
+    "不以番號或系列名稱推定前作、後作與章節安排。",
+    "未取得同版本官方樣品圖，不判斷封面與正片的相似度。",
+    "不補寫尚無紀錄的評分、評論、女優官方 X 或其他版本片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-27T16:00:00.000Z"
+}

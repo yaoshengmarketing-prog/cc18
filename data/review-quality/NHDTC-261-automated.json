@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "NHDTC-261",
-  "checked_at": "2026-11-08T07:44:37.654Z",
-  "review_sha256": "7f7fa52784265d752b86b7124a5954953a063f625bf0052d6ff212a7f23cc532",
+  "checked_at": "2026-12-14T21:20:44.581Z",
+  "review_sha256": "21e791832fb79a2f46d3c9f80f88633a1e94269a6968ccec43fa3842fd28c047",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
     "insufficient_search_intents"
@@ -19,6 +20,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -34,7 +40,7 @@
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 8,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

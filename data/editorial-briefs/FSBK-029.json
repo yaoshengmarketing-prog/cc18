@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "id": "FSBK-029",
+  "generated_at": "2026-12-20T10:44:51.395Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FSBK-029.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "無論去了多少次都停不下來",
+    "premise": "作品以「無論去了多少次都停不下來」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「無論去了多少次都停不下來」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "無論去了多少次都停不下來",
+      "興奮失禁",
+      "鳥羽郁"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "鳥羽いく的本站作品中，哪一部以校園風格下的師生權力關係為選片線索？",
+  "research_sources": [
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_491fsbk00029",
+      "supports": "已核對的 FANZA 配信版商品資料：演員、片商、導演、發售日、配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-20 已核對的公開前端資料：官方日期、配信版片長、品番與廠牌。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=qWVB4pw36ab&cat=19",
+      "supports": "提供的本站來源檔快照：中文標題、設定簡介與來源檔日期；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1LTpj_eC9b1&cat=19",
+      "supports": "提供的 MVG-172 來源快照：同樣由鳥羽いく演出，設定集中於宅居角色與臉部造型。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=wR0GryaT2n&cat=19",
+      "supports": "提供的 HMN-931 來源快照：同樣由鳥羽いく演出，故事從女裝入住合租屋展開。"
+    }
+  ],
+  "angle_candidates": [
+    "從校園風格下的師生權力關係，辨認本作的題材界線。",
+    "比較鳥羽いく在本作、宅居角色企劃與合租屋群像中的不同設定。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定以校園風格、教師命令及逐步加深的支配關係為核心；想避開權力不對等與非自願情境的讀者，應據此排除，而不能只按演員或片商選片。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "鳥羽いく",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "無論去了多少次都停不下來",
+      "source_field": "title"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "鳥羽いく的校園風格與支配關係設定",
+  "display_short_title": "校園風格與支配關係",
+  "title": "從師生權力關係判斷題材界線",
+  "seo_title": "FSBK-029 鳥羽いく｜校園風格與支配關係選片評析",
+  "social_title": "FSBK-029｜鳥羽いく的校園風格與支配關係設定",
+  "short_review": "公開簡介把教師發現角色的私密行為，設為支配關係的起點。這部適合想先確認師生權力設定的讀者；不想接觸命令、拘束及非自願情境者，可依簡介直接排除。",
+  "editorial_angle": "以教師如何取得支配位置為背景問題，對照同演員其他已發布評析的人物起點，協助讀者辨認本作的題材界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以教師發現角色的私密行為，作為支配關係的起點。",
+      "supports": "本作的選片重點是校園風格下的權力不對等，而非單純的場景標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-931 的來源簡介從女裝入住合租屋展開；MVG-172 的來源簡介聚焦宅居角色與臉部造型。",
+      "supports": "同演員作品有不同的人物起點，可按想看的設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列出官方發售日、官方配信開始日、配信版片長與導演；官方系列未列。",
+      "supports": "版本資料可以明確記錄，但不能由番號或題材推定系列與前後作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源簡介寫成已讀取的片商官方簡介。",
+    "未推論影片的實際畫面、聲音、節奏、演出品質或章節順序。",
+    "未推定角色或演員年齡、官方系列、前後作、DVD 片長與 FANZA 口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "先看能否接受校園風格中的師生權力不對等，再決定是否選本作。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以教師發現角色的私密行為，作為支配關係的起點。",
+      "公開設定包含教師命令、拘束與非自願情境。",
+      "官方資料列導演朝一番，官方系列欄未列。"
+    ],
+    "audience_for": [
+      "想找鳥羽いく演出、且願意接觸師生權力不對等設定的讀者。",
+      "想在選片前確認本作與合租屋群像、宅居角色企劃差異的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸教師命令、拘束或非自願情境的讀者。",
+      "偏好 HMN-931 那種從合租屋身分安排展開的群像設定的讀者。"
+    ],
+    "questions_answered": [
+      "三種日期是否代表同一類日期？",
+      "目前能確認哪一個版本的片長？",
+      "本作與鳥羽いく其他本站作品的設定有何差別？",
+      "是否已有官方章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "教師如何成為設定的主導者？",
+      "body": "FSBK-029 由 First Star 推出，演員主要名稱依已核准顯示名紀錄為鳥羽いく，核對到的官方日文署名也是鳥羽いく。本站來源簡介把一名處於校園風格情境的角色，在私密行為被教師發現後受到命令，設為故事起點。這回答了選片前最關鍵的背景問題：兩人的關係並非從平等協議或既有伴侶關係開始，而是從教師掌握對方秘密開始。簡介接著列出拘束與多人情境，並涉及非自願內容；這些是公開文案所描述的題材界線，不能由此推論成片如何呈現。來源標籤雖能指出部分內容類型，卻沒有完整說明教師取得主導位置的原因，因此判斷本作是否合適，應先讀設定簡介。"
+    },
+    {
+      "heading": "與鳥羽いく其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[HMN-931](/works/hmn-931/)從女裝入住女性合租屋的身分安排展開，重點是住處與群像關係；[MVG-172](/works/mvg-172/)則以宅居角色及臉部造型企劃為主。兩者與本作同樣由鳥羽いく演出，但人物起點不同。想看合租屋裡的身分設定，可先查 HMN-931；想找宅居角色企劃，可查 MVG-172；若要找教師掌握秘密後形成的權力關係，本作的來源簡介更直接。本站另有同演員已發布評析：[NEO-954](/works/neo-954/)、[PIYO-238](/works/piyo-238/)、[PIYO-240](/works/piyo-240/)與[SDMM-239](/works/sdmm-239/)。這些連結僅表示本站已收錄同演員評析，不表示它們同屬官方系列。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "已核對的 FANZA 資料列官方發售日為 2026-10-27，官方配信開始日也為 2026-10-27；兩者日期相同，欄位類型仍須分開讀。本站來源檔日期原值為 2026-10-27，來源檔日期類型尚未核實，不能因為同一天就將它改稱為配信開始日。FANZA 品番為 h_491fsbk00029，官方片商為 First Star，廠牌列「ファーストスター ネオ」，導演列朝一番。官方系列欄未列；可核對的前作、後作尚無紀錄。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，本次也未提供可列出的片商作品頁。配信版片長為 127 分鐘，這是官方商品資料記錄的版本片長。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_491fsbk00029)可核對配信版資料。"
+    },
+    {
+      "heading": "適合誰，哪些讀者可先避開",
+      "body": "若你要比較鳥羽いく在不同作品中的人物關係，又能接受教師命令、拘束及權力不對等的題材，本作提供了清楚的選片線索。若你希望人物互動從合租生活或平等關係展開，或不想接觸非自願情境，來源簡介已足以支持避開本作的決定。公開資料沒有官方章節表，尚無紀錄可供按段落挑選；FANZA 評價分數與評論也尚無紀錄，不能據此描述口碑。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼三個日期相同，仍要分開寫？** 官方發售日、官方配信開始日及本站來源檔日期各有不同資料身分；來源檔日期類型尚未核實。\n\n**可以用片長判斷 DVD 與配信版差異嗎？** 目前只核對到配信版片長；DVD 版片長尚無紀錄，兩版差額也尚無紀錄。\n\n**有評價或章節可以先看嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，因此不能提供評價結論或影片分段。"
+    },
+    {
+      "heading": "資料出處與核對範圍",
+      "body": "官方日期、配信版片長、品番、導演、片商與廠牌，依 2026-12-20 核對的 [FANZA 商品資料](https://video.dmm.co.jp/av/content/?id=h_491fsbk00029)及其[公開前端資料](https://api.video.dmm.co.jp/graphql)整理。設定與來源檔日期依提供的[本站來源頁快照](https://cc18.tv/player.php?uuid=qWVB4pw36ab&cat=19)整理；該頁本次未另行開啟，也不是片商官網。已提供的正版商品外連只有 FANZA 配信版商品頁；片商作品頁及 FANZA DVD 商品頁尚無紀錄。女優官方 X 尚無紀錄。本次沒有觀看影片內容，以上比較只涉及公開設定與已核對的商品欄位。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "b46b0af3f0d3abd008a152a1aa6f9bffacc3e7e1f9f462ebd61a46995f439ef1",
+    "response_sha256": "43a12ff6bf18a9ff328606c98728ab532c05c48de18e9ce1a3cf6ac36f558426",
+    "research_input_sha256": "0e7d0b18fd37aed3583ee5806d35629e5206e59274eb6ba991ba6c2649c2ea61",
+    "official_facts_sha256": "ca8ad4e1b8bcb34e3435e6470635a90bb45906243fe84d05110c94b4d2540d5b",
+    "official_listings_sha256": "51a7f39eb0315e728965c9f8125d6a52f669dd6f95cd2d1252ffc773a3801657",
+    "related_source_ids": [
+      "HMN-931",
+      "NEO-954",
+      "SDMM-239",
+      "PIYO-240",
+      "MVG-172",
+      "PIYO-238"
+    ]
+  }
+}

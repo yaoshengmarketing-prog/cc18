@@ -209,6 +209,10 @@ featured: false
       source_name: '來源新演員',
       searchable_aliases: [],
       related_movie_ids: ['cc18:TEST-999'],
+      names: {
+        display_name_zh_tw: {value: '來源新演員', source: 'https://cc18.tv/search.php?s_type=actor&s_tid=999998', kind: 'retained_han'},
+        name_ja: null, name_kana: null, name_romaji: null, aliases: [],
+      },
     });
     assert.equal(index.entries.some(({catalog_code}) => catalog_code === 'DO-NOT-READ'), false);
   } finally {
@@ -731,4 +735,3 @@ test('work-page performer links may appear more than twice if they stay on the t
     {href: '/actresses/cc18-tv-actor-46711/', stablePerformerId: 'cc18.tv:actor:46711'},
   ], [remu]), false);
 });
-

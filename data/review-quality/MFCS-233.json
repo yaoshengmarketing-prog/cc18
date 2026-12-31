@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MFCS-233",
+  "review_sha256": "53b6cedca00e3f97811a344ae80461304c45d25a19626feadfea1624a2e4b990",
+  "selected_thesis": "本作可核對的題材線索是來源簡介所寫的重逢約會與學長關係；自拍標籤只補充呈現形式，不能取代人物設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以來源簡介的人物關係區分題材，並將官方配信資訊與尚未核實類型的來源檔日期分開呈現。",
+    "source_keywords": [
+      "獨家",
+      "美少女設定",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定為大學生與學長男友久別重逢、相約見面，來源標籤另列自拍。",
+      "supports": "可按重逢與既有伴侶關係挑片；自拍標籤本身沒有交代這段關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方配信開始日為 2026-11-17，配信版片長為 93 分鐘。",
+      "supports": "日期與片長均可明確標為配信版資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-11-17，日期類型尚未核實。",
+      "supports": "即使與官方配信開始日相同，也須保留為另一筆紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方演員署名尚無紀錄，程式掃描未找到其他已發布的同演員評析頁。",
+      "supports": "不能將來源標題中的「蜜柑」升為已核實的演員顯示名，也沒有可連結的同演員站內比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「蜜柑」或官方作品短題「みかん」當作已核實的演員署名。",
+    "未推定官方發售日、DVD 或 Blu-ray 版本片長。",
+    "未推定導演、前後作、官方評分、評論或影片章節。",
+    "未描述實際畫面、聲音、台詞或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}

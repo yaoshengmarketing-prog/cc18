@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "FNS-277",
+  "review_sha256": "f6e3d98500c97c2d01b5bcde487118a04397eb085db6df14ee7aec511d5506ec",
+  "selected_thesis": "本作公開設定圍繞同居伴侶的口角與親密關係；同演員的 FNS-267 則從露營約會及事後發現展開。想選既有伴侶的日常互動或帶有背叛疑慮的故事，可由這項差異判斷。",
+  "title_basis": {
+    "performer": "翼舞",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "翼舞",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "怎麼啦",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "翼舞",
+    "presentation_feature": "怎麼啦",
+    "editorial_judgment": "用同演員作品的人物關係差異，幫讀者分辨同居日常與露營約會後的疑雲。",
+    "source_keywords": [
+      "翼舞",
+      "怎麼啦",
+      "辣妹風格",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以同居、關西腔口角與伴侶和好為設定。",
+      "supports": "將本作歸為既有伴侶關係的日常互動題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FNS-267 來源簡介從露營約會開始，並以事後查看紀錄時的發現推動故事。",
+      "supports": "兩部同演員作品的故事起點與選片取向不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員つばさ舞、導演主観チャンネル及配信版資料。",
+      "supports": "作品身分、官方日期及版本片長的資料句。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介中的對話當成已觀看的影片台詞。",
+    "未推論兩部作品的實際表演、拍攝方式或成片品質。",
+    "未將 FNS-267 稱為本作前作，也未補造 DVD 片長、官方評分或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}

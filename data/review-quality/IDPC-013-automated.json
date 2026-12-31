@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "id": "IDPC-013",
+  "checked_at": "2026-12-19T06:14:06.022Z",
+  "review_sha256": "1c632e0f1cc0425ed08b0cd7c3406491ad69fe07f7b9cc8a1f1560c2db1a9259",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 5,
+          "excerpt": "來源簡介先交代公公在住宿第一晚得知夫妻間的性偏好，再寫丈夫離開與公公介入。這個先後關係解釋了標題中的調教與寢取設定如何連在一起：衝突不是陌生人偶遇，而是既有親屬關係中的資訊與權力被利用。文案還提到緊縛與半強迫情境；本文只將它們作為內容界線，不將強迫描寫成值得讚許的行為。想按明確的"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

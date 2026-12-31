@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-230",
+  "generated_at": "2026-12-20T07:47:11.687Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FTHTD-230.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "秘密公開計劃",
+    "premise": "作品以「秘密公開計劃」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「秘密公開計劃」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "秘密公開計劃",
+      "同人原作真人化",
+      "宍戶里帆"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "這部同人漫畫改編，與本站其他宍戶里帆作品相比，選片時最該先分辨哪一項設定？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、演員日文署名、導演、系列、片商與廠牌標籤；核對日為 2026-12-20。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00230",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=irC9sjNgl4I&cat=19",
+      "supports": "本站來源檔所記錄的中文標題、日期與故事簡介；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=a21HQFjm67l&cat=19",
+      "supports": "DSOD-017 的來源簡介以酷暑房間為設定，供同演員題材比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=z6MoFbteF8z&cat=19",
+      "supports": "DSOD-067 的來源簡介以熱瑜伽教室及下藥情境為設定，供同演員題材比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較漫畫改編的訂閱創作設定與同演員其他作品的人物處境。",
+    "釐清來源檔日期與官方日期的差別，並交代配信版資料。",
+    "秘密公開計劃的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識之處，是把月額支援網站上的內容創作與支援者要求設為故事前提；挑選宍戶里帆作品時，應先分清自己想看這種改編設定，還是酷暑、醫院、友人過夜等不同情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "宍戶里帆",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "秘密公開計劃",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "FTHTD-230 宍戶里帆｜訂閱創作設定的漫畫改編",
+  "display_short_title": "訂閱創作設定的漫畫改編",
+  "title": "從創作者與支援者的關係挑選這部改編作",
+  "seo_title": "FTHTD-230 宍戶里帆｜訂閱創作題材選片評析",
+  "social_title": "FTHTD-230 宍戶里帆｜同人漫畫改編與訂閱創作設定",
+  "short_review": "來源簡介將月額支援網站、內容上傳及支援者要求串成故事前提。想比較宍戶里帆不同作品的人物處境，可先看本作與站內酷暑或醫院題材的設定差異。",
+  "editorial_angle": "以訂閱創作者的設定為中心，對照同演員作品的不同故事起點，並分清官方日期、來源檔日期與配信版資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述女大學生文乃在月額支援網站發布成人內容，後來獲社團前輩協助，並回應支援者要求。",
+      "supports": "本作以內容創作、協助者與支援者關係作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員宍戸里帆、導演ヴェルベット長田、系列秘公開プラン，以及配信版與日期資料。",
+      "supports": "作品身分及版本資料可分別標示，不必從來源檔日期推測官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 DSOD-017 與 DSOD-067 來源簡介分別以酷暑房間、熱瑜伽教室的下藥情境為前提。",
+      "supports": "同演員作品可按具體設定與題材界線比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源簡介所稱的系列銷量當成已獨立核實的數字。",
+    "未推測漫畫改編內容在影片中的分段方式、實際畫面或演出品質。",
+    "未推定同系列前作、後作或 FANZA 評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想看訂閱創作者與支援者要求構成的漫畫改編前提，可先查本作；若在意其他人物處境，應按站內同演員作品的公開設定另選。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以月額支援網站上的內容創作作為故事起點。",
+      "來源簡介稱本作取材自同人漫畫系列的三部作品。",
+      "官方系列名稱為「秘公開プラン」，但官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想看創作者、協助者與支援者要求如何構成故事前提的讀者。",
+      "想以公開設定比較宍戶里帆不同作品的讀者。"
+    ],
+    "audience_not_for": [
+      "想避開訂閱式成人內容創作設定的讀者。",
+      "想避開下藥情境的讀者，可留意站內 DSOD-067 的公開設定與本作不同；本作來源簡介未以此為前提。"
+    ],
+    "questions_answered": [
+      "本作與同演員的酷暑、熱瑜伽題材差在哪裡？",
+      "官方日期和來源檔日期各代表什麼？",
+      "目前能核對哪個片長版本與哪些正版連結？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "故事前提與選片方向",
+      "body": "FTHTD-230 由宍戶里帆演出，官方日文署名為宍戸里帆，片商資料列為 FALENO TUBE。本站來源簡介把女大學生文乃在月額支援網站發布成人內容，獲社團前輩協助，並回應支援者要求，設為這部同人漫畫改編的前提。簡介也稱企劃取材自系列三部作品；這是在說改編材料，不能據此寫出影片章節或各段順序。若你想先辨認作品中的創作者與支援者關係，本作的公開設定提供了明確線索。"
+    },
+    {
+      "heading": "與宍戶里帆其他作品怎麼選",
+      "body": "同樣由宍戶里帆演出的[DSOD-017](/works/dsod-017/)以酷暑房間為來源設定；[DSOD-067](/works/dsod-067/)則以熱瑜伽教室中的下藥情境為前提。兩者的重點各在環境或侵害風險，本作的簡介則從月額支援網站上的內容創作展開。想避開下藥題材，不宜只因 DSOD-067 也由她演出就把兩部視為同類。站內另有以住院治療為前提的[DSOD-089](/works/dsod-089/)、以大學友人常來過夜為前提的[DVAJ-757](/works/dvaj-757/)、多人精選企劃[MIZD-559](/works/mizd-559/)，以及以上司騷擾為設定的[SMOK-048](/works/smok-048/)。這些連結都是本站已發布的同演員評析；比較的是公開設定，並非觀看品質。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "FANZA 資料列導演為ヴェルベット長田，官方系列為「秘公開プラン」，廠牌標籤為「FALENO TUBE原作コラボ」；可核對的前作與後作尚無紀錄。官方發售日是 2026-11-19，官方配信開始日也是 2026-11-19，兩者雖同日，仍是不同日期類型。本站來源檔另記 2026-10-24；來源檔日期類型尚未核實，不能改稱官方發售日或配信開始日。\n配信版片長為 125 分鐘，FANZA 品番為 1fthtd00230。DVD 與 Blu-ray 版本片長尚無紀錄，故目前無法比較版本差距。"
+    },
+    {
+      "heading": "適合誰與資料界線",
+      "body": "偏好漫畫改編、想按訂閱創作與支援者要求這項設定選片的讀者，可以先查本作。若更想看熟人過夜的關係前提，可先比較 DVAJ-757；若不想接觸下藥或上司騷擾題材，則應分別留意 DSOD-067 與 SMOK-048 的來源設定。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，宍戶里帆的官方 X 也尚無紀錄；這些空缺不能用宣傳文案補成口碑或影片分段。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：來源檔日期比官方日期早，是否代表提早配信？答：尚不能這樣判斷；來源檔日期類型尚未核實，官方發售日與官方配信開始日則各有獨立紀錄。\n問：不同版本片長有差嗎？答：目前僅有配信版片長紀錄；DVD 與 Blu-ray 版本片長尚無紀錄，無法計算差距。\n問：有評價或章節可以參考嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。來源簡介所稱的三部改編材料，不等於可核對的影片章節表。"
+    },
+    {
+      "heading": "官方連結與出處",
+      "body": "本次核對日為 2026-12-20。日期、配信版資料、演員日文署名、導演與系列據已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)整理；正版購買資訊可查[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fthtd00230)。片商單獨的作品頁連結尚無紀錄，DVD 商品頁連結尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=irC9sjNgl4I&cat=19)只供對照來源檔，並非片商官網；本次未重新開啟該頁。本文使用已核對的資料與來源快照，沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c0e378a34e216d713498fc5fbb8c83fa0218962979a5c9c31af5cb4b60ca8077",
+    "response_sha256": "d48b8c770a9ad2dbfc3e3056f4e339d85c7be91a9da69d07a0d2df9c7c33a30b",
+    "research_input_sha256": "d9d35845e2dcb46637e225d8ebd89b0917eeb14870e72ccf74f7fd5ef00953d1",
+    "official_facts_sha256": "368f49f0d03b0de466f71c1274ecaa952b4bc10747e8c2812ae101f892a26025",
+    "official_listings_sha256": "2bd474b76b7b11b038418f256542dc5014602990b71fc328cfaaeb930cc347e2",
+    "related_source_ids": [
+      "MIZD-559",
+      "DSOD-017",
+      "DSOD-089",
+      "DVAJ-757",
+      "SMOK-048",
+      "DSOD-067"
+    ]
+  }
+}

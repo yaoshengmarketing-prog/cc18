@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-388",
+  "review_sha256": "3e5200eccd3916f53f48f85a757bb8f01cffd2ba6d67435850d486a8fbf9a2f4",
+  "selected_thesis": "本作的公開設定以主觀視角、雙耳錄音及多種角色情境為辨識點；偏好從單一人物關係展開的讀者，可對照同演員的室友題材。",
+  "title_basis": {
+    "performer": "久遠美緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "久遠美緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "完全主觀視角",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "久遠美緒",
+    "presentation_feature": "完全主觀視角",
+    "editorial_judgment": "以公開設定比較聆聽形式與人物關係的選片差異，並分列官方日期和配信版資料。",
+    "source_keywords": [
+      "久遠美緒",
+      "完全主觀視角",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介列出主觀視角、雙耳錄音，以及女僕咖啡廳、出差按摩和戀人等不同情境。",
+      "supports": "本作適合以聆聽形式和情境切換作為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 ROYD-377 評析標題指出，其人物關係從陌生室友開始。",
+      "supports": "兩作可按多種情境企劃與室友關係起點作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、配信開始日及配信版片長；來源檔另記一個日期。",
+      "supports": "三種日期須分開標示，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列片商ロイヤル、導演川尻、系列主観ASMR（ロイヤル）及日文出演署名七海那美。",
+      "supports": "可交代官方身分欄位，但不能由系列名稱推定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的七海那美升為主要繁中顯示名，也未推定兩種署名的藝名關係。",
+    "未推定系列前後作、影片章節、實際聲音效果、表演品質或觀眾口碑。",
+    "未補寫 DVD、Blu-ray 或既有官方頁資料的片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

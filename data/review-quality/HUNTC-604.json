@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-604",
+  "review_sha256": "6523713da4e65e2b6a8be03d035bb17f69b869bc7494ac3056f9f040c2c47ae5",
+  "selected_thesis": "標籤只指出飲酒聚會；官方原題與來源簡介另交代父母不在家、妹妹邀朋友留宿，以及兄長因聲響前去提醒後被強行拉入聚會。這段人物關係比單一場合標籤更能幫助讀者取捨。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "泥●スプラッシュ大乱交",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "泥●スプラッシュ大乱交！",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "泥●スプラッシュ大乱交",
+    "presentation_feature": "泥●スプラッシュ大乱交！",
+    "editorial_judgment": "比較場合標籤與具體人物設定，並把不同日期及版本資料分開呈現。",
+    "source_keywords": [
+      "泥●スプラッシュ大乱交",
+      "泥●スプラッシュ大乱交！",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方原題列出父母不在家、妹妹邀朋友留宿及初次飲酒的設定。",
+      "supports": "留宿聚會是本作公開設定的起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明兄長因聚會聲響前去提醒，之後被強行拉入聚會。",
+      "supports": "家人被捲入是單看飲酒聚會標籤無法得知的人物轉折。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方頁記錄發售日、DVD 版片長與導演；FANZA 公開前端資料記錄配信開始日及配信版片長。",
+      "supports": "日期類型與版本片長須分別閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員身分與經歷",
+    "同演員或同系列其他作品的情節比較",
+    "官方前作、後作與章節安排",
+    "DVD 與配信版的內容差異",
+    "FANZA 口碑及影片觀看感受",
+    "封面與同版本官方樣品圖的相似度"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}

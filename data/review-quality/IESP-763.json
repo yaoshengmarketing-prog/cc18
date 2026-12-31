@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "IESP-763",
+  "review_sha256": "848241411da29ca598ca6d37e8bd73478eb33d3b6a401ec8ec17ebbcfcd7fcc7",
+  "selected_thesis": "本作適合想按服務場所與待客關係挑選森澤佳奈作品的讀者；若想看鄰居關係或單人主題，本站另有設定更貼近的評析。",
+  "title_basis": {
+    "performer": "森澤佳奈(飯岡加奈子)",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "森澤佳奈(飯岡加奈子)",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "高級ソープ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "森澤佳奈(飯岡加奈子)",
+    "presentation_feature": "高級ソープ",
+    "editorial_judgment": "比較同演員作品各自建立的人物關係與場所，讓讀者依公開設定選片。",
+    "source_keywords": [
+      "森澤佳奈(飯岡加奈子)",
+      "高級ソープ",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定東京都內的泡泡浴服務場所，並提到熟客與親切待客。",
+      "supports": "以服務場所和待客關係作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的來源簡介分別記錄鄰居相遇、單人主題及一日店員企劃。",
+      "supports": "比較作品的具體設定差異及各自適合的選片需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長；來源檔另有日期原值。",
+      "supports": "將三種日期資訊分開標示，並只按已知版本記錄片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案對身形或服務的讚語寫成影片品質或演出評價。",
+    "未推定導演、系列前後作、官方章節、FANZA 評分或評論。",
+    "未描述觀看後才可能得知的畫面、聲音、台詞或節奏。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

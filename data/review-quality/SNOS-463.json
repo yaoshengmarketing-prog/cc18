@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-463",
+  "review_sha256": "8c900bf935a47aa234eea66ef3dd77a249e0d336ab0c6f0b9b48b30f689d2a78",
+  "selected_thesis": "本作的辨識點是大學社團前後輩之間，由學妹主動提出的親密約定；想按人物關係挑片，可與田野憂的夏祭、異世界女僕及反覆加碼企劃分開選。",
+  "title_basis": {
+    "performer": "田野憂",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "田野憂",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "可上床砲友",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "田野憂",
+    "presentation_feature": "可上床砲友",
+    "editorial_judgment": "比較同演員作品的故事前提：社團前後輩、夏祭活動、異世界女僕與反覆加碼的企劃，各自回答不同的選片需求。",
+    "source_keywords": [
+      "田野憂",
+      "可上床砲友",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明同社團的學妹喜歡學長，並主動提出親密約定。",
+      "supports": "本作以社團前後輩的人物關係作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品簡介分別以夏祭活動、異世界女僕情境及反覆加碼的企劃為主軸；三篇評析均已在本站發布。",
+      "supports": "同演員作品可按具體設定差異比較，無須推論成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "作品資料須保留日期類型與片長版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔另記錄 2026-12-09，日期類型未核實。",
+      "supports": "來源檔日期須與兩個官方日期分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未推定 DVD、Blu-ray 片長、官方系列、前後作、官方評分或章節。",
+    "未把來源宣傳語當作已觀看的演出與畫面評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}

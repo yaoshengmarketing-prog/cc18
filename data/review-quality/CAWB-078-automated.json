@@ -1,39 +1,53 @@
 {
   "schema_version": 2,
   "id": "CAWB-078",
-  "checked_at": "2026-11-04T17:52:15.028Z",
-  "review_sha256": "64b7cb3b6761a72b2e602573b176d72fed833f8eaeee4aeda26523a930dbc4bb",
+  "checked_at": "2026-12-15T10:25:29.305Z",
+  "review_sha256": "dda41834b3d0c62f04c1a7cc63af5d605ac7fd8473fce2d48206a8e95464257e",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections",
+    "missing_movie_id_in_titles",
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
     "insufficient_evidence",
-    "missing_creative_reconstruction_audit"
+    "missing_creative_reconstruction_audit",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "missing_movie_id_in_titles",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "就公開資訊來看，CAWB-078 最清楚的定位不是複雜劇情，而是掛在《kawaii*新人デビュ→》系列下的新人亮相。系列名與核心概念都直接指向「新人デビュ」，再加上來源摘錄裡可見「特級新人」「20週年」等宣傳字樣，讓這部作品的選片重點更接近一次強調新面孔登場的企劃包裝。換句話說，"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "insufficient_evidence",
@@ -42,14 +56,22 @@
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 5,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 4,
+    "search_questions": 2,
     "recommendations": 0
   }
 }

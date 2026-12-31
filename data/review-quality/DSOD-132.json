@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-132",
+  "review_sha256": "43366144ff5444f201dd0eab250097cab03cca61ebf3ec28ee7d429ff19d1e22",
+  "selected_thesis": "本作的公開賣點是杏津杏參與的無預設劇本雙人企劃；相較之下，DSOD-108 有明確家庭角色，PPBD-325 則以多人姿勢為題。三者適合的選片需求不同，不能由宣傳詞判定實際呈現品質。",
+  "title_basis": {
+    "performer": "杏津杏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "杏津杏",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "完全沒有劇本",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "台本・演出・演技一切ナシ 本能の赴くまま、快楽に身をゆだねる",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "杏津杏",
+    "presentation_feature": "完全沒有劇本",
+    "editorial_judgment": "從公開設定回答同演員作品怎麼選，並把三種日期與兩個版本的片長分清楚。",
+    "source_keywords": [
+      "杏津杏",
+      "完全沒有劇本",
+      "台本・演出・演技一切ナシ 本能の赴くまま、快楽に身をゆだねる",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介反覆強調無劇本、無預設演出及雙人企劃。",
+      "supports": "可將企劃形式作為選片線索，但不能把宣傳中的「真實」當成已核實的觀看結論。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-108 的來源簡介列出母親與姊姊兩種家庭角色。",
+      "supports": "偏好明確角色關係的讀者，可與本作的企劃形式作出區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PPBD-325 的來源標題與簡介以多人姿勢為題。",
+      "supports": "偏好多人共同構成主題的讀者，可先查該作；本作的公開資料則集中於杏津杏的雙人企劃。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版資料。",
+      "supports": "官方發售日、官方配信開始日與來源檔日期須分列；版本片長亦須各按其商品版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把文案所稱的自然反應、真實感或紀錄片視為已觀看後的結論。",
+    "不推定影片章節、前後作順序、演員經歷或官方評價。",
+    "尚無同版本官方樣品圖的可核對資料，因此不判斷封面與影片公開畫面的差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

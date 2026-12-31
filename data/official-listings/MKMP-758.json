@@ -1,24 +1,802 @@
 {
   "schema_version": 1,
   "id": "MKMP-758",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-22",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "million（ミリオン）",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mkmp00758",
+    "checked_at": "2026-12-22"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=mkmp00758",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-22",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=Ciqp48pHtd2&cat=19",
+      "checked_at": "2026-12-22",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "mkmp00758",
-    "distribution_start": "2026-09-05",
-    "official_release": "2026-09-08",
-    "minutes": 240,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=mkmp00758",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-22"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-22"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "ADN-813",
+      "title": "因為自卑而靠近，兩人想要的關係相同嗎？",
+      "path": "/works/adn-813/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ATID-710",
+      "title": "ATID-710｜職場失意後改變服裝的決定選片評析",
+      "path": "/works/atid-710/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "AVSA-228",
+      "title": "從魚眼賣點看造型題材怎麼選",
+      "path": "/works/avsa-228/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "AVSA-456",
+      "title": "AVSA-456｜北野未奈掌控公寓房間",
+      "path": "/works/avsa-456/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "AVSA-465",
+      "title": "咖啡廳引導與公寓控制，怎麼選北野未奈這兩部作品",
+      "path": "/works/avsa-465/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "BABM-004",
+      "title": "從鄰居晚餐開始的照顧關係",
+      "path": "/works/babm-004/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "CAWB-046",
+      "title": "兩人同時告白，姊妹反差怎麼選",
+      "path": "/works/cawb-046/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "CEAD-439",
+      "title": "單人企劃與職場角色，怎麼選北野未奈的作品",
+      "path": "/works/cead-439/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "CJOD-547",
+      "title": "耳邊低語，讓這場偷情設定靠得更近",
+      "path": "/works/cjod-547/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASD-774",
+      "title": "公司酒席與上下級關係，如何成為選片線索？",
+      "path": "/works/dasd-774/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASD-951",
+      "title": "見家長與搬離施壓，怎麼選北野未奈的家庭關係作品",
+      "path": "/works/dasd-951/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASS-231",
+      "title": "從姊弟同居設定看本作的選片界線",
+      "path": "/works/dass-231/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASS-553",
+      "title": "從妻子的外遇到丈夫介入：這部婚姻題材怎麼選",
+      "path": "/works/dass-553/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASS-562",
+      "title": "從酒會到旅館：辨認這部出差題材的界線",
+      "path": "/works/dass-562/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DASS-812",
+      "title": "金錢如何改變原有的欺負關係",
+      "path": "/works/dass-812/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DLDSS-572",
+      "title": "同一段上班時間，婚姻距離從何而來",
+      "path": "/works/dldss-572/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DOKI-040",
+      "title": "三名新人接受培訓，和北野未奈的單人主導作品怎麼選",
+      "path": "/works/doki-040/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DOKS-688",
+      "title": "DOKS-688｜長鏡頭與雙視角的系列合輯",
+      "path": "/works/doks-688/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSJH-021",
+      "title": "DSJH-021 椿莉香｜多位 OL 的把柄與蔑視眼神",
+      "path": "/works/dsjh-021/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSOD-091",
+      "title": "賭場裡的債務安排，與鄰居題材怎麼選？",
+      "path": "/works/dsod-091/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSOD-112",
+      "title": "DSOD-112 美園和花｜受託介入選片評析",
+      "path": "/works/dsod-112/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSOD-118",
+      "title": "DSOD-118｜離婚半年後，時間停止為何才登場？",
+      "path": "/works/dsod-118/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DSOD-134",
+      "title": "親友與職場關係，這部該怎麼選？",
+      "path": "/works/dsod-134/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DVAJ-548",
+      "title": "從課堂與休息時間的設定選片",
+      "path": "/works/dvaj-548/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "DVMM-445",
+      "title": "DVMM-445 天馬唯｜家事代行再次到訪的人妻選片評析",
+      "path": "/works/dvmm-445/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "EKDV-801",
+      "title": "從受託照顧看人物關係的轉折",
+      "path": "/works/ekdv-801/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "EMBM-055",
+      "title": "EMBM-055｜六位已婚演員的黑絲襪主題選片評析",
+      "path": "/works/embm-055/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "FCDSS-117",
+      "title": "FCDSS-117｜運動制服主題總集篇選片評析",
+      "path": "/works/fcdss-117/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "FJIN-171",
+      "title": "FJIN-171 天馬唯｜天馬唯與清潔代行的舊識重逢",
+      "path": "/works/fjin-171/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "FJIN-173",
+      "title": "FJIN-173 北野未奈｜備孕夫妻與模特兒邀約選片評析",
+      "path": "/works/fjin-173/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HEZ-919",
+      "title": "HEZ-919 吉根柚莉愛｜婚後未說出口的偏好與諮詢選片評析",
+      "path": "/works/hez-919/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HHKL-168",
+      "title": "從借衣日常走向手足禁忌",
+      "path": "/works/hhkl-168/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-283",
+      "title": "先賺製作費，再把目標放上賽馬",
+      "path": "/works/hmn-283/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-288",
+      "title": "從婚姻祕密選 AIKA 作品",
+      "path": "/works/hmn-288/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-507",
+      "title": "交通受阻後同房，怎麼選北野未奈的職場角色作品",
+      "path": "/works/hmn-507/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-640",
+      "title": "從下班後招攬，分辨北野未奈的不同主導設定",
+      "path": "/works/hmn-640/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-647",
+      "title": "從人物關係辨認這部解禁題材",
+      "path": "/works/hmn-647/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-894",
+      "title": "HMN-894 東條夏｜護士治療角色扮演選片評析",
+      "path": "/works/hmn-894/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-913",
+      "title": "同是東條夏，工廠與病房把主導權放在誰手上？",
+      "path": "/works/hmn-913/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HMN-931",
+      "title": "從租屋理由開始的女裝身分設定",
+      "path": "/works/hmn-931/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "HNMG-002",
+      "title": "從公開設定辨認本作的題材界線",
+      "path": "/works/hnmg-002/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "JUL-412",
+      "title": "丈夫離家後，婚姻衝突從哪裡開始？",
+      "path": "/works/jul-412/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "JUQ-179",
+      "title": "丈夫缺席的露營，如何成為選片線索？",
+      "path": "/works/juq-179/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "JUQ-501",
+      "title": "從借住到報復：親屬關係如何決定選片方向",
+      "path": "/works/juq-501/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "JUQ-505",
+      "title": "熟人關係轉入泡泡浴店，這個設定適合誰？",
+      "path": "/works/juq-505/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MDBK-429",
+      "title": "MDBK-429｜三位貓咪扮裝者的居家企劃",
+      "path": "/works/mdbk-429/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MDBK-432",
+      "title": "四人褲襪企劃，怎麼和北岡果林的劇情作品選？",
+      "path": "/works/mdbk-432/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIAA-745",
+      "title": "從公開場合的接吻設定，辨認這部約會題材",
+      "path": "/works/miaa-745/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIAB-677",
+      "title": "MIAB-677｜夢幻女郎第101部的紀錄宣傳",
+      "path": "/works/miab-677/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIAB-681",
+      "title": "同是裸體攝影，這次的秘密藏在休息空檔",
+      "path": "/works/miab-681/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIAB-682",
+      "title": "MIAB-682 有岡美羽｜退役搜查官遇見舊仇",
+      "path": "/works/miab-682/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIDA-410",
+      "title": "從兄妹關係看三日設定的選片界線",
+      "path": "/works/mida-410/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIDA-771",
+      "title": "轉校生身分揭露後，怎麼選這部校園風格作品",
+      "path": "/works/mida-771/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIDA-776",
+      "title": "MIDA-776 松本一香｜站街女救濟蕾絲邊：設定先行的企劃片",
+      "path": "/works/mida-776/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIDA-875",
+      "title": "系列追擊設定，怎麼和喝酒、粉絲挑戰企劃選",
+      "path": "/works/mida-875/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIH-002",
+      "title": "喝酒企劃與粉絲挑戰，該怎麼選",
+      "path": "/works/mih-002/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIH-012",
+      "title": "粉絲參與挑戰，怎麼和轉校生劇情選",
+      "path": "/works/mih-012/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MILK-318",
+      "title": "從伴侶與職場關係，挑選天馬唯作品",
+      "path": "/works/milk-318/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MIZD-559",
+      "title": "多人精選與單人情境作品，該怎麼選？",
+      "path": "/works/mizd-559/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MKMP-751",
+      "title": "MKMP-751 尾崎惠梨香｜五種情境企劃選片評析",
+      "path": "/works/mkmp-751/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MKMP-768",
+      "title": "叱責女僕與多情境企劃，怎麼選？",
+      "path": "/works/mkmp-768/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MKMP-769",
+      "title": "從一場豪雨開始，怎麼選這部改編作品",
+      "path": "/works/mkmp-769/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MKMP-770",
+      "title": "MKMP-770｜乙愛麗絲參與既有企劃系列選片評析",
+      "path": "/works/mkmp-770/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MKON-069",
+      "title": "地下帳號被發現後，故事走向哪種關係衝突？",
+      "path": "/works/mkon-069/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MMPB-144",
+      "title": "MMPB-144｜十人概念咖啡廳與指名競爭",
+      "path": "/works/mmpb-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MNGS-077",
+      "title": "MNGS-077｜美園和花返家後的繼父控制",
+      "path": "/works/mngs-077/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MNGS-081",
+      "title": "從偷錢指控看女僕題材的選片界線",
+      "path": "/works/mngs-081/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MNGS-089",
+      "title": "從舊識重逢到婚外關係，這部該怎麼選",
+      "path": "/works/mngs-089/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MRSS-124",
+      "title": "丈夫想保護妻子，故事衝突從哪裡開始？",
+      "path": "/works/mrss-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MUCD-369",
+      "title": "四人制服精選，與單人作品怎麼選",
+      "path": "/works/mucd-369/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MVG-171",
+      "title": "MVG-171｜蘭華的職場失誤與集體懲處",
+      "path": "/works/mvg-171/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "MYAB-003",
+      "title": "旁觀兒子夫妻，這個家庭視角適合誰？",
+      "path": "/works/myab-003/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "NACT-225",
+      "title": "從前後輩關係看新居受困設定",
+      "path": "/works/nact-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "NGOD-365",
+      "title": "從求助對象辨認這部家庭關係題材",
+      "path": "/works/ngod-365/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "NGOD-371",
+      "title": "從清潔工作中的重逢，看兩種不同的衝突起點",
+      "path": "/works/ngod-371/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "NGOD-376",
+      "title": "一封搬離通知，如何區分北野未奈的兩種角色設定",
+      "path": "/works/ngod-376/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "NSFS-513",
+      "title": "NSFS-513 Nia（伊東愛瑠）｜社長夫人與前部下重逢",
+      "path": "/works/nsfs-513/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "OTIN-029",
+      "title": "從前部下設定看天馬唯的職場關係作品",
+      "path": "/works/otin-029/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "PPBD-325",
+      "title": "群像姿勢主題，怎麼和九井珠奈緒的角色造型作品選？",
+      "path": "/works/ppbd-325/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "PPPE-292",
+      "title": "從潛入任務選 AIKA 作品",
+      "path": "/works/pppe-292/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "PRIAN-058",
+      "title": "PRIAN-058 月野かすみ｜避暑地的大姊姊形象企劃",
+      "path": "/works/prian-058/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "PRPM-001",
+      "title": "兩位婚禮策劃師，如何改變雙人題材的選片方向？",
+      "path": "/works/prpm-001/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "PYM-577",
+      "title": "PYM-577 河合陽菜、一條美緒、本田桃、有加里野乃香、宮城理惠、西尾真里奈、柊みおり、藤川乃風、音羽ゆうあ、命永遠｜等10人｜騎乘位特化：明確展示型企劃的選片判斷",
+      "path": "/works/pym-577/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "REBD-1063",
+      "title": "REBD-1063 AIKA｜Aika4印象寫真：延續海外拍攝的展示型企劃",
+      "path": "/works/rebd-1063/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ROYD-350",
+      "title": "ROYD-350 木下日葵（花澤日葵）｜女上司的雙重權勢選片評析",
+      "path": "/works/royd-350/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ROYD-359",
+      "title": "闖入同居生活的人，與職場女上司有何不同？",
+      "path": "/works/royd-359/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ROYD-370",
+      "title": "新室友入住，與外人闖入同居生活有何不同？",
+      "path": "/works/royd-370/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ROYD-380",
+      "title": "從家庭關係辨認這部黑絲襪題材",
+      "path": "/works/royd-380/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ROYD-381",
+      "title": "漫畫原稿被看見，這段鄰居關係從何開始？",
+      "path": "/works/royd-381/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SDAB-054",
+      "title": "從請教起步，與女友照顧情境怎麼選",
+      "path": "/works/sdab-054/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SDAB-108",
+      "title": "從出道定位與資料差異認識本作",
+      "path": "/works/sdab-108/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SDDE-773",
+      "title": "SDDE-773｜從結界設定看公寓群像怎麼選",
+      "path": "/works/sdde-773/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SKMN-015",
+      "title": "朋友妻子的主動邀約，和搬離施壓怎麼選",
+      "path": "/works/skmn-015/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SODAH-006",
+      "title": "從讀書會到告白，這段關係適合誰選？",
+      "path": "/works/sodah-006/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SONE-004",
+      "title": "從出道企劃設定挑選逢澤美優作品",
+      "path": "/works/sone-004/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SQTE-732",
+      "title": "從雙人參與辨認選片方向",
+      "path": "/works/sqte-732/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SQTE-738",
+      "title": "從按摩服務關係挑選逢澤美優作品",
+      "path": "/works/sqte-738/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SUJI-323",
+      "title": "從人物關係辨認禁忌兄妹題材",
+      "path": "/works/suji-323/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "SYKH-200",
+      "title": "長靴與緊身衣，是這部精選的主要選片線索",
+      "path": "/works/sykh-200/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "TIKB-098",
+      "title": "從同意界線看 AIKA 的不同題材",
+      "path": "/works/tikb-098/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "VAGU-221",
+      "title": "妻子的提議如何改變丈夫的發表會危機？",
+      "path": "/works/vagu-221/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "WAAA-704",
+      "title": "雙人女上司與職場權力設定怎麼選",
+      "path": "/works/waaa-704/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "WAAA-719",
+      "title": "從戀人衝突開始，怎麼和同演員作品選？",
+      "path": "/works/waaa-719/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "XVSR-430",
+      "title": "服務場所相似，角色任務不同",
+      "path": "/works/xvsr-430/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "YUJ-074",
+      "title": "YUJ-074｜借傘導致感冒，女友前來照顧選片評析",
+      "path": "/works/yuj-074/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "ZMAR-171",
+      "title": "兩種人物關係收在一起，該怎麼選？",
+      "path": "/works/zmar-171/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-22"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-22"
   }
 }

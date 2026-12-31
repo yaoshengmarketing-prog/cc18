@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "id": "VRNC-115",
+  "checked_at": "2026-12-13T08:58:58.022Z",
+  "review_sha256": "ef6eafa224917e500d8bae982cebe05c7f724d72cb6f0e161bb5972b19bf272c",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "VRNC-115 的來源標題寫四人溫泉旅行，並標示為「葵＆麻美」版本；來源簡介談的卻不是悠閒泡湯，而是男性一方在旅行中的偷窺與夜間越界行為。這是選片時最有用的差別：想看群體旅行場景，可以把本作列入候選；若期待的是單純放鬆的旅行題材，或不接受這類越界情節，就不宜只憑「溫泉旅行」四字"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 4,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

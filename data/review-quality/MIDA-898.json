@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-898",
+  "review_sha256": "70ac523caf06fc2ff7b9f60c5da425e87f04490e4cb16a34a3839f44196cc318",
+  "selected_thesis": "來源簡介把競賽泳衣放進賽前受傷與整復院治療的情境；選片時，應把這部視為涉及惡德業者與治療權力失衡的劇情設定，而非僅憑泳裝標籤判斷。",
+  "title_basis": {
+    "performer": "九野雛乃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "九野雛乃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "不斷被送上高潮的我",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "九野雛乃",
+    "presentation_feature": "不斷被送上高潮的我",
+    "editorial_judgment": "根據公開簡介辨認泳裝標籤背後的整復院劇情，並分清來源檔日期、官方配信開始日、官方發售日與兩種版本片長。",
+    "source_keywords": [
+      "九野雛乃",
+      "不斷被送上高潮的我",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載賽前受傷、前往整復院及被要求換上競賽泳衣。",
+      "supports": "泳衣與治療情境相連，作品不宜只按泳裝造型選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱整復院為惡德業者，並描述治療場合中的越界行為。",
+      "supports": "適合與不適合的判斷須交代權力失衡及非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄發售、配信及版本片長。",
+      "supports": "日期須依類型分列，片長須依 DVD 版與配信版分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、演出或影片節奏。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推測官方系列、前後作、章節或 FANZA 口碑。",
+    "未憑印象加入同演員站內作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

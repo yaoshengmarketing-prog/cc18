@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "DFE-117",
+  "generated_at": "2026-12-29T20:47:43.260Z",
+  "source_snapshot_hash": "sha256:0d831012e12c49320884888113e41360339519f8ac019bb66d4b0acd17767edb",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想按公開設定選片，先確認自己能否接受本作的強制情境，再與同演員作品的其他互動規則比較。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源檔簡介以強制情境和承受痛苦作為本作設定。",
+      "AARM-381 的來源快照著重雙人互動與延遲高潮。",
+      "ECB-172 的來源快照著重多人控制高潮的企劃規則。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先辨認真北祈作品之間的情境差異，且能接受本作強制設定的讀者。",
+      "需要先核對官方配信日期與版本資料，再決定選購入口的讀者。"
+    ],
+    "not_for": [
+      "不想接觸強制或痛苦設定的讀者；本作來源簡介明確以此為主軸。",
+      "必須依官方章節表或既有讀者評分篩選作品的讀者；兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "ECB-172",
+      "relation_type": "same_performer",
+      "reason": "同樣由真北祈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "真北祈"
+      ],
+      "contrast_signals": [
+        "倉木詩織",
+        "依本詩織"
+      ]
+    },
+    {
+      "movie_id": "AARM-381",
+      "relation_type": "same_performer",
+      "reason": "同樣由真北祈出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "真北祈"
+      ],
+      "contrast_signals": [
+        "水端麻美",
+        "打手槍"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與站內另外兩部同演員作品的公開設定有何差異？",
+    "三種日期各代表什麼？",
+    "目前有哪些版本、評價與正版連結資料？"
+  ]
+}

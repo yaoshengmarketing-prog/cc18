@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MVSD-719",
+  "review_sha256": "49f9359054cf64749d9a990a7a653201e6a8253c78a43dc11592bd23ca9967ac",
+  "selected_thesis": "本作可辨識的選片重點，是丈夫將妻子交給町內會、由定期聚會形成的集體脅迫設定；「人妻」標籤只交代人物身分，無法替代這項題材判斷。",
+  "title_basis": {
+    "performer": "恋月のあ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "恋月のあ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "町內會獻祭肉便器",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "恋月のあ",
+    "presentation_feature": "町內會獻祭肉便器",
+    "editorial_judgment": "回答人妻標籤沒有說清楚的選片問題：本作的衝突來自丈夫與町內會的集體安排，而非單憑人物婚姻身分。",
+    "source_keywords": [
+      "恋月のあ",
+      "町內會獻祭肉便器",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介描述每隔一個月、週日下午在町會所舉行的聚會，並稱妻子由丈夫交給町內會。",
+      "supports": "可將町內會規則與丈夫的安排寫為本作公開設定，並據此說明非自願題材的取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤含「人妻・主婦」，官方日文標題也寫到丈夫與町內會住戶。",
+      "supports": "「人妻」只標出人物身分；標題與簡介才提供集體安排這項具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分列官方發售日 2026-12-15、官方配信開始日 2026-12-11，以及配信版 140 分鐘。",
+      "supports": "日期須分別標明類型，片長只歸於配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-12-11；已核對資料沒有確認該欄的日期類型。",
+      "supports": "即使與官方配信開始日同日，也須保留為來源檔日期並標明類型尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的中文譯名升為演員主要名稱。",
+    "未推測導演、官方系列、前後作、DVD 資料或其他同演員作品。",
+    "未從宣傳文案推論成片品質、實際段落、演出或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

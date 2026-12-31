@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-085",
+  "review_sha256": "5d5a57dc0735f3e845faee0514b7f1801bfc26f24a925e2bbf42fc0789805f87",
+  "selected_thesis": "本作的選片關鍵是交通中斷、醉倒與上司同房形成的職場權力困境；同系列的相似標題不足以取代各部簡介的具體差異。",
+  "title_basis": {
+    "performer": "葉月なぎさ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葉月なぎさ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "出差地突降豪雨",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葉月なぎさ",
+    "presentation_feature": "出差地突降豪雨",
+    "editorial_judgment": "以豪雨造成的行程中斷為切入點，比較同系列簡介如何安排不同的人物阻隔，並明確標示醉酒與職場權力關係。",
+    "source_keywords": [
+      "葉月なぎさ",
+      "出差地突降豪雨",
+      "出張先で集中豪雨 嫌いな上司の前でまさか酔い潰れ…突然の相部",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品資料",
+      "supports": "ダスッ！列出演員葉月なぎさ、導演イナバール、官方系列、發售日及 DVD 版片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "配信開始日與配信版片長有獨立紀錄，應與片商的 DVD 資料分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "豪雨使交通中斷，人物在居酒屋等待，之後出現醉倒與上司同房的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同系列作品來源快照",
+      "supports": "DSOD-102 的簡介另提男友來電；這是公開設定的差異，不能據此推論兩部的成片品質。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「葉月渚」升為主要人物名稱，也未從日文假名推造漢字姓名。",
+    "未推定本作與其他同系列作品的正式前後作順序。",
+    "未推論影片的鏡位、聲音、表演、節奏或實際章節。",
+    "未將宣傳簡介或版本片長差異當作成片品質證據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

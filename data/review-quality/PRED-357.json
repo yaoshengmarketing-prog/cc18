@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "PRED-357",
+  "review_sha256": "957e80837762356d6d5aaa2b44f2329ff55612a9a031d66d661314970e8ccf5e",
+  "selected_thesis": "本作的公開設定從星奈愛主動搭訕並邀對方前往賓館展開；同演員的 PRED-429 則以婚內外遇猜疑和控制推動衝突。兩者適合的選片需求不同。",
+  "title_basis": {
+    "performer": "星奈愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "星奈愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "星奈愛逆搭訕搞痴女",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "星奈愛",
+    "presentation_feature": "星奈愛逆搭訕搞痴女",
+    "editorial_judgment": "以人物關係的起點比較同演員作品，並將配信與 DVD 的日期、片長分開核對。",
+    "source_keywords": [
+      "星奈愛",
+      "星奈愛逆搭訕搞痴女",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔快照記載星奈愛主動搭訕、與對方前往賓館，互動延續一晚。",
+      "supports": "本作以主動邀約為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-429 的關聯作品快照以妻子外遇猜疑及丈夫的婚內控制為故事前提，且本站已有該作評析。",
+      "supports": "同演員兩作可依人物關係與衝突來源區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列發售日 2021-11-16、DVD 版 170 分鐘、導演さもあり，系列欄未列。",
+      "supports": "官方發售、實體版本與製作資料的標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日 2021-11-12、配信版 171 分鐘。",
+      "supports": "配信資料須與 DVD 版本及來源檔日期分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將官方標題中的時間說法解讀為已核實的影片分段或實際觀看感受。",
+    "不把 PRED-429 稱為本作前作或後作。",
+    "不推測 FANZA 評價、評論內容或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "MIAA-744",
+  "generated_at": "2026-12-20T11:10:46.759Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIAA-744.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "白桃花",
+    "premise": "作品以「白桃花」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「白桃花」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "白桃花",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "白桃花的站內作品中，本作與舊識重逢題材的選片差別是什麼？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIAA744",
+      "supports": "片商作品頁列出官方發售日、DVD 版片長、導演、標籤、日文演員署名及官方系列欄狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對資料記錄官方配信開始日及配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=cb3Aeal4k3R&cat=19",
+      "supports": "本站來源檔保留職場聚會、錯過末班車的設定與來源檔日期；本次未另開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=nJut7jcX51n&cat=19",
+      "supports": "已提供的來源快照記錄 MIAA-788 的舊識再會設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rwhpwDxvPg&cat=19",
+      "supports": "已提供的來源快照記錄 ROYD-112 的青梅竹馬久別重逢設定。"
+    }
+  ],
+  "angle_candidates": [
+    "比較職場同事關係與舊識重逢的故事起點。",
+    "釐清發售、配信與來源檔日期，以及兩種版本片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作從後輩同事與公司飲酒會出發；若想看既有交情重新變化，白桃花的站內重逢題材更貼近需求。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白桃花",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白桃花的職場飲酒會後續",
+  "display_short_title": "職場飲酒會後續",
+  "title": "從同事到舊識：白桃花作品怎麼選",
+  "seo_title": "MIAA-744 白桃花｜職場飲酒會後續選片評析",
+  "social_title": "MIAA-744 白桃花職場飲酒會後續選片評析",
+  "short_review": "白桃花（官方日文署名白桃はな）在本作的公開設定中是後輩同事，故事由公司飲酒會與錯過末班車推進。它與站內幾部舊識重逢題材的差別，在於兩人的關係起點。",
+  "editorial_angle": "以人物原本是否熟識作為選片依據，並分清官方日期與 DVD、配信兩種版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定後輩同事、公司飲酒會與錯過末班車。",
+      "supports": "本作可按職場關係及聚會後的情境挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIAA-788 的來源快照寫舊識再會；ROYD-112 的來源快照寫青梅竹馬久別重逢。",
+      "supports": "同演員作品可以依人物是否已有舊交情作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁列官方發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期類型與片長版本須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不從宣傳文案推論成片品質、實際段落或演出感受。",
+    "不把同演員作品稱為官方前後作或同系列。",
+    "不補寫尚無紀錄的 FANZA 評分、評論或官方章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看職場同事在公司聚會後發展的公開設定，可先查本作；想看原本相識的人重逢，可比較站內其他白桃花作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以後輩同事、公司飲酒會及錯過末班車串起設定。",
+      "片商作品頁列導演タイガー小堺，官方系列欄未列。"
+    ],
+    "audience_for": [
+      "偏好職場同事關係，並想從公司飲酒會這個明確起點挑片的讀者。",
+      "想比較白桃花作品中「原本是同事」與「久別重逢」兩種人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "專找青梅竹馬重逢設定的讀者；ROYD-112 的來源快照更直接符合這項條件。",
+      "必須先有官方章節表或 FANZA 評價才決定的讀者；這兩類資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同演員的重逢題材差在哪？",
+      "三個日期與兩種版本片長各指什麼？",
+      "目前能否查到官方章節及 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "職場關係是這部的選片起點",
+      "body": "MIAA-744 是 MOODYZ 收錄白桃花的作品；片商官方日文署名為白桃はな。本站來源簡介把她設定為公司的後輩同事：公司飲酒會後，兩人錯過末班車，故事轉往旅館。這個起點讓選片問題很具體：讀者想看的是原本在同一職場的人於聚會後改變相處情境，還是原本相識的人多年後再會？來源文案對人物和身形的形容屬宣傳說法，不能拿來判斷影片的實際呈現。"
+    },
+    {
+      "heading": "與白桃花其他作品怎麼選",
+      "body": "本站已發布的同演員評析包括 [MIAA-788](/works/miaa-788/)、[ROYD-112](/works/royd-112/)、[HND-896](/works/hnd-896/) 與 [MIFD-131](/works/mifd-131/)。已提供的來源快照中，MIAA-788 從舊識在應召網站再會展開，並涉及威脅情境；ROYD-112 則從青梅竹馬畢業後久別重逢展開。兩部的關係都建立在過去的交情上，本作則先確立為後輩同事，再由公司聚會推進。想看職場關係的讀者可先查本作；想看重逢後的舊交情如何成為故事前提，可查 ROYD-112。若不想碰觸 MIAA-788 來源明示的威脅設定，選片時尤其應分清兩者。HND-896 與 MIFD-131 也有站內評析可延伸查閱，但本次材料不足以把它們排成本作的前後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "MOODYZ [官方作品頁](https://moodyz.com/works/detail/MIAA744)列官方發售日為 2022 年 12 月 20 日，DVD 版 120 分鐘，導演為タイガー小堺，標籤為「みんなのキカタン」；官方系列欄未列。FANZA 公開前端資料列官方配信開始日為 2022 年 12 月 16 日，配信版 118 分鐘。兩種版本記錄相差 2 分鐘，這項數字差異本身不說明內容差異。本站來源檔另記 2022 年 12 月 20 日；來源檔日期類型尚未核實，不能因它與官方發售日相同，就替它改標日期類型。官方資料及連結的本次核對日為 2026 年 12 月 20 日。官方章節表尚無紀錄；官方前後作關係尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及正版資料入口",
+      "body": "若你偏好後輩同事與公司飲酒會構成的成人情境，本作的公開簡介能讓你先確認故事起點。若你要的是青梅竹馬重逢，ROYD-112 的來源設定更切題；若要先看逐段安排才選片，官方章節表目前尚無紀錄。正版資料可查 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIAA744)及[官方女優頁](https://moodyz.com/actress/detail/796004)。\n配信版 118 分鐘，商品連結見 [FANZA 配信版頁](https://video.dmm.co.jp/av/content/?id=miaa00744)。\nDVD 版 120 分鐘。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=miaa744/)的網址取自 MOODYZ 作品頁購買連結，本次未打開該 DVD 頁，故不引用其其他欄位。本站[來源頁](https://cc18.tv/player.php?uuid=cb3Aeal4k3R&cat=19)供對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄。本次沒有觀看影片內容，上述取捨僅依公開資料。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到三個日期？答：2022 年 12 月 20 日是 MOODYZ 列出的官方發售日；2022 年 12 月 16 日是 FANZA 資料列出的官方配信開始日；本站來源檔另存 2022 年 12 月 20 日，來源檔日期類型尚未核實。問：兩個片長何者正確？答：兩者分屬不同版本，MOODYZ 記 DVD 版 120 分鐘，FANZA 資料記配信版 118 分鐘。問：有評價或章節可參考嗎？答：FANZA 評價分數、評論及官方章節表目前均尚無紀錄，不能據此推論口碑或影片分段。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6ac6978406eb13f6c6253ed45e7693af8fda8f5cba3c4705941f8184b0f98a23",
+    "response_sha256": "a3b195cfe5a962535b647f3bbcb0af05a275e40194f408b66f2ba358405d2ca2",
+    "research_input_sha256": "5aca771edd4506840d3009e868171dcfbac147847fec60ab9ef957daa41aa89a",
+    "official_facts_sha256": "616f11f0a7374299d7924d01ff689797b4fbbf490fdb4e277ecda3caa8cfca63",
+    "official_listings_sha256": "1b1d2eca2ca0ccb20c0548210d62e5fc181bf5df585cb8255ccef4081418b1d0",
+    "related_source_ids": [
+      "MIAA-788",
+      "MIFD-131",
+      "HND-896",
+      "ROYD-112"
+    ]
+  }
+}

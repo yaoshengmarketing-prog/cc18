@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DOCM-006",
+  "review_sha256": "fbdcd4d5b12cc10f6888e976e81a01f15e1a32e8d986a105b847f511bef75f39",
+  "selected_thesis": "本作的辨識點是服飾店員原本受邀擔任模特兒，來源簡介再將拍攝轉向成人情境；選片時可用這個起點，與天川空其他作品的拍攝取消、直接展示或角色立場變化區分。",
+  "title_basis": {
+    "performer": "天川空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天川空",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "エロがりオンナ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "天川空",
+    "presentation_feature": "エロがりオンナ",
+    "editorial_judgment": "以拍攝邀約如何建立人物起點作比較，只判讀公開設定，不將宣傳語當成已核實的人物經歷或成片品質。",
+    "source_keywords": [
+      "天川空",
+      "エロがりオンナ",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫服飾店員受邀擔任模特兒，原定為擺姿勢的拍攝，隨後轉向成人情境。",
+      "supports": "本作以拍攝邀約及設定轉變作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介宣稱人物因影片受到關注，擁有40萬追蹤者。",
+      "supports": "這是作品宣傳中的人物設定，不能據此確認天川空本人的社群數據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站掃描列出 DSOD-097、EKDV-831、GVH-891 三篇同演員已發布評析；所附簡介分別著重直接展示、拍攝取消後搭訕，以及言語嘲諷與立場變化。",
+      "supports": "可比較同演員作品的人物起點，並提供對應的站內連結。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對摘要只保留 2026-12-10 為來源檔日期；官方日期、版本片長、導演、官方系列、評價與章節表均尚無紀錄。",
+      "supports": "各缺欄須明示狀態，不得將來源檔日期或宣傳文案改稱官方版本資料。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳中的追蹤人數寫成已核實的人物經歷。",
+    "未將來源系列名稱認定為官方系列，也未推定前作或後作。",
+    "未從來源簡介推論實際畫面、聲音、演出或影片章節。",
+    "未補造官方發售日、配信開始日、版本片長、導演或評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SDAM-183",
-  "checked_at": "2026-11-04T22:48:23.222Z",
-  "review_sha256": "beec56edfb9666d03f9d15e97a19f788b2b8eafa6040efda6bbd7662b0320c75",
+  "checked_at": "2026-12-20T08:26:16.053Z",
+  "review_sha256": "e8dc67ca156de2ff8344bd48210f0162712c1ae23dbcdf349b301fd82e5e240e",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,9 +10,13 @@
   "repair_issues": [],
   "notes": [
     "formulaic_pivot_observed",
-    "insufficient_sections",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_primary_source_adult_topic",
     "insufficient_evidence",
-    "non_specific_evidence"
+    "non_specific_evidence",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
@@ -21,14 +25,20 @@
       "matches": 1,
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "如果只看目前可追溯的公開資訊，SDAM-183 最清楚的兩個訊號就是「窈窕」與「淫亂・過激系」。前者把重點放在外型輪廓，後者則直接標示刺激方向，因此這部作品的選片邏輯很明確：不是先賣角色設定，也不是先賣故事背景，而是先用身形印象與強刺激標籤抓住目標觀眾。對想快速判斷口味的人來說，"
+          "paragraph": 4,
+          "excerpt": "公開簡介的辨識點不是單純同住，而是由無處可去引出收留，再由敘事者以第一人稱描述控制關係。適合想先確認交友軟體相識、寄居與權力落差是否構成題材核心的讀者；若只想看雙方平等協商、沒有侮辱或暴力設定的關係故事，這份文案已足以判斷不合需求。官方章節表尚無紀錄，因此無法依片段順序或個別場景"
         }
       ]
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_primary_source_adult_topic",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "insufficient_evidence",
@@ -37,14 +47,26 @@
     {
       "code": "non_specific_evidence",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 7,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 2,
     "recommendations": 0
   }
 }

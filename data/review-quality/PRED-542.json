@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "PRED-542",
+  "review_sha256": "35d00428510528c52f68546062b4e587a963bda8e556145367fb16e2e2eee45e",
+  "selected_thesis": "本作以青梅竹馬發現風俗會員卡後主動告白為起點，適合想按既有親近關係挑片的讀者；病房照護與返鄉家庭越界則是不同的人物關係與情境。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "比喇叭店還不得了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "比喇叭店還不得了",
+    "editorial_judgment": "用風俗會員卡引發的青梅竹馬告白，對照同演員作品的病房照護與返鄉家庭越界設定；以公開人物關係說明取捨。",
+    "source_keywords": [
+      "白峰美羽",
+      "比喇叭店還不得了",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "PRED-542 來源簡介寫青梅竹馬美羽發現風俗會員卡，接著主動表明心意。",
+      "supports": "本作的選片起點是既有舊識關係與主動告白。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-125 已提供的來源簡介設定為護理人員照顧住院患者。",
+      "supports": "同演員作品可按舊識關係與病房照護關係區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-722 已提供的來源簡介設定為婚後返鄉，並涉及公公越界。",
+      "supports": "本作與返鄉家庭越界題材有不同的關係前提與接受界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PREMIUM 官方作品頁列發售日、DVD 版片長、導演赤井彗星與演員署名白峰ミウ；系列欄未列。",
+      "supports": "作品身分與實體版本資料可分項核對，不據番號推定系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "配信版與 DVD 版日期、片長須按類型和版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳簡介推論為成片品質、表演效果或實際觀看節奏。",
+    "未從番號推定官方前後作或系列順序。",
+    "未將本站來源檔日期改稱官方日期。",
+    "未引用本次未開啟的 FANZA DVD 商品頁其他欄位。",
+    "未補寫尚無紀錄的評分、評論、章節、女優官方 X 或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

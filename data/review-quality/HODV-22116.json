@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HODV-22116",
+  "review_sha256": "785b0246ea0a7a53d0c837b4835529bedb334cc9e4675d73b1c94a4095e08022",
+  "selected_thesis": "本作的選片線索是家庭教師在課程中逐漸拉近距離並取得互動主導權；「家教」標籤只標出角色，無法單獨交代這層關係變化。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "家庭教師（h.m.p）",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "癡女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "家庭教師（h.m.p）",
+    "presentation_feature": "辣妹風格",
+    "editorial_judgment": "以來源簡介中的距離變化與互動主導權，說明本作比「家教」標籤多提供了什麼選片資訊。",
+    "source_keywords": [
+      "家庭教師（h.m.p）",
+      "辣妹風格",
+      "高畫質",
+      "癡女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介與「家教」標籤",
+      "supports": "簡介描述家庭教師在課程中拉近距離、逐漸主導互動；標籤僅標出家教題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 官方欄位",
+      "supports": "官方發售日與官方配信開始日均為 2026 年 9 月 25 日，配信版片長為 264 分鐘，片商為 h.m.p。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係與本站已發布評析掃描",
+      "supports": "來源未列演員；掃描結果沒有其他已發布的同演員評析頁，因此無法建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未替空白的演員欄補上姓名，也未把作品標題中的稱呼當成人物署名。",
+    "未推定導演、系列前後作、DVD 資料、官方章節或 FANZA 評價。",
+    "未由宣傳簡介推論影片的實際演出、聲音或觀看品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

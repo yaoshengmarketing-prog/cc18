@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "T-3800077",
+  "review_sha256": "a2bf897779a53cc7e4e7c2cc500c2564dc7bffce1999263f51fe1fcc6f52d06e",
+  "selected_thesis": "本作以返鄉探親、叔姪關係及曬痕作為辨識線索；選片時應先確認是否接受這種親屬與單方面執著的設定。",
+  "title_basis": {
+    "performer": "真宮しおり、来栖唯希、山田さち",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "真宮しおり",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "回到鄉下探親",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "来栖唯希",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "山田さち",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "真宮しおり",
+    "presentation_feature": "回到鄉下探親",
+    "editorial_judgment": "以返鄉探親的起點，對照同演員作品中不同的家庭關係與到訪動機。",
+    "source_keywords": [
+      "真宮しおり",
+      "回到鄉下探親",
+      "来栖唯希",
+      "山田さち"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄姪女於夏日返鄉，叔叔關注她的曬痕。",
+      "supports": "本作選片重點是返鄉情境、叔姪關係與叔叔單方面的執著。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "T-3800071 的來源快照以再婚後同住的家庭關係為起點；T-3800075 的來源快照以一名女子主動到訪為起點。",
+      "supports": "三部同演員作品可以按人物原本的關係及誰發起接觸來區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料分別記錄官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作演員主要名稱。",
+    "未推定導演、前後作、官方章節、評價或未提供的實體版本片長。",
+    "未由公開文案推論成片品質、表演或實際畫面。",
+    "未將本站來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

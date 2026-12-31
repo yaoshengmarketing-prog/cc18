@@ -1,24 +1,206 @@
 {
   "schema_version": 1,
   "id": "HMN-931",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-21",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "本中",
+    "source_url": "https://honnaka.jp/works/detail/HMN931",
+    "checked_at": "2026-12-21",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=hmn00931",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-21",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本中 官方作品頁",
+      "url": "https://honnaka.jp/works/detail/HMN931",
+      "checked_at": "2026-12-21",
+      "opened": true
+    },
+    {
+      "label": "本中 官方女優頁",
+      "url": "https://honnaka.jp/actress/detail/611626",
+      "checked_at": "2026-12-21",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn931/",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "listed_on": "https://honnaka.jp/works/detail/HMN931",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=wR0GryaT2n&cat=19",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "hmn00931",
-    "distribution_start": "2026-11-13",
-    "official_release": "2026-11-17",
-    "minutes": 127,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=hmn00931",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-21"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-21"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CAWB-046",
+      "title": "兩人同時告白，姊妹反差怎麼選",
+      "path": "/works/cawb-046/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "DOKS-688",
+      "title": "DOKS-688｜長鏡頭與雙視角的系列合輯",
+      "path": "/works/doks-688/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "DSJH-020",
+      "title": "DSJH-020 椿莉香｜八位演員與交通事故和解條件選片評析",
+      "path": "/works/dsjh-020/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "DSJH-021",
+      "title": "DSJH-021 椿莉香｜多位 OL 的把柄與蔑視眼神",
+      "path": "/works/dsjh-021/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "FSBK-029",
+      "title": "從師生權力關係判斷題材界線",
+      "path": "/works/fsbk-029/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MKMP-758",
+      "title": "MKMP-758｜百段精選合輯選片評析",
+      "path": "/works/mkmp-758/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MVG-172",
+      "title": "MVG-172｜鳥羽いく的宅居角色企劃",
+      "path": "/works/mvg-172/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "MVSH-003",
+      "title": "從對門鄰居與時間限制看選片差異",
+      "path": "/works/mvsh-003/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NACT-188",
+      "title": "NACT-188 由良佳奈｜143cm極小尺寸",
+      "path": "/works/nact-188/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NACT-208",
+      "title": "NACT-208｜五年後再見，禁忌從日常關係開始",
+      "path": "/works/nact-208/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NEO-954",
+      "title": "NEO-954 鳥羽いく｜純情外觀與特殊癖好並置",
+      "path": "/works/neo-954/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NOSKN-106",
+      "title": "從呈現方式挑片，還是從人物關係挑片？",
+      "path": "/works/noskn-106/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "NVH-091",
+      "title": "同樣是久別重逢，這次被改寫的是誰的記憶？",
+      "path": "/works/nvh-091/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "PIYO-238",
+      "title": "PIYO-238 鳥羽いく｜家庭越界劇情選片評析",
+      "path": "/works/piyo-238/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "PIYO-240",
+      "title": "PIYO-240 青葉春、鳥羽いく、白鳥怜｜こっそり強●精飲",
+      "path": "/works/piyo-240/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "ROYD-391",
+      "title": "從男友家作客開始，怎麼選這部三角關係作品？",
+      "path": "/works/royd-391/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SDMM-239",
+      "title": "SDMM-239 谷梓 × 初めての杭打ち騎乗位｜谷梓、八森若菜、鹿野あも、鳥羽いく、月待青花、音羽ゆうあ｜等人｜初次杭打騎乘位企劃：以系列公式與好奇心設定支撐的展示型選片",
+      "path": "/works/sdmm-239/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "THPA-16",
+      "title": "THPA-16 由良佳奈｜水手美人魚的擬態陷阱",
+      "path": "/works/thpa-16/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "YUJ-075",
+      "title": "職場關係如何成為選片線索",
+      "path": "/works/yuj-075/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-21"
   }
 }

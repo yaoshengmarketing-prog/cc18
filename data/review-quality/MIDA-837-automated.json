@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "MIDA-837",
-  "checked_at": "2026-11-07T17:49:18.934Z",
-  "review_sha256": "fb95c129f3533ff6ed55c01cf926201521505298357bb0d8c8aee9ba805b0caa",
+  "checked_at": "2026-12-29T09:18:37.055Z",
+  "review_sha256": "7c6755a0c727ab358fb14c507c91016936bdbc2ba497cd8dbeabdcd714bf2754",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
     "insufficient_search_intents"
@@ -19,6 +20,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
@@ -34,11 +40,11 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 5,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 2,
+    "search_questions": 0,
     "recommendations": 0
   }
 }

@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-859",
+  "generated_at": "2026-12-23T03:47:04.390Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-859.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "宮下玲奈",
+    "premise": "作品以「宮下玲奈」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「宮下玲奈」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "宮下玲奈",
+      "MIDA-859-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "想看宮下玲奈的作品，本站已發布評析中，哪一部以單一人物關係為選片線索？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對本作的官方發售日、配信開始日、配信版片長、演員、片商、導演、系列與廠牌資料。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mida00859",
+      "supports": "本作已提供的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2qmZHjb0Sac&cat=19",
+      "supports": "本站來源檔記錄的日期、標題與同窗會重逢初戀的簡介；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tY7hOaP8u3c&cat=19",
+      "supports": "關聯作品的來源快照列出宮下玲奈，並將該作描述為多人主題精選；本次未重新開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以同窗會重逢、確認彼此心意的人物關係挑選本作。",
+    "比較單一重逢情境與同演員多人主題精選的選片用途。",
+    "宮下玲奈的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識之處，是同窗會讓昔日初戀重新相遇，告白後才改變兩人的關係；想沿著一組人物關係挑片，可先看本作的公開設定，想按多人陣容挑選則可查站內的 MIZD-559。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "宮下玲奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "MIDA-859 宮下玲奈｜同窗會重逢初戀",
+  "display_short_title": "同窗會重逢初戀",
+  "title": "從重逢到告白：這部作品適合怎麼選",
+  "seo_title": "MIDA-859 宮下玲奈｜同窗會重逢初戀選片評析",
+  "social_title": "MIDA-859 宮下玲奈｜同窗會重逢初戀",
+  "short_review": "來源簡介以同窗會重逢、得知彼此曾有好感作為故事起點。若想按宮下玲奈的一組人物關係選片，本作比站內的多人主題精選更符合這項需求；此判斷只涉及公開設定。",
+  "editorial_angle": "用重逢後的雙向告白，對照同演員多人精選的選片方向。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫明同窗會重逢、昔日憧憬與告白。",
+      "supports": "本作可依一組人物關係及其轉折來辨識。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列出演員宮下玲奈、片商ムーディーズ、導演ザック荒井及官方系列。",
+      "supports": "作品身分、導演與系列資訊可與來源簡介分開交代。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MIZD-559 評析及其來源快照，將該作列為有宮下玲奈參與的多人主題精選。",
+      "supports": "可比較單一重逢情境與多人陣容兩種選片線索。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論實際畫面、聲音、台詞或演出品質。",
+    "未將本作與 MIZD-559 說成官方前後作或同系列。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未補寫 DVD 版片長、官方評分或章節安排。"
+  ],
+  "decision_guide": {
+    "thesis": "想看同窗會重逢初戀、告白改變關係的單一情境，可先查本作；想按多位演員的共同題材挑選，可查 MIZD-559。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以同窗會上的重逢與告白建立人物關係。",
+      "官方系列名稱也以重逢初戀與得知彼此心意為主題。",
+      "MIZD-559 的公開資料指向多位演員參與的主題精選。"
+    ],
+    "audience_for": [
+      "想先確認宮下玲奈在單一重逢情境中所處人物關係的讀者。",
+      "偏好以初戀重逢及雙向告白作為選片起點的讀者。"
+    ],
+    "audience_not_for": [
+      "想按多位演員的陣容挑選精選作品的讀者；本站的 MIZD-559 更接近這項需求。",
+      "需要官方章節表或已記錄的 FANZA 評價才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作公開簡介的故事起點是什麼？",
+      "本作與本站同演員的 MIZD-559 在選片用途上有何差別？",
+      "三個日期與配信版片長各代表什麼？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從同窗會開始的人物關係",
+      "body": "MIDA-859 由宮下玲奈演出，官方日文署名同為宮下玲奈，片商資料列為ムーディーズ，廠牌為 MOODYZ DIVA。本站來源簡介把同窗會設為故事起點：敘述者與昔日憧憬的對象重逢，並在告白後得知彼此曾有好感。它提供的選片線索，是兩人原先未說出口的心意如何在重逢時改變關係。簡介也提及舊制服造型，但那是公開文案中的情境元素，不能據此推定人物年齡或實際呈現。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "背景問題是：想看宮下玲奈，該選一組人物關係，還是選多人主題精選？本站已發布的 [MIZD-559](/works/mizd-559/) 同樣列有宮下玲奈，但其來源快照以多位演員及共同題材介紹作品。本作則由同窗會、昔日憧憬與告白串起單一情境。想先按重逢後的人物關係挑選，可查本作；想按多人陣容挑選，可查 MIZD-559。這是兩份公開設定帶來的選片差異，並非對成片品質的排序。"
+    },
+    {
+      "heading": "官方系列與尚待補足的資料",
+      "body": "FANZA 已核對資料列出導演ザック荒井，官方系列名稱以同窗會重逢初戀、得知彼此心意為主題；這項系列資料不能用來推算本作在系列中的次序。可核對的官方前作、後作尚無紀錄。官方章節表尚無紀錄，因此無從按章節說明內容安排。宮下玲奈的官方 X 連結也尚無紀錄。想依關係設定挑片的讀者已有明確線索；若要先知道逐段內容或觀看節奏，現有資料尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "本次於 2026 年 12 月 23 日核對 FANZA 公開資料：官方配信開始日為 2026 年 11 月 13 日，官方發售日為 2026 年 11 月 17 日。本站來源檔另記 2026 年 11 月 18 日；來源檔日期類型尚未核實，三者應分開讀。配信版片長為 122 分鐘。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，兩種版本與配信版的片長差異也尚無紀錄。"
+    },
+    {
+      "heading": "連結、評價與資料範圍",
+      "body": "可查核的正版外連是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00859)。片商作品頁連結尚無紀錄，FANZA DVD 商品連結尚無紀錄。本站另保留[來源作品頁](https://cc18.tv/player.php?uuid=2qmZHjb0Sac&cat=19)供核對來源檔；它不是片商官網，本次也未重新開啟。FANZA 評價分數與評論尚無紀錄，不能據此評斷口碑。本文使用上述已核對的 FANZA 資料、本站來源檔與同演員已發布評析；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼有三個不同日期？答：2026 年 11 月 13 日是官方配信開始日，11 月 17 日是官方發售日，11 月 18 日是本站來源檔日期；來源檔日期類型尚未核實。問：想看宮下玲奈，該先查本作還是 MIZD-559？答：想按初戀重逢與告白的單一人物關係選片，可先查本作；想按多人陣容挑選，可查 [MIZD-559](/works/mizd-559/)。問：有官方章節或 FANZA 評價可參考嗎？答：官方章節表、FANZA 分數與評論目前均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "417cdd1b6c2b512d353d28786a8742400805c71091dc06a68203415c5756ab8e",
+    "response_sha256": "7866048e7da15fbc84a80dd7f1e4e0b14db8cb1f5391053da4579d167c67d670",
+    "research_input_sha256": "082db98dd339d89af90266de8c0439cf776f2b02a7702a26aa24d5f4e774802c",
+    "official_facts_sha256": "8c1d7fee87c2aea0965f47be2b6116c9be7e453d416a27075c1f31d44e162d79",
+    "official_listings_sha256": "57454a91c50829f439c242ef1980fc2bf8fcefbacc2f59d240845a5d680b1d89",
+    "related_source_ids": [
+      "MIZD-559"
+    ]
+  }
+}

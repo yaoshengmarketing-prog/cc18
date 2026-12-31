@@ -1,45 +1,42 @@
 {
   "schema_version": 2,
   "id": "MXGS-1447",
-  "checked_at": "2026-09-23T01:19:59.287Z",
-  "review_sha256": "46804d309ebc6bf93deb86553c2b1e0195e189df02c70f575dd2884488945723",
+  "checked_at": "2026-12-24T15:20:47.882Z",
+  "review_sha256": "2ecf2f2db1cf652f8cb2eaf8a4e35dc04a3cbe8397f9a7000c79bc6cdb8317b6",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只從公開資料判斷，這部作品最明確的賣點不是劇情背景，而是標題直接提出的「最強接吻魔」企劃概念。這種核心概念本身就足以構成選片理由，因為它把注意力集中在「親吻」這個可追溯的主題元素上，也讓作品的辨識度高於一般只靠常見標籤堆疊的片單。對想找明確主題型作品的觀眾來說，這是比籠統風格"
-        },
-        {
-          "paragraph": 8,
-          "excerpt": "這部片的公開標籤除了親吻之外，也包含中出、顏射、3p・4p、アクメ・オーガズム，以及高畫質、AV女優片、窈窕等資訊。就選片判斷而言，真正應該放在前面的仍是「最強接吻魔」與親吻主題，因為這是最能區分作品定位的來源概念；高畫質屬於補充資訊，不足以成為主題核心；其餘動作類標記則比較像內"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 8,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

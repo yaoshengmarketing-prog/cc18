@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "NEO-959",
+  "generated_at": "2026-12-11T12:43:45.228Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NEO-959.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "失禁イラマチオ",
+    "premise": "作品以「失禁イラマチオ」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「失禁イラマチオ」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "失禁イラマチオ",
+      "失禁深喉",
+      "冬愛琴音",
+      "美少女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "噴精"
+    ],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "同由冬愛琴音演出的本站作品，本作與 NACT-187、TENN-052 的公開設定有什麼差別，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、演員日文署名、導演、片商、系列與品番；核對日為 2026-12-11。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vu4ng_9Z52G&cat=19",
+      "supports": "本站來源檔的標題、日期、演員及簡介設定；本次未重新開啟來源頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=6oOpBgLwf3V&cat=19",
+      "supports": "已核對的 NACT-187 來源快照以親友婚約遭破壞為故事設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=EbxsKdwUMeE&cat=19",
+      "supports": "已核對的 TENN-052 來源快照以七種造型為企劃設定。"
+    }
+  ],
+  "angle_candidates": [
+    "以非自願情境和身體反應題材，對照同演員的婚約背叛劇與多造型企劃。",
+    "釐清三種同日日期紀錄，以及配信版片長的版本歸屬。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作來源簡介以訪談起點、服裝變換及非自願情境組織題材；選片時應將它與 NACT-187 的婚約背叛劇、TENN-052 的七種造型企劃分開。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "冬愛琴音",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "失禁イラマチオ",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "失禁深喉 冬愛琴音",
+  "display_short_title": "失禁深喉 冬愛琴音",
+  "title": "從公開設定辨別三種冬愛琴音作品",
+  "seo_title": "NEO-959 冬愛琴音｜失禁題材與同演員作品比較",
+  "social_title": "NEO-959 冬愛琴音｜失禁題材選片評析",
+  "short_review": "NEO-959 的來源簡介以訪談開場，接向服裝變換與非自願情境。它和冬愛琴音另兩部站內作品的選片差別，在於題材重心，而非可由文案判定的成片品質。",
+  "editorial_angle": "比較同演員三部作品的公開設定，說明非自願題材、婚約背叛劇與多造型企劃各自適合的選片需求。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介提到訪談、服裝變換與非自願情境。",
+      "supports": "本作可按題材設定辨識，但簡介不能證明實際呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-187 的來源快照以破壞親友婚約為故事主軸。",
+      "supports": "偏好人物關係衝突的讀者，有不同於本作的站內選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "TENN-052 的來源快照列出七種造型。",
+      "supports": "偏好多造型企劃的讀者，可優先比較 TENN-052。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長、兩種官方日期、導演與系列。",
+      "supports": "版本、日期類型及官方身分欄位可分別記載。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源簡介的敘述寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未從番號或系列名稱推定前作、後作及章節安排。",
+    "未補寫片商官網作品頁、DVD 商品頁、女優官方 X 或 FANZA 評分。"
+  ],
+  "decision_guide": {
+    "thesis": "想找本作來源所述的非自願情境，可先查 NEO-959；想看婚約背叛劇或多造型企劃，則分別比較 NACT-187 與 TENN-052。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以訪談作為起點，並提及服裝變換與非自願情境。",
+      "NACT-187 的公開設定集中於親友婚約遭破壞。",
+      "TENN-052 的公開設定集中於七種造型。"
+    ],
+    "audience_for": [
+      "想按非自願情境與身體反應題材，區分冬愛琴音站內作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "不想接觸非自願情境的讀者。",
+      "主要想看婚約背叛劇或七種造型企劃的讀者。"
+    ],
+    "questions_answered": [
+      "本作與同演員另外兩部站內作品的設定差在哪？",
+      "三筆相同日期各代表什麼？",
+      "配信版片長、評價及章節資料目前能核對到什麼？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "本作從什麼設定出發",
+      "body": "NEO-959 由冬愛琴音演出；FANZA 資料中的日文署名為冬愛ことね，片商為レイディックス。本站來源簡介先以訪談作為起點，接著提到服裝變換及帶有非自願意味的成人情境。這些是公開文案提供的題材線索，不能據此判斷實際演出或成片品質。片商官網作品頁與官方簡介本次尚無紀錄，因此本文對情境的說明以已核對的來源檔為限；官方章節表也尚無紀錄，無從將簡介改寫成影片分段。"
+    },
+    {
+      "heading": "和冬愛琴音另外兩部作品怎麼選",
+      "body": "本站已發布的[NACT-187](/works/nact-187/)同樣由冬愛琴音演出，來源設定以破壞親友婚約為故事主軸；讀者若想從人物關係與背叛情節選片，可先比較那一部。[TENN-052](/works/tenn-052/)則以七種造型作為企劃重心，適合先按造型變換挑片。本作來源簡介的辨識點是訪談起點與非自願情境，並非上述兩部各自強調的婚約衝突或七種造型。這項比較只涉及讀者事前可查的設定，不評比三部作品的實際表現。"
+    },
+    {
+      "heading": "版本、日期與官方身分",
+      "body": "FANZA 公開前端資料列 NEO-959 的官方發售日為 2026-11-19、官方配信開始日為 2026-11-19；兩者日期相同，類型仍須分開記。本站來源檔日期也是 2026-11-19，來源檔日期類型尚未核實，不能因同日便把它改稱為官方配信開始日。FANZA 品番為 433neo00959，標籤／廠牌為 neo（レイディックス），導演列桜庭九心男，官方系列列失禁イラマチオ。官方第幾作、可核實的前作與後作均尚無紀錄。配信版片長為 123 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄，不能推定各版相同。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "若讀者能接受來源簡介所述的非自願情境，並想在冬愛琴音的站內作品間按題材做選擇，本作有明確的比較位置。不想接觸這類設定的讀者，或優先尋找婚約背叛劇、七種造型企劃的讀者，可分別參考前述兩部評析。已提供的正版外連是[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=433neo00959)。[本站來源頁](https://cc18.tv/player.php?uuid=vu4ng_9Z52G&cat=19)供核對來源檔，並非片商官網或正版購買連結。片商官網作品頁及 FANZA DVD 商品頁尚無紀錄。FANZA 評價分數與評論尚無紀錄，不能據此推論口碑。官方欄位取自 2026-12-11 核對的 FANZA 公開前端資料；來源設定取自本站已核對的來源檔與關聯作品快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "「三個 2026-11-19 是同一種日期嗎？」不是。官方發售日、官方配信開始日與本站來源檔日期各自保留；來源檔日期類型尚未核實。\n「123 分鐘是哪個版本？」這是 FANZA 記錄的配信版片長；DVD 版與 Blu-ray 版片長尚無紀錄。\n「有評價或章節表可參考嗎？」FANZA 評價分數、評論與官方章節表目前都尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "812a7f9ffb6b0c2513082846b081da42f356a7551c651f525e6380ef15179697",
+    "response_sha256": "0aef8a297de1559b05d31ccc35d34828e02e946a3eb2a3cd3ec0d2245f8e2b38",
+    "research_input_sha256": "52bbd2a270689fabd68adf164be7899ea33fb023659cabecc556d7acafc1a72f",
+    "official_facts_sha256": "3ff3aa61fc998b6cb12745c3eed515a8d0760c2843d5e1616b3a207b32f1c12d",
+    "official_listings_sha256": "f683029e7ce9d2eea6f5ba82032d77ae15179e4d963f87c32891fde7732e3627",
+    "related_source_ids": [
+      "NACT-187",
+      "TENN-052"
+    ]
+  }
+}

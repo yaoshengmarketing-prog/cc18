@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "OAE-320",
+  "checked_at": "2026-12-21",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=oae00320",
+      "checked_at": "2026-12-21",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=hnmvIbg_Des&cat=19",
+      "checked_at": "2026-12-21",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-21"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-21"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "FWAY-104",
+      "title": "從度假設定挑選瀨戶環奈作品",
+      "path": "/works/fway-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SNOS-313",
+      "title": "SNOS-313｜瀨戶環奈的訪談與多主題企劃",
+      "path": "/works/snos-313/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SNOS-334",
+      "title": "從職場權力關係挑選瀨戶環奈作品",
+      "path": "/works/snos-334/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SNOS-384",
+      "title": "從24小時共處設定挑選瀨戶環奈作品",
+      "path": "/works/snos-384/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SNOS-461",
+      "title": "行程中的突襲設定，與訪談企劃怎麼選",
+      "path": "/works/snos-461/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SONE-912",
+      "title": "從單一主題挑選瀨戶環奈作品",
+      "path": "/works/sone-912/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SONE-974",
+      "title": "以接吻為中心，怎麼選瀨戶環奈這部作品",
+      "path": "/works/sone-974/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "SONE-991",
+      "title": "從半同居關係挑選瀨戶環奈作品",
+      "path": "/works/sone-991/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-21"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-21"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "MKON-152",
+  "checked_at": "2026-12-18",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=mkon00152",
+      "checked_at": "2026-12-18",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=elk1PyihX3h&cat=19",
+      "checked_at": "2026-12-18",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-18"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-18"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-119",
+      "title": "DSOD-119｜美容院相遇後的一年限定交往",
+      "path": "/works/dsod-119/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "MILK-308",
+      "title": "MILK-308｜新村晶十週年精選",
+      "path": "/works/milk-308/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-18"
+  }
+}

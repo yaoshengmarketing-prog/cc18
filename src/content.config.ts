@@ -46,7 +46,7 @@ const reviews = defineCollection({
       url: z.url(),
       checkedAt: z.coerce.date().optional(),
     })).optional(),
-    sourceUrl: z.url(),
+    sourceUrl: z.url().optional(),
     sourceSite: z.literal('cc18.tv'),
     coverUrl: z.string(),
     heroUrl: z.string().optional(),

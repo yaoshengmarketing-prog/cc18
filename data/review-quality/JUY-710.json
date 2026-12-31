@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "JUY-710",
+  "review_sha256": "c85be3c2712d415373419cf36d5d3e3a75568c16ab83577e5f60adc8588ca501",
+  "selected_thesis": "本作的選片線索是丈夫客戶透過夫妻共同慢跑逐漸接近妻子；它與拍攝邀請引入丈夫好友、或由丈夫本人展開控制的同演員作品，差在介入者的身分與事件起點。",
+  "title_basis": {
+    "performer": "星奈愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "星奈愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "夫は知らない",
+        "source_field": "series"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "星奈愛",
+    "presentation_feature": "夫は知らない",
+    "editorial_judgment": "以丈夫客戶參與夫妻共同活動為切入點，比較同演員作品中介入者的身分、接近方式與婚姻衝突的起點。",
+    "source_keywords": [
+      "星奈愛",
+      "夫は知らない",
+      "人妻設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄夫妻因丈夫缺乏運動，與丈夫的客戶加山一起慢跑。",
+      "supports": "本作以夫妻共同活動引入第三人，適合與其他婚姻衝突設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUY-988 的來源簡介以邀請丈夫好友山下拍攝驚喜影片開場。",
+      "supports": "兩作同樣由星奈愛演出，但第三人的身分與接近方式不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "PRED-429 的來源簡介從丈夫察覺妻子外遇，轉向丈夫對妻子的控制。",
+      "supports": "該作的衝突推動者是丈夫本人，可與本作的丈夫客戶介入作選片對照。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方作品頁與 FANZA 公開資料分別記錄 DVD 與配信版片長，以及不同類型的日期。",
+      "supports": "版本片長與日期須分別標示，不能合併為單一數值。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源文案中的關係變化寫成已觀看的場面或演出評價。",
+    "不推定本作在系列中的集數、前作或後作。",
+    "不依片長差異推論影片增刪了哪些內容。",
+    "不補寫尚無紀錄的 FANZA 評分、評論、官方章節或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

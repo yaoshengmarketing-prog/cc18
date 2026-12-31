@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "OAE-321",
+  "generated_at": "2026-12-11T14:45:22.429Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/OAE-321.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "裸神",
+    "premise": "作品以「裸神」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「裸神」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "裸神",
+      "一花"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "印象寫真",
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "《裸神 いち花》的公開資料提供了哪些具體選片線索：人物關係劇情，還是以單一演員為中心的形象企劃？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=tXRaECBXRcB&cat=19",
+      "supports": "提供的來源檔快照記錄標題、演員、系列、標籤與簡介；本次未開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "寫稿前核對的 FANZA 公開資料記錄發售日、配信開始日、配信版片長、導演、系列及日文演員名。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=oae00321",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從來源簡介的單人形象企劃，判斷本作是否符合按演員與呈現主題挑片的需求。",
+    "分清官方日期與配信版資料，避免把來源檔日期或畫質標籤誤當成版本資訊。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介把いち花的個人形象、光影與姿態列為主軸，沒有提供可比較的人物關係劇情；本作較適合按單人形象企劃挑選。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "いち花",
+      "source_field": "actress"
+    },
+    {
+      "type": "series",
+      "value": "裸神",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "いち花｜《裸神》的單人形象企劃",
+  "display_short_title": "《裸神》いち花",
+  "title": "以人物形象為主軸，這部《裸神》怎麼選",
+  "seo_title": "OAE-321 いち花《裸神》｜單人形象企劃選片評析",
+  "social_title": "いち花《裸神》：從公開設定判斷是否適合",
+  "short_review": "《裸神》由いち花演出。來源簡介著重她的個人形象、姿態與光影表現，未交代職場、戀人或家庭等人物關係。想按單一演員與形象企劃挑片，可先看這部的公開設定；想找明確劇情前提，現有資料不足以支持那種期待。",
+  "editorial_angle": "回答讀者能否依公開資料把本作辨認為單人形象企劃，同時釐清日期、片長與系列資料的範圍。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "提供的 OAE-321 來源檔快照",
+      "supports": "來源簡介集中描述いち花的個人形象、姿態與光影；標籤列有「印象寫真」，但簡介沒有交代明確的人物關係或故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 核對的 FANZA 公開前端資料",
+      "supports": "官方發售日為 2026-11-24、官方配信開始日為 2026-11-20、配信版片長為 113 分鐘；導演為青野ゆうき，系列為裸神，官方日文演員名為いち花。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 的本站已發布評析掃描結果",
+      "supports": "目前沒有其他已發布的同演員評析頁可供站內作品比較；現有材料也未確認本作的前作或後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-11 的官方資料與連結摘要",
+      "supports": "FANZA 評價分數、官方章節表、廠牌作品頁、DVD 商品連結及女優官方 X 均尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源簡介的外貌讚語寫成演出或成片品質評價。",
+    "未由「印象寫真」或畫質標籤推定實際段落、鏡位及版本規格。",
+    "未將來源標題中的「一花」升為主要人物名稱，亦未由假名推定漢字。",
+    "未依系列名稱或品番推定前作、後作及系列順序。"
+  ],
+  "decision_guide": {
+    "thesis": "公開簡介能支持以いち花的單人形象企劃挑片，無法支持以明確人物關係劇情或實際觀看效果挑片。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以いち花的個人形象、姿態與光影為重點。",
+      "來源標籤列有「印象寫真」，未提供官方章節表。"
+    ],
+    "audience_for": [
+      "想先按いち花與《裸神》系列辨認作品，並偏好以單一演員形象為主軸的讀者。",
+      "需要在選片前分清官方日期與配信版片長的讀者。"
+    ],
+    "audience_not_for": [
+      "想依戀人、職場或家庭等明確人物關係挑片的讀者；現有簡介未交代這類前提。",
+      "必須先看官方章節或評價分數才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作公開簡介提供什麼選片線索？",
+      "三種日期各代表什麼？",
+      "配信版片長與評價、章節資料是否已有紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "公開設定的選片重點",
+      "body": "OAE-321《裸神》由いち花演出，官方日文署名同為いち花，官方資料列片商為 Aircontrol。來源檔將本作歸入「印象寫真」，簡介把焦點放在單一演員的形象、姿態及光影呈現，沒有交代戀人、職場或家庭等人物關係的故事起點。這回答了選片前最實際的問題：現有資料能讓讀者辨認它的單人形象主軸，卻不能讓讀者按特定劇情關係挑選。簡介中的讚美屬宣傳說法，不能據此判斷成片品質。本次提供的官方資料未收錄官方簡介全文，因此上述設定判讀依據是來源檔簡介。"
+    },
+    {
+      "heading": "系列與站內對照",
+      "body": "官方資料列導演為青野ゆうき、系列為《裸神》；標籤／レーベル尚無紀錄。系列名稱可以幫讀者辨認本作的歸屬，卻沒有提供集數或相鄰作品的證據，前作與後作均尚無紀錄。經程式掃描，目前本站沒有其他已發布的同演員評析頁，因此也沒有可附上 /works/…/ 連結、逐項比較設定差異的站內作品。若你想按いち花的個人形象及系列名稱挑片，本作的公開資料已有明確線索；若你想在她的不同劇情作品之間選擇，本站目前沒有足夠的已發布評析可供對照。"
+    },
+    {
+      "heading": "適合誰，哪些需求暫時答不了",
+      "body": "這部較適合先找いち花作品，並偏好來源簡介所述單人形象企劃的讀者；「印象寫真」標籤與簡介的主題相互呼應。若選片重點是明確的人物關係、事件推進或分段安排，現有公開材料沒有交代足夠細節，不宜由宣傳文字補出情節。官方章節表尚無紀錄，FANZA 評價分數與評論資料也尚無紀錄，無法據此比較口碑或查找特定段落。這些是事前可核對資料的界線，不是對影片內容的評分。"
+    },
+    {
+      "heading": "作品資料、正版連結與出處",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 11 月 24 日，官方配信開始日為 2026 年 11 月 20 日；本站來源檔日期原值也是 2026 年 11 月 20 日，但來源檔日期類型尚未核實，三項各按原本類型保留。FANZA 品番為 oae00321，配信版片長為 113 分鐘；DVD 版與 Blu-ray 版片長尚無紀錄。可核對的正版外連是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=oae00321)。廠牌作品頁與 FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=tXRaECBXRcB&cat=19)僅供核對來源檔，並非片商官網，本次也未重新開啟該頁。官方日期、版本片長及署名依寫稿前於 2026 年 12 月 11 日核對的 FANZA 公開前端資料整理；來源檔快照另保留原始標題、簡介與標籤。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "「11 月 20 日究竟是哪種日期？」官方資料將 2026 年 11 月 20 日列為配信開始日；來源檔另記同一天，但來源檔日期類型尚未核實，不能因數值相同便替它改名。「片長有不同版本嗎？」目前只核到配信版 113 分鐘；DVD 與 Blu-ray 版片長尚無紀錄，無從比較版本差距。「能先看評價或章節再決定嗎？」FANZA 評價分數、評論與官方章節表均尚無紀錄。若需要這些資料才能選片，現有材料尚不能回答。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "2ff921e537abfd6260829a07079a9d9d5539d6276c21ac41f948799393cb7bf9",
+    "response_sha256": "02c27cbe1663bcc4b1016c4a3b623849e4c5b27a9aa0c9fa77f916232dec61d4",
+    "research_input_sha256": "45ca84f37f906267af1e34cf839d779efca5bf0ee8d7280533300027f5a94b58",
+    "official_facts_sha256": "aa73b98ab6874da1eed8547924d24db7276038d0baa1cb25e341748220bde7a9",
+    "official_listings_sha256": "6242f90cd59587abba93c5c3d87e607d71409f3fcab2275060351fadbde33789",
+    "related_source_ids": []
+  }
+}

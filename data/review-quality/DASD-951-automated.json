@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "id": "DASD-951",
+  "checked_at": "2026-12-30T05:20:49.799Z",
+  "review_sha256": "ec4a93a2d468d49893618a02dd68ccbf81c71eccd2168fedc9d2512fa238ebdb",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_machine_voice",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 3,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "選這部時，關鍵不是「家庭關係」這個寬泛標籤，而是未婚妻首次隨伴侶見父親，家庭內部的人隨後成為侵害者。公開簡介已交代人物身分與衝突起點，卻沒有提供未奈如何回應、關係如何收束的可核對資訊；不能把文案沒有寫出的後續情節當成選片理由。"
+        },
+        {
+          "paragraph": 13,
+          "excerpt": "另一個取捨是資訊完整度：重視正式發售、配信日期與不同版本片長的讀者，這頁已有可分別核對的欄位；若一定要先看官方章節安排或使用者評分再決定，目前兩項都尚無紀錄。這不是對作品品質的判斷，而是目前公開資料能回答的範圍。"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

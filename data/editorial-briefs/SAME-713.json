@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "SAME-713",
+  "generated_at": "2026-12-24T03:47:09.624Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SAME-713.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "錯過末班車的我",
+    "premise": "作品以「錯過末班車的我」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「錯過末班車的我」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "錯過末班車的我",
+      "被發情的美來學姊撲倒了",
+      "戀蓮"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "癡女",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "戲劇、連續劇",
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "錯過末班車之前，美來與杉浦是什麼關係？這個起點如何幫助讀者選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=fdGcsoY6e43&cat=19",
+      "supports": "提供來源檔中的人物關係、化妝品公司拍攝設定及來源檔日期；本次使用提供的來源快照，未另讀取頁面。"
+    },
+    {
+      "url": "https://attackers.net/works/detail/SAME713",
+      "supports": "片商作品頁記錄官方發售日、DVD 版片長、導演、演員署名與廠牌。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的公開資料記錄官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://attackers.net/actress/detail/874550",
+      "supports": "片商女優頁供核對恋れん的官方署名。"
+    }
+  ],
+  "angle_candidates": [
+    "從公司拍攝延誤與錯過末班車，辨認職場前後輩關係的轉折。",
+    "分清官方發售日、配信開始日與來源檔日期，按版本查片。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識設定是化妝品公司裡互有好感的前後輩，因拍攝延誤而一起錯過末班車；適合想從既有職場關係進入戀愛情境的讀者。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "恋れん",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "錯過末班車的我",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "恋れん｜錯過末班車的職場前後輩",
+  "display_short_title": "錯過末班車的前後輩",
+  "title": "從拍攝延誤到末班車：這段關係的選片線索",
+  "seo_title": "SAME-713 恋れん｜錯過末班車的職場前後輩選片評析",
+  "social_title": "SAME-713｜恋れん與錯過末班車的職場前後輩設定",
+  "short_review": "化妝品公司的拍攝延誤，讓原本在工作中合作的美來與杉浦一起錯過末班車。公開簡介提供了明確的人物關係與事件起點，適合按職場前後輩及戀愛設定挑片；評分、評論與章節表尚無紀錄。",
+  "editorial_angle": "以「拍攝延誤前已有好感」和「錯過末班車後關係面臨轉折」兩項公開設定，說明本作與單靠職場標籤選片的差別。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄美來在化妝品公司擔任公關與美容頻道主持人，杉浦是她的後輩兼助理，拍攝延誤使兩人錯過末班車。",
+      "supports": "作品以既有職場合作關係及一次拍攝延誤作為故事起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 作品頁列官方發售日、DVD 版資料、導演小山雅継及廠牌死夜悪；官方系列欄未列。",
+      "supports": "可按實體版本與官方署名核對作品，不建立未經證實的系列關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長，數值與 DVD 版不同。",
+      "supports": "日期與片長須分別按類型、版本閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描結果沒有其他同演員作品，FANZA 評價及官方章節表亦尚無紀錄。",
+      "supports": "目前無法提供站內同演員作品比較、評價或章節選片依據。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推定錯過末班車後的具體情節或影片分段。",
+    "未將來源標題中的翻譯稱呼用作演員主要名稱。",
+    "未由番號推定前後作，也未編造評價、評論或觀看感受。"
+  ],
+  "decision_guide": {
+    "thesis": "想看職場前後輩因拍攝延誤而進入私人情境，可從本作的公開設定判斷；若選片需要評論或章節資訊，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以化妝品公司與美容頻道拍攝建立兩人的工作關係。",
+      "美來對認真工作的後輩杉浦有好感，拍攝延誤使兩人錯過末班車。"
+    ],
+    "audience_for": [
+      "偏好先有職場合作與好感，再由突發行程改變相處情境的讀者。",
+      "想以戀愛設定及明確事件起點挑片的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先看讀者評分或評論才選片的讀者；本次尚無紀錄。",
+      "想按官方章節表挑選特定段落的讀者；本次尚無紀錄。"
+    ],
+    "questions_answered": [
+      "末班車事件發生前，兩人是什麼關係？",
+      "三種日期及兩種版本片長該如何區分？",
+      "目前有哪些正版商品連結與評價資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "人物關係先於末班車事件",
+      "body": "SAME-713 由恋れん演出，片商官方日文署名同為「恋れん」；目前沒有已核准的繁中主名可取代這項署名。來源簡介把美來設定為化妝品公司的公關及公司美容頻道主持人，杉浦則是擔任助理的後輩。美來對杉浦認真工作的態度有好感；一次拍攝拖延，讓兩人一起錯過末班車。這回答了選片前最有用的背景問題：兩人原本就因工作往來，末班車事件才改變了相處的場合。想看既有職場關係如何遇上突發行程，可從這個起點判斷；來源的「OL」「戀愛」標籤能提示題材，卻沒有交代拍攝延誤與前後輩各自的角色。後續如何發展，公開資料沒有足夠細節可描述。"
+    },
+    {
+      "heading": "適合怎麼選，也有哪些資料空白",
+      "body": "若偏好先有工作上的合作與好感，再由錯過末班車帶出私人情境，本作的公開簡介提供了清楚線索。若想找與工作無關、從陌生人相遇開始的設定，這部的故事起點便不相符；這是設定取捨，並非對成片品質的判斷。目前本站沒有其他已發布的同演員評析頁，因此沒有可核對的站內作品可與本作比較，也不憑相近番號補出其他作品。官方頁列導演為小山雅継、廠牌為死夜悪；官方頁未列系列。可核對的前後作尚無紀錄，官方章節表亦尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "片商 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/SAME713)列官方發售日為 2026 年 12 月 1 日，DVD 品番為 SAME713。DVD 版片長為 130 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=same00713)對應的品番為 same00713；已核對的公開資料列官方配信開始日為 2026 年 11 月 27 日，配信版片長為 133 分鐘。兩個版本相差三分鐘，選購時應按商品版本核對，不能用其中一個數字覆蓋另一個。本站來源檔日期另記為 2026 年 11 月 27 日；來源檔日期類型尚未核實，即使與官方配信開始日同日，仍須分開保留。"
+    },
+    {
+      "heading": "正版連結、評價與核對範圍",
+      "body": "正版資料可查 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/SAME713)、[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/874550)與上方 FANZA 配信版商品頁。片商作品頁另列 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=same713/)作為購買連結；本次沒有打開該 DVD 頁，故不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=fdGcsoY6e43&cat=19)只供核對來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄，女優官方 X 亦尚無紀錄。本文使用的官方作品、人物及 FANZA 公開前端資料核對日均為 2026 年 12 月 24 日；人物關係取自提供的來源快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有三種日期？\n官方發售日、官方配信開始日與本站來源檔日期各有不同欄位。後兩者雖同為 2026 年 11 月 27 日，來源檔日期類型尚未核實，不能改稱為配信開始日。\n\n### 片長為何不同？\nDVD 版與配信版各有自己的片長紀錄，相差三分鐘；請按要查看的商品版本核對。\n\n### 有其他同演員評析或讀者評價可參考嗎？\n目前本站沒有其他已發布的同演員評析頁。FANZA 分數與評論、官方章節表也都尚無紀錄，因此現階段較適合依人物關係與拍攝延誤的公開設定做初步選擇。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "717b15fa4e068b015eddd5fe7c70eb8fc2ad53caf9f7d6d09d47e42176177e94",
+    "response_sha256": "d717b95961ba5556f71e29adaaeaa28bc5c98376b34f9de87266f03d6e01d514",
+    "research_input_sha256": "42c24f6d4fc772f4fb5cbb48eb55f868859dae5781963cd78630a2f22db78cef",
+    "official_facts_sha256": "767707dc096a796e430c8b6f71b928f99266dba7905f63260625edfa6fe37d2e",
+    "official_listings_sha256": "7bc900150c526824a56c45758cbd1345c8d23196577feddd6f907f87aa778108",
+    "related_source_ids": []
+  }
+}

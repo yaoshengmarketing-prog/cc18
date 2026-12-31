@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "SDAM-187",
+  "generated_at": "2026-12-14T03:46:56.744Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SDAM-187.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "遊戲實況主",
+    "premise": "作品以「遊戲實況主」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「遊戲實況主」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "遊戲實況主",
+      "白羽根素",
+      "AV第2部",
+      "自慰"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "顏射",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "標題寫「第二部」，讀者能否據此把本作當成官方系列續作？",
+  "research_sources": [
+    {
+      "url": "https://sod-select.com/video/31661",
+      "supports": "核對作品番號、日文標題、演員、出品日、既有官方頁版本片長、片商與導演；官方頁未列系列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、FANZA 品番與 SOD素人標籤。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=4CEi0WJH8Z&cat=19",
+      "supports": "本站來源檔所記錄的標題、日期與公開簡介；該頁不是片商官網，本次未另行開啟。"
+    }
+  ],
+  "angle_candidates": [
+    "辨清「第二部」的標題說法與官方系列欄位",
+    "從料理、自我探索及多人情境的文案線索挑選本作",
+    "分開閱讀發售、配信與來源檔日期"
+  ],
+  "selected_thesis": "本作標題以「第二部」及高潮次數作為企劃說法；官方頁未列系列，本站也沒有可核對的同演員前作評析。選片時較可靠的依據，是公開簡介列出的多種情境及已核對的版本資料。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白羽根すぅ",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "遊戲實況主",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白羽根すぅ的第二部：以高潮為題的情境企劃",
+  "display_short_title": "白羽根すぅ的情境企劃",
+  "title": "「第二部」如何選：看情境設定，別推定系列順序",
+  "seo_title": "SDAM-187 白羽根すぅ｜第二部情境企劃選片評析",
+  "social_title": "SDAM-187 白羽根すぅ｜以高潮為題的情境企劃",
+  "short_review": "SDAM-187 以白羽根すぅ為主角，公開簡介把自我探索、料理及多人情境列為企劃線索。標題稱「第二部」，但官方頁未列系列，前後作關係尚無紀錄；適合想按情境挑片的讀者。",
+  "editorial_angle": "回答「第二部是否等於官方系列續作」：標題有第二部說法，官方系列欄未列；本文據公開簡介說明本作的情境取向，以及這項差異如何影響選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方標題含「AV2本目」，作品頁未列系列。",
+      "supports": "可說明標題的第二部說法，但不能據此建立官方系列或指定前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出自我探索、料理及首次多人情境。",
+      "supports": "本作可按多種情境的公開設定選片；不能由文案推論實際段落、節奏或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SOD 官方頁與 FANZA 公開資料各記錄片長 260 分鐘，分屬既有官方頁資料與配信版紀錄。",
+      "supports": "兩筆版本資料數值相同，仍須各自標明版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析掃描未找到白羽根すぅ的其他作品。",
+      "supports": "目前無站內同演員評析可供作品設定比較，也無可建立的同演員作品內部連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把標題中的「106次以上」寫成經觀看核實的實際次數。",
+    "未把「第二部」推定為官方系列第二集，亦未指定前作或後作。",
+    "未依宣傳文案評斷演出、畫面、聲音或成片品質。",
+    "未補寫官方章節、FANZA 分數或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "想依公開情境設定選片，可看本作的多情境企劃；若要按官方系列順序或站內同演員作品比較，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以白羽根すぅ在多種情境中的企劃安排為主軸。",
+      "標題稱第二部，SOD 官方作品頁未列系列。",
+      "來源標籤可輔助辨認題材，不能當作官方章節表。"
+    ],
+    "audience_for": [
+      "想先看自我探索、料理與多人情境等公開設定，再決定是否選片的讀者。",
+      "想核對發售日、配信開始日與配信版片長的讀者。"
+    ],
+    "audience_not_for": [
+      "想依已確認的官方系列順序接續選片的讀者；官方頁未列系列，前後作尚無紀錄。",
+      "需要先讀官方章節表或 FANZA 評價再選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "「第二部」是否代表已核實的官方系列？",
+      "官方發售日、配信開始日與來源檔日期有何區別？",
+      "兩筆片長資料是否屬於同一版本？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從「第二部」讀到什麼",
+      "body": "SDAM-187 由 SODクリエイト推出，演員主要名稱依已核對的人物關係使用白羽根すぅ；SOD 官方作品頁也以白羽根すぅ署名。本站來源標題另有翻譯寫法，本文不把它升為人物主要名稱。官方日文標題與本站來源標題都使用「第二部」的說法，但 SOD 官方作品頁未列系列，不能只憑標題建立官方系列順序。前作與後作尚無可核對紀錄。這也回答了選片前的背景問題：目前能確認的是本作如何標示自己，尚不能確認它在某個官方系列中的位置。"
+    },
+    {
+      "heading": "情境設定與選片取捨",
+      "body": "本站來源簡介把「高潮」設為企劃主題，列出自我探索、一邊料理與首次多人情境等安排。標題中的次數是作品文案的說法，不能當作本文核實過的畫面統計。對想按情境變化挑片的讀者，這些公開設定比單看「第二部」更有用：它指出本作以同一演員置於不同情境為選片線索，而非提供一條已核實的系列故事線。來源標籤也列有成人內容與畫質分類，但標籤沒有說明各情境如何排列；官方章節表尚無紀錄，因此不據此描述影片分段。若讀者偏好有明確官方系列順序、或必須先知道逐段內容才選片，本作現有資料無法滿足這兩種需求。"
+    },
+    {
+      "heading": "日期、版本與站內對照",
+      "body": "SOD 官方作品頁記錄的官方出品日為 2026 年 12 月 8 日；FANZA 公開資料記錄的官方發售日為 2027 年 1 月 7 日，官方配信開始日為 2026 年 12 月 8 日。本站來源檔日期原值也是 2026 年 12 月 8 日，但來源檔日期類型尚未核實；即使它與官方配信開始日同一天，也不能改稱為配信開始日。既有官方頁資料記錄的版本片長為 260 分鐘。配信版片長為 260 分鐘。兩筆紀錄數值相同，版本標示仍各自保留；DVD 與 Blu-ray 版片長尚無紀錄。SOD 官方頁列導演タイガー小堺，官方頁未列系列；FANZA 公開資料列標籤為 SOD素人，這項標籤不等於官方系列。經本站已發布評析掃描，目前本站沒有其他已發布的同演員評析頁，因此沒有可核對的站內同演員作品設定差異，也不建立空白作品連結。"
+    },
+    {
+      "heading": "正版資料、評價與核對範圍",
+      "body": "可由 [SOD 官方作品頁](https://sod-select.com/video/31661)核對片商作品資料。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1sdam00187)對應已核對的配信版紀錄。本站[來源作品頁](https://cc18.tv/player.php?uuid=4CEi0WJH8Z&cat=19)僅供對照本站來源檔，不是片商官網；本次未另行開啟。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑。資料取自 SOD 官方作品頁、FANZA 公開前端資料及本站來源檔，本次核對日為 2026 年 12 月 14 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼出現兩個相同的十二月日期，另有一個一月日期？答：SOD 記錄的是官方出品日，FANZA 記錄的是官方配信開始日與較晚的官方發售日；本站來源檔另保留原日期，來源檔日期類型尚未核實。三種欄位不能合併解讀。\n問：官方頁與配信版的片長有差嗎？答：既有官方頁資料記錄的版本片長為 260 分鐘，配信版片長為 260 分鐘；目前兩筆數值相同，其他實體版本片長尚無紀錄。\n問：能用評價或章節表挑選嗎？答：FANZA 評價分數、評論及官方章節表均尚無紀錄。現階段只能依已公開的情境簡介與版本資料判斷是否符合需求。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "e166be698ebf48d53e041f02b894ecb66d2dd02102a4404932ede6c9ee5c5316",
+    "response_sha256": "b21df774f8508bcb4bde3a58ed1ec03c224034b9cb2992f340975d177ba441ee",
+    "research_input_sha256": "7044182b97b9b052724b1625fc60b3235a1bc392abc4f0d1e4d382cde6343bb6",
+    "official_facts_sha256": "fa0b12c7f9ba98f0a880c50ab5f0a1900902b40ee1fa4677b553f03bff9f1ce3",
+    "official_listings_sha256": "aa9666b792e988b37c2de04eccd913586c010726f4c82be47603be741e5f8d5c",
+    "related_source_ids": []
+  }
+}

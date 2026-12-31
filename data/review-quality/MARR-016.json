@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "id": "MARR-016",
+  "review_sha256": "813dd6e4f7ed174d69f3e166ac8c437f3f5cf048e59b79ddb6ea8399a715d5fb",
+  "selected_thesis": "「印象寫真」說明作品類型，山間旅館則是來源簡介提供的具體場景；想按場景選片的讀者應看簡介，不能由宣傳語推論實際呈現品質。",
+  "title_basis": {
+    "performer": "宇流木さら (宇流木さらら)",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宇流木さら (宇流木さらら)",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "搖曳之夢",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宇流木さら (宇流木さらら)",
+    "presentation_feature": "搖曳之夢",
+    "editorial_judgment": "分清場景設定、類型標籤與官方版本資料各自能支持的選片判斷。",
+    "source_keywords": [
+      "宇流木さら (宇流木さらら)",
+      "搖曳之夢",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明山間旅館舞台，來源標籤列「印象寫真」。",
+      "supports": "山間旅館可作為場景偏好的選片線索；標籤本身沒有交代具體場景。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係記為宇流木さら（宇流木さらら）；官方演員署名為宇流木さらら。",
+      "supports": "本文使用來源人物關係中的宇流木さら作主要名稱，並列官方日文署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-11-29，配信版片長為 116 分鐘。",
+      "supports": "官方日期須分別標示類型，片長須標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-21，日期類型尚未核實。",
+      "supports": "保留來源檔日期，不能改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列片商マーレーインターナショナル、導演 BAB、系列ゆらら夢；站內掃描未找到其他已發布的同演員評析。",
+      "supports": "可交代製作資料與站內比較範圍，但不足以指定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "來源標題中的「宇流木沙羅」未升為人物主要名稱。",
+    "未把「首次登場」或「比以往更加過激」當作已核實的人物經歷或成片評價。",
+    "未推定 DVD 版片長、系列前後作、官方章節或 FANZA 評價。",
+    "未描述未觀看的畫面、聲音、台詞與演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

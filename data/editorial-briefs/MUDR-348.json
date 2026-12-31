@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-348",
+  "generated_at": "2026-12-12T11:13:14.036Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MUDR-348.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "我才不要當姊姊",
+    "premise": "作品以「我才不要當姊姊」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「我才不要當姊姊」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "我才不要當姊姊",
+      "為了獨佔最愛的母親",
+      "榨乾再婚繼父的精子",
+      "倉本蓳"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由倉本蓳演出，本作的家庭衝突設定，與本站其他已發布作品有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://muku.tv/works/detail/MUDR348",
+      "supports": "無垢作品頁列出的發售日、DVD 版片長、演員署名，以及未列導演與系列的狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開資料列出的配信開始日、配信版片長與品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9heQ8FRMbcc&cat=19",
+      "supports": "本作來源檔快照中的日期、人物關係與故事前提；本次未開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vzW_n73P_2q&cat=19",
+      "supports": "HMN-775 來源快照中的機器人與訂錯型號設定；本次未開啟該頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=5EoHqQHdd1l&cat=19",
+      "supports": "DSOD-031 來源快照中的霸凌證據與報復設定；本次未開啟該頁。"
+    }
+  ],
+  "angle_candidates": [
+    "母親再婚後，獨生女對家庭關注的占有欲如何推動本作設定。",
+    "同演員作品中，家庭關係、人工伴侶與報復情境各適合哪種選片需求。",
+    "我才不要當姊姊的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是女兒因母親準備再婚生育而試圖阻止家庭關係改變；選片時應把這種家庭占有衝突，與倉本蓳其他作品的人工伴侶或報復設定分開。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "倉本蓳",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "我才不要當姊姊",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "倉本蓳｜母親再婚引出的家庭占有衝突",
+  "display_short_title": "母親再婚與家庭占有",
+  "title": "她想守住母親的關注，與倉本蓳其他作品怎麼選？",
+  "seo_title": "MUDR-348 倉本蓳｜母親再婚與家庭占有設定評析",
+  "social_title": "MUDR-348 倉本蓳｜母親再婚與家庭占有設定評析",
+  "short_review": "無垢這部作品以母親準備再婚生育、女兒擔心失去關注為衝突起點。若想按家庭人物關係挑選倉本蓳的作品，本作比人工伴侶或報復題材更貼近這項需求。",
+  "editorial_angle": "從女兒試圖獨占母親關注的動機，辨認本作與同演員其他設定的選片差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明母親準備再婚並打算生育，女兒擔心不再受到同樣的關注。",
+      "supports": "本作以家庭關係改變與占有欲作為故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-775 的來源簡介以獨居者買到訂錯型號的機器人開場。",
+      "supports": "同演員作品可依家庭衝突與人工伴侶兩種不同設定選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢作品頁列官方發售日與 DVD 版片長；FANZA 公開資料另列配信開始日與配信版片長。",
+      "supports": "日期類型與版本片長須分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期推定為配信開始日。",
+    "未以番號推定官方前後作或系列關係。",
+    "未推論影片章節、實際呈現、演員表現或觀眾口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看母親再婚牽動家庭關注與占有欲的設定，可先看本作；偏好人工伴侶或報復情境，可先比較同演員的其他已發布評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以母親準備再婚生育，以及女兒擔心失去關注作為衝突起點。",
+      "無垢官方作品頁列出倉本すみれ為演員，導演與系列欄未列。"
+    ],
+    "audience_for": [
+      "想看再婚與生育計畫如何引出家庭占有衝突的讀者。",
+      "想按人物關係比較倉本蓳不同作品設定的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好人工伴侶與訂錯型號設定的讀者；HMN-775 更直接對應這項需求。",
+      "想避開繼父與繼女成人情境，或不喜歡以阻止他人生育為動機的讀者。"
+    ],
+    "questions_answered": [
+      "本作與同演員其他作品的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版片長為何不同，現有資料有沒有評價或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "再婚計畫為何是選片關鍵",
+      "body": "MUDR-348 是無垢收錄倉本蓳的作品，片商使用的日文演員名為倉本すみれ。來源簡介設定一位由單親母親養大的女兒，得知母親準備再婚並計畫生育後，擔心自己不再獨占母親的關注，因而瞞著母親介入繼父的生育計畫。這是公開文案中的人物動機，不是對演員本人經歷的描述。選片時，比起來源標題的強烈措辭，更有辨識力的是「家庭將加入新成員」與「女兒不願分享母親關注」之間的衝突；也應留意其中涉及繼父與繼女的成人設定。現有官方資料尚無章節表，不能據此描述影片分段。"
+    },
+    {
+      "heading": "與倉本蓳其他作品怎麼選",
+      "body": "本站已發布的[HMN-775](/works/hmn-775/)同樣由倉本蓳演出，來源卻從獨居者買到訂錯型號的機器人開始，選片重點是人工伴侶與訂購落差；本作則從母親再婚及女兒的占有欲開始。若想看家庭成員變動帶來的衝突，本作的前提更直接；想看人工伴侶設定，可先查 HMN-775。[DSOD-031](/works/dsod-031/)以霸凌證據與報復為起點，涉及脅迫，與本作阻止母親生育計畫的動機不同。其餘已發布的同演員評析還有以造型轉換為線索的[HMN-632](/works/hmn-632/)、以校園風格的轉校設定為起點的[HMN-905](/works/hmn-905/)、以網路衝突與報復為題的[MUDR-390](/works/mudr-390/)，以及主打企劃展示的[WAAA-706](/works/waaa-706/)。這些是本站已發布頁面的設定對照，不能據此推論哪部的成片品質較好。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "無垢官方作品頁列出的官方發售日是 2025 年 12 月 16 日；FANZA 公開資料列出的官方配信開始日是 2025 年 12 月 12 日。本站來源檔另記 2025 年 12 月 12 日，來源檔日期類型尚未核實；即使與官方配信開始日同一天，兩筆紀錄仍分開保留。DVD 版 160 分鐘。\nFANZA 配信版片長為 162 分鐘，見[配信版商品頁](https://video.dmm.co.jp/av/content/?id=mudr00348)。兩版紀錄相差 2 分鐘，現有資料不足以說明差異原因。無垢作品頁列 DVD 品番 MUDR348，FANZA 品番為 mudr00348。片商為無垢；導演官方頁未列，系列官方頁未列，官方前後作尚無紀錄。"
+    },
+    {
+      "heading": "適合誰，以及哪些問題仍待資料回答",
+      "body": "偏好從家庭人物關係與明確動機挑片的讀者，可以先看本作的公開設定：女兒害怕母親再婚生育後失去關注，因而試圖阻止計畫。若想找不涉及繼親家庭關係、或不以干預生育為衝突的設定，本作可能不適合；同演員的 HMN-775 提供人工伴侶題材作為對照。FANZA 評價分數與評論尚無紀錄，不能把宣傳文案當作口碑。官方章節表尚無紀錄；實際故事密度與呈現節奏也無法由現有資料判定。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個日期？答：2025 年 12 月 16 日是無垢列出的官方發售日，2025 年 12 月 12 日是 FANZA 列出的官方配信開始日；本站來源檔也記 2025 年 12 月 12 日，但來源檔日期類型尚未核實。\n\n問：兩個片長哪個對應配信版？答：DVD 版紀錄為 160 分鐘，配信版紀錄為 162 分鐘；目前尚無資料說明相差 2 分鐘的原因。\n\n問：有官方評價或章節可先參考嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "正版資料可由[無垢官方作品頁](https://muku.tv/works/detail/MUDR348)、[無垢官方女優頁](https://muku.tv/actress/detail/810400)與[FA‍NZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mudr00348)核對。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mudr348/)的網址取自無垢作品頁的購買連結，本次未開啟該 DVD 頁，本文未引用其其他欄位。人物關係與故事前提依[本站來源頁](https://cc18.tv/player.php?uuid=9heQ8FRMbcc&cat=19)的來源檔快照整理；該頁不是片商官網。本次官方資料核對日為 2026 年 12 月 12 日，並未觀看影片內容。官方女優頁的 X 帳號尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "c4fe237afce8e77ba5ec7343fc7094dac5a4b5cbed57e9c7f65386b9578a7e6e",
+    "response_sha256": "0f811f40f544770cc03ae4e6194a33aaf26a48ef7816015b3c3b795238886290",
+    "research_input_sha256": "ea354e560348a4a6ba1b28f6528f851707e27e4e9bd46c029a1f9d0902c03965",
+    "official_facts_sha256": "dd513da527e27b0f5996129b7620047fbaf53399790951ac9be0d06d90d63f7e",
+    "official_listings_sha256": "f65ad9dc0ad0cc1db043d8a8afb18ee684862130f92eff0f967f5c1388a2f44e",
+    "related_source_ids": [
+      "HMN-632",
+      "HMN-775",
+      "MUDR-390",
+      "HMN-905",
+      "WAAA-706",
+      "DSOD-031"
+    ]
+  }
+}

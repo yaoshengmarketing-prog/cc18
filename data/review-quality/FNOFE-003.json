@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FNOFE-003",
+  "review_sha256": "a7bdeb7f803e406ad5c3866b1f0704690306fc52c5946ba875fc7c8fc6ef54a9",
+  "selected_thesis": "本作目前只能按來源標題辨認題材；標題中的數字不足以確認官方系列順序，選片時也無法依演員、片長或評價進一步比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "口交",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "口交",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "區分標題提供的題材線索與尚未核實的系列、演員及版本資訊。",
+    "source_keywords": [
+      "口交",
+      "素人企劃",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介均為「不用手吸吮的驚人真空口交3」。",
+      "supports": "可辨認公開標題主打的題材；簡介沒有提供更多人物關係或情節設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-17；官方日期與各版片長尚無紀錄。",
+      "supports": "只能分開陳述來源檔日期與缺少的官方版本資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列尚無紀錄，本站同演員其他已發布評析掃描結果為空。",
+      "supports": "不能確認標題數字代表官方集數，也沒有可核對的同演員站內作品可供比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "標題中的「3」代表官方系列第三部",
+    "本作與任何作品的前後作關係",
+    "演員姓名、片商、導演及官方發售或配信日期",
+    "影片實際畫面、聲音、演出與觀看品質"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

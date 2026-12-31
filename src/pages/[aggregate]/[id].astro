@@ -2,18 +2,31 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import MovieCardV1 from '../../components/MovieCardV1.astro';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
+import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
+import {loadPublicReleaseData} from '../../lib/public-release-data.mjs';
+import {indexableCrossLinks} from '../../lib/indexable-cross-links.mjs';
 
 interface Card {catalog_code: string; href: string; release_date: string; title: string; source_cover: string; performers: string[]; canonical_topics: Array<{id: string; label: string}>; has_remotion_promo: boolean; stable_movie_id: string;}
 interface Group {type: 'prefixes' | 'studios' | 'months'; key: string; href: string; label: string; summary: string; index_decision: string; public_work_count: number; public_works: Card[];}
 const labels = {prefixes: '番號前綴', studios: '片商', months: '作品月份'};
 export async function getStaticPaths() {
-  const catalog = await loadAggregateCatalog();
+  const [catalog, people, releases] = await Promise.all([loadAggregateCatalog(), loadPerformerCatalog(), loadPublicReleaseData()]);
+  const peopleById = new Map(people.performers.map((person: {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string}) =>
+    [person.stable_performer_id, person]));
   return (['prefixes', 'studios', 'months'] as const).flatMap((type) => catalog[type].map((group: Group) => ({
     params: {aggregate: type, id: encodeURIComponent(group.key.toLowerCase())},
-    props: {group},
+    props: {group, studio: type === 'studios' ? {
+      people: indexableCrossLinks(group.href, group.public_works.flatMap(({catalog_code}) =>
+        (releases.get(catalog_code)?.performerIds ?? []).map((id: string) => peopleById.get(id)))),
+      dated: group.public_works.flatMap(({catalog_code}) => {
+        const work = releases.get(catalog_code);
+        return work?.releaseDate ? [work] : [];
+      }).sort((a, b) => b.releaseDate.localeCompare(a.releaseDate)),
+    } : null},
   })));
 }
 const {group} = Astro.props as {group: Group};
+const {studio} = Astro.props;
 const label = labels[group.type];
 const canonical = new URL(group.href, Astro.site ?? Astro.url.origin).href;
 const structuredData = [
@@ -42,6 +55,19 @@ const structuredData = [
   <article class="aggregate-page">
     <nav class="breadcrumbs" aria-label="麵包屑"><a href="/">首頁</a><span>／</span><a href={`/${group.type}/`}>{label}</a><span>／</span><b>{group.label}</b></nav>
     <header class="page-intro"><p class="eyebrow">PUBLISHED WORKS</p><h1>{group.label}</h1><p>{group.summary}</p><p>依作品日期新到舊排列；優先採已核實官方發售日，其餘採來源檔收錄日。範圍僅含本站已發布作品。</p></header>
-    <div class="card-grid movie-card-grid">{group.public_works.map((card) => <MovieCardV1 card={card} />)}</div>
+    {studio && <nav aria-label="片商資料入口">
+      <a href="#studio-works">本站作品</a>
+      {studio.people.length > 0 && <>　<a href="#studio-people">出演演員</a></>}
+      {studio.dated.length > 0 && <>　<a href="#studio-releases">官方發行紀錄</a></>}
+    </nav>}
+    {studio && studio.people.length > 0 && <details id="studio-people"><summary>本站作品的出演演員</summary>
+      <ul>{studio.people.map(({href, primary_display_name}: {href: string; primary_display_name: string}) =>
+        <li><a href={href}>{primary_display_name}</a></li>)}</ul>
+    </details>}
+    {studio && studio.dated.length > 0 && <details id="studio-releases"><summary>官方發行紀錄</summary>
+      <ul>{studio.dated.map(({releaseDate, href, code}: {releaseDate: string; href: string; code: string}) =>
+        <li><time datetime={releaseDate}>{releaseDate}</time>　<a href={href}>{code}</a></li>)}</ul>
+    </details>}
+    <div id={studio ? 'studio-works' : undefined} class="card-grid movie-card-grid">{group.public_works.map((card) => <MovieCardV1 card={card} />)}</div>
   </article>
 </BaseLayout>

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "movie_id": "EBWH-390",
+  "generated_at": "2026-12-25T17:51:39.576Z",
+  "source_snapshot_hash": "sha256:78e9d9cf26c8b8f066781f3ea704d018fd838795310f1c97adf347a2f54f8bc0",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "偏好兩位訪客進入繪師住處的設定，可先查本作；想看五位演員參與運動會的企劃，可比較 EBWH-378。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以兩位訪客造訪繪師住處作為故事起點。",
+      "EBWH-378 的來源簡介以五位演員參與運動會為企劃。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想看固定住處與訪客關係如何構成選片前提的讀者。",
+      "想比較白石こはる在雙人訪客設定與五人運動會企劃中所處題材的讀者。"
+    ],
+    "not_for": [
+      "主要想找戶外運動會與多人競賽企劃的讀者；本站的 EBWH-378 更符合這項公開設定。",
+      "必須先取得官方章節表或讀者評價才決定的讀者；這兩項目前尚無紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "EBWH-378",
+      "relation_type": "same_performer",
+      "reason": "同樣由白石こはる出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "白石こはる"
+      ],
+      "contrast_signals": [
+        "稻場流花",
+        "清宮仁愛"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 EBWH-378 的公開設定差在哪裡？",
+    "官方發售日、配信開始日及來源檔日期應如何區分？",
+    "DVD 版與配信版片長及正版連結如何對照？"
+  ]
+}

@@ -75,4 +75,4 @@ ROYD-370 由木下日葵演出，官方日文署名為木下ひまり(花沢ひ�
 
 ### 官方資料與正版連結
 
-官方欄位取自 2026 年 12 月 7 日核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，正版連結為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=royd00370)。片商作品頁網址尚無紀錄；FANZA DVD 商品頁網址尚無紀錄。本站的[來源作品頁](https://cc18.tv/player.php?uuid=pfqBfF1298L&cat=19)供對照來源檔，並非片商官網，本次未另行開啟。本文使用已核對的官方摘要與來源快照，沒有觀看影片內容。
+官方欄位取自 2026 年 12 月 7 日核對的 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=royd00370)，正版連結為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=royd00370)。片商作品頁網址尚無紀錄；FANZA DVD 商品頁網址尚無紀錄。本站的[來源作品頁](https://cc18.tv/player.php?uuid=pfqBfF1298L&cat=19)供對照來源檔，並非片商官網，本次未另行開啟。本文使用已核對的官方摘要與來源快照，沒有觀看影片內容。

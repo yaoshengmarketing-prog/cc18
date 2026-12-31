@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-320",
+  "generated_at": "2026-12-13T18:09:04.935Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-320.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "出差地點",
+    "premise": "作品以「出差地點」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「出差地點」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "出差地點",
+      "只有兩人的溫泉旅館",
+      "被慕我的絕美後輩強攻",
+      "就算被睡走也沒辦法",
+      "河北彩花"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由河北彩花演出，本作的出差旅館設定，與本站其他作品有什麼可核對的差別？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS320",
+      "supports": "核對日文原題、演員、官方發售日、DVD 與 Blu-ray 版片長、導演，以及官方系列欄未列。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與廠牌標籤。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1k9I0QRR38B&cat=19",
+      "supports": "來源檔記錄的日期、人物關係與故事前提；來源頁本次未另行開啟。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=1HSzrhux5o&cat=19",
+      "supports": "SSIS-280 的來源簡介以考前家教關係為起點。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3N2XbRoP26B&cat=19",
+      "supports": "SNOS-422 的來源簡介以跨越不同人生場合的告白為主軸。"
+    }
+  ],
+  "angle_candidates": [
+    "從已婚主管與後輩的出差安排，辨認本作的人物關係與選片界線。",
+    "比較同演員作品中，單次出差困境、考前家教關係與跨場合告白的不同起點。",
+    "釐清三種日期及實體版、配信版片長的差異。"
+  ],
+  "selected_thesis": "本作以已婚主管和後輩被安排同住溫泉旅館為故事前提；想看既有婚姻與職場關係形成的抉擇，可優先查它，想看家教關係或跨場合告白則可選同演員其他作品。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "河北彩花",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "出差地點",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "河北彩花的出差溫泉旅館",
+  "display_short_title": "出差旅館裡的職場關係",
+  "title": "已婚主管與後輩同住旅館，這部該怎麼選？",
+  "seo_title": "SNOS-320 河北彩花｜出差溫泉旅館選片評析",
+  "social_title": "河北彩花出差旅館設定：和同演員作品怎麼選？",
+  "short_review": "河北彩花演出的本作，公開設定從已婚主管與後輩出差時被安排同住旅館展開。它與考前家教、跨場合告白題材的差別，主要在人物原有關係與抉擇前提。",
+  "editorial_angle": "以來源簡介中的婚姻、職場上下級與同住安排，回答讀者為何選這部；比較只限公開設定，不推論成片表現。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫敘事者已婚、帶領後輩，出差時與部下被分到同一間房，並已向妻子報告。",
+      "supports": "本作以婚姻承諾與職場關係同時存在的出差安排作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列河北彩花、導演昇天シロー、官方發售日 2026-07-28；系列欄未列。",
+      "supports": "作品身分、發售日期、導演與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列 DVD 與 Blu-ray 版各 120 分鐘；FANZA 公開前端資料列配信版 119 分鐘、配信開始日 2026-07-24。",
+      "supports": "版本片長與日期類型須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-280 的來源簡介是考前家教關係；SNOS-422 的來源簡介是跨越多個人生場合的告白設定。",
+      "supports": "同演員作品可依人物關係與故事起點做具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次提供的本站已發布評析清單包含八篇河北彩花作品；FANZA 評價分數與官方章節表尚無紀錄。",
+      "supports": "站內延伸閱讀範圍及無法回答的評價、章節問題。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題的讚語當作演員表現或成片品質的證據。",
+    "未把相近番號或同演員作品稱為官方前後作。",
+    "未推測影片章節、實際節奏、表情或台詞。",
+    "未將來源檔日期改稱為官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想看已婚主管與後輩在出差同住安排下的人物抉擇，可查本作；偏好考前家教關係或跨場合告白設定，可分別查同演員其他作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以已婚主管與後輩的出差安排建立人物關係。",
+      "S1 官方原題點出兩人同住溫泉旅館的設定。",
+      "官方章節表尚無紀錄，無法據此判斷分段。"
+    ],
+    "audience_for": [
+      "想以婚姻承諾和職場上下級關係作為選片線索的讀者。",
+      "想比較河北彩花不同作品的人物關係起點的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好考前家教關係、對已婚主管設定沒有興趣的讀者。",
+      "希望先取得官方章節表或 FANZA 評價分數才決定的讀者；兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同演員的家教、告白題材差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "實體版和配信版片長為何不同？",
+      "目前有沒有官方章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "出差同住，為何是這部的選片線索？",
+      "body": "SNOS-320 由河北彩花演出，片商來源名稱為 S1 Style；S1 官方作品頁的演員日文署名同樣是「河北彩花」。官方日文原題指出出差地點是兩人同住的溫泉旅館。本站來源簡介進一步寫明：敘事者是已婚、帶領後輩的正職員工，出差時突然與部下被分到同一間房，並已把安排告訴妻子。簡介把他對一貫自律生活的動搖放進這個處境。這些是公開文案建立的故事前提，不宜把標題中的讚語當作成片表現。若讀者在找職場上下級與既有婚姻同時牽動選擇的設定，本作比只按溫泉場景搜尋更容易辨認。"
+    },
+    {
+      "heading": "和河北彩花其他作品怎麼選？",
+      "body": "本站已發布的[SSIS-280](/works/ssis-280/)同樣由河北彩花演出，但來源簡介從考前聘請家教開始：兩人的關係先是家教與受教者。本作則先確立主管、後輩與已婚身分，再加入出差同住安排。想看家教關係如何推動故事，可查前者；想看職場與婚姻承諾交錯，則查本作。[SNOS-422](/works/snos-422/)的公開設定橫跨學校、大學、工作、同學會等人生場合，以告白和關係變化為主軸；本作的起點集中在一次出差安排。這是設定範圍與人物關係的比較，不能據此判斷哪部成片情節較多。本站另有同演員已發布評析：[OAE-228](/works/oae-228/)、[OAE-293](/works/oae-293/)、[SNOS-371](/works/snos-371/)、[SNOS-377](/works/snos-377/)、[SSIS-984](/works/ssis-984/)與[SSNI-309](/works/ssni-309/)。官方系列欄未列；可核對的官方前後作關係尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與官方身分",
+      "body": "S1 官方作品頁列官方發售日為 2026 年 7 月 28 日，導演為昇天シロー，系列欄官方頁未列。FANZA 公開前端資料列官方配信開始日為 2026 年 7 月 24 日。本站來源檔另記 2026 年 7 月 24 日；來源檔日期類型尚未核實，即使與官方配信開始日同一天，也須保留為另一筆資料。\nS1 官方作品頁記錄的 DVD 版片長為 120 分鐘、Blu-ray 版片長為 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00320)對應的配信版片長為 119 分鐘。\n實體版與配信版紀錄相差 1 分鐘；現有資料沒有解釋差額原因，不能把其中一版的數字改標為另一版。DVD 品番為 SNOS320、Blu-ray 品番為 9SNOS320，FANZA 品番為 snos00320。官方片商名稱為「エスワン ナンバーワンスタイル」，FANZA 所列標籤為「S1 NO.1 STYLE」。"
+    },
+    {
+      "heading": "適合誰，以及目前回答不了什麼",
+      "body": "適合先看人物關係再挑片、特別想找已婚主管與後輩出差設定的讀者；公開簡介已交代婚姻狀態、職場關係與同住的起因。若偏好不涉及既有婚姻的家教起點，可改查 SSIS-280；若想看跨越多個人生場合的告白設定，可查 SNOS-422。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能依評價挑片，亦無從描述影片分段。實際故事密度與進行速度同樣無法從這些公開資料確定。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：7 月 24 日和 7 月 28 日哪個是發售日？答：2026 年 7 月 28 日是 S1 所列官方發售日；2026 年 7 月 24 日是 FANZA 所列官方配信開始日。本站來源檔也記 7 月 24 日，但來源檔日期類型尚未核實。\n問：為何會看到兩種片長？答：DVD 與 Blu-ray 版各有其官方版本紀錄，配信版另有版本紀錄，兩者差額原因尚無紀錄。\n問：能先看評價或章節再決定嗎？答：FANZA 評價分數與評論、官方章節表目前均尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "可從[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS320)核對作品資料，或到[S1 官方女優頁](https://s1s1s1.com/actress/detail/22486)核對人物署名；該女優頁亦列出[官方 X 帳號](https://x.com/Saika_Kawakita)，本文未引用貼文。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00320)提供數位版入口。片商官方作品頁另列兩個 FANZA 實體商品購買網址：[DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos320/)與[另一實體商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos320/)；本次未開啟這兩頁，不引用其頁面欄位。本站[來源作品頁](https://cc18.tv/player.php?uuid=1k9I0QRR38B&cat=19)用於追溯來源檔，並非片商官網。上述官方資料由主程式於 2026 年 12 月 14 日核對；本文沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "9e8edf24772b7e8f30d7a776c4bcd41fb1a9374f554fb5de8e47b9bb4c8ecbe9",
+    "response_sha256": "ec8c8b515d70624c5f2c040464254bad0d80df889f8469918ab10684baf6d4c3",
+    "research_input_sha256": "0da3f89b85f562ae04abc776dabc4489b1880a7de113ddbc861b09e79d4e71cb",
+    "official_facts_sha256": "1c730e920c62818a2563478030381f7a91166484a0e6b45f62176f2c888e00f2",
+    "official_listings_sha256": "3a141239eda0d794121dd0e93bd8524b10daa78381c991886d466601eaefd69e",
+    "related_source_ids": [
+      "SSNI-309",
+      "SSIS-280",
+      "OAE-228",
+      "SSIS-984",
+      "OAE-293",
+      "SNOS-422"
+    ]
+  }
+}

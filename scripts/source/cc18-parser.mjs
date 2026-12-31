@@ -166,7 +166,7 @@ export function inspectWorkPage(html) {
   };
 }
 
-export function parseWorkPage(html, sourceUrl) {
+export function parseWorkPage(html, sourceUrl, {verifiedReleaseDate = null} = {}) {
   const url = assertCc18Url(sourceUrl);
   const $ = load(html);
   const title = clean($('h1').first().text());
@@ -188,7 +188,8 @@ export function parseWorkPage(html, sourceUrl) {
     title: id ? clean(title.replace(new RegExp(`${id}$`, 'i'), '')) : title,
     original_title_ja: null,
     translated_title_zh_tw: null,
-    release_date: /^20\d{2}-\d{2}-\d{2}$/.test(releaseDate) ? releaseDate : null,
+    release_date: /^20\d{2}-\d{2}-\d{2}$/.test(releaseDate) ? releaseDate
+      : /^20\d{2}-\d{2}-\d{2}$/.test(verifiedReleaseDate) ? verifiedReleaseDate : null,
     actress: parsedPerformerRelations.map(({source_name: sourceName}) => sourceName),
     source_relations: {
       performers: parsedPerformerRelations,

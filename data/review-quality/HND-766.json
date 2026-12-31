@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "HND-766",
+  "review_sha256": "7df736f94f9de164cce077815e129ac37ac4f882257464bbcf3469fbcaf92efa",
+  "selected_thesis": "本作的公開設定以救助同伴後反成霸凌對象為轉折，涉及強迫情境；這與椎名空另兩部本站作品的秘密關係及店內服務者設定不同，選片時應先看自己是否接受這類衝突。",
+  "title_basis": {
+    "performer": "椎名空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椎名空",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "有著強烈正義感男裝女學生",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椎名空",
+    "presentation_feature": "有著強烈正義感男裝女學生",
+    "editorial_judgment": "以救助行動帶來的處境轉變作為選片判斷，再與同演員作品的秘密關係及服務者角色比較。",
+    "source_keywords": [
+      "椎名空",
+      "有著強烈正義感男裝女學生",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "救助行動與霸凌對象轉變",
+      "supports": "來源簡介寫到角色看見同伴遭霸凌而出面救助，隔天起自己成為霸凌對象；來源標題另標示強迫情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的人物關係差異",
+      "supports": "已提供的 FSDSS-136 來源快照以女友妹妹的秘密關係為起點，FSDSS-329 則以店內服務者身分為起點，均不同於本作的校園風格衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與片長須依類型和版本分列",
+      "supports": "本中作品頁列官方發售日 2019-12-25、DVD 版 120 分鐘；已核對的 FANZA 公開資料列配信開始日 2019-12-19、配信版 118 分鐘。來源檔日期 2019-12-25 的類型尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介延伸成已觀看的畫面、聲音、台詞或影片分段。",
+    "不由宣傳文案推論演出品質或角色年齡。",
+    "不把同演員作品稱為同系列、前作或後作。",
+    "不補寫尚無紀錄的 FANZA 評價、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

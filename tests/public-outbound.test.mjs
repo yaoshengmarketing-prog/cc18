@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import {CC18_PROMO_REL, cc18WorkPromoHref} from '../src/lib/cc18-promo-link.mjs';
+import {sponsoredViolation} from '../src/lib/outbound-link-policy.mjs';
 import {
   isExcludedWorkHref,
   isPlaybackOrInternalSourceUrl,
@@ -16,6 +18,16 @@ test('cc18 player and homepage URLs are internal source links, not public data l
   assert.equal(isPlaybackOrInternalSourceUrl('https://cc18.tv/'), true);
   assert.equal(isPublicDataUrl('https://cc18.tv/player.php?uuid=abc&cat=19'), false);
   assert.equal(sourceSiteDisplayName('cc18.tv'), 'CC18');
+});
+
+test('designated template links keep the CC18 player URL and sponsored relation', () => {
+  const href = 'https://cc18.tv/player.php?uuid=abc&cat=19';
+  assert.equal(cc18WorkPromoHref(href), href);
+  assert.equal(CC18_PROMO_REL, 'sponsored noopener noreferrer');
+  assert.ok(!sponsoredViolation({href, rel: CC18_PROMO_REL}));
+  for (const missing of [undefined, null, '', 'https://cc18.tv.example.com/player.php', 'javascript:alert(1)']) {
+    assert.equal(cc18WorkPromoHref(missing), 'https://cc18.tv/');
+  }
 });
 
 test('FANZA product and official studio work pages are public data URLs', () => {

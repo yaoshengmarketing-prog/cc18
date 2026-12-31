@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SAME-244",
-  "checked_at": "2026-11-07T07:50:47.588Z",
-  "review_sha256": "6b3ef5bbf22a8a59d6688c0d0caf7f79ebf913370bafb915f3545b8c60da3ce6",
+  "checked_at": "2026-12-25T05:18:29.481Z",
+  "review_sha256": "42cf3890d804b554220780970618790c5f88682b44a50b98765a826696c504a3",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -11,7 +11,8 @@
   "notes": [
     "formulaic_pivot_observed",
     "missing_creative_reconstruction_audit",
-    "insufficient_presentation_signals"
+    "insufficient_presentation_signals",
+    "insufficient_search_intents"
   ],
   "findings": [
     {
@@ -20,7 +21,7 @@
       "matches": 1,
       "locations": [
         {
-          "paragraph": 3,
+          "paragraph": 5,
           "excerpt": "父親受傷與麗華接掌家業，如何替後續脅迫建立前因？來源簡介給出的答案很具體：父親因暴力受傷而退出房地產公司的經營，麗華因此承擔忙碌的接班生活。公司交接不是獨立的職場背景，而是家庭受害後產生的責任轉移。當出獄者再度登門索款，威脅便與先前的家庭遭遇接在一起。"
         }
       ]
@@ -32,14 +33,18 @@
     {
       "code": "insufficient_presentation_signals",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
+    "search_questions": 0,
     "recommendations": 0
   }
 }

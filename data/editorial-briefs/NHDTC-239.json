@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-239",
+  "generated_at": "2026-12-25T02:46:20.048Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NHDTC-239.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "OK娘",
+    "premise": "作品以「OK娘」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「OK娘」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "OK娘",
+      "滿員巴士OK娘特別篇",
+      "巨乳",
+      "羞恥"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "美少女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "噴精"
+    ],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "本作的公開設定如何從通勤巴士延伸到便利商店，這個差異會怎樣影響選片？",
+  "research_sources": [
+    {
+      "url": "https://www.naturalhigh.co.jp/all/nhdtc-239/",
+      "supports": "核對官方發售日、既有官方頁版本片長、導演、系列與廠牌標籤；官方原題同時提及巴士與便利商店店員。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=uJvKo3UvZby&cat=19",
+      "supports": "本站來源檔提供便利商店店員、下班巴士及工作場所的公開故事設定；此網址不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "比較通勤巴士與便利商店兩個場景在公開故事設定中的作用。",
+    "釐清官方頁與配信版的片長及三種日期紀錄。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是公開簡介所述的騷擾從下班巴士延伸至工作場所；讀者可據此判斷是否接受這種持續侵擾的成人劇情設定。",
+  "title_signals": [
+    {
+      "type": "series",
+      "value": "OK娘",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "滿員巴士OK娘特別篇：便利商店店員的通勤與職場困境",
+  "display_short_title": "便利商店店員的通勤與職場困境",
+  "title": "從下班巴士延伸到工作場所的侵擾設定",
+  "seo_title": "NHDTC-239｜便利商店店員的通勤與職場困境選片評析",
+  "social_title": "滿員巴士OK娘特別篇｜通勤與職場困境選片評析",
+  "short_review": "公開簡介以便利商店店員下班搭巴士為起點，再把騷擾延伸至工作場所。想找明確場景轉換與持續侵擾設定的讀者，可先核對題材界線；偏好對等關係的讀者則不適合依這個設定選片。",
+  "editorial_angle": "以巴士和便利商店的場景差異解讀故事前提，並分清官方頁與配信版的資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方原題提及滿員巴士與便利商店店員，本站來源簡介另寫到騷擾延伸至工作場所。",
+      "supports": "場景轉換是本作可供選片的具體設定，但不能據此推論實際呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品頁列官方發售日、導演、系列及既有官方頁版本片長。",
+      "supports": "作品身分與官方頁版本資料可分項核對。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信資料應與官方頁資料分開標示。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員署名、中文顯示名及女優官方 X 尚無紀錄，因此未補寫人物姓名或帳號。",
+    "官方前後作、章節表及 FANZA 評價尚無紀錄，因此未推定系列順序、影片分段或口碑。",
+    "沒有同版本官方封面與樣品圖的核對紀錄，因此未評論畫面中的外貌或封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "從通勤巴士延伸到便利商店工作場所的持續侵擾，是本作公開設定中最有選片意義的差異。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介先設定便利商店店員在下班巴士上遭騷擾，後續又涉及她的工作場所。",
+      "官方原題將滿員巴士與便利商店店員並列，呼應公開簡介的兩個場景。"
+    ],
+    "audience_for": [
+      "想依通勤場所與工作場所的變化，辨識成人劇情前提的讀者。",
+      "能接受公開簡介中持續騷擾設定，並希望先核對官方版本資料的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好人物關係出於對等約定、不想選擇持續騷擾題材的讀者。",
+      "必須先有官方章節表或讀者評價，才決定是否選片的讀者。"
+    ],
+    "questions_answered": [
+      "巴士與便利商店在公開設定中有何不同？",
+      "官方發售日、配信開始日與來源檔日期應如何區分？",
+      "官方頁與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從巴士延伸到工作場所",
+      "body": "NHDTC-239 是 Natural High 的「OK娘」系列作品。官方日文原題提到滿員巴士與黑髮便利商店店員；本站來源簡介則把她下班搭乘的巴士設為騷擾開始的場所，接著寫到侵擾延伸至工作場所。兩個場景的差異在於：巴士是通勤途中，便利商店是她工作的地方。選片時，這比單看外貌或成人內容標籤更能說明故事前提。這是公開文案中的持續騷擾設定，不能據此推論影片的拍法或品質。官方出演者署名尚無紀錄，本站來源人物關係也未列演員，因此本文不補寫姓名。"
+    },
+    {
+      "heading": "這個設定適合誰",
+      "body": "若讀者想找從通勤場所一路牽連到職場的成人劇情，本作的公開簡介提供了明確線索：便利商店店員並非只在巴士上遭遇騷擾，工作場所也被納入故事。若偏好對等約定的人物關係，或不想接觸持續侵擾的題材，這部的公開設定可能不合適。來源標籤列有外貌、內容與畫質分類，但沒有完整交代場所如何變化；選片應先看故事前提。官方章節表尚無紀錄，無法按章節挑選。"
+    },
+    {
+      "heading": "系列與站內收錄",
+      "body": "Natural High 官方作品頁列出導演イタカ・スミスリンパウダー、系列「OK娘」及標籤／レーベル「SYUCHI」。官方前後作對應尚無紀錄，不能用品番推定順序。由於演員署名尚無紀錄，無法建立可核對的同演員作品比較；程式掃描結果也顯示，目前本站沒有其他已發布的同演員評析頁。現有材料未提供另一部可逐項核對設定的同系列作品，因此本文只比較本作簡介中的巴士與工作場所，不把系列名稱當成固定劇情的證據。女優官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "Natural High [官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-239/)列官方發售日為 2026-12-03，品番為 NHDTC-239。既有官方頁資料記錄的版本片長為 235 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00239)對應的官方配信開始日為 2026-12-03；配信版片長為 239 分鐘，FANZA 品番為 1nhdtc00239。兩個版本的紀錄相差四分鐘，應依各自版本閱讀，不能互相改稱。本站來源檔另記 2026-12-03；來源檔日期類型尚未核實，即使與官方配信開始日同日，也不能將它改稱配信開始日。正版外連為上述 Natural High 官方作品頁與 FANZA 配信版商品頁；DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=uJvKo3UvZby&cat=19)只供核對來源檔，不是片商官網或正版觀看入口。"
+    },
+    {
+      "heading": "資料範圍與常見問題",
+      "body": "本次官方資料核對日為 2026-12-25，依據 Natural High 官方作品頁與 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；故事前提另參照本站來源檔。本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。\n\n### 為何三項日期相同，仍要分開寫？\n官方發售日、官方配信開始日及本站來源檔日期各有不同資料身分；來源檔日期類型尚未核實，不能因日期相同就替它改名。\n\n### 片長差異該怎麼看？\n既有官方頁資料與 FANZA 配信版記錄的是不同版本資料，選擇商品時應核對所選版本，不能把其中一個數字套用到另一個版本。\n\n### 能先看評價或章節再決定嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。目前可依公開故事設定、題材界線與版本資訊作初步選擇。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "53888e7421c8ee2182f35e5533f2450c8bb8de20bce277969228f8d128423c1d",
+    "response_sha256": "5344a95cfa61f0a2d130f22b0e83c333a1c05c9bec49652ccfdd25c64e708f00",
+    "research_input_sha256": "6c8588eee1e9b64e593e067c05c8696c7faa3be0969d257ac1eff807e13f3107",
+    "official_facts_sha256": "261f7254611704514209adfb194727b76c9488274a11d5c3b1128ccfc8b30209",
+    "official_listings_sha256": "231ec9166bbdb18e7350bda9a9a9a379fa1c35ad7515cda20cb1609d360ef49f",
+    "related_source_ids": []
+  }
+}

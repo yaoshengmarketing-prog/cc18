@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "id": "NPS-479",
+  "checked_at": "2026-12-27T04:00:18.596Z",
+  "review_sha256": "599c25bc5567ef6ea994805d345888044a2556704f507663822bcd16651f324d",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "title_lacks_source_core_concept"
+  ],
+  "findings": [
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    }
+  ],
+  "metrics": {
+    "sections": 7,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 0
+  }
+}

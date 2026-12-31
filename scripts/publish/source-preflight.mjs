@@ -5,11 +5,13 @@ import {performerDictionary, validatePerformerRelations, validateSeriesRelations
 import {assertCc18Url, parseWorkPage} from '../source/cc18-parser.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 
+export const SOURCE_WORK_ERROR_EXIT = 43;
+
 export function restoreSourceRelations({source, fresh, localization}) {
   // Only repair identities from the same source facts, never infer IDs from names.
   for (const key of ['id', 'title', 'release_date', 'actress', 'series']) {
     if (JSON.stringify(source[key] ?? null) !== JSON.stringify(fresh[key] ?? null)) {
-      throw new Error(`${source.id}: refreshed source changed ${key}; editorial review required`);
+      throw Object.assign(new Error(`${source.id}: refreshed source changed ${key}; editorial review required`), {code: 'SOURCE_FACTS_MISMATCH'});
     }
   }
   const repaired = {...source, source_relations: fresh.source_relations, fetched_at: fresh.fetched_at};
@@ -42,7 +44,21 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       const url = assertCc18Url(source.source_url);
       const response = await fetch(url, {signal: AbortSignal.timeout(30_000)});
       if (!response.ok) throw new Error(`${movieId}: source refresh HTTP ${response.status}`);
-      const fresh = parseWorkPage(await response.text(), url.href);
+      const html = await response.text();
+      let fresh;
+      try {
+        fresh = parseWorkPage(html, url.href);
+      } catch (parseError) {
+        // A previously verified date fallback belongs to this exact saved source.
+        if (parseError.message === 'CC18 work page missing required field: release_date' && source.release_date_source_url) {
+          fresh = parseWorkPage(html, url.href, {verifiedReleaseDate: source.release_date});
+        } else {
+          if (/^CC18 work page missing required field: (?:id|title|release_date)$/u.test(parseError.message)) {
+            parseError.code = 'SOURCE_FACTS_MISMATCH';
+          }
+          throw parseError;
+        }
+      }
       const repaired = restoreSourceRelations({source, fresh, localization});
       await writeFile(resolve(root, `data/source-records/${movieId}.json`), `${JSON.stringify(repaired, null, 2)}\n`);
       console.log(JSON.stringify({event: 'source_relations_restored', movie_id: movieId}));
@@ -50,6 +66,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.log(JSON.stringify({event: 'source_publish_preflight_passed', movie_id: movieId}));
   } catch (error) {
     console.error(JSON.stringify({event: 'source_publish_preflight_failed', movie_id: movieId, reason: error.message}));
-    process.exitCode = 42;
+    process.exitCode = error.code === 'SOURCE_FACTS_MISMATCH' ? SOURCE_WORK_ERROR_EXIT : 42;
   }
 }

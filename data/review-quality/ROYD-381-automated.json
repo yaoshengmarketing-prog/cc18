@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "ROYD-381",
+  "checked_at": "2026-12-13T19:57:10.255Z",
+  "review_sha256": "de3ecca7a76bfb7f2bf245c2d26ade008443631904c13668310ab771fe19e9b1",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

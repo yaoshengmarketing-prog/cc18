@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DROP-144",
+  "review_sha256": "b2637183f1452845a761a53c04ab1f21f98139cfea6d266d89cde4284f7cbf33",
+  "selected_thesis": "來源標題聚焦身體反應，簡介則以高薪工作邀約及出演者逐步接受更多要求作為設定；讀者可據此判斷是否接受帶有勸說壓力的題材，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "素人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以來源標題和簡介的不同重點，說明本作的招募情境、勸說壓力與資料限制。",
+    "source_keywords": [
+      "素人",
+      "素人企劃",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以高薪工作邀約作為出演起點。",
+      "supports": "選片時應把招募情境列入判斷，而非只看身體反應題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱出演者初次面對這類工作，並描述她被逐步說服接受更多要求。",
+      "supports": "適合與不適合的判斷須交代勸說壓力，不能將其美化為無條件自願。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「素人」與「紀錄片」，但未提供官方章節表或可核對的拍攝形式說明。",
+      "supports": "標籤可作搜尋線索，不能據此斷言影片的實際呈現方式。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、經歷與日文署名尚無紀錄。",
+    "官方發售日、官方配信開始日、各版本片長、導演與官方系列尚無紀錄。",
+    "不把來源標籤當成已核實的影片形式或版本片長。",
+    "不描述未觀看的畫面、聲音、台詞或表演效果。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

@@ -60,6 +60,7 @@ test('isolated canary accepts an authorized checkpoint and enters the existing e
       'scripts/canary/run.mjs',
       'scripts/canary/isolation.mjs',
       'scripts/canary/saved-draft-preflight.mjs',
+      'scripts/publish/lib/work-failure.mjs',
       'scripts/lib/remove-temp-tree.mjs',
     ]) {
       await mkdir(join(fixture, ...path.split('/').slice(0, -1)), {recursive: true});

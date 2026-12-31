@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-739",
+  "generated_at": "2026-12-24T21:45:19.733Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SQTE-739.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "要吃飯",
+    "premise": "作品以「要吃飯」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「要吃飯」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "要吃飯",
+      "要洗澡",
+      "還是要我",
+      "如果由花守夏步來演",
+      "結果竟然色到超出想像",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "口交"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由花守夏步演出，本作的回家問候設定，與職場後輩留宿作品在選片上有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對的官方發售日、配信開始日、配信版片長、品番、演員日文署名、片商及系列資料。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=sqte00739",
+      "supports": "已核對的 FANZA 配信版商品入口。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=xdDq519rSel&cat=19",
+      "supports": "本作來源檔的標題、簡介、人物關係、標籤與日期；此頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=u7_ticJ9q4Q&cat=19",
+      "supports": "同演員作品 DVMM-475 的來源簡介：打工後輩錯過末班車後留宿。"
+    }
+  ],
+  "angle_candidates": [
+    "從「回家後如何相處」比較本作與職場後輩留宿作品的故事起點。",
+    "分清官方配信資料與來源檔日期，協助讀者核對版本。",
+    "美少女設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開簡介以回家後的問候與吃飯、洗澡兩種日常選項建立情境；DVMM-475 則以職場後輩錯過末班車、到前輩住處留宿作為事件起點。讀者可依偏好的關係前提挑選，無須從宣傳語推論成片表現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "花守夏步",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "要吃飯",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "「ご飯にする？お風呂にする？それとも私？」を〇〇がやったら想",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "花守夏步的回家問候與日常選擇",
+  "display_short_title": "花守夏步的回家問候",
+  "title": "回家問候與意外留宿，該怎麼選？",
+  "seo_title": "SQTE-739 花守夏步｜回家問候設定選片評析",
+  "social_title": "花守夏步的回家問候，與職場後輩留宿差在哪？",
+  "short_review": "S-Cute 本作以回家後的問候，以及吃飯、洗澡的選擇作為公開設定。若想看由職場事件引出的留宿關係，可對照花守夏步出演的 DVMM-475；兩部的差別在人物關係起點。",
+  "editorial_angle": "以來源簡介中的日常選擇為辨識線索，對照同演員作品的留宿起點，並將三種日期及配信版資料分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以回家問候、吃飯與洗澡的選擇建立情境。",
+      "supports": "將日常選項視為本作的選片線索，不推論實際段落安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-475 的來源簡介以打工後輩錯過末班車、到前輩住處留宿為起點。",
+      "supports": "兩作可比較人物原有關係與事件起點，供偏好不同設定的讀者選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列官方發售日 2026-12-01、官方配信開始日 2026-11-28，配信版片長 109 分鐘。",
+      "supports": "日期須按類型分列；片長只歸於配信版。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的宣傳讚語當作演出或成片品質評價。",
+    "不依吃飯與洗澡的選項推定官方章節、影片順序或實際畫面。",
+    "不從品番或系列名稱推定前後作。",
+    "不補寫導演、DVD 版片長、FANZA 評分或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "想按回家後的日常選項挑片，可先查本作；想看職場後輩因錯過末班車而留宿，則可查 DVMM-475。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以回家問候及吃飯、洗澡的選擇介紹本作。",
+      "DVMM-475 的來源簡介以職場後輩錯過末班車後留宿作為起點。",
+      "本作的官方章節表尚無紀錄，無法按段落安排挑選。"
+    ],
+    "audience_for": [
+      "想看花守夏步出演、以回家後的日常問候為起點的讀者。",
+      "想先比較同演員作品的人物關係，再決定選片的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好由職場事件推動留宿故事的讀者；DVMM-475 的公開設定更貼近這項需求。",
+      "必須先查到官方章節表或 FANZA 評價才決定的讀者；本作這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 DVMM-475 的公開設定差在哪？",
+      "官方發售日、配信開始日與來源檔日期應如何區分？",
+      "目前能核對哪個版本的片長，以及有沒有評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "回家問候是這部的選片起點",
+      "body": "SQTE-739 由 S-Cute 收錄花守夏步，官方日文署名為花守夏歩。本作來源簡介先寫回家後有人迎接，再以「要吃飯、要洗澡」的問候帶出不同的日常情境。選片時，這組選項比單看場景標籤更能說明作品如何介紹自己：它從既有的親近相處出發，而非由工作上的突發事件讓兩人開始共處。簡介最後提到每種選擇都會展開理想情境，但官方章節表尚無紀錄，不能把宣傳中的選項寫成已核實的影片分段。來源列有圍裙與浴室等標籤，可作為題材線索；完整標籤與原始標題仍以作品資料區為準。"
+    },
+    {
+      "heading": "與同演員作品怎麼選",
+      "body": "背景問題是：同樣由花守夏步演出，本作與另一部涉及住處相處的作品，差別是否只在場景？本站已發布的 [DVMM-475](/works/dvmm-475/) 提供了更具體的對照。該作來源簡介先設定她是打工處的後輩，因錯過末班車而到前輩房間留宿；本作則直接從回家後的問候與日常選擇展開。想看職場熟人因一次意外改變相處場合，可先查 DVMM-475；想按回家問候這個明確前提選片，本作較貼近需求。這項比較只說明公開設定，不評斷兩部的演出或成片品質。本站另有同樣由花守夏步演出的 [DVEH-101](/works/dveh-101/) 評析，其來源設定涉及看不見的對手對職場後輩的非自願侵擾，題材界線與本作不同。[MUCD-369](/works/mucd-369/) 則是四位演員參與的成年制服造型精選；若想看多人造型企劃，可從那篇查起。"
+    },
+    {
+      "heading": "系列、人物與資料界線",
+      "body": "已核對的系列名稱為「ご飯にする？お風呂にする？それとも私？」を〇〇がやったら想像以上にエロ過ぎた。這是系列名，不是本作日文原題；本作已核對的日文原題由花守夏歩具名。本站目前提供的同演員已發布評析中，沒有可據以確認的同系列前後作；前作與後作尚無紀錄，不用品番順序推定。導演尚無紀錄，女優官方 X 也尚無紀錄。來源檔簡介可支持本作的問候設定，但本次沒有另行取得可摘述的片商官方簡介，因此不把來源文字說成片商已核對的逐字介紹。"
+    },
+    {
+      "heading": "日期、版本與正版入口",
+      "body": "FANZA 已核對資料列官方發售日為 2026-12-01，官方配信開始日為 2026-11-28，FANZA 品番為 sqte00739。本站來源檔日期為 2026-11-28；即使與官方配信開始日同一天，兩筆資料仍各自保留，來源檔日期類型尚未核實。\n配信版片長為 109 分鐘，可由 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sqte00739) 查詢。\nDVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄，本次也沒有可供列出的 DVD 商品頁網址。正版外連目前只有上述 FANZA 配信版商品頁；[本站來源頁](https://cc18.tv/player.php?uuid=xdDq519rSel&cat=19)供核對來源檔，不是片商官網或正版觀看入口。"
+    },
+    {
+      "heading": "適合誰，以及還查不到什麼",
+      "body": "若你想以花守夏步和回家後的日常問候為主要線索，本作的公開前提相當直接；若更在意職場後輩與錯過末班車的事件起點，DVMM-475 更符合該需求。若選片必須先知道讀者評價或各段內容，本作目前不適合只依這兩項篩選：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。公開簡介不能回答實際敘事密度、節奏或呈現方式。這些資料空缺只限制目前能做的判斷，不構成作品好壞的評語。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何兩個日期同為 2026-11-28？\n其中一筆是 FANZA 已核對的官方配信開始日，另一筆是本站來源檔日期；來源檔日期類型尚未核實。官方發售日另為 2026-12-01，三筆應按各自類型閱讀。\n\n### 能拿不同版本片長比較嗎？\n目前只有配信版片長 109 分鐘的核對紀錄；DVD 與 Blu-ray 版片長尚無紀錄，不能計算版本差距。\n\n### 有評價或可以按章節選嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。可先依公開簡介與同演員作品的設定差異挑選。"
+    },
+    {
+      "heading": "資料出處與核對日",
+      "body": "官方發售、配信、片長、品番、署名及系列資料取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)，本次核對日為 2026-12-25。情境描述取自本站保存的[來源作品頁](https://cc18.tv/player.php?uuid=xdDq519rSel&cat=19)資料快照；DVMM-475 的比較依其來源簡介與本站已發布評析。本站來源頁不是片商官網。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ff482fabfa3e16a22ed51897300e89e0a3ace83282ff2a97165f25f1bdd6f146",
+    "response_sha256": "4868d54b0bbb3918d5df79bd1166f49af7aca434aa49e891728621dd80280278",
+    "research_input_sha256": "2162f07b57f63e236eb994b220bcb04bf3e95e9def039d3ac5beca1d094cefb5",
+    "official_facts_sha256": "b5106129baedf00321489ca056978f39a49d2fa8ce76d888a478ed2e207d5f05",
+    "official_listings_sha256": "a63932829c7b9c14fe6a6eb2b86cc316133ef0b78a0493b474c5989cce88710d",
+    "related_source_ids": [
+      "DVEH-101",
+      "RKI-773",
+      "MUCD-369",
+      "DVMM-475",
+      "SDMM-250",
+      "LOL-249"
+    ]
+  }
+}

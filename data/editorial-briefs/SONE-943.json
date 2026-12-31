@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "SONE-943",
+  "generated_at": "2026-12-26T13:10:00.515Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-943.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "淺野心",
+    "premise": "作品以「淺野心」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「淺野心」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "淺野心",
+      "淺野心"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出，這部「粉絲限定合宿」與本站其他作品的人物關係有何不同，讀者該如何選？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=tHPNEvAsya2&cat=19",
+      "supports": "來源檔記載粉絲限定兩天一夜、依參加者需求款待的設定，以及來源檔日期。"
+    },
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE943",
+      "supports": "核對官方發售日、DVD 與 Blu-ray 片長、導演、演員日文署名及官方系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及標籤／レーベル。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "核對淺野心的官方日文名與官方頁列出的 X 帳號。"
+    }
+  ],
+  "angle_candidates": [
+    "以粉絲限定合宿和職場出差設定的人物關係差異選片",
+    "分清發售、配信與來源檔日期，以及各版本片長",
+    "淺野心的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開簡介以粉絲受邀參加兩天一夜的款待合宿為起點；與淺野心其他以職場出差或家庭照顧關係推動的作品相比，選片差別在於讀者想看哪一種人物關係設定。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心的粉絲限定兩天一夜款待合宿",
+  "display_short_title": "淺野心的粉絲款待合宿",
+  "title": "從粉絲合宿設定選淺野心作品",
+  "seo_title": "SONE-943 淺野心｜粉絲限定合宿選片評析",
+  "social_title": "淺野心的粉絲限定合宿｜SONE-943 選片評析",
+  "short_review": "SONE-943 以粉絲限定兩天一夜的款待合宿為公開設定。想看參加者可以選擇親近互動或休息的企劃前提，可先查本作；偏好職場出差中的關係轉折，本站另有淺野心作品可比較。",
+  "editorial_angle": "用粉絲合宿與職場、家庭題材的人物關係差異，幫讀者選擇淺野心作品。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "粉絲限定兩天一夜的款待合宿",
+      "supports": "本作的選片起點是粉絲與受邀參加者的關係，文案並列出親近互動與休息兩種需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員已發布評析",
+      "supports": "本站的 SNOS-506 與 SSIS-992 以職場出差為故事前提，SONE-460 則以家庭照顧關係為前提，可比較人物關係的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本與日期資料",
+      "supports": "官方發售、配信開始及來源檔日期分屬不同紀錄；DVD、Blu-ray 與配信版各有標明版本的片長。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論合宿中的實際畫面、對白、演出或影片節奏。",
+    "未把相近番號或同演員作品稱為官方前後作。",
+    "未以宣傳文案推論成片品質或 FANZA 口碑。",
+    "未將來源檔日期改稱官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想看粉絲受邀、並以參加者需求安排款待的公開設定，可選本作；想看職場出差或家庭照顧關係，則可比較本站其他淺野心作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以粉絲限定兩天一夜的款待合宿為設定。",
+      "文案讓參加者在親近互動與休息之間表達不同需求。",
+      "官方章節表尚無紀錄，無法按段落預先篩選。"
+    ],
+    "audience_for": [
+      "想以粉絲受邀參加合宿的人物關係挑選淺野心作品的讀者。",
+      "想比較本作與她的職場出差題材有何設定差異的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以主管、部下及出差住宿安排推動關係轉折的讀者；本站的 SNOS-506 更貼近這項需求。",
+      "必須先看到官方章節表或讀者評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與淺野心其他已發布評析的設定有何不同？",
+      "三種日期紀錄及不同版本片長該怎麼讀？",
+      "目前有官方章節表或 FANZA 評價嗎？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "粉絲合宿與其他淺野心作品怎麼選",
+      "body": "SONE-943 是 S1 Style 收錄淺野心的作品，片商官方日文署名為浅野こころ。來源簡介以「粉絲限定兩天一夜的款待合宿」為前提：文案向參加者致意，並把親近互動與疲累時休息都寫成可以提出的需求。這讓選片問題落在粉絲與受邀參加者的關係，而非既有的職場或家庭身分。這些是公開文案設定，不能據此判斷實際互動如何呈現。"
+    },
+    {
+      "heading": "和站內同演員作品的具體差別",
+      "body": "本站已發布的[SNOS-506](/works/snos-506/)從主管與部下一同出差、住宿安排出現變化展開；[SSIS-992](/works/ssis-992/)則寫女主角原先不願與上司出差，仍因工作考量同行。兩部的出發點都是職場關係，本作則直接以粉絲參加合宿為設定。想看工作身分帶來的關係壓力，可先查前兩部；想從粉絲款待企劃挑片，本作較切題。[SONE-460](/works/sone-460/)以照顧哥哥與去留選擇為前提，也與本作的短期合宿不同。本站另有[SNOS-029](/works/snos-029/)、[SNOS-360](/works/snos-360/)、[SNOS-399](/works/snos-399/)及[SNOS-471](/works/snos-471/)的淺野心評析，可按各頁公開設定繼續比較。這些是同演員作品，並非已核實的同系列或前後作。"
+    },
+    {
+      "heading": "作品身分、日期與版本",
+      "body": "本作番號為 SONE-943，片商官方資料列エスワン ナンバーワンスタイル，標籤／レーベル為 S1 NO.1 STYLE。S1 官方作品頁列導演矢澤レシーブ；官方系列欄未列。官方資料與本站已發布頁尚無足夠紀錄指定前作或後作，官方章節表也尚無紀錄。\n[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE943)列官方發售日為 2025 年 10 月 28 日。FANZA 公開前端資料列官方配信開始日為 2025 年 10 月 24 日。本站來源檔日期原值同為 2025 年 10 月 24 日，但來源檔日期類型尚未核實，三項紀錄應分開閱讀。\nS1 官方作品頁記錄 DVD 版 150 分鐘、Blu-ray 版 150 分鐘，兩種實體版品番分別為 SONE943、9SONE943。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00943)對應的配信版片長為 151 分鐘，FANZA 品番為 sone00943。配信版與兩種實體版各相差 1 分鐘；片長紀錄本身不能說明內容差在哪裡。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "若你想找淺野心以粉絲受邀為起點的作品，並在選片前確認文案是否容許參加者選擇休息，本作的公開設定能回答這兩點。若想看人物原本就有職場上下級關係，SNOS-506 或 SSIS-992 的設定更明確；偏好家庭照顧與去留選擇，則可查 SONE-460。FANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄，不能依評分、口碑或章節位置替本作下判斷。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次核對日為 2026 年 12 月 26 日。發售日、實體版本、導演與系列欄取自[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE943)；配信日期、片長及標籤／レーベル取自 FANZA 公開前端資料。[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)可核對日文署名，並列出官方 X 帳號 https://x.com/korokorococoroo；此處不轉述帳號貼文。[本站來源頁](https://cc18.tv/player.php?uuid=tHPNEvAsya2&cat=19)供核對來源檔，並非片商官網。\n正版入口包括上方的 S1 官方作品頁與 FANZA 配信版商品頁。S1 官方作品頁另提供 [FANZA DVD 商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone943/)及[另一個實體版商品連結](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9sone943/)；本次未開啟這兩個商品頁，因此不引用其頁面欄位。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三項日期紀錄？\n2025 年 10 月 28 日是 S1 官方發售日；2025 年 10 月 24 日是 FANZA 官方配信開始日。本站來源檔也記 2025 年 10 月 24 日，但來源檔日期類型尚未核實，不能因同日便替它改名。\n\n### 版本片長為何不同？\nDVD 版與 Blu-ray 版均為 150 分鐘；配信版為 151 分鐘。這是各版本的官方紀錄，相差 1 分鐘的原因尚無紀錄。\n\n### 有評價或章節可以參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。目前可依公開簡介與同演員作品的人物關係差異選片。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "9412c693d8d79f39c59ee62c985bac012dfa29c29ab5b562a03045cd35bb6903",
+    "response_sha256": "8c62fa0c4ef245ba2408a2c062ed37664e3ca7e7874df1d2ad49b18ddb5faf97",
+    "research_input_sha256": "65cb3b9230efe1e3a752f5fea9bc0fb9fd1c968886c0be0579276ab63fed9463",
+    "official_facts_sha256": "d9bc32ce8d0ad384e0cec62f407525964e3eed2d919448eb112ca9040cb84040",
+    "official_listings_sha256": "51fe98405a1c6289e3dd2e7a9d0b3fe4e28e633c50c822b96938be814080d8c1",
+    "related_source_ids": [
+      "SSIS-992",
+      "SONE-460",
+      "SNOS-506",
+      "SNOS-029",
+      "SNOS-471",
+      "SNOS-399"
+    ]
+  }
+}

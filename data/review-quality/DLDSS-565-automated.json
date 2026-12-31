@@ -1,45 +1,77 @@
 {
   "schema_version": 2,
   "id": "DLDSS-565",
-  "checked_at": "2026-11-02T06:04:34.145Z",
-  "review_sha256": "ad54105ea25e65ec1d46019880337c6697a1ab4b289b1485a03b4aaeb5f6be7b",
+  "checked_at": "2026-12-21T21:22:38.249Z",
+  "review_sha256": "c9036f9bd4c0d0f8cb0472a92ed0ff696fee958de680ce71468efb5bf7182b19",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "formulaic_pivot_observed",
-    "insufficient_sections",
-    "insufficient_evidence"
+    "missing_movie_id_in_titles",
+    "title_lacks_source_signals",
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed",
+    "sitewide_reused_sentences",
+    "insufficient_evidence",
+    "insufficient_presentation_signals",
+    "insufficient_search_intents",
+    "incomplete_recommendation_copy"
   ],
   "findings": [
     {
-      "code": "formulaic_pivot_observed",
-      "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "如果只看公開資料，這部最該先看的不是單一成人標籤，而是「明知是男湯」這個核心概念。公開簡介先交代這是一趟久違的夫妻溫泉旅行，接著用丈夫在車內接到電話、旅行瞬間變成噩夢來製造落差，再把奈保推向獨自前往溫泉的情境。這種寫法很明顯是企劃先行：先用旅行與夫妻關係建立日常感，再把角色放進不"
-        }
-      ]
+      "code": "missing_movie_id_in_titles",
+      "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "insufficient_sections",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "body_lacks_source_adult_vocabulary",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "source_core_concept_not_developed",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "insufficient_evidence",
       "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "incomplete_recommendation_copy",
+      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 8,
     "evidence_items": 4,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 4,
+    "search_questions": 1,
     "recommendations": 1
   }
 }

@@ -97,11 +97,10 @@ export async function drainIsolatedQueue({runOne = runOneIsolated, logger = cons
     stop_reason: null,
     outcome: null,
   };
+  let systemFailure = false;
   const finish = (stopReason) => {
     summary.stop_reason = stopReason;
-    summary.outcome = summary.failed.length === 0
-      ? 'success'
-      : summary.completed.length === 0 ? 'failed' : 'partial';
+    summary.outcome = systemFailure ? 'failed' : summary.failed.length ? 'partial' : 'success';
     logger.log(JSON.stringify(summary, null, 2));
     return summary;
   };
@@ -113,7 +112,7 @@ export async function drainIsolatedQueue({runOne = runOneIsolated, logger = cons
       return finish('time_budget_reached');
     }
     const {exitCode, report, observedProviderCertificateError} = await runOne({excludeMovieIds: [...attemptedMovieIds]});
-    if (report.event === 'isolated_canary_queue_empty') {
+    if (report.event === 'isolated_canary_queue_empty' && exitCode === 0) {
       return finish('queue_empty');
     }
     if (report.event !== 'isolated_canary_finished' || !report.movie_id) {
@@ -127,8 +126,11 @@ export async function drainIsolatedQueue({runOne = runOneIsolated, logger = cons
       summary.completed.push(movieId);
     } else {
       summary.failed.push(movieId);
-      if (report.work_error) summary.work_errors.push({movie_id: movieId, ...report.work_error});
+      const detail = report.work_error ?? {scope: 'system', message: 'No verified work-specific failure was reported'};
+      summary.work_errors.push({...detail, movie_id: movieId});
+      if (detail.scope !== 'work') systemFailure = true;
       if (observedProviderCertificateError && await providerCertificateExpired()) {
+        systemFailure = true;
         return finish('editorial_provider_certificate_expired');
       }
     }

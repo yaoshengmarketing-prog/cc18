@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDMU-970",
+  "review_sha256": "34c08441d4dfeb9f5eb027a53be982627886d9aff35e0c9c6d54036597ed7305",
+  "selected_thesis": "本作的公開資料以交友軟體約見和兩日設定辨識題材；想看職場祕密或有明確學習目標的故事前提，可改查小花暖的其他已發布評析。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "白皙F罩杯聲優學生",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "白皙F罩杯聲優學生",
+    "editorial_judgment": "比較同演員作品的人物關係起點，讓讀者按約見、職場保密或拜師目標選片。",
+    "source_keywords": [
+      "小花暖",
+      "白皙F罩杯聲優學生",
+      "學生設定",
+      "自拍形式"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載交友軟體約見；來源標題記載兩日設定。",
+      "supports": "本作的約見前提與選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列小花のん、SODクリエイト、チク兄及配信版資料。",
+      "supports": "演員日文署名、片商、導演、日期與版本資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-456 的來源快照從店內偶遇延伸至職場保密；WO-009 的來源快照記載拜師與成果發表。",
+      "supports": "同演員作品的具體設定比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的身分設定當作演員本人經歷。",
+    "未推論兩日設定在影片中的分段、情節密度或成片品質。",
+    "未推定官方系列、前後作、DVD 版片長或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

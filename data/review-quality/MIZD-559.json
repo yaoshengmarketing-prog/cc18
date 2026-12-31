@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIZD-559",
+  "review_sha256": "2496370a56a547240cc6a5ba80a1d580a4511837c3ae95783a7c705edd483571",
+  "selected_thesis": "本作以多位演員與同一強迫題材組成精選；想追隨特定演員的人，可先比較本站已有、人物關係更明確的單人作品，再決定是否接受本作的題材界線。",
+  "title_basis": {
+    "performer": "七澤美亞、松本一香、八木奈奈、小野六花、石原希望、葵伊吹、琴音華、石川澪、UNPAI、宍戶里帆、宮下玲奈、百田光希、泉ももか、輝星綺羅",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "七澤美亞",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "松本一香",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "八木奈奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "小野六花",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "七澤美亞",
+    "presentation_feature": "松本一香",
+    "editorial_judgment": "以已核對的演員、公開設定與版本資料，說明本作相對於同演員單人作品的選片差異；不從宣傳語推論成片品質。",
+    "source_keywords": [
+      "七澤美亞",
+      "松本一香",
+      "八木奈奈",
+      "小野六花"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介列出多位演員，並以強迫情境作為精選的共同題材。",
+      "supports": "本作適合按多人陣容與共同題材篩選，但強迫設定也是選片界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 MOODYZ BEST、官方發售日與 DVD 版片長；導演和系列未列。",
+      "supports": "可核對廠牌與實體版本資料，不據標籤推定官方系列或前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "supports": "配信與 DVD 的日期類型及片長版本須分開表述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-893 的來源設定是七澤美亞的單人女教師題材；DSOD-089 的來源設定是宍戶里帆的單人住院治療情境。",
+      "supports": "同演員作品可以按多人共同題材、女教師角色或住院治療前提做具體選擇。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員的實際演出、影片分段、畫面、聲音或節奏。",
+    "未將 MOODYZ BEST 標籤寫成官方系列，也未推定前後作。",
+    "未填造 FANZA 評分、評論或官方章節。",
+    "未把來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

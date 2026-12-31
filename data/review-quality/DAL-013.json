@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DAL-013",
+  "review_sha256": "86d321beb95ebe81acc382d04833abe9c88aaadb5ffbee590905f00cdf9f1453",
+  "selected_thesis": "來源簡介把既有寫真形象與首次訪談中的自我介紹並列，選片線索是人物介紹式的出道企劃；公開資料不足以判斷影片如何呈現。",
+  "title_basis": {
+    "performer": "天宮まりん",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天宮まりん",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "天宮真凜",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "DOC AI LAB mirAIgirl",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "天宮まりん",
+    "presentation_feature": "天宮真凜",
+    "editorial_judgment": "比較同一份簡介中的兩種介紹方式：寫真活動著重既有公開形象，首次訪談則以興趣、工作與私生活作為宣傳主題。這是選片題材的差異，不是對成片表現的判斷。",
+    "source_keywords": [
+      "天宮まりん",
+      "天宮真凜",
+      "DOC AI LAB mirAIgirl",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提及寫真活動與首次訪談。",
+      "supports": "本作可按人物介紹式出道企劃辨識；兩項設定各提供不同的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "人物關係記錄原名「天宮まりん」，來源標題另用「天宮真凜」。",
+      "supports": "主要名稱採人物關係中的原名，不將來源標題的譯名升為主要名稱。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-11-19，日期類型尚未核實。",
+      "supports": "保留來源檔日期，與尚無紀錄的官方發售日、配信開始日分開說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次官方核對紀錄未取得日期、片長、導演及官方系列資料；站內掃描未找到其他同演員已發布評析。",
+      "supports": "相關欄位明列尚無紀錄，且不建立未經核對的前後作或站內連結。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的中文譯名當成已核准的主要名稱。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未將來源系列名稱當成已核實的官方系列。",
+    "未推測片長、導演、前後作、官方評價或影片中的畫面與聲音。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

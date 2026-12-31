@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "BONY-221",
+  "review_sha256": "0ed14d1899822e6374398de415efe15224d665ae36cece9a0f0e5d278052ccfd",
+  "selected_thesis": "來源簡介的關鍵不只是公寓場景，而是自治會把日常管理與住戶交流變成控制住戶的藉口；讀者可據此判斷是否接受非自願情境。",
+  "title_basis": {
+    "performer": "里美百音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "里美百音",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "獨裁公寓",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "里美百音",
+    "presentation_feature": "獨裁公寓",
+    "editorial_judgment": "從自治會的公開說詞與實際企圖之間的差異，辨認本作的公寓權力設定及選片界線。",
+    "source_keywords": [
+      "里美百音",
+      "獨裁公寓",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載百音搬入公寓、丈夫出差，以及自治會掌握此事。",
+      "supports": "人物處境與自治會取得資訊，是公開設定中的衝突起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先以垃圾場管理、住戶交流介紹自治會，後述其控制住戶的規則。",
+      "supports": "「鄰里交流」與「集體控制」的差異可作為本作的選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期須按類型、片長須按版本說明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他里美百音已發布評析，官方系列未列。",
+      "supports": "目前不能建立站內同演員比較或指定系列前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "自治會設定在影片中的具體呈現方式",
+    "演員表現、畫面、聲音與影片節奏",
+    "未經核對的同演員作品或系列前後作",
+    "FANZA 分數、評論與官方章節安排",
+    "封面與同版本樣品圖的還原度"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-282",
+  "review_sha256": "9f4e877bbe26a32800f2ad9d00ec94a4072f6761688ba1fdb072132ea0cfab8e",
+  "selected_thesis": "公開題名與來源簡介共同指向電車中的非自願接觸，以及妝容被弄掉所形成的羞恥設定；這比單看內容標籤更能幫助讀者決定是否避開或選擇本作。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "すっぴん顔舐め羞恥",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "すっぴん顔舐め羞恥",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以公開題名與來源簡介辨認電車中的非自願情境，並分清不同日期和版本紀錄。",
+    "source_keywords": [
+      "すっぴん顔舐め羞恥",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方日文題名包含電車、素顏與臉部接觸的設定。",
+      "supports": "本作的辨識重點不只是電車場景，還包括妝容變化所帶出的羞恥主題。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫到遭人盯上與放棄抵抗。",
+      "supports": "選片時須將非自願情境納入取捨，不能把它寫成雙方自願的親密互動。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品頁與 FANZA 公開前端資料分別提供不同版本的片長。",
+      "supports": "兩筆數字須按各自版本閱讀，不能據片長推論內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、個人經歷與官方社群帳號尚無紀錄。",
+    "同系列其他作品及本作前後作尚無可核對的對應。",
+    "影片的實際畫面、聲音、演出表現、章節安排與兩版本內容差異均未據公開資料推定。",
+    "官方封面與同版本樣品圖的對照尚無紀錄，未評斷封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-26T16:00:00.000Z"
+}

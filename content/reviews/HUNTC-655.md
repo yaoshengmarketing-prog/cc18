@@ -76,4 +76,4 @@ DVD 版與配信版片長相差 1 分鐘；現有資料沒有說明造成差異�
 
 ### 官方資料與出處
 
-本次核對日為 2026-12-09。日文原題、官方發售日、DVD 版片長、導演與系列依[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC655)；官方配信開始日與配信版片長依已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00655)可供核對配信商品。Hunter 官網另提供[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=huntc655/)網址，本次未開啟該 DVD 頁，故不引用其額外欄位。中文標題、簡介與來源檔日期依本站[來源作品頁](https://cc18.tv/player.php?uuid=vACnB3hqk8C&cat=19)的已提供快照；該頁並非片商官網。本次沒有觀看影片內容。
+本次核對日為 2026-12-09。日文原題、官方發售日、DVD 版片長、導演與系列依[Hunter 官方作品頁](https://hhh-av.com/works/detail/HUNTC655)；官方配信開始日與配信版片長依已核對的[FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=huntc00655)。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=huntc00655)可供核對配信商品。Hunter 官網另提供[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=huntc655/)網址，本次未開啟該 DVD 頁，故不引用其額外欄位。中文標題、簡介與來源檔日期依本站[來源作品頁](https://cc18.tv/player.php?uuid=vACnB3hqk8C&cat=19)的已提供快照；該頁並非片商官網。本次沒有觀看影片內容。

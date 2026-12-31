@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-718",
+  "review_sha256": "49a997116edc6110366f74d65e658c44890622dcddc8c91580eccc53ed39a93c",
+  "selected_thesis": "本作以多種服務情境作為主要辨識點；想看鄰居、職場或合租屋的人物關係，本站另有設定更直接的同演員作品。",
+  "title_basis": {
+    "performer": "結城莉乃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "結城莉乃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "體液滴滴答答風俗天堂",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "結城莉乃",
+    "presentation_feature": "體液滴滴答答風俗天堂",
+    "editorial_judgment": "用來源簡介中的五種情境，對照同演員已發布作品各自的人物關係起點；比較只涉及公開設定，不推論影片品質。",
+    "source_keywords": [
+      "結城莉乃",
+      "體液滴滴答答風俗天堂",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁與人物頁署名結城りの；本站人物關係使用結城莉乃。",
+      "supports": "正文以結城莉乃為主要名稱，並列已核對的日文署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁列 2026 年 12 月 29 日發售、DVD 版 120 分鐘；FANZA 公開前端資料列 2026 年 12 月 25 日開始配信、配信版 124 分鐘。",
+      "supports": "日期按類型、片長按版本分列；兩種片長相差 4 分鐘，但內容差異尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介列出五種服務情境；三篇已發布的同演員評析分別以鄰居、職場及合租屋關係為起點。",
+      "supports": "本作適合按多種情境挑片；偏好單一人物關係的讀者可比較站內其他作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁未列導演與系列；本次資料沒有官方章節表或 FANZA 評價紀錄。",
+      "supports": "不推定前後作、影片分段或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未由片長差異推論剪輯或內容差異。",
+    "未將同演員作品稱為官方前後作或同系列。",
+    "未補寫評價、章節、觀看感受或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

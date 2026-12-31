@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "CJOD-172",
+  "review_sha256": "bc3439b5b37b2829751fb83e20b6835223e3e403702d415ae42f8caf281cb9b1",
+  "selected_thesis": "本作的公開設定從妹妹主動挑逗哥哥開始；想按人物關係挑片，可與以返鄉重逢為起點的同演員作品區分。",
+  "title_basis": {
+    "performer": "有坂深雪",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有坂深雪",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "挑逗妹妹",
+        "source_field": "title"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有坂深雪",
+    "presentation_feature": "挑逗妹妹",
+    "editorial_judgment": "以兄妹間的主動挑逗為辨識線索，對照同演員作品的關係起點，並分清三種日期與配信版資料。",
+    "source_keywords": [
+      "有坂深雪",
+      "挑逗妹妹",
+      "AV女優片",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文題名與來源簡介都將妹妹對哥哥的挑逗放在中心。",
+      "supports": "本作可按兄妹關係及女方主動接近的故事前提辨認。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SDMUA-040 的已提供來源簡介寫返鄉後與表妹重逢。",
+      "supports": "兩部同由有坂深雪演出，但親屬身分與故事起點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日、配信開始日及配信版片長。",
+      "supports": "日期須分列；片長只能標為配信版紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演 K*WEST，系列欄未列；評價與章節表尚無紀錄。",
+      "supports": "可交代製作資料及目前無法回答的選片問題，不推定前後作或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介當成已觀看的畫面、聲音或台詞。",
+    "未依番號或親屬題材推定官方系列與前後作。",
+    "未推測 DVD、Blu-ray 片長、FANZA 評價或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

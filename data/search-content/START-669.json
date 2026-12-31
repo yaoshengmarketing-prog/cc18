@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "movie_id": "START-669",
+  "generated_at": "2026-12-11T07:45:17.755Z",
+  "source_snapshot_hash": "sha256:6b542928eabe0cb07e6e8ef2e4747bc2fe85a0420bdb7d4f8a82b005ab773f6b",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想看溫泉旅館男湯中的突發拍攝設定，可先查本作；想看以旅行為起點的旅館企劃，可對照 START-621。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以原定一般拍攝、現場改為男湯的安排作為本作前提。",
+      "START-621 的來源簡介從溫泉旅行與抵達旅館後的安排展開。",
+      "START-657 的來源簡介設定在 2040 年的仿生男優工廠。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想按新川空作品的企劃前提選片，尤其想找男湯突發安排的讀者。",
+      "想比較同演員兩種溫泉題材，而不只依場景標籤選片的讀者。"
+    ],
+    "not_for": [
+      "偏好以旅程及館內安排為主軸的讀者，可先查 START-621。",
+      "想找科幻工廠設定的讀者，可先查 START-657。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "START-657",
+      "relation_type": "same_performer",
+      "reason": "同樣由新川空出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "新川空"
+      ],
+      "contrast_signals": [
+        "亂交",
+        "戲劇、連續劇"
+      ]
+    },
+    {
+      "movie_id": "START-621",
+      "relation_type": "same_performer",
+      "reason": "同樣由新川空出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "新川空"
+      ],
+      "contrast_signals": [
+        "いいなり温泉旅行",
+        "溫泉場景"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 START-621 的溫泉設定有何差別？",
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "目前有哪些版本片長、官方評價與章節資料？"
+  ]
+}

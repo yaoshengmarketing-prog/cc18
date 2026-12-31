@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "BONY-217",
+  "review_sha256": "f4899b3db8eb301d59d0a71b0f192c4c01c3430b3bb4b3afb5a80185b3e8ad55",
+  "selected_thesis": "本作的可辨識之處，是配對應用程式上的陌生人約在住處見面；同演員的 MUKC-132 則以偶像個人攝影和製作人關係為前提。兩者適合按人物關係選擇，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "音田絵凛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "音田絵凛",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "密会性交指導",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "音田絵凛",
+    "presentation_feature": "密会性交指導",
+    "editorial_judgment": "比較同演員兩部作品的相識方式與人物關係，並釐清本作三種日期紀錄的類型。",
+    "source_keywords": [
+      "音田絵凛",
+      "密会性交指導",
+      "美少女設定",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到配對應用程式、約定見面、首次到對方住處，以及先前只與同級生交往的設定。",
+      "supports": "本作以陌生人配對後的居家見面作為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUKC-132 的來源簡介以偶像個人攝影、製作人住處和演藝活動為設定。",
+      "supports": "兩部同演員作品可按相識方式與人物關係作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日 2026-11-24、配信開始日 2026-11-20、配信版片長 160 分鐘；來源檔另記 2026-11-20。",
+      "supports": "日期須分列類型，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演鶴ピン太郎、系列密会性交指導、演員音田絵凛；評價與章節尚無紀錄。",
+      "supports": "可交代已核對的製作資料，並清楚標明資料缺口。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的音田繪凛升為已核准的繁中顯示名。",
+    "不推定 MUKC-132 是本作的前作，也不推定系列固定情節。",
+    "不推測 DVD、Blu-ray 版片長、FANZA 評分或影片章節。",
+    "不從宣傳設定推論演員經歷、實際演出或影片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

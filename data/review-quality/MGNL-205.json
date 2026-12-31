@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MGNL-205",
+  "review_sha256": "86f4f31c02e55909d41937d8f1508c686b841610a3647725e6876665a4fc3f7d",
+  "selected_thesis": "來源簡介把街頭邀請後接受健身挑戰寫成事件主軸；鋼琴背景用來描述受邀者，沒有資料顯示音樂演出是作品主題。讀者可依這項設定取捨，但目前無法與同演員或同系列作品作有根據的比較。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "同時承受高潮",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "同時承受高潮",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "釐清人物背景與企劃主軸的差別，讓讀者依公開設定選片，並明確標出尚缺的官方資料。",
+    "source_keywords": [
+      "同時承受高潮",
+      "高畫質",
+      "AV女優片",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介記錄街頭邀請、前往工作室及接受健身挑戰。",
+      "supports": "街頭邀請與挑戰安排是可據以辨認本作的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔以鋼琴背景描述受邀者，並在簡介末段提到獎金。",
+      "supports": "鋼琴背景屬人物描述；獎金屬挑戰企劃的公開設定，兩者不能推成音樂演出或實際觀影結論。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料摘要未記錄日期、片長、導演、系列、評分或章節表；同演員已發布評析掃描結果為空。",
+      "supports": "版本、口碑及其他作品的比較目前只能標明資料缺口。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「美咲」當作已核准的演員主要名稱或官方署名。",
+    "未把鋼琴背景推論成音樂演出內容。",
+    "未推測官方日期、版本片長、導演、系列、前後作或 FANZA 評價。",
+    "未描述未觀看的畫面、聲音、台詞或演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

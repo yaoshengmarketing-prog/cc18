@@ -1,55 +1,52 @@
 {
   "schema_version": 2,
   "id": "MNGS-082",
-  "checked_at": "2026-09-16T06:45:46.996Z",
-  "review_sha256": "ad95b4bac3d941276c3d121c94a78ea2ea1eeea4b2eaaaa1844a1835b5ae933e",
+  "checked_at": "2026-12-24T15:27:39.576Z",
+  "review_sha256": "93b360349c80afb92a5c36224c5cd2d340ea22a0093646f3151bf15e7ad79db8",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "source_core_concept_not_developed",
-    "insufficient_sections"
+    "title_lacks_source_signals",
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "source_core_concept_not_developed"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "title_lacks_source_signals",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "formulaic_pivot_observed",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
+      "matches": 1,
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "如果只看目前可追溯的公開資訊，這部作品最明確的吸引力，就是「想要學分的留級辣妹撒嬌」這個企劃核心本身。它不是單純堆疊常見標籤，而是直接把角色身分、動機方向與互動語氣綁在一起：一方面有「留級辣妹」帶出的角色辨識度，另一方面又有「想要學分」與「撒嬌」這種帶有目的性的互動前提。對選片來"
-        },
-        {
-          "paragraph": 8,
-          "excerpt": "這部片的公開標籤提供了相當直接的內容方向。identity 類別裡有 AV女優片、癡女、辣妹，說明它的賣點集中在角色屬性與主動感印象；action 類別裡則有中出、口交、騎乘位，代表作品在宣傳層面也明確強調成人內容的可辨識賣點。這些資訊合在一起時，對選片最有幫助的地方，不是推斷具"
+          "paragraph": 5,
+          "excerpt": "角色不是偶然與教師相遇，而是帶著要取得學分的具體目的接近他。這使人物互動帶有條件交換意味，也讓作品不同於純粹的校園戀愛設定。來源宣傳大量強調親密內容，卻沒有交代課程、考核或其他學校制度，因此不能把「求學分」擴寫成完整升學故事。若要的是校園生活的細部描寫，公開資料不足；若要明確的交"
         }
       ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
     },
     {
       "code": "source_core_concept_not_developed",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
-    },
-    {
-      "code": "insufficient_sections",
-      "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 9,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 3,
-    "recommendations": 0
+    "recommendations": 1
   }
 }

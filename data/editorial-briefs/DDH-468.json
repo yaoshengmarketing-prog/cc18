@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "DDH-468",
+  "generated_at": "2026-12-12T04:49:12.075Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DDH-468.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "うらキン",
+    "premise": "作品以「うらキン」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「うらキン」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "うらキン",
+      "獨家",
+      "沙知",
+      "角色扮演",
+      "電動按摩棒"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "來源簡介提到多種旅館人物關係，這部具體以哪一種關係作為選片線索？「case.11」能否確認為官方系列集數？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=1t6YUs0uV4x&cat=19",
+      "supports": "已提供的來源檔快照記載旅館拍攝設定、兩人隔兩個月再見及有償攝影的情境；本次未重新開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "寫稿前已核對的公開前端資料記載官方配信開始日、配信版片長及廠牌。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=ddh468",
+      "supports": "寫稿前已核對的 FANZA 配信版商品頁連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "從有償攝影與再次見面的關係起點辨認本作",
+    "釐清來源中的「case.11」與官方系列欄位的差別",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介雖先列舉旅館裡可能出現的不同關係，本作具體描述的是隔兩個月再見的兩人與有償攝影安排；這比旅館場景或來源分類名稱更能幫助選片。",
+  "title_signals": [
+    {
+      "type": "series",
+      "value": "うらキン",
+      "source_field": "series"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "description"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "旅館裡的再次見面與攝影委託",
+  "display_short_title": "旅館攝影委託",
+  "title": "從再次見面與拍攝條件辨認這部作品",
+  "seo_title": "DDH-468｜旅館攝影委託設定選片評析",
+  "social_title": "DDH-468 旅館攝影委託｜公開資料選片評析",
+  "short_review": "來源簡介以旅館內的隱密拍攝作為外框，具體案例則從兩人隔兩個月再見、有償拍照及條件變動展開。適合想先辨認人物關係與題材界線的讀者；官方系列、出演者姓名及評價仍缺乏可核對紀錄。",
+  "editorial_angle": "以有償攝影的關係起點，區分本作與來源簡介列舉的其他旅館情境；不把來源案例編號當成官方系列集數。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先列舉情侶、婚外關係等旅館情境，再描述隔兩個月重逢的有償攝影案例。",
+      "supports": "本作的具體選片線索是再次見面與拍攝條件，而非所有列舉情境都屬於本作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料記載官方配信開始日為 2026-11-20、配信版片長為 61 分鐘。",
+      "supports": "可分別標示配信日期與版本片長，不推作實體版資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料記載官方系列欄未列；來源檔另有「うらキン」分類。",
+      "supports": "不能把來源分類或案例編號認定為官方系列及前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源人物關係及官方出演者欄均無已核實姓名；本站掃描沒有其他已發布的同演員評析頁。",
+      "supports": "不從作品標題推定演員姓名，也不建立無依據的同演員比較連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「沙知」或官方商品標題「さち」認定為已核實的演員姓名。",
+    "不把「case.11」或來源分類「うらキン」認定為官方系列集數。",
+    "不推定導演、前後作、DVD 或 Blu-ray 片長、官方發售日及觀眾口碑。",
+    "不將來源簡介的隱密拍攝設定說成已核實的真實事件或實際觀看結果。"
+  ],
+  "decision_guide": {
+    "thesis": "想按具體關係挑片，可留意兩人再次見面後的有償攝影安排；若需要官方系列順序或觀眾評價作依據，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以旅館內的隱密拍攝作為宣傳設定。",
+      "本作的具體案例描述兩人隔兩個月再見，並從有償拍照開始。",
+      "來源提及成人制服角色扮演與拍攝條件變動，沒有提供官方章節表。"
+    ],
+    "audience_for": [
+      "想看再次見面與有償攝影如何構成故事前提，並能接受隱密拍攝題材的讀者。",
+      "希望先核對配信日期及配信版規格，再決定是否選片的讀者。"
+    ],
+    "audience_not_for": [
+      "想找來源簡介所列純愛情侶或婚外關係作為本作主要設定的讀者；本作具體案例指向另一種人物關係。",
+      "不想接觸隱密拍攝或拍攝條件變動題材的讀者。",
+      "需要已核實的官方系列順序、章節表或觀眾評價才能選片的讀者。"
+    ],
+    "questions_answered": [
+      "本作具體描述哪一種旅館人物關係？",
+      "配信開始日、來源檔日期與不同版本片長該怎麼讀？",
+      "「case.11」是否足以確認官方系列及前後作？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "旅館情境裡，這部從哪裡開始",
+      "body": "DDH-468 的來源簡介先列舉情侶、婚外關係及其他可能出現在旅館裡的情境，再將本作寫成兩人隔兩個月重逢的案例：原先安排有償拍照，之後出現新的拍攝要求與條件商議。選片時，應以這段具體關係作為線索，不能把開頭列舉的每一種關係都算成本作情節。簡介也以隱密拍攝作為宣傳外框；這涉及隱私與同意的題材界線，不能因文案的敘述方式就把它美化為真實事件或浪漫關係。來源標題為「獨家 沙知」，官方商品標題記為「さち」，但已核對資料沒有出演者姓名或核准的繁中人物顯示名，因此本文不將標題字樣當成演員署名。"
+    },
+    {
+      "heading": "設定差異與選片取捨",
+      "body": "若讀者想找的是來源開場所舉的純愛情侶或婚外關係，本作的具體案例並未以那些關係作為起點；它明確寫到再次見面、有償攝影，以及拍攝要求改變。想從人物原本的約定如何變動來挑片，可先看這部的公開簡介；不願接觸隱密拍攝或條件變動題材的讀者，則可據此避開。來源另列成人制服角色扮演等標籤，能提示題材，卻不足以說明影片如何呈現。本站目前沒有其他已發布的同演員評析頁，無法提供有根據的同演員作品對照。"
+    },
+    {
+      "heading": "日期、版本與系列怎麼讀",
+      "body": "官方配信開始日為 2026 年 11 月 20 日；本站來源檔日期也記為 2026 年 11 月 20 日，但來源檔日期類型尚未核實，兩筆資料須分開看。官方發售日尚無紀錄。配信版片長為 61 分鐘，可參考 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ddh468)。\nDVD 版片長尚無紀錄；Blu-ray 版片長尚無紀錄。導演尚無紀錄。來源將本作歸在「うらキン」，但已核對的官方系列欄未列；簡介中的「case.11」也不足以確認官方集數。可核實的前作、後作均尚無紀錄。廠牌資料記為「ドキュメント de ハメハメ」，已提供資料沒有可列出的廠牌作品頁。"
+    },
+    {
+      "heading": "評價、章節與正版連結",
+      "body": "FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄，因此不能據此判斷口碑或劃分影片段落。已提供且核對的正版商品連結是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=ddh468)；DVD 商品頁尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=1t6YUs0uV4x&cat=19)僅供對照來源檔，並非廠牌官網。日期、版本及廠牌資料依 FANZA 商品頁與公開前端資料核對，來源情境依已提供的本站來源檔快照整理；本次核對日為 2026 年 12 月 12 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**兩個 11 月 20 日可以合併寫成發售日嗎？**不可以。其一是已核對的官方配信開始日，其一是日期類型尚未核實的來源檔日期；官方發售日尚無紀錄。\n\n**「case.11」代表官方第十一集嗎？**尚無資料支持。那是來源簡介的案例稱呼，已核對的官方系列欄未列，前後作也尚無紀錄。\n\n**能依評分或章節挑選嗎？**目前不能。FANZA 評價分數、評論及官方章節表均尚無紀錄；可先依公開簡介中的再次見面、有償攝影與隱密拍攝題材判斷是否合適。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "41324f97876e17fb53edc46f09caad5b1f5af9837922f368e1c3f217fb9e5fc1",
+    "response_sha256": "4caa14c1fa54ca7ea12a0c78e0a9e93fef3b7c86e3e63d54bccbe6c70610e49f",
+    "research_input_sha256": "b53a58134d894a87d2c967eb184ab0be2c908b8343cb0195091b9f5d3fab6911",
+    "official_facts_sha256": "5c44e68d32fdc996575f7d53198e53e9720c238c8f6969cc9634d4b4d04c4d52",
+    "official_listings_sha256": "6cf70282dcedc37cc22b69854a1b6ee1f85f66ba0d17b887e0e97afde47ec271",
+    "related_source_ids": []
+  }
+}

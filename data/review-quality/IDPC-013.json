@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-013",
+  "review_sha256": "f92a0cd1189b2017261e491f47c1d4aab8d66dbb6eb6429aa6d03a394a9367c0",
+  "selected_thesis": "本作的選片關鍵是丈夫提前離開後，原有的夫妻關係被公公介入，故事轉向親屬間的權力與非自願情境；版本資料則須分開看。",
+  "title_basis": {
+    "performer": "楓可憐",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "楓可憐",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "M調教",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "楓可憐",
+    "presentation_feature": "M調教",
+    "editorial_judgment": "從丈夫離開前後的人物關係變化，說明本作的題材取捨，並釐清日期與版本差異。",
+    "source_keywords": [
+      "楓可憐",
+      "M調教",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出家族旅行、丈夫因工作返家，以及妻子與公公獨處的情節前提。",
+      "supports": "丈夫離開是人物關係轉折，也讓讀者能辨識本作的親屬權力衝突。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列出演員楓カレン、導演 ZAMPA、官方發售日與 DVD 版資料；系列欄未列。",
+      "supports": "作品身分、官方實體版資料與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信開始日及配信版片長。",
+      "supports": "配信資料須與 DVD 版及來源檔日期分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論實際畫面、聲音、演出或影片節奏。",
+    "不把公公的宣傳台詞視為影片品質證據。",
+    "不推定官方系列、前後作或 FANZA 評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

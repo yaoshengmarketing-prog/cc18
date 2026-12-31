@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-142",
+  "review_sha256": "49498617f1670ac3c3e4f65ae94de2a7f3c1029aad3b175decbc07bef5da348e",
+  "selected_thesis": "本作可確認為ダスッ！的希咲るか出道企劃；想按出道主題選片的讀者有明確線索，但版本片長差異不能用來推論內容差異。",
+  "title_basis": {
+    "performer": "希咲るか",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希咲るか",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "DAS DEBUT",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希咲るか",
+    "presentation_feature": "DAS DEBUT",
+    "editorial_judgment": "以出道設定作為選片起點，清楚區分官方發售、配信開始與來源檔日期，並交代版本資料的適用範圍。",
+    "source_keywords": [
+      "希咲るか",
+      "DAS DEBUT",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "ダスッ！官方作品頁列希咲るか、真咲南朋、DAS DEBUT、官方發售日與 DVD 版資料。",
+      "supports": "本作的官方身分及實體版資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對的公開前端資料列配信開始日、配信版片長及品番。",
+      "supports": "配信版資料須與 DVD 版分開陳述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照的標題、簡介及「出道作」標籤均以初次亮相為主軸。",
+      "supports": "讀者可依出道企劃而非未核實的觀看感受判斷題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布評析的同演員掃描結果為空。",
+      "supports": "目前無法建立本站同演員作品的具體設定對照或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題的漢字譯名升為希咲るか的主要名稱。",
+    "不把來源檔日期改稱官方配信開始日。",
+    "不由兩種版本的片長差異推論增刪了哪些內容。",
+    "不推定出道前經歷、系列前後作、影片章節、實際演出或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ROYD-384",
+  "review_sha256": "dfd89533364999b8c1bf9159fdaa50a6791394f33982f6aa4102a2b3a563d7c9",
+  "selected_thesis": "本作的辨識點是來源簡介中的姊弟關係、晨間發現與一方熟睡的情境；想找職場陪伴或青梅竹馬關係的讀者，可依本站同演員作品的不同前提選擇。",
+  "title_basis": {
+    "performer": "音無鈴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "音無鈴",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "素股姉",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "音無鈴",
+    "presentation_feature": "素股姉",
+    "editorial_judgment": "用人物關係與情境界線比較音無鈴的站內作品，並釐清三種日期紀錄及配信版片長。",
+    "source_keywords": [
+      "音無鈴",
+      "素股姉",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以姊姊叫弟弟起床、發現其身體狀態作為事件起點，並涉及一方熟睡的情境。",
+      "supports": "本作以姊弟關係及同意界線作為選片時需辨認的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROYD-368 的來源簡介描述加班男職員與離開公司聚餐的新人女職員；ROYD-357 描述青梅竹馬與交往對象引出的關係變化。",
+      "supports": "三部同演員作品的關係起點不同，可供讀者按題材取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-14 的 FANZA 官方核對紀錄分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "官方日期與來源檔日期須分開標示，片長須標明配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期推定為官方配信開始日。",
+    "未從番號或系列名稱推定前作、後作或系列固定情節。",
+    "未推論影片的畫面、聲音、表演或觀看品質。",
+    "未補寫未提供的片商作品頁、DVD 資料、官方評分及章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-13T16:00:00.000Z"
+}

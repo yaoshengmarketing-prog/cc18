@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "BBAN-610",
+  "review_sha256": "30514be1aa7313c77a0f151e180d2e52c83dc4cec7d5fdfbbdc3b657cf62df23",
+  "selected_thesis": "本作的選片線索是長洋裝引出的公寓鄰居關係，以及公開簡介明寫的跟蹤情境；NEO-856 則以演員經驗說法與姿態為企劃中心。兩者適合按想看的設定區分，不能由文案推斷成片品質。",
+  "title_basis": {
+    "performer": "西野繪美、丸最稀有",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "西野繪美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "緊貼豐滿身材的長洋裝",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "丸最稀有",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "西野繪美",
+    "presentation_feature": "緊貼豐滿身材的長洋裝",
+    "editorial_judgment": "比較同演員作品的設定重心：本作由服裝線索帶出鄰居越界關係，NEO-856 集中於姿態企劃；並釐清兩種版本資料。",
+    "source_keywords": [
+      "西野繪美",
+      "緊貼豐滿身材的長洋裝",
+      "丸最稀有",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作簡介設定",
+      "supports": "來源簡介寫明丸最稀有搬入公寓、長洋裝引起鄰居注意，以及鄰居反覆跟蹤的情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員設定差異",
+      "supports": "本站已發布的 NEO-856 及其來源簡介以丸最稀有的個人經驗說法和姿態為企劃中心，可與本作的鄰居關係比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方作品資料",
+      "supports": "ビビアン作品頁列官方發售日、DVD 版片長、導演與演員，未列官方系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "配信資料",
+      "supports": "FANZA 公開前端資料列官方配信開始日與配信版片長。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案對身形與吸引力的形容當成演出品質評價。",
+    "未推定官方系列、前後作、影片章節或實際畫面內容。",
+    "未把 NEO-856 來源簡介中的個人經驗說法當成已核實的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-17T16:00:00.000Z"
+}

@@ -1,24 +1,67 @@
 {
   "schema_version": 1,
   "id": "DOKS-689",
-  "checked_at": "2026-12-03",
-  "note": "台灣 IP 以 FANZA 公開前端 API 核對配信日與配信片長後寫入 official-facts。不改正文、不改來源檔日期。",
+  "checked_at": "2026-12-25",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "OFFICE K’S",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=36doks00689",
+    "checked_at": "2026-12-25"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=36doks00689",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-25",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=34BFSlkkqfh&cat=19",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "36doks00689",
-    "distribution_start": "2026-09-01",
-    "minutes": 156,
-    "checked_at": "2026-12-03",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=36doks00689",
-    "written_to_official_facts_runtime": true,
-    "official_release": "2026-09-01"
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-25"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "CEMD-885",
+      "title": "CEMD-885 泉莉音 × アナルファック・シリーズ｜泉莉音｜肛交企劃的一次性回歸，系列公式下的展示型選片",
+      "path": "/works/cemd-885/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MDBK-429",
+      "title": "MDBK-429｜三位貓咪扮裝者的居家企劃",
+      "path": "/works/mdbk-429/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MUDR-406",
+      "title": "MUDR-406｜南日菜乃與養父關係失序",
+      "path": "/works/mudr-406/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-25"
   }
 }

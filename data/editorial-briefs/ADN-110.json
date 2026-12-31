@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "id": "ADN-110",
+  "generated_at": "2026-12-15T08:10:36.519Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ADN-110.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "老公",
+    "premise": "作品以「老公」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「老公」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "老公",
+      "原諒我",
+      "揉翻美乳",
+      "松下紗榮子"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "人妻"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "戲劇、連續劇"
+    ]
+  },
+  "research_question": "同樣由松下紗榮子演出的站內作品中，ADN-110 的人物關係從哪裡開始，會讓讀者如何選片？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ADN110",
+      "supports": "已核對摘要記錄官方發售日、DVD 版片長、導演、系列、廠牌標籤與日文原題。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的公開前端資料記錄配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=aUH_JMa5nd2&cat=19",
+      "supports": "提供本站來源檔的按摩店邀約與婚外關係設定；本次未另開啟來源頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rWFlkKy29cU&cat=19",
+      "supports": "提供 SSPD-150 的丈夫部下進入家中的比較設定；本次依已提供的來源快照判讀。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=m_ewy58_X9M&cat=19",
+      "supports": "提供 IPX-493 的女上司與戀人關係設定；本次依已提供的來源快照判讀。"
+    }
+  ],
+  "angle_candidates": [
+    "按摩店邀約如何轉為婚外關係",
+    "與同演員的家庭、職場關係題材怎麼選",
+    "老公的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定由按摩店老闆邀請里沙工作，轉向兩人的婚外關係；選片重點是這個從陌生場所開始的關係變化，而非既有家庭或職場關係。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "松下紗榮子",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "老公",
+      "source_field": "title"
+    },
+    {
+      "type": "character",
+      "value": "人妻設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "松下紗榮子｜按摩店邀約牽出的婚外關係",
+  "display_short_title": "按摩店邀約與婚外關係",
+  "title": "從工作邀約開始，與她的其他關係劇怎麼選？",
+  "seo_title": "ADN-110 松下紗榮子｜按摩店邀約與婚外關係選片評析",
+  "social_title": "ADN-110 松下紗榮子：按摩店邀約牽出的婚外關係",
+  "short_review": "公開簡介以里沙受按摩店老闆邀請工作、兩人後來發展婚外關係為主軸。想從關係起點挑選松下紗榮子的作品，可與家庭或職場背景的站內評析對照。",
+  "editorial_angle": "以人物原有關係及事件起點，區分本作與同演員的其他劇情設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄里沙與優子前往新開的按摩店，老闆邀里沙工作，之後兩人發展婚外關係。",
+      "supports": "本作的關係起點及選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品資料記錄導演なぎら健造、系列「あなた、許して…。」及 DVD 版資料。",
+      "supports": "作品身分與官方版本資訊。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄配信開始日及配信版資料。",
+      "supports": "配信版與 DVD 版須分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布評析列有 BF-528、IPX-493 與 SSPD-150；已提供的來源簡介分別指向女僕角色、女上司戀人關係及丈夫部下進入家中。",
+      "supports": "同演員作品的具體設定比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片的畫面、聲音、台詞、節奏或演出品質。",
+    "未依番號或系列名稱推定前後作；前後作尚無紀錄。",
+    "未將宣傳簡介中的人物動機當成演員經歷。",
+    "未使用未開啟的 FANZA DVD 商品頁補寫欄位。"
+  ],
+  "decision_guide": {
+    "thesis": "若想看陌生場所的工作邀約如何引出婚外關係，本作的公開設定較直接；若偏好既有家庭或職場關係，可比較同演員的站內作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以按摩店的工作邀約及其後的婚外關係為主軸。",
+      "官方將本作列入「あなた、許して…。」系列。",
+      "官方章節表尚無紀錄，無法據此判斷段落安排。"
+    ],
+    "audience_for": [
+      "想看婚外關係從按摩店老闆的工作邀約開始，而非從家中既有熟人關係開始的讀者。",
+      "想依公開設定比較松下紗榮子不同人物關係作品的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好女上司與戀人同時構成故事背景的讀者；IPX-493 的來源設定更接近這項需求。",
+      "想找丈夫部下走進家中所引起的關係衝突的讀者；可先查 SSPD-150。"
+    ],
+    "questions_answered": [
+      "本作與同演員其他站內作品的關係起點有何差異？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 版與配信版的片長紀錄有何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "按摩店邀約是什麼樣的故事起點？",
+      "body": "ADN-110 由松下紗榮子演出，片商為 ATTACKERS；官方日文署名是松下紗栄子。本站來源簡介記錄，里沙與優子前往新開的按摩店，店主邀請里沙工作，之後里沙與店主發展婚外關係。這段公開設定的重點，是工作邀約如何改變人物關係。來源標籤列有「人妻」與「戲劇、連續劇」，但單看標籤無法辨認按摩店及店主的邀約；選片時，簡介提供了更具體的起點。"
+    },
+    {
+      "heading": "與同樣由松下紗榮子演出的作品怎麼選？",
+      "body": "本站已發布的同演員評析中，[SSPD-150](/works/sspd-150/)從丈夫的部下進入家中開始，衝突落在原本就連著家庭的人際關係；本作則從里沙到按摩店、接到店主邀約開始。若想看家庭熟人介入，前者的設定較貼近；若想看新場所帶來的關係轉變，則可先查本作。[IPX-493](/works/ipx-493/)的來源設定是女上司與戀人兼具的關係，適合偏好職場和既有戀情交錯的讀者。[BF-528](/works/bf-528/)則以女僕角色為辨識點。這些比較依各作公開簡介區分故事前提，無法據此判斷哪部成片較好。"
+    },
+    {
+      "heading": "官方資料與版本怎麼讀？",
+      "body": "ATTACKERS 官方作品頁的日文原題為「あなた、許して…。 揉みしだかれた美乳」，片商資料列「アタッカーズ」、導演なぎら健造、系列「あなた、許して…。」及標籤「大人のドラマ」。系列名稱是官方系列欄位，不能當成整部作品的原題。官方發售日為 2016 年 12 月 8 日；FANZA 公開前端資料記錄的官方配信開始日也是 2016 年 12 月 8 日。本站來源檔日期原值另為 2016 年 12 月 8 日，來源檔日期類型尚未核實，不能因三者同日就合併稱為同一種日期。\nDVD 版 100 分鐘，品番 ADN110，資料來自 ATTACKERS 官方作品頁。\n配信版 97 分鐘，FANZA 品番 adn00110，見 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00110)及已核對的公開前端資料。\nDVD 版與配信版的官方片長紀錄相差 3 分鐘；現有資料沒有說明差異原因。官方章節表尚無紀錄，不能據此描述影片分段。"
+    },
+    {
+      "heading": "誰適合先查這部？",
+      "body": "若你想按「陌生場所的工作邀約，後來牽出婚外關係」挑選松下紗榮子的劇情作品，本作的簡介提供明確線索。若你要的是丈夫部下與家庭空間的衝突，可先看 SSPD-150；若你偏好女上司與戀人原本就相連的設定，可先看 IPX-493。官方系列名稱已有紀錄，但本次材料沒有可對上的同系列前後作；前作、後作尚無紀錄。FANZA 評價分數與評論尚無紀錄，女優官方 X 也尚無紀錄，不能據此補上口碑或人物資訊。"
+    },
+    {
+      "heading": "常見疑問",
+      "body": "問：三個日期相同，是否都代表發售日？答：不是。片商記錄的是官方發售日，FANZA 公開前端記錄的是官方配信開始日；本站來源檔日期類型尚未核實，三筆資料須分開保留。\n問：兩種片長哪個適用於配信商品？答：配信版的官方紀錄為 97 分鐘；DVD 版的官方紀錄為 100 分鐘。現有資料未說明差異原因。\n問：有評分或章節可供挑選嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄；可先依公開簡介的人物關係選片。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "本次官方資料核對日為 2026 年 12 月 15 日。作品身分、官方發售日、DVD 版資料、導演與系列依 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN110)的已核對摘要；官方日文演員署名亦可對照 [ATTACKERS 官方女優頁](https://attackers.net/actress/detail/351897)。配信開始日與配信版資料依台灣 IP 取得的 FANZA 公開前端資料。另有 [FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=adn110/)連結，網址取自片商官方作品頁的購買連結；本次未開啟該 DVD 頁，沒有引用其欄位。故事設定與來源檔日期取自本站提供的來源紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=aUH_JMa5nd2&cat=19)供對照，並非片商官網。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "aba63db89efa4fb3da955de0f93c4b971308c4ba5745f786cd99ee0513574024",
+    "response_sha256": "ba10eac73d1523f8b0950a76f96271af8f143191f1b50a8c2bd06471eae95240",
+    "research_input_sha256": "f18da7de4ccbeb1b04434904862ba070b716dc3f2daf84c19dc01382be1008f4",
+    "official_facts_sha256": "ddab28cb2f309cc2b8ea87f5413f92fc9e99274269aff596b59c51e35f7d09f2",
+    "official_listings_sha256": "cb1cd877beac64dec176a4915cbe74c9e0e14056aac554be9304dd2a20911293",
+    "related_source_ids": [
+      "BF-528",
+      "SSPD-150",
+      "IPX-493"
+    ]
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-744",
+  "generated_at": "2026-12-12T05:45:22.010Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ORECZ-744.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "春乃",
+      "女主播"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "「春乃主播」是已核實的人物經歷，還是作品文案中的設定？這個差別如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=9XP1edRgs70&cat=19",
+      "supports": "來源檔標題、簡介、標籤與日期；本次未重新開啟來源頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方配信開始日、配信版片長、品番及廠牌。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=orecz744",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "釐清女主播身分是來源文案設定，不將其寫成演員履歷。",
+    "區分來源簡介的女主播設定與「搭訕」標籤所能支持的選片判斷。",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介以「春乃主播」及任職電視台的說法建立人物設定；官方資料目前只能核對作品題名與配信資訊，不能證實演員身分或具體搭訕情節。讀者可依人物設定選片，但若需要確認情節細節，現有資料不足。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "春乃｜女主播設定選片評析",
+  "display_short_title": "春乃｜女主播設定",
+  "title": "女主播設定能回答哪些選片問題",
+  "seo_title": "ORECZ-744 春乃｜女主播設定選片評析",
+  "social_title": "ORECZ-744 春乃｜女主播設定選片評析",
+  "short_review": "來源簡介以「春乃主播」作為人物設定；適合先按職業身分挑片的讀者，具體搭訕情節則尚無足夠資料確認。",
+  "editorial_angle": "把來源文案的人物設定與已核對的官方身分資料分開，說明女主播設定和搭訕標籤各能回答什麼選片問題。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介稱「春乃主播」，並描述任職某關西電視台",
+      "supports": "可將女主播身分作為作品文案設定討論，不能據此確認演員本人職業或經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔列有「女主播」「素人」「搭訕」等標籤",
+      "supports": "標籤提供題材線索，但簡介沒有交代具體搭訕過程，不能據標籤補寫情節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-12 已核對的 FANZA 公開前端資料",
+      "supports": "支持官方配信開始日、配信版片長、品番及廠牌資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "2026-12-12 本站已發布評析掃描結果",
+      "supports": "目前本站沒有其他已發布的同演員評析頁可供具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源文案中的電視台職務及年齡寫成演員本人履歷。",
+    "不把「春乃」認定為已核實的演員署名；官方資料目前僅核對到作品題名。",
+    "不由「搭訕」標籤補寫具體情節，也不推論影片品質或觀看感受。",
+    "不推定官方發售日、導演、前後作、評價分數或章節安排。"
+  ],
+  "decision_guide": {
+    "thesis": "想按女主播人物設定挑片，可參考來源簡介；若必須先確認演員身分或具體搭訕情節，現有公開資料尚不足以回答。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以「春乃主播」及任職電視台的說法建立人物設定。",
+      "來源列有「搭訕」標籤，但未交代具體搭訕過程。",
+      "FANZA 已核對配信資訊，官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先依女主播人物設定篩選作品，並能接受該身分目前只見於來源文案的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "需要先核實演員本人職業、具體搭訕情節或官方章節安排才選片的讀者。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "「春乃主播」是否為已核實的演員經歷？",
+      "來源檔日期與官方配信開始日是否可以合併解讀？",
+      "目前有哪些版本、評價與站內同演員資料可供參考？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看女主播設定能證明什麼",
+      "body": "ORECZ-744 的來源標題是「獨家 春乃」，FANZA 已核對的作品題名為「春乃」。來源簡介稱「春乃主播」，並以任職某關西電視台、25 歲作為介紹。這些是來源文案的說法，尚無官方人物資料可證實是演員本人的職業或年齡。來源人物關係未列演員，官方演員署名也尚無紀錄，因此本文以作品題名「春乃」稱呼本作，不另認定演員本名。官方女優頁與官方 X 尚無紀錄。"
+    },
+    {
+      "heading": "簡介與標籤如何影響選片",
+      "body": "官方作品簡介尚無紀錄。現有來源簡介最具體的線索，是「春乃主播」這個人物身分；來源另列「女主播」「素人」「搭訕」等標籤。「女主播」呼應簡介的人物設定，「搭訕」則只提供題材分類，簡介沒有交代由誰搭訕、在何處發生或事件如何展開。想找以主播身分作為選片起點的讀者，可以依簡介辨認本作；若想確認特定搭訕情節，單靠現有文字還不能判定。這是公開設定與標籤所能提供資訊的差異，不是對成片品質的評語。"
+    },
+    {
+      "heading": "同演員、系列與前後作",
+      "body": "程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此尚無可用 /works/ 連結比較同演員作品的設定差異。廠牌資料列為「俺の素人-Z-」，但目前也沒有已核對的同廠牌作品材料足以做具體選片對照。系列為官方頁未列；導演尚無紀錄；可核對的前作與後作尚無紀錄。不能僅憑相近標籤或品番推定作品關係。"
+    },
+    {
+      "heading": "日期、版本與正版連結",
+      "body": "官方配信開始日為 2026 年 11 月 20 日。本站來源檔日期原值也是 2026 年 11 月 20 日，但來源檔日期類型尚未核實，兩筆紀錄須分開看；官方發售日尚無紀錄。FANZA 品番為 orecz744。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=orecz744)對應的配信版片長為 61 分鐘。\nDVD 與 Blu-ray 版本片長尚無紀錄，故沒有可核對的版本差額。片商獨立作品頁尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=9XP1edRgs70&cat=19)供核對來源檔，並非片商官網，本次未重新開啟。以上官方欄位取自 2026 年 12 月 12 日已核對的 FANZA 商品資料與公開前端資料。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "若選片時最在意的是文案明示的人物身分，本作有清楚的女主播設定可供辨認。若選片前必須確認演員真實職業、完整故事、章節安排或實際呈現方式，現有資料不足。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄；不能據此寫出分段、口碑或觀看感受。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**來源檔日期和官方配信開始日相同，是否代表兩者是同一種日期？** 不能這樣解讀。官方配信開始日已有核對；來源檔日期類型尚未核實，兩者各自保留。\n\n**可以和本站其他春乃作品比較嗎？** 目前本站沒有其他已發布的同演員評析頁；演員官方署名也尚無紀錄，因此沒有可靠的同演員選片對照。\n\n**有官方評價或章節表嗎？** FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "810730fdc2fc7953b8055f523de3354c1a68d434201e6be6c98a6dc86289ecf0",
+    "response_sha256": "542c9fa997d39bfe2090da889c2782003c4d8781e4d3cc17a442e515440cb98a",
+    "research_input_sha256": "ee57df06ddceaf4612a5d95ab0ac92e4fba9230a601a8de61f705900d2936238",
+    "official_facts_sha256": "069f078a465a5e09248a85f5b4f564d3dfe42f9d72961fe4e7eb52c525993480",
+    "official_listings_sha256": "d399ec167b40bd27e280f4450658b792e58d65bd3e27095525bf4fc6f0c28231",
+    "related_source_ids": []
+  }
+}

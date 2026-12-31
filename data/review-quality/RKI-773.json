@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "RKI-773",
+  "review_sha256": "2fa5ffa5a0bd81dca0df6a4ba85f03f9ddffc542a4e3b09d4a3309e7d53024f7",
+  "selected_thesis": "本作的辨識點是來源簡介中的追蹤、偷拍與多人脅迫情境；同樣出現制服元素的 MUCD-369 則以成年女性的制服造型精選為主，選片時應先確認自己能否接受本作的非自願題材。",
+  "title_basis": {
+    "performer": "花守夏步",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "花守夏步",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "騷貨快過來",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "花守夏步",
+    "presentation_feature": "騷貨快過來",
+    "editorial_judgment": "以公開簡介中的人物處境作為選片依據，區分脅迫題材、制服造型精選與留宿故事。",
+    "source_keywords": [
+      "花守夏步",
+      "騷貨快過來",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介列出追蹤、偷拍與多人脅迫的情境。",
+      "supports": "本作可按非自願題材辨識，不宜只按制服元素選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MUCD-369 來源快照寫明成年女性制服造型及四位演員的精選企劃。",
+      "supports": "同演員、同有制服元素，仍與本作的人物處境及企劃重點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DVMM-475 來源快照以打工後輩錯過末班車、到對方住處留宿為起點。",
+      "supports": "想按留宿與職場關係挑選花守夏步作品的讀者，有不同於本作的候選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ROOKIE 官方作品頁列官方發售日為 2026-11-10、DVD 版為 120 分鐘；FANZA 公開資料列配信開始日為 2026-11-06、配信版為 120 分鐘。",
+      "supports": "日期必須分清類型；兩個版本的官方片長紀錄相同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推測導演、官方系列、前後作或影片章節。",
+    "未依宣傳文字推論成片品質、演員表現或實際觀看內容。",
+    "未補寫 FANZA 評分、評論或未核對的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SCOP-935",
+  "review_sha256": "f6cbaaf64adc11fb81bb3280a563be3ab555b33018810ce6d62a8a01ac0fedff",
+  "selected_thesis": "來源簡介把便利商店的工作衝突、店內與後勤倉庫，以及非自願情節連在一起；讀者應依這項具體設定決定是否選片，不能只憑制服標籤判斷。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "對在便利商店工作",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "巨乳",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "對在便利商店工作",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從工作場所與非自願情節辨識本作，並將已核對的官方版本資料與來源檔日期分開閱讀。",
+    "source_keywords": [
+      "對在便利商店工作",
+      "高畫質",
+      "AV女優片",
+      "巨乳"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介列出便利商店工作、店內及後勤倉庫，並描述非自願情節。",
+      "supports": "本作的選片判斷應包括場所、衝突與情節界線，不能只看制服標籤。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "三項資料可按各自類型與版本陳述，不應與來源檔日期混用。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的官方資料未列系列與演員署名；本站掃描結果沒有其他已發布的同演員評析。",
+      "supports": "目前無從建立同演員或同系列作品的具體選片比較，也不能指定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的人物稱呼當作已核實的演員姓名。",
+    "未推測前後作、影片章節、實際演出或觀看品質。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未補寫 DVD 版片長、FANZA 評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

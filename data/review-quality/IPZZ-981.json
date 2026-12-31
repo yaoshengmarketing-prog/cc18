@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "IPZZ-981",
+  "review_sha256": "81ad5d911d7f8b17ca0dc45128d2edc93a44f888485335ac1301a965cb1005ed",
+  "selected_thesis": "本作的辨識點是網紅身分引出的敵視與非自願情境；想看出差意外促成同房關係的讀者，應先比較同演員的 IPZZ-917。",
+  "title_basis": {
+    "performer": "長濱蜜璃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "長濱蜜璃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "隨後被強暴",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "長濱蜜璃",
+    "presentation_feature": "隨後被強暴",
+    "editorial_judgment": "以人物身分和衝突來源比較同演員兩部作品，並分清日期類型與版本片長。",
+    "source_keywords": [
+      "長濱蜜璃",
+      "隨後被強暴",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源標題與簡介將網紅身分、敵視和非自願情境連在一起。",
+      "supports": "本作的選片重點是非自願題材的界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-917 的來源簡介寫出差遇豪雨、交通受阻後臨時入住旅館。",
+      "supports": "同演員兩作具有不同的人物關係起點，可供具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁與 FANZA 公開前端資料分別記錄 DVD、配信版本及不同日期類型。",
+      "supports": "日期與片長必須按來源和版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從宣傳文案推論成片品質、演出或實際段落。",
+    "不將 IPZZ-917 稱作本作前作或官方同系列作品。",
+    "不推測 FANZA 評分、評論、章節或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

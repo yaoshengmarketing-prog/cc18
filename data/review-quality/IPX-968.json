@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "IPX-968",
+  "review_sha256": "39415cf899be0c2b34f3d8b171c1e1a523902a8d8391f0eb2e2fcc3df38d5ec1",
+  "selected_thesis": "本作公開文案以桃乃木香奈與另一人兩天一夜的私人住宿約會為核心；想按雙人相處的設定選片，可將它與債務脅迫、引退主題及服裝造型企劃分開比較。",
+  "title_basis": {
+    "performer": "桃乃木香奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "桃乃木香奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "兩天一夜的一夜情",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "桃乃木香奈",
+    "presentation_feature": "兩天一夜的一夜情",
+    "editorial_judgment": "以公開的住宿約會設定為選片起點，對照同演員已發布評析中的人物關係與企劃主題，並釐清三種日期和兩種片長紀錄。",
+    "source_keywords": [
+      "桃乃木香奈",
+      "兩天一夜的一夜情",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔的標題與簡介以兩天一夜、兩人獨處的住宿約會為設定。",
+      "supports": "本作適合按雙人住宿約會題材選片；文案中的宣傳說法不能當作成片觀察。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁列發售日、DVD 版片長、導演與演員署名，系列欄未列。",
+      "supports": "官方身分與 DVD 版本資料，以及系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "將配信資料與 DVD 及來源檔日期分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的三篇同演員評析，分別對應債務脅迫、引退主題與服裝造型設定。",
+      "supports": "提供有具體設定差異的站內選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源文案的「沒有劇本」或對互動的形容當作已核實的拍攝方式與觀看感受。",
+    "不推測官方前後作、影片章節、FANZA 評分或評論。",
+    "不根據兩種版本的片長差異推測增刪了哪些內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}

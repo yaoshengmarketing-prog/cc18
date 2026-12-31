@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HMN-915",
+  "review_sha256": "168dce53794326e1b12ec40fcb28aedb2e525114ca136ba4c1393a02b57ed4e5",
+  "selected_thesis": "本作的辨識點是原本低調的經理部同事，在酒吧偶遇後接受私人邀約；選片時可用這段職場熟人關係，區別已婚男性與公司後輩、或青梅竹馬與家教的設定。",
+  "title_basis": {
+    "performer": "彩月七緒",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "彩月七緒",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只要能做",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "彩月七緒",
+    "presentation_feature": "只要能做",
+    "editorial_judgment": "以關係起點作為選片依據：本作是同事偶遇與邀約，ADN-821 是後輩介入既有婚姻，DSOD-099 則是青梅竹馬受託擔任家教。",
+    "source_keywords": [
+      "彩月七緒",
+      "只要能做",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本中官方作品頁列出演員彩月七緒、官方發售日 2026-11-17、DVD 版 180 分鐘；導演與系列未列。",
+      "supports": "作品身分、實體版本資料與未列欄位。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日 2026-11-13、配信版 178 分鐘。",
+      "supports": "配信日期與版本片長須和 DVD 資料分開。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介依序寫同公司經理部同事、酒吧偶遇、午餐談話與住處邀約。",
+      "supports": "本作以既有職場熟人關係進入私人邀約，適合與其他人物前提比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 ADN-821 與 DSOD-099 來源簡介，分別寫公司後輩介入已婚男性生活，以及青梅竹馬受託擔任家教。",
+      "supports": "三部作品的關係起點不同，可供讀者按題材選擇。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題的「LTX破解版」認作已核實的官方版本。",
+    "未推定實際畫面、聲音、台詞、表演或影片分段。",
+    "未依番號推算官方前作或後作，也未由宣傳文案評斷成片品質。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，未補寫評分或評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

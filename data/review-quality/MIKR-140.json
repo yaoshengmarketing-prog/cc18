@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIKR-140",
+  "review_sha256": "4120b1851365b45608612d284fbeca9d5ec176cfba2b4b9b2b7887266b1342f9",
+  "selected_thesis": "白川美玲在本作的公開設定是掌握職場權力的女上司；相較於男士美容服務與兩人露營約會，選片關鍵在已有女友的部下所面對的職場壓力與關係越界。",
+  "title_basis": {
+    "performer": "白川美玲",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白川美玲",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白川美玲",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以女上司與部下之間的權力差異為主軸，對照本站同演員作品的人物關係，並分清官方配信與 DVD 資料。",
+    "source_keywords": [
+      "白川美玲",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方日文原題列出已有戀人的員工、女上司、褲襪與足部題材。",
+      "supports": "本作以職場上下級及伴侶關係越界作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介寫到女友在附近，以及部下擔心失去工作。",
+      "supports": "職場壓力是公開設定的一部分，不能把這段關係概括為平等的約會。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIKR-134 的來源快照以男士美容服務為設定；MIKR-129 以兩人露營約會為設定。",
+      "supports": "三部同演員作品可按人物關係及場合做具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 及配信版資料。",
+      "supports": "兩種版本的日期與片長須各按原有類型呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把宣傳文案當成影片品質、演出表現或實際觀看感受。",
+    "未由相近番號推論官方前後作或系列順序。",
+    "未補造 FANZA 評分、評論、官方章節或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

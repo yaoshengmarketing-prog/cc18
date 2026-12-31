@@ -1,51 +1,83 @@
 {
   "schema_version": 2,
   "id": "SNOS-339",
-  "checked_at": "2026-09-16T08:17:13.523Z",
-  "review_sha256": "7951b544d3d4c2ad106783d88c292002913a06f5d5d2f136681aa2755f690f74",
+  "checked_at": "2026-12-13T12:23:30.147Z",
+  "review_sha256": "71d3409406f0233e9b775627297054157007c06dc35be338dd871f38a9e06242",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
-    "missing_decision_value",
-    "formulaic_machine_voice",
-    "body_lacks_source_adult_vocabulary",
-    "insufficient_sections"
+    "incomplete_localized_title_roles",
+    "untraceable_title_signal",
+    "formulaic_pivot_observed",
+    "title_lacks_primary_source_adult_topic",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals",
+    "insufficient_audience_fit",
+    "insufficient_search_intents",
+    "incomplete_recommendation_copy"
   ],
   "findings": [
     {
-      "code": "missing_decision_value",
+      "code": "incomplete_localized_title_roles",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_machine_voice",
+      "code": "untraceable_title_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "formulaic_pivot_observed",
       "scope": "PASS_WITH_NOTES",
-      "matches": 2,
+      "matches": 1,
       "locations": [
         {
-          "paragraph": 2,
-          "excerpt": "若只從目前可追溯的公開資訊判斷，SNOS-339 最明確的選片重點不是完整劇情，而是以「憂鬱的我」為核心概念、再結合「自拍」形式去包裝作品。片名已直接給出情緒主軸，creative brief 也把「企劃設定」列為文章可組織的主要方向；因此，這部作品更像是先由概念與呈現方式吸引觀"
+          "paragraph": 6,
+          "excerpt": "公開簡介還交代主角先因顧慮三人的相處而沒有表白，後來才得知安達夕莉飾演的室友與好友松本交往。拍攝請託因此不是孤立的形式設定，而是把暗戀落空、好友關係與旁觀位置接在一起。這裡只能確認文案所述的前提；官方章節表尚無紀錄，無法據此排列影片中的段落。"
         }
       ]
     },
     {
-      "code": "body_lacks_source_adult_vocabulary",
+      "code": "title_lacks_primary_source_adult_topic",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "insufficient_search_intents",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "incomplete_recommendation_copy",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 5,
+    "sections": 6,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
-    "search_questions": 3,
-    "recommendations": 0
+    "search_questions": 2,
+    "recommendations": 1
   }
 }

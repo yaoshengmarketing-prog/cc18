@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "JUL-412",
+  "review_sha256": "421c85bded21e28370956381753500031dc09e16af8ef50e81480dd2cecda585",
+  "selected_thesis": "本作的公開設定以丈夫出差、妻子與好女色的父親留在家中為起點；DASS-553 則由妻子主動發展婚外關係。讀者可依偏好的衝突起點選片，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "東條夏",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "東條夏",
+        "source_field": "actress"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "東條夏",
+    "presentation_feature": "人妻設定",
+    "editorial_judgment": "以婚姻衝突的起點比較同演員作品，並分清發售、配信、來源檔日期與兩種版本片長。",
+    "source_keywords": [
+      "東條夏",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Madonna 官方原題寫明丈夫出差三天兩夜，留下好女色的父親與不擅拒絕的妻子。",
+      "supports": "本作以離家期間的家庭關係作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-553 的來源簡介寫明妻子因婚姻中的不滿足而決定與他人發展關係。",
+      "supports": "兩作的婚姻衝突起點不同，可供同演員作品選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Madonna 作品頁列官方發售日 2020-12-25、DVD 版 140 分鐘；FANZA 公開前端資料列配信開始日 2020-12-20、配信版 136 分鐘。",
+      "supports": "日期須依類型分列，片長須依版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2020-12-25，日期類型尚未核實。",
+      "supports": "保留來源檔原值，不把它改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把丈夫的擔憂寫成已觀看到的情節或結局。",
+    "不推定本作的官方前作、後作或系列固定情節。",
+    "不以宣傳文案判斷演出、拍攝方式或成片品質。",
+    "不補造 FANZA 評分、評論或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-11T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}

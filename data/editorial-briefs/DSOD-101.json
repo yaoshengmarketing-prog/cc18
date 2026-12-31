@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-101",
+  "generated_at": "2026-12-17T23:51:52.168Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/DSOD-101.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "被下媚藥發汗發情",
+    "premise": "作品以「被下媚藥發汗發情」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「被下媚藥發汗發情」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "被下媚藥發汗發情",
+      "善場麻美",
+      "潮吹",
+      "ヨガ"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "淫亂・過激系"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由善場麻美演出，本作的熱瑜伽教室設定與本站的溫泉約會作品，會讓讀者做出什麼不同的選擇？",
+  "research_sources": [
+    {
+      "url": "https://dasdas.jp/works/detail/dsod101",
+      "supports": "核對片商、官方發售日、DVD 版片長、導演、系列與演員日文署名。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=AKG4EmqMH8A&cat=19",
+      "supports": "本站來源檔的日期、人物關係與故事設定；該頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=i_7nsRhz3b2&cat=19",
+      "supports": "同演員作品 SQTE-717 的女友與溫泉約會設定。"
+    }
+  ],
+  "angle_candidates": [
+    "熱瑜伽教室的非自願藥物設定，與溫泉約會的既有戀人關係如何區分",
+    "同一日期在配信資料與來源檔中各代表什麼",
+    "DVD 與配信版片長不同時，選片資料應如何讀"
+  ],
+  "selected_thesis": "本作以熱瑜伽教室中遭人投藥的非自願情境為故事前提；若想看善場麻美出演的既有戀人約會設定，SQTE-717 的公開簡介更貼近需求。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "善場麻美(茉城麻美)",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "被下媚藥發汗發情",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "ガクガク痙攣敏感ホットヨガ教室",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "善場麻美的熱瑜伽教室設定",
+  "display_short_title": "善場麻美的熱瑜伽教室",
+  "title": "熱瑜伽教室與溫泉約會，該怎麼選？",
+  "seo_title": "DSOD-101 善場麻美｜熱瑜伽教室設定與同演員作品選片評析",
+  "social_title": "善場麻美的熱瑜伽教室：先看清非自願設定",
+  "short_review": "DSOD-101 由善場麻美演出。來源簡介以熱瑜伽教室裡遭人投藥為起點，與她在 SQTE-717 的女友溫泉約會設定有明確差別。本文依公開資料比較故事前提、日期與版本。",
+  "editorial_angle": "以人物處境和同演員作品的關係設定協助選片，並分清官方配信、DVD 與來源檔各自記錄的資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載熱瑜伽教室、男子向水瓶投藥，以及麻美受到藥物影響的設定。",
+      "supports": "本作的核心前提涉及非自願投藥，適合與不適合的判斷須明確指出這一點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SQTE-717 的來源簡介以女友、旅館及溫泉約會為設定。",
+      "supports": "同演員作品可按人物原有關係與事件起點作具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ダスッ！作品頁列官方發售日、DVD 版片長、導演與系列；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期類型及版本片長須分開呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "程式掃描本站已發布評析，列出六部同演員作品。",
+      "supports": "同演員延伸閱讀僅連向已發布的站內頁面。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推測實際畫面、聲音、演出表現或影片節奏。",
+    "不把宣傳文案當成影片品質或觀眾口碑。",
+    "不以番號或系列名稱推算前作、後作及章節安排。",
+    "不將本站來源檔日期改稱為官方配信開始日。"
+  ],
+  "decision_guide": {
+    "thesis": "想按善場麻美作品的人物處境挑片，本作對應熱瑜伽教室中的非自願投藥設定；偏好既有戀人約會關係，可查 SQTE-717。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以熱瑜伽教室上課及水瓶遭人投藥作為故事起點。",
+      "SQTE-717 的來源簡介以女友和溫泉旅館約會為前提。",
+      "片商列出本作的導演與正式系列名稱。"
+    ],
+    "audience_for": [
+      "想比較善場麻美在不同人物處境中所屬作品設定的讀者。",
+      "能接受非自願投藥作為故事前提，並希望先核對官方版本資料的讀者。"
+    ],
+    "audience_not_for": [
+      "想找既有戀人共同出遊設定的讀者；SQTE-717 的公開簡介更符合這項需求。",
+      "不想接觸非自願投藥情境的讀者。"
+    ],
+    "questions_answered": [
+      "本作與善場麻美的溫泉約會作品有何設定差異？",
+      "官方發售日、官方配信開始日與來源檔日期各是什麼？",
+      "DVD 與配信版片長為何不同，現有資料能說明什麼？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從故事起點辨認本作",
+      "body": "DSOD-101 是ダスッ！推出、由善場麻美演出的作品；片商官方日文署名為善場まみ。本站來源簡介把場景設在熱瑜伽教室：一名男子趁麻美上課時向她的水瓶投藥，後續情節圍繞藥物影響展開。這是非自願情境，選片時應先確認自己是否願意接觸此類題材。來源標籤中的「瑜伽」「多汗」提示場景與主題，但沒有交代投藥這個關鍵前提；完整原始標題與標籤可參照本站作品資料區。本文只依公開簡介判讀設定，不把其中的宣傳措辭當成影片表現的證據。"
+    },
+    {
+      "heading": "和善場麻美其他作品怎麼選",
+      "body": "同樣由善場麻美演出，[SQTE-717](/works/sqte-717/)的來源簡介從女友與溫泉旅館約會開始，人物原本已有戀愛關係；本作則從熱瑜伽教室裡遭人投藥開始。若想找共同出遊的戀人設定，前者較貼近；若是在辨認熱瑜伽教室題材，則要先接受本作的非自願前提。本站另有已發布的[DOKS-691](/works/doks-691/)多人造型作品、[DOKS-693](/works/doks-693/)酒局設定、[FJIN-169](/works/fjin-169/)偽記憶與身分拉扯、[HEZ-933](/works/hez-933/)以配送說法安排人物關係，以及[SUJI-324](/works/suji-324/)以被發現風險推動情境。這些連結供按設定繼續比較；共同演員不表示作品屬同一系列，也不能據此推斷成片品質。"
+    },
+    {
+      "heading": "日期、版本與系列資料",
+      "body": "ダスッ！官方作品頁列官方發售日為 2026 年 10 月 13 日，導演為ジャケン小玉，系列為「ガクガク痙攣敏感ホットヨガ教室」。FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 9 日。本站來源檔日期另記為 2026 年 10 月 9 日；來源檔日期類型尚未核實，即使數值與官方配信開始日相同，也仍是各自獨立的紀錄。DVD 版片長為 110 分鐘。\n配信版片長為 115 分鐘。兩版官方紀錄相差 5 分鐘；現有資料尚無法說明差異原因，不能據此推斷內容增減。官方系列名稱已列，前作與後作尚無紀錄；官方章節表尚無紀錄，因此無法按章節替讀者分段選片。"
+    },
+    {
+      "heading": "適合的讀者與資料界線",
+      "body": "本作較適合想依熱瑜伽教室場景與明確事件起點找片，且能接受非自願投藥設定的讀者。若想避開投藥情境，或較偏好已有戀人關係的約會故事，可先看同演員的 SQTE-717。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑；官方女優頁的 X 帳號也尚無紀錄。現有公開材料可回答設定、版本與資料出處，無法回答實際觀看時的節奏或演出感受。"
+    },
+    {
+      "heading": "正版連結、出處與核對日",
+      "body": "本次資料核對日為 2026 年 12 月 18 日。官方發售日、DVD 資料、導演、系列及日文署名取自[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod101)；人物頁見[ダスッ！官方女優頁](https://dasdas.jp/actress/detail/874559)。配信資料取自 FANZA 公開前端，正版商品連結為[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=dsod00101)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=dsod101/)的網址取自片商官方作品頁購買連結，本次未打開該 DVD 頁，本文未引用其欄位。故事設定與來源檔日期來自[本站來源頁](https://cc18.tv/player.php?uuid=AKG4EmqMH8A&cat=19)，該頁不是片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：為什麼會看到兩個不同的片長？答：片商記錄的是 DVD 版，FANZA 公開前端記錄的是配信版；兩者是不同版本的數值，差異原因尚無紀錄。\n問：10 月 9 日是什麼日期？答：FANZA 將這一天列為官方配信開始日；本站來源檔也記錄同一天，但來源檔日期類型尚未核實。片商所列官方發售日另為 10 月 13 日。\n問：有評價或章節表可參考嗎？答：FANZA 評價分數、評論與官方章節表目前均尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "bacb2291066c26b7f51ac0d1a6844c157b6649439899f01782901106eaca5994",
+    "response_sha256": "17de3220f268b70b152e3ac6a897478162da1359de62b993c621d0ce6e1f7cf5",
+    "research_input_sha256": "3225da51f5bf9ffdc901a388cd229f377e8f97c5db3ac0472862b097cee96219",
+    "official_facts_sha256": "822e412e9049a83e1abaafecdbb1bd4529d4eaf252c0de859974ccd8a3d0799a",
+    "official_listings_sha256": "fee6f5e5644a6706c38f4a1f2a72d8181a10bc29837e5b1ed051d5e9ef38108d",
+    "related_source_ids": [
+      "DOKS-691",
+      "SUJI-324",
+      "HEZ-933",
+      "DOKS-693",
+      "FJIN-169",
+      "SQTE-717"
+    ]
+  }
+}

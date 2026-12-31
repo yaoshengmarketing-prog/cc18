@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "NGOD-376",
+  "checked_at": "2026-12-30T06:21:29.481Z",
+  "review_sha256": "5b92b3a29329a0ef98de367beec88b572589abea8ea9d54eeac82cd2d7aedf3e",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_machine_voice",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "選這部的關鍵不是單看「人妻」或關係題材標籤，而是催告文件把原有的經濟困境轉成迫在眼前的居住問題。丈夫臥病、妻子兼做零工與兩名公司人員登門，是公開簡介交代的三個前提；它們足以讓讀者辨認這是受壓的一方如何面對外來要求的設定。官方章節表尚無紀錄，不能進一步把這些前提寫成影片中的段落安排"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}

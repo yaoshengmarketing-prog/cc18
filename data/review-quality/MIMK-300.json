@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIMK-300",
+  "review_sha256": "9bf9c3213688260b5bad955cdab7aade39ce2848fecf8df768833f32f7fdc061",
+  "selected_thesis": "本作的選片重點是椎名已有男友，卻主動接近另一人的校園風格出軌設定；「辣妹」與「原作改編」標籤各只能說明其中一部分。",
+  "title_basis": {
+    "performer": "福田ゆあ",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "福田ゆあ",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "多虧了大雞巴",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "福田ゆあ",
+    "presentation_feature": "多虧了大雞巴",
+    "editorial_judgment": "以公開故事前提辨認人物關係，並分清官方日期、兩種版本片長與尚無紀錄的評價資料。",
+    "source_keywords": [
+      "福田ゆあ",
+      "多虧了大雞巴",
+      "美少女設定",
+      "辣妹風格"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方標題標示真人版；來源簡介寫椎名已有男友，並主動接近另一人。",
+      "supports": "真人化與出軌關係是本作可核對的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列「辣妹」與「原作改編」，來源簡介另交代男友、椎名與另一人的關係。",
+      "supports": "只看標籤無法辨認椎名已有伴侶及主動推動事件的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁與已核對的 FANZA 公開資料分別記錄 DVD 與配信版資訊。",
+      "supports": "日期須按類型、片長須按版本分別閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳標題中的銷量與排行當成本次獨立核實的數字或影片品質證據。",
+    "未推論原作與影片的情節忠實度、演出效果或實際觀看節奏。",
+    "未將來源標題中的「福田悠亞」升為演員主要名稱。",
+    "未推算官方系列、前後作、FANZA 評分或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

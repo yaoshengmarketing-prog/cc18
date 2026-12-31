@@ -1,24 +1,88 @@
 {
   "schema_version": 1,
   "id": "NACT-208",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-20",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "七狗留",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=h_237nact00208",
+    "checked_at": "2026-12-20"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=h_237nact00208",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-20",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=mHYVuzK7X8H&cat=19",
+      "checked_at": "2026-12-20",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "h_237nact00208",
-    "distribution_start": "2026-11-05",
-    "official_release": "2026-11-05",
-    "minutes": 120,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=h_237nact00208",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-20"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-20"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HMN-931",
+      "title": "從租屋理由開始的女裝身分設定",
+      "path": "/works/hmn-931/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "NACT-188",
+      "title": "NACT-188 由良佳奈｜143cm極小尺寸",
+      "path": "/works/nact-188/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "NOSKN-106",
+      "title": "從呈現方式挑片，還是從人物關係挑片？",
+      "path": "/works/noskn-106/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "NVH-091",
+      "title": "同樣是久別重逢，這次被改寫的是誰的記憶？",
+      "path": "/works/nvh-091/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "ROYD-391",
+      "title": "從男友家作客開始，怎麼選這部三角關係作品？",
+      "path": "/works/royd-391/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    },
+    {
+      "id": "THPA-16",
+      "title": "THPA-16 由良佳奈｜水手美人魚的擬態陷阱",
+      "path": "/works/thpa-16/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-20"
   }
 }

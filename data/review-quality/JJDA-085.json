@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "JJDA-085",
+  "review_sha256": "a09d56773d76472ed8a42143815bc230ec37d388c3064ac95bbc8c1431cd95d1",
+  "selected_thesis": "本作的公開設定從指壓療程與已婚婦女的關係界線切入；想看鄰里間既有的婚外關係，或多組演員組成的合輯，本站另有更直接的選擇。",
+  "title_basis": {
+    "performer": "葉山小百合",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "葉山小百合",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "葉山小百合",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以人物關係的起點比較同演員作品：本作是指壓療程，NGOD-358 是同棟公寓住戶已有的婚外關係，CEAD-763 則是多組演員合輯。",
+    "source_keywords": [
+      "葉山小百合",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源公開簡介以指壓師、療程與已婚婦女為設定。",
+      "supports": "本作適合按單一療程情境及婚姻關係題材選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NGOD-358 的來源簡介寫明同棟公寓的兩名已婚住戶已有秘密關係。",
+      "supports": "可比較兩部作品的人物關係從何處開始。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CEAD-763 的來源資料列出七組女性的雙人企劃。",
+      "supports": "可區分單一人物情境與多人合輯的選片需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分別列出發售日、配信開始日與配信版片長。",
+      "supports": "日期依類型、片長依版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案對人物感受與演出效果的形容寫成觀看結論。",
+    "未推定導演、官方系列、前後作、章節安排或 FANZA 評價。",
+    "未由同演員或相近題材推定作品屬於同一系列。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-24T16:00:00.000Z"
+}

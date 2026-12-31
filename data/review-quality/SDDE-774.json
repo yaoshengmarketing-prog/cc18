@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SDDE-774",
+  "review_sha256": "ab0d7caf9920af52a5e08bdbf11dddc3dae126af3f49fa9d3748d777b11ccd08",
+  "selected_thesis": "本作的選片關鍵是清志因嫉妒而介入詩織與太郎的婚禮；它與同演員其他已發布作品的差別，在於衝突由既有婚姻關係與復仇動機推動。",
+  "title_basis": {
+    "performer": "依本詩織",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "依本詩織",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "洗脳リング",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "依本詩織",
+    "presentation_feature": "洗脳リング",
+    "editorial_judgment": "以婚禮原有的伴侶關係和嫉妒者的介入動機，對照依本詩織另外兩部站內作品的故事起點。",
+    "source_keywords": [
+      "依本詩織",
+      "洗脳リング",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明詩織與太郎結婚，清志因嫉妒使用洗腦環，並以婚禮遭改寫作結。",
+      "supports": "本作以婚姻關係、復仇及支配設定作為選片辨識點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 FANZA 核對紀錄分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "關聯作品快照分別描述 DVAJ-759 的外出取材遭下藥設定，以及 ECB-172 的企劃規則。",
+      "supports": "同演員作品可按故事起點與題材界線作具體比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將洗腦與復仇文案推論為成片品質或實際演出效果。",
+    "未以品番或系列名稱推算前作、後作及官方章節。",
+    "未補寫 DVD 版片長、FANZA 評分、評論或女優官方社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-10T16:00:00.000Z"
+}

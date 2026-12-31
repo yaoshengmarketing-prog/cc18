@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "T-3800077",
+  "checked_at": "2026-12-26",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "TMA",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=55t3800077",
+    "checked_at": "2026-12-26"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=55t3800077",
+      "checked_at": "2026-12-26",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=yJ0liWL3B1f&cat=19",
+      "checked_at": "2026-12-26",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-26"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-26"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MUKD-598",
+      "title": "校園風格之外，先看清非自願設定",
+      "path": "/works/mukd-598/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "SDAM-179",
+      "title": "SDAM-179 山田さち｜出道紀錄選片評析",
+      "path": "/works/sdam-179/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "T-3800071",
+      "title": "T-3800071 青葉春、真宮しおり、清宮ななは｜以「詩織」為核心的系列企劃型選片",
+      "path": "/works/t-3800071/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "T-3800075",
+      "title": "從到訪動機分辨這部作品與同演員的其他設定",
+      "path": "/works/t-3800075/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    },
+    {
+      "id": "USBA-092",
+      "title": "同樣由真宮しおり演出，這次的壓力從何而來？",
+      "path": "/works/usba-092/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-26"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-26"
+  }
+}

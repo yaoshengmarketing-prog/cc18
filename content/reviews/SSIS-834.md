@@ -78,7 +78,7 @@ S1 官方作品頁記錄 DVD 版 150 分鐘。Blu-ray 版 150 分鐘。
 FANZA 配信版商品頁記錄的配信版片長為 147 分鐘：[查看配信版](https://video.dmm.co.jp/av/content/?id=ssis00834)。
 兩種實體版本的紀錄都比配信版多 3 分鐘；這是版本資料差異，不能用來推論剪輯內容。
 
-上述作品欄位於 2026 年 12 月 7 日核對 S1 官方作品頁及 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。企劃描述取自[本作來源頁](https://cc18.tv/player.php?uuid=pvFJG2Xwj2B&cat=19)，該頁是本站來源核對用，並非片商官網；比較所用的轉至 S1 設定見本站 [SNIS-786 評析](/works/snis-786/)。本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。
+上述作品欄位於 2026 年 12 月 7 日核對 S1 官方作品頁及 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=ssis00834)。企劃描述取自[本作來源頁](https://cc18.tv/player.php?uuid=pvFJG2Xwj2B&cat=19)，該頁是本站來源核對用，並非片商官網；比較所用的轉至 S1 設定見本站 [SNIS-786 評析](/works/snis-786/)。本次沒有觀看影片內容。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。
 
 ### 正版哪裡看得到
 

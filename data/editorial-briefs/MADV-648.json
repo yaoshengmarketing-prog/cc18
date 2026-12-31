@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "id": "MADV-648",
+  "generated_at": "2026-12-12T10:46:53.116Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MADV-648.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "柏木小夏",
+    "premise": "作品以「柏木小夏」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「柏木小夏」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "柏木小夏",
+      "MADV-648-LTX",
+      "LTX破解版"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由柏木小夏演出，本作與本站已發布的 PPBD-325，在公開設定上有什麼差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對的官方資料記錄演員日文署名、片商、系列、發售日、配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=madv00648",
+      "supports": "已核對的 FANZA 配信版商品頁連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3RZ1XC3YIb4&cat=19",
+      "supports": "本站來源檔保存的中文標題、簡介、人物關係及日期；本次未另行開啟此頁。"
+    },
+    {
+      "url": "/works/ppbd-325/",
+      "supports": "本站已發布的同演員評析；其公開設定以多位演員與共同姿勢主題為中心。"
+    }
+  ],
+  "angle_candidates": [
+    "競賽泳衣與婚外誘惑設定，和同演員群像企劃怎麼選",
+    "三種日期與配信版資料該如何分開讀",
+    "柏木小夏的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開文案以柏木小夏、競賽泳衣及已婚者受到誘惑的關係為選片線索；PPBD-325 則以多位演員共享的姿勢主題為線索。兩者的差別在人物關係與企劃範圍，不能據此評斷成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "柏木小夏",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "柏木小夏的競賽泳衣與婚外誘惑設定",
+  "display_short_title": "柏木小夏的競賽泳衣設定",
+  "title": "單人關係設定與群像主題怎麼選",
+  "seo_title": "MADV-648 柏木小夏｜競賽泳衣與婚外誘惑選片評析",
+  "social_title": "柏木小夏的競賽泳衣設定，和群像作品怎麼選",
+  "short_review": "公開簡介以競賽泳衣和已婚者受到鄰居誘惑建立本作的關係前提。若想按單一人物關係挑選，可先看本作；若想按多位演員的共同主題挑選，可對照 PPBD-325。",
+  "editorial_angle": "從公開文案的人物關係與企劃範圍，區分本作和同演員的群像作品。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定住在附近的柏木小夏穿著競賽泳衣，主動接近一位已婚者。",
+      "supports": "本作可依服裝與婚外關係前提挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 PPBD-325 公開資料列有柏木小夏，並以多位演員及共同姿勢主題為企劃線索。",
+      "supports": "兩作可比較單人關係設定與群像共同主題的選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分列官方發售日、官方配信開始日與配信版片長。",
+      "supports": "日期須依類型分開記錄，片長須標明配信版。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推測影片章節、畫面、聲音、表演或觀看節奏。",
+    "未把來源檔日期改稱官方發售日或配信開始日。",
+    "未推定系列前後作、導演、官方評價或 DVD 版片長。"
+  ],
+  "decision_guide": {
+    "thesis": "想看競賽泳衣與已婚者受到誘惑的單人關係設定，可先查本作；想按多位演員的共同姿勢主題挑片，可查 PPBD-325。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以競賽泳衣和已婚者受到鄰居誘惑，建立本作的人物關係。",
+      "官方資料將本作列於「競泳水着NTR」系列。",
+      "PPBD-325 的公開設定以多位演員及共同姿勢主題為線索。"
+    ],
+    "audience_for": [
+      "想先確認競賽泳衣是否為作品主題，並偏好單一人物關係前提的讀者。",
+      "想比較柏木小夏在單人設定與多人企劃中，各自被公開資料如何介紹的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好由多位演員名單與共同姿勢主題挑選的讀者；PPBD-325 更符合這項條件。",
+      "需要官方章節表或已記錄的觀眾評價才決定是否選片的讀者；本次資料尚無這兩項紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 PPBD-325 的公開設定差在哪裡？",
+      "三種日期各代表什麼？",
+      "目前能核對哪個版本的片長、評價與章節資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看關係設定",
+      "body": "MADV-648 由柏木小夏演出，已核對的官方日文署名為柏木こなつ，片商為クリスタル映像，標籤／廠牌為 MANIAC（クリスタル）。來源簡介設定一位住在附近的女子穿著競賽泳衣，主動接近已婚的敘事對象。已婚身分使這項設定帶有婚外關係的取捨；競賽泳衣則是文案明確提出的造型線索。讀者可用這兩點辨認題材，但文案中的外貌讚語與情節描述不能用來判斷成片的呈現品質。官方資料列出的系列名稱是「競泳水着NTR」；目前尚無可核對的系列前作、後作或集數紀錄，不能從番號推算順序。"
+    },
+    {
+      "heading": "和同演員作品怎麼選",
+      "body": "本站已發布的[PPBD-325](/works/ppbd-325/)同樣列有柏木小夏，但它的公開資料以多位演員和共同姿勢主題組織企劃。本作的來源簡介則把競賽泳衣、鄰居與已婚者之間的關係放在中心。想先選一個明確的服裝與人物關係前提，可查本作；想從群像名單和共同主題挑選，可查 PPBD-325。這項比較只回答兩份公開資料各自提供了什麼線索，不延伸為哪部演出較好。本站目前掃描到的其他同演員已發布評析頁為 PPBD-325；尚無可核對的本站同系列評析頁。"
+    },
+    {
+      "heading": "日期、版本與尚缺的資料",
+      "body": "FANZA 已核對資料列官方配信開始日為 2026 年 12 月 5 日、官方發售日為 2026 年 12 月 8 日，兩者是不同日期類型。本站來源檔另記 2026 年 12 月 10 日；來源檔日期類型尚未核實，因此保留原值，不把它改稱為前述任一官方日期。FANZA 品番為 madv00648，配信版片長為 134 分鐘。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄；目前也沒有其他既有官方頁版本片長可供比較。導演尚無紀錄，官方章節表尚無紀錄，系列前後作尚無紀錄。FANZA 評價分數與評論尚無紀錄，因此無法根據官方評價描述口碑。"
+    },
+    {
+      "heading": "適合的選片方向",
+      "body": "若你想找以競賽泳衣為主要造型、並以已婚者受到鄰居誘惑作為關係前提的作品，本作的公開簡介給了可辨識的線索。若你較想從多位演員的共同主題挑選，PPBD-325 的公開設定更貼近這個需求。若選片必須先知道每段內容如何安排，現有資料沒有官方章節表，無法替你排出段落；若必須依其他觀眾的評價挑選，目前也沒有可引用的 FANZA 分數或評論。這些是資料能回答的範圍，不是對影片品質的評斷。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為什麼有三個日期？** 2026 年 12 月 5 日是官方配信開始日，12 月 8 日是官方發售日；12 月 10 日是本站來源檔原值，來源檔日期類型尚未核實，三者不能合併為同一種日期。\n\n**目前能確認哪個版本的片長？** 已核對的是配信版片長 134 分鐘；DVD 與 Blu-ray 版片長尚無紀錄，故無法比較版本差距。\n\n**有官方評價或章節表嗎？** FANZA 評價分數、評論與官方章節表均尚無紀錄，不宜據此推測口碑或影片分段。"
+    },
+    {
+      "heading": "官方資料與出處",
+      "body": "官方欄位依本次已核對的[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=madv00648)及其公開前端資料整理，核對日為 2026 年 12 月 12 日。這個 FANZA 連結對應配信版片長 134 分鐘。本站[來源頁](https://cc18.tv/player.php?uuid=3RZ1XC3YIb4&cat=19)供核對來源檔，並非片商官網；本次未另行開啟該頁。片商作品頁網址尚無紀錄，DVD 商品頁網址尚無紀錄，因此不另列未核對的商店連結。本文使用已提供的來源快照與官方核對結果；本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "8457834f7ea7cd3ccb590b500f4bef5da3d1ff1f52ab15a05f325519161145d6",
+    "response_sha256": "7b56ce14f86454873852cbc11fd2f4f91026f971c7e226e8f0008ae3e489b583",
+    "research_input_sha256": "dabd548bcf2f6fe7f8b93ffd56babcfda23c15d5d54b77c9e3921d39b234442a",
+    "official_facts_sha256": "8b6023947ad3d7e98b4d7ff60afed4210bd4e90a6b0148194d57a9bac2eaf5ab",
+    "official_listings_sha256": "10a41976765af3b99473262097fcde201edb67f23f92b684db1befcdf96304c6",
+    "related_source_ids": [
+      "PPBD-325"
+    ]
+  }
+}

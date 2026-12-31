@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "PPV-5006421",
+  "review_sha256": "06b2c8fde2b7b036a964de04b7071c799fdd162e2d62457e0916c539b5d754a5",
+  "selected_thesis": "來源標題以妻子向丈夫提出離婚作為宣傳設定；「人妻」「NTR」標籤只標出題材類別，不能證實這段宣言出現在影片中，也不能補出完整情節。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較來源標題提出的具體關係設定，與標籤提供的題材分類，幫讀者判斷目前能據以選片的範圍。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照的標題以妻子向丈夫提出離婚作為宣傳設定。",
+      "supports": "可辨認作品著重夫妻關係破裂的題材，但不能把標題引語當成已核實的影片台詞。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照列有「人妻」與「NTR」標籤。",
+      "supports": "這兩項可供題材篩選，未提供具體情節順序或人物身分資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的官方核對摘要未取得日期、片長、演員、導演、系列、評價或章節資料。",
+      "supports": "正文須保留缺項，不能從來源檔日期或番號推算官方資訊。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的引語寫成影片實際台詞。",
+    "未從標籤推論具體畫面、情節順序或成片品質。",
+    "未推定演員、片商、系列、前後作、官方日期、版本片長或評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

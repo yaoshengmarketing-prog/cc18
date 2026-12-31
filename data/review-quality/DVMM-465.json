@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DVMM-465",
+  "review_sha256": "d581ba596fc3f0e909808f949ec6baf5e2ef6f6120e1710d1d7790493ffcc341",
+  "selected_thesis": "本作的選片線索是鄰居之間由短暫約定延伸為反覆祕密往來的設定；公開文案足以說明這個前提，不能據此判斷實際演出。",
+  "title_basis": {
+    "performer": "鷲見堇",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "鷲見堇",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "4K】鄰居不倫",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "鷲見堇",
+    "presentation_feature": "4K】鄰居不倫",
+    "editorial_judgment": "用公開簡介中的約定與關係變化，說明本作比單看「不倫」標籤更具體的選片線索，並釐清日期及版本資料。",
+    "source_keywords": [
+      "鷲見堇",
+      "4K】鄰居不倫",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先寫已婚鄰居提出短暫約定，再寫兩人反覆祕密往來。",
+      "supports": "「十秒」是人物關係的起點，而非可據以推算影片章節或實際片段長度的數字。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DEEP'S 官方作品頁列發售日、導演及版本片長，系列欄未列。",
+      "supports": "可核對作品身分與官方欄位，不能由番號或題材推定系列及前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料須與片商官方頁資料分別標示；來源檔日期亦保留原值與未核實的類型。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員的私人經歷、實際演出或影片品質。",
+    "未把來源標題中的「4K」當成已核實的購買版本規格。",
+    "未由相近番號推定系列或前後作，也未補寫未核實的 DVD 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

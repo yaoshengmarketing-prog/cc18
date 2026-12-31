@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DSOD-134",
+  "review_sha256": "bd62590d809d675c7ec7bd451c189a96441668e8695d856d5cf840d95a356efa",
+  "selected_thesis": "本作的選片關鍵是兩名各有男友的親友，在祕密聚會後面臨既有約會時產生的獨占衝突；同演員的 DSOD-081、DSOD-102 則以職場上下級關係推動設定。",
+  "title_basis": {
+    "performer": "有岡美羽、百永さりな",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "有岡美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "親友以上",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "百永さりな",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有岡美羽",
+    "presentation_feature": "親友以上",
+    "editorial_judgment": "以聚會與隔天約會之間的人物關係變化，對照同演員作品的職場上下級設定。",
+    "source_keywords": [
+      "有岡美羽",
+      "親友以上",
+      "百永さりな",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明兩人是相識已久的親友、各有男友，並以聚會和隔天約會構成衝突。",
+      "supports": "本作以親友關係及獨占心作為選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSOD-081 的來源簡介寫上司與部下的婚外關係；DSOD-102 的來源簡介寫暴雨中的出差與上下級共處。",
+      "supports": "三部同演員作品可依親友或職場關係、衝突起點作具體區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁記錄官方發售日、DVD 版片長及導演；FANZA 公開前端資料記錄配信開始日及配信版片長。",
+      "supports": "日期與片長應按來源和版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁未列系列；已提供資料沒有官方章節表、FANZA 評價分數或評論。",
+      "supports": "不建立系列、前後作或章節與口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「百永紗里奈」升為人物主要名稱；本站目前以來源人物關係中的「百永さりな」顯示。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推定官方系列、前作、後作、章節安排或 FANZA 口碑。",
+    "未描述未經觀看核實的畫面、聲音、台詞或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-20T16:00:00.000Z"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "FSDSS-329",
+  "review_sha256": "fd30de42c32b19d19a1a82b926abfb3d33ebd4506308d3f844cbd27583a2aa87",
+  "selected_thesis": "來源標籤指出風俗服務場所題材，簡介進一步把椎名空設定為店內紅牌服務者；這項角色前提比籠統的內容標籤更能幫助讀者選片。",
+  "title_basis": {
+    "performer": "椎名空",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椎名空",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椎名空",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從角色身分與服務場所讀懂公開設定，並分清來源日期及官方配信資料。",
+    "source_keywords": [
+      "椎名空",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔將椎名空列為演員，標籤指向風俗服務場所，簡介稱角色為店內紅牌服務者。",
+      "supports": "簡介提供比題材標籤更具體的角色前提，可作為選片依據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列椎名そら、FALENO、FALENO star、導演正常位石井，以及配信版片長 124 分鐘。",
+      "supports": "演員署名、製作資料與片長均可按已核對欄位標明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日與官方配信開始日均為 2021 年 8 月 12 日；來源檔日期同日，但日期類型尚未核實。",
+      "supports": "三筆日期須分別保留類型，不能以日期相同推定來源檔欄位的意思。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的站內掃描結果沒有其他已發布的同演員評析；官方系列未列，評價與章節表尚無紀錄。",
+      "supports": "目前不能建立同演員站內比較、系列前後作或章節及口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的分鐘數當成已核對的版本片長。",
+    "不依品番或題材推定官方系列及前後作。",
+    "不從宣傳用語推論成片品質、實際表演或觀看節奏。",
+    "不補造 FANZA 評分、評論、章節或其他同演員作品。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}

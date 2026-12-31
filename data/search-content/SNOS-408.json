@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "movie_id": "SNOS-408",
+  "generated_at": "2026-12-27T05:47:26.444Z",
+  "source_snapshot_hash": "sha256:5bcb61f490c2123ee73ff4035a865965999bbf43ecf0914dac07e460ce2af8a0",
+  "evidence_job_id": null,
+  "duration_seconds": null,
+  "sample_windows": 0,
+  "average_confidence": null,
+  "quick_decision": {
+    "thesis": "想依身形主題選片，可先查本作；偏好素顏與親吻設定，可對照 SNOS-349。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "S1 官方標題與本站來源簡介都以希望みう的身形作為本作宣傳重點。",
+      "本站已發布的 SNOS-349 評析以素顏與親吻設定提供另一種選片線索。",
+      "官方章節表尚無紀錄，無法預先按章節挑選。"
+    ]
+  },
+  "timeline_summary": [],
+  "audience_fit": {
+    "for": [
+      "想先依希望みう作品的身形主題辨認本作的讀者。",
+      "想比較同演員作品在身形訴求與素顏親吻設定上有何不同的讀者。"
+    ],
+    "not_for": [
+      "主要想找素顏與親吻設定的讀者，可先查 SNOS-349。",
+      "必須先有官方章節表或讀者評價才能決定的讀者，目前缺少這兩項紀錄。"
+    ]
+  },
+  "recommendations": [
+    {
+      "movie_id": "SNOS-349",
+      "relation_type": "same_performer",
+      "reason": "同樣由希望みう出演，可比較不同題材下的人物定位與呈現方式。",
+      "shared_signals": [
+        "希望みう"
+      ],
+      "contrast_signals": [
+        "特大號新人",
+        "高畫質"
+      ]
+    }
+  ],
+  "questions_answered": [
+    "本作與 SNOS-349 的公開設定差在哪裡？",
+    "官方發售日、配信開始日與來源檔日期如何區分？",
+    "配信版與 DVD、Blu-ray 版的片長及評價紀錄是什麼？"
+  ]
+}

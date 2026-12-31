@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "SPSF-87",
+  "review_sha256": "6374b3e23c5724fecbb38e5678e9658307529f77187a9fdefb4aeba7025e7845",
+  "selected_thesis": "本作以玫瑰戰士單獨潛入、遭捕並試圖奪回變身道具為故事前提；與 RKI-779 的到府教學設定相比，讀者應先依角色任務及非自願情境取捨。",
+  "title_basis": {
+    "performer": "宇流木沙羅",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宇流木沙羅",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "非変身ヒロイン",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宇流木沙羅",
+    "presentation_feature": "非変身ヒロイン",
+    "editorial_judgment": "從潛入任務與變身道具遭奪的因果關係辨識本作，並與同演員的到府瑜伽講師題材比較。",
+    "source_keywords": [
+      "宇流木沙羅",
+      "非変身ヒロイン",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載玫瑰戰士單獨潛入敵方藏身處，遭發現、逮捕，變身道具被奪。",
+      "supports": "本作的故事起點是角色執行任務，變身道具是後續試圖奪回的目標。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載逃脫後試圖奪回道具，卻再次落入陷阱，並涉及非自願侵害。",
+      "supports": "選片時須同時考慮英雄題材與非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "RKI-779 的來源簡介以到府瑜伽教學為進入住宅的原因，並記載偷拍及非自願侵害。",
+      "supports": "兩部都涉及侵害情境，但人物身分、進入事件的原因及故事場域不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源系列名稱「非変身ヒロイン」當作已核實的官方系列或作品日文原題。",
+    "未推定官方發售日、配信開始日、任何版本片長、導演或系列前後作。",
+    "未將公開設定推論為成片品質、實際畫面或演出表現。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

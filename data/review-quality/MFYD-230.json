@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MFYD-230",
+  "review_sha256": "997de51332c0f2d51b8c7892492297e92bd99ee22518907ab93a2e4278bb32c3",
+  "selected_thesis": "本作的辨識點是女上司下班後態度轉變，並將職場權力關係帶往辦公室以外的場合；選片時應留意公開簡介所寫的非自願情境。",
+  "title_basis": {
+    "performer": "凪あすか",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "凪あすか",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "直到早晨來臨",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "凪あすか",
+    "presentation_feature": "直到早晨來臨",
+    "editorial_judgment": "比較同一設定中的白天職場身分與夜間越界情境，說明場合變化為何比單看題材標籤更有選片價值。",
+    "source_keywords": [
+      "凪あすか",
+      "直到早晨來臨",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介以白天認真能幹、下班後態度轉變描述女上司。",
+      "supports": "本作以同一人物在工作時間內外的反差作為設定起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出加班辦公室、居酒屋與飯店等場合。",
+      "supports": "選片差異可落在職場關係如何延伸至不同場合。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出兩種官方日期、配信版片長、導演與系列。",
+      "supports": "作品資訊須按日期類型及版本分別閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定系列前作或後作。",
+    "不由公開簡介推論成片品質、實際段落或演員表現。",
+    "不把來源標題中的翻譯稱呼當作演員核准中文名。",
+    "不評斷封面與正片的相似度；同版本官方樣品圖對照尚無紀錄。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

@@ -1,19 +1,25 @@
 {
   "schema_version": 2,
   "id": "MIDA-798",
-  "checked_at": "2026-12-01T20:07:40.884Z",
-  "review_sha256": "af7ed7e2bb3e48f274798246fa75626acacd9f0027c327a7f589d0255bf34903",
+  "checked_at": "2026-12-15T06:25:36.456Z",
+  "review_sha256": "8823bf76c550b2cefb9deff7dfa0cfdf5ac3635771c490ccd3b139c026c57ef9",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "missing_source_specific_title_concept",
     "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
@@ -28,7 +34,7 @@
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 3,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

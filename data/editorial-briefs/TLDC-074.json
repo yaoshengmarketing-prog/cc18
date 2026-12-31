@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "id": "TLDC-074",
+  "generated_at": "2026-12-27T04:45:29.370Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/TLDC-074.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "青年專門男士水療",
+    "premise": "作品以「青年專門男士水療」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「青年專門男士水療」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "青年專門男士水療",
+      "裏選項施術3角度"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "本作除了男士水療題材，還有哪些可核對的選片線索？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=grFxDtGQeaK&cat=19",
+      "supports": "來源檔保留作品標題、日期、標籤與宣傳簡介；本次未開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方資料快照記錄發售日、配信開始日、配信版片長、片商、導演、系列與標籤／レーベル。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1tldc00074",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "從水療服務設定與校園風格服裝宣傳，辨認本作的選片重點。",
+    "分開核對官方日期、來源檔日期與配信版片長。",
+    "青年專門男士水療的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介比題材標籤多交代了服裝設定，但其中關於拍攝方式與購買急迫性的說法未獲證實；選片可依公開設定與已核對的版本資料判斷。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "青年專門男士水療",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "男士水療的校園風格設定",
+  "display_short_title": "男士水療與服裝設定",
+  "title": "水療題材之外，服裝設定能回答什麼選片問題",
+  "seo_title": "TLDC-074｜男士水療與校園風格設定選片評析",
+  "social_title": "TLDC-074 男士水療與服裝設定｜公開資料選片評析",
+  "short_review": "TLDC-074 的來源簡介以男士水療服務與校園風格服裝作為主要設定。官方已核對配信版資料；演員署名、官方章節表與評價尚無紀錄。",
+  "editorial_angle": "把來源簡介中的具體服裝設定與未經證實的宣傳主張分開，讓讀者依可核對資料選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述男士水療服務，並宣稱服裝為真品、校徽已拆除。",
+      "supports": "可說明服裝是本作的宣傳重點；不能據此確認穿著者身分或拍攝方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列片商 BOTAN、導演二代目モヒカル組、系列「ハメハメ/青」及配信版 78 分鐘。",
+      "supports": "可交代官方署名與版本資料，不能推定系列情節或影片呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方發售日及配信開始日均為 2027 年 1 月 1 日；來源檔日期為 2026 年 12 月 15 日。",
+      "supports": "三項日期須分別標明類型，來源檔日期類型尚未核實。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源文案中的拍攝方式、回收風險或催促購買說法當成已證實事件。",
+    "不推定演員身分、年齡、影片內容、前後作或評價。",
+    "封面與同版本官方樣品圖的對照尚無紀錄，不評論封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "想依男士水療與校園風格服裝設定選片，可參考來源簡介；若需要確認拍攝方式、章節或口碑，現有資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以男士水療服務及校園風格服裝作為設定。",
+      "官方資料列有導演與系列，但官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想找男士水療服務題材，並在選片前核對服裝設定與配信版資料的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "必須先確認拍攝方式、官方章節或讀者評價才決定的讀者；這些資訊尚無紀錄。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "來源簡介比題材標籤多提供了什麼設定？",
+      "官方日期與來源檔日期有何不同？",
+      "目前有哪些正版連結與評價資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "水療標籤之外的設定",
+      "body": "TLDC-074 的來源標籤列有男士水療題材，來源簡介則進一步把服務時的校園風格服裝放在宣傳中心，並宣稱服裝上的校徽已拆除。這回答了選片時的一個具體問題：若只看題材標籤，讀者無法知道服裝是文案著重的設定。來源文案另以拍攝方式、回收風險及立即購買催促讀者；這些說法尚無可核對材料支持，不宜當成真實事件或品質判斷。官方簡介尚無紀錄，因此目前只能依來源簡介說明設定，不能推寫影片如何呈現。"
+    },
+    {
+      "heading": "身分、系列與版本資料",
+      "body": "本作番號為 TLDC-074。已核對的官方資料列片商 BOTAN、導演二代目モヒカル組、系列「ハメハメ/青」，標籤／レーベル為「素人ハメハメ」，FANZA 品番為 1tldc00074。官方演員署名及可核准的繁中顯示名尚無紀錄，因此不補人物名稱；女優官方 X 也尚無紀錄。官方資料與本站已發布頁尚無足夠依據指定同系列前作或後作。官方章節表尚無紀錄，不能按標題中的角度字樣推定影片分段。\n\nFANZA 已核對資料列官方發售日為 2027 年 1 月 1 日、官方配信開始日亦為 2027 年 1 月 1 日。本站來源檔日期是 2026 年 12 月 15 日；來源檔日期類型尚未核實，不能把它改稱官方發售日或配信開始日。FANZA 記錄的配信版片長為 78 分鐘。DVD、Blu-ray 及既有官方頁資料的版本片長尚無紀錄，無從比較版本差異。"
+    },
+    {
+      "heading": "怎麼選，以及目前無法比較什麼",
+      "body": "偏好男士水療服務題材，且想先看服裝設定的讀者，可用來源簡介判斷本作是否符合需求。若選片必須先確認拍攝方式、官方章節或其他觀眾的評價，現有資料不足。本站目前沒有其他已發布的同演員評析頁；官方演員署名尚無紀錄，也無法據此建立同演員比較。已提供的材料沒有可核對的同系列或同片商作品設定，因此不硬湊前後作或品質比較。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "目前提供的正版入口是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1tldc00074)。[本站來源頁](https://cc18.tv/player.php?uuid=grFxDtGQeaK&cat=19)用於核對來源檔，不是片商官網；片商作品頁與 FANZA DVD 商品連結尚無紀錄。FANZA 評價分數與評論尚無紀錄，不能據此判斷口碑。\n\n官方日期、配信版片長、片商、導演、系列及標籤／レーベル取自已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；設定與來源檔日期取自本站保留的來源快照。官方資料核對日為 2026 年 12 月 27 日。本次沒有觀看影片內容；封面與同版本官方樣品圖的對照尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有兩個日期？\n\n官方發售日與官方配信開始日同為 2027 年 1 月 1 日，分別是兩種官方日期。本站來源檔另記 2026 年 12 月 15 日，來源檔日期類型尚未核實，三項應分開看。\n\n### 有其他版本片長可以對照嗎？\n\n目前僅有配信版 78 分鐘的紀錄。DVD、Blu-ray 及既有官方頁資料的版本片長尚無紀錄，無法說明版本間是否相差時間。\n\n### 有同演員作品、章節或評價可參考嗎？\n\n本站目前沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論也尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "d3345b03360f9732091505b4ed6c0a8be9e78acfc7ec7bba7c753ab46b6918a2",
+    "response_sha256": "bb05720dcdb2020841313eda211d22075fc3bb148097efcd8c9662661f5fa096",
+    "research_input_sha256": "1232d88a3c4e38a1cdf95438f82dc7b27f85817071251fa3fa349de179f02c0e",
+    "official_facts_sha256": "9d3104869ef7bee22e7ed6a2944ef376500791c5c8b66cab6b9da8d7cdeffca1",
+    "official_listings_sha256": "906d6d751c0eb807dba14c635706bec6badf6caffe405d8a86441607b70e32d3",
+    "related_source_ids": []
+  }
+}

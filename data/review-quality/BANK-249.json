@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "BANK-249",
+  "review_sha256": "1981947780778408bb8cef9bcd54bf4fcdf7fd9503e213cd037d6fc0a8b8f65c",
+  "selected_thesis": "本作的可辨識之處是兩名女性同行的溫泉旅館設定，以及文案中帶有拒絕語句的年長男性互動；這些設定比單看溫泉標籤更能幫助讀者取捨。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "惡作劇溫泉旅行",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "惡作劇溫泉旅行",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "以雙人同行、旅館場景及文案中的關係界線作選片判斷，並分清官方日期與配信版紀錄。",
+    "source_keywords": [
+      "惡作劇溫泉旅行",
+      "美少女設定",
+      "學生設定",
+      "溫泉場景"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述兩名女性同行、溫泉旅館及年長男性互動，並含拒絕語句。",
+      "supports": "可說明本作的人物與場景前提，以及讀者對關係設定的取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對官方發售日與官方配信開始日；本站另有日期原值。",
+      "supports": "三項日期須按各自類型分列，不能把來源檔日期改稱官方配信開始日。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 記錄配信版片長為 180 分鐘。",
+      "supports": "片長只可標為配信版；其他版本尚無紀錄。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演竹ちゃん及系列イタズラ温泉旅行；本站同演員已發布評析掃描結果為空。",
+      "supports": "可交代官方署名與站內比較範圍，不能推定前後作或演員身分。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與經歷尚無紀錄，未從來源標題推定身分。",
+    "未將來源簡介的宣傳語句當作實際演出、同意狀態或成片品質的證據。",
+    "未推定同系列前後作、官方章節、DVD 版資料或 FANZA 評價。",
+    "本次沒有觀看影片內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-16T16:00:00.000Z"
+}

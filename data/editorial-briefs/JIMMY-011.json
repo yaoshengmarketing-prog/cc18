@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "id": "JIMMY-011",
+  "generated_at": "2026-12-15T23:46:34.981Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/JIMMY-011.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "分手代理屋",
+    "premise": "作品以「分手代理屋」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「分手代理屋」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "分手代理屋",
+      "這世上的男人全是笨蛋",
+      "只要稍微誘惑一下就會勃起",
+      "讓我的業績大漲",
+      "青嶋奈月"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "這部作品的「分手代理」設定，和一般以戀人相處為起點的故事有何不同？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=3RUVBuIsru&cat=19",
+      "supports": "已核對的來源檔簡介將主角設定為以誘惑客戶、揭露藉口並促成分手為業的人；本次未重新開啟來源頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、配信開始日、配信版片長、演員署名、片商與廠牌；核對日為 2026-12-16。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1jimmy00011",
+      "supports": "已核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "以分手代理的職業目的，辨認本作與戀人相處題材的差別。",
+    "釐清來源檔日期與官方發售、配信日期各自代表什麼。",
+    "分手代理屋的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片關鍵是分手代理人以促成他人分手為目的，將誘惑與揭露藉口當成工作手段；公開資料不足以判斷實際演出或敘事節奏。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "青嶋なづき",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "分手代理屋",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "青嶋なづき｜分手代理人的業績與陷阱",
+  "display_short_title": "分手代理人的業績與陷阱",
+  "title": "從分手代理的工作目的看這部作品",
+  "seo_title": "JIMMY-011 青嶋なづき｜分手代理人設定選片評析",
+  "social_title": "JIMMY-011｜青嶋なづき與分手代理人的工作設定",
+  "short_review": "來源簡介把青嶋なづき演出的角色放在「分手代理人」位置：她將誘惑、揭露藉口與促成分手連成自己的生意。適合想按明確的職業目的與關係衝突挑片的讀者；若想找以維繫戀人關係為主的設定，這部公開文案指向的方向不同。",
+  "editorial_angle": "以分手代理人的工作目的解讀公開設定，並分清來源檔日期與官方配信資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介以代理分手、引人落入陷阱及聽取藉口作為角色的營業方式。",
+      "supports": "本作的關係衝突由促成分手的職業目的推動，適合用這個前提選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-10-22，配信版片長為 119 分鐘。",
+      "supports": "官方日期、版本片長須與來源檔原值分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的站內掃描結果沒有其他青嶋なづき已發布評析。",
+      "supports": "目前無法用本站同演員作品作具體對照，也不能補列未核對的番號。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "沒有將來源檔日期推定為發售日或配信開始日。",
+    "沒有補寫導演、前後作、其他版本片長、官方評分或影片章節。",
+    "沒有根據宣傳文案評斷成片品質，也沒有描述未觀看的畫面、聲音或台詞。"
+  ],
+  "decision_guide": {
+    "thesis": "想看以拆散關係為工作目標的角色設定，可從本作查起；公開資料無法回答實際呈現方式。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介由分手代理人的自述交代工作目的與她對客戶的看法。",
+      "角色希望引出藉口並促成分手，這是選片時可辨認的關係衝突。",
+      "FANZA 已提供配信版的日期與片長，其他版本的片長尚無紀錄。"
+    ],
+    "audience_for": [
+      "想看主角有明確職業目的，且故事前提圍繞促成他人分手的讀者。",
+      "選片時在意來源日期與官方配信資料差異的讀者。"
+    ],
+    "audience_not_for": [
+      "想找以維繫既有戀人關係為主要目標的讀者；本作簡介的主角以促成分手為業。",
+      "必須先有官方評分、章節表或其他已核對同演員評析才能決定的讀者；目前尚無這些紀錄。"
+    ],
+    "questions_answered": [
+      "分手代理的工作目的是什麼？",
+      "來源檔日期與官方發售、配信日期有何差別？",
+      "目前有哪些版本、評價與站內同演員資料可查？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "分手代理人把什麼當成工作",
+      "body": "JIMMY-011 由青嶋なづき演出，官方日文署名同為青嶋なづき；已核對資料沒有核准的繁中顯示名，因此本文沿用人物關係中的原名。來源檔的中文標題與簡介把她設定為分手代理人：角色認為人人都有秘密，會利用誘惑讓客戶陷入困境，並期待在揭露真相後聽見對方辯解，最後替委託人促成分手。這些是公開文案對角色與工作的描述，不是對演員本人經歷的敘述。廠牌資料列為 JIMMY SCANDAL，片商列為ジミースキャンダル。"
+    },
+    {
+      "heading": "這個設定如何影響選片",
+      "body": "寫作前要回答的問題是：本作的「分手代理」與以戀人相處為起點的故事有何不同？可核對的答案在角色目標。來源簡介中的主角要介入別人的關係，藉由設局與揭露藉口達成分手；戀人能否繼續相處並不是她宣稱的工作目的。想看職業目的與關係衝突直接相連的讀者，可以據此辨認本作。若想找以修復或維持伴侶關係為主的前提，這份簡介提供的是相反方向。這是對公開設定的取捨，不能據此推斷成片的情節密度、演出或品質。來源標籤只有畫質資訊，無法補足更多人物關係；官方章節表尚無紀錄，因此也不能把文案拆成影片段落。"
+    },
+    {
+      "heading": "日期、版本與關聯作品",
+      "body": "本站來源檔保留的日期為 2026-09-22，來源檔日期類型尚未核實。FANZA 公開前端資料另列官方發售日為 2026-10-22、官方配信開始日為 2026-10-22；兩項官方日期即使同日，也各有自己的類型，不能拿來改寫來源檔日期。配信版片長為 119 分鐘；DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄。官方頁未列系列，導演尚無紀錄；可核對的前作與後作也尚無紀錄。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，因此沒有可供比較的站內作品連結，也不能憑番號或相似題材指定前後作。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "本次可提供的正版商品外連是 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1jimmy00011)，其配信版片長為 119 分鐘。已提供資料沒有廠牌作品頁或 FANZA DVD 商品連結，故這兩項尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=3RUVBuIsru&cat=19)僅供對照來源檔，並非片商官網；本次未重新開啟該頁。官方欄位來自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及上述配信版商品資料，核對日為 2026-12-16。FANZA 評價分數與評論尚無紀錄，女優官方 X 尚無紀錄。本次沒有觀看影片內容，以上判斷限於已核對的官方資料與來源檔簡介。"
+    },
+    {
+      "heading": "選片常見問題",
+      "body": "**為何來源檔日期比官方日期早？** 來源檔記為 2026-09-22，但日期類型尚未核實；官方發售日和官方配信開始日各為 2026-10-22，現有資料不能解釋兩者差距的原因。\n\n**可以用本站其他青嶋なづき作品比較嗎？** 目前本站沒有其他已發布的同演員評析頁。若要選片，現階段只能先看本作已公開的分手代理設定，不能虛構同演員對照。\n\n**有官方評價或章節可參考嗎？** FANZA 分數、評論與官方章節表均尚無紀錄。公開簡介能說明角色目標，不能回答影片如何分段或實際呈現。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "08cfa898dccc8828b7f995c6b7ef9b387dcdbbda32f8307e7891148d91a9003b",
+    "response_sha256": "f8001abe3e30ec078c6a97237a3784317c9d9dffe6da4b158e9f9e59641f516d",
+    "research_input_sha256": "b4ac39047b26c98f9104e5b69d4fa44cfaa3157d41211983e5ab91968017db9e",
+    "official_facts_sha256": "c78e56dd8f74c9116a7ea9c4dfa5a0068e9d9b083870637e9d9a69299872823e",
+    "official_listings_sha256": "a8513475e9a5330048bf617ee36697b2d910115430b3b264244c25aee3c0a489",
+    "related_source_ids": []
+  }
+}

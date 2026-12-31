@@ -13,6 +13,7 @@ import {pathToFileURL} from 'node:url';
 import * as cheerio from 'cheerio';
 import {validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
 import {factsAlignWithSiteWork} from '../../src/lib/official-facts-match.mjs';
+import {retainOfficialReleaseHistory} from '../../src/lib/official-release-history.mjs';
 import {autoExclusionDecision} from './lib/selection-gate.mjs';
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
@@ -585,6 +586,13 @@ async function main() {
     const studio = studioKey ? STUDIOS[studioKey] : null;
     const cache = await loadHtmlCache(cacheDir, id);
     const fanzaOnlyCache = cache?.fanza?.html ? cache.fanza : null;
+    const existingPath = `data/official-facts/${id}.json`;
+    let existing = null;
+    try { existing = JSON.parse(await readFile(existingPath, 'utf8')); }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+    const save = async (record) => {
+      if (write) await writeFile(existingPath, `${JSON.stringify(retainOfficialReleaseHistory(existing, record), null, 2)}\n`);
+    };
     if (!studio) {
       if (fanzaOnlyCache) {
         const parsedFanza = parseOfficialPage({template: 'fanza'}, fanzaOnlyCache.html);
@@ -599,7 +607,7 @@ async function main() {
             const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
             if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
             validateOfficialFacts(merged, id);
-            if (write) await writeFile(`data/official-facts/${id}.json`, `${JSON.stringify(merged, null, 2)}\n`);
+            await save(merged);
             report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja, fetch_status: merged.fetch_status, sources: merged.sources.map((s) => s.label)});
             continue;
           }
@@ -618,9 +626,6 @@ async function main() {
       fetchStatus = fetched.status;
       finalUrl = fetched.finalUrl || url;
     }
-    const existingPath = `data/official-facts/${id}.json`;
-    let existing = null;
-    try { existing = JSON.parse(await readFile(existingPath, 'utf8')); } catch { /* none */ }
     const keepExistingReadable = () => existing?.fetch_status === 'read' || (existing && existing.fetch_status !== 'unreadable' && (existing.dates?.length || existing.runtimes?.length));
     const fanzaCache = cache?.fanza?.html ? cache.fanza : null;
 
@@ -645,7 +650,7 @@ async function main() {
           const minor = autoExclusionDecision({title: `${merged.title_ja ?? ''}`, description: ''});
           if (minor.excluded) { report.push({id, status: 'skipped-minor', reason: `official text states a minor/school-age role (${minor.terms.join(',')})`}); continue; }
           validateOfficialFacts(merged, id);
-          if (write) await writeFile(existingPath, `${JSON.stringify(merged, null, 2)}\n`);
+          await save(merged);
           report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja, fetch_status: merged.fetch_status, sources: merged.sources.map((s) => s.label)});
           continue;
         }
@@ -660,7 +665,7 @@ async function main() {
       }
       const facts = unreadableFacts({id, url, label: studio.label, checkedAt, reason});
       validateOfficialFacts(facts, id);
-      if (write) await writeFile(existingPath, `${JSON.stringify(facts, null, 2)}\n`);
+      await save(facts);
       report.push({id, status: write ? 'written-unreadable' : 'unreadable', reason});
       continue;
     }
@@ -677,7 +682,7 @@ async function main() {
         if (merged.fetch_status === 'read' && (merged.dates.length || merged.runtimes.length || merged.title_ja)) {
           if (rejectUnlessAligned(report, id, merged, source)) continue;
           validateOfficialFacts(merged, id);
-          if (write) await writeFile(existingPath, `${JSON.stringify(merged, null, 2)}\n`);
+          await save(merged);
           report.push({id, status: write ? 'written-fanza-fallback' : 'ok-fanza-fallback', pending: merged.pending, title_ja: merged.title_ja});
           continue;
         }
@@ -688,7 +693,7 @@ async function main() {
       }
       const facts = unreadableFacts({id, url: finalUrl, label: studio.label, checkedAt, reason});
       validateOfficialFacts(facts, id);
-      if (write) await writeFile(existingPath, `${JSON.stringify(facts, null, 2)}\n`);
+      await save(facts);
       report.push({id, status: write ? 'written-unreadable' : 'unreadable', reason});
       continue;
     }
@@ -705,7 +710,7 @@ async function main() {
       official_dates: facts.dates.map((d) => `${d.type}:${d.value}`),
     };
     validateOfficialFacts(facts, id);
-    if (write) await writeFile(existingPath, `${JSON.stringify(facts, null, 2)}\n`);
+    await save(facts);
     report.push({id, status: write ? 'written' : 'ok', checks, pending: facts.pending, title_ja: facts.title_ja, fetch_status: facts.fetch_status, url: finalUrl});
   }
   console.log(JSON.stringify(report, null, 2));

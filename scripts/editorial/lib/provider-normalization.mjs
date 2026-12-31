@@ -1,5 +1,8 @@
 const clip = (value, maximum) => String(value ?? '').trim().slice(0, maximum);
 const firstText = (...values) => values.find((value) => typeof value === 'string' && value.trim()) ?? '';
+const arrayOr = (...values) => values.find((value) => Array.isArray(value) && value.length) ?? [];
+const cleanTextEntries = (values) => values.filter((value) =>
+  typeof value === 'string' && value.trim() && !value.includes('[object Object]'));
 
 const internalEditorialTerms = new Map([
   ['creative_seed_brief', '企劃構想資料'],
@@ -197,7 +200,6 @@ function normalizedDecisionGuide(rawGuide, raw, brief, sourceSignals, angleCandi
   const presentation = Array.isArray(guide.presentation) ? guide.presentation
     : typeof guide.presentation === 'string' && guide.presentation.trim() ? [guide.presentation]
       : sourceSignals.map(({value}) => value);
-  const arrayOr = (...values) => values.find((value) => Array.isArray(value) && value.length) ?? [];
   const comparisons = Array.isArray(guide.compare_by_need) ? guide.compare_by_need : [];
   let questions = comparisons.map((item) => typeof item === 'string'
     ? item
@@ -229,7 +231,8 @@ function normalizedDecisionGuide(rawGuide, raw, brief, sourceSignals, angleCandi
     presentation: presentation.map((value) => String(value ?? '').trim()).filter(Boolean).slice(0, 4),
     audience_for: audienceFor.map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
     audience_not_for: audienceNotFor.map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
-    questions_answered: arrayOr(guide.questions_answered, questions).map((value) => clip(value, 120)).filter(Boolean).slice(0, 6),
+    questions_answered: arrayOr(cleanTextEntries(arrayOr(guide.questions_answered)), questions)
+      .map((value) => clip(value, 120)).slice(0, 6),
   };
 }
 
@@ -251,7 +254,7 @@ export function normalizeEditorialResult(raw, {movieId, safePublicSource, safeVi
   }
 
   const highlights = brief.what_to_highlight ?? [];
-  const angleCandidates = [...(raw.angle_candidates ?? highlights.slice(0, 3))];
+  const angleCandidates = cleanTextEntries(arrayOr(raw.angle_candidates, highlights.slice(0, 3)));
   while (angleCandidates.length < 3) {
     const signal = sourceSignals[angleCandidates.length % sourceSignals.length]?.value ?? movieId;
     angleCandidates.push(`${signal}的企劃呈現與觀看取向`);

@@ -76,4 +76,4 @@ FANZA 公開前端資料列官方發售日為 2026 年 11 月 13 日、官方配
 
 ### 資料出處
 
-官方日期、配信版資料、片商、導演與系列欄狀態取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及其[配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1324skmj00809)，本次核對日為 2026 年 12 月 10 日。情境、來源檔日期與標籤依本站保存的[來源頁資料](https://cc18.tv/player.php?uuid=nYYMZ8zjJ4z&cat=19)整理；來源頁本次未重新開啟。本次沒有觀看影片內容。
+官方日期、配信版資料、片商、導演與系列欄狀態取自 [FANZA 配信商品頁（供對照公開前端資料）](https://video.dmm.co.jp/av/content/?id=h_1324skmj00809)及其[配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1324skmj00809)，本次核對日為 2026 年 12 月 10 日。情境、來源檔日期與標籤依本站保存的[來源頁資料](https://cc18.tv/player.php?uuid=nYYMZ8zjJ4z&cat=19)整理；來源頁本次未重新開啟。本次沒有觀看影片內容。

@@ -1,24 +1,108 @@
 {
   "schema_version": 1,
   "id": "PRED-894",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-13",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "エレガンス",
+    "source_url": "https://premium-beauty.com/works/detail/PRED894",
+    "checked_at": "2026-12-13",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=pred00894",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-13",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "PREMIUM 官方作品頁",
+      "url": "https://premium-beauty.com/works/detail/PRED894",
+      "checked_at": "2026-12-13",
+      "opened": true
+    },
+    {
+      "label": "PREMIUM 官方女優頁",
+      "url": "https://premium-beauty.com/actress/detail/849127",
+      "checked_at": "2026-12-13",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=pred894/",
+      "checked_at": "2026-12-13",
+      "opened": false,
+      "listed_on": "https://premium-beauty.com/works/detail/PRED894",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=8ukU5aD5bfM&cat=19",
+      "checked_at": "2026-12-13",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "pred00894",
-    "distribution_start": "2026-09-11",
-    "official_release": "2026-09-15",
-    "minutes": 125,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=pred00894",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-13"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-13"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "HALT-093",
+      "title": "HALT-093 日向由奈｜讓體質冰冷：以角色變化撐起企劃辨識度",
+      "path": "/works/halt-093/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "MKON-148",
+      "title": "MKON-148｜妹妹與朋友把哥哥當作懲罰對象",
+      "path": "/works/mkon-148/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "NSODN-023",
+      "title": "NSODN-023 久和原聖羅等｜三姊妹的生計困境選片評析",
+      "path": "/works/nsodn-023/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "TANF-046",
+      "title": "偶像夢如何成為誘騙的切入點",
+      "path": "/works/tanf-046/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "URKK-124",
+      "title": "URKK-124 倉木詩織、山下紗和、日向由奈、桜ゆの｜後宮設定下的展示型企劃判斷",
+      "path": "/works/urkk-124/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "URMT-009",
+      "title": "五天的約定如何區分同演員的兄妹題材",
+      "path": "/works/urmt-009/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-13"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-13"
   }
 }

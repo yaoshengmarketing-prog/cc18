@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "RKI-771",
+  "checked_at": "2026-12-25",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "ROOKIE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=rki00771",
+    "checked_at": "2026-12-25"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=rki00771",
+      "checked_at": "2026-12-25",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "ROOKIE 官方作品頁",
+      "url": "https://rookie-av.jp/works/detail/rki771",
+      "checked_at": "2026-12-25",
+      "opened": true
+    },
+    {
+      "label": "ROOKIE 官方女優頁",
+      "url": "https://rookie-av.jp/actress/detail/797454",
+      "checked_at": "2026-12-25",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=rki771/",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "listed_on": "https://rookie-av.jp/works/detail/rki771",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=3dVIcK0oB2c&cat=19",
+      "checked_at": "2026-12-25",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-25"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-25"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DSOD-117",
+      "title": "DSOD-117｜瑜伽工作室營業權遭威脅選片評析",
+      "path": "/works/dsod-117/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "DSOD-144",
+      "title": "從客訴到接待手冊，這部該怎麼選？",
+      "path": "/works/dsod-144/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MUCD-372",
+      "title": "從精選輯與單人設定的差別選片",
+      "path": "/works/mucd-372/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "MUKA-011",
+      "title": "從制服造型挑片，還是從人物困境挑片？",
+      "path": "/works/muka-011/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "PPBD-325",
+      "title": "群像姿勢主題，怎麼和九井珠奈緒的角色造型作品選？",
+      "path": "/works/ppbd-325/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-25"
+  }
+}

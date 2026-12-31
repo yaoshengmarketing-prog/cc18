@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "DASS-307",
+  "review_sha256": "4be852d7a5d1f3bb31230608a575029938ecb5dc49c4107a7fc0ae6b691d3355",
+  "selected_thesis": "本作的選片關鍵是公開設定中的扶養制度：經濟援助附帶生活管理，與 DASS-832 以工作名義推動的非自願情境不同。",
+  "title_basis": {
+    "performer": "五日市芽依",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "五日市芽依",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "美少女寵物合法化",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "五日市芽依",
+    "presentation_feature": "美少女寵物合法化",
+    "editorial_judgment": "從扶養制度的條件出發，說明本作與同演員職場題材的選片差異。",
+    "source_keywords": [
+      "五日市芽依",
+      "美少女寵物合法化",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照描述經濟援助附帶對受援者生活的管理。",
+      "supports": "扶養制度是本作人物權力關係的起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DASS-832 來源快照以成人影像製作現場的工作名義推動非自願情境。",
+      "supports": "兩作可按制度性經濟依賴與職場權力的差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列導演、官方發售日與 DVD 版片長；FANZA 公開資料另列配信開始日與配信版片長。",
+      "supports": "日期類型和版本片長應分別呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片中的鏡位、聲音、演出或實際情節順序。",
+    "未把宣傳設定當成作品品質或演員真實經歷。",
+    "未推定官方系列、前後作、FANZA 評分或章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-19T16:00:00.000Z"
+}

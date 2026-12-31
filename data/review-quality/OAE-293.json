@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "OAE-293",
+  "review_sha256": "73e4d1d8d8ef8b091b5b6e1c69acc98d59add0ae32a4dfbad9b085c4defb48e3",
+  "selected_thesis": "本作公開簡介把夕陽、海景與河北彩花的形象呈現放在中心；若讀者想按明確的人物關係挑片，本站另三部同演員作品提供不同的設定線索。",
+  "title_basis": {
+    "performer": "河北彩花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "河北彩花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "她的真理",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "河北彩花",
+    "presentation_feature": "她的真理",
+    "editorial_judgment": "從公開簡介辨認風景形象企劃，並以同演員作品的人物關係設定說明選片差異。",
+    "source_keywords": [
+      "河北彩花",
+      "她的真理",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介提及日本各地取景，並特別指出夕陽與大海。",
+      "supports": "以風景形象企劃作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列出兩種日期、配信版片長、導演及片商；系列欄未列。",
+      "supports": "分開說明官方版本資料，避免將來源檔日期或片長混作其他版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-371、SNOS-377 與 SNOS-422 的來源摘要分別描述走訪、空服員女友及跨人生場合的告白設定。",
+      "supports": "比較同演員作品時，依具體企劃與人物關係提供不同選擇。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案對美感或作品水準的讚語當成成片品質判斷。",
+    "未推定官方系列、前後作、影片章節或實際觀看感受。",
+    "未補寫尚無紀錄的 FANZA 評分、評論、DVD 資料或廠牌作品頁。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

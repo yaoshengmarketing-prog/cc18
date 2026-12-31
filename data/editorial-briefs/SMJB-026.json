@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "SMJB-026",
+  "generated_at": "2026-12-16T01:46:02.803Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SMJB-026.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "就算被當成奴隸對待",
+    "premise": "作品以「就算被當成奴隸對待」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「就算被當成奴隸對待」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "就算被當成奴隸對待",
+      "過度依賴而超越極限"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [
+      "角色扮演"
+    ],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "這部作品的公開設定聚焦一名女性，還是多名女性面對相似的籌錢困境？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=7ayz_Hysz2V&cat=19",
+      "supports": "已提供的來源檔簡介以支持對象、資金困境和販售自拍影片為主軸，並稱企劃涉及六名女性；本次未開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對摘要記錄官方發售日、官方配信開始日、配信版片長、片商及標籤；核對日為 2026-12-16。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=smjb00026",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "從六名女性共同面對的籌錢設定，辨認作品的選片主軸。",
+    "釐清標題中的單一人物說法與簡介所列六名女性的差別。",
+    "分開核對來源檔日期、官方日期與配信版片長。"
+  ],
+  "selected_thesis": "來源標題以單一人物語氣吸引注意，簡介則稱企劃涉及六名女性；選片時應以支持對象引發的資金困境與依賴關係，判斷自己是否接受這類沉重設定。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "就算被當成奴隸對待",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "theme",
+      "value": "角色扮演",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "SMJB-026｜為支持對象籌錢的六人自拍企劃",
+  "display_short_title": "為支持對象籌錢的自拍企劃",
+  "title": "從一人標題讀到六人設定：這部作品怎麼選",
+  "seo_title": "SMJB-026 選片評析｜為支持對象籌錢的六人設定",
+  "social_title": "SMJB-026｜為支持對象籌錢的六人設定",
+  "short_review": "來源簡介稱，六名女性因對支持對象的依賴與資金壓力而販售自拍影片。這是作品的公開設定，適合能接受依賴與不平等對待題材、想先辨明企劃方向的讀者。",
+  "editorial_angle": "用來源標題與簡介的人數差異，說明本作的六人設定及其選片意義；把依賴與不平等對待視為題材界線。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱企劃涉及六名女性，並以籌錢、販售自拍影片及對支持對象的依賴串起設定。",
+      "supports": "本作可依共同困境辨識，不能只按標題的單一人物語氣理解。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列官方發售日與配信開始日均為 2026-09-22，配信版片長為 282 分鐘。",
+      "supports": "日期須分別標示類型，片長須明確標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料的演員欄為空，官方系列未列；導演、評價分數及章節表尚無紀錄。",
+      "supports": "不能建立同演員或系列作品比較，也不能推論評價與影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未替六名女性補上姓名或個人經歷。",
+    "未把來源文案描述的不平等對待寫成已觀看的演出細節。",
+    "未推測導演、前後作、官方評分或章節安排。",
+    "未把標題中的時間字樣當作已核對的配信版片長。"
+  ],
+  "decision_guide": {
+    "thesis": "想選以支持對象、資金壓力和依賴關係為共同設定的多人企劃，可考慮本作；若會避開不平等對待題材，公開簡介已提供明確界線。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題以單一人物語氣呈現，簡介則稱企劃涉及六名女性。",
+      "公開簡介以籌錢、販售自拍影片及依賴關係串起設定。",
+      "來源標籤列有「合輯、精選」，但官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想看多名人物圍繞相似資金困境的設定，並能接受較沉重依賴題材的讀者。",
+      "選片時想先分清來源標題與簡介各自提供哪些資訊的讀者。"
+    ],
+    "audience_not_for": [
+      "希望先確認單一演員身分，再沿同演員作品挑選的讀者；本次演員姓名尚無紀錄。",
+      "會避開不平等對待與依賴關係題材的讀者。"
+    ],
+    "questions_answered": [
+      "標題像在說一人，簡介為何提到六人？",
+      "相同的官方日期與來源檔日期各代表什麼？",
+      "目前能否查到官方評分或章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "標題的一人語氣，簡介的六人設定",
+      "body": "SMJB-026 由 ROOKIE 推出。寫稿前要回答的問題是：這部作品究竟以一名女性為中心，還是把相似困境放在多名女性身上？來源標題以單一人物語氣描述為支持對象籌錢；來源簡介進一步稱，企劃涉及六名女性販售自拍影片。兩處文字的重點不同：標題突出一種依賴關係，簡介補出了參與人數。想找單一人物姓名或完整個別故事的讀者，目前無法從已核對資料確認；想依「多人面對相似籌錢困境」挑片，簡介提供了較具體的線索。這是公開文案的設定，不能據此判斷成片如何呈現。"
+    },
+    {
+      "heading": "題材取捨與可比較的範圍",
+      "body": "來源簡介把資金壓力、對支持對象的依賴，以及受到粗暴、不平等對待連在一起。這些關係並非中性的應援安排：讀者若想看的是支持對象與支持者之間輕鬆互惠的設定，本作公開文案所寫的困境可能不合需求；若希望先辨認以依賴和籌錢為核心的成人題材，本作的前提則相當明確。來源標籤另列「合輯、精選」，但標籤不能代替官方章節表，也不能證明各段如何安排。目前本站沒有其他已發布的同演員評析頁，演員姓名亦尚無紀錄，因此沒有可核對的同演員作品可供逐部比較。官方系列欄未列；可確認的前作、後作也尚無紀錄。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "已核對的官方資料記錄片商為 ROOKIE，標籤／レーベル為「素人ムクムク/ROOKIE」，FANZA 品番為 smjb00026。演員姓名尚無紀錄，導演尚無紀錄，官方系列欄未列。官方發售日為 2026-09-22；官方配信開始日另記為 2026-09-22。本站來源檔日期也是 2026-09-22，但來源檔日期類型尚未核實，不能因三個日期相同就把它改稱為配信開始日。\n配信版片長為 282 分鐘；[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=smjb00026)可作正版外連。本次提供的資料沒有可列出的片商作品頁或 DVD 商品頁，DVD 版片長尚無紀錄。"
+    },
+    {
+      "heading": "讀者常問的資料問題",
+      "body": "問：來源標題的時間字樣與官方配信資料不同，該看哪個？答：標題字樣不能取代版本資料；選配信版時，以已核對的配信版片長為準。\n問：同一天的三筆日期能合併寫成一個發行日嗎？答：不能。官方發售日、官方配信開始日各有明確類型；來源檔日期類型尚未核實，須保留為另一筆。\n問：已有官方評價或可依章節選片嗎？答：FANZA 評價分數、評論與官方章節表均尚無紀錄，現階段不能據此判斷口碑或分段。"
+    },
+    {
+      "heading": "資料出處與核對範圍",
+      "body": "官方日期、配信版資料、片商與標籤依 2026-12-16 核對的 FANZA 公開前端資料整理；作品設定取自已提供的[本站來源頁](https://cc18.tv/player.php?uuid=7ayz_Hysz2V&cat=19)之來源檔簡介，該頁不是片商官網，本次也未另行開啟。已提供的資料中沒有可用來確認人物姓名或個別經歷的官方人物頁。本次沒有觀看影片內容，因此本文只討論公開設定與已核對的商品資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "7eefee1804df44ab1063d42a276c47a886ffe1ba4754703f9b9f3081899fa74d",
+    "response_sha256": "b555bf638b3d924a5fd153859712cd10d5a094f5f868e807d0fd039d35d3b4e5",
+    "research_input_sha256": "99605cf223386c69423ea5bc380e343558633f4d6ce6c3550e711bad6da541e8",
+    "official_facts_sha256": "fdc55331f48a1aa2f5453eab071749f81c4b368d999eab689899dc383e900f63",
+    "official_listings_sha256": "7559b4b6e2367e13c96751ce3aa150663157c160aac2369794fcf2addb040727",
+    "related_source_ids": []
+  }
+}

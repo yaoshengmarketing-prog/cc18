@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-823",
+  "review_sha256": "befb98dea970571cb099b440df7707f540d91be0b48d9dc4f6ae00c7f6e6be8f",
+  "selected_thesis": "公開題名與來源簡介把保育員身分及授乳情境的成人挑戰放在中心；泛用標籤不足以替代這項具體設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "現役保育員挑戰吸奶手交",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "素人",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "現役保育員挑戰吸奶手交",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較具體的保育員企劃設定與泛用的職業、搭訕標籤，說明哪些選片問題已有答案，哪些仍缺資料。",
+    "source_keywords": [
+      "現役保育員挑戰吸奶手交",
+      "素人企劃",
+      "高畫質",
+      "素人"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "公開日文題名與來源簡介都以保育員身分和授乳情境的挑戰為主軸。",
+      "supports": "本作可按具體職業角色與互動設定辨認，不必只依泛用標籤選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「多種職業」與「搭訕」，未細述保育員企劃的安排。",
+      "supports": "標籤可作輔助分類，具體設定仍應讀題名與簡介。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日皆為 2026 年 12 月 25 日，配信版片長為 151 分鐘。",
+      "supports": "日期須按類型分列，片長須標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演ワントップ，系列欄未列；演員署名、評價與章節表尚無紀錄。",
+      "supports": "可核對製作署名，但不能建立同演員比較、系列順序或章節與口碑判斷。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把文案中的「現役保育員」當作已核實的人物經歷。",
+    "未推測演員姓名、系列前後作、影片章節或觀看感受。",
+    "未推論封面與影片內容的相似程度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

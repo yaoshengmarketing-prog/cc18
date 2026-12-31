@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-441",
+  "review_sha256": "97fd14da987407cf150e500fd50ded271337e9a93b3cea1520176b1197bb1a0d",
+  "selected_thesis": "本作以電車上的陌生人和逐步升高的非自願情境為公開設定；本站另三部白石透羽評析則圍繞偶像與粉絲、形象企劃或製作人關係，選片時應先看自己是否接受這種人物關係與題材。",
+  "title_basis": {
+    "performer": "白石透羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白石透羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "屁股被揉捏",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "無法忘懷初次被玩弄快感沉溺在電車痴漢的女學生末路",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白石透羽",
+    "presentation_feature": "屁股被揉捏",
+    "editorial_judgment": "以人物關係和非自願情境作選片判斷，並釐清配信、DVD 與來源檔各自記錄的資料。",
+    "source_keywords": [
+      "白石透羽",
+      "屁股被揉捏",
+      "無法忘懷初次被玩弄快感沉溺在電車痴漢的女學生末路",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品資料",
+      "supports": "官方發售日為 2026-12-08，DVD 版片長為 120 分鐘；導演署名ラムチョップ，系列欄有正式名稱，演員日文署名為白石透羽。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026-12-04，配信版片長為 119 分鐘，廠牌記錄為 S1 NO.1 STYLE。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔與同演員作品簡介",
+      "supports": "本作設定圍繞電車上的陌生人與非自願情境；SNOS-290、SNOS-330、SNOS-407 的公開設定各有不同選片重點。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未從系列名稱或番號推定前作、後作或官方章節。",
+    "未推論影片品質、實際演出、畫面、聲音或台詞。",
+    "未補造 FANZA 評分、評論或女優官方 X。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

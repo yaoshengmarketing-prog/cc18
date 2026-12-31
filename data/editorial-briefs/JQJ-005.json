@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "JQJ-005",
+  "generated_at": "2026-12-14T12:48:33.773Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/JQJ-005.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "風間由美30週年企劃開幕",
+    "premise": "作品以「風間由美30週年企劃開幕」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「風間由美30週年企劃開幕」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "風間由美30週年企劃開幕",
+      "被青森的海風擁抱",
+      "JQJ-005-LTX"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由風間由美演出，JQJ-005 與本站的 JUR-850 各以什麼情境作為選片起點？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=lVnENjAlXe3&cat=19",
+      "supports": "JQJ-005 來源檔的標題、青森雙人旅行設定及來源檔日期；本次使用已提供的來源快照，未重新開啟頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=oJcNVV82cq&cat=19",
+      "supports": "JUR-850 來源快照中的女上司、部下與健身房設定；本次未重新開啟頁面。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "寫稿前已核對的官方發售日、配信開始日、配信版片長、導演、片商、演員日文署名及系列狀態。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=jqj00005",
+      "supports": "已提供的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "以青森雙人旅行對照 JUR-850 的職場與健身房人物關係。",
+    "釐清官方發售日、配信開始日與來源檔日期的不同性質。",
+    "風間由美30週年企劃開幕的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以青森雙人旅行作為公開設定的主軸；想看風間由美的職場上下級故事，本站的 JUR-850 有更明確的對應情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "風間由美",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "風間由美30週年企劃開幕",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "JQJ-005｜風間由美的青森雙人旅行企劃",
+  "display_short_title": "風間由美的青森雙人旅行",
+  "title": "青森旅行與職場故事，怎麼選？",
+  "seo_title": "JQJ-005 風間由美｜青森雙人旅行企劃選片評析",
+  "social_title": "風間由美的青森雙人旅行企劃",
+  "short_review": "來源簡介以青森海邊的雙人旅行為起點，並以「30 週年企劃」包裝本作。若想按人物關係選片，它與風間由美另一部職場題材作品 JUR-850 的差別，比宣傳形容詞更有參考價值。",
+  "editorial_angle": "比較同演員作品的情境起點：青森雙人旅行與女上司、部下的健身房故事。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "JQJ-005 來源檔簡介設定為風間由美與另一人在青森的雙人旅行。",
+      "supports": "本作的旅行題材與選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "JUR-850 來源快照設定為女上司與部下一起去健身房，並牽涉工作關係。",
+      "supports": "兩部同演員作品在人物關係與場景上的具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開資料分別列出官方發售日、配信開始日及配信版片長。",
+      "supports": "版本與日期類型分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站已發布評析清單列有 JUR-850。",
+      "supports": "同演員站內評析的內部連結。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將「30 週年企劃」推論為已核實的演員出道年資。",
+    "未推論實際畫面、台詞、聲音、演出表現或影片分段。",
+    "未把 JUR-850 稱為本作的前作或同系列作品。",
+    "未補寫 DVD 片長、FANZA 評分或評論。"
+  ],
+  "decision_guide": {
+    "thesis": "想按旅行中的雙人關係挑片，可先看本作；想找職場上下級與健身房情境，可比較 JUR-850。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以青森海邊的雙人旅行作為本作設定。",
+      "JUR-850 的來源簡介以女上司、部下及健身房作為故事起點。",
+      "官方系列欄未列，兩部只能按同演員及公開設定比較。"
+    ],
+    "audience_for": [
+      "想看風間由美作品中以旅行與雙人約會為前提的讀者。",
+      "想先比較同演員作品的人物關係，再決定選片方向的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找女上司與部下之間職場關係的讀者；本站 JUR-850 更貼近這項設定。",
+      "需要官方章節表或既有觀眾評分才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作和 JUR-850 的公開設定差在哪裡？",
+      "三個日期各代表什麼？",
+      "目前能核對哪個版本的片長與評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部以什麼設定吸引讀者",
+      "body": "JQJ-005 由風間由美演出，FANZA 官方日文署名為風間ゆみ；片商資料列為マドンナ，廠牌標為 Madonna。官方日文題名與本站來源簡介都指向青森旅行，來源簡介具體描寫一場只有兩人的私密旅行，以海邊相處及關係逐漸親近作為宣傳起點。「30 週年企劃」是題名與文案的說法，本文不據此推算演員年資。本次已核對的官方欄位未附官方簡介全文，官方簡介尚無紀錄；上述情境解讀以來源檔簡介為準。官方章節表尚無紀錄，因此不能把文案寫成影片分段。"
+    },
+    {
+      "heading": "同樣由風間由美演出，差別在哪裡",
+      "body": "本站已發布的[JUR-850 評析](/works/jur-850/)提供一個具體對照。該作來源簡介把風間由美放在女上司與部下的職場關係裡，兩人因健身房安排而增加接觸；JQJ-005 的來源簡介則從青森雙人旅行開始，沒有以職務關係推動設定。想找離開日常工作場景、以旅行為前提的作品，本作較貼題；想看上下級關係如何連到健身房情境，可先讀 JUR-850。這是公開設定的差異，不能據此判斷哪部成片較好。本站目前提供的同演員已發布評析對照為 JUR-850；兩部的官方前後作關係尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 公開資料列本作官方發售日為 2026-12-08、官方配信開始日為 2026-12-04。本站來源檔日期另記為 2026-12-09；來源檔日期類型尚未核實，不能改稱發售日或配信開始日。FANZA 品番為 jqj00005，導演列豆沢豆太郎；官方系列欄未列，不能由企劃名稱或相近番號建立系列關係。DVD 版與 Blu-ray 版片長尚無紀錄，也沒有已核對的前後作資料。配信版片長為 138 分鐘，見[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=jqj00005)。"
+    },
+    {
+      "heading": "適合誰，哪些問題仍答不了",
+      "body": "若選片時重視青森旅行、雙人相處與約會式前提，本作的來源簡介提供了明確線索；若更想看職場上下級和健身房設定，JUR-850 的公開簡介較直接。本作不適合必須先確認章節安排才決定的讀者，因為官方章節表尚無紀錄。FANZA 評價分數及評論亦尚無紀錄，不能把宣傳文字當成口碑。公開資料也不足以判斷實際故事密度或節奏。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期為何不同？答：2026-12-08 是官方發售日，2026-12-04 是官方配信開始日，2026-12-09 是本站來源檔日期；來源檔日期類型尚未核實。問：片長可拿來比較版本嗎？答：目前只有配信版片長有紀錄，DVD 版與 Blu-ray 版片長尚無紀錄，無法計算版本差距。問：有觀眾評價或章節資訊嗎？答：FANZA 分數、評論與官方章節表均尚無紀錄。"
+    },
+    {
+      "heading": "資料出處與核對範圍",
+      "body": "官方發售、配信、片長、演員署名、片商、導演與系列欄位，依 2026-12-14 已核對的[FANZA 公開資料](https://api.video.dmm.co.jp/graphql)及配信版商品資料整理。青森旅行設定與來源檔日期取自本站提供的[來源頁快照](https://cc18.tv/player.php?uuid=lVnENjAlXe3&cat=19)；該連結供核對來源檔，並非片商官網。本次提供的正版商品外連只有 FANZA 配信版；片商作品頁網址與 FANZA DVD 商品頁均尚無紀錄。女優官方 X 尚無紀錄。本次沒有觀看影片內容，文中的選片判斷只根據上述公開資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6d016cef7e274f5bf3f9aa785edadc8c800bba80f3f7b1fd1aa0fb84a0d6acb0",
+    "response_sha256": "e8216d896772cf841394878c79ded73e8ae0be145a96d40c3a681ca81bd56cf3",
+    "research_input_sha256": "04af7ba3e8a88e609b3668099bb1b5d1cb77a4753bd045c0995df2d5d4533e2b",
+    "official_facts_sha256": "33e189fd7c9b4782059e64b415059d80e4e2bd00cc325a963ab7e67d8cc72c52",
+    "official_listings_sha256": "e2b90f9591ed08397d123ecc46933234cee6f35bfccf3c0bac635950f0269412",
+    "related_source_ids": [
+      "JUR-850"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-892",
+  "review_sha256": "6fc4b60fec62fd450edd769f86a2d0f9675c82603020fd63c385aebc8bc1ade5",
+  "selected_thesis": "本作公開簡介以圖書室的意外接觸開啟同班人物的互動，適合想按校園風格與邂逅前提挑片的讀者；MIDA-856 偏向泡泡浴服務場景，MIDA-781 則以家庭角色關係與角色扮演作為入口。",
+  "title_basis": {
+    "performer": "奥井千晴",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "奥井千晴",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只給我看的胸部",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "奥井千晴",
+    "presentation_feature": "只給我看的胸部",
+    "editorial_judgment": "以人物相識的場景與關係前提，區分奥井千晴三部本站已發布作品。",
+    "source_keywords": [
+      "奥井千晴",
+      "只給我看的胸部",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源快照記錄圖書室邂逅，以及兩名同班人物之後的互動設定。",
+      "supports": "本作以校園風格與相識前提作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-856 的來源快照以泡泡浴服務場景為重點；MIDA-781 的來源快照以家庭角色關係與角色扮演為前提。",
+      "supports": "三部同演員作品可依場景及人物關係作具體取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列發售日、DVD 版片長與導演；FANZA 公開前端資料列配信開始日及配信版片長。",
+      "supports": "日期類型與片長版本須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不由公開簡介推論實際畫面、表演、聲音或影片節奏。",
+    "不把同演員或相近番號推論為官方系列及前後作。",
+    "不推測 FANZA 評分、評論或影片章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-14T16:00:00.000Z"
+}

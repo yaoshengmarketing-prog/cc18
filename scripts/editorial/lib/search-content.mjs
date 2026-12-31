@@ -126,7 +126,9 @@ export async function writeSearchContent({root, source, sourceRecordText, safeVi
       not_for: (guide.audience_not_for ?? []).map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
     },
     recommendations,
-    questions_answered: (guide.questions_answered ?? []).map((value) => clip(value, 120)).filter(Boolean).slice(0, 6),
+    questions_answered: (guide.questions_answered ?? [])
+      .filter((value) => typeof value === 'string' && !value.includes('[object Object]'))
+      .map((value) => clip(value, 120)).filter(Boolean).slice(0, 6),
   };
   await mkdir(resolve(root, 'data/search-content'), {recursive: true});
   const outputPath = resolve(root, `data/search-content/${source.id}.json`);

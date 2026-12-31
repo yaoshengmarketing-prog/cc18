@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "C-3006",
+  "generated_at": "2026-12-28T08:46:46.884Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/C-3006.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "ほの暗い性と恍惚",
+    "premise": "作品以「ほの暗い性と恍惚」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「ほの暗い性と恍惚」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "ほの暗い性と恍惚",
+      "微暗的性與恍惚",
+      "在昏暗場所沉溺的愉悅",
+      "THE"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "C-3006 能依具體劇情挑選，還是目前只能依系列與題材標示辨認？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、片商、系列與標籤／レーベル；本次核對日為 2026 年 12 月 28 日。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=140c03006",
+      "supports": "核對 FANZA 配信版商品連結與品番；本次核對日為 2026 年 12 月 28 日。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=zZsFkrE8d9U&cat=19",
+      "supports": "本站來源檔所記的標題、日期與標籤；這是來源頁網址，本次未開啟，也不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "以暗處情境與系列精選標示辨認作品，同時釐清尚無法確認的收錄細節。",
+    "分開閱讀官方發售日、配信開始日與本站來源檔日期。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "目前可核對的選片線索是暗處情境與系列精選標示；標題中的［001-003］不足以證明章節安排或各部收錄內容。",
+  "title_signals": [
+    {
+      "type": "series",
+      "value": "ほの暗い性と恍惚",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "微暗的性與恍惚：暗處情境精選",
+  "display_short_title": "暗處情境精選",
+  "title": "從系列標示辨認暗處情境精選",
+  "seo_title": "C-3006 暗處情境精選｜系列標示與配信資料",
+  "social_title": "C-3006｜微暗的性與恍惚系列精選選片資料",
+  "short_review": "本作的公開標題標示暗處情境與 THE BEST［001-003］，來源也將它歸為精選。演員、具體人物關係及官方章節表尚無紀錄，適合先按系列主題篩選，不適合需要逐段內容資料才決定的讀者。",
+  "editorial_angle": "釐清系列精選標示能回答什麼選片問題，以及哪些收錄細節仍無資料可核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 官方資料列出ゴーゴーズ、系列「ほの暗い性と恍惚」及標籤／レーベル「CORE（ゴーゴーズ）」。",
+      "supports": "本作的片商與系列身分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文標題含「薄暗い場所」與「THE BEST［001-003］」；本站來源標籤含「合輯、精選」及「制服」。",
+      "supports": "暗處情境與精選形式是事前可辨認的線索；標題及標籤未提供章節或具體人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2026-09-25、官方配信開始日 2026-12-25、配信版片長 200 分鐘。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-12-25，日期類型尚未核實；演員關係與已發布的同演員評析掃描結果均為空。",
+      "supports": "來源檔日期不能改稱官方配信日期，也無從建立同演員作品比較。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把［001-003］解讀為已核實的三部完整作品或官方章節表。",
+    "不推測演員、導演、前後作及各段實際內容。",
+    "不以宣傳標題或標籤評斷成片品質。"
+  ],
+  "decision_guide": {
+    "thesis": "想按暗處情境與系列精選標示找片，可將本作列入候選；若需知道演員或各段內容，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方標題標示暗處情境與系列精選形式。",
+      "來源標籤列有制服，但未說明它對應哪段內容。",
+      "官方章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "想先依「ほの暗い性と恍惚」系列名稱及暗處情境挑選的讀者。",
+      "接受先核對配信版本資料，再到商品頁確認購買資訊的讀者。"
+    ],
+    "audience_not_for": [
+      "必須先知道演員署名與具體人物關係才選片的讀者；這兩項尚無紀錄。",
+      "想按官方章節或各部收錄清單挑選的讀者；目前沒有可核對的章節表。"
+    ],
+    "questions_answered": [
+      "本作目前有哪些可核對的題材線索？",
+      "三種日期各代表什麼？",
+      "片長、評價與章節資料是否已有紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "系列標示能回答什麼",
+      "body": "C-3006 由ゴーゴーズ推出，官方系列名稱為「ほの暗い性と恍惚」，標籤／レーベル為「CORE（ゴーゴーズ）」。官方日文標題以昏暗場所為情境，並標示 THE BEST［001-003］；本站來源標籤也列有「合輯、精選」。這回答了開篇的選片問題：目前最明確的線索是系列主題與精選形式，而非一段已交代人物關係的故事。來源另列「制服」，可作服裝題材的輔助線索，卻未說明它對應哪段內容。官方詳細簡介、演員署名與人物關係尚無紀錄，不能由標題推定收錄了三部完整作品，也不能把［001-003］寫成影片章節。"
+    },
+    {
+      "heading": "日期與版本資料",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 9 月 25 日，官方配信開始日為 2026 年 12 月 25 日。本站來源檔日期另記 2026 年 12 月 25 日；雖與官方配信開始日同日，來源檔日期類型尚未核實，三項仍須分開閱讀。FANZA 品番為 140c03006。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=140c03006)對應的配信版片長為 200 分鐘。DVD、Blu-ray 與既有官方頁資料記錄的版本片長均尚無紀錄，無法比較版本間的時間差。"
+    },
+    {
+      "heading": "怎麼取捨",
+      "body": "若想找以暗處情境為題、且標示為系列精選的作品，本作有可核對的選片線索；若想先確認特定演員、明確劇情或逐段收錄內容，現有資料尚不能回答。這是公開資訊詳略的差異，不是對影片內容或品質的評斷。目前本站沒有其他已發布的同演員評析頁；本作演員署名也尚無紀錄，無法作同演員的具體設定比較。導演尚無紀錄，官方章節表尚無紀錄；官方資料與本站已發布頁亦尚無可核對的前作或後作。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "本次提供的正版商品連結為上方的 FANZA 配信版商品頁；片商單品作品頁及 FANZA DVD 商品頁網址尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=zZsFkrE8d9U&cat=19)僅供對照來源檔，並非片商官網或正版觀看入口。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑。官方日期、配信版片長、片商、系列與標籤／レーベル取自 FANZA 公開前端資料；本站標題、日期及標籤另按來源檔保留。本次核對日為 2026 年 12 月 28 日，本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 同一天的兩個日期是一回事嗎？\n不是。2026 年 12 月 25 日分別出現在官方配信開始日與本站來源檔日期；來源檔日期類型尚未核實。官方發售日則是 2026 年 9 月 25 日。\n\n### ［001-003］能當作章節或完整收錄清單嗎？\n不能。它是標題的一部分；官方章節表與各部收錄明細尚無紀錄，無法用它預先定位內容。\n\n### 有其他同演員評析或讀者評價可參考嗎？\n目前本站沒有其他已發布的同演員評析頁；本作演員署名尚無紀錄。FANZA 評價分數與評論也尚無紀錄。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "825b43c749c634aa6041a62f2a8aefa54dc6c12cea34fe86e11434f261fc9d7c",
+    "response_sha256": "ace38cc74e4372402d559e4999f4e93a0509efa09a5713c440c7c7f8bdc143db",
+    "research_input_sha256": "4c37bbd780bf7fa5080aa47f910648c2c310a7245cc5f8091cf70caaa6361d06",
+    "official_facts_sha256": "11d2af4255a8f2ec03db9748a22a11a92ac6cf5b7f5468df593dc426f007852d",
+    "official_listings_sha256": "1e4f08ca4b9cc122e4ab806e3825e4f69a6b9d073749788e648eed380d5408ce",
+    "related_source_ids": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "PTS-559",
+  "review_sha256": "bea19db1e15c72c6f5b81e8cdb2fe8c7fd77d6f747cf07178600974b2dd51656",
+  "selected_thesis": "來源簡介的辨識點，是平時只談工作的上司與部下，為十萬日圓賞金參與有明確衣著規則的野球拳；偏好這種遊戲前提的讀者，比單純尋找職場關係的讀者更容易據此選片。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "剪刀咔嚓咔嚓",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "剪刀咔嚓咔嚓",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以職場距離與賞金遊戲規則的差異，說明這部作品適合怎樣的題材偏好；官方版本資料與來源檔日期分開核對。",
+    "source_keywords": [
+      "剪刀咔嚓咔嚓",
+      "素人企劃",
+      "企劃片",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄上司與部下平時只談工作、保持距離，並為十萬日圓賞金參與特殊野球拳。",
+      "supports": "人物關係與遊戲動機是本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄贏家剪掉對方衣服、輸家自行脫衣的規則。",
+      "supports": "可具體區分本作的遊戲設定與一般職場關係題材。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日與配信開始日均為 2026-11-15，配信版片長為 247 分鐘，導演為宇品東。",
+      "supports": "日期類型、版本片長與導演署名。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；本次資料沒有評價分數或章節表，本站掃描結果沒有其他已發布的同演員評析頁。",
+      "supports": "系列、評價、章節及站內比較的資料界線。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、經歷與官方社群帳號尚無紀錄，未由「女職員」設定推定演員身分。",
+    "沒有可核對的同演員、同系列或同片商比較作品，未建立作品間的優劣或前後作關係。",
+    "未把來源簡介的情緒描述當成實際演出或成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

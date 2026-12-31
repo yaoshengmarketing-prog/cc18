@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "ATID-705",
+  "review_sha256": "6b5f389eb3246fe473ff4f77a12f078eb37fadb180a634daf224a27c059caad9",
+  "selected_thesis": "本作公開簡介的辨識點，是女教師主動聯繫秘密帳號對象，見面時才發現對方與自己的職場有關；ADN-413 則從升學憂慮走向下班後遭埋伏。兩者的人物關係與接觸起點不同，不能只按「女教師」題材一起選。",
+  "title_basis": {
+    "performer": "白峰美羽",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白峰美羽",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "快樂三點刺激",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白峰美羽",
+    "presentation_feature": "快樂三點刺激",
+    "editorial_judgment": "以秘密帳號對象的身分揭露為核心，比較同演員女教師作品中不同的接觸起點與人物關係。",
+    "source_keywords": [
+      "白峰美羽",
+      "快樂三點刺激",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介",
+      "supports": "白峰美羽飾演的女教師經營秘密帳號，主動聯繫另一名帳號持有人，見面時發現對方與自己的職場有關。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ADN-413 來源簡介",
+      "supports": "同演員另一部女教師題材從學生升學狀況與教師關切開始，轉為下班後遭埋伏的非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品資料",
+      "supports": "官方發售日為 2026 年 10 月 6 日，DVD 版片長為 140 分鐘，導演署名ビバ☆ゴンゾ，官方系列欄未列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日為 2026 年 10 月 2 日，配信版片長為 137 分鐘；評價分數與評論尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論秘密帳號的相遇在影片中如何拍攝、如何收場，或演員的實際演出表現。",
+    "未將相近的女教師題材認定為官方系列或前後作。",
+    "未由 DVD 與配信版片長差異推論刪修內容。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未編造評價、章節或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

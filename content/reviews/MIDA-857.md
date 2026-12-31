@@ -72,7 +72,7 @@ MIDA-744 的公開簡介從另一個起點展開：七澤美亞演出的年下�
 
 - [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA857)
 - [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00857)
-- FANZA DVD 商品頁：網址由 MOODYZ 官方作品頁的購買連結列出（https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida857/）；本次從台灣網路直接開啟該 DVD 頁時顯示所在地區無法使用，故只保留官網提供的網址，不另引用該頁其他欄位
+- FANZA DVD 商品頁：網址由 MOODYZ 官方作品頁的購買連結列出（[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida857/)）；本次從台灣網路直接開啟該 DVD 頁時顯示所在地區無法使用，故只保留官網提供的網址，不另引用該頁其他欄位
 - [MOODYZ 官方女優頁（七沢みあ）](https://moodyz.com/actress/detail/710895)
 - [本站來源頁](https://cc18.tv/player.php?uuid=pMJwVgJ4k7N&cat=19)，供核對來源檔，不是片商官網
 

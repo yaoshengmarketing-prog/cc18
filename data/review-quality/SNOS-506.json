@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-506",
+  "review_sha256": "c8bba944773d55f73719876b425bd43f5c421e8852a7682018ac7e4edfaf2bce",
+  "selected_thesis": "本作從退休前主管與成年部下一起出差、原訂兩間房卻只以拉門相隔的設定，推進兩人的私下關係；SNOS-471 則以社會人士工作與下班後的反差為主。想按職場人物關係挑片，可先分辨這兩種起點。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "快要退休之際",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "快要退休之際",
+    "editorial_judgment": "用兩部同演員職場題材作品的人物關係差異，回答讀者該如何選片；官方版本資料則分別對照，不以片長差推測內容。",
+    "source_keywords": [
+      "淺野心",
+      "快要退休之際",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記載主管與部下久違地一起出差，原訂兩間房的旅館實際以拉門隔開。",
+      "supports": "本作以兩人出差及住宿安排作為關係轉折的前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-471 的來源簡介以社會人士的工作與下班後反差為設定。",
+      "supports": "兩部作品雖同有職場元素，讀者可按特定主管與部下關係，或工作與私生活反差來選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁列官方發售日、DVD 版片長、導演及演員日文署名；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依各自類型和版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未由片長差推測配信版與 DVD 版的內容差異。",
+    "未把同演員作品稱為官方系列或本作前後作。",
+    "未依宣傳文案推論影片品質、演員表現或實際段落。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未推測封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

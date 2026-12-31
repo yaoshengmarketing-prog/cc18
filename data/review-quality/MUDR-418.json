@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MUDR-418",
+  "review_sha256": "cf6e6542850ecaf7c8ed11c6e54a32c1c14713584dc3c0ed9b1f9b0b493db059",
+  "selected_thesis": "本作的公開簡介以校園風格和多人參與的單一主題為選片線索；想看分篇奇想故事或長裙題材，可轉查巴光莉的其他站內作品。",
+  "title_basis": {
+    "performer": "巴光莉",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "巴光莉",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "無垢白濁",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "巴光莉",
+    "presentation_feature": "無垢白濁",
+    "editorial_judgment": "比較同演員作品的公開設定，並把配信、DVD 與來源檔的日期和片長分清楚。",
+    "source_keywords": [
+      "巴光莉",
+      "無垢白濁",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介與無垢官方日文題名集中描述校園風格及多人參與的主題。",
+      "supports": "本作可按公開主題挑選；不能據此推論成片品質或實際段落安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "STCVS-060 的已提供簡介分別設定三種道具化身報恩故事；SYKH-199 的已提供簡介聚焦人妻長裙。",
+      "supports": "同演員作品在故事形式和題材焦點上有可核對的選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "無垢作品頁列 2026-12-15 官方發售日及 DVD 版 150 分鐘；FANZA 公開前端資料列 2026-12-11 官方配信開始日及配信版 148 分鐘。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔日期為 2026-12-11，日期類型尚未核實；官方頁未列導演及系列。",
+      "supports": "不能將來源檔日期改稱配信開始日，也不能推算導演、系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論演員年齡、個人經歷、實際演出或觀看品質。",
+    "未將公開簡介寫成已觀看的畫面、聲音、台詞或影片分段。",
+    "未依相近品番或題材推定官方系列與前後作。",
+    "未引用未開啟的 FANZA DVD 頁面欄位，也未補造評分與評論。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-12T16:00:00.000Z"
+}

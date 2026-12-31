@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SMJB-026",
+  "review_sha256": "b9f1021319b4aed1f5991b6445569a4d6f7d95cc251e5b9fb3ac502afe87124a",
+  "selected_thesis": "來源標題以單一人物語氣吸引注意，簡介則稱企劃涉及六名女性；選片時應以支持對象引發的資金困境與依賴關係，判斷自己是否接受這類沉重設定。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "就算被當成奴隸對待",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "就算被當成奴隸對待",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "用來源標題與簡介的人數差異，說明本作的六人設定及其選片意義；把依賴與不平等對待視為題材界線。",
+    "source_keywords": [
+      "就算被當成奴隸對待",
+      "素人企劃",
+      "美少女設定",
+      "角色扮演"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱企劃涉及六名女性，並以籌錢、販售自拍影片及對支持對象的依賴串起設定。",
+      "supports": "本作可依共同困境辨識，不能只按標題的單一人物語氣理解。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料列官方發售日與配信開始日均為 2026-09-22，配信版片長為 282 分鐘。",
+      "supports": "日期須分別標示類型，片長須明確標示配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料的演員欄為空，官方系列未列；導演、評價分數及章節表尚無紀錄。",
+      "supports": "不能建立同演員或系列作品比較，也不能推論評價與影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未替六名女性補上姓名或個人經歷。",
+    "未把來源文案描述的不平等對待寫成已觀看的演出細節。",
+    "未推測導演、前後作、官方評分或章節安排。",
+    "未把標題中的時間字樣當作已核對的配信版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-15T16:00:00.000Z"
+}

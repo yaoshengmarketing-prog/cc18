@@ -4,6 +4,7 @@ import {readFile, stat} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {queueStoreFromEnvironment} from '../queue/store.mjs';
 import {excludedIds as editorialExcludedIds, isExcluded} from '../../src/lib/exclusions.mjs';
+import {PUBLISH_FAILURE_RESULT} from '../publish/lib/work-failure.mjs';
 import {alreadyPublishedRequestedIds, isCompletedPublishedWork} from './selection.mjs';
 import {
   assertSingleWorkRequest,
@@ -113,6 +114,7 @@ let restoredAuthorization = null;
 let checkpoint = null;
 let deletedCheckpoint = null;
 let workError = null;
+let publishFailure = null;
 const recordWorkError = (phase, error) => {
   workError ??= {phase, message: String(error?.message ?? error)};
   result = {code: 1, error: workError.message};
@@ -142,7 +144,21 @@ try {
           ...(restoredAuthorization ? {CC18_CANARY_RESTORED_CHECKPOINT: JSON.stringify(restoredAuthorization)} : {}),
         },
         windowsHide: true,
-        stdio: 'inherit',
+        stdio: ['ignore', 'pipe', 'inherit'],
+      });
+      let pending = '';
+      child.stdout.setEncoding('utf8');
+      child.stdout.on('data', (chunk) => {
+        process.stdout.write(chunk);
+        const lines = (pending + chunk).split(/\r?\n/u);
+        pending = lines.pop().slice(-200_000);
+        for (const line of lines) {
+          if (!line.startsWith(PUBLISH_FAILURE_RESULT)) continue;
+          try {
+            const failure = JSON.parse(line.slice(PUBLISH_FAILURE_RESULT.length));
+            if (failure.movie_id === movieId && ['work', 'system'].includes(failure.scope)) publishFailure = failure;
+          } catch {}
+        }
       });
       child.once('error', (error) => resolveRun({code: 1, error: error.message}));
       child.once('close', (code) => resolveRun({code: code ?? 1}));
@@ -184,7 +200,7 @@ emitResult({
   restored_checkpoint: restored,
   saved_checkpoint: checkpoint,
   deleted_checkpoint: deletedCheckpoint,
-  work_error: workError,
+  work_error: workError ?? publishFailure,
   exit_code: result.code,
 });
 if (result.code !== 0) process.exitCode = result.code;

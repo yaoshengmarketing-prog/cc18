@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "SORA-653",
+  "review_sha256": "c405f29bea50498b714da4819c667aaf2ff0ab7c85b2cdbbf4d39448256aaf6b",
+  "selected_thesis": "本作的選片關鍵是豪客因不滿前陪酒女的態度而施加控制的非自願設定；它與同演員作品中的職場同房或既有戀情，是不同的人物關係與題材界線。",
+  "title_basis": {
+    "performer": "北岡果林",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北岡果林",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "強●クスリ漬け",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北岡果林",
+    "presentation_feature": "強●クスリ漬け",
+    "editorial_judgment": "以衝突由誰發起、雙方原本是什麼關係，區分本作與北岡果林的職場題材作品；暴力與非自願設定也是選片前應知道的界線。",
+    "source_keywords": [
+      "北岡果林",
+      "強●クスリ漬け",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介將豪客的不滿、軟禁、藥物與反抗後的暴力連成故事前提。",
+      "supports": "可將本作判讀為以脅迫和控制為核心的非自願題材，並據此說明適合與不適合的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MVSD-628 的來源簡介寫出差同房的前輩與後輩女社員；MKON-121 寫已交往的職場同期及第三人介入。",
+      "supports": "三作的人物原有關係及事件起點不同，可用於具體選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日、配信開始日、配信版片長、導演與系列。",
+      "supports": "可分別標示日期類型與片長版本，不以來源檔日期取代官方欄位。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源檔日期推定為官方配信開始日。",
+    "不推論實際演出、影像呈現、故事節奏或成片品質。",
+    "不以番號或系列名稱推定前作、後作及官方章節。",
+    "不補寫未核對的 DVD、Blu-ray 片長、評分、評論或片商作品頁。",
+    "缺少同版本官方樣品圖，不判斷封面與公開畫面的外觀差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-23T16:00:00.000Z"
+}

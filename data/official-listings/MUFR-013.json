@@ -1,24 +1,101 @@
 {
   "schema_version": 1,
   "id": "MUFR-013",
-  "checked_at": "2026-12-02",
-  "note": "台灣 IP 批次補抓 FANZA 公開前端 API 的配信日與配信片長；核對後寫入 official-facts。不改正文。",
+  "checked_at": "2026-12-18",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "女ともだち。",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=mufr00013",
+    "checked_at": "2026-12-18"
+  },
   "links": [
     {
       "label": "FANZA 配信版商品頁",
       "url": "https://video.dmm.co.jp/av/content/?id=mufr00013",
-      "checked_at": "2026-12-02",
+      "checked_at": "2026-12-18",
       "opened": true,
       "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "無垢 官方作品頁",
+      "url": "https://muku.tv/works/detail/MUFR013",
+      "checked_at": "2026-12-18",
+      "opened": true
+    },
+    {
+      "label": "無垢 官方女優頁",
+      "url": "https://muku.tv/actress/detail/849863",
+      "checked_at": "2026-12-18",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mufr013/",
+      "checked_at": "2026-12-18",
+      "opened": false,
+      "listed_on": "https://muku.tv/works/detail/MUFR013",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=RpjgCLKt62&cat=19",
+      "checked_at": "2026-12-18",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
     }
   ],
-  "fanza_delivery": {
-    "cid": "mufr00013",
-    "distribution_start": "2026-11-13",
-    "official_release": "2026-11-17",
-    "minutes": 119,
-    "checked_at": "2026-12-02",
-    "source_url": "https://video.dmm.co.jp/av/content/?id=mufr00013",
-    "written_to_official_facts_runtime": true
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-18"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-18"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "BBAN-601",
+      "title": "BBAN-601 桃瀨日葵｜女性伴侶的主從關係選片評析",
+      "path": "/works/bban-601/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "MUKD-589",
+      "title": "MUKD-589 斉藤帆夏、桃瀨日葵｜募款遭挪用引出的報復",
+      "path": "/works/mukd-589/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "QBD-104",
+      "title": "從造型變化到人物關係：小日向芽瑠作品的選片差異",
+      "path": "/works/qbd-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "SUJI-319",
+      "title": "SUJI-319 小日向芽瑠｜パイパン田舎美少女",
+      "path": "/works/suji-319/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-18"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-18"
   }
 }

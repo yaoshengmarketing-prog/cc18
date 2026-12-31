@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "id": "IENE-606",
+  "generated_at": "2026-12-21T23:09:14.348Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/IENE-606.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "露出中出從順溫泉旅行",
+    "premise": "作品以「露出中出從順溫泉旅行」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「露出中出從順溫泉旅行」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "露出中出從順溫泉旅行",
+      "篠田步美",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": []
+  },
+  "research_question": "篠田步美同樣以溫泉旅行為設定的作品，這部與 GTAL-021 在選片時有什麼具體差別？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "本次已核對的官方發售日、配信開始日、配信版片長、片商、導演、系列與廠牌資料。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1iene00606",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=rwNIHEzac5B&cat=19",
+      "supports": "提供的本作來源檔快照記錄演員、溫泉旅行設定、日期與片商；本次未另開此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2V4s6FTNE7G&cat=19",
+      "supports": "提供的 GTAL-021 來源快照記錄同演員的兩天一夜溫泉旅行設定；本次未另開此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=u21L_eJuI8P&cat=19",
+      "supports": "提供的 IENE-613 來源快照記錄同演員從早到晚的企劃設定；本次未另開此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以同演員的兩部溫泉旅行作品，比較關係起點與公開文案強調的安排。",
+    "比較溫泉旅行與從早到晚的日常安排，協助讀者依場景挑選。",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開簡介以人妻角色在兩天一夜溫泉旅行中接受各種要求為主軸；GTAL-021 同樣是溫泉旅行，但來源快照強調首次挑戰露出玩法。兩者可依想看的設定重點選擇，不能由文案推論成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "篠田步美",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "露出中出從順溫泉旅行",
+      "source_field": "title"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "act_or_position",
+      "value": "中出",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "篠田步美的兩天一夜溫泉旅行",
+  "display_short_title": "篠田步美的溫泉旅行",
+  "title": "兩部溫泉旅行設定，該怎麼選篠田步美的作品",
+  "seo_title": "IENE-606 篠田步美溫泉旅行選片評析",
+  "social_title": "IENE-606｜篠田步美的兩天一夜溫泉旅行",
+  "short_review": "本作以兩天一夜的溫泉旅行和服從要求為公開設定。若正比較篠田步美的同類題材，它與 GTAL-021 的差別在於文案強調的企劃重點，而非可核實的觀看品質。",
+  "editorial_angle": "從兩部同演員溫泉旅行作品的公開設定切入，辨認本作以服從要求為重點的選片方向。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介設定兩天一夜溫泉旅行，並以人妻角色接受各種要求為重點。",
+      "supports": "本作適合優先尋找溫泉旅行與服從設定的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "GTAL-021 來源快照同樣設定兩天一夜溫泉旅行，但強調篠田步美首次挑戰露出玩法。",
+      "supports": "兩部可依公開文案的企劃重點比較，不應視為已核實的前後作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列出官方日期、配信版片長、導演與系列；評價分數及章節表尚無紀錄。",
+      "supports": "可回答版本與基本資料問題，無法提供官方口碑或章節資訊。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將同演員、相近場景或品番當成前後作證據。",
+    "未把來源簡介的宣傳描述寫成已觀看的畫面、聲音、台詞或演出評價。",
+    "未補造 DVD、Blu-ray 版本資料、FANZA 評分或官方章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想按兩天一夜溫泉旅行中的服從要求挑片，可先看本作；想看來源特別強調首次挑戰露出玩法的同演員溫泉題材，可對照 GTAL-021。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以人妻角色的兩天一夜溫泉旅行為起點。",
+      "本作公開文案強調旅途中接受各種要求的設定。",
+      "GTAL-021 的來源文案則強調首次挑戰露出玩法。"
+    ],
+    "audience_for": [
+      "偏好兩天一夜溫泉旅行，並想先確認服從設定是否符合選片需求的讀者。",
+      "想比較篠田步美兩部溫泉題材作品公開文案差異的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找從早到晚、連日常活動都納入安排的企劃讀者；IENE-613 的來源設定更接近此方向。",
+      "需要官方評分或章節表才決定是否選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 GTAL-021 的溫泉旅行設定差在哪裡？",
+      "三個相同日期各代表什麼？",
+      "配信版有多長，是否已有官方評價與章節表？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "溫泉旅行的重點是什麼",
+      "body": "IENE-606 由篠田步美演出，本站來源片商為 I.ENERGY。來源簡介以人妻角色和敘述者展開兩天一夜溫泉旅行，接著接受各種要求為設定。這些是公開文案描述的人物關係與企劃方向，不能據此判斷實際演出或影片品質。演員主要名稱沿用已提供的繁中名稱「篠田步美」；本次官方資料沒有核對到日文出演署名，因此尚無紀錄。"
+    },
+    {
+      "heading": "同演員的溫泉題材怎麼選",
+      "body": "本站已發布的同演員評析中，[GTAL-021](/works/gtal-021/)也從兩天一夜溫泉旅行出發，來源快照卻特別強調「首次挑戰露出玩法」；本作來源簡介的辨識點則是旅途中的服從要求。想按後一種關係設定挑片，可先看本作；想按前一種企劃說法比較，可查 GTAL-021。這是兩份文案重點的差異，並不表示任一部實際內容較豐富。[IENE-613](/works/iene-613/)的來源設定轉為從早到晚的安排，適合想把旅行場景與全天企劃分開挑選的讀者。本站另有同樣由篠田步美演出的[BDA-019](/works/bda-019/)、[IENE-622](/works/iene-622/)及[OKSN-217](/works/oksn-217/)評析；它們分別可供比較拘束、限時挑戰與母親角色題材。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "FANZA 已核對資料列官方發售日為 2015 年 9 月 24 日，官方配信開始日也是 2015 年 9 月 24 日。本站來源檔另記 2015 年 9 月 24 日；來源檔日期類型尚未核實，即使日期相同，也不能將它改稱為配信開始日。FANZA 品番為 1iene00606；官方片商名稱為「アイエナジー」，廠牌為「IE NERGY！」。官方資料列導演為「バンビーノ☆プリン」，系列為「露出中出しいいなり温泉旅行」。目前沒有足以核定本作官方前作或後作的資料，前後作尚無紀錄；也沒有已核對的同系列站內評析可供排序。配信版片長為 132 分鐘。DVD 版與 Blu-ray 版片長尚無紀錄。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "若你想找篠田步美出演、以溫泉旅行為場景，且公開簡介明確寫出服從要求的作品，本作的設定與需求相符。若你更在意露出玩法是否被文案列為企劃焦點，可先與 GTAL-021 對照；若你偏好從早到晚的安排，則可查看 IENE-613。本作簡介沒有提供可核對的影片章節表，官方章節表尚無紀錄，不能把文案列出的情境當成影片分段。FANZA 評價分數及評論尚無紀錄，因此也無法用官方口碑協助排序。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三個日期相同，能合稱一個發行日嗎？答：不能。官方發售日、官方配信開始日各有明確類型；本站來源檔日期保留原值，來源檔日期類型尚未核實。問：配信版和 DVD 版片長如何比較？答：目前只有配信版的已核對紀錄，DVD 版片長尚無紀錄，不能推算版本差距。問：有官方評價或章節表嗎？答：FANZA 評價分數、評論及官方章節表都尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "可由[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1iene00606)核對正版商品資訊。片商作品頁網址尚無紀錄，FANZA DVD 商品連結也尚無紀錄。[本站來源頁](https://cc18.tv/player.php?uuid=rwNIHEzac5B&cat=19)供對照來源檔，並非片商官網；本次使用的是已提供的來源快照，未另開此頁。官方欄位依已核對的 FANZA 商品資料及公開前端資料整理，核對日為 2026 年 12 月 22 日。本次沒有觀看影片內容，文中的取捨只依公開簡介與已核對資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6a812e71cc1366f3068d5ddd979944e64627990a5638bb817660469f2b744d7f",
+    "response_sha256": "ff5bdf33829b78567311ba10a08e6f63d0c5227593aeb7db3a34be3be4873995",
+    "research_input_sha256": "db0f59624db4636d0aaf41d8f7dbea6ce7c134cf4f8f4eb2fd0208ebdb4fefe6",
+    "official_facts_sha256": "8ef31e7d0efd674d80883b36130a3768316fd073d05cca823d407c12e4246a59",
+    "official_listings_sha256": "ba03701d9e95654541e5106bfa1db7d581c827846e5a0f96521646e6ede64bd0",
+    "related_source_ids": [
+      "GTAL-021",
+      "IENE-613",
+      "BDA-019",
+      "IENE-622",
+      "OKSN-217"
+    ]
+  }
+}

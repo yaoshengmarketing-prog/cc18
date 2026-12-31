@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "EBWH-396",
+  "review_sha256": "fa9e1c9131d8887f1e491d8c64520e0a9961a89228aa7faaa7e4a1eefa694425",
+  "selected_thesis": "本作的選片線索是海邊小店店長聘用清宮仁愛後，來客逐漸增加的公開故事前提；它與酒店小姐的受脅迫情境、五人運動會及避暑地寫真各有不同取向。",
+  "title_basis": {
+    "performer": "清宮仁愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "清宮仁愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "來吧",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "清宮仁愛",
+    "presentation_feature": "來吧",
+    "editorial_judgment": "從海邊小店的招募與來客變化，區分清宮仁愛站內作品的不同故事前提。",
+    "source_keywords": [
+      "清宮仁愛",
+      "來吧",
+      "辣妹風格",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介將海邊小店、店長聘用清宮仁愛及來客增加連成故事起點。",
+      "supports": "本作適合優先尋找單人角色與店內人物關係的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布的 EBWH-378 關聯簡介列出五位演員共同參與運動會企劃。",
+      "supports": "本作與 EBWH-378 可按單人店員設定及多人企劃取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已發布的 EBWH-373 關聯簡介以酒店小姐遭掌握弱點為前提。",
+      "supports": "兩作雖由清宮仁愛演出，人物處境與題材界線不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁與 FANZA 公開前端資料分列發售、配信日期及不同版本片長。",
+      "supports": "日期與片長須按來源、類型和版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源宣傳語當成影片品質或演員實際表現。",
+    "未推定官方系列、前後作或影片章節。",
+    "未描述未觀看的畫面、聲音、台詞與表演。",
+    "未從封面推斷正片外觀；同版本官方樣品圖對照尚無紀錄。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-25T16:00:00.000Z"
+}

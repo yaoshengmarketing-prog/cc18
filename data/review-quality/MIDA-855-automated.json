@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "MIDA-855",
+  "checked_at": "2026-12-22T16:59:03.825Z",
+  "review_sha256": "e9137082aa1b92f26e692d1744bf8cca433322361e533b3a91b6f42b0c666523",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "title_lacks_source_core_concept",
+    "conditional_review_voice_observed",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "conditional_review_voice_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "MIDA-855 是 MOODYZ 收錄 himari 的作品，MOODYZ 官方日文演員署名為 Himari。本站沒有已核准的另一個繁中顯示名，因此沿用來源人物關係中的 himari，不把來源標題裡的稱呼改作人物主名。來源簡介將本作描述為一趟溫泉巴士之旅：參與者須先達成指定條件"
+        }
+      ]
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 4,
+    "recommendations": 2
+  }
+}

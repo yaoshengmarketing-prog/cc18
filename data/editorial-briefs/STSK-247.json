@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "STSK-247",
+  "generated_at": "2026-12-17T10:45:14.412Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/STSK-247.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "手機店店員強姦",
+    "premise": "作品以「手機店店員強姦」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「手機店店員強姦」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "手機店店員強姦",
+      "永遠持續的無套中出",
+      "中出"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "公開資料能確認本作以什麼情境作為選片線索？哪些細節仍無法確認？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026-12-17 已核對的 FANZA 公開資料記錄片商、官方發售日、官方配信開始日、配信版片長與品番。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1605stsk00247",
+      "supports": "已提供並核對的 FANZA 配信版商品連結；官方日文題名以手機店店員求救時沒有收訊為情境。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ceDiqB68B9C&cat=19",
+      "supports": "本站來源檔快照記錄中文標題、警示性簡介、日期與標籤；本次未打開原頁。"
+    }
+  ],
+  "angle_candidates": [
+    "以手機店求救受阻的設定，說明本作的選片線索與題材界線。",
+    "分清三種同日日期紀錄與已核對的配信版資料。",
+    "手機店店員強姦的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "官方題名提供手機店店員求救時沒有收訊的具體情境；來源簡介則提醒題材極端。兩者足以幫助讀者判斷是否避開強迫情境，無法據此推論實際呈現或影片品質。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "手機店店員強姦",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "素人",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "STSK-247｜手機店求救受阻的強迫情境",
+  "display_short_title": "手機店求救受阻",
+  "title": "收訊範圍外，如何影響選片判斷",
+  "seo_title": "STSK-247 手機店求救受阻｜選片評析",
+  "social_title": "STSK-247 手機店求救受阻選片評析",
+  "short_review": "官方題名把手機店店員求救時沒有收訊設為核心情境，來源簡介並提醒題材極端。適合先確認自己能否接受強迫題材的讀者參考；實際呈現與評價尚無紀錄。",
+  "editorial_angle": "以求救受阻的設定及來源警示，協助讀者辨認題材界線；日期、片長和評價只按已核對的紀錄說明。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "已核對的官方日文題名以手機店店員求救時沒有收訊為情境。",
+      "supports": "本作的選片線索是求救受阻的強迫情境，不能延伸成已觀看的情節描述。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介提醒作品極端，並請讀者購買前自行衡量。",
+      "supports": "對不接受強迫題材的讀者，來源警示具有直接的選片意義。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料分列官方發售日、官方配信開始日及配信版片長。",
+      "supports": "日期須按類型保留，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未補出演員姓名、人物經歷、導演、前後作或同系列作品。",
+    "未從警示文案推論影片品質，也未描述畫面、聲音、台詞或實際段落。",
+    "未補 DVD 版片長、官方評分、評論或章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想依明確情境選片，可先看手機店求救受阻的題名設定；不接受強迫情境的讀者，可依來源警示避開。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "官方題名以手機店店員求救時沒有收訊作為設定。",
+      "來源簡介明確提醒題材極端，購買前宜先衡量接受程度。"
+    ],
+    "audience_for": [
+      "想先確認作品是否以求救受阻的強迫情境為題材，再決定是否選片的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "不接受強迫情境，或希望先有官方章節與評價資料再選片的讀者。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "公開資料能確認什麼設定？",
+      "三筆同日日期各代表什麼？",
+      "目前有沒有可核對的評價與章節？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "手機店與求救受阻的設定",
+      "body": "STSK-247 由素人39推出。已核對的官方日文題名，把手機店店員求救時沒有收訊設為情境；本站來源檔簡介則提醒作品題材極端，請讀者購買前自行衡量。兩份文字的用途不同：題名指出具體困境，簡介提供接受程度的警示。若你要找的是這種求救受阻的強迫情境，題名能作為選片線索；若你不接受強迫題材，來源警示已足以支持避開的決定。官方簡介全文尚無紀錄，不能由題名或警示推論具體情節、演出方式及成片品質。"
+    },
+    {
+      "heading": "身分、日期與版本資料",
+      "body": "本作番號為 STSK-247，FANZA 品番為 h_1605stsk00247，官方片商及標籤名稱均記為素人39。演員署名尚無紀錄，因此無法核對繁中顯示名或官方日文名。導演尚無紀錄；官方頁未列系列；可核對的前作、後作也尚無紀錄。FANZA 公開資料記錄官方發售日為 2026 年 10 月 8 日，官方配信開始日也是 2026 年 10 月 8 日。本站來源檔日期另記為 2026 年 10 月 8 日；來源檔日期類型尚未核實，不能因三者同日就將它改稱為官方發售日或配信開始日。配信版片長為 142 分鐘。DVD 版片長尚無紀錄，其他版本片長也尚無紀錄。"
+    },
+    {
+      "heading": "比較範圍與選片取捨",
+      "body": "目前本站沒有其他已發布的同演員評析頁；演員署名亦尚無紀錄，因而沒有可核對的同演員設定可供對照。官方頁未列系列，前後作尚無紀錄，本次提供的資料也沒有另一部片商作品的可核對簡介，因此不建立作品間的優劣或題材比較。本作內部可辨認的差異，是官方題名提出「手機店求救卻沒有收訊」的具體前提，而來源簡介只對題材接受程度提出警示。偏好先看人物處境再選片的讀者，可用前者辨認方向；需要確認自己能否接受強迫情境的讀者，應把後者一併納入判斷。來源標籤不足以補出事件次序，官方章節表尚無紀錄。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "問：三筆日期相同，是否代表同一種日期？答：不是。官方發售日、官方配信開始日各有自己的類型；本站來源檔日期雖然同日，其類型尚未核實。問：配信版與 DVD 版片長差多少？答：目前只核對到配信版片長；DVD 版片長尚無紀錄，無法計算差額。問：能依評價或章節選片嗎？答：FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    },
+    {
+      "heading": "官方資料、正版連結與核對範圍",
+      "body": "本次資料核對日為 2026 年 12 月 17 日。發售日、配信開始日、配信版片長、片商及品番，依據已核對的 [FANZA 公開資料](https://api.video.dmm.co.jp/graphql)；正版外連為 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1605stsk00247)。本次提供的材料沒有片商作品頁或 FANZA DVD 商品頁網址。中文標題、警示性簡介及來源檔日期來自本站資料快照；[本站來源頁](https://cc18.tv/player.php?uuid=ceDiqB68B9C&cat=19)僅供辨認該紀錄，不是片商官網，本次也未打開原頁。本次沒有觀看影片內容。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "6df4ac5ddb8803dff08a3cd8ea0c8bc068e14fefc41eb90469bf83c773eb9d43",
+    "response_sha256": "cd47101380aa33e88ace32d90538085c72c9de4822c2e9477665e399c4e1a94a",
+    "research_input_sha256": "795bddd26a6df91d6b0aba4848e1bb4ae1443f86804af50bfea06af21105ec28",
+    "official_facts_sha256": "01767daf4672a8ab3de9c41a8fe68a3dc28d54d8515542d6db941b230fa5395e",
+    "official_listings_sha256": "ac6008a59600c7e505d7e4917280c912ed2667d87eefb8f5a396d4dd1a8128c4",
+    "related_source_ids": []
+  }
+}

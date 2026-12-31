@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "MIZD-572",
+  "generated_at": "2026-12-26T09:46:49.264Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIZD-572.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "不行",
+    "premise": "作品以「不行」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「不行」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "不行",
+      "要去了",
+      "潮吹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣收錄多位演員，這部作品與本站已發布的多人精選評析，選片線索有何不同？",
+  "research_sources": [
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "2026 年 12 月 26 日核對的發售日、配信開始日、配信版片長、演員署名、片商與標籤／レーベル。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=mizd00572",
+      "supports": "FANZA 配信版商品入口與品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=QlbUJXwN8g&cat=19",
+      "supports": "來源檔日期、中文標題及以生理反應為主題的精選輯簡介；本次未開啟此頁。"
+    },
+    {
+      "url": "/works/mizd-559/",
+      "supports": "本站已發布的多人精選評析，可作選片方向對照。"
+    },
+    {
+      "url": "/works/mida-785/",
+      "supports": "本站已發布、以石原希望的感受探索企劃為題的評析。"
+    }
+  ],
+  "angle_candidates": [
+    "以公開簡介的生理反應主題，區分本作與其他多人精選。",
+    "從石原希望的站內作品，比較多人精選與以她為題的感受探索企劃。",
+    "AV女優片的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可確認特色是多位演員共同構成、以生理反應為主題的精選輯；想追隨單一演員或明確人物關係，應先比較站內其他作品。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "不行",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "MOODYZ Best 多人反應主題精選",
+  "display_short_title": "多人反應主題精選",
+  "title": "從主題而非單一角色挑選這部精選輯",
+  "seo_title": "MIZD-572｜多人反應主題精選選片評析",
+  "social_title": "多人精選怎麼選？從本作的公開設定看取捨",
+  "short_review": "公開簡介把多位演員的生理反應列為精選主題。適合先按主題挑片；若想追隨單一角色或故事前提，站內另有可比較的作品。",
+  "editorial_angle": "用公開設定比較多人精選與演員主題作品，避免把宣傳語當成實際觀看評價。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介稱本作為以多位演員生理反應為重點的精選輯。",
+      "supports": "以主題挑選，而非預設有單一人物故事。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出演員、MOODYZ Best 與配信版資料。",
+      "supports": "作品身分、版本與日期的分別記載。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已有 MIZD-559 與 MIDA-785 的已發布評析。",
+      "supports": "多人精選與演員主題作品的選片對照。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將標題中的數量宣傳語當成已核實的影片段落數。",
+    "未推論畫面、演出、節奏、口碑或不同版本的內容差異。",
+    "未按番號推定官方前後作。"
+  ],
+  "decision_guide": {
+    "thesis": "想按多位演員共同呈現的反應主題挑片，可先看本作；想沿著單一演員的企劃設定挑片，可比較站內其他評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介將多位演員的生理反應列為精選主題。",
+      "官方資料列出多位演員，標籤／レーベル為 MOODYZ Best。",
+      "官方章節表尚無紀錄，無法預先按段落挑選。"
+    ],
+    "audience_for": [
+      "想先按多人精選的共同主題挑片，而不以單一角色為搜尋起點的讀者。",
+      "想比較石原希望在多人精選與感受探索企劃中，作品宣傳重點有何差別的讀者。"
+    ],
+    "audience_not_for": [
+      "想先確認完整人物關係或連續故事前提的讀者；現有簡介主要介紹精選主題。",
+      "必須依官方章節或既有讀者評分挑片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "這部與同演員的其他作品怎麼選？",
+      "官方發售日、配信開始日與來源檔日期有何不同？",
+      "目前能否按章節或評價挑選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "多人精選的選片重點",
+      "body": "MIZD-572 由ムーディーズ推出，官方標籤／レーベル為 MOODYZ Best。FANZA 公開前端資料列出石川澪、七沢みあ、石原希望等多位演員；這裡沿用已核對的官方日文署名，不以來源中文標題中的稱呼取代人物名稱。來源簡介將不同演員的生理反應放在同一精選主題下，並沒有提供一條可核對的共同人物故事。官方簡介的獨立內容尚無紀錄，因此本篇對設定的說明以來源檔簡介為限。標題中的數量是作品宣傳文字，不能據此寫出影片實際章節或逐段內容。"
+    },
+    {
+      "heading": "與站內作品怎麼比較",
+      "body": "背景問題是：同樣涉及多人或同演員作品，讀者究竟在選什麼？本站已發布的 [MIZD-559 多人精選評析](/works/mizd-559/)同樣提供多人精選的選片入口；本作的來源簡介則明確把共同線索放在生理反應，適合先依這個主題縮小選擇。若搜尋起點是石原希望，而非多人精選，可比較本站的 [MIDA-785 感受探索企劃評析](/works/mida-785/)：後者的已發布評析以她與感受探索企劃為題，本作則以多位演員的共同主題為題。這是公開設定與選片入口的差別，無法據此評斷成片品質。\n\n本站還有同演員的 [MIDA-824](/works/mida-824/)與同屬多人選片對照的 [MIDA-895](/works/mida-895/)等已發布評析；各頁應按自己的公開設定閱讀，不因演員重合就視為本作的續篇。官方系列欄未列，導演尚無紀錄；官方資料與本站已發布頁也尚無足夠依據指定本作的前作或後作。"
+    },
+    {
+      "heading": "日期、版本與正版入口",
+      "body": "FANZA 公開前端資料記錄的官方配信開始日為 2026 年 12 月 11 日，官方發售日為 2026 年 12 月 15 日。本站來源檔日期為 2026 年 12 月 14 日；來源檔日期類型尚未核實，三個日期各自保留，不合併解讀。FANZA 品番為 mizd00572。配信版片長為 219 分鐘；DVD、Blu-ray 與其他既有官方頁版本的片長尚無紀錄，因此沒有可核對的版本分鐘差額。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mizd00572)對應配信版 219 分鐘。片商作品頁與 FANZA DVD 商品頁網址尚無紀錄，故目前提供的正版外連只有這個配信入口。[本站來源頁](https://cc18.tv/player.php?uuid=QlbUJXwN8g&cat=19)用於辨識來源檔，並非片商官網或正版購買入口。"
+    },
+    {
+      "heading": "適合誰與資料界線",
+      "body": "若想從多位演員共同呈現的反應主題開始選片，本作的來源簡介提供了明確方向。若更重視單一演員的企劃，或想先弄清人物關係如何推動故事，前述站內評析更適合作為比較起點。本作的官方章節表尚無紀錄，不能預先指定某段內容；FANZA 評價分數與評論也尚無紀錄，無法引用讀者口碑。官方女優 X、可核對的完整中日名稱對照，以及同版本封面與獨立樣品圖的比較資料，本次亦尚無紀錄。\n\n官方身分、日期、配信版資料與標籤／レーベル，取自 2026 年 12 月 26 日核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及配信版商品資料；主題簡介與來源檔日期另按本站來源紀錄保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三個日期？\n2026 年 12 月 11 日是官方配信開始日，12 月 15 日是官方發售日；12 月 14 日是本站來源檔原值，來源檔日期類型尚未核實。\n\n### 和石原希望的其他作品怎麼選？\n想按多位演員共同的反應主題挑片，可先查本作；想以石原希望的感受探索企劃為起點，可讀 [MIDA-785](/works/mida-785/)。兩者比較的是公開設定，並非實際演出。\n\n### 有官方章節或評價可參考嗎？\n官方章節表、FANZA 評價分數與評論均尚無紀錄，目前只能依公開主題、演員名單及版本資料篩選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "9c97e5afd7b2699e529dcbcfb365c4d45a1092116cff280b8b3b8e34a6933ddf",
+    "response_sha256": "6768624d48a0c0e368af1722c55a52645ad2ae7f4de317d9faa19c46218acb57",
+    "research_input_sha256": "980033afca65bc8fcd4a1016674307d7d8fa113f6c6bb0efb2a29d166e011e4a",
+    "official_facts_sha256": "bcca9958ba4ed246e0d964bae1474d5c2bb1eaf5f76ebe022ad6885e3e8a5acf",
+    "official_listings_sha256": "f6df2088e8d2a0544e2e87485dff15d23bd15444df7c61ba880eb768ca88b679",
+    "related_source_ids": []
+  }
+}

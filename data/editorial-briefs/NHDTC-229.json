@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "NHDTC-229",
+  "generated_at": "2026-12-17T09:49:00.900Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/NHDTC-229.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "老婆就在附近",
+    "premise": "作品以「老婆就在附近」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「老婆就在附近」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "老婆就在附近",
+      "距離乳頭僅1公分",
+      "你還能忍住不舔嗎",
+      "美容院",
+      "NTR"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "癡女"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [
+      "美容院"
+    ],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作的選片關鍵是美容院場景，還是妻子就在附近的人物關係？",
+  "research_sources": [
+    {
+      "url": "https://www.naturalhigh.co.jp/all/nhdtc-229/",
+      "supports": "核對官方發售日、既有官方頁版本片長、導演、系列與日文原題。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=g88rumwL44&cat=19",
+      "supports": "本站來源檔保留中文標題、日期原值、標籤與簡介；本次未開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "美容院標籤與夫妻同行情境所提供的選片資訊有何差別",
+    "妻子就在附近的風險如何成為公開文案的核心設定",
+    "官方頁與配信版片長如何分開核對"
+  ],
+  "selected_thesis": "美容院只交代場所；來源簡介中的夫妻同行、妻子在附近，以及按摩師主動接近丈夫，才是本作較具辨識度的選片設定。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "老婆就在附近",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "嫁が近くにいる状況で乳首まで1cm！",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "癡女",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "妻子就在附近的美容院按摩企劃 2",
+  "display_short_title": "妻子在附近的按摩企劃 2",
+  "title": "從美容院場景看夫妻同行的背德設定",
+  "seo_title": "NHDTC-229 妻子就在附近的美容院按摩企劃 2｜選片評析",
+  "social_title": "妻子就在附近的美容院按摩企劃 2｜選片評析",
+  "short_review": "來源簡介將夫妻同行的美容院、按摩師主動接近丈夫與妻子可能發現的風險連在一起。若只按「美容院」標籤找片，會漏掉本作真正影響取捨的人物關係。",
+  "editorial_angle": "以妻子在附近的人物關係，辨別本作與單看美容院場景標籤時的選片差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "Natural High 官方作品頁列發售日、導演、系列及既有官方頁版本片長。",
+      "supports": "分開呈現官方資料與來源檔資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "辨別兩筆片長紀錄所屬版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介設定夫妻同行美容院，按摩師主動接近丈夫，妻子就在附近。",
+      "supports": "以人物關係和場所的差別說明選片取向。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "演員姓名、人物經歷與官方女優社群帳號尚無紀錄，未自行補寫。",
+    "未由作品標題中的「2」推定官方前作或相鄰順序。",
+    "未由宣傳文案推論成片品質、實際段落、聲音或表演。"
+  ],
+  "decision_guide": {
+    "thesis": "想找妻子在附近、丈夫與按摩師之間出現秘密接近風險的設定，可先看本作；若只想按美容院場所挑片，單一標籤不足以概括它。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以夫妻同行美容院作為情境起點。",
+      "按摩師主動接近丈夫與妻子可能發現的風險，是文案的主要衝突。",
+      "官方頁列有導演與系列名稱，章節表尚無紀錄。"
+    ],
+    "audience_for": [
+      "偏好從夫妻同行、秘密接近與被發現風險挑選成人劇情的讀者。",
+      "想先核對官方系列、日期與不同版本片長再選片的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找沒有伴侶關係衝突的美容院題材讀者。",
+      "需要官方章節表或既有評價分數才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "美容院標籤與本作的人物關係設定差在哪裡？",
+      "官方頁與配信版的片長為何不同？",
+      "目前能否參照同演員站內評析或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "美容院只是場所，妻子在附近才是取捨",
+      "body": "NHDTC-229 是 Natural High 的作品。研究問題是：本作的選片關鍵究竟是美容院場景，還是妻子就在附近的人物關係？來源檔的「美容院」標籤只指出場所；簡介則寫明夫妻一起到美容院，由按摩師主動接近丈夫，並以妻子可能發現作為風險。官方日文原題也把「妻子在附近」放在前提中。因此，若想看伴侶同行時出現秘密接近與背德衝突的設定，本作比單看場所標籤更對題；若不想看伴侶關係受到挑戰，這個前提就是避開的理由。這是公開文案所能支持的題材判斷，不能據此評斷實際演出。"
+    },
+    {
+      "heading": "身分、系列與可比較範圍",
+      "body": "本站來源檔與本次官方紀錄都沒有可核對的演員署名，演員主要名稱與官方日文名均尚無紀錄。片商來源名稱為 Natural High，官方資料寫作「ナチュラルハイ」；官方頁列導演「シンメトリー中田」，系列欄列「嫁が近くにいる状況で乳首まで1㎝!」。來源檔也有對應的系列關係，但本次提供的材料沒有另一部可核對設定的同系列作品；官方前作、後作及相鄰順序尚無紀錄。作品標題末尾的數字不能單獨證明系列順序。片商標籤或レーベル尚無紀錄。目前本站沒有其他已發布的同演員評析頁，因此也沒有可可靠連結的同演員作品可供對照。"
+    },
+    {
+      "heading": "日期與片長要按紀錄類型閱讀",
+      "body": "Natural High 官方作品頁列官方發售日為 2026 年 10 月 8 日；FANZA 公開前端資料列官方配信開始日同為 2026 年 10 月 8 日。本站來源檔日期原值也是 2026 年 10 月 8 日，但來源檔日期類型尚未核實；三筆日期各有其紀錄類型，不能因同日就合併稱作同一個日期。\n既有官方頁資料記錄的版本片長為 175 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00229)對應的配信版片長為 179 分鐘。\n兩筆版本紀錄相差 4 分鐘；現有資料沒有說明差異原因，不能把其中一筆改稱另一版本。官方頁品番為 NHDTC-229，FANZA 品番為 1nhdtc00229。DVD 版片長尚無紀錄。"
+    },
+    {
+      "heading": "公開簡介能回答什麼",
+      "body": "來源檔簡介描述的起點，是夫妻一起光顧美容院，按摩師得知丈夫的敏感處後主動誘惑；丈夫擔心妻子發現。這使本作的選片重點落在三方關係與被發現的風險，而不只是按摩服務的場所。來源標籤另列外觀、成人題材與畫質分類，能作輔助篩選，卻沒有交代人物關係如何展開。本次已核對材料未提供片商官網簡介全文，故不把來源檔文案改稱官網簡介。官方章節表尚無紀錄，也無法據此列出影片分段。"
+    },
+    {
+      "heading": "正版連結、評價與資料出處",
+      "body": "可核對的正版入口是 [Natural High 官方作品頁](https://www.naturalhigh.co.jp/all/nhdtc-229/)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1nhdtc00229)。本次未提供可列出的 DVD 商品頁。[本站來源頁](https://cc18.tv/player.php?uuid=g88rumwL44&cat=19)僅用於辨認來源檔，並非片商官網；本次也未開啟該頁。FANZA 評價分數與評論尚無紀錄，不據此描述口碑。上述官方資料於 2026 年 12 月 17 日核對，配信資料取自 FANZA 公開前端資料；本文沒有觀看影片內容。"
+    },
+    {
+      "heading": "選片常見問題",
+      "body": "問：兩筆片長為何不同？答：既有官方頁資料與配信版分屬不同版本紀錄，差異原因尚無紀錄，選購時應按商品版本核對。\n問：三個相同日期可以都當作配信日嗎？答：不可以。官方發售日、官方配信開始日各有明確類型；來源檔日期類型尚未核實。\n問：能用同演員評析、評價或章節表輔助選擇嗎？答：目前本站沒有其他已發布的同演員評析頁；FANZA 評價分數、評論與官方章節表也尚無紀錄。現階段能確定的選片依據，是公開文案中的人物關係與已核對的版本資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "ae6b7dd8474d82db7084d5d73a788082d38aaa97f450a57efab98bc7662ef3c8",
+    "response_sha256": "fd24b6b8d01a2517368c8190b22466b976475114a5c2cbde43e9b0b265bd3dbe",
+    "research_input_sha256": "160cf6a6bbdc67ba73394dc5ff1589aa33eb31ccf3373367e2d57b15d4f2ab87",
+    "official_facts_sha256": "1e3a597d38750b45bc066667ebb8f538db4cf185192a4445b0fe11f2bc67cd6a",
+    "official_listings_sha256": "3a3217be45c55f3e60f9b15317e043f57f0d0b73140335f9d78df51b9bf8eb52",
+    "related_source_ids": []
+  }
+}

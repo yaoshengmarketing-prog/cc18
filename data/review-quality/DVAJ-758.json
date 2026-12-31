@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "DVAJ-758",
+  "review_sha256": "705dcc60080b36ced66c08b97e6c2ab0ca07cde87ae463e646666eb6196dc571",
+  "selected_thesis": "本作可辨識的選片差異是跑者遭跟蹤、下藥與襲擊的非自願設定；偏好精油主題或其他人物關係的讀者，可從同演員的本站評析另選。",
+  "title_basis": {
+    "performer": "月野江翠",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "月野江翠",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "月野江翠",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "從公開設定辨別跑者題材的非自願情境，並以同演員作品的人物起點協助選片。",
+    "source_keywords": [
+      "月野江翠",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介描述跑者在日常跑步時遭跟蹤偷拍、下藥，力竭後遭襲擊。",
+      "supports": "本作的核心是戶外跑者與非自願情境，適合與不適合的判斷須以此為據。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "NACT-182 的來源快照以精油為主題；NMSL-047 以女大生涉入金錢糾紛為前提；SQTE-718 以後輩角色為設定。",
+      "supports": "同演員作品有可供選片的具體設定差異，但不能據此比較成片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分別記錄官方發售日 2026-10-13、官方配信開始日 2026-10-10、配信版 120 分鐘及導演矢澤レシーブ。",
+      "supports": "日期須分別標示類型，片長須標示配信版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源文案對身體反應與角色轉變的描述寫成已觀看的演出結果。",
+    "未推定官方系列、前後作、DVD 或 Blu-ray 片長及 FANZA 評價。",
+    "未把來源檔日期改稱官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-18T16:00:00.000Z"
+}

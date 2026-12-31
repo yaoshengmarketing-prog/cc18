@@ -1,41 +1,57 @@
 {
   "schema_version": 2,
   "id": "AARM-366",
-  "checked_at": "2026-11-26T15:41:27.665Z",
-  "review_sha256": "a862cb49a603a9ce3d71ceb6b929ef116481b7c7c7c8757f50b1cc23792c13aa",
+  "checked_at": "2026-12-20T15:24:08.033Z",
+  "review_sha256": "c9b4b1119e1cf0ed9274b0430632e161740f1522e50c50758b54f918ed4d6570",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "title_lacks_source_signals",
+    "social_title_lacks_source_signal",
     "missing_decision_value",
-    "formulaic_pivot_observed",
-    "insufficient_sections"
+    "body_lacks_source_adult_vocabulary",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "title_lacks_source_signals",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "social_title_lacks_source_signal",
+      "scope": "PASS_WITH_NOTES"
+    },
     {
       "code": "missing_decision_value",
       "scope": "PASS_WITH_NOTES"
     },
     {
-      "code": "formulaic_pivot_observed",
+      "code": "body_lacks_source_adult_vocabulary",
       "scope": "PASS_WITH_NOTES",
-      "matches": 1,
-      "locations": [
-        {
-          "paragraph": 2,
-          "excerpt": "就現有公開資訊來看，AARM-366 最明確的賣點不是劇情設定，而是由系列名與核心概念直接指向的企劃主題：『最強ご褒美チクビ性感』。這個命名本身已經把選片重心放在感官主題的集中展示，而 creative brief 中可追溯的來源線索『緩急自在的指技玩弄』，則進一步強化它屬於單一"
-        }
-      ]
+      "reason": "COVERAGE_WARNING"
     },
     {
-      "code": "insufficient_sections",
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "insufficient_presentation_signals",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 4,
+    "sections": 1,
     "evidence_items": 10,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,

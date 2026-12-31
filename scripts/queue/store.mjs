@@ -260,11 +260,12 @@ export class FileQueueStore {
     return structuredClone(job);
   }
 
-  async requeueBlocked({jobId, allowedErrorCodes, now = new Date()}) {
+  async requeueBlocked({jobId, allowedErrorCodes, resetAttempts = false, now = new Date()}) {
     const state = await this.read();
     const job = state.jobs.find((item) => item.id === jobId && item.status === 'blocked' && allowedErrorCodes.includes(item.last_error_code));
     if (!job) return null;
     job.status = 'queued';
+    if (resetAttempts) job.attempt = 0;
     job.next_retry_at = null;
     job.last_error_code = null;
     job.updated_at = now.toISOString();
@@ -317,7 +318,7 @@ export class FileQueueStore {
     return structuredClone(job);
   }
 
-  async requeueFailedPublish({jobId, now = new Date()}) {
+  async requeueFailedPublish({jobId, preserveErrorCode = false, now = new Date()}) {
     const state = await this.read();
     const job = state.jobs.find((item) => item.id === jobId && item.stage === 'publish' && item.status === 'failed');
     if (!job) return null;
@@ -325,7 +326,7 @@ export class FileQueueStore {
     job.attempt = 0;
     job.completed_at = null;
     job.next_retry_at = null;
-    job.last_error_code = null;
+    if (!preserveErrorCode) job.last_error_code = null;
     job.claimed_by = null;
     job.lease_expires_at = null;
     job.updated_at = now.toISOString();
@@ -574,13 +575,13 @@ export class D1RestQueueStore {
     return job;
   }
 
-  async requeueBlocked({jobId, allowedErrorCodes, now = new Date()}) {
+  async requeueBlocked({jobId, allowedErrorCodes, resetAttempts = false, now = new Date()}) {
     if (!allowedErrorCodes?.length) throw new Error('requeueBlocked requires allowed error codes');
     const placeholders = allowedErrorCodes.map(() => '?').join(',');
     const [result] = await this.query({
-      sql: `UPDATE pipeline_jobs SET status='queued', next_retry_at=NULL, last_error_code=NULL, updated_at=?
+      sql: `UPDATE pipeline_jobs SET status='queued', attempt=CASE WHEN ? THEN 0 ELSE attempt END, next_retry_at=NULL, last_error_code=NULL, updated_at=?
             WHERE id=? AND status='blocked' AND last_error_code IN (${placeholders}) RETURNING *`,
-      params: [now.toISOString(), jobId, ...allowedErrorCodes],
+      params: [Number(resetAttempts), now.toISOString(), jobId, ...allowedErrorCodes],
     });
     return result.results?.[0] ?? null;
   }
@@ -621,14 +622,14 @@ export class D1RestQueueStore {
     return result.results?.[0] ?? null;
   }
 
-  async requeueFailedPublish({jobId, now = new Date()}) {
+  async requeueFailedPublish({jobId, preserveErrorCode = false, now = new Date()}) {
     const nowIso = now.toISOString();
     const [result] = await this.query({
       sql: `UPDATE pipeline_jobs
-            SET status='queued', attempt=0, completed_at=NULL, next_retry_at=NULL, last_error_code=NULL,
+            SET status='queued', attempt=0, completed_at=NULL, next_retry_at=NULL, last_error_code=CASE WHEN ? THEN last_error_code ELSE NULL END,
                 claimed_by=NULL, lease_expires_at=NULL, updated_at=?
             WHERE id=? AND stage='publish' AND status='failed' RETURNING *`,
-      params: [nowIso, jobId],
+      params: [Number(preserveErrorCode), nowIso, jobId],
     });
     return result.results?.[0] ?? null;
   }

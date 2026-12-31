@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SQTE-729",
+  "review_sha256": "d77983eb3fca1bf58b3202e6925e3583dea395b1107668b324b057c1e7ff607c",
+  "selected_thesis": "本作的公開簡介從按摩服務中的顧客互動展開；CJOD-490 則從太太旅行期間的女僕與主人關係展開。兩者的選片差異在人物原有關係與情境起點，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": "北岡果林",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "北岡果林",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "無法對人說的專屬私密按摩",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "人に言えない私だけの裏エステ",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "北岡果林",
+    "presentation_feature": "無法對人說的專屬私密按摩",
+    "editorial_judgment": "以人物在故事開始時是否已有固定關係，區分本作的按摩服務情境與同演員女僕作品。",
+    "source_keywords": [
+      "北岡果林",
+      "無法對人說的專屬私密按摩",
+      "人に言えない私だけの裏エステ",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以北岡果林飾演的按摩師接待顧客，並將服務互動轉為私人親近關係作為主軸。",
+      "supports": "本作與同演員其他作品的設定比較，以及適合偏好按摩服務情境的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CJOD-490 的來源快照以太太旅行期間、女僕與主人之間的關係為起點。",
+      "supports": "兩部作品在人物原有關係與情境起點上的差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 資料分別記錄官方發售日 2026-11-03、官方配信開始日 2026-10-31，以及配信版 109 分鐘。",
+      "supports": "分開標示日期類型與片長版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的本站已發布評析名單包含 CJOD-490、GVH-902 與其他北岡果林作品。",
+      "supports": "只連結本站已有的同演員評析，不依番號推定系列前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介中的宣傳台詞寫成已聽見的影片對白。",
+    "未推論鏡頭、表情、聲音、節奏或演出品質。",
+    "未把同演員作品或相近番號稱為本系列前後作。",
+    "未補寫導演、DVD 或 Blu-ray 片長、官方評分與章節安排。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-22T16:00:00.000Z"
+}

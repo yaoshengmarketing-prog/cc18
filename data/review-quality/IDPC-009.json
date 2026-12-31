@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-009",
+  "review_sha256": "c0ef541ce2c26cfb1a400b1f80ad92d7a464ab4dac138d63b7aacf9299e56322",
+  "selected_thesis": "本作的辨識點是昔日粉絲在住院時遇見已成為護理師的前藝人；想看既有仰慕關係帶入照護場合，可選本作，偏好職業入門或期限限定的家庭教師關係則可查另兩部。",
+  "title_basis": {
+    "performer": "白石るな",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白石るな",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "前藝人護理師大姊姊",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "偶像設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白石るな",
+    "presentation_feature": "前藝人護理師大姊姊",
+    "editorial_judgment": "比較同演員作品中的人物起點：昔日粉絲與護理師、女王與客人、家庭教師與受照顧者。",
+    "source_keywords": [
+      "白石るな",
+      "前藝人護理師大姊姊",
+      "偶像設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方原題與本作來源簡介均以昔日粉絲和轉職護理師的前藝人為設定。",
+      "supports": "本作以既有仰慕關係進入照護場合，作為選片時可辨認的人物起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "BACJ-190 來源簡介寫新入職的女王與不同客人；IPZZ-944 來源簡介寫家庭教師與期限限定的關係。",
+      "supports": "三部同演員作品可依人物角色與關係起點區分，無須推論影片表現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁記錄發售日、DVD 版片長與導演；FANZA 公開前端資料記錄配信開始日與配信版片長。",
+      "supports": "日期與片長須按各自類型及版本分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把「前藝人」當作已核實的演員個人經歷。",
+    "未依宣傳文案判斷成片品質、實際節奏或演出表現。",
+    "未推定官方系列、前後作、章節或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-21T16:00:00.000Z"
+}
