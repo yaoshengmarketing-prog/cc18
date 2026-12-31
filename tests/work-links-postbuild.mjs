@@ -79,9 +79,9 @@ test('header promotion and visible link styles apply outside the works template'
   assert.ok(!/\.(?:site-header|site-footer)\s+nav\s+a\s*\{[^}]*text-decoration:\s*underline/u.test(css));
 });
 
-test('the two representative published works show the approved lead in title, og:title and H1', () => {
+test('representative published works show each credited name in title, og:title and H1', () => {
   for (const [code, name, supporting] of [
-    ['dsod-165', '大槻響（大槻ひびき）', '依本詩織'],
+    ['dsod-165', '大槻響（大槻ひびき）', '依本詩織（依本しおり）'],
     ['ipzz-917', '長濱蜜璃（長浜みつり）', null],
   ]) {
     const $ = readPage('works/' + code + '/index.html');
@@ -89,10 +89,7 @@ test('the two representative published works show the approved lead in title, og
     for (const [i, title] of titles.entries()) {
       assert.ok(title.includes(name), code + ' ' + i + ' ' + title);
       assert.ok([...title].length <= (i === 0 ? 60 : 70));
-      if (supporting) {
-        assert.ok(title.includes(supporting));
-        assert.ok(!title.includes(supporting + '（'));
-      }
+      if (supporting) assert.ok(title.includes(supporting), code + ' ' + i + ' ' + title);
     }
   }
 });

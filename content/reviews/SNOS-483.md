@@ -5,7 +5,7 @@ workTitle: "反抗期繼女與百日下藥設定"
 displayShortTitle: "繼女與百日控制"
 title: "SNOS-483｜繼親關係與百日控制設定"
 seoTitle: "SNOS-483｜小日向美優的繼親家庭與百日下藥設定"
-socialTitle: "同樣由小日向美優演出，這次的越界設定有何不同？"
+socialTitle: "小日向美優｜這次的越界設定有何不同？"
 titleSignals:
   - "清原美優"
   - "請給我雞巴"
