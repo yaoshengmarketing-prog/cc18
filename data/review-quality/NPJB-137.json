@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "NPJB-137",
+  "review_sha256": "d62740ff0a7707e3b65c4b8640f2a4dc7dcb714ff7472fbbcfa74fcb85fdfe62",
+  "selected_thesis": "現有簡介以運動穿搭和健身情境組織精選，未提供可供比較的演員名單或完整劇情；選片宜先看題材，再按官方配信版資料核對版本。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "HOT且火辣的超色緊身褲",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "HOT且火辣的超色緊身褲",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較來源標題與官方配信版片長的標示，同時說明這部精選能按哪些公開設定挑選、哪些問題仍無資料可答。",
+    "source_keywords": [
+      "HOT且火辣的超色緊身褲",
+      "高畫質",
+      "獨家配信",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介聚焦緊身褲、健身房與跑步情境，來源標籤列為精選。",
+      "supports": "以運動穿搭主題作為選片切入點；不推定影片章節或演出品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA公開前端資料記錄配信版片長為202分鐘；來源標題使用「200分鐘」字樣。",
+      "supports": "區分宣傳標題與已核對的配信版本片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料摘要未列演員與導演，系列欄未列；本站掃描結果沒有同演員已發布評析。",
+      "supports": "不建立人物比較、系列順序或前後作關係。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從來源標題推定配信版片長。",
+    "不補寫未核實的演員姓名、導演、系列或前後作。",
+    "不推論實際畫面、演出品質、觀眾口碑或影片分段。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": false,
+  "approved_at": "2026-12-30T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
