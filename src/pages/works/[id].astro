@@ -38,7 +38,7 @@ import {reviewQualityFor} from '../../lib/review-quality';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
-import {loadPublishedMovieCardCatalog, loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
+import {loadProtectedMovieCardCatalog, loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
@@ -74,7 +74,7 @@ export async function getStaticPaths() {
     loadPublicWorkProfiles(),
     loadPublicProfiles(),
     loadPublicReleaseData(),
-    loadPublishedMovieCardCatalog({preservePerformerNames: true}),
+    loadProtectedMovieCardCatalog(),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const protectedCardTitles = new Map<string, string>(protectedCards.cards.map(({catalog_code, title}) => [catalog_code, title]));

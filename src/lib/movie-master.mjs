@@ -348,8 +348,8 @@ export const sortLatestAddedMovieCardRecords = (records) => {
   ));
 };
 
-export async function loadPublishedMovieCardCatalog(options = {}) {
-  const catalog = await loadPublishedMovieCardRecords(options);
+async function loadMovieCardCatalog(preservePerformerNames) {
+  const catalog = await loadPublishedMovieCardRecords({preservePerformerNames});
   const {records, ...metadata} = catalog;
   const cards = records.map(({card}) => card);
   cards.sort((left, right) => (
@@ -358,6 +358,14 @@ export async function loadPublishedMovieCardCatalog(options = {}) {
   ));
 
   return {...metadata, cards};
+}
+
+export async function loadPublishedMovieCardCatalog() {
+  return loadMovieCardCatalog(false);
+}
+
+export async function loadProtectedMovieCardCatalog() {
+  return loadMovieCardCatalog(true);
 }
 
 export async function loadLatestAddedMovieCardCatalog() {
