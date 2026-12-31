@@ -465,6 +465,13 @@
 - **現在怎麼擋：** 自動產生的檔案（例如 `data/search-index-v1.json`、`data/localization/pending-actress-names.json`）有合併衝突時，先合妥雙方的來源資料、姓名證據、程式與測試，再依序執行 `npm run search-index:build` 和 `npm run localization:pending`。禁止手動挑選 ours 或 theirs。PR #609 的背景腳本即使沒有衝突也重跑這兩個指令，並在推送前執行 `npm run search-index:check`。
 - **還缺什麼：** 目前由 PR #609 的腳本處理。若其他 PR 遇到同類衝突，仍須按本條重建並驗證。
 
+### 64. 封面評分沒有隨排程發布（2026-12-29，CJ-82）
+
+- **發生什麼** 12/24 的 253 個評分番號到 12/29 仍相同。12/29 的資料變更重審既有番號。12/28 補收 IPZZ-134 已產生 checkpoint，但當輪紀錄明寫未保存封面資料。
+- **根本原因** 本機提示要求寫共用封面 JSON。Hourly 與 Backfill 的 Editorial runner 只接收稿件 JSON，checkpoint 與 Publisher 沒有共用評分檔。OldFix 單頁提示限改正文，最終驗證、復原和提交也只接收指定作品檔。
+- **現在怎麼擋** 新評分寫入作品的 official-facts，隨既有 checkpoint 或 OldFix PR 流程送驗。寫入前核對保護名單，並拒絕覆寫評分。總分、圖源及成人證據欄位由 official-facts 驗證檢查，發布程式在驗證前向總檔只追加未評分的已發布番號。舊頁補強合併後由下一輪正常發布同步。排程測試驗證重跑與發布路徑。評分規則集中在 [封面還原度採集與評分](cover-rating-rules.md)。
+- **還缺什麼** 合併後同步四份本機提示，抽查三條排程自然產出的下一筆合格評分。實際圖檔和成人證據仍由採集人員或有能力核對的工具查證。
+
 ## 怎麼使用這份紀錄
 
 1. 開工先讀本檔與 `AGENTS.md` 開工必讀。
