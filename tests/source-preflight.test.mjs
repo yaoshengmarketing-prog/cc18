@@ -19,6 +19,27 @@ test('missing performer identities fail early instead of reaching image generati
   invalid.source_relations.performers = [];
   assert.throws(() => check(invalid), /performer relation count mismatch/);
 });
+test('OFJE-667 accepts the recorded actor credit and rejects an unlisted spelling', () => {
+  const record = {...structuredClone(source), id: 'OFJE-667'};
+  const relation = {
+    source_type: 'actor',
+    source_id: '25064',
+    stable_source_id: 'cc18.tv:actor:25064',
+    source_name: '鷲尾芽衣',
+    source_url: 'https://cc18.tv/search.php?s_type=actor&s_tid=25064',
+    observed_at: record.fetched_at,
+  };
+  record.actress = [relation.source_name];
+  record.source_relations.performers = [relation];
+  const preflight = () => validateSourceForPublication({movieId: record.id, source: record, localization});
+  const before = structuredClone(record);
+  preflight();
+  assert.deepEqual(record, before);
+
+  relation.source_name = '未核對姓名';
+  record.actress = [relation.source_name];
+  assert.throws(preflight, /localization source_name differs from the source relation/);
+});
 test('legacy missing series array fails early and cannot be guessed from a name', () => {
   const invalid = structuredClone(source);
   delete invalid.source_relations.series;
