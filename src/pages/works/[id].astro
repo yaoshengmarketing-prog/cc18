@@ -58,6 +58,11 @@ interface OrderedSeriesRecord {
   display_name: string;
   href: string;
 }
+interface ReadingCard {
+  href: string;
+  catalog_code: string;
+  title: string;
+}
 
 export async function getStaticPaths() {
   const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases, protectedCards] = await Promise.all([
@@ -72,7 +77,7 @@ export async function getStaticPaths() {
     loadPublishedMovieCardCatalog({preservePerformerNames: true}),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
-  const protectedCardTitles = new Map(protectedCards.cards.map(({catalog_code, title}) => [catalog_code, title]));
+  const protectedCardTitles = new Map<string, string>(protectedCards.cards.map(({catalog_code, title}) => [catalog_code, title]));
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
   const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
@@ -112,7 +117,7 @@ export async function getStaticPaths() {
         experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
           review, reviews, cast.map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
         ) : undefined,
-        reading: (readingLinks.get(review.data.id) ?? []).map((card) => batchThreeWorkEligible(review.data.id)
+        reading: (readingLinks.get(review.data.id) ?? []).map((card: ReadingCard) => batchThreeWorkEligible(review.data.id)
           ? card : {...card, title: protectedCardTitles.get(card.catalog_code) ?? card.title}),
         performers: cast,
         series: (seriesCatalog.ordered_series_by_work as Array<{
@@ -377,7 +382,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     {showReading && reading.length > 0 && <nav class="selection-analysis" aria-labelledby="work-reading-title">
       <div class="selection-panel">
         <h2 id="work-reading-title">接續閱讀</h2>
-        <ul>{reading.map((card: {href: string; catalog_code: string; title: string}) =>
+        <ul>{reading.map((card: ReadingCard) =>
           <li><a href={card.href}>{card.title.startsWith(card.catalog_code) ? card.title : `${card.catalog_code}　${card.title}`}</a></li>
         )}</ul>
       </div>
