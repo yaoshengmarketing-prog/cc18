@@ -23,7 +23,7 @@ coverUrl: https://cc18.tv/preview/80/b/D2TN_iuOOF-800.jpg?v=1795075402
 heroUrl: /media/works/2026/11/MUDR-390/hero-v1.jpg
 videoUrl: /media/works/2026/11/MUDR-390/vertical-v1.mp4
 shortReview: "本作的公開簡介從持續的網路誹謗寫到辨識身分、闖入住所與非自願報復。與同演員的 DSOD-031 相比，差別在衝突原本發生於匿名網路，還是當面霸凌與證據威脅；兩部都涉及需要先留意的強迫情境。"
-editorialAngle: "以衝突來源和非自願情境的具體差異，比較倉本蓳的報復題材作品，並提供不想看此類設定的讀者另一種企劃選項。"
+editorialAngle: "以衝突來源和非自願情境的具體差異，比較倉本堇的報復題材作品，並提供不想看此類設定的讀者另一種企劃選項。"
 sourceTags:
   - "AV女優片"
   - "720p"

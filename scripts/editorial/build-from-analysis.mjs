@@ -400,6 +400,10 @@ const today = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei'}).format
 const publicationCover = source.cover_source_url ?? '/images/movie-cover-fallback.svg';
 const creditedNames = batchThreeWorkEligible(movieId) ? creditedNameChanges(source.source_relations?.performers ?? []) : [];
 const publicCopy = (text) => useApprovedCreditedNames(text, creditedNames);
+const publicSections = result.sections.map(({heading, body}) => ({
+  heading: publicCopy(heading),
+  body: publicCopy(body),
+}));
 const markdown = `---
 id: ${movieId}
 sourceTitle: ${yamlText(source.title)}
@@ -431,7 +435,7 @@ videoStatus: pending
 featured: false
 ---
 
-${renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: publicCopy(result.title), sections: result.sections})}
+${renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: publicCopy(result.title), sections: publicSections})}
 `;
 const reviewPath = resolve(root, `content/reviews/${movieId}.md`);
 await writeFile(reviewPath, markdown);
@@ -500,6 +504,7 @@ await writeSearchContent({
   result,
   analysis: publishedAnalysis,
   registry,
+  publicCopy,
 });
 
 console.log(JSON.stringify({movie_id: movieId, brief: `data/editorial-briefs/${movieId}.json`, review: `content/reviews/${movieId}.md`, status: 'draft'}, null, 2));
