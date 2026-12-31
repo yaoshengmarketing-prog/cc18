@@ -2,7 +2,7 @@
 id: SQTE-717
 sourceTitle: "假日與女友。與愛撒嬌的女友親熱做愛溫泉約會 善場麻美"
 title: "SQTE-717｜善場麻美的溫泉旅館假日"
-seoTitle: "SQTE-717 善場麻美 選片評析｜善場麻美的溫泉旅館假日"
+seoTitle: "SQTE-717 善場麻美｜溫泉旅館約會選片評析"
 socialTitle: "SQTE-717：善場麻美的溫泉旅館假日"
 titleSignals:
   - 善場麻美的溫泉旅館假日

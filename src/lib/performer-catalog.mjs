@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
-import {loadProtectedMovieCardCatalog, loadPublishedMovieCardCatalog} from './movie-master.mjs';
+import {loadPublishedMovieCardCatalog} from './movie-master.mjs';
 import {
   parsePerformerSourceUrl,
   parsePerformerStableId,
@@ -286,6 +286,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       href: performerHref(id),
       // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
       primary_display_name: pageName,
+      legacy_display_name: pageName === legacyPageName ? undefined : legacyPageName,
       display_name_zh_tw: preservePerformerNames ? localized.display_name_zh_tw
         : approvedChinese(id) ?? localized.display_name_zh_tw,
       name_ja: localized.name_ja,
@@ -380,6 +381,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
         stable_performer_id: performer.stable_performer_id,
         primary_display_name: protectedWork ? legacyPageNames.get(id) : approvedChinese(id) ?? performer.primary_display_name,
         href: performer.href,
+        ...(legacyPageNames.get(id) && legacyPageNames.get(id) !== (approvedChinese(id) ?? performer.primary_display_name)
+          ? {legacy_display_name: legacyPageNames.get(id)} : {}),
         // Preserve the existing credit reconciliation driven by the original trial data.
         ...(legacyCreditAliasIds.has(id) ? {
           pilot_alias_names: performer.searchable_aliases.filter(({alias_seo_trial}) => alias_seo_trial).map(({name}) => name),
@@ -404,7 +407,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
 
 export async function loadPerformerCatalog({
   preservePerformerNames = false,
-  loadCardCatalog = preservePerformerNames ? loadProtectedMovieCardCatalog : loadPublishedMovieCardCatalog,
+  loadCardCatalog = loadPublishedMovieCardCatalog,
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadLocalization = () => readJson('data/localization/performers-zh-tw.json'),
   loadSearchIndex = () => readJson('data/search-index-v1.json'),

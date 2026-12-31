@@ -238,7 +238,8 @@ export async function buildSearchIndex() {
             .filter(({source}) => source?.url).map(({text}) => text)),
         ].map(clean).filter((name) => name && !existing.has(name));
         const exactAliases = correctionsById.get(stableActorId) ?? [];
-        current.names = performerNames({person: current, profile, rows, officialCast, exactAliases,
+        current.names = performerNames({person: {...current, display_name_zh_tw: clean(localized.display_name_zh_tw)},
+          profile, rows, officialCast, exactAliases,
           encyclopedia: encyclopediaById.get(stableActorId), evidence: nameEvidence[stableActorId]});
         const exactNames = exactAliases.map(({name}) => clean(name)).filter(Boolean);
         const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
@@ -251,11 +252,16 @@ export async function buildSearchIndex() {
         }
         if (approved?.display_name_zh_tw) {
           const names = current.profile_names ?? current.names;
-          current.profile_names = approvedPerformerNames(names, {
+          const normalized = approvedPerformerNames(names, {
             primary: approved.display_name_zh_tw,
             japanese: approved.name_ja ?? names.name_ja?.value,
             excluded_aliases: decision?.excluded_aliases,
           }, stableActorId);
+          const prior = names.former_spellings ?? [];
+          const represented = new Set([normalized.display_name_zh_tw, normalized.name_ja, normalized.name_kana,
+            normalized.name_romaji, ...normalized.aliases, ...normalized.former_spellings].filter(Boolean).map(({value}) => value));
+          normalized.former_spellings.push(...prior.filter(({value}) => !represented.has(value)));
+          current.profile_names = normalized;
         }
         const additional = [
           ...additionalPerformerSearchNames(current.names),

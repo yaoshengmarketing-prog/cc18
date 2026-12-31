@@ -431,7 +431,7 @@ videoStatus: pending
 featured: false
 ---
 
-${publicCopy(renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: result.title, sections: result.sections}))}
+${renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: publicCopy(result.title), sections: result.sections})}
 `;
 const reviewPath = resolve(root, `content/reviews/${movieId}.md`);
 await writeFile(reviewPath, markdown);

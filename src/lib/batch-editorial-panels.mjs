@@ -93,6 +93,7 @@ export function performerReleaseSummary(performer, publicProfile, today, officia
     .sort((left, right) => right.release_date.localeCompare(left.release_date));
   const names = [
     {label: '繁體中文藝名', values: [performer.primary_display_name]},
+    {label: '本站資料原有寫法', values: [performer.legacy_display_name]},
     {label: '日文藝名', values: [identity.name_ja]},
     {label: '假名', values: [identity.ruby]},
     {label: '羅馬拼音', values: [identity.romaji]},

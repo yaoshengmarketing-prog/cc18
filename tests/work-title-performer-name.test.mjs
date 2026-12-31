@@ -53,3 +53,23 @@ test('limits count complete rendered titles, including the brand affix and Unico
   assert.equal([...display(seventy)].length, 70);
   assert.equal(display(seventy + '字'), seventy + '字');
 });
+
+test('approved cast names expand in order beside another name, including a Romanized stage name', () => {
+  const first = workTitlePerformerName({
+    code: 'DSOD-134',
+    performer: {...performer, stable_performer_id: 'cc18.tv:actor:25698', primary_display_name: '有岡美羽'},
+  });
+  const second = workTitlePerformerName({
+    code: 'DSOD-134',
+    performer: {...performer, stable_performer_id: 'cc18.tv:actor:29933', primary_display_name: '百永紗里奈'},
+  });
+  const formatted = [first, second].reduce((text, candidate) => expandWorkTitle(text, candidate, {maxLength: 70}),
+    '有岡美羽與百永紗里奈，親友聚會後的獨占心');
+  assert.equal(formatted, '有岡美羽（有岡みう）與百永紗里奈（百永さりな），親友聚會後的獨占心');
+
+  const romanized = workTitlePerformerName({
+    code: 'MIDA-865',
+    performer: {...performer, stable_performer_id: 'cc18.tv:actor:27219', primary_display_name: 'UNPAI'},
+  });
+  assert.equal(expandWorkTitle('UNPAI｜深夜泳池', romanized, {maxLength: 70}), 'UNPAI（うんぱい）｜深夜泳池');
+});

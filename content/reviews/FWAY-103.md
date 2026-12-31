@@ -3,7 +3,7 @@ id: FWAY-103
 sourceTitle: "White Mirage 雛形美久琉"
 title: "FWAY-103 雛形美久琉｜純白形象與高畫質人像企劃選片評析"
 seoTitle: "FWAY-103 雛形美久琉選片評析｜純白形象與高畫質"
-socialTitle: "FWAY-103｜純白形象與高畫質人像企劃"
+socialTitle: "FWAY-103 雛形美久琉｜純白形象與高畫質人像企劃"
 titleSignals:
   - "雛形みくる"
   - "White"
@@ -23,7 +23,7 @@ heroUrl: /media/works/2026/09/FWAY-103/hero-v1.jpg
 videoUrl: /media/works/2026/09/FWAY-103/vertical-v1.mp4
 shortReview: "FWAY-103 以純白形象與高畫質人像企劃為來源設定，適合想按演員造型、泳裝與制服標籤篩選的讀者。"
 editorialAngle: "「White Mirage」以雛形みくる的純白造型與影像規格為主軸；來源沒有交代人物關係。"
-workTitle: "純白形象與高畫質人像企劃"
+workTitle: "雛形美久琉｜純白形象與高畫質人像企劃"
 modifiedAt: "2026-11-28"
 editorialFormat: "selection-analysis-v1"
 selectionScores:

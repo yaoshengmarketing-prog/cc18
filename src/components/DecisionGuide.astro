@@ -7,9 +7,6 @@ import {decisionGuideViewModel} from '../lib/decision-guide.mjs';
 import {officialFactsFor} from '../lib/official-facts';
 import {sharesOfficialSeries} from '../lib/official-comparison-series.mjs';
 import {allowsWorkSeoNames} from '../lib/work-display-titles.mjs';
-import {batchThreeWorkEligible} from '../lib/batch-three-protection.mjs';
-import {creditedNameChanges, useApprovedCreditedNames} from '../lib/credited-performer-names.mjs';
-import {sourceRecordFor} from '../lib/source-records';
 import protectedTitles from '../../data/localization/protected-work-recommendation-titles.json';
 
 interface TimelineItem {
@@ -23,7 +20,6 @@ const {content, related, timeline = [], showEvidenceMetrics = true} = Astro.prop
 const phaseLabel = {opening: '開端', middle: '中段', late: '後段'};
 const view = decisionGuideViewModel(content, timeline);
 const allowSeriesLabels = allowsWorkSeoNames(content.movie_id);
-const normalizeCast = batchThreeWorkEligible(content.movie_id);
 const originalTitles = (protectedTitles as Record<string, Record<string, string>>)[content.movie_id];
 const currentFacts = allowSeriesLabels ? officialFactsFor(content.movie_id) : undefined;
 const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recommendations, hasMetrics, hasContent} = view;
@@ -75,16 +71,13 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
       <div class="recommendation-list">
         {recommendations.map((item) => {
           const review = related.get(item.movie_id);
-          const names = normalizeCast
-            ? creditedNameChanges(sourceRecordFor(item.movie_id)?.source_relations?.performers ?? []) : [];
-          const display = (text: string) => useApprovedCreditedNames(text, names);
           return review && (
             <a href={reviewHref(review)}>
               <span class="mono-value">{item.movie_id}</span>
-              <b>{originalTitles?.[item.movie_id] ?? display(review.data.displayShortTitle ?? review.data.title)}</b>
+              <b>{originalTitles?.[item.movie_id] ?? (review.data.displayShortTitle ?? review.data.title)}</b>
               {currentFacts && sharesOfficialSeries(currentFacts, officialFactsFor(item.movie_id)) && <small>同官方系列</small>}
-              <p>{display(item.reason)}</p>
-              <small>共同：{item.shared_signals.map(display).join('、')}　／　差異：{item.contrast_signals.map(display).join('、')}</small>
+              <p>{item.reason}</p>
+              <small>共同：{item.shared_signals.join('、')}　／　差異：{item.contrast_signals.join('、')}</small>
             </a>
           );
         })}

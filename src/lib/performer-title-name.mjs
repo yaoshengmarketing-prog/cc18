@@ -33,9 +33,9 @@ export function formatPerformerTitleName(primaryName, japaneseName = null, appro
     : primaryName;
 }
 
-export function canFormatPerformerTitleName(performer, name = performer.primary_display_name) {
+export function canFormatPerformerTitleName(performer, name = performer.primary_display_name, approved = false) {
   const {stable_performer_id: id, index_decision: index} = performer;
-  return index === 'INDEX_READY' && !pendingIds.has(id) && isChineseName(name);
+  return index === 'INDEX_READY' && !pendingIds.has(id) && (approved || isChineseName(name));
 }
 
 /**

@@ -8,9 +8,6 @@ import {
 import {resolveProjectRoot} from './project-root.mjs';
 import {isExcluded} from './exclusions.mjs';
 import {resolvePublicWorkDate} from './public-work-date.mjs';
-import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
-import {approvedPerformerTitleNames} from './performer-title-name.mjs';
-import {creditedNameChanges, useApprovedCreditedNames} from './credited-performer-names.mjs';
 
 const root = resolveProjectRoot();
 const displayOverrides = (await import('../../data/display-overrides.json', {with: {type: 'json'}})).default.works ?? {};
@@ -164,7 +161,6 @@ export const loadPublishedWorkEvidenceCatalog = async ({
 };
 
 export const loadPublishedMovieCardRecords = async ({
-  preservePerformerNames = false,
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadTaxonomy = () => readJson('data/taxonomy.json'),
   loadMaster = readJson,
@@ -222,15 +218,11 @@ export const loadPublishedMovieCardRecords = async ({
       card: {
         stable_movie_id: String(master.stable_movie_id),
         source_cover: String(master.source.source_cover),
-        title: preservePerformerNames || batchThreeProtectedPaths.has(href) ? title : useApprovedCreditedNames(title,
-          creditedNameChanges(master.source.performer_relations ?? [])),
+        title: String(title),
         catalog_code: String(master.source.catalog_code),
         ...publicDate,
         source_release_date: sourceReleaseDate,
-        performers: (master.display?.performers ?? []).map(({source_actor_id: id, display_name: displayName}) =>
-          clean(preservePerformerNames || batchThreeProtectedPaths.has(href)
-            ? displayName : approvedPerformerTitleNames(id)?.display_name_zh_tw ?? displayName),
-        ).filter(Boolean),
+        performers: (master.display?.performers ?? []).map(({display_name: displayName}) => clean(displayName)).filter(Boolean),
         canonical_topics: canonicalTopicTagIds.slice(0, 2).map((id) => ({id, label: tagLabels.get(id)})),
         has_remotion_promo: Boolean(clean(master.media?.remotion_promo_ref)),
         href: String(href),
@@ -348,8 +340,8 @@ export const sortLatestAddedMovieCardRecords = (records) => {
   ));
 };
 
-async function loadMovieCardCatalog(preservePerformerNames) {
-  const catalog = await loadPublishedMovieCardRecords({preservePerformerNames});
+export async function loadPublishedMovieCardCatalog() {
+  const catalog = await loadPublishedMovieCardRecords();
   const {records, ...metadata} = catalog;
   const cards = records.map(({card}) => card);
   cards.sort((left, right) => (
@@ -358,14 +350,6 @@ async function loadMovieCardCatalog(preservePerformerNames) {
   ));
 
   return {...metadata, cards};
-}
-
-export async function loadPublishedMovieCardCatalog() {
-  return loadMovieCardCatalog(false);
-}
-
-export async function loadProtectedMovieCardCatalog() {
-  return loadMovieCardCatalog(true);
 }
 
 export async function loadLatestAddedMovieCardCatalog() {

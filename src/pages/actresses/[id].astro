@@ -93,7 +93,6 @@ export async function getStaticPaths() {
   ]);
   const seriesById = new Map(seriesCatalog.series.map(record => [record.stable_series_id, record]));
   const seriesByWork = new Map(seriesCatalog.ordered_series_by_work.map(record => [record.stable_movie_id, record.series]));
-  const catalogNames = new Map(catalog.performers.map((person: PerformerPageRecord) => [person.stable_performer_id, person.primary_display_name]));
   const protectedPeople = new Map<string, PerformerPageRecord>(
     (protectedCatalog.performers as PerformerPageRecord[]).map((person) => [person.stable_performer_id, person]),
   );
@@ -107,7 +106,6 @@ export async function getStaticPaths() {
   return (catalog.performers as PerformerPageRecord[]).map((current) => {
     const enhanced = !batchThreeProtectedPaths.has(current.href);
     const performer = enhanced ? current : protectedPeople.get(current.stable_performer_id) ?? current;
-    const pageNames = enhanced ? catalogNames : protectedNames;
     const publicProfile = publicProfiles.get(performer.route_segment) ?? null;
     const officialNames = publicProfile?.rows.find((row: {key: string}) => row.key === 'name_ja')?.items
       .filter((item: {grade: string}) => item.grade === 'A').map((item: {text: string}) => item.text) ?? [];
@@ -130,11 +128,11 @@ export async function getStaticPaths() {
         careerIndex: enhanced ? performerCareerIndex(profilePerformer, releases, today) : undefined,
         experimentTimeline,
         experimentSocials,
-        catalogNames: pageNames,
+        catalogNames: protectedNames,
         seriesLinks: indexableCrossLinks(performer.href, relatedSeries),
         publicProfile,
         releaseSummary,
-        collaborations: releaseSummary || enhanced ? performerCollaborations(profilePerformer, releases, pageNames, seriesByWork) : [],
+        collaborations: releaseSummary || enhanced ? performerCollaborations(profilePerformer, releases, protectedNames, seriesByWork) : [],
         today,
       },
     };
@@ -299,7 +297,7 @@ const structuredData = [
     {performer.co_performers.length > 0 && <section class="performer-relations" aria-labelledby="performer-co-title">
       <h2 id="performer-co-title">本站收錄共演</h2>
       <p>依本站已發布作品計算，同一作品中出現的演員：</p>
-      <ul>{performer.co_performers.map((person) => <li><a href={person.href} data-performer-id={person.stable_performer_id}>{person.name}</a><span>{person.count} 部共同作品</span></li>)}</ul>
+      <ul>{performer.co_performers.map((person) => <li><a href={person.href} data-performer-id={person.stable_performer_id}>{catalogNames.get(person.stable_performer_id) ?? person.name}</a><span>{person.count} 部共同作品</span></li>)}</ul>
     </section>}
 
     {performer.frequent_studios.length > 0 && <section class="performer-relations" aria-labelledby="performer-studios-title">

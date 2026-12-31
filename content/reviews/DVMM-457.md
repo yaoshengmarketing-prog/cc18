@@ -2,7 +2,7 @@
 id: DVMM-457
 sourceTitle: "【4K】和班上的頂級辣妹在應召外送中重逢！為了復仇把她變成專屬口交寵物並顏射SEX！釋愛麗絲"
 title: "DVMM-457 釋愛麗絲｜舊識重逢的報復設定"
-seoTitle: "DVMM-457 釋愛麗絲（釋愛麗絲）｜舊識重逢的報復設定"
+seoTitle: "DVMM-457 釋愛麗絲｜舊識重逢的報復設定"
 socialTitle: "DVMM-457 釋愛麗絲：舊識重逢的報復企劃怎麼選"
 titleSignals:
   - "釈アリス"
