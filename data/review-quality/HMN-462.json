@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "HMN-462",
+  "review_sha256": "c1fc58efaa62c30d94b488b69539010d0c73ec9428dc3a7d35af56737f788def",
+  "selected_thesis": "本作的辨識點是姊姊友人在應召網站工作的祕密被發現，並成為男主角提出要求的籌碼；偏好合意相遇設定的讀者，可改查小花暖的末班車題材作品。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較同演員作品的關係起點：祕密被用作籌碼，與陌生人合意相遇，指向不同的選片需求。",
+    "source_keywords": [
+      "小花暖",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的關係起點是姊姊友人的工作祕密被發現，男主角以保密提出要求。",
+      "supports": "本作來源檔簡介與本中官方作品原題。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "EBWH-349 的來源簡介寫明末班車相遇及雙方同意。",
+      "supports": "兩部作品可按關係起點與同意設定作選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本中作品頁與 FANZA 公開前端資料分別記錄發售、DVD 及配信資料。",
+      "supports": "日期類型與版本片長應分開陳述。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論保密要脅情節在影片中的處理方式或演出品質。",
+    "未將同演員或相近題材作品稱為官方前後作。",
+    "未編造評價、章節、觀影片段或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
