@@ -68,7 +68,9 @@ export function performerTitleDecision(id) {
 
 /** @param {string | null} [romaji] */
 export function performerPageAliases(performer, titleName, romaji = null) {
-  const existing = performer.schema_alternate_names;
+  const existing = performer.legacy_display_name
+    ? [...new Set([...performer.schema_alternate_names, performer.legacy_display_name])]
+    : performer.schema_alternate_names;
   const id = performer.stable_performer_id;
   const decision = titleName && performerTitleDecision(id);
   const approved = titleName && approvedPerformerTitleNames(id);

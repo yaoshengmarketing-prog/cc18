@@ -238,6 +238,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
 
   const performers = [];
   const legacyPageNames = new Map();
+  const legacyAliasNames = new Map();
   for (const id of relationIds) {
     const relations = publicMasters
       .flatMap((master) => master.source.performer_relations)
@@ -279,6 +280,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       ? legacyPageName : approvedChinese(id) ?? legacyPageName;
     const profile = profileById.get(id) ?? null;
     const publicAliases = publicPerformerAliases(pageName, localized.aliases, profile, encyclopedia?.identity.aliases);
+    legacyAliasNames.set(id, pageName === legacyPageName ? publicAliases.map(({name}) => name)
+      : publicPerformerAliases(legacyPageName, localized.aliases, profile, encyclopedia?.identity.aliases).map(({name}) => name));
     const index = encyclopedia ? encyclopediaIndexDecision(encyclopedia) : performerIndexDecision(publicWorks.length);
     performers.push({
       stable_performer_id: id,
@@ -377,9 +380,17 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       // Keep the pre-supplement credits on protected work pages.
       const aliases = protectedWork && performer.profile_alternate_names
         ? performer.profile_alternate_names : performer.schema_alternate_names;
+      const legacyName = legacyPageNames.get(id);
+      const name = protectedWork ? legacyName : approvedChinese(id) ?? performer.primary_display_name;
+      const previousAliases = legacyAliasNames.get(id) ?? [];
+      // Promoting an alias to the main name must not drop the work's Person and URL.
+      const workAliases = legacyName !== name && (aliases.length || previousAliases.length)
+        ? [...new Set([...aliases, ...previousAliases, approvedNames.get(id)?.name_ja ?? performer.name_ja, legacyName])]
+          .filter((alias) => alias && alias.normalize('NFKC') !== name.normalize('NFKC'))
+        : aliases;
       return {
         stable_performer_id: performer.stable_performer_id,
-        primary_display_name: protectedWork ? legacyPageNames.get(id) : approvedChinese(id) ?? performer.primary_display_name,
+        primary_display_name: name,
         href: performer.href,
         ...(legacyPageNames.get(id) && legacyPageNames.get(id) !== (approvedChinese(id) ?? performer.primary_display_name)
           ? {legacy_display_name: legacyPageNames.get(id)} : {}),
@@ -387,7 +398,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
         ...(legacyCreditAliasIds.has(id) ? {
           pilot_alias_names: performer.searchable_aliases.filter(({alias_seo_trial}) => alias_seo_trial).map(({name}) => name),
         } : {}),
-        public_alias_names: allowsWorkSeoNames(code) ? aliases : [],
+        public_alias_names: allowsWorkSeoNames(code) ? workAliases : [],
       };
     }),
   }));

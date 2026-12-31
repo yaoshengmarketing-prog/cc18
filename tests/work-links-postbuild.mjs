@@ -61,6 +61,20 @@ test('work templates link the review’s source and retain a text-only H1, inclu
   assert.deepEqual([...listedCards.keys()], []);
 });
 
+test('promoting the only former alias to the main name retains the linked Person', () => {
+  for (const [code, count] of [['apak-342', 1], ['waaa-704', 2]]) {
+    const $ = readPage('works/' + code + '/index.html');
+    const schemas = JSON.parse($('script[type="application/ld+json"]').first().text());
+    const people = schemas.find((record) => record['@type'] === 'Article').about
+      .filter((record) => record['@type'] === 'Person');
+    assert.equal(people.length, count, code);
+    const person = people.find(({url}) => url === 'https://jav.com.tw/actresses/cc18-tv-actor-34984/');
+    assert.equal(person?.name, '釋愛麗絲', code);
+    assert.ok(person.alternateName.includes('釈アリス'), code);
+    assert.equal($('.fact-sheet a[href="/actresses/cc18-tv-actor-34984/"]').text(), person.name, code);
+  }
+});
+
 test('header promotion and visible link styles apply outside the works template', () => {
   const $ = readPage('works/dsod-165/index.html');
   for (const page of [$, readPage('works/waaa-699/index.html'), readPage('actresses/index.html'), readPage('index.html')]) {

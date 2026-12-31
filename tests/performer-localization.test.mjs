@@ -135,8 +135,13 @@ test('localized display names preserve legacy approvals and require evidence for
 });
 
 test('work aliases retain original credits on protected pages and follow the full catalog elsewhere', async () => {
-  const catalog = await loadPerformerCatalog();
-  const localizations = buildPerformerLocalizationMap(await readJson('data/localization/performers-zh-tw.json'));
+  const [catalog, legacyCatalog, localization] = await Promise.all([
+    loadPerformerCatalog(),
+    loadPerformerCatalog({preservePerformerNames: true}),
+    readJson('data/localization/performers-zh-tw.json'),
+  ]);
+  const localizations = buildPerformerLocalizationMap(localization);
+  const approvedNames = buildApprovedPerformerTitleNames(localization);
   for (const [id, [name, aliases]] of pilotAliases) {
     const performer = catalog.performers.find(({stable_performer_id: stableId}) => id === stableId);
     assert.equal(performer.primary_display_name, name);
@@ -144,17 +149,25 @@ test('work aliases retain original credits on protected pages and follow the ful
     assert.deepEqual(localizations.get(id).aliases.filter((alias) => alias.schema_eligible).map((alias) => alias.name), aliases);
   }
   const byId = new Map(catalog.performers.map((person) => [person.stable_performer_id, person]));
+  const legacyById = new Map(legacyCatalog.performers.map((person) => [person.stable_performer_id, person]));
   for (const {stable_movie_id: workId, performers} of catalog.ordered_performers_by_work) {
     for (const performer of performers) {
       assert.deepEqual(performer.pilot_alias_names, pilotAliases.get(performer.stable_performer_id)?.[1]);
       const person = byId.get(performer.stable_performer_id);
+      const legacy = legacyById.get(performer.stable_performer_id);
       const code = workId.slice(5);
       const protectedSupplement = batchThreeProtectedPaths.has('/works/' + code.toLowerCase() + '/')
         && person.encyclopedia?.preserve_profile;
-      const aliases = protectedSupplement
+      let aliases = protectedSupplement
         ? publicPerformerAliases(person.primary_display_name, localizations.get(person.stable_performer_id)?.aliases ?? [], person.profile)
           .map(({name}) => name)
         : person.schema_alternate_names;
+      if (legacy.primary_display_name !== performer.primary_display_name
+        && (aliases.length || legacy.schema_alternate_names.length)) {
+        const japaneseName = approvedNames.get(performer.stable_performer_id)?.name_ja ?? person.name_ja;
+        aliases = [...new Set([...aliases, ...legacy.schema_alternate_names, japaneseName, legacy.primary_display_name])]
+          .filter((alias) => alias && alias.normalize('NFKC') !== performer.primary_display_name.normalize('NFKC'));
+      }
       assert.deepEqual(performer.public_alias_names, allowsWorkSeoNames(code) ? aliases : [], code);
     }
   }
