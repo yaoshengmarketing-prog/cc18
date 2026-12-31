@@ -25,6 +25,7 @@ import {isControlWork} from '../../lib/control-group.mjs';
 import {publicWorkDataHref, publicWorkDataLabel} from '../../lib/public-outbound.mjs';
 import {CC18_PROMO_REL, cc18WorkPromoHref} from '../../lib/cc18-promo-link.mjs';
 import {expandWorkTitle, workTitlePerformerName} from '../../lib/work-title-performer-name.mjs';
+import {creditedNameChanges, useApprovedCreditedNames} from '../../lib/credited-performer-names.mjs';
 import {namesMatch} from '../../lib/official-facts-match.mjs';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
 import DecisionGuide from '../../components/DecisionGuide.astro';
@@ -343,7 +344,9 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
       </div>
       {actorWorks.length > 0 && <div class="selection-panel">
         <h2>演員作品時間軸 <small>本站收錄範圍</small></h2>
-        <ol>{actorWorks.map((item) => <li><time datetime={item.data.releaseDate.toISOString().slice(0, 10)}>{formatDate(item.data.releaseDate)}</time>　<a href={reviewHref(item)}>{item.data.id}</a>：{item.data.editorialAngle}</li>)}</ol>
+        <ol>{actorWorks.map((item) => <li><time datetime={item.data.releaseDate.toISOString().slice(0, 10)}>{formatDate(item.data.releaseDate)}</time>　<a href={reviewHref(item)}>{item.data.id}</a>：{batchThreeWorkEligible(review.data.id)
+          ? useApprovedCreditedNames(item.data.editorialAngle, creditedNameChanges(sourceRecordFor(item.data.id)?.source_relations?.performers ?? []))
+          : item.data.editorialAngle}</li>)}</ol>
       </div>}
       {(coPerformers.length > 0 || frequentStudios.length > 0) && <div class="selection-panel">
         <h2>共演與常合作片商</h2>

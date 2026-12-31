@@ -22,7 +22,7 @@ coverUrl: https://cc18.tv/preview/80/b/hqJ6wEI306J-800.jpg?v=1787740803
 heroUrl: /media/works/2026/08/SDAB-358/hero-v1.png
 videoUrl: /media/works/2026/08/SDAB-358/vertical-v1.mp4
 shortReview: "SDAB-358 聚焦要結愛的課程式企劃。來源文案說要結愛在首次拍攝一個月後接受「課程」企劃，並提到講師指導；相澤澪也列在本站出演者欄。"
-editorialAngle: "來源文案說要結愛在首次拍攝一個月後接受「課程」企劃，並提到講師指導；相澤澪也列在本站出演者欄。"
+editorialAngle: "來源文案說要結愛在首次拍攝一個月後接受「課程」企劃，並提到講師指導；相沢澪也列在本站出演者欄。"
 shortBodyReason: "本片已有官方日期、兩筆片長紀錄與課程設定；同演員作品的可引用對照資料與官方章節資料仍不足，故不作逐項情節比較。"
 selectionScores:
   topicClarity:

@@ -24,7 +24,7 @@ coverUrl: https://cc18.tv/preview/80/b/ojPI4FlIL5B-800.jpg?v=1797741396
 heroUrl: /media/works/2026/12/DSOD-144/hero-v1.jpg
 videoUrl: /media/works/2026/12/DSOD-144/vertical-v1.mp4
 shortReview: "來源簡介以華入職男士按摩店、遭遇客訴與取得接待手冊串起設定。想找服務工作中的戀愛式接待題材，可先看本作；偏好營業權受威脅的人物困境，則可比較 DSOD-117。"
-editorialAngle: "用公開簡介中的工作起點與接待手冊，辨認本作和姫咲華其他已發布評析的設定差異。"
+editorialAngle: "用公開簡介中的工作起點與接待手冊，辨認本作和姬咲華其他已發布評析的設定差異。"
 sourceTags:
   - "中出"
   - "AV女優片"

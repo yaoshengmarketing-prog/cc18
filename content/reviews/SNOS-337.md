@@ -21,7 +21,7 @@ coverUrl: https://cc18.tv/preview/80/b/noSBkfWDgj-800.jpg?v=1789814362
 heroUrl: /media/works/2026/09/SNOS-337/hero-v1.jpg
 videoUrl: /media/works/2026/09/SNOS-337/vertical-v1.mp4
 shortReview: "SNOS-337 以來源宣傳的蜜戀乃葉 20 歲形象及一個月準備期為重點，適合按演員與個人展示企劃挑片的讀者。"
-editorialAngle: "以來源宣傳的 20 歲形象與一個月準備期辨認蜜戀乃葉的個人展示企劃。"
+editorialAngle: "以來源宣傳的 20 歲形象與一個月準備期辨認蜜このは的個人展示企劃。"
 sourceTags:
   - AV女優片
   - 巨乳

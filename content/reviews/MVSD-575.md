@@ -23,7 +23,7 @@ coverUrl: https://cc18.tv/preview/80/b/q7oChsetZe0-800.jpg?v=1734056994
 heroUrl: /media/works/2023/12/MVSD-575/hero-v1.jpg
 videoUrl: /media/works/2023/12/MVSD-575/vertical-v1.mp4
 shortReview: "本作以旁觀者發現教師另一面後希望加入關係為起點，來源簡介列出校內場景及卡拉 OK 店；同演員的 PRED-888 則由已有女友引發教師嫉妒。這是公開設定的選片差異，並非成片表現評價。"
-editorialAngle: "以人物關係的起點區分根尾明里兩部女教師題材，並交代本作場景不只限於校內。"
+editorialAngle: "以人物關係的起點區分根尾朱里兩部女教師題材，並交代本作場景不只限於校內。"
 sourceTags:
   - "中出"
   - "AV女優片"

@@ -24,7 +24,7 @@ coverUrl: https://cc18.tv/preview/80/b/4JGMME2281b-800.jpg?v=1790649898
 heroUrl: /media/works/2021/12/VENX-098/hero-v1.jpg
 videoUrl: /media/works/2021/12/VENX-098/vertical-v1.mp4
 shortReview: "VENX-098 由根尾明里演出。來源簡介從丈夫外出工作、叔母與外甥同住數月寫起；若想比較同演員另一種以哥哥女友來訪展開的祕密關係，可對照 HMN-777。"
-editorialAngle: "用人物原有關係與同住時間，區分本作和根尾明里其他家庭關係題材；日期與片長依已核對的類型及版本分列。"
+editorialAngle: "用人物原有關係與同住時間，區分本作和根尾朱里其他家庭關係題材；日期與片長依已核對的類型及版本分列。"
 sourceTags:
   - "中出"
   - "中文"
