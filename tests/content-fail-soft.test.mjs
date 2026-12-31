@@ -73,6 +73,10 @@ const buildFixture = async (contentPaths = [
     'scripts/editorial/lib/source-date-type-inference.mjs',
     'src/lib/performer-localization-policy.mjs',
     'src/lib/performer-identity.mjs',
+    'src/lib/performer-title-name.mjs',
+    'src/lib/credited-performer-names.mjs',
+    'src/lib/batch-three-protection.mjs',
+    'src/lib/control-group.mjs',
     'src/lib/official-facts-policy.mjs',
     'src/lib/cover-rating-policy.mjs',
     'src/lib/performer-url.mjs',
@@ -87,8 +91,12 @@ const buildFixture = async (contentPaths = [
     'data/tag-candidates.json',
     'data/editorial-exclusions',
     'data/experiments/layout-pilot-20261210.json',
+    'data/experiments/exp-28pages-20261213.json',
     'data/search-index-v1.json',
     'data/localization/performers-zh-tw.json',
+    'data/localization/performer-name-evidence.json',
+    'data/localization/performer-title-name-pending.json',
+    'docs/upgrade-2026-11-29/groups.json',
     ...contentPaths,
   ]) await copyPath(root, path);
   return root;
