@@ -5,6 +5,7 @@ import {validateSourceForPublication, restoreSourceRelations} from '../scripts/p
 
 const source = JSON.parse(await readFile(new URL('../data/source-records/DSOD-067.json', import.meta.url), 'utf8'));
 const localization = JSON.parse(await readFile(new URL('../data/localization/performers-zh-tw.json', import.meta.url), 'utf8'));
+const ofjeCredit = JSON.parse(await readFile(new URL('./fixtures/source-preflight/ofje-667-performer.json', import.meta.url), 'utf8'));
 const check = (record) => validateSourceForPublication({movieId: source.id, source: record, localization});
 test('excluded source fails publication preflight', () => {
   assert.throws(() => validateSourceForPublication({movieId: 'DSOD-093', source: {id: 'DSOD-093'}, localization}), /excluded work/);
@@ -21,14 +22,7 @@ test('missing performer identities fail early instead of reaching image generati
 });
 test('OFJE-667 accepts the recorded actor credit and rejects an unlisted spelling', () => {
   const record = {...structuredClone(source), id: 'OFJE-667'};
-  const relation = {
-    source_type: 'actor',
-    source_id: '25064',
-    stable_source_id: 'cc18.tv:actor:25064',
-    source_name: '鷲尾芽衣',
-    source_url: 'https://cc18.tv/search.php?s_type=actor&s_tid=25064',
-    observed_at: record.fetched_at,
-  };
+  const relation = {...ofjeCredit, observed_at: record.fetched_at};
   record.actress = [relation.source_name];
   record.source_relations.performers = [relation];
   const preflight = () => validateSourceForPublication({movieId: record.id, source: record, localization});
