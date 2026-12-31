@@ -81,4 +81,4 @@ featured: false
 
 ## 作品資料與核對
 
-番號 DSOD-118；來源演員署名木下日葵（花澤日葵），片商ダスッ！；官方系列欄未列。來源檔日期 2026-11-20，ダスッ！官方發售日 2026-11-24、片長 120 分鐘、導演三島六三郎。原題與完整標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=wDXhQh_SFcd&cat=19)，版本欄位見[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod118)；站內可查[演員收錄頁](/actresses/cc18-tv-actor-30287/)與[編輯方法](/method/)。
+番號 DSOD-118；來源演員署名木下日葵（曾用名：花澤日葵），片商ダスッ！；官方系列欄未列。來源檔日期 2026-11-20，ダスッ！官方發售日 2026-11-24、片長 120 分鐘、導演三島六三郎。原題與完整標籤見作品資料區。設定依[來源作品頁](https://cc18.tv/player.php?uuid=wDXhQh_SFcd&cat=19)，版本欄位見[ダスッ！官方作品頁](https://dasdas.jp/works/detail/dsod118)；站內可查[演員收錄頁](/actresses/cc18-tv-actor-30287/)與[編輯方法](/method/)。

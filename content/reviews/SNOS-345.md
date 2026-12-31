@@ -21,7 +21,7 @@ sourceSite: cc18.tv
 coverUrl: https://cc18.tv/preview/80/b/uqDKPGA7S7C-800.jpg?v=1787359215
 heroUrl: /media/works/2026/08/SNOS-345/hero-v2.jpg
 videoUrl: /media/works/2026/08/SNOS-345/vertical-v1.mp4
-shortReview: "鷲尾めい飾演的角色為了獲得喜歡的前輩稱讚而走進美容院，來源簡介的轉折是店內安排讓她偏離原本的變美目的。想看暗戀動機帶出的美容院劇情可依此選片；介意欺騙與受迫設定則可略過。"
+shortReview: "鷲尾芽衣飾演的角色為了獲得喜歡的前輩稱讚而走進美容院，來源簡介的轉折是店內安排讓她偏離原本的變美目的。想看暗戀動機帶出的美容院劇情可依此選片；介意欺騙與受迫設定則可略過。"
 editorialAngle: "暗戀前輩的變美動機帶出美容院劇情；介意欺騙與受迫轉折者可略過"
 
 selectionScores:

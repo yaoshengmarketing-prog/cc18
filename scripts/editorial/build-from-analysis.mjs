@@ -15,6 +15,8 @@ import {createTaxonomyHelpers} from '../tags/taxonomy.mjs';
 import {loadEditorialKnowledge} from './lib/editorial-knowledge.mjs';
 import {readPageTitleIndex, disambiguateNewWorkTitle} from '../seo/page-title-preflight.mjs';
 import {layoutPilotIds} from '../../src/lib/layout-pilot.mjs';
+import {batchThreeWorkEligible} from '../../src/lib/batch-three-protection.mjs';
+import {creditedNameChanges, useApprovedCreditedNames} from '../../src/lib/credited-performer-names.mjs';
 
 const movieId = process.argv.slice(2).find((argument) => !argument.startsWith('--'))?.trim().toUpperCase();
 if (!movieId || !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/.test(movieId)) {
@@ -396,12 +398,14 @@ const yamlText = (value) => JSON.stringify(value);
 const yamlList = (values) => values.length ? values.map((value) => `  - ${value}`).join('\n') : '  []';
 const today = new Intl.DateTimeFormat('en-CA', {timeZone: 'Asia/Taipei'}).format(new Date());
 const publicationCover = source.cover_source_url ?? '/images/movie-cover-fallback.svg';
+const creditedNames = batchThreeWorkEligible(movieId) ? creditedNameChanges(source.source_relations?.performers ?? []) : [];
+const publicCopy = (text) => useApprovedCreditedNames(text, creditedNames);
 const markdown = `---
 id: ${movieId}
 sourceTitle: ${yamlText(source.title)}
-${source.original_title_ja ? `originalTitleJa: ${yamlText(source.original_title_ja)}\n` : ''}${source.translated_title_zh_tw ? `translatedTitleZhTw: ${yamlText(source.translated_title_zh_tw)}\n` : ''}${codexTitles ? `workTitle: ${yamlText(codexTitles.work_title)}\ndisplayShortTitle: ${yamlText(codexTitles.display_short_title)}\n` : ''}title: ${yamlText(result.title)}
-seoTitle: ${yamlText(result.seo_title)}
-socialTitle: ${yamlText(result.social_title)}
+${source.original_title_ja ? `originalTitleJa: ${yamlText(source.original_title_ja)}\n` : ''}${source.translated_title_zh_tw ? `translatedTitleZhTw: ${yamlText(source.translated_title_zh_tw)}\n` : ''}${codexTitles ? `workTitle: ${yamlText(publicCopy(codexTitles.work_title))}\ndisplayShortTitle: ${yamlText(publicCopy(codexTitles.display_short_title))}\n` : ''}title: ${yamlText(publicCopy(result.title))}
+seoTitle: ${yamlText(publicCopy(result.seo_title))}
+socialTitle: ${yamlText(publicCopy(result.social_title))}
 titleSignals:
 ${yamlList(signalValues.map(yamlText))}
 titleVersion: ${codexTitles ? 2 : 1}
@@ -414,8 +418,8 @@ series: ${yamlText(source.series ?? '')}
 sourceUrl: ${source.source_url}
 sourceSite: cc18.tv
 coverUrl: ${publicationCover}
-shortReview: ${yamlText(result.short_review)}
-editorialAngle: ${yamlText(result.editorial_angle)}
+shortReview: ${yamlText(publicCopy(result.short_review))}
+editorialAngle: ${yamlText(publicCopy(result.editorial_angle))}
 sourceTags:
 ${yamlList((source.source_tags ?? []).map(yamlText))}
 canonicalTagIds:
@@ -427,7 +431,7 @@ videoStatus: pending
 featured: false
 ---
 
-${renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: result.title, sections: result.sections})}
+${publicCopy(renderEditorialMarkdownBody({titleVersion: codexTitles ? 2 : 1, title: result.title, sections: result.sections}))}
 `;
 const reviewPath = resolve(root, `content/reviews/${movieId}.md`);
 await writeFile(reviewPath, markdown);

@@ -7,7 +7,7 @@ export const coverScoreWeights = Object.freeze({
 });
 
 const tags = new Set(['臉修尖', '膚色修白', '磨皮過重', '睫毛落差大', '腰線修窄']);
-const offTopic = /衣服|服裝|穿搭|外搭|衣著|配件|髮型|髮色|秀髮|妝髮|瀏海|打光|燈光|光線|色調|濾鏡|造型|光影|棚光|冷光|暖光/u;
+const offTopic = /衣服|服裝|穿搭|外搭|衣著|配件|髮型|髮色|秀髮|妝髮|瀏海|打光|燈光|光線|色調|濾鏡|造型|光影|棚光|冷光|暖光|背景|布景|道具/u;
 const disclaimer = /依據樣品圖比對|僅供參考|未觀看正片|不代表實際/u;
 const nonempty = (value) => typeof value === 'string' && value.trim().length > 0;
 

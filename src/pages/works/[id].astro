@@ -72,7 +72,7 @@ export async function getStaticPaths() {
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
-  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
   const knownPerformerNames = new Set(searchIndex.performers.flatMap((person) => [
     person.display_name, person.name_ja, ...person.searchable_aliases,
   ].filter((name): name is string => Boolean(name))));
@@ -242,7 +242,9 @@ const structuredData: Array<Record<string, unknown>> = [
     ...(isSelectionAnalysis ? {author: {'@type': 'Organization', name: SITE_NAME, url: new URL('/', pageUrl).href}} : {}),
     about: [
       review.data.id,
-      ...review.data.actress,
+      ...(batchThreeWorkEligible(review.data.id) && performers.length
+        ? performers.map((item: OrderedPerformerRecord) => item.primary_display_name)
+        : review.data.actress),
       ...performers.filter((item: OrderedPerformerRecord) => item.public_alias_names.length)
         .map((item: OrderedPerformerRecord) => ({
           '@type': 'Person',
