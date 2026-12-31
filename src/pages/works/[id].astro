@@ -25,6 +25,7 @@ import {isControlWork} from '../../lib/control-group.mjs';
 import {publicWorkDataHref, publicWorkDataLabel} from '../../lib/public-outbound.mjs';
 import {CC18_PROMO_REL, cc18WorkPromoHref} from '../../lib/cc18-promo-link.mjs';
 import {expandWorkTitle, workTitlePerformerName} from '../../lib/work-title-performer-name.mjs';
+import {publicReviewData, publicWorkCopy} from '../../lib/reviews';
 import {approvedPerformerChineseName} from '../../lib/performer-title-name.mjs';
 import {namesMatch} from '../../lib/official-facts-match.mjs';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
@@ -38,7 +39,7 @@ import {reviewQualityFor} from '../../lib/review-quality';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
-import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
+import {loadLegacyMovieCardCatalog, loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
@@ -66,7 +67,7 @@ interface ReadingCard {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases, legacyCardCatalog] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
@@ -75,7 +76,9 @@ export async function getStaticPaths() {
     loadPublicWorkProfiles(),
     loadPublicProfiles(),
     loadPublicReleaseData(),
+    loadLegacyMovieCardCatalog(),
   ]);
+  const legacyTitles = new Map(legacyCardCatalog.cards.map((card) => [card.catalog_code, card.title]));
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
@@ -121,7 +124,8 @@ export async function getStaticPaths() {
         experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
           review, reviews, cast.map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
         ) : undefined,
-        reading: readingLinks.get(review.data.id) ?? [],
+        reading: (readingLinks.get(review.data.id) ?? []).map((card: ReadingCard) => batchThreeWorkEligible(review.data.id)
+          ? card : {...card, title: legacyTitles.get(card.catalog_code) ?? card.title}),
         performers: cast,
         series: (seriesCatalog.ordered_series_by_work as Array<{
           stable_movie_id: string;
@@ -137,8 +141,9 @@ export async function getStaticPaths() {
     };
   });
 }
-const {review, titlePerformers, overlappingNames, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
-const {Content} = await render(review);
+const {review: originalReview, titlePerformers, overlappingNames, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
+const {Content} = await render(originalReview);
+const review = {...originalReview, data: publicReviewData(originalReview.data)};
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
 const related = new Map(allReviews.map((item) => [item.data.id, item]));
@@ -167,19 +172,20 @@ const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || of
 const metaDescription = isSelectionAnalysis ? lead : `${review.data.id}｜${lead}`;
 const displayOverride = displayOverrideFor(review.data.id);
 const visibleSourceTitle = displayOverride?.source_title ?? review.data.sourceTitle;
+const projectedSourceTitle = (value: string) => batchThreeWorkEligible(review.data.id) ? publicWorkCopy(review.data.id, value) : value;
 const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(visibleSourceTitle)
   && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(visibleSourceTitle)
   && visibleSourceTitle.length <= 36;
 const heading = (isLayoutPilot ? review.data.workTitle : displayOverride?.heading) ?? (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
-  ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
+  ?? (sourceTitleIsReadableZh ? projectedSourceTitle(visibleSourceTitle) : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
 const displayTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 60}), titleSubject);
 const displaySocialTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 70}), socialTitleSubject);
-const displayHeading = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, maxLength: 70}), displayOverride?.h1 ?? heading);
+const displayHeading = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, maxLength: 70}), (batchThreeWorkEligible(review.data.id) ? publicWorkCopy(review.data.id, displayOverride?.h1 ?? heading) : displayOverride?.h1 ?? heading));
 const {zhTitle, alternateNames} = workDisplayTitles({
   id: review.data.id,
-  sourceTitle: displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle,
+  sourceTitle: projectedSourceTitle(displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle),
   heading,
   title: review.data.title,
   seoTitle: titleSubject,
@@ -187,7 +193,7 @@ const {zhTitle, alternateNames} = workDisplayTitles({
   translatedTitleZhTw: review.data.translatedTitleZhTw,
 });
 const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSourceTitle(review.data.id, value) === zhTitle);
-const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
+const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(projectedSourceTitle(visibleSourceTitle));
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
 const coverComparison = getCoverComparison(review.data.id);
@@ -270,7 +276,8 @@ const structuredData: Array<Record<string, unknown>> = [
     about: [
       review.data.id,
       ...(batchThreeWorkEligible(review.data.id) && performers.length
-        ? performers.map((item: OrderedPerformerRecord) => item.primary_display_name)
+        ? performers.map((item: OrderedPerformerRecord, index: number) =>
+          approvedPerformerChineseName(item.stable_performer_id) ?? review.data.actress[index] ?? item.primary_display_name)
         : review.data.actress),
       ...performers.filter((item: OrderedPerformerRecord) => item.public_alias_names.length)
         .map((item: OrderedPerformerRecord) => ({

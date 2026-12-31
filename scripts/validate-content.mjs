@@ -8,7 +8,7 @@ import {autoExclusionDecision, jaccard, selectionIssues, selectionStart, shingle
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 import {batchThreeWorkEligible} from '../src/lib/batch-three-protection.mjs';
-import {creditedNameChanges, useApprovedCreditedNames} from '../src/lib/credited-performer-names.mjs';
+import {creditedNameChanges, projectWorkDisplayNames, useApprovedCreditedNames} from '../src/lib/credited-performer-names.mjs';
 import {bodyAfterFrontmatter, findSourceDateTypeInferences} from './editorial/lib/source-date-type-inference.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -78,13 +78,16 @@ for (const record of published) {
   const displayTitle = scalar(yaml, 'title') ?? '';
   const socialTitle = scalar(yaml, 'socialTitle') ?? '';
   if (batchThreeWorkEligible(record.id)) {
-    const changes = creditedNameChanges(source.source_relations?.performers ?? []);
-    for (const field of ['title', 'seoTitle', 'socialTitle', 'workTitle', 'displayShortTitle']) {
-      const text = scalar(yaml, field);
-      for (const change of changes) {
-        if (useApprovedCreditedNames(text, [change]) !== text) {
-          blockers.push({id: record.id, code: 'PERFORMER_PRIMARY_NAME', detail: `${field}: ${change.id} ${change.prior} → ${change.name}`});
-        }
+    const fields = ['title', 'seoTitle', 'socialTitle', 'workTitle', 'displayShortTitle'];
+    const relations = source.source_relations?.performers ?? [];
+    const changes = creditedNameChanges(relations);
+    const display = projectWorkDisplayNames({
+      id: record.id,
+      ...Object.fromEntries(fields.map((field) => [field, scalar(yaml, field)])),
+    }, relations);
+    for (const field of fields) {
+      if (useApprovedCreditedNames(display[field], changes) !== display[field]) {
+        blockers.push({id: record.id, code: 'PERFORMER_PRIMARY_NAME', detail: field});
       }
     }
   }

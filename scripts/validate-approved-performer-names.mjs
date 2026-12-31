@@ -48,6 +48,15 @@ export function workPageIssues($, route, cast, exceptions = {}) {
       report(field, text, useApprovedCreditedNames(text, changes) === text);
     }
     const schema = schemasFor($).find(({['@type']: type}) => type === 'Article');
+    if (!batchThreeProtectedPaths.has(route)) {
+      for (const [field, text] of [
+        ['中文片名', $('.zh-source-title b').text()],
+        ['Article.headline', schema?.headline],
+        ['VideoObject.name', schemasFor($).find(({['@type']: type}) => type === 'VideoObject')?.name],
+      ]) {
+        if (text) report(field, text, useApprovedCreditedNames(text, changes) === text);
+      }
+    }
     const castNames = (schema?.about ?? []).filter((entry) => typeof entry === 'string');
     report('Article.about', castNames, castNames.includes(name));
   }
@@ -74,13 +83,22 @@ export async function auditApprovedNames(dir, exceptions = {}) {
       if (issue) issues.push(issue);
     }
   }
-  for (const {card, performer_ids} of index.movies) {
+  for (const {card, performer_ids, search} of index.movies) {
+    const record = JSON.parse(await readFile(new URL('../data/source-records/' + card.catalog_code + '.json', import.meta.url), 'utf8'));
+    const changes = creditedNameChanges(record.source_relations?.performers ?? []);
     const cast = performer_ids.filter((id) => approved.get(id)?.display_name_zh_tw).map((id) => ({
       id,
       name: approved.get(id).display_name_zh_tw,
-      changes: creditedNameChanges([{stable_source_id: id, source_name: people.get(id)?.source_name}]),
+      changes: changes.filter((change) => change.id === id),
     }));
     if (cast.length) issues.push(...workPageIssues(await page(card.href), card.href, cast, exceptions));
+    for (const {id, name, changes: personChanges} of cast) {
+      for (const [field, text] of Object.entries({title: card.title, article_title: search.article_title, display_short_title: search.display_short_title})) {
+        const issue = performerForNameCheck(card.href, id, 'search.' + field, text, name,
+          useApprovedCreditedNames(text, personChanges, {keepShorterAliases: field === 'title'}) === text);
+        if (issue) issues.push(issue);
+      }
+    }
   }
   return issues;
 }

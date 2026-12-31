@@ -882,7 +882,7 @@ const checkOutputs = async (outputs, {includeWorkId = null} = {}) => {
 };
 
 const help = () => {
-  console.log(`Usage: node scripts/build-movie-master.mjs <mode> [--include-work=CATALOG-CODE]\n\nModes:\n  --write   Build or update Movie Master JSON files\n  --check   Regenerate in memory and compare without writing\n  --report  Print a read-only summary without writing\n\n--include-work admits only that exact work's first-publish authority files. No mode never writes files.`);
+  console.log(`Usage: node scripts/build-movie-master.mjs <mode> [--include-work=CATALOG-CODE]\n\nModes:\n  --write-index   Rebuild only the index from tracked Movie Master files\n  --write   Build or update Movie Master JSON files\n  --check   Regenerate in memory and compare without writing\n  --report  Print a read-only summary without writing\n\n--include-work admits only that exact work's first-publish authority files. No mode never writes files.`);
 };
 
 const main = async () => {
@@ -894,6 +894,16 @@ const main = async () => {
   const options = process.argv.slice(3);
   const includeOptions = options.filter((value) => value.startsWith('--include-work='));
   const includeWorkId = includeOptions[0]?.slice('--include-work='.length) ?? null;
+  if (mode === '--write-index' && options.length === 0) {
+    // Reindex the merged, tracked masters without regenerating individual works.
+    const paths = [...trackedFiles].filter((path) =>
+      path.startsWith('data/movie-master/') && path.endsWith('.json') && path !== 'data/movie-master/index.json');
+    const masters = await Promise.all(paths.map((path) => readTrackedJson(path, 'Movie Master index')));
+    masters.sort((left, right) => left.source.catalog_code.localeCompare(right.source.catalog_code, 'en'));
+    await writeFile(join(outputDirectory, 'index.json'), jsonText(await buildIndex(masters)), 'utf8');
+    console.log('Indexed ' + masters.length + ' tracked Movie Masters.');
+    return;
+  }
   if (!['--write', '--check', '--report'].includes(mode)
     || options.some((value) => !value.startsWith('--include-work='))
     || includeOptions.length > 1) {

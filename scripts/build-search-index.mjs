@@ -12,7 +12,6 @@ import {additionalPerformerSearchNames, approvedPerformerNames, mergeApprovedPro
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {buildApprovedPerformerTitleNames} from '../src/lib/performer-title-name.mjs';
 import {creditedNameChanges, useApprovedCreditedNames} from '../src/lib/credited-performer-names.mjs';
-import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {
   validateCanonicalMovieIdentity,
   validateCanonicalMovieMasterIndexEntries,
@@ -277,7 +276,7 @@ export async function buildSearchIndex() {
     }
 
     const topicIds = (master.derived?.canonical_topic_tag_ids ?? []).filter((id) => taxonomyLabels.has(id));
-    const names = batchThreeProtectedPaths.has(card.href) ? [] : creditedNameChanges(master.source.performer_relations);
+    const names = creditedNameChanges(master.source.performer_relations);
     const facts = officialFacts[movieIndex];
     const catalogCodes = facts?.id === entry.catalog_code && facts.fetch_status !== 'unreadable'
       ? [...new Set((facts.catalog_codes ?? []).map(({code}) => clean(code)).filter((code) =>

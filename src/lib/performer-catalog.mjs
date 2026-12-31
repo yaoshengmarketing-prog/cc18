@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
-import {loadPublishedMovieCardCatalog} from './movie-master.mjs';
+import {loadLegacyMovieCardCatalog, loadPublishedMovieCardCatalog} from './movie-master.mjs';
 import {
   parsePerformerSourceUrl,
   parsePerformerStableId,
@@ -418,7 +418,7 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
 
 export async function loadPerformerCatalog({
   preservePerformerNames = false,
-  loadCardCatalog = loadPublishedMovieCardCatalog,
+  loadCardCatalog = preservePerformerNames ? loadLegacyMovieCardCatalog : loadPublishedMovieCardCatalog,
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadLocalization = () => readJson('data/localization/performers-zh-tw.json'),
   loadSearchIndex = () => readJson('data/search-index-v1.json'),

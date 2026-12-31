@@ -1,5 +1,6 @@
 import {defineConfig} from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import {remarkLocalizeWorkNames} from './src/lib/remark-localize-work-names.mjs';
 import {PUBLIC_SITE_ORIGIN} from './src/lib/site-origin.mjs';
 import {readFileSync} from 'node:fs';
 import {resolve} from 'node:path';
@@ -9,6 +10,8 @@ import {remarkUnlinkExcludedWorks, remarkUnlinkPlaybackSources} from './src/lib/
 import {buildWorkLastmodMap} from './src/lib/work-lastmod.mjs';
 import {loadPerformerCatalog} from './src/lib/performer-catalog.mjs';
 
+// The content store otherwise reuses rendered Markdown when only actor data changes.
+const {source_revision: performerProjectionRevision} = JSON.parse(readFileSync(resolve('data/search-index-v1.json'), 'utf8'));
 const registry = JSON.parse(readFileSync(resolve('data/movie-registry.json'), 'utf8'));
 const workLastmod = buildWorkLastmodMap({records: registry.records, isExcluded});
 const aggregateCatalog = await loadAggregateCatalog();
@@ -38,5 +41,5 @@ export default defineConfig({
     return lastmod ? {...item, lastmod} : item;
   }})],
   build: {format: 'directory'},
-  markdown: {remarkPlugins: [remarkUnlinkPlaybackSources, remarkUnlinkExcludedWorks]},
+  markdown: {remarkPlugins: [remarkUnlinkPlaybackSources, remarkUnlinkExcludedWorks, [remarkLocalizeWorkNames, {revision: performerProjectionRevision}]]},
 });

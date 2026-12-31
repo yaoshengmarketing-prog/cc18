@@ -6,6 +6,8 @@ import {
   validateMovieMasterAgainstIndexEntry,
 } from './movie-master-identity.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
+import {creditedNameChanges, displayNameWithShorterAlias, useApprovedCreditedNames} from './credited-performer-names.mjs';
+import {approvedPerformerChineseName} from './performer-title-name.mjs';
 import {isExcluded} from './exclusions.mjs';
 import {resolvePublicWorkDate} from './public-work-date.mjs';
 
@@ -161,6 +163,7 @@ export const loadPublishedWorkEvidenceCatalog = async ({
 };
 
 export const loadPublishedMovieCardRecords = async ({
+  preserveNames = false,
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadTaxonomy = () => readJson('data/taxonomy.json'),
   loadMaster = readJson,
@@ -185,7 +188,9 @@ export const loadPublishedMovieCardRecords = async ({
       exclusions.push({stable_movie_id: master.stable_movie_id, is_demo: master.is_demo === true, is_published: false, editorial_excluded: true, was_published: master.publishing?.is_published === true});
       continue;
     }
-    const title = cardTitle(master);
+    const rawTitle = cardTitle(master);
+    const title = preserveNames ? rawTitle
+      : useApprovedCreditedNames(rawTitle, creditedNameChanges(master.source.performer_relations ?? []), {keepShorterAliases: true});
     const href = resolveInternalWorkHref(master.publishing?.canonical_url, master.slug);
     const qualifies = Boolean(
       isPublicMaster(entry, master)
@@ -222,7 +227,11 @@ export const loadPublishedMovieCardRecords = async ({
         catalog_code: String(master.source.catalog_code),
         ...publicDate,
         source_release_date: sourceReleaseDate,
-        performers: (master.display?.performers ?? []).map(({display_name: displayName}) => clean(displayName)).filter(Boolean),
+        performers: (master.display?.performers ?? []).map(({source_actor_id: id, display_name: displayName}) => {
+          const approved = !preserveNames && approvedPerformerChineseName(id);
+          return clean(approved && displayName && approved !== displayName
+            ? displayNameWithShorterAlias(approved, displayName) : displayName);
+        }).filter(Boolean),
         canonical_topics: canonicalTopicTagIds.slice(0, 2).map((id) => ({id, label: tagLabels.get(id)})),
         has_remotion_promo: Boolean(clean(master.media?.remotion_promo_ref)),
         href: String(href),
@@ -340,8 +349,8 @@ export const sortLatestAddedMovieCardRecords = (records) => {
   ));
 };
 
-export async function loadPublishedMovieCardCatalog() {
-  const catalog = await loadPublishedMovieCardRecords();
+async function loadMovieCardCatalog(options = {}) {
+  const catalog = await loadPublishedMovieCardRecords(options);
   const {records, ...metadata} = catalog;
   const cards = records.map(({card}) => card);
   cards.sort((left, right) => (
@@ -350,6 +359,14 @@ export async function loadPublishedMovieCardCatalog() {
   ));
 
   return {...metadata, cards};
+}
+
+export async function loadPublishedMovieCardCatalog() {
+  return loadMovieCardCatalog();
+}
+
+export async function loadLegacyMovieCardCatalog() {
+  return loadMovieCardCatalog({preserveNames: true});
 }
 
 export async function loadLatestAddedMovieCardCatalog() {
