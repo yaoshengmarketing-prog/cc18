@@ -465,7 +465,14 @@
 - **現在怎麼擋：** 自動產生的檔案（例如 `data/search-index-v1.json`、`data/localization/pending-actress-names.json`）有合併衝突時，先合妥雙方的來源資料、姓名證據、程式與測試，再依序執行 `npm run search-index:build` 和 `npm run localization:pending`。禁止手動挑選 ours 或 theirs。PR #609 的背景腳本即使沒有衝突也重跑這兩個指令，並在推送前執行 `npm run search-index:check`。
 - **還缺什麼：** 目前由 PR #609 的腳本處理。若其他 PR 遇到同類衝突，仍須按本條重建並驗證。
 
-### 64. 舊頁補強 CI 的待補姓名測試有時無法讀取結果（2026-12-31）
+### 64. 封面評分沒有隨排程發布（2026-12-29，CJ-82）
+
+- **發生什麼** 12/24 的 253 個評分番號到 12/29 仍相同。12/29 的資料變更重審既有番號。12/28 補收 IPZZ-134 已產生 checkpoint，但當輪紀錄明寫未保存封面資料。
+- **根本原因** 本機提示要求寫共用封面 JSON。Hourly 與 Backfill 的 Editorial runner 只接收稿件 JSON，checkpoint 與 Publisher 沒有共用評分檔。OldFix 單頁提示限改正文，最終驗證、復原和提交也只接收指定作品檔。
+- **現在怎麼擋** 新評分寫入作品的 official-facts，隨既有 checkpoint 或 OldFix PR 流程送驗。寫入前核對保護名單，並拒絕覆寫評分。總分、圖源及成人證據欄位由 official-facts 驗證檢查，發布程式在驗證前向總檔只追加未評分的已發布番號。舊頁補強合併後由下一輪正常發布同步。排程測試驗證重跑與發布路徑。評分規則集中在 [封面還原度採集與評分](cover-rating-rules.md)。
+- **還缺什麼** 合併後同步四份本機提示，抽查三條排程自然產出的下一筆合格評分。實際圖檔和成人證據仍由採集人員或有能力核對的工具查證。
+
+### 65. 舊頁補強 CI 的待補姓名測試有時無法讀取結果（2026-12-31）
 
 - **發生什麼** PR #658 的 CI run 52853638982 在 `pending-actress-names.test.mjs` 報 `Unable to deserialize cloned data`。
 - **根本原因** Node 22 的測試子程序以同一條 stdout 傳送測試結果與普通輸出。收集器在測試程序中印出中文狀態，可能觸發 runner 的訊息解析問題。相關紀錄見 [Node.js #64061](https://github.com/nodejs/node/issues/64061)。

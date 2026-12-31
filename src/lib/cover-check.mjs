@@ -4,6 +4,7 @@ import {editorialPanelWorkEligible} from './batch-editorial-panels.mjs';
 import {batchThreeWorkEligible} from './batch-three-protection.mjs';
 import {normalizeCatalogCode} from './catalog-search.mjs';
 import {additionalPerformerSearchNames} from './performer-multilingual.mjs';
+import {readScheduledCoverRating} from './scheduled-cover-ratings.mjs';
 
 // 別名可能缺漏、為空值或不是物件；只保留可讀取的物件，避免三語名稱函式出錯。
 function safeSearchNames(names) {
@@ -31,7 +32,7 @@ export function coverSearchValues(card, castNames, cast) {
 }
 
 /** @typedef {{cover: string, sample: string, note: string, checked_at: string, source?: string, source_label?: string}} LegacyComparison */
-/** @typedef {{samples: string[], score: number, conclusion: string, checked_at: string}} VerifiedComparison */
+/** @typedef {{samples: string[], score: number, conclusion: string, checked_at: string, assessed_actor_id?: string, credited_performer_count?: number}} VerifiedComparison */
 /** @typedef {LegacyComparison & Partial<VerifiedComparison>} CoverComparison */
 
 /** @type {Record<string, LegacyComparison>} */
@@ -53,12 +54,11 @@ export function coverGrade(score) {
 
 /** @param {string} code @returns {CoverComparison | null} */
 export function getCoverComparison(code) {
-  if (!Object.hasOwn(legacy, code) && !Object.hasOwn(verified, code)) return null;
   if (!batchThreeWorkEligible(code) || !editorialPanelWorkEligible(code)) return null;
 
   const existing = legacy[code];
   const entry = verified[code];
-  if (!entry) return existing ?? null;
+  if (!entry) return readScheduledCoverRating(code) ?? existing ?? null;
   if (existing) return {
     ...existing,
     cover: entry.cover ?? existing.cover,
@@ -66,6 +66,8 @@ export function getCoverComparison(code) {
     source_label: entry.source_label ?? existing.source_label,
     samples: entry.samples,
     score: entry.score,
+    assessed_actor_id: entry.assessed_actor_id,
+    credited_performer_count: entry.credited_performer_count,
     conclusion: entry.conclusion,
     checked_at: entry.checked_at,
   };

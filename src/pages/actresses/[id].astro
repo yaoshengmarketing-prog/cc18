@@ -3,6 +3,8 @@ import searchIndex from '../../../data/search-index-v1.json';
 import {batchThreeProtectedPaths} from '../../lib/batch-three-protection.mjs';
 import {performerPageAliases, performerPageTitleName, performerTitleDecision} from '../../lib/performer-title-name.mjs';
 import {performerCareerIndex} from '../../lib/performer-career-index.mjs';
+import {performerCoverRatingsById} from '../../lib/performer-cover-ratings.mjs';
+import PerformerCoverRatings from '../../components/PerformerCoverRatings.astro';
 import PerformerCareerIndex from '../../components/PerformerCareerIndex.astro';
 import PerformerNames from '../../components/PerformerNames.astro';
 import LocalLibraryActions from '../../components/LocalLibraryActions.astro';
@@ -94,6 +96,7 @@ export async function getStaticPaths() {
     loadPublicProfiles(), loadPublicWorkProfiles(), loadEditorialCovers(catalog.performers), loadPublicReleaseData(),
   ]);
   const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date());
+  const coverRatingsById = performerCoverRatingsById(searchIndex.movies);
   const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
   return (catalog.performers as PerformerPageRecord[]).map((performer) => {
     const enhanced = !batchThreeProtectedPaths.has(performer.href);
@@ -113,6 +116,7 @@ export async function getStaticPaths() {
       params: {id: performer.route_segment},
       props: {
         performer,
+        coverRatings: coverRatingsById.get(performer.stable_performer_id),
         enhanced,
         nameDetails: enhanced ? namesById.get(performer.stable_performer_id) : undefined,
         careerIndex: enhanced ? performerCareerIndex(profilePerformer, releases, today) : undefined,
@@ -129,7 +133,7 @@ export async function getStaticPaths() {
   });
 }
 
-const {releaseSummary, nameDetails, enhanced, careerIndex} = Astro.props;
+const {releaseSummary, nameDetails, enhanced, careerIndex, coverRatings} = Astro.props;
 const {performer, catalogNames, publicProfile, seriesLinks, experimentTimeline, experimentSocials} = Astro.props as {experimentSocials: Array<{label: string; url: string; source: string; checkedAt: string}>; experimentTimeline?: ReturnType<typeof performerExperimentTimeline>; performer: PerformerPageRecord; catalogNames: Map<string, string>; publicProfile: any; seriesLinks: Array<{href: string; display_name: string}>};
 const publicName = performer.primary_display_name;
 const titleName = performerPageTitleName(performer, nameDetails?.name_ja?.value);
@@ -375,6 +379,7 @@ const structuredData = [
   </>}
   {seriesLinks.length > 0 && <section aria-label="作品系列"><h2>作品系列</h2><ul>{seriesLinks.map(link => <li><a href={link.href}>{link.display_name}</a></li>)}</ul></section>}
   {preserveProfile && <PerformerEncyclopedia performer={performer} alternateNames={alternateNames} approvedJapanese={approvedJapanese} catalogNames={catalogNames} wrapText={enhanced} supplement />}
+  {coverRatings && <PerformerCoverRatings ratings={coverRatings} />}
 </BaseLayout>
 
 <style>

@@ -74,6 +74,7 @@ const buildFixture = async (contentPaths = [
     'src/lib/performer-localization-policy.mjs',
     'src/lib/performer-identity.mjs',
     'src/lib/official-facts-policy.mjs',
+    'src/lib/cover-rating-policy.mjs',
     'src/lib/performer-url.mjs',
     'src/lib/project-root.mjs',
     'src/lib/layout-pilot.mjs',
