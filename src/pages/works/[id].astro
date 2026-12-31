@@ -38,7 +38,7 @@ import {reviewQualityFor} from '../../lib/review-quality';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
-import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
+import {loadPublishedMovieCardCatalog, loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
@@ -60,7 +60,7 @@ interface OrderedSeriesRecord {
 }
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases, protectedCards] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
@@ -69,8 +69,10 @@ export async function getStaticPaths() {
     loadPublicWorkProfiles(),
     loadPublicProfiles(),
     loadPublicReleaseData(),
+    loadPublishedMovieCardCatalog({preservePerformerNames: true}),
   ]);
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
+  const protectedCardTitles = new Map(protectedCards.cards.map(({catalog_code, title}) => [catalog_code, title]));
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
   const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
@@ -110,7 +112,8 @@ export async function getStaticPaths() {
         experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
           review, reviews, cast.map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
         ) : undefined,
-        reading: readingLinks.get(review.data.id) ?? [],
+        reading: (readingLinks.get(review.data.id) ?? []).map((card) => batchThreeWorkEligible(review.data.id)
+          ? card : {...card, title: protectedCardTitles.get(card.catalog_code) ?? card.title}),
         performers: cast,
         series: (seriesCatalog.ordered_series_by_work as Array<{
           stable_movie_id: string;
