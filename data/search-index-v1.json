@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:f2fec5aba9885530bdfdc6ee3a82bded37e55818d41b48d90a866062646d4838",
+  "source_revision": "sha256:2b1850fd14204c0df6dfd2934d25ffd41850a6b1ac78cbb394d01f5888832365",
   "source_generated_at": "2026-12-31T13:59:08.625Z",
   "counts": {
     "movies": 1503,
@@ -2989,13 +2989,44 @@
         "display_name_zh_tw": {
           "value": "小花暖",
           "source": "https://cc18.tv/search.php?s_type=actor&s_tid=26950",
-          "kind": "retained_han"
+          "kind": "retained_han",
+          "checked_at": "2026-12-31",
+          "scope": "profile_and_search"
         },
-        "name_ja": null,
+        "name_ja": {
+          "value": "小花のん",
+          "source": "https://honnaka.jp/actress/detail/814676",
+          "kind": "official",
+          "checked_at": "2026-12-31",
+          "scope": "profile_and_search"
+        },
         "name_kana": null,
         "name_romaji": null,
         "aliases": []
-      }
+      },
+      "profile_names": {
+        "display_name_zh_tw": {
+          "value": "小花暖",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=26950",
+          "kind": "retained_han",
+          "checked_at": "2026-12-31",
+          "scope": "profile_and_search"
+        },
+        "name_ja": {
+          "value": "小花のん",
+          "source": "https://honnaka.jp/actress/detail/814676",
+          "kind": "official",
+          "checked_at": "2026-12-31",
+          "scope": "profile_and_search"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": [],
+        "former_spellings": []
+      },
+      "partial_search_names": [
+        "小花のん"
+      ]
     },
     {
       "stable_actor_id": "cc18.tv:actor:53577",
