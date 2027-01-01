@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {visibleRelationLinkDiagnostics} from '../scripts/lib/visible-relation-link-diagnostics.mjs';
 import {execFile} from 'node:child_process';
 import {access, cp, mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
@@ -735,3 +736,77 @@ test('work-page performer links may appear more than twice if they stay on the t
     {href: '/actresses/cc18-tv-actor-46711/', stablePerformerId: 'cc18.tv:actor:46711'},
   ], [remu]), false);
 });
+
+{
+
+const relation = (id) => ({stable_performer_id: id, href: `/example/${id}/`});
+const links = (id, count, href = relation(id).href) =>
+  Array.from({length: count}, () => ({stablePerformerId: id, href}));
+
+test('empty input and the accepted two/three occurrences report zero defects', () => {
+  assert.deepEqual(visibleRelationLinkDiagnostics([], []), {
+    expectedDistinctIds: 0, actualDistinctIds: 0, actualLinks: 0,
+    missingIds: 0, unexpectedIds: 0, wrongMultiplicityIds: 0, wrongHrefIds: 0,
+  });
+  assert.deepEqual(visibleRelationLinkDiagnostics([...links('synthetic-a', 2), ...links('synthetic-b', 3)], [relation('synthetic-a'), relation('synthetic-b')]), {
+    expectedDistinctIds: 2, actualDistinctIds: 2, actualLinks: 5,
+    missingIds: 0, unexpectedIds: 0, wrongMultiplicityIds: 0, wrongHrefIds: 0,
+  });
+});
+
+test('same number of distinct IDs can hide a missing and an unexpected relation', () => {
+  const result = visibleRelationLinkDiagnostics(links('synthetic-extra', 2), [relation('synthetic-missing')]);
+  assert.deepEqual(result, {
+    expectedDistinctIds: 1, actualDistinctIds: 1, actualLinks: 2,
+    missingIds: 1, unexpectedIds: 1, wrongMultiplicityIds: 0, wrongHrefIds: 0,
+  });
+});
+
+test('too few and too many occurrences are counted separately from missing IDs', () => {
+  const result = visibleRelationLinkDiagnostics([...links('synthetic-a', 1), ...links('synthetic-b', 4)], [relation('synthetic-a'), relation('synthetic-b'), relation('synthetic-c')]);
+  assert.equal(result.wrongMultiplicityIds, 2);
+  assert.equal(result.missingIds, 1);
+  assert.equal(result.wrongHrefIds, 0);
+});
+
+test('wrong href is detected even when multiplicity and ID sets agree', () => {
+  const result = visibleRelationLinkDiagnostics([...links('synthetic-a', 1), ...links('synthetic-a', 1, '/synthetic-wrong/')], [relation('synthetic-a')]);
+  assert.equal(result.wrongHrefIds, 1);
+  assert.equal(result.missingIds, 0);
+  assert.equal(result.unexpectedIds, 0);
+  assert.equal(result.wrongMultiplicityIds, 0);
+});
+
+test('multiple defects report only numeric counts and never expose identifiers, URLs or names', () => {
+  const result = visibleRelationLinkDiagnostics([...links('synthetic-extra', 2), ...links('synthetic-a', 1, '/synthetic-wrong/')], [relation('synthetic-a'), relation('synthetic-missing')]);
+  assert.deepEqual(result, {
+    expectedDistinctIds: 2, actualDistinctIds: 2, actualLinks: 3,
+    missingIds: 1, unexpectedIds: 1, wrongMultiplicityIds: 1, wrongHrefIds: 1,
+  });
+  assert.ok(Object.values(result).every(Number.isInteger));
+  assert.doesNotMatch(JSON.stringify(result), /synthetic-|\/example\//);
+});
+
+test('duplicate expected records do not inflate distinct-ID defect counts', () => {
+  const duplicate = relation('synthetic-a');
+  const result = visibleRelationLinkDiagnostics(links('synthetic-a', 1, '/synthetic-wrong/'), [duplicate, duplicate]);
+  assert.equal(result.expectedDistinctIds, 1);
+  assert.equal(result.wrongMultiplicityIds, 1);
+  assert.equal(result.wrongHrefIds, 1);
+});
+
+test('count diagnostics agree with the unchanged fail-closed predicate on varied synthetic records', () => {
+  for (const expectedRelations of [[], [relation('a')], [relation('a'), relation('b')], [relation('a'), relation('a')]]) {
+    for (let countA = 0; countA <= 4; countA++) {
+      for (let countB = 0; countB <= 4; countB++) {
+        for (const badHref of [false, true]) {
+          const actual = [...links('a', countA, badHref ? '/synthetic-wrong/' : relation('a').href), ...links('b', countB)];
+          const result = visibleRelationLinkDiagnostics(actual, expectedRelations);
+          const defects = result.missingIds + result.unexpectedIds + result.wrongMultiplicityIds + result.wrongHrefIds;
+          assert.equal(defects === 0, visiblePerformerLinksMatch(actual, expectedRelations));
+        }
+      }
+    }
+  }
+});
+}
