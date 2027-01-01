@@ -1,6 +1,6 @@
 import {readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
-import {validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
+import {dropConcatenatedPerformerNames, validateOfficialFacts} from '../../src/lib/official-facts-policy.mjs';
 import {catalogCodeMatchesWork, factsAlignWithSiteWork} from '../../src/lib/official-facts-match.mjs';
 import {autoExclusionDecision} from '../editorial/lib/selection-gate.mjs';
 import {fanzaCids, isKnownDifferentFanzaProduct} from '../editorial/lib/fanza-cid-candidates.mjs';
@@ -14,7 +14,14 @@ const checkedAt = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
 let existing;
 try { existing = JSON.parse(await readFile(destination, 'utf8')); } catch { /* missing */ }
 if (existing) {
+  const originalNames = existing.performers_ja;
+  if (Array.isArray(originalNames) && originalNames.every((name) => typeof name === 'string')) {
+    existing.performers_ja = dropConcatenatedPerformerNames(originalNames);
+  }
   validateOfficialFacts(existing, id);
+  if (existing.performers_ja.length !== originalNames.length) {
+    await writeFile(destination, `${JSON.stringify(existing, null, 2)}\n`);
+  }
   console.log(JSON.stringify({event: 'official_facts_preflight_passed', movie_id: id, status: 'existing'}));
   process.exit(0);
 }
@@ -59,7 +66,7 @@ if (found) {
   const runtimes = Number(found.duration) > 0 ? [{version: '官方頁', minutes: Math.round(found.duration / 60), source: 0}] : [];
   const director = found.directors?.[0]?.name ?? null;
   const series = found.series?.name ?? null;
-  const performers = (found.actresses ?? []).map((item) => item.name).filter(Boolean);
+  const performers = dropConcatenatedPerformerNames((found.actresses ?? []).map((item) => item.name).filter(Boolean));
   facts = {schema_version: 1, id, checked_at: checkedAt, title_ja: sensitive ? null : found.title ?? null,
     ...(sensitive ? {withheld_fields: ['title_ja']} : {}), performers_ja: performers, dates, runtimes,
     director, director_status: director ? 'listed' : 'unlisted', series, series_status: series ? 'listed' : 'unlisted',

@@ -327,6 +327,14 @@
 - **根本原因：** `mergePerformerNames` 只去掉重複與別名，不會擋「等於其他幾筆串起來」的項目；OldFix 本機整批檢查不跑 build 與 postbuild，所以本機全綠、到 CI 才發現。
 - **現在怎麼擋：** 已移除該筆（PR #294）。`mergePerformerNames` 新增 `dropConcatenatedPerformerNames`，並新增 `tests/official-facts-performer-concat.test.mjs`（掃全部 official-facts），接進 `official-facts:test`。
 - **還缺什麼：** OldFix 與救援流程的本機檢查仍不含 build／postbuild，這類頁面連結問題只能靠 CI 抓；合併閘門要求 CI 綠才合，所以不會上線，但會讓 PR 卡住。
+
+2027-01-01 補記（DLDSS-590）
+
+- **發生什麼** Content pipeline 三次使用含相同合併署名的檢查點，演員連結數超過上限，建置後驗證失敗。
+- **根本原因** 官方把兩位演員以斜線合併署名，同時分別列出兩人。原清理規則只處理空白，作品頁的姓名比對把合併署名也連到第一位演員。
+- **現在怎麼擋** `dropConcatenatedPerformerNames` 識別半形和全形斜線，只有每段都已獨立列出才移除整筆。發布前檢查清理本次作品的既有或新取得資料，涵蓋還原的檢查點。`tests/official-facts-performer-concat.test.mjs` 覆蓋兩種斜線、空白及需保留的斜線藝名。
+- **還缺什麼** 合併後確認正常排程能通過 DLDSS-590 的發布驗證。
+
 ### 43. 整點發布把「同一句混寫 DVD 與 FANZA 片長」的新頁直接推進 main，OldFix 又被別頁紅燈卡住
 - **發生什麼：** 2026-12-05 16:07（台北時間 UTC+8）整點發布把 MIKR-055 推上 main（正文同一句寫「DVD、Blu-ray 版各 170 分鐘，FANZA 記錄配信版 173 分鐘」）；17:09 又發布 JUY-845（「DVD 版片長為 120 分鐘；FANZA…117 分鐘」）。`tests/body-runtime-alignment.test.mjs` 以句號切句，同一句有 FANZA／商品頁字樣就把未標版本的分鐘數拿去對配信版，兩頁都紅。16:13 起 OldFix 連續數輪 exit 4（FOREIGN_RED），寫好的頁（含 NSFS-514）開不出 PR；#282、#283 同步到這份 main 後 CI 也跟著紅，閘門一直跳過。這是踩坑 39（MIDE-709／MIDV-231）同一條規則，換成新發布的頁。同一時段發布的 NHDTC-256，「呈現方式」又被切在 40 字（「尚無官方章節表可」），讓 7B 包新加的程式檢查也紅。
 - **根本原因：** 整點發布（`scripts/publish/process-d1-one.mjs`）直接推 `main`，當時已跑部分 postbuild 與女優／搜尋測試，但沒跑 `official-facts:test`（含 body-runtime-alignment、SOURCE_DATE_TYPE_INFERENCE）。GitHub CI 是發布之後才跑，擋不住已經進 main 的紅燈。寫稿端把兩個版本的片長寫在同一句（用逗號或分號隔開），檢查只認句號。

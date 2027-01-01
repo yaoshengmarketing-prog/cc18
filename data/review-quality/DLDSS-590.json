@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-590",
+  "review_sha256": "a081685a728f3962a86d7fd11660bce884f7f8647b12b70ac64ee0b8de8e8062",
+  "selected_thesis": "本作公開設定的辨識點，是住在同棟公寓的兩戶家庭及彼此母親形成的交換關係；想看單一朋友家庭或夫妻關係中的第三人介入，可改查本站其他同演員作品。",
+  "title_basis": {
+    "performer": "石田紗季、宮上唯依花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "石田紗季",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "可以跟你媽媽做喔",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "宮上唯依花",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "石田紗季",
+    "presentation_feature": "可以跟你媽媽做喔",
+    "editorial_judgment": "以兩戶鄰居的家庭關係為核心，對照宮上唯依花的朋友家庭設定及石田紗季的夫妻關係設定。",
+    "source_keywords": [
+      "石田紗季",
+      "可以跟你媽媽做喔",
+      "宮上唯依花",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄兩戶人家住在同棟公寓，故事圍繞彼此的母親展開。",
+      "supports": "本作的選片切入點是兩戶家庭交錯，而非單一家庭中的人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-540 的來源簡介以考試期間到朋友家，以及朋友的母親唯依花為起點。",
+      "supports": "同由宮上唯依花演出的作品，可按單一朋友家庭與兩戶家庭交錯的差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-549 的來源簡介以丈夫提出請求、其部下介入夫妻關係為起點。",
+      "supports": "同由石田紗季演出的作品，可按夫妻關係與鄰居家庭關係的差異選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料各列配信日期及不同版本的片長。",
+      "supports": "日期須保留各自來源，片長須按版本對照，不能據此推論內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源簡介寫成已觀看的畫面、聲音、台詞或演出評語。",
+    "不以不同版本片長推論增刪了哪些內容。",
+    "不把同片商、相近番號或相似題材當成官方系列及前後作。",
+    "不將 DLDSS-528 的宣傳設定當成演員已核實的個人經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z",
+  "pre_approval_rewrite_attempts_observed": 0,
+  "approval_path": "completed_d1_rehydration_without_rewrite"
+}
