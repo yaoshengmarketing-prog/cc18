@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-605",
+  "review_sha256": "6a0ca6de64b508f372ae78860703e6ed677433ea55ab0d7264f6d2f9af707e49",
+  "selected_thesis": "本作從丈夫邀部下到家聚會後產生的疑問切入；DLDSS-587 則從丈夫主動託舊友照顧妻子開始。兩者可按讀者偏好的關係起點選擇。",
+  "title_basis": {
+    "performer": "逢見梨花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "逢見梨花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "最近",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "逢見梨花",
+    "presentation_feature": "最近",
+    "editorial_judgment": "比較同演員作品中，丈夫對妻子與其他男性關係的介入方式：本作先邀部下聚會，隨後追問；另一部則先請舊友照顧妻子。",
+    "source_keywords": [
+      "逢見梨花",
+      "最近",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記述家庭聚會、妻子熟悉部下私事，以及丈夫追問高木後得知另兩人的關係。",
+      "supports": "以「聚會後的疑問」概括本作設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-587 的來源簡介記述丈夫請舊友吉野照顧妻子。",
+      "supports": "同演員作品在丈夫的初始安排上有具體差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料分別記錄日期及不同版本片長。",
+      "supports": "日期須依來源與類型分列，片長須依版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定家庭聚會或追問情節在影片中的呈現順序與篇幅。",
+    "不由兩個版本的片長差異推定增刪內容。",
+    "不把同演員且番號相近的作品稱為官方前後作。",
+    "不引用本次未開啟的 DVD 商品頁欄位，也不推定 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
