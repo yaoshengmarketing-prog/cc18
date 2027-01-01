@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-251",
+  "review_sha256": "b1e4d9d3a16d17714602a64202a5818b9a0d4f741b37f130ed069a3fb838d943",
+  "selected_thesis": "本作以員工試用自家產品、提供推廣心得為共同前提；想按職場企劃挑選多人作品的讀者，可用這點與宿舍關係或奇幻劇情作品區分。",
+  "title_basis": {
+    "performer": "雨宮凛、八森若菜、相月菜緒、松坂つぐみ、小日向芽瑠",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "雨宮凛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "成人玩具製作公司的日常",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "八森若菜",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "相月菜緒",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "雨宮凛",
+    "presentation_feature": "成人玩具製作公司的日常",
+    "editorial_judgment": "以工作任務是否構成共同前提，比較站內已發布的同演員多人作品。",
+    "source_keywords": [
+      "雨宮凛",
+      "成人玩具製作公司的日常",
+      "八森若菜",
+      "相月菜緒"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定為公司員工試用自家產品，並提供商品推廣心得。",
+      "supports": "本作適合按職場產品企劃篩選的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FTHTD-248 的來源簡介以宿舍管理員和住宿生的關係轉變為起點。",
+      "supports": "與本作的產品試用任務形成具體選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FTHTD-225 的來源簡介以天使降臨及天界變局構成奇幻設定。",
+      "supports": "偏好奇幻故事前提的讀者可與本作分開選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列出官方日期、配信版片長、導演與系列。",
+      "supports": "可分別標示日期類型、版本及官方署名。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不由宣傳文案推論實際演出、影像或聲音品質。",
+    "不依番號推定官方前作或後作。",
+    "不推測來源檔日期的類型，也不補造其他版本片長。",
+    "不以來源標題中的稱呼替代演員姓名。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

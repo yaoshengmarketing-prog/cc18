@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "id": "SAN-523",
+  "generated_at": "2026-12-31T07:55:04.586Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SAN-523.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "身材出眾的纖細美女",
+    "premise": "作品以「身材出眾的纖細美女」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「身材出眾的纖細美女」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "身材出眾的纖細美女",
+      "身材出眾的纖細美女"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "人妻・主婦"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p",
+      "HD"
+    ]
+  },
+  "research_question": "這部合輯的公開資料，能讓讀者按哪種人物關係挑選？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=rps0zo1oy8i&cat=19",
+      "supports": "來源檔記錄柳井雛、入間茜、片商名稱、日期、簡介與「合輯、精選」標籤；該頁不是片商官網，本次未另行開啟。"
+    }
+  ],
+  "angle_candidates": [
+    "比較簡介中的伴侶與前男友糾葛、親屬誘惑兩種關係設定",
+    "說明合輯標籤與尚未核實的版本資料各能幫讀者判斷什麼",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介提供幾種不同的婚姻與家庭關係線索，適合先按人物關係篩選；目前無法確認各設定如何對應演員或影片段落。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "柳井雛",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "身材出眾的纖細美女",
+      "source_field": "title"
+    },
+    {
+      "type": "performer",
+      "value": "入間茜",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "柳井雛、入間茜｜婚姻與家庭關係劇情合輯",
+  "display_short_title": "柳井雛、入間茜的關係劇情合輯",
+  "title": "從人物關係挑選這部合輯",
+  "seo_title": "SAN-523 柳井雛、入間茜｜關係劇情合輯選片評析",
+  "social_title": "SAN-523｜柳井雛、入間茜的婚姻與家庭關係劇情",
+  "short_review": "來源簡介提到丈夫的計畫、前男友、末期宣告及公公等不同關係線索；目前只能據此辨識題材，不能確認各段安排。",
+  "editorial_angle": "以公開簡介中的人物關係差異作選片判斷，並清楚保留官方資料缺口。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到丈夫的計畫與前男友介入。",
+      "supports": "可將伴侶、前任之間的糾葛列為一項選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介另提末期宣告與誘惑公公的妻子。",
+      "supports": "公開設定不只圍繞前任關係，也包含疾病與親屬關係線索；簡介未交代其段落對應。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「合輯、精選」，演員關係列柳井雛與入間茜。",
+      "supports": "可辨識為兩位演員署名的合輯題材，不能據此推定各自出演哪段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的片長字樣當成已核實的配信版或實體版片長。",
+    "未推定兩位演員各自對應的故事、影片章節或前後作。",
+    "未補寫官方日期、導演、系列、評價或觀影感受。"
+  ],
+  "decision_guide": {
+    "thesis": "想按婚姻、前任與親屬關係線索挑選合輯，可參考來源簡介；需要確認各段內容或版本資料的讀者，目前資訊不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源以合輯、精選分類，並列柳井雛與入間茜演出。",
+      "簡介同時提及前男友介入、末期宣告與親屬誘惑等設定。"
+    ],
+    "audience_for": [
+      "想先從伴侶與前任糾葛，或家庭關係題材篩選作品的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "必須先確認每段對應演員、官方章節或各版本片長才選片的讀者。",
+      "只想看高密度快速節奏、不重視角色鋪陳的觀眾"
+    ],
+    "questions_answered": [
+      "公開簡介有哪些可用的選片線索？",
+      "來源檔日期能否視為官方日期？",
+      "目前有沒有可核對的版本片長、章節與評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "這部合輯的選片線索",
+      "body": "SAN-523 的來源演員關係列柳井雛與入間茜；目前沒有可核准的繁中顯示名或已核對的官方日文署名，本文沿用來源人物名稱。片商來源名稱為マザー，來源標籤將本作歸為「合輯、精選」。簡介提到丈夫的計畫使妻子與前男友再度牽連，也提到末期宣告及誘惑公公的妻子。這些線索指向不同的人物關係：一邊涉及伴侶與前任，另一邊涉及親屬關係。想按關係設定挑片，可先看自己對哪一種前提較有興趣。簡介沒有說明各設定分別由誰演出，也沒有提供可核對的段落對照；不能把它們寫成已確認的影片章節。"
+    },
+    {
+      "heading": "日期、版本與作品關係",
+      "body": "本站來源檔日期為 2026 年 12 月 29 日；來源檔日期類型尚未核實。官方發售日尚無紀錄，官方配信開始日也尚無紀錄，三者不能合併解讀。配信版片長尚無紀錄；DVD 版與 Blu-ray 版片長均尚無紀錄。來源標題雖帶有片長字樣，現有資料未標明對應版本，因此不採作版本片長。導演、官方系列與官方標籤／廠牌尚無紀錄；官方作品頁本次未能讀取，不能說成「官方頁未列」。前作、後作也尚無紀錄。本站掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，因而沒有可核對的站內同演員作品供進一步比較。"
+    },
+    {
+      "heading": "適合誰，以及資料的界線",
+      "body": "若想找以婚姻中的前任糾葛為線索，或對家庭關係設定感興趣的合輯，這份簡介足以提供初步方向。若選片條件是先知道柳井雛、入間茜各自出演哪個設定，現有資料則答不了；同樣，想按官方章節挑選特定段落的讀者，目前也無從核對。來源的「人妻・主婦」與「合輯、精選」標籤說明分類，沒有交代故事如何展開。本文的比較僅限公開設定，不據宣傳文字判斷成片品質。"
+    },
+    {
+      "heading": "外連、評價與核對來源",
+      "body": "目前提供的連結只有[本站來源頁](https://cc18.tv/player.php?uuid=rps0zo1oy8i&cat=19)，供對照來源檔，並非片商官網或正版觀看入口。廠牌作品頁、FANZA 配信商品頁及 DVD 商品頁均尚無已核對的外連；本次沒有可列出的正版商品連結。FANZA 評價分數與評論尚無紀錄，官方章節表亦尚無紀錄。上述來源檔與官方資料狀態的本次核對日為 2026 年 12 月 31 日；官方商品頁未能讀取，本文使用已核對的來源快照，沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**來源檔日期就是發售日或配信日嗎？**不是已核實的說法。來源檔日期類型尚未核實；官方發售日與官方配信開始日各自尚無紀錄。\n\n**標題上的片長可以用來選版本嗎？**目前不能。配信版片長尚無紀錄，DVD 版與 Blu-ray 版片長也尚無紀錄；標題沒有提供版本對照。\n\n**能按演員、章節或評價挑選嗎？**目前沒有其他已發布的同演員本站評析頁，官方章節表、FANZA 評價分數與評論也都尚無紀錄。簡介可用來比較關係設定，尚不能用來確認各段由誰出演。"
+    }
+  ],
+  "cover_skip_reason": "尚無可核對的同版本官方非露骨封面、兩至三張獨立官方劇照、商品版本，以及兩位演出者在該版本發行時已成年的公開證據，故無法評分。",
+  "local_codex_handoff": {
+    "source_sha256": "be13878ff4bec7ec1d858680f2bad8716d72a068420b96c86feea5a3851af184",
+    "response_sha256": "a693cc5c0c2b0dafef0fad7403402c00defb21938b2692690d5983c1df632430",
+    "research_input_sha256": "911d2334bc28901b35ff8c02802ff4104109716f6cf59d9f3a186d30b5daf0d0",
+    "official_facts_sha256": "9a18022311719abc61d692bbb689df30ae7dc300d96860aecc55bfa9f2f0d48a",
+    "official_listings_sha256": "bba3bfa6227bced65aad4c5ae181ae63af6cadf05557081fb8e05c8eed709014",
+    "related_source_ids": []
+  }
+}

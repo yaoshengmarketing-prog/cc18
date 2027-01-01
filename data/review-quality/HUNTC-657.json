@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-657",
+  "review_sha256": "a2d0647d11af0e402aa9159468308e093a905bc973ef13eae6a36cb37735338a",
+  "selected_thesis": "公開簡介以校園風格中的男女比例帶出情境，再把選片焦點轉向主角重新看待中性風同伴；這是設定差異，不能據此判斷成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "幾乎是女校",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ボーイッシュなクラスメイト女子と…",
+        "source_field": "series"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "幾乎是女校",
+    "presentation_feature": "ボーイッシュなクラスメイト女子と…",
+    "editorial_judgment": "以公開簡介中的兩層設定回答選片問題：比例建立環境，同伴關係的改變提供具體取捨。",
+    "source_keywords": [
+      "幾乎是女校",
+      "ボーイッシュなクラスメイト女子と…",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介先寫男女比例，再寫主角與中性風同伴原本如朋友般相處。",
+      "supports": "選片時可區分環境設定與人物關係轉折。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品資料列導演、系列、發售日與 DVD 版片長。",
+      "supports": "作品身分及實體版本資料有片商來源可核對。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料應與 DVD 及來源檔日期分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名與人物經歷尚無可核對紀錄，未從標題別名推定。",
+    "未推定前作、後作、影片章節、實際演出或兩個版本的內容差異。",
+    "未將宣傳文案中的誇飾語當成觀看品質或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
