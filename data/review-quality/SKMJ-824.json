@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-824",
+  "review_sha256": "f5185c7ebd8e8d9a802e2ef517b64d2aedbe4af54fb52ffa64770ad050365c23",
+  "selected_thesis": "來源文案將本作定位為多人精選，適合先按合輯形式挑選；未列出演者與章節，無法進一步按特定演員或段落篩選。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "太色情了",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "body_type",
+        "value": "巨乳",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "中出",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "太色情了",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "分清多人精選的宣傳主張、配信版的官方紀錄，以及目前無法核對的出演與剪輯細節。",
+    "source_keywords": [
+      "太色情了",
+      "高畫質",
+      "巨乳",
+      "中出"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與描述標榜多人精選及刪減冗餘內容。",
+      "supports": "可將多人合輯視為選片線索；刪減幅度與成片效果仍屬文案主張。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔未列出演者，官方資料摘要也沒有演員署名。",
+      "supports": "目前無法按已核對的人名比較同演員作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長與兩種官方日期。",
+      "supports": "可按配信版本核對商品資料，並將官方日期與來源檔日期分開保留。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將文案宣稱的參與人數、刪減幅度或觀看便利性當成已獨立核實的成片結果。",
+    "未補寫出演者姓名、人物經歷、導演、前後作或影片段落。",
+    "未依宣傳文案推論畫面、聲音、節奏、演出表現或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

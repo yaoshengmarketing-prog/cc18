@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-690",
+  "review_sha256": "0e2312b075d04999a1c7e4b4b2eb19764a017bf3cf5fba40b9bf7bb6b9d783c1",
+  "selected_thesis": "本作以妻子、同居義父及丈夫不在家的非自願侵害為設定核心；與 ROYD-371 的母子角色關係相比，讀者應先按人物關係與情境界線選片，而非只看演員或家庭題材標籤。",
+  "title_basis": {
+    "performer": "竹內有紀",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "竹內有紀",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "嫌いな義父に夜●いされて",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "嫌いな義父に夜●いされて…",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "竹內有紀",
+    "presentation_feature": "嫌いな義父に夜●いされて",
+    "editorial_judgment": "用人物關係與衝突起點比較同演員作品，並說清官方版本資料的界線。",
+    "source_keywords": [
+      "竹內有紀",
+      "嫌いな義父に夜●いされて",
+      "嫌いな義父に夜●いされて…",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源檔簡介記錄有紀與丈夫生活，並因義父同居而感到困擾；丈夫不在家時發生非自願侵害。",
+      "supports": "本作的人物關係、衝突起點與選片界線。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已提供的 ROYD-371 來源快照以母子角色、父親出差與敘述者察覺母親魅力為起點。",
+      "supports": "與本作在家庭角色及事件起點上的具體比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁列竹内有紀、官方發售日、DVD 版片長與系列，導演欄未列。",
+      "supports": "演員署名、實體版本資料與官方欄位狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日、配信版片長及品番。",
+      "supports": "配信版本與 DVD 版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未由兩種版本的片長差推論內容差異。",
+    "未指定同系列前作或後作，也未推測導演。",
+    "未將來源宣傳文字寫成影片的實際呈現或品質評價。",
+    "未補寫官方章節、FANZA 評分、評論或女優社群帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}

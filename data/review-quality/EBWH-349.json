@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "EBWH-349",
+  "review_sha256": "aec234e17af3079f46263fe494f6adc7813d0238d32fb65b34832531cc15f303",
+  "selected_thesis": "本作以末班車上兩人相遇作為選片線索；想看偶遇後牽動職場身分與保密關係，可對照小花暖的 DLDSS-456。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "末班車0",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "末班車0",
+    "editorial_judgment": "以相遇場景和後續人物關係，區分本作與同演員已發布作品；另將三種日期紀錄及兩種片長版本分開核對。",
+    "source_keywords": [
+      "小花暖",
+      "末班車0",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述末班車上的雙方同意相遇。",
+      "supports": "以末班車相遇作為本作選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-456 來源簡介描述店內偶遇、身分被認出及職場保密。",
+      "supports": "比較兩部同演員作品的人物關係如何展開。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "E-BODY 官方作品頁與已核對的 FANZA 公開前端資料分別記錄發售、配信及各版片長。",
+      "supports": "按日期類型和商品版本分開呈現數字。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案推論為實際畫面、聲音、演出表現或影片品質。",
+    "未依番號推定前作、後作或官方系列。",
+    "未推測兩種片長紀錄的內容差異，也未補寫評分、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

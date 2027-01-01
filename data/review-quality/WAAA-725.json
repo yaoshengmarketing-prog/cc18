@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "WAAA-725",
+  "review_sha256": "fe40dcbfd25eb476b4c76c943b28f0c1a068763bee7a977d4c924b12413031f3",
+  "selected_thesis": "本作的選片關鍵是橄欖球隊經理的秘密在集訓期間曝光，隨後遭隊員強迫對待；它與 WAAA-712 的教練設局、藥物及權力關係，是兩種不同的非自願情境。",
+  "title_basis": {
+    "performer": "倉本蓳",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "倉本蓳",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在集訓住宿的禁慾期間",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "倉本蓳",
+    "presentation_feature": "在集訓住宿的禁慾期間",
+    "editorial_judgment": "用「誰使集訓情境轉向侵害」區分同演員作品：本作是隊員發現秘密，WAAA-712 是教練設局並使用藥物。比較只涉及公開設定，不評斷成片品質。",
+    "source_keywords": [
+      "倉本蓳",
+      "在集訓住宿的禁慾期間",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商原題、來源簡介與演員署名",
+      "supports": "本作由倉本蓳演出，官方日文署名為倉本すみれ；集訓中的秘密曝光與隊員脅迫構成公開設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WAAA-712 來源快照",
+      "supports": "同演員作品也以集訓為背景，但其公開簡介將教練設局、藥物及權力關係放在事件起點，足以支持設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "WANZ 官方作品頁與 FANZA 公開前端資料",
+      "supports": "官方發售日、配信開始日與兩種版本片長各有明確來源，須分別標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析清單",
+      "supports": "可連結 WAAA-712、SODAH-002 與 SODAH-004，讓讀者按集訓衝突或人物關係選片。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的鏡位、聲音、節奏、演出表現或實際章節。",
+    "未把相近番號或集訓題材稱為官方系列或前後作。",
+    "未由 DVD 與配信版片長差異推論刪改內容。",
+    "未補寫 FANZA 分數、評論、官方女優 X、未核對的姓名或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
