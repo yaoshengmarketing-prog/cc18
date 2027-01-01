@@ -7,6 +7,7 @@ import {holdPublishForRepair} from '../scripts/publish/lib/hold-publish-for-repa
 import {frontmatterValue, releaseIdFromHtml, selectPublishChanges, unexpectedPublishPaths, verifyLiveRelease, verifyPublicMedia} from '../scripts/publish/lib/publisher.mjs';
 
 const releaseId = 'a'.repeat(64);
+const coverPath = 'data/cover-comparison-verified.json';
 
 test('publisher refuses a commit for excluded work', () => {
   assert.throws(() => selectPublishChanges({movieId: 'DSOD-093', trackedPaths: ['content/reviews/DSOD-093.md']}), /excluded work/);
@@ -48,6 +49,12 @@ test('publisher commits one work and its generated projections while ignoring pr
     'data/source-records/UNRELATED-002.json',
   ]);
   assert.throws(() => selectPublishChanges({movieId: 'TEST-001', trackedPaths: ['README.md']}), /unrelated tracked changes/);
+});
+
+test('publisher stages the shared cover file only after generating verified appends', () => {
+  const paths = {movieId: 'TEST-001', trackedPaths: [coverPath]};
+  assert.throws(() => selectPublishChanges(paths), /unrelated tracked changes/);
+  assert.deepEqual(selectPublishChanges({...paths, syncedCoverRatings: true}).selected, [coverPath]);
 });
 
 test('publisher builds exact first-publish projections before validation and commit', async () => {

@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "ORECZ-695",
+  "generated_at": "2026-12-30T11:46:45.838Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ORECZ-695.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "獨家",
+    "premise": "作品以「獨家」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「獨家」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "獨家",
+      "春香",
+      "OL"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "OL"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "オモチャ"
+    ],
+    "presentation": [
+      "720p",
+      "全高清 (FHD)",
+      "獨家限定",
+      "配信専用"
+    ]
+  },
+  "research_question": "本作的選片線索是職場人物關係，還是戶外遙控裝置的情境？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=5BQjxwiBr1y&cat=19",
+      "supports": "已提供的來源檔快照記錄「OL」、醫療器材公司任職設定，以及街上散步與遙控裝置的宣傳簡介；本次未開啟該頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開前端資料記錄官方配信開始日、配信版片長與廠牌；核對日為 2026 年 12 月 30 日。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=orecz695",
+      "supports": "已核對的 FANZA 配信版商品連結與品番。"
+    }
+  ],
+  "angle_candidates": [
+    "從職場身分與戶外情境的差別判斷選片重點",
+    "釐清相同日期的不同資料類型",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源簡介以職場身分介紹人物，但具體情境落在戶外散步與遙控裝置；讀者可依想找的設定選片，不能由文案推斷影片呈現品質。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "獨家",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "戶外散步與職場身分設定",
+  "display_short_title": "戶外散步企劃",
+  "title": "職場身分只是起點，戶外情境才是選片線索",
+  "seo_title": "ORECZ-695｜戶外散步與職場身分設定選片評析",
+  "social_title": "ORECZ-695 戶外散步企劃｜設定與版本資料",
+  "short_review": "來源以醫療器材公司任職的 OL 身分介紹人物，並把街上散步與遙控裝置列為具體情境。想按戶外企劃挑片，可先看本作；若想找以職場同事關係推動故事的作品，現有簡介沒有提供那樣的情節。",
+  "editorial_angle": "區分人物的職場身分與作品主打的戶外情境，並交代配信版資料及目前無法比較的項目。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄 OL、醫療器材公司任職設定與街上散步情境。",
+      "supports": "職場身分是人物介紹；戶外散步是簡介明示的情境。任職說法不作為演出者真實經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料記錄 2026 年 10 月 5 日開始配信、配信版 61 分鐘及廠牌俺の素人-Z-。",
+      "supports": "日期與片長可按官方配信資料標示，並與來源檔日期分開。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對資料未記錄演員署名、導演、評價、章節或同演員其他已發布評析。",
+      "supports": "這些項目須明示資料缺口，不能建立人物比較或推定影片分段。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的「春香」認定為已核准的人物主名。",
+    "不把作品題名「はるかちん」認定為已核對的演員日文署名。",
+    "不把來源所述職業與年齡當成演出者真實經歷。",
+    "不推定導演、前後作、影片章節或實際呈現品質。"
+  ],
+  "decision_guide": {
+    "thesis": "若要找以戶外散步與遙控裝置為明確前提的企劃，本作的來源簡介提供了直接線索；若要找職場人物關係劇情，現有資料不足以支持。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以醫療器材公司任職的 OL 身分介紹人物。",
+      "來源簡介將街上散步與遙控裝置列為具體情境。",
+      "FANZA 資料記錄配信版片長為 61 分鐘。"
+    ],
+    "audience_for": [
+      "想依戶外情境與遙控裝置設定挑片的讀者。",
+      "想先核對配信日期、片長與正版入口的讀者。"
+    ],
+    "audience_not_for": [
+      "想找有明確同事互動或職場關係主線的讀者；現有簡介未提供這類情節。",
+      "必須先看官方章節表或讀者評價才選片的讀者；這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "職場身分與戶外情境，哪一項更能幫助選片？",
+      "官方配信開始日與本站來源檔日期有何差別？",
+      "目前能否依同演員作品、章節或評價比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定挑這部？",
+      "body": "ORECZ-695 的來源簡介把人物描述為在醫療器材公司任職的 OL，接著提出街上散步與遙控裝置的情境。開頭的職場身分回答「人物如何被介紹」，後者才是文案寫明的活動設定。若想找職場同事之間的關係劇情，現有簡介沒有交代同事或工作事件；若想按戶外情境挑片，本作的線索較明確。這是對公開設定的判讀，不把來源所述職業當成演出者的真實經歷，也不由宣傳文字推論影片品質。片商的獨立官方簡介尚無紀錄，無法再核對更完整的情節。"
+    },
+    {
+      "heading": "人物、日期與版本資料",
+      "body": "本作片商資料記為俺の素人-Z-，FANZA 品番為 orecz695。來源標題含「春香」，FANZA 資料記錄的作品題名為「はるかちん」；兩者都不足以核定演出者主名。來源人物關係與官方演員署名均尚無紀錄，因此本文不將標題中的稱呼升為人物姓名，官方日文演員名也尚無紀錄。\n\n官方發售日尚無紀錄。FANZA 公開前端資料列官方配信開始日為 2026 年 10 月 5 日；本站來源檔另記 2026 年 10 月 5 日，來源檔日期類型尚未核實。兩筆雖然同日，仍分開保留。配信版片長為 61 分鐘。DVD 版、Blu-ray 版及既有官方頁資料記錄的版本片長均尚無紀錄，不能拿配信版數字代填其他版本。導演尚無紀錄；官方系列欄未列。官方資料及本站已發布頁均無可對上的前後作紀錄，故前後作尚無紀錄。官方章節表尚無紀錄，無法據此劃分段落。"
+    },
+    {
+      "heading": "適合誰，以及目前能比較什麼",
+      "body": "來源標籤同時有「OL」與「野外」：前者提示人物身分，後者提示場景，單看任一標籤都沒有簡介提供的情境完整。偏好先由具體活動設定篩選的讀者，可以把戶外散步作為本作的選片理由；若期待以工作任務、同事或上下級關係推進的故事，現有資料沒有足夠依據。程式掃描已發布評析後，目前本站沒有其他已發布的同演員評析頁，也沒有可核對的同系列或同片商對照作品，因此不虛構比較作品或內部連結。這些資料缺口限制的是事前能做的比較，不能用來判斷成片好壞。"
+    },
+    {
+      "heading": "正版入口與資料出處",
+      "body": "本次提供的正版外連為[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=orecz695)。片商獨立作品頁、FANZA DVD 商品頁及官方女優頁均尚無紀錄，故不另列入口。[本站來源頁](https://cc18.tv/player.php?uuid=5BQjxwiBr1y&cat=19)供核對來源檔，並非片商官網，本次未開啟該頁。FANZA 評價分數與評論尚無紀錄，不能據此描述口碑。\n\n官方配信日期、配信版片長、品番與廠牌取自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)及上述配信版商品資料；職場身分、戶外設定與來源檔日期取自已提供的來源快照。官方資料本次核對日為 2026 年 12 月 30 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 兩個 2026 年 10 月 5 日是一回事嗎？\n不是同一種已核定欄位。FANZA 記錄的是官方配信開始日；本站來源檔也記這一天，但來源檔日期類型尚未核實。官方發售日尚無紀錄。\n\n### 能用片長判斷 DVD 與配信版的差異嗎？\n目前只有配信版片長為 61 分鐘的紀錄。DVD 版片長尚無紀錄，因而無法計算兩種版本的差距，也不能推定內容差異。\n\n### 有同演員評析、官方章節或評價可參考嗎？\n目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論也都尚無紀錄。現階段可核對的是來源簡介所述設定與配信版商品資料。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "88970060500602e08ba49c36dd4a2f135bb999e2fd00b3b1c9b959fd31328e0f",
+    "response_sha256": "c069b0cfbb33117c037fc0c5ff21af2bf8364963a979cecfca68a2d7951d64b4",
+    "research_input_sha256": "303253cc6ae739334fb0a2e35f355226ab25deafbf66b4d989a58306d53a8d74",
+    "official_facts_sha256": "d6bf76c6680c91107ab8d60f85ec6da935a94ca7daa58f420bccd5e3d2dd60fd",
+    "official_listings_sha256": "fc3aac9c0ecdebf6be6290926489dc7ccc7777258fb192407ad38710c77b4559",
+    "related_source_ids": []
+  }
+}
