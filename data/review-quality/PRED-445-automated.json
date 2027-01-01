@@ -1,18 +1,24 @@
 {
   "schema_version": 2,
   "id": "PRED-445",
-  "checked_at": "2026-12-03T17:56:13.301Z",
-  "review_sha256": "da289d2f666cfe3911ca898fd6be6cc8c3709d2df2fdfdde22d87184744dbd18",
+  "checked_at": "2027-01-01T12:22:52.307Z",
+  "review_sha256": "6e4147e6a068f6529238bd4fd37896cebbf167c7a3beff7138089ad1ccc99edf",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"
