@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "ADN-746",
+  "checked_at": "2026-12-30T19:27:17.714Z",
+  "review_sha256": "b14f6b9fe32df36e01170ce1b5c1a5f48ffa6b67abc84292dd8eb41f4339be24",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "ADN-746 由白峰美羽演出，片商為 ATTACKERS；片商官方日文署名是白峰ミウ。來源簡介設定她是男方古著店的常客，也是一名造型師。男方向她告白後遭到拒絕，隨後開始和別的女孩交往；她得知新戀情後反而表現嫉妒。片商日文原題同樣將「原本對他沒興趣，得知他有女友後改變態度」放在中"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
