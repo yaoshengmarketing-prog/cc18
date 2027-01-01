@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-091",
+  "generated_at": "2027-01-01T14:08:11.710Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/CAWB-091.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "kawaii*新人デビュ",
+    "premise": "作品以「kawaii*新人デビュ」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「kawaii*新人デビュ」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "kawaii*新人デビュ",
+      "身高175cm",
+      "美臀95cm",
+      "天音羽琉"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "顏射"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣以新人出道為題，本作的劍道背景與相關作品的舞蹈背景，有什麼可核對的設定差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://kawaiikawaii.jp/works/detail/CAWB091",
+      "supports": "核對天音うる的官方署名、發售日、DVD 版本片長、導演、系列及廠牌。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已提供的台灣 IP 核對結果記錄配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2gLCCRdfg2R&cat=19",
+      "supports": "已提供的來源快照記錄劍道背景、轉換生活方向的公開簡介與來源檔日期；本次未另開啟頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=xTYfPWm0o4S&cat=19",
+      "supports": "已提供的關聯作品快照記錄 CAWB-088 的舞蹈、受傷與主題樂園表演者設定；本次未另開啟頁面。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部新人出道作品如何交代離開原有專長的原因。",
+    "釐清本作發售、配信與來源檔日期，以及 DVD 和配信版的資料差異。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開簡介以完成劍道目標後主動尋找新生活為起點；相關作品 CAWB-088 則以受傷改變舞蹈道路為轉折。讀者可依偏好的出道動機選片，不能由文案推論成片表現。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "天音うる",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "kawaii*新人デビュ",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "series",
+      "value": "kawaii*新人デビュ→",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "天音うる｜劍道背景的新人出道企劃",
+  "display_short_title": "天音うる的劍道出道企劃",
+  "title": "完成劍道目標之後，她為何選擇新起點？",
+  "seo_title": "CAWB-091 天音うる｜劍道背景的新人出道企劃選片評析",
+  "social_title": "天音うる的劍道背景出道作｜設定與版本怎麼選",
+  "short_review": "公開簡介將完成劍道目標後尋找新生活，設為天音うる的出道起點。它適合想按人物動機挑新人作品的讀者；版本日期與片長則須分開核對。",
+  "editorial_angle": "用劍道目標完成與舞蹈道路因傷改變的差別，幫讀者辨認兩種新人出道敘事。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述劍道目標完成後，人物決定轉向新的生活經驗。",
+      "supports": "本作的選片線索是主動轉換方向的出道設定，不宜把宣傳敘事當成已核實的人生經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-088 的已提供來源快照描述舞蹈道路受傷中斷，之後成為主題樂園表演者。",
+      "supports": "兩部作品雖都使用專長背景與新人出道敘事，轉折原因不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁與 FANZA 已核對資料分別記錄發售及配信資料。",
+      "supports": "日期與片長應按類型和版本分列，不能互相覆蓋。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作核准的中文主名。",
+    "未把公開簡介描述的經歷當成已獨立核實的人物傳記。",
+    "未推定兩部作品在官方系列中的前後順序，也未推論影片內容、表現或口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想看完成既定目標後轉向新生活的出道設定，可先查本作；想看受傷改變舞蹈道路的設定，可比較 CAWB-088。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以劍道目標完成後的生活轉向，交代天音うる的出道設定。",
+      "來源標籤列有制服與運動員元素，但未提供官方章節表。",
+      "片商與配信資料記錄不同版本，選購時應對照各自的日期與片長。"
+    ],
+    "audience_for": [
+      "想依人物轉換生活方向的動機，挑選新人出道作品的讀者。",
+      "想比較劍道與舞蹈背景如何成為不同出道起點的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找因受傷而改變原有職業道路設定的讀者；CAWB-088 的來源簡介更符合這項需求。",
+      "必須先有官方章節表或 FANZA 評價，才決定是否選片的讀者；兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與相關新人出道作品的設定差在哪裡？",
+      "三個日期及兩個版本的片長該怎麼讀？",
+      "目前能否依同演員站內評析、官方章節或 FANZA 評價選片？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看出道設定",
+      "body": "CAWB-091 是 kawaii 以天音うる為演員署名的新人出道作品。本站目前沒有可核准使用的繁中主名，本文沿用官方日文署名。來源簡介把長期投入劍道、達成參賽目標後希望體驗另一種生活，寫成作品的出道起點；官方原題標示她為 20 歲。這些是公開文案提供的人物設定，不能據此核實她的完整經歷。想按出道動機挑片，比起身形或畫質標籤，這段轉換方向的敘事更能辨認本作。官方章節表尚無紀錄，不能把簡介改寫成影片分段。"
+    },
+    {
+      "heading": "與相關新人作品怎麼選",
+      "body": "已提供的關聯作品資料將 CAWB-088 列為新人出道題材：其來源簡介寫的是舞蹈道路因受傷改變，之後成為主題樂園表演者，並希望重返受關注的舞台。本作簡介則把劍道目標已完成、主動尋找新生活放在轉折處。若想看「完成目標後重新選方向」的前提，可先查本作；若較在意「受傷後另找舞台」的前提，可比較 CAWB-088。兩者差異只來自已提供的簡介快照，不能據此判斷影片品質。另一部關聯作品 CAWB-078 的快照以 kawaii 週年紀念與特級新人為宣傳重點，適合想找紀念企劃設定的讀者。這些關聯資料不足以指定本作的官方前作或後作，兩者尚無紀錄。本站目前沒有其他已發布的同演員評析頁，因此沒有可連結的同演員作品比較。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB091)列官方發售日為 2027 年 1 月 5 日，導演為 TAKE-D，官方系列為「新人!kawaiiデビュー」，標籤／廠牌為 kawaii*。來源關係另記「kawaii*新人デビュ→」；兩種名稱各依原資料保留，不據此推算系列順序。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 30 日。本站來源檔日期原值也是 2026 年 12 月 30 日，但來源檔日期類型尚未核實；即使與配信開始日同日，也仍是分開記錄的日期。\n\nkawaii 官方作品頁記錄 DVD 版 150 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=cawb00091)對應的公開前端資料記錄配信版 146 分鐘。\nDVD 版與配信版的片長紀錄相差 4 分鐘；現有資料沒有說明內容差異，選購時應按版本核對。DVD 品番為 CAWB091，FANZA 品番為 cawb00091。"
+    },
+    {
+      "heading": "適合誰，以及正版資料從哪裡查",
+      "body": "本作適合想看劍道背景如何被用作新人出道前提，並願意依公開設定先篩選作品的讀者。若期待以受傷改變原有道路為核心轉折，CAWB-088 的簡介更貼近需求；若一定要先知道各段內容或讀者評價，目前資料不足以回答。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。女優官方 X 帳號尚無紀錄。\n\n正版資料可查[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB091)、[kawaii 官方女優頁](https://kawaiikawaii.jp/actress/detail/877702)與上方的 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cawb091/)網址取自片商官方作品頁的購買連結，本次未開啟該商品頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=2gLCCRdfg2R&cat=19)只供核對來源檔，並非片商官網。本次資料核對日為 2027 年 1 月 1 日；官方發售、DVD 資料、導演與系列依 kawaii 官方作品頁，配信資料依 FANZA 公開前端核對結果，企劃敘述依已提供的來源快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2027 年 1 月 5 日是官方發售日，2026 年 12 月 30 日是官方配信開始日；本站來源檔也記 2026 年 12 月 30 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### DVD 和配信版為何長度不同？\n官方記錄分屬不同版本：DVD 版 150 分鐘、配信版 146 分鐘。現有資料只能確認片長紀錄不同，不能解釋差異來自哪些內容。\n\n### 能靠評價或章節挑選嗎？\nFANZA 評價分數、評論與官方章節表均尚無紀錄；目前可依公開簡介的出道動機，以及已核對的商品版本資料作選擇。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面、2 至 3 張獨立劇照及演出者在發行時已成年的公開證據，因此封面還原度尚無紀錄。",
+  "local_codex_handoff": {
+    "source_sha256": "b5ccc3a2e7dba05f0256bfa43ea1f3609872055501007bf18155f7fa8c8f0a63",
+    "response_sha256": "425530134cee24870c6515ca86c62c3c03eed8f04c019c11cf0018925a3401b6",
+    "research_input_sha256": "7dadd03bf98cdc6f41d8fd45c7f8a29ca5e2ee1d1d78dff789d3a2c99bbc9688",
+    "official_facts_sha256": "24d716636971a27be613bf3fbd4649c03e3ba91ded0f887011b1884740275168",
+    "official_listings_sha256": "3a7fb9d839ee445f53d690616696eee03fd969ac19411b9dfdf9cf1b69ce766f",
+    "related_source_ids": [
+      "CAWB-088",
+      "CAWB-078"
+    ]
+  }
+}
