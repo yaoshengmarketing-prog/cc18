@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-449",
+  "review_sha256": "460f4e8824057abd490f91662447557675c48194978e25bd702bb75a54778f77",
+  "selected_thesis": "本作的選片線索是房東太太與房客原有的照顧關係，以及雨天忘傘後的情境轉折；與末班車偶遇或婚約身分疑雲相比，讀者應按想看的關係前提選擇。",
+  "title_basis": {
+    "performer": "小花暖",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小花暖",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "天然呆房東太太忘記帶傘",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小花暖",
+    "presentation_feature": "天然呆房東太太忘記帶傘",
+    "editorial_judgment": "比較小花暖作品中人物關係如何開始，並分清本作的日常照顧前提與其他作品的偶遇或身分疑雲。",
+    "source_keywords": [
+      "小花暖",
+      "天然呆房東太太忘記帶傘",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "房東太太照顧獨居房客，雨天忘傘後來訪。",
+      "supports": "本作以既有的日常關係和一次雨天事件為選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "EBWH-349 的已提供來源快照從末班車相遇開始；JUR-111 從婚約與身分疑雲開始。",
+      "supports": "同演員作品可按人物關係的起點與衝突類型比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方頁與 FANZA 公開前端資料分別記錄不同配信日期及不同版本片長。",
+      "supports": "日期須按來源和類型分列，片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳形容詞當成演出或成片品質的評價。",
+    "不推定官方系列、前作、後作或影片章節。",
+    "不從不同版本片長推定內容增減。",
+    "不引用未開啟的 DVD 商品頁欄位，也不補寫評分、評論或女優官方 X 帳號。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

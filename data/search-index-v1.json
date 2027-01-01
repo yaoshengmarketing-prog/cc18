@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:69f9332fc0cdc5a26500fea265de9e716eb7508c27e2c6366a3d009f62759c83",
-  "source_generated_at": "2026-12-30T04:00:25.554Z",
+  "source_revision": "sha256:dbf430f6528a8757a5907a46ed0ad295c47ac66512981da3b47653bb2b8b1648",
+  "source_generated_at": "2027-01-01T00:03:13.821Z",
   "counts": {
-    "movies": 1472,
-    "performers": 672,
+    "movies": 1515,
+    "performers": 687,
     "excluded_formal_drafts": 1,
     "excluded_demos": 1
   },
@@ -246,6 +246,29 @@
         "Mio Ichijo",
         "Ichijo Mio"
       ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:55034",
+      "display_name": "一ノ瀬百花",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "一ノ瀬百花",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:CAWB-088"
+      ],
+      "names": {
+        "display_name_zh_tw": null,
+        "name_ja": {
+          "value": "一ノ瀬百花",
+          "source": "https://kawaiikawaii.jp/works/detail/CAWB088",
+          "kind": "official",
+          "checked_at": "2026-12-31"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
     },
     {
       "stable_actor_id": "cc18.tv:actor:53845",
@@ -1168,6 +1191,28 @@
       ]
     },
     {
+      "stable_actor_id": "cc18.tv:actor:27452",
+      "display_name": "入間茜",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "入間茜",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SAN-523"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "入間茜",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=27452",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:24502",
       "display_name": "八木奈奈",
       "display_name_zh_tw": null,
@@ -1317,6 +1362,28 @@
       }
     },
     {
+      "stable_actor_id": "cc18.tv:actor:29050",
+      "display_name": "八森若菜",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "八森若菜",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:FTHTD-251"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "八森若菜",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=29050",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:27657",
       "display_name": "八蜜凛",
       "display_name_zh_tw": null,
@@ -1449,6 +1516,7 @@
       "source_name": "三上悠亞",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNIS-786",
         "cc18:SSIS-270",
         "cc18:SSIS-541",
@@ -2508,7 +2576,8 @@
       "related_movie_ids": [
         "cc18:DLDSS-531",
         "cc18:DLDSS-537",
-        "cc18:DLDSS-578"
+        "cc18:DLDSS-578",
+        "cc18:DLDSS-592"
       ],
       "names": {
         "display_name_zh_tw": null,
@@ -2587,6 +2656,8 @@
       ],
       "related_movie_ids": [
         "cc18:FTHTD-225",
+        "cc18:FTHTD-248",
+        "cc18:FTHTD-251",
         "cc18:MUFR-013",
         "cc18:QBD-104"
       ],
@@ -2619,6 +2690,7 @@
         "清原美優"
       ],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-366",
         "cc18:SNOS-483"
       ],
@@ -2676,6 +2748,7 @@
       "source_name": "小早川怜子",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:JJDA-082",
         "cc18:SDDE-771"
       ],
       "names": {
@@ -2687,9 +2760,9 @@
         },
         "name_ja": {
           "value": "小早川怜子",
-          "source": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=1sdde771/",
+          "source": "https://video.dmm.co.jp/av/content/?id=jjda00082",
           "kind": "official",
-          "checked_at": "2026-12-01"
+          "checked_at": "2026-12-30"
         },
         "name_kana": {
           "value": "こばやかわ れいこ",
@@ -2927,12 +3000,16 @@
       "source_name": "小花暖",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:DLDSS-449",
         "cc18:DLDSS-456",
         "cc18:DOGG-004",
         "cc18:DSOD-156",
+        "cc18:EBWH-349",
+        "cc18:HMN-462",
         "cc18:JUQ-494",
         "cc18:JUR-111",
         "cc18:MUCD-372",
+        "cc18:PPPE-090",
         "cc18:SDMU-970",
         "cc18:WO-009"
       ],
@@ -2991,6 +3068,28 @@
         "Koizumi Kumi",
         "Kumi Koizumi"
       ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:26299",
+      "display_name": "小宵虎南",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "小宵虎南",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:OFJE-667"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "小宵虎南",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=26299",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
     },
     {
       "stable_actor_id": "cc18.tv:actor:49151",
@@ -3496,6 +3595,33 @@
         "Yamaguchi Yua",
         "Yua Yamaguchi"
       ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:26883",
+      "display_name": "山手梨愛",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "山手梨愛",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:OFJE-667"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "山手梨愛",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=26883",
+          "kind": "retained_han"
+        },
+        "name_ja": {
+          "value": "山手梨愛",
+          "source": "https://s1s1s1.com/works/detail/OFJE667",
+          "kind": "official",
+          "checked_at": "2027-01-01"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
     },
     {
       "stable_actor_id": "cc18.tv:actor:49546",
@@ -4110,7 +4236,8 @@
       "source_name": "五條戀",
       "searchable_aliases": [],
       "related_movie_ids": [
-        "cc18:MIDA-850"
+        "cc18:MIDA-850",
+        "cc18:OFJE-667"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -4476,6 +4603,7 @@
       "source_name": "天羽梨梨花",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:FTHTD-248",
         "cc18:KNMB-131",
         "cc18:MILK-306",
         "cc18:MXGS-1447"
@@ -4576,6 +4704,28 @@
         "display_name_zh_tw": {
           "value": "天音流菜",
           "source": "https://cc18.tv/search.php?s_type=actor&s_tid=53536",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:25188",
+      "display_name": "天音真比奈",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "天音真比奈",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:OFJE-667"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "天音真比奈",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=25188",
           "kind": "retained_han"
         },
         "name_ja": null,
@@ -4740,7 +4890,8 @@
         "cc18:MMPB-144",
         "cc18:NACT-225",
         "cc18:NGOD-371",
-        "cc18:OTIN-029"
+        "cc18:OTIN-029",
+        "cc18:SDDE-778"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -4847,6 +4998,7 @@
         "cc18:MUDR-418",
         "cc18:RKI-792",
         "cc18:SDDE-771",
+        "cc18:SDDE-778",
         "cc18:STCVS-060",
         "cc18:SYKH-199",
         "cc18:SYKH-202"
@@ -5458,7 +5610,8 @@
       "source_name": "木村愛心",
       "searchable_aliases": [],
       "related_movie_ids": [
-        "cc18:FWAY-106"
+        "cc18:FWAY-106",
+        "cc18:OFJE-667"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -7575,6 +7728,7 @@
       "searchable_aliases": [],
       "related_movie_ids": [
         "cc18:ADN-413",
+        "cc18:ADN-746",
         "cc18:ADN-814",
         "cc18:ATID-705",
         "cc18:DASS-820",
@@ -7792,6 +7946,7 @@
       "source_name": "白間兎花",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:CAWB-050",
         "cc18:CAWB-082"
       ],
       "names": {
@@ -7802,9 +7957,9 @@
         },
         "name_ja": {
           "value": "白間兎花",
-          "source": "https://kawaiikawaii.jp/works/detail/CAWB082",
+          "source": "https://kawaiikawaii.jp/works/detail/CAWB050",
           "kind": "official",
-          "checked_at": "2026-12-24"
+          "checked_at": "2026-12-30"
         },
         "name_kana": null,
         "name_romaji": null,
@@ -8754,6 +8909,28 @@
       }
     },
     {
+      "stable_actor_id": "cc18.tv:actor:25972",
+      "display_name": "安位薫",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "安位薫",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:OFJE-667"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "安位薫",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=25972",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:28474",
       "display_name": "安堂春乃",
       "display_name_zh_tw": null,
@@ -8823,6 +9000,7 @@
       "source_name": "安達夕莉",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-339",
         "cc18:SNOS-404",
         "cc18:SNOS-484",
@@ -8836,9 +9014,9 @@
         },
         "name_ja": {
           "value": "安達夕莉",
-          "source": "https://s1s1s1.com/works/detail/SNOS339",
+          "source": "https://s1s1s1.com/works/detail/OFJE667",
           "kind": "official",
-          "checked_at": "2026-12-02"
+          "checked_at": "2027-01-01"
         },
         "name_kana": {
           "value": "あだちゆうり",
@@ -8973,6 +9151,7 @@
       "source_name": "早坂奏音",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-367"
       ],
       "names": {
@@ -8983,9 +9162,9 @@
         },
         "name_ja": {
           "value": "早坂奏音",
-          "source": "https://s1s1s1.com/works/detail/SNOS367",
+          "source": "https://s1s1s1.com/works/detail/OFJE667",
           "kind": "official",
-          "checked_at": "2026-12-04"
+          "checked_at": "2027-01-01"
         },
         "name_kana": {
           "value": "はやさかかのん",
@@ -9319,6 +9498,28 @@
       }
     },
     {
+      "stable_actor_id": "cc18.tv:actor:27986",
+      "display_name": "有馬美玖",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "有馬美玖",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SAN-498"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "有馬美玖",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=27986",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:54201",
       "display_name": "有馬せいな",
       "display_name_zh_tw": null,
@@ -9380,6 +9581,28 @@
         "Arisawa Mayuka",
         "Mayuka Arisawa"
       ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:49933",
+      "display_name": "汐世（有栖花あか）",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "汐世（有栖花あか）",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:OFJE-667"
+      ],
+      "names": {
+        "display_name_zh_tw": null,
+        "name_ja": {
+          "value": "汐世（有栖花あか）",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=49933",
+          "kind": "public"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
     },
     {
       "stable_actor_id": "cc18.tv:actor:27777",
@@ -10227,6 +10450,7 @@
       "related_movie_ids": [
         "cc18:EMBM-055",
         "cc18:MKMP-763",
+        "cc18:OFJE-667",
         "cc18:PPBD-325"
       ],
       "names": {
@@ -10237,9 +10461,9 @@
         },
         "name_ja": {
           "value": "似鳥日菜",
-          "source": "https://oppai-av.com/works/detail/PPBD325",
+          "source": "https://s1s1s1.com/works/detail/OFJE667",
           "kind": "official",
-          "checked_at": "2026-12-12"
+          "checked_at": "2027-01-01"
         },
         "name_kana": null,
         "name_romaji": {
@@ -12410,6 +12634,33 @@
       ]
     },
     {
+      "stable_actor_id": "cc18.tv:actor:29379",
+      "display_name": "兒玉七海",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "兒玉七海",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:YUJ-085"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "兒玉七海",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=29379",
+          "kind": "retained_han"
+        },
+        "name_ja": {
+          "value": "兒玉七海",
+          "source": "https://attackers.net/works/detail/YUJ085",
+          "kind": "official",
+          "checked_at": "2026-12-30"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:54026",
       "display_name": "命永遠",
       "display_name_zh_tw": null,
@@ -13057,6 +13308,7 @@
         "cc18:MIDA-410",
         "cc18:MIDA-771",
         "cc18:MIDA-776",
+        "cc18:MIDA-794",
         "cc18:MIDA-875",
         "cc18:MIH-002",
         "cc18:MIH-012",
@@ -13178,6 +13430,29 @@
           "kind": "retained_han"
         },
         "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:34620",
+      "display_name": "松坂つぐみ",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "松坂つぐみ",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:FTHTD-251"
+      ],
+      "names": {
+        "display_name_zh_tw": null,
+        "name_ja": {
+          "value": "松坂つぐみ",
+          "source": "https://video.dmm.co.jp/av/content/?id=1fthtd00251",
+          "kind": "official",
+          "checked_at": "2026-12-31"
+        },
         "name_kana": null,
         "name_romaji": null,
         "aliases": []
@@ -14265,6 +14540,28 @@
       }
     },
     {
+      "stable_actor_id": "cc18.tv:actor:22811",
+      "display_name": "雨宮凛",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "雨宮凛",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:FTHTD-251"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "雨宮凛",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=22811",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:29079",
       "display_name": "雨宮響",
       "display_name_zh_tw": null,
@@ -14718,6 +15015,7 @@
       "source_name": "咲月ひな",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:FTHTD-248",
         "cc18:MIMK-305",
         "cc18:SUJI-318"
       ],
@@ -14725,9 +15023,9 @@
         "display_name_zh_tw": null,
         "name_ja": {
           "value": "咲月ひな",
-          "source": "https://moodyz.com/works/detail/MIMK305",
+          "source": "https://video.dmm.co.jp/av/content/?id=1fthtd00248",
           "kind": "official",
-          "checked_at": "2026-12-29"
+          "checked_at": "2026-12-31"
         },
         "name_kana": {
           "value": "さつきひな",
@@ -14932,7 +15230,8 @@
         "cc18:GVH-879",
         "cc18:MADV-643",
         "cc18:MMBF-009",
-        "cc18:MVSD-706"
+        "cc18:MVSD-706",
+        "cc18:SDDE-778"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -15346,7 +15645,8 @@
       "related_movie_ids": [
         "cc18:DLDSS-539",
         "cc18:DLDSS-564",
-        "cc18:DLDSS-583"
+        "cc18:DLDSS-583",
+        "cc18:DLDSS-598"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -15820,6 +16120,28 @@
       ]
     },
     {
+      "stable_actor_id": "cc18.tv:actor:27200",
+      "display_name": "柳井雛",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "柳井雛",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SAN-523"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "柳井雛",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=27200",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
       "stable_actor_id": "cc18.tv:actor:21946",
       "display_name": "泉莉音",
       "display_name_zh_tw": null,
@@ -16281,6 +16603,33 @@
           "kind": "retained_han"
         },
         "name_ja": null,
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:30277",
+      "display_name": "相月菜緒",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "相月菜緒",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:FTHTD-251"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "相月菜緒",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=30277",
+          "kind": "retained_han"
+        },
+        "name_ja": {
+          "value": "相月菜緒",
+          "source": "https://video.dmm.co.jp/av/content/?id=1fthtd00251",
+          "kind": "official",
+          "checked_at": "2026-12-31"
+        },
         "name_kana": null,
         "name_romaji": null,
         "aliases": []
@@ -17549,6 +17898,7 @@
       "source_name": "風見渚月",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:MIDA-817",
         "cc18:MIDA-851"
       ],
       "names": {
@@ -17559,9 +17909,9 @@
         },
         "name_ja": {
           "value": "風見渚月",
-          "source": "https://moodyz.com/works/detail/MIDA851",
+          "source": "https://moodyz.com/works/detail/MIDA817",
           "kind": "official",
-          "checked_at": "2026-12-02"
+          "checked_at": "2026-12-30"
         },
         "name_kana": {
           "value": "かざみなつき",
@@ -17844,7 +18194,8 @@
         "cc18:SODAH-002",
         "cc18:SODAH-004",
         "cc18:WAAA-706",
-        "cc18:WAAA-712"
+        "cc18:WAAA-712",
+        "cc18:WAAA-725"
       ],
       "names": {
         "display_name_zh_tw": {
@@ -18404,43 +18755,17 @@
       ]
     },
     {
-      "stable_actor_id": "cc18.tv:actor:54937",
-      "display_name": "宮西貴寧",
-      "display_name_zh_tw": null,
-      "name_ja": null,
-      "source_name": "宮西貴寧",
-      "searchable_aliases": [],
-      "related_movie_ids": [
-        "cc18:SDJS-392"
-      ],
-      "names": {
-        "display_name_zh_tw": {
-          "value": "宮西貴寧",
-          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=54937",
-          "kind": "retained_han"
-        },
-        "name_ja": {
-          "value": "宮西貴寧",
-          "source": "https://sod-select.com/video/31467",
-          "kind": "official",
-          "checked_at": "2026-12-25"
-        },
-        "name_kana": null,
-        "name_romaji": null,
-        "aliases": []
-      }
-    },
-    {
       "stable_actor_id": "cc18.tv:actor:27054",
-      "display_name": "宮西ひかる",
+      "display_name": "宮西光",
       "display_name_zh_tw": null,
       "name_ja": null,
-      "source_name": "宮西ひかる",
+      "source_name": "宮西光",
       "searchable_aliases": [
         "宮西ひかる",
         "宮西光"
       ],
       "related_movie_ids": [
+        "cc18:ARSO-26213",
         "cc18:DSOD-054",
         "cc18:MFYD-233",
         "cc18:MVG-174",
@@ -18528,6 +18853,33 @@
         "Miyanisi Hikaru",
         "Hikaru Miyanisi"
       ]
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:54937",
+      "display_name": "宮西貴寧",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "宮西貴寧",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:SDJS-392"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "宮西貴寧",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=54937",
+          "kind": "retained_han"
+        },
+        "name_ja": {
+          "value": "宮西貴寧",
+          "source": "https://sod-select.com/video/31467",
+          "kind": "official",
+          "checked_at": "2026-12-25"
+        },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
     },
     {
       "stable_actor_id": "cc18.tv:actor:27968",
@@ -18819,6 +19171,28 @@
           "source": "https://cc18.tv/search.php?s_type=actor&s_tid=50749",
           "kind": "public"
         },
+        "name_kana": null,
+        "name_romaji": null,
+        "aliases": []
+      }
+    },
+    {
+      "stable_actor_id": "cc18.tv:actor:28250",
+      "display_name": "柴崎春",
+      "display_name_zh_tw": null,
+      "name_ja": null,
+      "source_name": "柴崎春",
+      "searchable_aliases": [],
+      "related_movie_ids": [
+        "cc18:START-646"
+      ],
+      "names": {
+        "display_name_zh_tw": {
+          "value": "柴崎春",
+          "source": "https://cc18.tv/search.php?s_type=actor&s_tid=28250",
+          "kind": "retained_han"
+        },
+        "name_ja": null,
         "name_kana": null,
         "name_romaji": null,
         "aliases": []
@@ -22213,6 +22587,7 @@
       "source_name": "通野未帆",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:SAN-494",
         "cc18:SYKH-198"
       ],
       "names": {
@@ -22971,6 +23346,7 @@
         "cc18:DSOD-101",
         "cc18:FJIN-169",
         "cc18:HEZ-933",
+        "cc18:NACT-196",
         "cc18:SQTE-717",
         "cc18:SUJI-324"
       ],
@@ -23747,6 +24123,7 @@
       "related_movie_ids": [
         "cc18:MIDA-866",
         "cc18:MIDA-903",
+        "cc18:OFJE-667",
         "cc18:SNOS-344"
       ],
       "names": {
@@ -23828,6 +24205,7 @@
         "湊羽琉"
       ],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-396"
       ],
       "names": {
@@ -23946,6 +24324,7 @@
       "source_name": "紫堂留衣",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-419"
       ],
       "names": {
@@ -24496,6 +24875,7 @@
       "source_name": "奧田咲",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-476",
         "cc18:SNOS-513"
       ],
@@ -25568,6 +25948,7 @@
       "source_name": "葉月真由",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:ARSO-26213",
         "cc18:UMD-1019"
       ],
       "names": {
@@ -25933,6 +26314,7 @@
       "searchable_aliases": [],
       "related_movie_ids": [
         "cc18:MIMK-301",
+        "cc18:OFJE-667",
         "cc18:SNOS-405",
         "cc18:SNOS-474"
       ],
@@ -27530,6 +27912,7 @@
       ],
       "related_movie_ids": [
         "cc18:FWAY-103",
+        "cc18:OFJE-667",
         "cc18:SNOS-363",
         "cc18:SNOS-380",
         "cc18:SNOS-423"
@@ -27729,6 +28112,7 @@
       "related_movie_ids": [
         "cc18:FWAY-104",
         "cc18:OAE-320",
+        "cc18:OFJE-667",
         "cc18:SNOS-313",
         "cc18:SNOS-334",
         "cc18:SNOS-384",
@@ -28693,11 +29077,12 @@
       "display_name": "鷲尾芽衣",
       "display_name_zh_tw": "鷲尾芽衣",
       "name_ja": "鷲尾めい",
-      "source_name": "鷲尾めい",
+      "source_name": "鷲尾芽衣",
       "searchable_aliases": [
         "鷲尾芽衣"
       ],
       "related_movie_ids": [
+        "cc18:OFJE-667",
         "cc18:SNOS-345",
         "cc18:SNOS-398"
       ],
@@ -28709,9 +29094,9 @@
         },
         "name_ja": {
           "value": "鷲尾めい",
-          "source": "https://s1s1s1.com/works/detail/SNOS345",
+          "source": "https://s1s1s1.com/works/detail/OFJE667",
           "kind": "official",
-          "checked_at": "2026-12-02"
+          "checked_at": "2027-01-01"
         },
         "name_kana": {
           "value": "わしおめい",
@@ -29146,10 +29531,12 @@
       "source_name": "UNPAI",
       "searchable_aliases": [],
       "related_movie_ids": [
+        "cc18:MIDA-794",
         "cc18:MIDA-829",
         "cc18:MIDA-865",
         "cc18:MIDA-902",
-        "cc18:MIZD-559"
+        "cc18:MIZD-559",
+        "cc18:OFJE-667"
       ],
       "names": {
         "display_name_zh_tw": null,
@@ -29713,6 +30100,104 @@
   "movies": [
     {
       "card": {
+        "stable_movie_id": "cc18:FTHTD-248",
+        "source_cover": "https://cc18.tv/preview/80/b/oEasQg9RH9z-800.jpg?v=1798432642",
+        "title": "宿舍管理員的關係逆轉",
+        "catalog_code": "FTHTD-248",
+        "release_date": "2027-01-21",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-27",
+        "performers": [
+          "小日向芽瑠",
+          "天羽梨梨花",
+          "咲月ひな"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/fthtd-248/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:37386",
+        "cc18.tv:actor:43533",
+        "cc18.tv:actor:53772"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1fthtd00248"
+        ],
+        "studios": [
+          "FALENO TUBE"
+        ],
+        "series": [
+          "人生大逆転！？生意気な寮生たちが僕を奪い合う展開に！"
+        ],
+        "source_title": "人生大逆轉！？囂張的宿舍生們竟然為了搶我而展開爭奪戰！",
+        "source_tags": [
+          "720p"
+        ],
+        "article_title": "從冷漠到爭奪：宿舍關係如何成為選片線索",
+        "display_short_title": "宿舍管理員的關係逆轉",
+        "slug": "fthtd-248"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:FTHTD-251",
+        "source_cover": "https://cc18.tv/preview/80/b/2ecopWud6aW-800.jpg?v=1798440555",
+        "title": "員工試用企劃",
+        "catalog_code": "FTHTD-251",
+        "release_date": "2027-01-21",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-27",
+        "performers": [
+          "雨宮凛",
+          "八森若菜",
+          "相月菜緒",
+          "松坂つぐみ",
+          "小日向芽瑠"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/fthtd-251/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:22811",
+        "cc18.tv:actor:29050",
+        "cc18.tv:actor:30277",
+        "cc18.tv:actor:34620",
+        "cc18.tv:actor:37386"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1fthtd00251"
+        ],
+        "studios": [
+          "FALENO TUBE"
+        ],
+        "series": [
+          "女子社員にモニター"
+        ],
+        "source_title": "成人玩具製作公司的日常！？「現在是上班時間耶！？有必要現在做嗎！？」讓女員工實際試用體驗,甚至做到阿嘿顏內射性交！？18名",
+        "source_tags": [
+          "720p"
+        ],
+        "article_title": "從產品試用到宿舍關係：多人作品怎麼選",
+        "display_short_title": "員工試用企劃",
+        "slug": "fthtd-251"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:GLOBL-001",
         "source_cover": "https://cc18.tv/preview/80/b/6faLxrBek5r-800.jpg?v=1797482208",
         "title": "絵麗奈的台灣企劃",
@@ -29780,6 +30265,140 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:SDDE-778",
+        "source_cover": "https://cc18.tv/preview/80/b/tLugvxcZEdU-800.jpg?v=1798534078",
+        "title": "直播打賞與遠端控制",
+        "catalog_code": "SDDE-778",
+        "release_date": "2027-01-21",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-29",
+        "performers": [
+          "天馬唯",
+          "巴光莉",
+          "持野蓬"
+        ],
+        "canonical_topics": [
+          {
+            "id": "cosplay",
+            "label": "角色扮演"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/sdde-778/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26384",
+        "cc18.tv:actor:46839",
+        "cc18.tv:actor:54474"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1sdde00778"
+        ],
+        "studios": [
+          "SODクリエイト",
+          "SOD"
+        ],
+        "series": [],
+        "source_title": "直播洗腦 讓在直播中把我全部財產用超級留言榨乾的人氣實況主墮落成肉便器",
+        "source_tags": [
+          "中出",
+          "角色扮演",
+          "後宮",
+          "淫亂・過激系",
+          "720p",
+          "HD",
+          "白目・失神"
+        ],
+        "article_title": "從打賞羞辱到遠端控制，這部怎麼選？",
+        "display_short_title": "直播打賞與遠端控制",
+        "slug": "sdde-778"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DLDSS-592",
+        "source_cover": "https://cc18.tv/preview/80/b/40ScvzGNT63-800.jpg?v=1796697417",
+        "title": "垃圾場相識，從道歉後重新開始",
+        "catalog_code": "DLDSS-592",
+        "release_date": "2027-01-07",
+        "date_source": "official_release",
+        "source_release_date": "2027-01-01",
+        "performers": [
+          "女神ジュン"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dldss-592/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:31206"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1dldss00592"
+        ],
+        "studios": [
+          "DAHLIA",
+          "dahlia"
+        ],
+        "series": [],
+        "source_title": "在垃圾場邂逅的人妻，將用過的保險套直接扔在原地——。 女神純",
+        "source_tags": [
+          "AV女優片",
+          "口交",
+          "巨乳",
+          "熟女",
+          "720p",
+          "HD",
+          "人妻・主婦",
+          "若妻・幼妻",
+          "4k"
+        ],
+        "article_title": "這段人妻故事，為何要從一次道歉看起？",
+        "display_short_title": "垃圾場相識，從道歉後重新開始",
+        "slug": "dldss-592"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:DLDSS-596",
         "source_cover": "https://cc18.tv/preview/80/b/f4Bhm3Yo29-800.jpg?v=1797164752",
         "title": "美乃雀的繼母關係劇情",
@@ -29827,6 +30446,78 @@
         "article_title": "送餐與接納：再婚家庭如何成為選片線索",
         "display_short_title": "美乃雀的繼母關係劇情",
         "slug": "dldss-596"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DLDSS-598",
+        "source_cover": "https://cc18.tv/preview/80/b/iExzwLIrf4q-800.jpg?v=1797280571",
+        "title": "春日々音的女上司題材",
+        "catalog_code": "DLDSS-598",
+        "release_date": "2027-01-07",
+        "date_source": "official_release",
+        "source_release_date": "2027-01-01",
+        "performers": [
+          "春日々音"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dldss-598/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:54080"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1dldss00598"
+        ],
+        "studios": [
+          "DAHLIA",
+          "dahlia"
+        ],
+        "series": [
+          "「これでも私は上司ですー。」"
+        ],
+        "source_title": "「即便如此我還是上司啊—。」樸素的女上司對不認真的下屬下流地獻媚，淪為大翻轉肉便器 春日日音",
+        "source_tags": [
+          "AV女優片",
+          "巨乳",
+          "熟女",
+          "3p・4p",
+          "720p",
+          "HD",
+          "人妻・主婦",
+          "m女",
+          "4k"
+        ],
+        "article_title": "從通報失誤看女上司與下屬的關係轉折",
+        "display_short_title": "春日々音的女上司題材",
+        "slug": "dldss-598"
       }
     },
     {
@@ -29972,6 +30663,484 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:CAWB-088",
+        "source_cover": "https://cc18.tv/preview/80/b/xTYfPWm0o4S-800.jpg?v=1798663016",
+        "title": "一ノ瀬百花的舞台轉換出道企劃",
+        "catalog_code": "CAWB-088",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [
+          "一ノ瀬百花"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "orgasm",
+            "label": "高潮題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/cawb-088/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:55034"
+      ],
+      "search": {
+        "catalog_codes": [
+          "CAWB088",
+          "cawb00088"
+        ],
+        "studios": [
+          "kawaii"
+        ],
+        "series": [
+          "新人!kawaiiデビュー",
+          "kawaii*新人デビュ→"
+        ],
+        "source_title": "想將最高級的色情帶給大家。傳聞中的Japan Studio大姊姊，實在太可愛也太色了…做好被炎上的覺悟AV出道 一之瀨百花",
+        "source_tags": [
+          "AV女優片",
+          "巨乳",
+          "美少女",
+          "3p・4p",
+          "淫亂・過激系",
+          "720p",
+          "独占配信",
+          "HD",
+          "アクメ・オーガズム"
+        ],
+        "article_title": "舞台轉換的敘事，如何與週年新人企劃區分",
+        "display_short_title": "一ノ瀬百花的舞台轉換出道企劃",
+        "slug": "cawb-088"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DOKB-006",
+        "source_cover": "https://cc18.tv/preview/80/b/kCFvIq_EN3v-800.jpg?v=1798663022",
+        "title": "情侶自拍與場景變換",
+        "catalog_code": "DOKB-006",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dokb-006/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "dokb00006"
+        ],
+        "studios": [
+          "独占素人"
+        ],
+        "series": [
+          "素人ムクムク-ROOM-"
+        ],
+        "source_title": "素人勃起ROOM 無論在房間、辦公室還是學校，從白天就直接開幹的情侶！恩愛、直接開幹、隨時隨地、情色自拍、中出內射，收錄6名色氣可愛女友！4小時",
+        "source_tags": [
+          "中出",
+          "素人",
+          "口交",
+          "超過4小時",
+          "馬上幹",
+          "情侶",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "同一種情侶設定，怎麼看三種場景的差別",
+        "display_short_title": "情侶自拍與場景變換",
+        "slug": "dokb-006"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DSAM-043",
+        "source_cover": "https://cc18.tv/preview/80/b/eGtOUa2gfei-800.jpg?v=1798663014",
+        "title": "活動常客首次拍攝",
+        "catalog_code": "DSAM-043",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "cosplay",
+            "label": "角色扮演"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dsam-043/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "dsam00043"
+        ],
+        "studios": [
+          "独占素人"
+        ],
+        "series": [
+          "素人AVコスプレイヤー"
+        ],
+        "source_title": "素人AV 經常參加活動的真宅Coser首次角色扮演AV影片拍攝會 圍繞著對性愛興趣十足的好色角色扮演女子進行淫亂個人拍攝約炮＆連續中出著衣亂交！",
+        "source_tags": [
+          "中出",
+          "口交",
+          "美少女",
+          "角色扮演",
+          "3p・4p",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "活動參與者與社群創作者，兩種角色扮演設定怎麼選",
+        "display_short_title": "活動常客首次拍攝",
+        "slug": "dsam-043"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DSAM-047",
+        "source_cover": "https://cc18.tv/preview/80/b/zUwUfyLlU96-800.jpg?v=1798663013",
+        "title": "戶外同行的 NTR 設定",
+        "catalog_code": "DSAM-047",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dsam-047/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "dsam00047"
+        ],
+        "studios": [
+          "独占素人"
+        ],
+        "series": [],
+        "source_title": "巨乳且淫亂的極品美女。帶著她四處遊走讓他人奪走、隨心所欲地玩弄。變態露出NTR",
+        "source_tags": [
+          "素人",
+          "野外",
+          "羞恥",
+          "3p・4p",
+          "720p",
+          "独占配信",
+          "HD",
+          "寝取り・寝取られ・ntr"
+        ],
+        "article_title": "從戶外同行到第三者介入，怎麼讀這部的設定",
+        "display_short_title": "戶外同行的 NTR 設定",
+        "slug": "dsam-047"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:NPJS-301",
+        "source_cover": "https://cc18.tv/preview/80/b/2TZD2U1EAfc-800.jpg?v=1798663022",
+        "title": "環遊日本車中泊",
+        "catalog_code": "NPJS-301",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          },
+          {
+            "id": "orgasm",
+            "label": "高潮題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/npjs-301/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "npjs00301"
+        ],
+        "studios": [
+          "NPJ"
+        ],
+        "series": [],
+        "source_title": "在狹小的愛車中緊貼汗流浹背，各地無套幹日本一周車中泊YouTube",
+        "source_tags": [
+          "素人",
+          "口交",
+          "野外",
+          "車床族",
+          "720p",
+          "独占配信",
+          "HD",
+          "アクメ・オーガズム"
+        ],
+        "article_title": "旅途設定比場景標籤多說了什麼",
+        "display_short_title": "環遊日本車中泊",
+        "slug": "npjs-301"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:WAAA-725",
+        "source_cover": "https://cc18.tv/preview/80/b/6M0gaDktS9p-800.jpg?v=1798634245",
+        "title": "倉本蓳的集訓秘密曝光題材",
+        "catalog_code": "WAAA-725",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [
+          "倉本蓳"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/waaa-725/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26800"
+      ],
+      "search": {
+        "catalog_codes": [
+          "WAAA725",
+          "waaa00725"
+        ],
+        "studios": [
+          "ワンズファクトリー",
+          "WANZ"
+        ],
+        "series": [],
+        "source_title": "在集訓住宿的禁慾期間，我那羞恥到硬梆梆完全勃起的扶他雞巴被發現了，結果被精力旺盛的橄欖球部員強行玩弄，讓我的肉棒與小穴被弄到瘋狂高潮… 倉本蓳",
+        "source_tags": [
+          "AV女優片",
+          "亂交",
+          "美少女",
+          "扶他",
+          "淫亂・過激系",
+          "720p",
+          "独占配信",
+          "HD",
+          "部活・マネージャー"
+        ],
+        "article_title": "同是集訓，秘密曝光與教練設局該怎麼選？",
+        "display_short_title": "倉本蓳的集訓秘密曝光題材",
+        "slug": "waaa-725"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:YUJ-085",
+        "source_cover": "https://cc18.tv/preview/80/b/iJChSDfZmeI-800.jpg?v=1798576649",
+        "title": "兒玉七海與摯友女友的秘密關係",
+        "catalog_code": "YUJ-085",
+        "release_date": "2027-01-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-30",
+        "performers": [
+          "兒玉七海"
+        ],
+        "canonical_topics": [
+          {
+            "id": "active-female",
+            "label": "主動女性／癡女"
+          },
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/yuj-085/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:29379"
+      ],
+      "search": {
+        "catalog_codes": [
+          "YUJ085",
+          "yuj00085"
+        ],
+        "studios": [
+          "アタッカーズ",
+          "ATTACKERS"
+        ],
+        "series": [
+          "親友の彼女と酔った勢いで関係を持ったその日から、"
+        ],
+        "source_title": "從和摯友的女朋友在酒意上頭下發生關係的那一天起，瞞著摯友多次做愛的大學四年級夏天。兒玉七海",
+        "source_tags": [
+          "AV女優片",
+          "口交",
+          "巨乳",
+          "癡女",
+          "美少女",
+          "720p",
+          "独占配信",
+          "HD",
+          "寝取り・寝取られ・ntr"
+        ],
+        "article_title": "從三人聚會開始的秘密關係，適合怎麼選？",
+        "display_short_title": "兒玉七海與摯友女友的秘密關係",
+        "slug": "yuj-085"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:TLDC-074",
         "source_cover": "https://cc18.tv/preview/80/b/grFxDtGQeaK-800.jpg?v=1797389956",
         "title": "男士水療與服裝設定",
@@ -30018,6 +31187,73 @@
         "article_title": "水療題材之外，服裝設定能回答什麼選片問題",
         "display_short_title": "男士水療與服裝設定",
         "slug": "tldc-074"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:GOJI-123",
+        "source_cover": "https://cc18.tv/preview/80/b/CQl_E1FKQT-800.jpg?v=1798612669",
+        "title": "作畫模特兒邀請",
+        "catalog_code": "GOJI-123",
+        "release_date": "2026-12-29",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-29",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "cowgirl-position",
+            "label": "騎乘位"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "drama-series",
+            "label": "戲劇／連續劇"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/goji-123/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "五次元"
+        ],
+        "series": [
+          "近親相姦 妻に似てきた娘の誘惑"
+        ],
+        "source_title": "近親相姦 越來越像妻子的女兒的誘惑3【收錄2話】",
+        "source_tags": [
+          "美乳",
+          "中出",
+          "口交",
+          "巨乳",
+          "騎乘位",
+          "乳交",
+          "合輯、精選",
+          "近親相姦",
+          "戲劇、連續劇",
+          "連續劇",
+          "720p",
+          "HD"
+        ],
+        "article_title": "從作畫模特兒的邀請看父女關係設定",
+        "display_short_title": "作畫模特兒邀請",
+        "slug": "goji-123"
       }
     },
     {
@@ -30523,6 +31759,60 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:SAN-523",
+        "source_cover": "https://cc18.tv/preview/80/b/rps0zo1oy8i-800.jpg?v=1798627052",
+        "title": "柳井雛、入間茜的關係劇情合輯",
+        "catalog_code": "SAN-523",
+        "release_date": "2026-12-29",
+        "date_source": "source_record",
+        "source_release_date": "2026-12-29",
+        "performers": [
+          "柳井雛",
+          "入間茜"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          },
+          {
+            "id": "slim",
+            "label": "窈窕"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/san-523/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:27200",
+        "cc18.tv:actor:27452"
+      ],
+      "search": {
+        "studios": [
+          "マザー"
+        ],
+        "series": [],
+        "source_title": "身材出眾的纖細美女 柳井雛＆入間茜240分鐘",
+        "source_tags": [
+          "窈窕",
+          "超過4小時",
+          "合輯、精選",
+          "720p",
+          "HD",
+          "人妻・主婦",
+          "寝取り・寝取られ・ntr"
+        ],
+        "article_title": "從人物關係挑選這部合輯",
+        "display_short_title": "柳井雛、入間茜的關係劇情合輯",
+        "slug": "san-523"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:SNOS-408",
         "source_cover": "https://cc18.tv/preview/80/b/u8cKCNsAJ9Y-800.jpg?v=1798231000",
         "title": "希望みう的肉感主題",
@@ -30804,6 +32094,118 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:ARSO-26213",
+        "source_cover": "https://cc18.tv/preview/80/b/2XHw75n9T4k-800.jpg?v=1798429778",
+        "title": "兩種婚姻處境與租賃男友",
+        "catalog_code": "ARSO-26213",
+        "release_date": "2026-12-28",
+        "date_source": "source_record",
+        "source_release_date": "2026-12-28",
+        "performers": [
+          "宮西光",
+          "葉月真由"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/arso-26213/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:27054",
+        "cc18.tv:actor:43518"
+      ],
+      "search": {
+        "studios": [],
+        "series": [],
+        "source_title": "跳舞人妻～名媛俱樂部 213",
+        "source_tags": [
+          "AV女優片",
+          "中出",
+          "巨乳",
+          "720p",
+          "人妻・主婦"
+        ],
+        "article_title": "兩位人妻為何找上租賃男友？",
+        "display_short_title": "兩種婚姻處境與租賃男友",
+        "slug": "arso-26213"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:TOTK-027",
+        "source_cover": "https://cc18.tv/preview/80/b/mREW9ZvY29a-800.jpg?v=1798432648",
+        "title": "男娘題材與合輯標籤",
+        "catalog_code": "TOTK-027",
+        "release_date": "2026-12-27",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-27",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "anal-sex",
+            "label": "肛交題材"
+          },
+          {
+            "id": "facial",
+            "label": "顏射題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "transgender",
+            "label": "變性人"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/totk-027/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "MERCURY（マーキュリー）",
+          "mercury（マーキュリー）"
+        ],
+        "series": [],
+        "source_title": "有撩人肉棒的美女 肛交FUCK 欲望狂宴",
+        "source_tags": [
+          "超過4小時",
+          "合輯、精選",
+          "噴精",
+          "變性人",
+          "女裝‧偽娘",
+          "720p",
+          "HD",
+          "アナルセックス（男の娘）"
+        ],
+        "article_title": "先看題材分類，再確認資料界線",
+        "display_short_title": "男娘題材與合輯標籤",
+        "slug": "totk-027"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:BANK-256",
         "source_cover": "https://cc18.tv/preview/80/b/6DM5NChhZ2z-800.jpg?v=1798432648",
         "title": "溫泉旅館探親",
@@ -30864,6 +32266,73 @@
         "article_title": "同系列溫泉題材，先分清人物關係",
         "display_short_title": "溫泉旅館探親",
         "slug": "bank-256"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DJCY-010",
+        "source_cover": "https://cc18.tv/preview/80/b/uly41MULZaJ-800.jpg?v=1798432655",
+        "title": "四人嘔吐題材企劃",
+        "catalog_code": "DJCY-010",
+        "release_date": "2026-12-25",
+        "date_source": "source_record",
+        "source_release_date": "2026-12-25",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "cowgirl-position",
+            "label": "騎乘位"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/djcy-010/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "OFFICE K’S"
+        ],
+        "series": [
+          "強●エンドレス嘔吐"
+        ],
+        "source_title": "素人紀實 強姦無盡嘔吐 餵食、催吐、被大量嘔吐物洗禮！！ 3",
+        "source_tags": [
+          "素人",
+          "口交",
+          "騎乘位",
+          "其他癖好",
+          "強迫口交",
+          "糞尿",
+          "嘔吐",
+          "淫亂・過激系",
+          "720p",
+          "HD",
+          "m女",
+          "4k"
+        ],
+        "article_title": "從四人設定判斷題材界線",
+        "display_short_title": "四人嘔吐題材企劃",
+        "slug": "djcy-010"
       }
     },
     {
@@ -31069,6 +32538,59 @@
         "article_title": "保育員設定比職業標籤更值得先看",
         "display_short_title": "保育員題材挑戰",
         "slug": "skmj-823"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:SKMJ-824",
+        "source_cover": "https://cc18.tv/preview/80/b/psTrfz_NYec-800.jpg?v=1798432650",
+        "title": "赤面女子多人精選",
+        "catalog_code": "SKMJ-824",
+        "release_date": "2026-12-25",
+        "date_source": "official_release",
+        "source_release_date": "2026-12-25",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/skmj-824/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "赤面女子"
+        ],
+        "series": [],
+        "source_title": "素人女子限定50人300分特大版！太色情了…內射！陰道深處被濃濃注入精液,滿臉通紅發情連連的影像選集！多餘部分砍掉50%又濃密又好觀看…對吧！SP",
+        "source_tags": [
+          "中出",
+          "巨乳",
+          "超過4小時",
+          "合輯、精選",
+          "修長",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "多人精選的選片線索與資料界線",
+        "display_short_title": "赤面女子多人精選",
+        "slug": "skmj-824"
       }
     },
     {
@@ -80950,6 +82472,73 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:HUNTC-629",
+        "source_cover": "https://cc18.tv/preview/80/b/uJvUsyJIbfn-800.jpg?v=1791837574",
+        "title": "私人教練訓練企劃",
+        "catalog_code": "HUNTC-629",
+        "release_date": "2026-10-13",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "cowgirl-position",
+            "label": "騎乘位"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/huntc-629/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "HUNTC629",
+          "huntc00629"
+        ],
+        "studios": [
+          "Hunter"
+        ],
+        "series": [
+          "ゼロ距離密着指導"
+        ],
+        "source_title": "「我絕對不會讓你半途而廢的！再來5次！只要努力的話我就讓你射！」美女私人教練的指導法就是胡蘿蔔與大棒的性慾管理！零距離密著指導，讓充血到極限的肌肉與肉棒被進一步逼到絕境的肉體改造・強迫射精法！",
+        "source_tags": [
+          "中出",
+          "口交",
+          "騎乘位",
+          "健身教練",
+          "淫亂・過激系",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "從追加訓練與獎勵條件看選片重點",
+        "display_short_title": "私人教練訓練企劃",
+        "slug": "huntc-629"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:HUNTC-642",
         "source_cover": "https://cc18.tv/preview/80/b/WsuuH5LGal-800.jpg?v=1791837570",
         "title": "課堂設定與資料界線",
@@ -81018,6 +82607,77 @@
         "article_title": "課堂規範如何成為故事前提？",
         "display_short_title": "課堂設定與資料界線",
         "slug": "huntc-642"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:HUNTC-657",
+        "source_cover": "https://cc18.tv/preview/80/b/kUD4U7M9r6f-800.jpg?v=1791837570",
+        "title": "中性風同伴的關係轉折",
+        "catalog_code": "HUNTC-657",
+        "release_date": "2026-10-13",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          },
+          {
+            "id": "student",
+            "label": "學生妹"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/huntc-657/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "HUNTC657",
+          "huntc00657"
+        ],
+        "studios": [
+          "Hunter"
+        ],
+        "series": [
+          "ボーイッシュなクラスメイト女子と…"
+        ],
+        "source_title": "與中性風女同學的後宮中出亂交！入學後發現男女比例竟然是1比9！幾乎是女校！？但也有不少像男生的女生？這些中性風、像男閨蜜一樣的女生們，竟然擁有超出想像的色情身材和淫蕩呻吟，這種反差感太強烈，讓勃起程度直接飆升200%！",
+        "source_tags": [
+          "中出",
+          "口交",
+          "亂交",
+          "學生妹",
+          "淫亂・過激系",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "從男女比例到熟悉同伴：這部作品怎麼選",
+        "display_short_title": "中性風同伴的關係轉折",
+        "slug": "huntc-657"
       }
     },
     {
@@ -81955,6 +83615,67 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:NKKD-368",
+        "source_cover": "https://cc18.tv/preview/80/b/2uiJKimhV2J-800.jpg?v=1791837567",
+        "title": "兼職後的夫妻猜疑",
+        "catalog_code": "NKKD-368",
+        "release_date": "2026-10-13",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/nkkd-368/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "nkkd00368"
+        ],
+        "studios": [
+          "JET映像",
+          "jet映像"
+        ],
+        "series": [
+          "くやしいのでそのままAV発売お願いします"
+        ],
+        "source_title": "這次我的妻子（28歲）被兼職地點的打工仔（20歲）睡走了…→太不甘心了，請直接把這段過程出成AV吧。（NKKD-368）",
+        "source_tags": [
+          "中出",
+          "巨乳",
+          "不倫",
+          "寢取・被寢取",
+          "偷窺",
+          "720p",
+          "独占配信",
+          "HD",
+          "NTR",
+          "寝取り・寝取られ・ntr"
+        ],
+        "article_title": "從家計壓力到住家監視：這部作品的選片線索",
+        "display_short_title": "兼職後的夫妻猜疑",
+        "slug": "nkkd-368"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:NSFS-517",
         "source_cover": "https://cc18.tv/preview/80/b/vYFECldqA79-800.jpg?v=1791837560",
         "title": "夫婦人質事件｜鄉間移居受阻",
@@ -82020,6 +83741,114 @@
         "article_title": "夫妻移居計畫如何變成受制處境",
         "display_short_title": "夫婦人質事件｜鄉間移居受阻",
         "slug": "nsfs-517"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:OFJE-667",
+        "source_cover": "https://cc18.tv/preview/80/b/yWqXe09_ge4-800.jpg?v=1791837575",
+        "title": "多人仰視視角精選",
+        "catalog_code": "OFJE-667",
+        "release_date": "2026-10-13",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [
+          "奧田咲",
+          "夢乃愛華",
+          "三上悠亞",
+          "鷲尾芽衣",
+          "天音真比奈",
+          "安位薫",
+          "小宵虎南",
+          "山手梨愛",
+          "UNPAI",
+          "安達夕莉",
+          "似鳥日菜",
+          "小日向美優",
+          "湊羽琉",
+          "五條戀",
+          "瀨戶環奈",
+          "紫堂留衣",
+          "木村愛心",
+          "汐世（有栖花あか）",
+          "渡部ほの",
+          "雛形みくる",
+          "早坂奏音"
+        ],
+        "canonical_topics": [
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/ofje-667/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:379",
+        "cc18.tv:actor:926",
+        "cc18.tv:actor:3941",
+        "cc18.tv:actor:25064",
+        "cc18.tv:actor:25188",
+        "cc18.tv:actor:25972",
+        "cc18.tv:actor:26299",
+        "cc18.tv:actor:26883",
+        "cc18.tv:actor:27219",
+        "cc18.tv:actor:27703",
+        "cc18.tv:actor:27840",
+        "cc18.tv:actor:28382",
+        "cc18.tv:actor:28724",
+        "cc18.tv:actor:28815",
+        "cc18.tv:actor:45215",
+        "cc18.tv:actor:48177",
+        "cc18.tv:actor:48491",
+        "cc18.tv:actor:49933",
+        "cc18.tv:actor:52513",
+        "cc18.tv:actor:53622",
+        "cc18.tv:actor:53786"
+      ],
+      "search": {
+        "catalog_codes": [
+          "OFJE667",
+          "9OFJE667",
+          "ofje00667"
+        ],
+        "studios": [
+          "エスワン ナンバーワンスタイル",
+          "S1 Style"
+        ],
+        "series": [
+          "S1 GIRLS COLLECTION"
+        ],
+        "source_title": "【新提案尻穴素材】現實中絕對看不到的舔雞巴＆搖晃歐派同時享受！爆乳限定！仰視口交88次射精狂潮",
+        "source_tags": [
+          "口交",
+          "巨乳",
+          "美少女",
+          "合輯、精選",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "多人單一題材，怎麼和三人競爭企劃選？",
+        "display_short_title": "多人仰視視角精選",
+        "slug": "ofje-667"
       }
     },
     {
@@ -84219,6 +86048,137 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:SKMJ-796",
+        "source_cover": "https://cc18.tv/preview/80/b/C0NMS9gIbad-800.jpg?v=1791837555",
+        "title": "扮演遊戲與賞金規則",
+        "catalog_code": "SKMJ-796",
+        "release_date": "2026-10-09",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "college-student",
+            "label": "女大學生"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "production",
+            "label": "企劃作品"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/skmj-796/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "赤面女子"
+        ],
+        "series": [
+          "なりきりダッチワイフゲーム！"
+        ],
+        "source_title": "滿臉羞澀的素人女大生挑戰！扮演充氣娃娃遊戲！被技巧高超的AV男優在耳邊吹著甜美氣息，在被凝視的同時全身被摸遍，即使被激烈抽插只要不動就能獲得賞金！失敗的話就無套中出！！",
+        "source_tags": [
+          "中出",
+          "素人",
+          "企劃片",
+          "美少女",
+          "女大學生",
+          "搭訕",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "勝負條件比題材標籤更能說明這部企劃",
+        "display_short_title": "扮演遊戲與賞金規則",
+        "slug": "skmj-796"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:SKMJ-797",
+        "source_cover": "https://cc18.tv/preview/80/b/zljd2Adnw8l-800.jpg?v=1791837575",
+        "title": "校園風格企劃",
+        "catalog_code": "SKMJ-797",
+        "release_date": "2026-10-09",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-09",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "college-student",
+            "label": "女大學生"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "production",
+            "label": "企劃作品"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/skmj-797/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "赤面女子"
+        ],
+        "series": [
+          "素人女子大生限定！"
+        ],
+        "source_title": "素人女大生限定！無論高潮多少次都不停止的高速腿交讓淫水狂噴w 將大雞巴摩擦至白沫四濺的蛋白腿交讓她臉紅發情！？被挑逗到極限…就這樣直接給我無套雞巴吧！絕頂高潮SPECIAL 2",
+        "source_tags": [
+          "中出",
+          "素人",
+          "企劃片",
+          "女大學生",
+          "搭訕",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "系列名稱之外，這部作品的企劃焦點是什麼？",
+        "display_short_title": "校園風格企劃",
+        "slug": "skmj-797"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:ABF-392",
         "source_cover": "https://cc18.tv/preview/80/b/aaQRmWlGUaL-800.jpg?v=1791597229",
         "title": "瀧本雫葉濕黏企劃",
@@ -85111,6 +87071,53 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:NHDTC-259",
+        "source_cover": "https://cc18.tv/preview/80/b/hz1gOVDJrce-800.jpg?v=1791597354",
+        "title": "擁擠場合的非自願接觸",
+        "catalog_code": "NHDTC-259",
+        "release_date": "2026-10-08",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-08",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/nhdtc-259/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "1nhdtc00259"
+        ],
+        "studios": [
+          "ナチュラルハイ",
+          "Natural High"
+        ],
+        "series": [],
+        "source_title": "從胸口開口處被強行露出美乳，因羞恥而乳頭勃起發情的鏤空裝女孩",
+        "source_tags": [
+          "巨乳",
+          "羞恥",
+          "按摩棒",
+          "720p",
+          "HD",
+          "胸チラ"
+        ],
+        "article_title": "標籤之外，先看清非自願接觸設定",
+        "display_short_title": "擁擠場合的非自願接觸",
+        "slug": "nhdtc-259"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:NHDTC-261",
         "source_cover": "https://cc18.tv/preview/80/b/Nbpzs7B43M-800.jpg?v=1791597359",
         "title": "皐月ゆら挑戰企劃",
@@ -85170,6 +87177,64 @@
         "article_title": "「紀錄片」定位能證明多少人物經歷？",
         "display_short_title": "皐月ゆら挑戰企劃",
         "slug": "nhdtc-261"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:STSK-245",
+        "source_cover": "https://cc18.tv/preview/80/b/t65rT0sMfcO-800.jpg?v=1791597363",
+        "title": "孕婦教室的四人設定",
+        "catalog_code": "STSK-245",
+        "release_date": "2026-10-08",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-08",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "pregnant",
+            "label": "孕婦"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/stsk-245/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "素人39"
+        ],
+        "series": [],
+        "source_title": "孕婦教室 被盯上的4名孕婦",
+        "source_tags": [
+          "中出",
+          "素人",
+          "強迫口交",
+          "鬼畜系",
+          "孕婦",
+          "偷窺",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "四人群像有題目，人物細節仍待資料補足",
+        "display_short_title": "孕婦教室的四人設定",
+        "slug": "stsk-245"
       }
     },
     {
@@ -86332,6 +88397,85 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:CAWB-050",
+        "source_cover": "https://cc18.tv/preview/80/b/ASgMKBmvL7g-800.jpg?v=1791117757",
+        "title": "白間兎花的多人情境",
+        "catalog_code": "CAWB-050",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-02",
+        "performers": [
+          "白間兎花"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "beautiful-girl",
+            "label": "美少女"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "extreme",
+            "label": "過激取向"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "orgasm",
+            "label": "高潮題材"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/cawb-050/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:54580"
+      ],
+      "search": {
+        "catalog_codes": [
+          "CAWB050",
+          "cawb00050"
+        ],
+        "studios": [
+          "kawaii"
+        ],
+        "series": [],
+        "source_title": "日本0.1%以下I罩杯的超素人 白間兔花（20歲） 在法律邊緣的AV法性交中【素人終結】崩潰痙攣",
+        "source_tags": [
+          "AV女優片",
+          "巨乳",
+          "美少女",
+          "拘束",
+          "淫亂・過激系",
+          "720p",
+          "独占配信",
+          "HD",
+          "アクメ・オーガズム",
+          "4k"
+        ],
+        "article_title": "同演員兩種設定：多人情境與女僕命令關係",
+        "display_short_title": "白間兎花的多人情境",
+        "slug": "cawb-050"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:CLUB-936",
         "source_cover": "https://cc18.tv/preview/80/b/a3Gb93nvx9D-800.jpg?v=1791110529",
         "title": "推嬰兒車人妻的尾隨困境",
@@ -86584,6 +88728,71 @@
         "article_title": "隔布幕的猜謎規則，如何區別同分類企劃",
         "display_short_title": "夫妻剪影猜謎",
         "slug": "dvmm-447"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:GOJI-112",
+        "source_cover": "https://cc18.tv/preview/80/b/5CFiiWPGn9U-800.jpg?v=1791597011",
+        "title": "義姊與義弟的家庭祕密",
+        "catalog_code": "GOJI-112",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-06",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "cowgirl-position",
+            "label": "騎乘位"
+          },
+          {
+            "id": "drama-series",
+            "label": "戲劇／連續劇"
+          },
+          {
+            "id": "facial",
+            "label": "顏射題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/goji-112/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [
+          "五次元"
+        ],
+        "series": [],
+        "source_title": "『明明是血脈相連的兄弟，尺寸竟然差這麼多…』自從看過義弟的巨根後，下體就止不住地發癢…瞞著丈夫主動張開雙腿，美麗義姊們的禁斷背德性交",
+        "source_tags": [
+          "口交",
+          "顏射",
+          "巨乳",
+          "騎乘位",
+          "超過4小時",
+          "乳交",
+          "近親相姦",
+          "戲劇、連續劇",
+          "大屌",
+          "背後位",
+          "720p",
+          "HD"
+        ],
+        "article_title": "家庭關係比成人標籤更能辨識本作",
+        "display_short_title": "義姊與義弟的家庭祕密",
+        "slug": "goji-112"
       }
     },
     {
@@ -87030,6 +89239,81 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:JJDA-082",
+        "source_cover": "https://cc18.tv/preview/80/b/eEtCLsRLR4A-800.jpg?v=1791074568",
+        "title": "町工廠會計人妻的探訪",
+        "catalog_code": "JJDA-082",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-02",
+        "performers": [
+          "小早川怜子"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/jjda-082/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:262"
+      ],
+      "search": {
+        "catalog_codes": [
+          "jjda00082"
+        ],
+        "studios": [
+          "熟女大学/熟女卍"
+        ],
+        "series": [],
+        "source_title": "中小企業的妻子 被員工汗臭肉棒幹到高潮連連的町工廠會計人妻 小早川怜子",
+        "source_tags": [
+          "中出",
+          "AV女優片",
+          "口交",
+          "巨乳",
+          "寢取・被寢取",
+          "720p",
+          "独占配信",
+          "HD",
+          "NTR",
+          "人妻・主婦",
+          "寝取り・寝取られ・ntr"
+        ],
+        "article_title": "從工傷探訪讀懂這部人妻題材的起點",
+        "display_short_title": "町工廠會計人妻的探訪",
+        "slug": "jjda-082"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:JUFE-631",
         "source_cover": "https://cc18.tv/preview/80/b/2BXthLbyj8x-800.jpg?v=1791074566",
         "title": "鳥羽郁的大小姐緊縛",
@@ -87167,6 +89451,72 @@
         "article_title": "從備考受擾看親屬衝突設定",
         "display_short_title": "愛那あい｜備考與姊姊衝突",
         "slug": "lulu-456"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:MIDA-794",
+        "source_cover": "https://cc18.tv/preview/80/b/dE7t_0kLhd_-800.jpg?v=1790988230",
+        "title": "二股學園 SIDE 一香",
+        "catalog_code": "MIDA-794",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-02",
+        "performers": [
+          "松本一香",
+          "UNPAI"
+        ],
+        "canonical_topics": [
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/mida-794/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:24264",
+        "cc18.tv:actor:27219"
+      ],
+      "search": {
+        "catalog_codes": [
+          "MIDA794",
+          "mida00794"
+        ],
+        "studios": [
+          "ムーディーズ",
+          "MOODYZ"
+        ],
+        "series": [
+          "二股学園"
+        ],
+        "source_title": "二股學園-SIDE一香- 兩段故事交織的青春三角關係中出 2作品連動企劃・第2彈 松本一香 Unpai",
+        "source_tags": [
+          "中出",
+          "巨乳",
+          "制服",
+          "校園物語",
+          "後宮",
+          "720p",
+          "独占配信",
+          "HD"
+        ],
+        "article_title": "雙視點三角關係，怎麼和鋼琴課設定選？",
+        "display_short_title": "二股學園 SIDE 一香",
+        "slug": "mida-794"
       }
     },
     {
@@ -87385,6 +89735,83 @@
         "article_title": "從按摩店設定選片：和多套造型企劃差在哪",
         "display_short_title": "井上もも・秘密按摩店",
         "slug": "mida-805"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:MIDA-817",
+        "source_cover": "https://cc18.tv/preview/80/b/LLFpOrF17i-800.jpg?v=1790981202",
+        "title": "風見渚月出道企劃",
+        "catalog_code": "MIDA-817",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-02",
+        "performers": [
+          "風見渚月"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "facial",
+            "label": "顏射題材"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "orgasm",
+            "label": "高潮題材"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/mida-817/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:54727"
+      ],
+      "search": {
+        "catalog_codes": [
+          "MIDA817",
+          "mida00817"
+        ],
+        "studios": [
+          "ムーディーズ",
+          "MOODYZ"
+        ],
+        "series": [],
+        "source_title": "新人 隱藏巨乳F罩杯專屬 風見渚月 AV出道！",
+        "source_tags": [
+          "美乳",
+          "AV女優片",
+          "顏射",
+          "出道作",
+          "3p・4p",
+          "720p",
+          "独占配信",
+          "HD",
+          "4P",
+          "アクメ・オーガズム",
+          "4k"
+        ],
+        "article_title": "出道介紹與第二部高強度企劃怎麼選",
+        "display_short_title": "風見渚月出道企劃",
+        "slug": "mida-817"
       }
     },
     {
@@ -87771,6 +90198,118 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:SAN-494",
+        "source_cover": "https://cc18.tv/preview/80/b/j_rhacsf6cx-800.jpg?v=1791596970",
+        "title": "性轉後無法復原",
+        "catalog_code": "SAN-494",
+        "release_date": "2026-10-06",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-06",
+        "performers": [
+          "通野未帆"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/san-494/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:2226"
+      ],
+      "search": {
+        "studios": [
+          "マザー"
+        ],
+        "series": [],
+        "source_title": "奇蹟體驗！隨便嘗試性轉竟然成功，變成超愛做愛的淫蕩女人的男人故事 通野美帆",
+        "source_tags": [
+          "美乳",
+          "中出",
+          "AV女優片",
+          "幻想",
+          "720p",
+          "喜劇",
+          "性轉換",
+          "HD",
+          "ギャグ・コメディ",
+          "性転換・女体化"
+        ],
+        "article_title": "變身之後，無法回頭才是選片關鍵",
+        "display_short_title": "性轉後無法復原",
+        "slug": "san-494"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:SAN-498",
+        "source_cover": "https://cc18.tv/preview/80/b/3pQSwigRH9H-800.jpg?v=1791596971",
+        "title": "有馬美玖的雙設定合輯",
+        "catalog_code": "SAN-498",
+        "release_date": "2026-10-06",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-06",
+        "performers": [
+          "有馬美玖"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/san-498/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:27986"
+      ],
+      "search": {
+        "studios": [
+          "マザー"
+        ],
+        "series": [],
+        "source_title": "可愛＋黑髮＋巨乳＋白皙＋肉感=最棒的美少女「有馬美玖」220分",
+        "source_tags": [
+          "AV女優片",
+          "女僕",
+          "合輯、精選",
+          "藥物、迷姦",
+          "寢取・被寢取",
+          "720p",
+          "HD",
+          "女優",
+          "NTR",
+          "人妻・主婦",
+          "寝取り・寝取られ・ntr",
+          "女優ベスト・総集編"
+        ],
+        "article_title": "房租壓力與概念咖啡廳：兩種設定怎麼選",
+        "display_short_title": "有馬美玖的雙設定合輯",
+        "slug": "san-498"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:SORA-653",
         "source_cover": "https://cc18.tv/preview/80/b/e88XhP3rBaq-800.jpg?v=1793802830",
         "title": "前陪酒女與豪客的衝突",
@@ -87810,6 +90349,75 @@
         "article_title": "從人物關係看本作與職場題材怎麼選",
         "display_short_title": "前陪酒女與豪客的衝突",
         "slug": "sora-653"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:START-646",
+        "source_cover": "https://cc18.tv/preview/80/b/tMNjB8mPvcK-800.jpg?v=1791873619",
+        "title": "柴崎春的汽修廠同事設定",
+        "catalog_code": "START-646",
+        "release_date": "2026-10-06",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-06",
+        "performers": [
+          "柴崎春"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "drama-series",
+            "label": "戲劇／連續劇"
+          },
+          {
+            "id": "group-sex",
+            "label": "多人企劃"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "kissing",
+            "label": "親吻互動"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/start-646/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:28250"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1start00646"
+        ],
+        "studios": [
+          "SODクリエイト",
+          "SOD"
+        ],
+        "series": [],
+        "source_title": "在自家汽車維修廠工作，連男性員工的性慾也一起照顧的26歲女性維修員 柴崎春",
+        "source_tags": [
+          "AV女優片",
+          "亂交",
+          "戲劇、連續劇",
+          "親吻",
+          "多汗",
+          "720p",
+          "HD",
+          "4k"
+        ],
+        "article_title": "汽修職務怎麼帶出同事關係",
+        "display_short_title": "柴崎春的汽修廠同事設定",
+        "slug": "start-646"
       }
     },
     {
@@ -88383,6 +90991,272 @@
         "article_title": "職場關係如何成為選片線索",
         "display_short_title": "職場後輩的全盤肯定",
         "slug": "yuj-075"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:HDSN-109",
+        "source_cover": "https://cc18.tv/preview/80/b/5h407XkYy5f-800.jpg?v=1791505311",
+        "title": "丈夫提議的投稿",
+        "catalog_code": "HDSN-109",
+        "release_date": "2026-10-05",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-05",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "fhd",
+            "label": "全高清 FHD"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "married-woman",
+            "label": "人妻／主婦"
+          },
+          {
+            "id": "streaming-only",
+            "label": "配信限定"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/hdsn-109/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "hdsn109"
+        ],
+        "studios": [
+          "人妻さん"
+        ],
+        "series": [],
+        "source_title": "獨家 三乃(41)",
+        "source_tags": [
+          "素人",
+          "人妻",
+          "熟女",
+          "不倫",
+          "性感內衣",
+          "投稿",
+          "寢取・被寢取",
+          "720p",
+          "全高清 (FHD)",
+          "獨家限定",
+          "配信専用",
+          "四十路"
+        ],
+        "article_title": "「不倫」標籤之外，先看丈夫的提議",
+        "display_short_title": "丈夫提議的投稿",
+        "slug": "hdsn-109"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:NACT-196",
+        "source_cover": "https://cc18.tv/preview/80/b/WItmIy5_-800.jpg?v=1791596984",
+        "title": "同居女友的白衣照護",
+        "catalog_code": "NACT-196",
+        "release_date": "2026-10-05",
+        "date_source": "official_release",
+        "source_release_date": "2026-10-05",
+        "performers": [
+          "善場麻美(茉城麻美)"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "cosplay",
+            "label": "角色扮演"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "uhd-4k",
+            "label": "4K"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/nact-196/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:34578"
+      ],
+      "search": {
+        "studios": [
+          "プラネットプラス"
+        ],
+        "series": [],
+        "source_title": "『用打針把壞東西全部抽出來喔◆』工作疲憊的我，被嬌小G罩杯的同居女友穿著緊身白衣，用口交、乳交、騎乘位盡情甜蜜奉仕 善場麻美",
+        "source_tags": [
+          "中出",
+          "AV女優片",
+          "巨乳",
+          "護士",
+          "角色扮演",
+          "迷你系",
+          "720p",
+          "HD",
+          "4k",
+          "看護婦"
+        ],
+        "article_title": "先選同居關係，還是公寓偶遇？",
+        "display_short_title": "同居女友的白衣照護",
+        "slug": "nact-196"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:ORECZ-695",
+        "source_cover": "https://cc18.tv/preview/80/b/5BQjxwiBr1y-800.jpg?v=1791505322",
+        "title": "戶外散步企劃",
+        "catalog_code": "ORECZ-695",
+        "release_date": "2026-10-05",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-05",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "exclusive-release",
+            "label": "獨家限定"
+          },
+          {
+            "id": "fhd",
+            "label": "全高清 FHD"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "office-lady",
+            "label": "OL"
+          },
+          {
+            "id": "sex-toy",
+            "label": "情趣玩具"
+          },
+          {
+            "id": "streaming-only",
+            "label": "配信限定"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/orecz-695/"
+      },
+      "performer_ids": [],
+      "search": {
+        "catalog_codes": [
+          "orecz695"
+        ],
+        "studios": [
+          "俺の素人-Z-"
+        ],
+        "series": [],
+        "source_title": "獨家 春香",
+        "source_tags": [
+          "素人",
+          "野外",
+          "OL",
+          "720p",
+          "オモチャ",
+          "全高清 (FHD)",
+          "獨家限定",
+          "配信専用"
+        ],
+        "article_title": "職場身分只是起點，戶外情境才是選片線索",
+        "display_short_title": "戶外散步企劃",
+        "slug": "orecz-695"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:PPV-4985327",
+        "source_cover": "https://cc18.tv/preview/80/b/CPRYR7I87bd-800.jpg?v=1791505248",
+        "title": "工作壓力與雙人互動",
+        "catalog_code": "PPV-4985327",
+        "release_date": "2026-10-05",
+        "date_source": "source_record",
+        "source_release_date": "2026-10-05",
+        "performers": [],
+        "canonical_topics": [
+          {
+            "id": "amateur",
+            "label": "素人"
+          },
+          {
+            "id": "beautiful-butt",
+            "label": "美尻"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "self-shot",
+            "label": "自拍視角"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/ppv-4985327/"
+      },
+      "performer_ids": [],
+      "search": {
+        "studios": [],
+        "series": [],
+        "source_title": "獨家 【秘藏影像】擁有白皙美肌與不輸偶像的可愛,讓男人為之著迷的爆美女♡「請讓我發洩工作上的壓力♡」請盡情欣賞她被2個男人調教快感的青澀模樣！ FC2-",
+        "source_tags": [
+          "中出",
+          "素人",
+          "巨乳",
+          "自拍",
+          "乳交",
+          "白皙",
+          "美尻",
+          "真實素人",
+          "720p",
+          "fc2ppv",
+          "個人撮影",
+          "オリジナル"
+        ],
+        "article_title": "標題說了什麼，分類標籤又漏了什麼",
+        "display_short_title": "工作壓力與雙人互動",
+        "slug": "ppv-4985327"
       }
     },
     {
@@ -113704,6 +116578,48 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:EBWH-349",
+        "source_cover": "https://cc18.tv/preview/80/b/nLjD67Yl181-800.jpg?v=1790508401",
+        "title": "小花暖的末班車相遇",
+        "catalog_code": "EBWH-349",
+        "release_date": "2026-07-21",
+        "date_source": "official_release",
+        "source_release_date": "2026-07-17",
+        "performers": [
+          "小花暖"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/ebwh-349/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26950"
+      ],
+      "search": {
+        "catalog_codes": [
+          "EBWH349",
+          "ebwh00349"
+        ],
+        "studios": [
+          "E-BODY"
+        ],
+        "series": [],
+        "source_title": "末班車0:45 用肉感姿勢大方展露私處誘惑毫無長處的雜魚男，借穴露出女 小花暖",
+        "source_tags": [
+          "720p"
+        ],
+        "article_title": "末班車相遇，與職場保密題材怎麼選",
+        "display_short_title": "小花暖的末班車相遇",
+        "slug": "ebwh-349"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:PRIAN-055",
         "source_cover": "https://cc18.tv/preview/80/b/vCBMkSmC23v-800.jpg?v=1787776715",
         "title": "PRIAN-055｜清宮仁愛/Unveil",
@@ -115104,6 +118020,91 @@
         "article_title": "從半同居關係挑選瀨戶環奈作品",
         "display_short_title": "瀨戶環奈的戀愛半同居",
         "slug": "sone-991"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:DLDSS-449",
+        "source_cover": "https://cc18.tv/preview/80/b/rHvZMjInz5z-800.jpg?v=1762994223",
+        "title": "房東太太忘傘的雨天設定",
+        "catalog_code": "DLDSS-449",
+        "release_date": "2025-12-04",
+        "date_source": "official_release",
+        "source_release_date": "2025-11-12",
+        "performers": [
+          "小花暖"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/dldss-449/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26950"
+      ],
+      "search": {
+        "catalog_codes": [
+          "1dldss00449"
+        ],
+        "studios": [
+          "DAHLIA"
+        ],
+        "series": [],
+        "source_title": "天然呆房東太太忘記帶傘 濕透長洋裝無自覺誘惑 小花暖",
+        "source_tags": [
+          "720p"
+        ],
+        "article_title": "從日常照顧到雨天來訪，這部怎麼選",
+        "display_short_title": "房東太太忘傘的雨天設定",
+        "slug": "dldss-449"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:ADN-746",
+        "source_cover": "https://cc18.tv/preview/80/b/bzaM_H1oJI-800.jpg?v=1790524159",
+        "title": "被拒絕後，她反而嫉妒？",
+        "catalog_code": "ADN-746",
+        "release_date": "2025-12-02",
+        "date_source": "official_release",
+        "source_release_date": "2025-11-28",
+        "performers": [
+          "白峰美羽"
+        ],
+        "canonical_topics": [
+          {
+            "id": "hd",
+            "label": "HD"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/adn-746/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:25900"
+      ],
+      "search": {
+        "catalog_codes": [
+          "ADN746",
+          "adn00746"
+        ],
+        "studios": [
+          "アタッカーズ",
+          "ATTACKERS"
+        ],
+        "series": [],
+        "source_title": "對我沒興趣的神秘大姐姐，得知我有了女朋友後立刻嫉妒地親吻我，並一直用高高在上的態度逼近我的故事。 白峰美羽",
+        "source_tags": [
+          "中文",
+          "720p"
+        ],
+        "article_title": "從拒絕告白到嫉妒新戀情，這部該怎麼選？",
+        "display_short_title": "被拒絕後，她反而嫉妒？",
+        "slug": "adn-746"
       }
     },
     {
@@ -118651,6 +121652,72 @@
     },
     {
       "card": {
+        "stable_movie_id": "cc18:HMN-462",
+        "source_cover": "https://cc18.tv/preview/80/b/dLeNw5GKSf4-800.jpg?v=1734055924",
+        "title": "保密要脅下的姊姊友人",
+        "catalog_code": "HMN-462",
+        "release_date": "2023-10-17",
+        "date_source": "official_release",
+        "source_release_date": "2023-10-17",
+        "performers": [
+          "小花暖"
+        ],
+        "canonical_topics": [
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          },
+          {
+            "id": "oral-sex",
+            "label": "口交題材"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/hmn-462/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26950"
+      ],
+      "search": {
+        "catalog_codes": [
+          "HMN462",
+          "hmn00462"
+        ],
+        "studios": [
+          "本中"
+        ],
+        "series": [],
+        "source_title": "內定大公司的認真姊姊朋友者在巨乳應召站工作、 對大學輟學身為尼特族的我以封口代替千夏無套中出肉便器契約。 小花暖",
+        "source_tags": [
+          "中出",
+          "中文",
+          "AV女優片",
+          "口交",
+          "巨乳",
+          "姐姐系",
+          "羞辱",
+          "720p",
+          "HD高畫質"
+        ],
+        "article_title": "保密要脅與末班車相遇，該怎麼選",
+        "display_short_title": "保密要脅下的姊姊友人",
+        "slug": "hmn-462"
+      }
+    },
+    {
+      "card": {
         "stable_movie_id": "cc18:VENX-238",
         "source_cover": "https://cc18.tv/preview/80/b/onfCS2l9E8b-800.jpg?v=1734055925",
         "title": "君島美緒的三天三夜",
@@ -119802,6 +122869,80 @@
         "article_title": "從夫妻衝突看這部人妻題材",
         "display_short_title": "婚姻爭執後的決定",
         "slug": "myba-053"
+      }
+    },
+    {
+      "card": {
+        "stable_movie_id": "cc18:PPPE-090",
+        "source_cover": "https://cc18.tv/preview/80/b/2d8HvKuPd2M-800.jpg?v=1790643315",
+        "title": "小花暖的兔子報恩設定",
+        "catalog_code": "PPPE-090",
+        "release_date": "2022-12-20",
+        "date_source": "official_release",
+        "source_release_date": "2022-12-20",
+        "performers": [
+          "小花暖"
+        ],
+        "canonical_topics": [
+          {
+            "id": "active-female",
+            "label": "主動女性／癡女"
+          },
+          {
+            "id": "adult-performer",
+            "label": "AV 女優"
+          },
+          {
+            "id": "cowgirl-position",
+            "label": "騎乘位"
+          },
+          {
+            "id": "creampie",
+            "label": "中出題材"
+          },
+          {
+            "id": "hd",
+            "label": "HD"
+          },
+          {
+            "id": "large-breasts",
+            "label": "巨乳"
+          }
+        ],
+        "has_remotion_promo": true,
+        "href": "/works/pppe-090/"
+      },
+      "performer_ids": [
+        "cc18.tv:actor:26950"
+      ],
+      "search": {
+        "catalog_codes": [
+          "PPPE090",
+          "pppe00090"
+        ],
+        "studios": [
+          "OPPAI"
+        ],
+        "series": [
+          "助けたウサギが恩返しにやって来た！爆乳逆バニー",
+          "幫助的兔子來報恩了！爆乳逆兔女郎"
+        ],
+        "source_title": "幫助的兔子來報恩了！爆乳逆兔女郎 小花暖",
+        "source_tags": [
+          "中出",
+          "中文",
+          "AV女優片",
+          "巨乳",
+          "騎乘位",
+          "癡女",
+          "乳交",
+          "720p",
+          "HD高畫質",
+          "sale"
+        ],
+        "article_title": "從報恩設定出發，這部和小花暖其他作品怎麼選",
+        "display_short_title": "小花暖的兔子報恩設定",
+        "slug": "pppe-090"
       }
     },
     {

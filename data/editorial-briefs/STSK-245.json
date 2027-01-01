@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "id": "STSK-245",
+  "generated_at": "2026-12-30T20:48:59.362Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/STSK-245.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "孕婦教室",
+    "premise": "作品以「孕婦教室」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「孕婦教室」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "孕婦教室",
+      "被盯上的4名孕婦",
+      "孕婦"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "素人",
+      "孕婦"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "這部作品能否依四名出演者的身分，與同演員或同系列作品作具體比較？",
+  "research_sources": [
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1605stsk00245",
+      "supports": "已核對的 FANZA 配信版商品連結；本次未取得出演者名單或官方章節表。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方發售日、配信開始日、配信版片長、品番及素人39標籤／廠牌。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=t65rT0sMfcO&cat=19",
+      "supports": "來源檔記錄作品標題、日期、片商及簡短文案；此連結不是片商官網。"
+    }
+  ],
+  "angle_candidates": [
+    "從四名孕婦的群像設定切入，說明目前能確認與不能確認的選片線索。",
+    "釐清同日出現的三種日期紀錄，以及配信版的版本資料。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "標題提出四名孕婦遭盯上的群像設定，但簡介沒有交代各人的身分或事件經過；目前適合按題材前提挑選，不宜當成可比較特定演員或系列劇情的作品。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "孕婦教室",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "素人企劃",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "character",
+      "value": "孕婦設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "孕婦教室：被盯上的四名孕婦",
+  "display_short_title": "孕婦教室的四人設定",
+  "title": "四人群像有題目，人物細節仍待資料補足",
+  "seo_title": "STSK-245 孕婦教室影評｜四名孕婦的群像設定與配信資料",
+  "social_title": "孕婦教室：四人群像設定與選片資料",
+  "short_review": "作品標題以孕婦教室和四名遭盯上的孕婦建立群像前提，來源簡介卻沒有說明各人的關係與事件經過。配信版資料已核實；出演者、章節及評價仍尚無紀錄。",
+  "editorial_angle": "以標題和簡介之間的資訊落差，幫讀者判斷這部作品目前能否按人物、系列或具體情節挑選。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題指向孕婦教室與四名孕婦，簡介沒有分別介紹人物。",
+      "supports": "可辨識群像前提，但不能推寫四人的身分、關係或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長、發售日與配信開始日。",
+      "supports": "可分別說明日期類型與配信版本，不能把來源檔日期改稱官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "出演者名單、官方系列、導演、章節與評價均沒有足夠紀錄。",
+      "supports": "不能指定同演員比較作品、系列前後作或觀眾口碑。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未把來源文案的銷售預測當成已發生的事實。",
+    "未推寫四名出演者的姓名、經歷、人物關係或影片內容。",
+    "未憑番號指定前後作，也未推論配信版與其他版本的內容差異。",
+    "未評斷封面還原度；目前缺少同版本官方封面與片內樣品圖的核對資料。"
+  ],
+  "decision_guide": {
+    "thesis": "想按孕婦教室與四人群像前提找片，可先查本作；若必須先確認演員身分、人物關係、章節或評價，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源標題提出孕婦教室與四名孕婦的群像設定。",
+      "來源簡介未交代四人的個別身分或事件經過。",
+      "來源標籤涉及非自願情境，選片時應留意題材界線。"
+    ],
+    "audience_for": [
+      "想以孕婦教室及四人群像作為選片起點，並能接受人物細節尚未核實的讀者。",
+      "偏好角色互動、演員魅力與企劃推進的觀眾"
+    ],
+    "audience_not_for": [
+      "需要先知道出演者姓名、各人關係或官方章節安排才決定是否選片的讀者。",
+      "不想接觸非自願情境題材的讀者。"
+    ],
+    "questions_answered": [
+      "標題與簡介各提供了哪些設定？",
+      "三個同日日期應如何分辨？",
+      "目前能否依同演員作品、官方章節或評價比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "四人設定能回答什麼選片問題",
+      "body": "STSK-245 的來源標題是「孕婦教室 被盯上的4名孕婦」，已核對的日文原題為「マタニティ教室 狙われた妊婦さん4名」。兩者都把孕婦教室與四名孕婦放在題目中心。背景問題是：能否依四名出演者的身分，進一步比較同演員或同系列作品？目前不能。來源人物關係沒有列出演者，官方出演者姓名也尚無紀錄；來源簡介未逐一介紹四人，更沒有交代她們之間的關係。片商記錄為素人39，FANZA 資料的標籤／廠牌也列素人39。這些資料足以辨認作品及群像前提，尚不足以把其中一人寫成主角，或推定四段各自獨立的故事。"
+    },
+    {
+      "heading": "公開文案的範圍與題材取捨",
+      "body": "來源簡介以「請自行想像」開頭，另提到一間據稱美女很多的大型電信公司，卻沒有說明這家公司與孕婦教室、四名人物如何相連。因此，不能把電信公司寫成已核實的工作場景，也不能據此補出職業、相識經過或情節轉折。本次可用的官方資料沒有更完整的故事簡介；官方章節表尚無紀錄，無法按段落篩選。來源標籤包含孕婦、素人、偷窺與非自願情境相關分類，提醒讀者留意題材界線，但標籤不能證明某段內容如何呈現。想找明確的孕婦教室與四人群像前提，這部的標題很直接；若想先讀懂每個人物的動機，或想避開非自願情境，現有資料不足以支持選擇。這項差異只關乎選片前能確認多少設定，不能據宣傳文字判斷成片品質。"
+    },
+    {
+      "heading": "日期、版本與作品關係",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 10 月 8 日，官方配信開始日也為 2026 年 10 月 8 日。本站來源檔日期原值是 2026 年 10 月 8 日；雖然三者同日，仍是三筆不同紀錄，來源檔日期類型尚未核實。FANZA 品番為 h_1605stsk00245。配信版片長為 142 分鐘；DVD 版、Blu-ray 版及其他既有官方頁版本片長尚無紀錄，因此沒有可核對的版本片長差額。\n導演尚無紀錄，官方系列欄未列，前作與後作也尚無紀錄。本站目前沒有其他已發布的同演員評析頁；由於本作出演者姓名尚無紀錄，亦不能依姓名建立具體比較。標題中的四人設定不等於官方系列，番號也不能用來推算前後作。"
+    },
+    {
+      "heading": "官方資料、正版連結與核對範圍",
+      "body": "本次核對日為 2026 年 12 月 31 日。發售日、配信開始日、配信版片長、品番及素人39的廠牌資料，取自已核對的 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1605stsk00245)是本次提供的正版商品連結；配信版片長為 142 分鐘。\n[本站來源頁](https://cc18.tv/player.php?uuid=t65rT0sMfcO&cat=19)只供核對來源檔標題、簡介與日期，並非片商官網。本次提供的資料沒有片商官方作品頁或 FANZA DVD 商品頁連結，故不另列 DVD 購買入口。FANZA 評價分數與評論尚無紀錄，女優官方帳號也尚無紀錄。本次沒有觀看影片內容；同版本官方封面及片內樣品圖的對照資料尚無紀錄，因此不評斷封面還原度。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆相同日期？\n官方發售日、官方配信開始日與本站來源檔日期都記為 2026 年 10 月 8 日，但各自代表不同資料欄位；來源檔日期類型尚未核實，不能因同日就替它改名。\n\n### 能從片長判斷是否有不同版本嗎？\n目前僅有配信版 142 分鐘的紀錄。DVD 版與 Blu-ray 版片長尚無紀錄，無從比較版本差距，更不能推論內容增減。\n\n### 能參考同演員作品、章節或評價嗎？\n出演者姓名尚無紀錄，目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論也都尚無紀錄。現階段只能依已公開的群像前提與題材標籤作初步篩選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "60ba17c8b88f5c088f3a389df37c46d6954ab5f228d7e7a1d909edbabe65f117",
+    "response_sha256": "5e2f41b6e240933a44fbd6ddaf87319030ced58c443b09b80ac31ff56531dffb",
+    "research_input_sha256": "cf74344b2b99ac7b96603603c446e4e091e41e909fa64dd8a748bcd72c313ecf",
+    "official_facts_sha256": "2bb7ac65ba7e42c1dd55a41b75cf18306b40458233b70e42c5a5aedd968d7776",
+    "official_listings_sha256": "7ec792ee637496e35e3a6700425a613468a388ef080e1d70683cfec033a1130b",
+    "related_source_ids": []
+  }
+}
