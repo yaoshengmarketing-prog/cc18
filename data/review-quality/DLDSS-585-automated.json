@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "DLDSS-585",
+  "checked_at": "2027-01-01T03:03:48.070Z",
+  "review_sha256": "5365bbb18fa7751f816256adfb56914f87f329d2e23df6f65d8ff51eaaed2b34",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 6,
+    "evidence_items": 4,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 2
+  }
+}
