@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "id": "DSAM-043",
+  "checked_at": "2026-12-31T10:58:32.883Z",
+  "review_sha256": "333a2ec7a80abddf496dcbf650bfce6976eb549fbd1e31e7856a2fe34de72127",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "formulaic_pivot_observed",
+    "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 3,
+          "excerpt": "DSAM-043 是独占素人的作品，官方系列列為「素人AVコスプレイヤー」。FANZA 已核對到日文作品題名，但出演者署名尚無紀錄；本站來源人物關係也未列演員，因此本文不把來源標題的描述性稱呼當成人名。來源簡介稱主角經常參加活動，這次首次參與角色扮演影片拍攝。對選片最有用的不是文"
+        }
+      ]
+    },
+    {
+      "code": "title_lacks_source_core_concept",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 5,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 1
+  }
+}

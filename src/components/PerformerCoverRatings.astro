@@ -1,0 +1,41 @@
+---
+import type {PerformerCoverRating} from '../lib/performer-cover-ratings.mjs';
+
+interface Props { ratings: PerformerCoverRating[] }
+const {ratings} = Astro.props;
+const average = ratings.reduce((total, row) => total + row.score, 0) / ratings.length;
+const formattedAverage = new Intl.NumberFormat('zh-TW', {maximumFractionDigits: 1}).format(average);
+---
+
+<section class="performer-cover-ratings" aria-labelledby="performer-cover-ratings-title">
+  <h2 id="performer-cover-ratings-title">封面還原度</h2>
+  <p>平均還原度 <strong>{formattedAverage}%</strong> · 已評 {ratings.length} 部</p>
+  <ul>
+    {ratings.map(({code, href, score, grade, conclusion}) => (
+      <li>
+        <div><a href={href}>{code}</a> <strong>{score}%</strong> <span>{grade}</span></div>
+        <p>{conclusion}</p>
+      </li>
+    ))}
+  </ul>
+  <p><a href="/cover-check/">看封面還原度總覽／封面殺手榜</a></p>
+</section>
+
+<style>
+  .performer-cover-ratings {
+    width: var(--content);
+    margin: 1.5rem auto;
+    padding: clamp(.9rem, 3vw, 1.5rem);
+    border: 1px solid var(--line);
+    border-inline-start: 3px solid var(--apricot-dark);
+    background: var(--white);
+    overflow-wrap: anywhere;
+  }
+  h2, p, ul { margin: 0; }
+  h2, ul { margin-bottom: .75rem; }
+  ul { padding: 0; list-style: none; margin-top: .75rem; }
+  li { padding: .65rem 0; border-top: 1px solid var(--line); }
+  li div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .65rem; }
+  li p { margin-top: .25rem; }
+  strong { font-variant-numeric: tabular-nums; }
+</style>
