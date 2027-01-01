@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "id": "ADN-641",
+  "generated_at": "2027-01-01T04:13:54.508Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ADN-641.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "白峰美羽",
+    "premise": "作品以「白峰美羽」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「白峰美羽」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "白峰美羽",
+      "白峰美羽"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由白峰美羽演出，本作與 ADN-746 都寫到關係改變；兩部各由什麼事件推動，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ADN641",
+      "supports": "已核對的官方資料記錄作品原題、演員日文署名、發售日、DVD 版片長、導演與標籤；官方系列欄未列。核對日為 2027-01-01。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開前端資料記錄配信開始日與配信版片長。核對日為 2027-01-01。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=3WGhFGtbI5t&cat=19",
+      "supports": "提供的來源快照記錄人物關係、債務條件與來源檔日期；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=bzaM_H1oJI&cat=19",
+      "supports": "提供的關聯作品快照記錄 ADN-746 的告白遭拒、新戀情與嫉妒設定；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=8FjDygliOcc&cat=19",
+      "supports": "提供的關聯作品快照記錄 IPX-771 的未婚夫哥哥與昔日跟蹤者設定；本次未另開啟此頁。"
+    }
+  ],
+  "angle_candidates": [
+    "從債務條件與職場權力關係，辨認本作的選片界線。",
+    "比較同演員作品中，嫉妒、新戀情與債務施壓如何形成不同的關係衝突。",
+    "白峰美羽的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定由過往關係與丈夫債務推動，重點是前上司提出的交換條件；想看嫉妒引發關係轉折的讀者，可改查 ADN-746。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白峰美羽",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白峰美羽｜出差與人妻秘書的債務條件",
+  "display_short_title": "人妻秘書與債務條件",
+  "title": "她為何重回前上司身邊？",
+  "seo_title": "ADN-641 白峰美羽｜人妻秘書與債務條件選片評析",
+  "social_title": "ADN-641：白峰美羽重回前上司身邊的條件",
+  "short_review": "白峰美羽在本作的公開設定中，因丈夫債務面對前上司提出的條件。它適合想讀職場權力與舊關係如何交錯的讀者；若偏好由嫉妒新戀情推動的故事，可比較 ADN-746。",
+  "editorial_angle": "以丈夫債務和前上司的交換條件為選片核心，對照同演員作品中不同的關係轉折，並清楚區分各種日期與版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄美羽與前上司曾有關係，後來與同事結婚；丈夫欠債後，前上司提出代償條件。",
+      "supports": "本作可從舊關係、債務與職場權力差距切入，但不能由文案推論實際演出。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ADN-746 的關聯作品快照記錄告白遭拒、開始新戀情後，原先拒絕者表現嫉妒。",
+      "supports": "兩作的關係轉折起點不同，可供讀者按題材選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方資料列發售日、DVD 版片長、導演與演員日文署名；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期類型與片長版本須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "官方簡介全文及影片章節安排",
+    "影片畫面、聲音、台詞與演出效果",
+    "DVD 與配信版片長不同的具體內容原因",
+    "未經核對的前作、後作及 FANZA 口碑"
+  ],
+  "decision_guide": {
+    "thesis": "想看過往關係因丈夫債務與前上司條件重新牽連，可選本作；想看告白遭拒後由新戀情引發嫉妒，可比較 ADN-746。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以丈夫債務和前上司提出的條件，建立本作的人物衝突。",
+      "ADN-746 的來源簡介則以告白遭拒及新戀情引發的嫉妒，推動關係改變。"
+    ],
+    "audience_for": [
+      "想按職場權力差距、舊關係與債務條件挑選成人劇情的讀者。",
+      "想比較白峰美羽在不同作品中，人物關係如何開始轉變的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以嫉妒新戀情推動關係轉折的讀者，可先查 ADN-746。",
+      "需要官方章節表或 FANZA 評價作為選片依據的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 ADN-746 的關係轉折有什麼不同？",
+      "官方發售日、配信開始日與來源檔日期為何要分開看？",
+      "DVD 與配信版片長不同，是否代表已確認內容差異？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從舊關係走到債務條件",
+      "body": "ADN-641 由 ATTACKERS 推出，本站採用已核准的繁中名稱白峰美羽；官方日文署名為白峰ミウ。提供的來源簡介寫到，美羽曾是敘事者的部下，兩人有過婚外關係；她後來中斷關係，與同事結婚。當丈夫因債務求助，前上司提出代為償還的條件：要美羽回到身邊擔任秘書。片商原題提及出差地點與同房，但目前提供的資料沒有保留官方簡介全文，官方簡介的其他重點尚無紀錄；本文不據標題補寫房內情節。這部可辨認的選片重點，是舊關係被債務與職場權力差距重新牽動。條件帶有施壓性質，不宜把它寫成平等、自願的重逢。"
+    },
+    {
+      "heading": "和白峰美羽其他作品怎麼選",
+      "body": "寫作前的問題是：同樣寫關係改變，本作與 ADN-746 究竟差在哪裡？本站已發布的 [ADN-746 評析](/works/adn-746/)對應的來源簡介，以告白遭拒、當事人開始新戀情後引發嫉妒為轉折；本作則由丈夫債務及前上司的交換條件推動。想看新戀情改變原有互動，可查 ADN-746；想看舊關係連著上下級身分與債務壓力，則查本作。本站另有同樣由白峰美羽演出的 [IPX-771 評析](/works/ipx-771/)：其來源設定是與未婚夫同居後，發現未婚夫的哥哥是昔日跟蹤者。它著重家庭關係中的再次相遇，與本作的職場債務條件不同。這些是已發布的同演員評析，不因此視為同系列或前後作。"
+    },
+    {
+      "heading": "作品身分、日期與版本",
+      "body": "ATTACKERS 官方作品頁列片商為アタッカーズ、導演為前田文豪，標籤／レーベル為「大人のドラマ」；官方系列欄未列。官方資料與本站已發布頁尚無足夠依據指定本作前作或後作，前後作尚無紀錄。DVD 品番為 ADN641，FANZA 品番為 adn00641。ATTACKERS 官方發售日是 2024 年 12 月 3 日；FANZA 公開前端資料列官方配信開始日為 2024 年 11 月 29 日。本站來源檔日期也是 2024 年 11 月 29 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\nATTACKERS 官方作品頁記錄 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00641)對應的公開前端資料記錄配信版 119 分鐘。兩個版本的紀錄相差 1 分鐘；資料沒有說明差異出在哪些內容，不能由分鐘數推定畫面增減。官方章節表尚無紀錄，無法按章節預先篩選。"
+    },
+    {
+      "heading": "適合誰，以及正版資料入口",
+      "body": "若你想選一部以既有婚姻、前上司與債務條件形成衝突的成人劇情，本作的公開設定提供了明確線索。若不想看帶有施壓的交換條件，或較偏好由嫉妒引起的關係變化，本作可能不合需求，可先比較 ADN-746。官方章節表與 FANZA 評價分數、評論目前均尚無紀錄；女優官方 X 也尚無紀錄，不能用這些項目推斷口碑或內容。\n正版資料可查 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN641)、[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/798148)與 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00641)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=adn641/)的網址取自片商作品頁購買連結；本次未開啟該 DVD 頁，因此不引用其其他欄位。以上官方資料核對日為 2027 年 1 月 1 日；人物衝突另據提供的[本站來源快照](https://cc18.tv/player.php?uuid=3WGhFGtbI5t&cat=19)，該頁並非片商官網。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "**為何有三筆日期？** 2024 年 12 月 3 日是片商官方發售日，2024 年 11 月 29 日是 FANZA 官方配信開始日；本站來源檔也記 2024 年 11 月 29 日，但來源檔日期類型尚未核實，三筆資料須各按原類型閱讀。\n\n**兩種片長代表內容不同嗎？**\nDVD 版 120 分鐘。\n配信版 119 分鐘。紀錄相差 1 分鐘，差異原因尚無紀錄，不能直接判定內容如何不同。\n\n**有章節或評價可參考嗎？** 官方章節表、FANZA 評價分數與評論均尚無紀錄。目前可依公開人物設定與版本資料選片。"
+    }
+  ],
+  "cover_skip_reason": "本次提供的資料沒有同一商品版本的官方非露骨封面、2 至 3 張各自獨立的官方非露骨劇照，也沒有足以核對演出者在發行時已成年的公開證據，因此無法據實評分。",
+  "local_codex_handoff": {
+    "source_sha256": "447514db608b856fd15e35b6222a7073da71339059630bb74f4ce0f4cf6eb1a5",
+    "response_sha256": "532850b49f44182bd5385fbfb3065234526dcc1560a61dfbc31889d005820e60",
+    "research_input_sha256": "e65fc2fc2488ce9c74f0538341f65f14fe976f1b9e0ab07a3e58e7771483fa3a",
+    "official_facts_sha256": "1311dc0339e5c56fbe2c5bf223c179016549065341e2814b96e5be5ab68b4551",
+    "official_listings_sha256": "ed060bea85a42f961fcd67fff48666aa9aa0ffb5884d2c7aa445398fdcb3bbc4",
+    "related_source_ids": [
+      "ADN-746",
+      "ATID-705",
+      "IPX-771",
+      "ADN-413",
+      "PRED-542",
+      "PRED-722"
+    ]
+  }
+}
