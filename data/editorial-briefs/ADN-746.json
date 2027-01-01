@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "id": "ADN-746",
+  "generated_at": "2026-12-30T19:15:44.124Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ADN-746.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "對我沒興趣的神秘大姐姐",
+    "premise": "作品以「對我沒興趣的神秘大姐姐」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「對我沒興趣的神秘大姐姐」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "對我沒興趣的神秘大姐姐",
+      "白峰美羽"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由白峰美羽演出的戀愛關係作品，本作與 PRED-542 的人物關係起點有何不同，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ADN746",
+      "supports": "核對本作原題、官方發售日、DVD 版片長、導演、廠牌及官方系列欄。"
+    },
+    {
+      "url": "https://attackers.net/actress/detail/798148",
+      "supports": "核對演員日文署名白峰ミウ。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=bzaM_H1oJI&cat=19",
+      "supports": "來源檔的中文簡介與日期；來源檔日期類型尚未核實。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hg1hmqFSe5D&cat=19",
+      "supports": "PRED-542 的來源簡介以青梅竹馬主動告白為起點，供比較人物關係設定。"
+    }
+  ],
+  "angle_candidates": [
+    "被拒絕後開始新戀情，原先拒絕告白的人卻轉為嫉妒。",
+    "與同演員作品比較：先有拒絕與新伴侶，或由青梅竹馬主動告白。",
+    "對我沒興趣的神秘大姐姐的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的選片關鍵是關係逆轉：告白遭拒、開始與別人交往後，白峰美羽飾演的造型師才表現嫉妒；這與 PRED-542 由青梅竹馬主動告白的起點不同。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "白峰美羽",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "對我沒興趣的神秘大姐姐",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "白峰美羽｜被拒絕後有了新女友，她為何反而嫉妒？",
+  "display_short_title": "被拒絕後，她反而嫉妒？",
+  "title": "從拒絕告白到嫉妒新戀情，這部該怎麼選？",
+  "seo_title": "ADN-746 白峰美羽｜拒絕告白後反而嫉妒的關係逆轉",
+  "social_title": "ADN-746｜白峰美羽與一段反轉的告白關係",
+  "short_review": "白峰美羽飾演古著店常客兼造型師。來源簡介從她拒絕告白寫起，接著讓男方開始新戀情，再以她的嫉妒推動關係變化。想看「錯過後才改變態度」的設定，可從本作查起。",
+  "editorial_angle": "以告白遭拒後的關係逆轉為主軸，對照同演員作品中由青梅竹馬主動告白的不同起點。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介",
+      "supports": "古著店常客兼造型師拒絕告白；男方與別人交往後，她表現嫉妒並重新靠近。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品來源簡介",
+      "supports": "PRED-542 以青梅竹馬主動告白為起點，與本作的先拒絕、後嫉妒形成可核對的設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁與 FANZA 公開前端資料",
+      "supports": "分別支持官方發售日、DVD 版資料，以及官方配信開始日、配信版資料；兩種日期與版本分開記錄。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推論嫉妒設定在成片中的呈現方式或演出品質。",
+    "不把同演員作品視為本作的官方前後作。",
+    "不由不同版本片長推論具體內容差異。",
+    "不補寫尚無紀錄的評價、評論、章節或封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "想看告白被拒後，因新戀情而出現的態度逆轉，可選本作；偏好青梅竹馬主動告白的起點，可比較 PRED-542。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以古著店常客拒絕告白、男方另交女友後她轉為嫉妒作為故事前提。",
+      "片商將本作列於「大人のドラマ」標籤，官方系列欄未列。"
+    ],
+    "audience_for": [
+      "想看告白遭拒後，因一方開始新戀情而改變原有關係的讀者。",
+      "想比較白峰美羽不同作品中，誰先表達心意的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好從一開始就由青梅竹馬主動告白的讀者；PRED-542 的來源設定更符合這個條件。",
+      "需要先看官方章節表或 FANZA 評價才選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 PRED-542 的人物關係起點差在哪裡？",
+      "官方發售日、配信開始日及來源檔日期如何區分？",
+      "DVD 與配信版片長為何要分開看？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看關係如何逆轉",
+      "body": "ADN-746 由白峰美羽演出，片商為 ATTACKERS；片商官方日文署名是白峰ミウ。來源簡介設定她是男方古著店的常客，也是一名造型師。男方向她告白後遭到拒絕，隨後開始和別的女孩交往；她得知新戀情後反而表現嫉妒。片商日文原題同樣將「原本對他沒興趣，得知他有女友後改變態度」放在中心。選片時值得注意的不是單純的告白，而是拒絕之後，兩人對這段關係的立場發生變化。公開文案只交代故事前提，尚不足以判斷後續如何呈現。"
+    },
+    {
+      "heading": "與白峰美羽其他作品怎麼選",
+      "body": "背景問題是：同樣由白峰美羽演出，本作與另一部戀愛關係作品，誰先表達心意？[PRED-542](/works/pred-542/)的來源簡介以青梅竹馬主動告白為起點；本作則先有男方告白遭拒，待他開始新戀情後，原先拒絕的人才轉為嫉妒。想看主動告白的熟人關係，可查 PRED-542；想看錯過告白後的態度逆轉，本作更貼近需求。這是兩份公開簡介的設定差異，不是對成片品質的比較。\n\n本站另有已發布的同演員評析：[ADN-413](/works/adn-413/)、[ADN-814](/works/adn-814/)、[ATID-705](/works/atid-705/)、[DASS-820](/works/dass-820/)、[DSOD-072](/works/dsod-072/)、[DSOD-096](/works/dsod-096/)、[DSOD-125](/works/dsod-125/)、[DSOD-151](/works/dsod-151/)、[IPX-771](/works/ipx-771/)、[PBD-530](/works/pbd-530/)、[PBD-532](/works/pbd-532/)及[PRED-722](/works/pred-722/)。這些連結是本站的同演員評析，不代表片商將它們列為同一系列。"
+    },
+    {
+      "heading": "官方資料與版本",
+      "body": "[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN746)列官方發售日為 2025 年 12 月 2 日、導演為 U吉、標籤／レーベル為「大人のドラマ」，DVD 品番為 ADN746；官方系列欄未列。官方資料或本站已發布頁尚無可核對的本作前作、後作紀錄。[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/798148)可核對白峰ミウ的署名；女優官方 X 尚無紀錄。\n\nFANZA 公開前端資料列官方配信開始日為 2025 年 11 月 28 日，FANZA 品番為 adn00746。本站來源檔日期原值也是 2025 年 11 月 28 日；即使兩者同日，來源檔日期類型尚未核實，仍須各自保留。DVD 版 110 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00746)對應的配信版片長為 112 分鐘。DVD 版與配信版片長相差 2 分鐘；現有資料沒有說明差異來自哪些內容，選購時應按版本核對。"
+    },
+    {
+      "heading": "適合誰，以及正版資料在哪裡",
+      "body": "偏好「拒絕告白後，因對方有了新伴侶而改變態度」的讀者，可以先看本作的公開設定。若期待一開始就由熟識的另一方主動告白，[PRED-542](/works/pred-542/)的前提較接近。若必須依章節定位內容，官方章節表尚無紀錄；FANZA 評價分數與評論也尚無紀錄，無法據此判斷口碑。\n\n正版資料可查[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN746)與前述 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=adn746/)的網址取自片商官方作品頁購買連結；本次未開啟該 DVD 商品頁，因此不引用其中其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=bzaM_H1oJI&cat=19)供核對中文簡介與來源檔日期，並非片商官網。\n\n上述官方資料核對日為 2026 年 12 月 31 日：發售日、DVD 版資料、導演與標籤取自 ATTACKERS 官方作品頁；配信開始日與配信版資料取自 FANZA 公開前端資料。官方封面與同版本樣品圖的對照尚無紀錄，故不評封面還原度。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼同時有三種日期？\n官方發售日、官方配信開始日分屬不同紀錄；本站來源檔也保留自己的日期原值。來源檔日期類型尚未核實，不能因為與配信開始日相同就改稱配信日。\n\n### DVD 與配信版片長不同，代表內容不同嗎？\nDVD 版與配信版各有官方片長紀錄，但現有資料尚無具體差異說明，不能只憑片長推論內容。\n\n### 有官方章節或讀者評價可參考嗎？\n官方章節表、FANZA 評價分數與評論均尚無紀錄；目前可依公開設定、同演員作品差異與商品版本資料挑選。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0ac72e9c8490f03cd2220241762962960b51816a53ab46630f0680ccaaa70247",
+    "response_sha256": "cb9f8d18c16d5f50fb38d3d407c7fc72bb2bbfd36bf3e09bc7326c7563d68177",
+    "research_input_sha256": "698918ef91c8d9fc205d6fd2fde836bef512e916078b50bf03730992eefc3e83",
+    "official_facts_sha256": "6b440553ad3e7448b4067fff37954e7b71d77a1a72a093f176c605f7acef2a0c",
+    "official_listings_sha256": "b78c3ee392e5970838588731ead5fe8f9cb6cf13dfbf3fed1324708425086296",
+    "related_source_ids": [
+      "ATID-705",
+      "IPX-771",
+      "ADN-413",
+      "PRED-542",
+      "PRED-722",
+      "DSOD-151"
+    ]
+  }
+}
