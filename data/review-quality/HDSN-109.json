@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "HDSN-109",
+  "review_sha256": "33c016a332aec03e65a9c73286505981d45d8786836e9d2a35c5cf062e813014",
+  "selected_thesis": "本作的選片線索是丈夫提議、妻子願意參與的投稿設定；單看「不倫」標籤，無法辨認這層關係。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "character",
+        "value": "人妻設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以伴侶是否知情作為選片問題，區分來源簡介的具體設定與較籠統的題材標籤。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "人妻設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明丈夫希望妻子應徵，並將她願意參與描述為故事前提。",
+      "supports": "文章以伴侶共同知情作為選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「不倫」與「寢取・被寢取」。",
+      "supports": "標籤能指出題材方向，但不足以交代丈夫在簡介中的角色。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方配信開始日為 2026 年 8 月 28 日、配信版片長為 79 分鐘。",
+      "supports": "日期與片長按官方資料及版本分開標示。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔記錄日期為 2026 年 10 月 5 日，日期類型尚未核實。",
+      "supports": "不將來源檔日期改稱官方發售日或配信開始日。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源標題中的「三乃」當成已核實的演員主名。",
+    "不推定丈夫是否出現在影片中，也不推定實際情節如何發展。",
+    "不把宣傳文案對人物或演出的稱讚當成觀看評價。",
+    "不推算前後作、官方發售日或其他版本片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}

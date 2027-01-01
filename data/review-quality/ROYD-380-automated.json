@@ -1,18 +1,24 @@
 {
   "schema_version": 2,
   "id": "ROYD-380",
-  "checked_at": "2026-12-03T08:56:44.740Z",
-  "review_sha256": "9965dfd5b694fd13e5042bc24880f920f2c3a0f07ccbe2c254e4746cece55ef1",
+  "checked_at": "2026-12-30T17:26:49.928Z",
+  "review_sha256": "79a461b821c22751cf46ff3ce7ffe746ffd19f938c3433cac8032cdd0c090fc2",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
     {
       "code": "missing_creative_reconstruction_audit",
       "scope": "PASS_WITH_NOTES"

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SAN-523",
+  "review_sha256": "61721364100345bf156e2e3265b5c2b16c9fd346d8ab60abfee60304f3f61442",
+  "selected_thesis": "來源簡介提供幾種不同的婚姻與家庭關係線索，適合先按人物關係篩選；目前無法確認各設定如何對應演員或影片段落。",
+  "title_basis": {
+    "performer": "柳井雛、入間茜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柳井雛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "身材出眾的纖細美女",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "入間茜",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柳井雛",
+    "presentation_feature": "身材出眾的纖細美女",
+    "editorial_judgment": "以公開簡介中的人物關係差異作選片判斷，並清楚保留官方資料缺口。",
+    "source_keywords": [
+      "柳井雛",
+      "身材出眾的纖細美女",
+      "入間茜",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到丈夫的計畫與前男友介入。",
+      "supports": "可將伴侶、前任之間的糾葛列為一項選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介另提末期宣告與誘惑公公的妻子。",
+      "supports": "公開設定不只圍繞前任關係，也包含疾病與親屬關係線索；簡介未交代其段落對應。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「合輯、精選」，演員關係列柳井雛與入間茜。",
+      "supports": "可辨識為兩位演員署名的合輯題材，不能據此推定各自出演哪段。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的片長字樣當成已核實的配信版或實體版片長。",
+    "未推定兩位演員各自對應的故事、影片章節或前後作。",
+    "未補寫官方日期、導演、系列、評價或觀影感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

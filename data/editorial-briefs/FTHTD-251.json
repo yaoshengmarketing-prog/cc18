@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-251",
+  "generated_at": "2026-12-31T15:49:12.078Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/FTHTD-251.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "成人玩具製作公司的日常",
+    "premise": "作品以「成人玩具製作公司的日常」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「成人玩具製作公司的日常」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "成人玩具製作公司的日常",
+      "現在是上班時間耶",
+      "有必要現在做嗎",
+      "18名"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由站內已收錄的演員參與，多人作品的設定如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=2ecopWud6aW&cat=19",
+      "supports": "本作來源檔的演員、片商、日期與成人玩具公司員工試用產品的簡介設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的官方發售日、配信開始日、配信版片長、導演、系列、演員日文署名與廠牌資料。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00251",
+      "supports": "已提供的 FANZA 配信版商品入口。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=oEasQg9RH9z&cat=19",
+      "supports": "FTHTD-248 的宿舍管理員與住宿生關係設定，用於比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=9UavS4yyQ9f&cat=19",
+      "supports": "FTHTD-225 的天使與天界奇幻設定，用於比較。"
+    }
+  ],
+  "angle_candidates": [
+    "以公司產品試用企劃，對照同演員作品中的宿舍關係與奇幻故事。",
+    "釐清官方日期與來源檔日期，並按配信版本核對片長。",
+    "相月菜緒的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以員工試用自家產品、提供推廣心得為共同前提；想按職場企劃挑選多人作品的讀者，可用這點與宿舍關係或奇幻劇情作品區分。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "雨宮凛",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "成人玩具製作公司的日常",
+      "source_field": "title"
+    },
+    {
+      "type": "performer",
+      "value": "八森若菜",
+      "source_field": "actress"
+    },
+    {
+      "type": "performer",
+      "value": "相月菜緒",
+      "source_field": "actress"
+    }
+  ],
+  "work_title": "成人玩具公司的員工試用企劃",
+  "display_short_title": "員工試用企劃",
+  "title": "從產品試用到宿舍關係：多人作品怎麼選",
+  "seo_title": "FTHTD-251 成人玩具公司員工試用企劃選片評析",
+  "social_title": "FTHTD-251｜從員工試用設定挑選多人作品",
+  "short_review": "公開簡介以成人玩具公司員工試用自家產品、回饋推廣心得為主軸。它與同演員作品中的宿舍關係、奇幻故事有明確的設定差異；目前無法從文案判斷實際呈現方式。",
+  "editorial_angle": "以工作任務是否構成共同前提，比較站內已發布的同演員多人作品。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定為公司員工試用自家產品，並提供商品推廣心得。",
+      "supports": "本作適合按職場產品企劃篩選的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FTHTD-248 的來源簡介以宿舍管理員和住宿生的關係轉變為起點。",
+      "supports": "與本作的產品試用任務形成具體選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FTHTD-225 的來源簡介以天使降臨及天界變局構成奇幻設定。",
+      "supports": "偏好奇幻故事前提的讀者可與本作分開選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 已核對資料列出官方日期、配信版片長、導演與系列。",
+      "supports": "可分別標示日期類型、版本及官方署名。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不由宣傳文案推論實際演出、影像或聲音品質。",
+    "不依番號推定官方前作或後作。",
+    "不推測來源檔日期的類型，也不補造其他版本片長。",
+    "不以來源標題中的稱呼替代演員姓名。"
+  ],
+  "decision_guide": {
+    "thesis": "本作的可辨識前提是員工試用產品並回饋推廣心得；同演員作品若改以宿舍關係或奇幻事件推動設定，選片需求便不同。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以成人玩具公司及員工試用自家產品為設定。",
+      "官方資料列有導演明智床郎及系列「女子社員にモニター」。",
+      "官方章節表尚無紀錄，不能預先判斷影片如何分段。"
+    ],
+    "audience_for": [
+      "想從產品試用與推廣心得這項工作任務挑選多人作品的讀者。",
+      "想比較同演員在職場企劃、宿舍關係與奇幻設定中所處情境的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好宿舍管理員與住宿生關係轉變的讀者，可先看 FTHTD-248。",
+      "必須依官方章節表或 FANZA 評價篩選的讀者，目前缺少這兩項紀錄。"
+    ],
+    "questions_answered": [
+      "本作與站內其他同演員多人作品，設定差在哪裡？",
+      "官方日期與來源檔日期各指什麼？",
+      "目前有哪些版本片長及評價資料？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "產品試用為什麼是選片線索",
+      "body": "FTHTD-251 由 FALENO TUBE 推出。來源檔列出雨宮凛、八森若菜、相月菜緒、松坂つぐみ、小日向芽瑠；已核對的官方日文署名依序為雨宮凜、八森わか菜、相月菜緒、松坂つぐみ、小日向める。來源標題與簡介稱有 18 名員工參與，將成人玩具製作公司的產品試用、回饋使用心得及商品推廣，設為共同的工作情境。這項任務比單看多人演員名單更能幫讀者辨認題材。簡介中的說服方式屬宣傳設定，無法據此判斷成片效果；官方章節表尚無紀錄，也不能推定各人如何分段。"
+    },
+    {
+      "heading": "同演員作品怎麼比較",
+      "body": "本站已發布的同演員評析中，[FTHTD-248](/works/fthtd-248/)以宿舍管理員與住宿生的關係轉變為起點；本作則先確立公司員工試用產品的任務。想看人物之間的態度變化，可先查前者；想按職場產品企劃挑片，本作的公開設定更直接。[FTHTD-225](/works/fthtd-225/)從天使降臨與天界變局展開，適合偏好奇幻前提的讀者。這些比較只涉及公開設定，沒有把同演員或相近番號視為官方續作。本站另有同演員已發布評析：[MUFR-013](/works/mufr-013/)、[QBD-104](/works/qbd-104/)、[SDMM-239](/works/sdmm-239/)及[SUJI-319](/works/suji-319/)。本作官方系列列為「女子社員にモニター」，導演列為明智床郎；目前尚無足以對上的官方前作或後作紀錄。"
+    },
+    {
+      "heading": "日期、版本與正版入口",
+      "body": "FANZA 公開前端資料列官方發售日為 2027 年 1 月 21 日，官方配信開始日亦為 2027 年 1 月 21 日，兩者是分別記錄的日期類型。本站來源檔日期為 2026 年 12 月 27 日；來源檔日期類型尚未核實，不能將它改稱官方發售日或配信開始日。FANZA 品番為 1fthtd00251，官方標籤／レーベル為「.Fes」。配信版片長為 243 分鐘。DVD 與 Blu-ray 版片長尚無紀錄，因此也無從比較版本差額。\n正版入口可查[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=1fthtd00251)：配信版片長為 243 分鐘。[本站來源頁](https://cc18.tv/player.php?uuid=2ecopWud6aW&cat=19)僅供核對來源檔，並非片商官網；本次提供的資料沒有可列出的片商作品頁或 FANZA DVD 商品頁。"
+    },
+    {
+      "heading": "適合誰，以及資料界線",
+      "body": "若想先確認多人作品是否有一致的職場任務，本作的產品試用設定提供了明確線索。若更想看宿舍中的人物關係轉變，可比較 FTHTD-248；偏好天界奇幻背景，則可比較 FTHTD-225。需要先看章節表定位內容、或依讀者評價決定的人，目前無法用這兩項資料篩選：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。女優官方 X 帳號尚無紀錄。本次依已核對的 FANZA 商品資料、公開前端資料及本站來源檔整理，官方資料核對日為 2026 年 12 月 31 日；本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三項日期？\n官方發售日與官方配信開始日各自記為 2027 年 1 月 21 日；本站來源檔記為 2026 年 12 月 27 日，來源檔日期類型尚未核實，三項應分開閱讀。\n\n### 有不同版本片長可比較嗎？\n目前只有配信版片長為 243 分鐘的紀錄；DVD 與 Blu-ray 版片長尚無紀錄。\n\n### 有官方章節或 FANZA 評價嗎？\n官方章節表尚無紀錄；FANZA 評價分數與評論尚無紀錄。選片時可先比較公開簡介中的工作任務、宿舍關係與奇幻前提。"
+    }
+  ],
+  "cover_skip_reason": "本次資料沒有可核對的同版本官方非露骨封面及 2 至 3 張獨立劇照，也沒有足以逐人確認發行時已成年的公開證據，因此無法評分。",
+  "local_codex_handoff": {
+    "source_sha256": "eab6b1f4800b04e909870416d7170e4b5158b06279933cead8da4fd3927e7c1e",
+    "response_sha256": "772016aa04f737da98f61e75345118cb0277b2f3c74fa25bb7eaa1aba42ee56d",
+    "research_input_sha256": "34da8dd5625220817f65412120230949f08e698a66f17ee5899b0dcb0f106003",
+    "official_facts_sha256": "45d7ebec8eca90a8886f879663bc03e58b290ebac1f5a52cc6f38343496f33db",
+    "official_listings_sha256": "301acb8d4d6d56be5909afb027b4cfbf9453f948905ab8615f4eb11c6fce5c4c",
+    "related_source_ids": [
+      "FTHTD-248",
+      "QBD-104",
+      "FTHTD-225",
+      "MUFR-013",
+      "SDMM-239",
+      "SUJI-319"
+    ]
+  }
+}
