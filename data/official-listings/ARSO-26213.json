@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "ARSO-26213",
+  "checked_at": "2026-12-31",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": null,
+  "links": [
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=2XHw75n9T4k&cat=19",
+      "checked_at": "2026-12-31",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-31"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-31"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "MFYD-233",
+      "title": "從人物關係挑選宮西光的不同題材",
+      "path": "/works/mfyd-233/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MVG-174",
+      "title": "MVG-174｜宮西光的教師祕密被掌握",
+      "path": "/works/mvg-174/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "UMD-1019",
+      "title": "UMD-1019｜兄妹練習設定的系列選片評析",
+      "path": "/works/umd-1019/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "japan_ip": {
+    "id": "ARSO-26213",
+    "reason": "missing:dates,runtimes",
+    "checked_at": "2026-12-31",
+    "budget_known": true,
+    "remaining_usd": 4.75,
+    "queued": true
+  }
+}

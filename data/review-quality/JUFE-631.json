@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "JUFE-631",
+  "review_sha256": "0988cc0d43c823e08cdcb9ac3902f559c9856d3d7027408cf9f694622528a173",
+  "selected_thesis": "本作公開簡介的辨識點，是受到佐川照顧的郁主動提出緊縛請求；它與老師掌握命令權或合租屋身分設定的作品，人物關係起點不同。",
+  "title_basis": {
+    "performer": "鳥羽いく",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "鳥羽いく",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "令嬢緊縛",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "鳥羽いく",
+    "presentation_feature": "令嬢緊縛",
+    "editorial_judgment": "以請求的發起者及原有照顧關係，對照鳥羽郁其他已發布作品的設定起點。",
+    "source_keywords": [
+      "鳥羽いく",
+      "令嬢緊縛",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫郁由僕人佐川照顧，並由郁懇求佐川束縛自己。",
+      "supports": "本作的選片重點可放在既有照顧關係與請求的發起者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FSBK-029 的來源簡介以老師發現道具、隨後對角色下命令作為起點。",
+      "supports": "兩部作品的人物權力關係與事件發起方式不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-931 的來源簡介以女裝入住女性專用合租屋作為起點。",
+      "supports": "偏好身分隱瞞與合租情境的讀者，有不同於本作的選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Fitch 官方作品頁與 FANZA 公開前端資料分別記錄發售、配信及各版本片長。",
+      "supports": "日期須按類型分列，片長須按 DVD 與配信版分列。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把「首次緊縛」的宣傳說法當成演員經歷。",
+    "未推定實際畫面、演出表現、影片分段或成片品質。",
+    "未用品番或系列名稱推定前作、後作及系列順序。",
+    "未引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
