@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "TOTK-027",
+  "review_sha256": "9949ee7914bc6667d340b43ffae42ec63928fa11fa3d784aeec8a4ca2c73564d",
+  "selected_thesis": "本作目前適合按「男娘」題材與來源所列「合輯、精選」分類篩選；公開資料不足以支持按指定演員、連續劇情或章節挑選。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "有撩人肉棒的美女",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "變性人",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "act_or_position",
+        "value": "噴精",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "有撩人肉棒的美女",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較官方題材標籤與來源分類能回答的不同問題，幫助讀者決定是否以題材為主要選片條件。",
+    "source_keywords": [
+      "有撩人肉棒的美女",
+      "高畫質",
+      "變性人",
+      "噴精"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列片商 MERCURY（マーキュリー）及「男娘」標籤。",
+      "supports": "本作有可核對的片商與題材分類。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站來源快照列「合輯、精選」及「超過4小時」標籤。",
+      "supports": "讀者可將合輯分類當作篩選線索，但不能由標籤推定實際章節安排。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列官方發售日、官方配信開始日及配信版片長；來源檔另存同日日期。",
+      "supports": "三筆日期須按類型分列，片長須標明版本。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、日文署名與人物經歷尚無紀錄，未由標題或題材標籤推定。",
+    "未將「合輯、精選」標籤當成已核實的影片分段或完整章節表。",
+    "沒有可核對的同演員、同系列或同片商比較作品，未拼湊作品間的品質或情節差異。",
+    "未推定導演、前後作、FANZA 評價或影片觀看感受。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
