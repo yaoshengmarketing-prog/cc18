@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "id": "DLDSS-600",
+  "checked_at": "2027-01-01T10:27:07.555Z",
+  "review_sha256": "c6c7586ea91dea9d07253de770174a91c180f7ba13b457fe78de5d05c2608d41",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "sitewide_reused_sentences",
+    "repeated_sentences",
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
+    },
+    {
+      "code": "repeated_sentences",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 9,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 1,
+    "search_questions": 3,
+    "recommendations": 3
+  }
+}
