@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-582",
+  "review_sha256": "b901adde6b82d0c748a56068f9b0112376eef2e1f9eaefeee90e489f0b5f6890",
+  "selected_thesis": "本作的可辨識之處是玖美邀丈夫的部下高橋到家中用餐，對方再以遺忘物品為由返回，故事轉向婚外關係與向丈夫解釋的壓力；DLDSS-529 則以小泉玖美轉到 DAHLIA 為宣傳中心。兩者適合按人物關係或轉廠主題分別挑選，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "小泉玖美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小泉玖美",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "晾不乾的床單",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小泉玖美",
+    "presentation_feature": "晾不乾的床單",
+    "editorial_judgment": "比較同演員兩部作品的公開設定，說明雨天私情與轉廠宣傳各自提供什麼選片線索。",
+    "source_keywords": [
+      "小泉玖美",
+      "晾不乾的床單",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記載玖美邀高橋到家中用餐，高橋再以遺忘物品為由返回。",
+      "supports": "本作以丈夫的部下、再次登門及婚外關係壓力作為故事前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-529 的來源快照以小泉玖美轉到 DAHLIA 為宣傳設定。",
+      "supports": "兩部同演員作品可依人物關係與轉廠主題作具體選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料分別記錄日期及不同版本片長。",
+      "supports": "各項日期須按來源與類型分列，兩項片長須按版本對照。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁列導演ひむろっく，系列欄未列；本次資料沒有評價分數或章節表。",
+      "supports": "可交代導演與資料缺項，不指定官方系列或影片段落。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源簡介中的情節寫成已觀看的畫面、台詞或演出評價。",
+    "未把 DLDSS-529 稱為本作前作或同系列作品。",
+    "未將片商作品頁列出的其他品番購買連結當成本作商品頁。",
+    "未推定兩種版本片長差異所對應的影片內容。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
