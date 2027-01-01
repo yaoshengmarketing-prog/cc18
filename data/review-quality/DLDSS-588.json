@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-588",
+  "review_sha256": "a72a6ea7b32e67ad0e28647a8a8b1c71fb4679e3b01ad4cafada14119ee13b20",
+  "selected_thesis": "「人妻」標籤只指出人物身分；來源簡介進一步交代婚姻疏離、真琴借住及在對方熟睡時越界的非自願情境，這些才是選片時需要辨認的設定。",
+  "title_basis": {
+    "performer": "今井美優",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "今井美優",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "只要你不動",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "「動かなければお義兄さんは悪くないから。」",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "今井美優",
+    "presentation_feature": "只要你不動",
+    "editorial_judgment": "比較來源標籤與簡介能回答的選片問題，並分清官方日期、來源檔日期及不同版本片長。",
+    "source_keywords": [
+      "今井美優",
+      "只要你不動",
+      "「動かなければお義兄さんは悪くないから。」",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到夫妻幾乎沒有對話、丈夫帶著女性香水味回家，以及真琴出差期間暫住。",
+      "supports": "婚姻疏離與借住安排比單一人物身分標籤更能說明本作的關係設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫到真琴熟睡時發生主動越界的情境。",
+      "supports": "選片提醒須明確指出非自願情境，不將其寫成雙方同意的關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料分別記錄不同的配信開始日及版本片長。",
+      "supports": "日期須各標來源與類型；片長須按官方頁版本及配信版分開閱讀。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員已發布評析的掃描結果為空，官方章節表及 FANZA 評價均尚無紀錄。",
+      "supports": "不建立未經核對的同演員比較，也不推寫章節或口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不從來源檔與官方日文題名不一致的親屬稱呼，推定真琴的確切親屬身分。",
+    "不憑番號或官方購買連結推定前作、後作或同系列作品的設定。",
+    "不將兩種片長的差額解讀為已核實的內容差異。",
+    "不推定影片章節、觀看節奏、演出表現或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
