@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-005",
+  "review_sha256": "55f3b14c93d82492dd60e0aff620d2724da21c7ab404736fb3c4bad352375942",
+  "selected_thesis": "本作的辨識點是熟識的蜜璃老師進入既有家庭關係所形成的界線；IPZZ-917 從出差意外與同房開始，IPZZ-981 則以網紅身分及非自願情境為前提。三者適合的題材偏好不同，公開設定不能用來判斷成片品質。",
+  "title_basis": {
+    "performer": "長濱蜜璃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "長濱蜜璃",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "在兒子熟睡的數公尺之遙",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "長濱蜜璃",
+    "presentation_feature": "在兒子熟睡的數公尺之遙",
+    "editorial_judgment": "比較同演員作品中，家庭熟人、出差同事與網紅身分三種不同的關係起點。",
+    "source_keywords": [
+      "長濱蜜璃",
+      "在兒子熟睡的數公尺之遙",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介寫明妻子外出、兒子熟睡，以及熟識的蜜璃老師。",
+      "supports": "家庭關係與在家情境是本作的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-917 的公開簡介以出差遇上豪雨、交通受阻和臨時同房開場。",
+      "supports": "它與本作同由長濱蜜璃演出，但關係起點和地點不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IPZZ-981 的來源設定圍繞網紅身分，並涉及非自願情境。",
+      "supports": "偏好或避開這類設定的讀者，可以與本作區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁與 FANZA 公開前端資料分別記錄實體及配信資訊。",
+      "supports": "官方發售日、官方配信開始日和兩種版本片長須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推論影片的畫面、聲音、台詞或演出表現。",
+    "不把兩種版本的片長差異解讀為內容增刪。",
+    "不依番號或同演員關係指定官方前作、後作或系列。",
+    "不將來源檔日期改稱為官方配信開始日。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
