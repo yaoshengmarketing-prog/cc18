@@ -62,7 +62,12 @@ export function mergePerformerNames(preferred = [], incoming = []) {
 // 2026-12-05：官方資料把兩位演員連在一起寫成一個「名字」（例如「要 結愛 相沢 澪」）會讓頁面出現對不上演員頁的連結（SDAB-358），這種項目一律丟掉。
 export function dropConcatenatedPerformerNames(list) {
   const squash = (s) => String(s).replace(/\s+/g, '');
+  const normalizedNames = new Set(list.map(normalizePerformerName));
   return list.filter((name, index) => {
+    if (/[/／]/u.test(name)) {
+      const parts = name.split(/[/／]/u).map(normalizePerformerName);
+      return !parts.every((part) => part && normalizedNames.has(part));
+    }
     if (!/\s/.test(name)) return true;
     const others = list.filter((_, i) => i !== index).map(squash).filter(Boolean);
     if (others.length < 2) return true;
