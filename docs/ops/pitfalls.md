@@ -327,6 +327,14 @@
 - **根本原因：** `mergePerformerNames` 只去掉重複與別名，不會擋「等於其他幾筆串起來」的項目；OldFix 本機整批檢查不跑 build 與 postbuild，所以本機全綠、到 CI 才發現。
 - **現在怎麼擋：** 已移除該筆（PR #294）。`mergePerformerNames` 新增 `dropConcatenatedPerformerNames`，並新增 `tests/official-facts-performer-concat.test.mjs`（掃全部 official-facts），接進 `official-facts:test`。
 - **還缺什麼：** OldFix 與救援流程的本機檢查仍不含 build／postbuild，這類頁面連結問題只能靠 CI 抓；合併閘門要求 CI 綠才合，所以不會上線，但會讓 PR 卡住。
+
+2027-01-01 補記（DLDSS-590）
+
+- **發生什麼** Content pipeline 三次使用含相同合併署名的檢查點，演員連結數超過上限，建置後驗證失敗。
+- **根本原因** 官方把兩位演員以斜線合併署名，同時分別列出兩人。原清理規則只處理空白，作品頁的姓名比對把合併署名也連到第一位演員。
+- **現在怎麼擋** `dropConcatenatedPerformerNames` 識別半形和全形斜線，只有每段都已獨立列出才移除整筆。發布前檢查清理本次作品的既有或新取得資料，涵蓋還原的檢查點。`tests/official-facts-performer-concat.test.mjs` 覆蓋兩種斜線、空白及需保留的斜線藝名。
+- **還缺什麼** 合併後確認正常排程能通過 DLDSS-590 的發布驗證。
+
 ### 43. 整點發布把「同一句混寫 DVD 與 FANZA 片長」的新頁直接推進 main，OldFix 又被別頁紅燈卡住
 - **發生什麼：** 2026-12-05 16:07（台北時間 UTC+8）整點發布把 MIKR-055 推上 main（正文同一句寫「DVD、Blu-ray 版各 170 分鐘，FANZA 記錄配信版 173 分鐘」）；17:09 又發布 JUY-845（「DVD 版片長為 120 分鐘；FANZA…117 分鐘」）。`tests/body-runtime-alignment.test.mjs` 以句號切句，同一句有 FANZA／商品頁字樣就把未標版本的分鐘數拿去對配信版，兩頁都紅。16:13 起 OldFix 連續數輪 exit 4（FOREIGN_RED），寫好的頁（含 NSFS-514）開不出 PR；#282、#283 同步到這份 main 後 CI 也跟著紅，閘門一直跳過。這是踩坑 39（MIDE-709／MIDV-231）同一條規則，換成新發布的頁。同一時段發布的 NHDTC-256，「呈現方式」又被切在 40 字（「尚無官方章節表可」），讓 7B 包新加的程式檢查也紅。
 - **根本原因：** 整點發布（`scripts/publish/process-d1-one.mjs`）直接推 `main`，當時已跑部分 postbuild 與女優／搜尋測試，但沒跑 `official-facts:test`（含 body-runtime-alignment、SOURCE_DATE_TYPE_INFERENCE）。GitHub CI 是發布之後才跑，擋不住已經進 main 的紅燈。寫稿端把兩個版本的片長寫在同一句（用逗號或分號隔開），檢查只認句號。
@@ -478,6 +486,13 @@
 - **根本原因** Node 22 的測試子程序以同一條 stdout 傳送測試結果與普通輸出。收集器在測試程序中印出中文狀態，可能觸發 runner 的訊息解析問題。相關紀錄見 [Node.js #64061](https://github.com/nodejs/node/issues/64061)。
 - **現在怎麼擋** 直接呼叫收集器時以回傳值提供筆數與更新狀態，命令列照常印摘要。測試仍核對兩次寫入的結果及穩定性。
 - **還缺什麼** 仍由 CI 驗證各舊頁分支的內容檢查。#493 的 DLDSS-581 另有對照組內容凍結限制。
+
+### 66. 合併閘門錯過空檔、誤判 UNKNOWN，#661 追不上 main（2027-01-01）
+
+- **發生什麼** 00:51 至 12:01 的 20 次合併閘門有 19 次遇到排程鎖。快速合併把 GitHub 的 `mergeable=UNKNOWN` 當成不可合併。#661 每次跟進 main 都遇到產生檔衝突，推送又卡在缺少完整建置成品。
+- **根本原因** 閘門固定在每小時 :51 和 :01 啟動，先同步舊頁 PR 才查鎖，與 hourly、backfill 的持鎖時間重疊。GitHub 需要時間計算可合併性。#661 原流程把內容同步與成品驗證都放在推送前。
+- **現在怎麼擋** MSI 的 `CC18-MergeQueue` 每 10 分鐘找一次空檔，鎖與 Content pipeline 都空才逐張以已審 head 合併，三小時無空檔就告警。`UNKNOWN` 每隔 5 秒重查，最多 4 次。`pr661-resync-v2.mjs` 只接受白名單內的產生檔衝突，機械重算並核對其餘差異與已審內容完全一致。快速檢查通過即可推送，成品驗證通過才解除保留。日後重新同步時，排除產生檔的差異 SHA256 相同即可沿用該次成品驗證。
+- **還缺什麼** 佇列遇到已審 head 或變更檔清單失配會告警，留待複審。上線紀錄見 MSI 的 `cc18-ops/briefs/cj82-merge-queue-20270101-DONE.md`。
 
 ## 怎麼使用這份紀錄
 
