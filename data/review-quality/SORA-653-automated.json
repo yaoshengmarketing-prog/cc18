@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "id": "SORA-653",
-  "checked_at": "2026-12-23T16:27:48.676Z",
-  "review_sha256": "ce60ebaf9cc07f6c8a71119b6c6807ffbc3e265bb98fa494ac8b42d130d42623",
+  "checked_at": "2026-12-31T04:25:28.283Z",
+  "review_sha256": "2f9f2736c86f38406e3d5c02daef37ba8b672363eee6f5c3d831475c46900a77",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
@@ -10,6 +10,7 @@
   "repair_issues": [],
   "notes": [
     "title_lacks_source_core_concept",
+    "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit"
   ],
   "findings": [
@@ -17,6 +18,11 @@
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
       "reason": "COVERAGE_WARNING"
+    },
+    {
+      "code": "sitewide_reused_sentences",
+      "scope": "PASS_WITH_NOTES",
+      "reason": "SITEWIDE_ORIGINALITY_WARNING"
     },
     {
       "code": "missing_creative_reconstruction_audit",
