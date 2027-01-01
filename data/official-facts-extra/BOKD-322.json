@@ -105,11 +105,19 @@
     ],
     "official_release": [
       {
+        "value": "2026-11-11",
+        "source_url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=tkbokd322/",
+        "verified_at": "2026-11-29",
+        "source_grade": "A",
+        "note": "FANZA DVD 商品頁的官方發售日，沿用既有逐筆核對紀錄。"
+      },
+      {
         "value": "2026-11-10",
         "source_url": "https://api.video.dmm.co.jp/graphql",
         "verified_at": "2026-12-07",
         "source_grade": "A",
-        "source_product_url": "https://video.dmm.co.jp/av/content/?id=bokd00322"
+        "source_product_url": "https://video.dmm.co.jp/av/content/?id=bokd00322",
+        "note": "配信商品 API 的發售日期欄；日期口徑待複核，不當作 DVD 發售日或配信開始日。"
       }
     ],
     "editions": [
