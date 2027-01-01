@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "ARSO-26213",
+  "review_sha256": "8585bd0b39eb395f05fef08ed381283b1b9bc82e7fdde73340fca02057671cd5",
+  "selected_thesis": "本作的可辨識之處，是兩位演員各有不同的婚姻處境，卻都以租賃男友作為公開簡介的轉折；想看女性雙人關係設定的讀者，則可比較宮西光的 MFYD-233。",
+  "title_basis": {
+    "performer": "宮西光、葉月真由",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "宮西光",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "213",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "葉月真由",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "宮西光",
+    "presentation_feature": "213",
+    "editorial_judgment": "比較兩位演員在公開簡介中的不同婚姻處境，並以宮西光其他已發布評析區分人物關係題材。",
+    "source_keywords": [
+      "宮西光",
+      "213",
+      "葉月真由",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介分別描述葉月真由與宮西光找上租賃男友的原因。",
+      "supports": "兩段設定具有共同轉折，但婚姻中的困擾不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MFYD-233 的來源簡介以兩位女性演員之間的關係為主。",
+      "supports": "可用人物關係的差異，協助宮西光作品的讀者選片。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次官方資料未讀到日期、各版本片長、導演或系列；FANZA 評價與官方章節表也尚無紀錄。",
+      "supports": "文章分別標示缺項，不推定版本、口碑或影片段落。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的跳舞或名媛俱樂部當成已由簡介證實的情節。",
+    "不把角色的婚姻經歷寫成演員本人的經歷。",
+    "不推定官方發售日、配信開始日、片長、系列順序或觀看品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
