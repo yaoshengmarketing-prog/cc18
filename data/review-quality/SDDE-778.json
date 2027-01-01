@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SDDE-778",
+  "review_sha256": "f97e314c65726a6158d64ff91718309ee00963c2905c58cc976b637fee7b3b4d",
+  "selected_thesis": "本作的公開設定以打賞後遭羞辱、取得遠端控制裝置展開報復；MILK-318 則以肯定主角的伴侶關係為前提。兩者的選片差異在人物關係與衝突起點，不能據文案推論成片品質。",
+  "title_basis": {
+    "performer": "天馬唯、巴光莉、持野蓬",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天馬唯",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "直播洗腦",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "巴光莉",
+        "source_field": "actress"
+      },
+      {
+        "type": "performer",
+        "value": "持野蓬",
+        "source_field": "actress"
+      }
+    ],
+    "primary_theme": "天馬唯",
+    "presentation_feature": "直播洗腦",
+    "editorial_judgment": "以公開簡介中的人物關係起點，區分直播報復設定與同演員的伴侶題材。",
+    "source_keywords": [
+      "天馬唯",
+      "直播洗腦",
+      "巴光莉",
+      "持野蓬"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介記載打賞、當眾羞辱、借債購買遠端控制裝置及報復女主播的設定。",
+      "supports": "本作以報復與控制作為選片時可辨認的衝突起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MILK-318 的來源簡介以全盤肯定主角的女友為企劃前提。",
+      "supports": "同樣由天馬唯演出，兩作可按人物關係起點做具體取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列官方發售日 2027-01-21、官方配信開始日 2026-12-29、配信版片長 145 分鐘。",
+      "supports": "日期須分別標明類型，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方資料列導演小松セブンティーン，系列欄未列；本站已發布評析包含 MILK-318。",
+      "supports": "可列導演與站內同演員比較，但無從指定官方系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定裝置的實際運作方式、影片段落或演出效果。",
+    "不把相近番號或控制題材認定為官方系列、前作或後作。",
+    "不以宣傳文案推論觀看品質或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}

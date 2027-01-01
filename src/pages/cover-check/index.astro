@@ -5,6 +5,7 @@ import CoverCheckLink from '../../components/CoverCheckLink.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import searchIndex from '../../../data/search-index-v1.json';
 import {coverGrade, coverGradeBands, coverSearchValues, getCoverComparison} from '../../lib/cover-check.mjs';
+import {approvedPerformerTitleNames, formatPerformerTitleName} from '../../lib/performer-title-name.mjs';
 
 const people = new Map(searchIndex.performers.map((person) => [person.stable_actor_id, person]));
 const sourceUrls = new Map((await getCollection('reviews', ({data}) => data.status === 'published'))
@@ -16,8 +17,11 @@ const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
     const person = people.get(id);
     return person ? [person] : [];
   });
-  const names = cast.map((person) =>
-    person.display_name_zh_tw ?? person.names?.display_name_zh_tw?.value ?? person.display_name);
+  const names = cast.map((person) => {
+    const approved = approvedPerformerTitleNames(person.stable_actor_id);
+    const primary = approved?.display_name_zh_tw ?? person.display_name_zh_tw ?? person.names?.display_name_zh_tw?.value ?? person.display_name;
+    return primary ? formatPerformerTitleName(primary, approved?.name_ja ?? person.name_ja ?? person.names?.name_ja?.value, Boolean(approved)) : primary;
+  }).filter(Boolean);
   const castNames = [...new Set(names.length ? names : card.performers)];
   const score = comparison.score;
   const conclusion = comparison.conclusion ?? comparison.note.match(/[^。！？]+[。！？]?$/u)?.[0].trim() ?? comparison.note;
@@ -29,10 +33,20 @@ const entries = searchIndex.movies.flatMap(({card, performer_ids}) => {
     grade: coverGrade(score),
     cover: comparison.cover,
     sample: comparison.samples?.[0] ?? comparison.sample,
+    sampleCount: comparison.samples?.length ?? 1,
+    checkedAt: comparison.checked_at,
+    prefix: card.catalog_code.split('-')[0],
+    year: card.date_source === 'official_release' ? card.release_date?.slice(0, 4) ?? '' : '',
     conclusion,
   }];
 }).sort((left, right) => right.score - left.score
   || left.card.catalog_code.localeCompare(right.card.catalog_code, 'en'));
+
+const lastChecked = entries.reduce((latest, entry) => entry.checkedAt > latest ? entry.checkedAt : latest, '');
+const years = [...new Set(entries.map(({year}) => year).filter(Boolean))].sort().reverse();
+const prefixCounts = new Map<string, number>();
+for (const {prefix} of entries) prefixCounts.set(prefix, (prefixCounts.get(prefix) ?? 0) + 1);
+const prefixes = [...prefixCounts].sort(([left], [right]) => left.localeCompare(right, 'en'));
 
 const title = '封面還原度總覽｜封面殺手榜與封面詐欺實測';
 const heading = '封面還原度總覽・封面殺手榜與封面詐欺實測';
@@ -52,6 +66,9 @@ const structuredData = {
     <header class="cover-check-intro">
       <h1 id="cover-check-heading">{heading}</h1>
       <p>封面上的臉蛋漂亮，片內畫面還像本人嗎？從五官和膚質下手，看封面修了多少。</p>
+      <p>累計 {entries.length} 部
+        {lastChecked && <> · 最後更新 <time datetime={lastChecked}>{lastChecked}</time>（含既有評語更新）</>}
+      </p>
     </header>
 
     <section class="cover-check-criteria" aria-labelledby="cover-check-criteria">
@@ -78,6 +95,18 @@ const structuredData = {
           {coverGradeBands.map(({label}) => <option value={label}>{label}</option>)}
         </select>
       </label>
+      <label>番號開頭
+        <select id="cover-prefix" disabled>
+          <option value="">所有番號開頭</option>
+          {prefixes.map(([prefix, total]) => <option value={prefix}>{prefix}（{total} 部）</option>)}
+        </select>
+      </label>
+      <label>發售年份
+        <select id="cover-year" disabled>
+          <option value="">所有年份</option>
+          {years.map((year) => <option value={year}>{year}</option>)}
+        </select>
+      </label>
       <label>還原度排序
         <select id="cover-sort" disabled>
           <option value="desc">高還原榜（還原度由高到低）</option>
@@ -88,12 +117,13 @@ const structuredData = {
 
     <p id="cover-count" role="status">{entries.length} 部作品</p>
     <ul class="cover-check-grid" id="cover-list">
-      {entries.map(({card, castNames, searchValues, score, grade, cover, sample, conclusion}) => (
-        <li class="cover-check-card" data-score={score} data-grade={grade ?? ''} data-names={searchValues.join('|')}>
+      {entries.map(({card, castNames, searchValues, score, grade, cover, sample, sampleCount, prefix, year, conclusion}) => (
+        <li class="cover-check-card" data-score={score} data-grade={grade ?? ''} data-prefix={prefix} data-year={year} data-names={searchValues.join('|')}>
           <div class="cover-check-card-heading">
             <div>
               <h2><a href={`${card.href}#cover-comparison-title`}>{card.catalog_code}</a></h2>
               <p>{castNames.length ? castNames.join('、') : '演員未收錄'}</p>
+              {year && <p>發售年份 {year}</p>}
             </div>
               <p class="cover-check-rating" data-grade={grade}>
                 <strong>{score}%</strong><span>{grade}</span>
@@ -106,7 +136,7 @@ const structuredData = {
             </figure>
             <figure>
               <img src={sample} alt={`${card.catalog_code} 片內劇照`} loading="lazy" width="360" height="240" />
-              <figcaption>片內劇照</figcaption>
+              <figcaption>片內劇照 · 共 {sampleCount} 張</figcaption>
             </figure>
           </div>
           <p class="cover-check-conclusion">{conclusion}</p>
@@ -171,7 +201,7 @@ const structuredData = {
   }
   .cover-check-filters {
     display: grid;
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(13.5rem, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
     gap: .75rem 1rem;
   }
   .cover-check-filters label {
@@ -279,10 +309,12 @@ const structuredData = {
   const list = document.querySelector<HTMLUListElement>('#cover-list');
   const query = document.querySelector<HTMLInputElement>('#cover-query');
   const grade = document.querySelector<HTMLSelectElement>('#cover-grade');
+  const prefix = document.querySelector<HTMLSelectElement>('#cover-prefix');
+  const year = document.querySelector<HTMLSelectElement>('#cover-year');
   const sort = document.querySelector<HTMLSelectElement>('#cover-sort');
   const count = document.querySelector<HTMLElement>('#cover-count');
 
-  if (quickSort && list && query && grade && sort && count) {
+  if (quickSort && list && query && grade && prefix && year && sort && count) {
     const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.cover-check-card'));
     const ordered = (direction: string) => [...cards].sort((left, right) => {
       const delta = Number(left.dataset.score) - Number(right.dataset.score);
@@ -295,14 +327,16 @@ const structuredData = {
       for (const card of cards) {
         const matchesName = !term || card.dataset.names?.split('|').some((name) => name.includes(term));
         const matchesGrade = !grade.value || card.dataset.grade === grade.value;
-        card.hidden = !(matchesName && matchesGrade);
+        const matchesPrefix = !prefix.value || card.dataset.prefix === prefix.value;
+        const matchesYear = !year.value || card.dataset.year === year.value;
+        card.hidden = !(matchesName && matchesGrade && matchesPrefix && matchesYear);
         if (!card.hidden) matching++;
       }
       count.textContent = matching ? `${matching} 部作品` : '找不到符合的作品。';
     };
 
     query.addEventListener('input', filter);
-    grade.addEventListener('change', filter);
+    for (const control of [grade, prefix, year]) control.addEventListener('change', filter);
     const applySort = (direction: string) => {
       sort.value = direction;
       quickSort.setAttribute('aria-pressed', String(direction === 'asc'));
@@ -312,6 +346,6 @@ const structuredData = {
     sort.addEventListener('change', () => applySort(sort.value));
     quickSort.addEventListener('click', () => applySort(sort.value === 'asc' ? 'desc' : 'asc'));
     applySort(sort.value);
-    for (const control of [query, grade, sort, quickSort]) control.disabled = false;
+    for (const control of [query, grade, prefix, year, sort, quickSort]) control.disabled = false;
   }
 </script>

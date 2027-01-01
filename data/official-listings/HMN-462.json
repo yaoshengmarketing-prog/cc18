@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "id": "HMN-462",
+  "checked_at": "2026-12-31",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "本中",
+    "source_url": "https://honnaka.jp/works/detail/HMN462",
+    "checked_at": "2026-12-31",
+    "also_confirmed_via": "https://api.video.dmm.co.jp/graphql"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=hmn00462",
+      "checked_at": "2026-12-31",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本中 官方作品頁",
+      "url": "https://honnaka.jp/works/detail/HMN462",
+      "checked_at": "2026-12-31",
+      "opened": true
+    },
+    {
+      "label": "本中 官方女優頁",
+      "url": "https://honnaka.jp/actress/detail/814676",
+      "checked_at": "2026-12-31",
+      "opened": true
+    },
+    {
+      "label": "FANZA DVD 商品頁",
+      "url": "https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=hmn462/",
+      "checked_at": "2026-12-31",
+      "opened": false,
+      "listed_on": "https://honnaka.jp/works/detail/HMN462",
+      "note": "網址取自片商官方作品頁的購買連結；若本機無法開啟該頁，只保留官網提供的網址，不另引用該頁其他欄位。"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=dLeNw5GKSf4&cat=19",
+      "checked_at": "2026-12-31",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-31"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-31"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "DLDSS-449",
+      "title": "從日常照顧到雨天來訪，這部怎麼選",
+      "path": "/works/dldss-449/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "DLDSS-456",
+      "title": "從店內偶遇到職場保密，這部怎麼選",
+      "path": "/works/dldss-456/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "DOGG-004",
+      "title": "緊縛關係設定與精選輯，該怎麼選",
+      "path": "/works/dogg-004/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "DSOD-156",
+      "title": "從女友的母親到隱瞞女兒：這部怎麼選",
+      "path": "/works/dsod-156/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "EBWH-349",
+      "title": "末班車相遇，與職場保密題材怎麼選",
+      "path": "/works/ebwh-349/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "JUQ-494",
+      "title": "深吻主軸與關係劇情，該怎麼選",
+      "path": "/works/juq-494/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "JUR-111",
+      "title": "婚事將近，身分疑雲從兩人之間延伸到家族",
+      "path": "/works/jur-111/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MUCD-372",
+      "title": "從精選輯與單人設定的差別選片",
+      "path": "/works/mucd-372/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "SDMU-970",
+      "title": "從約見前提看小花暖作品怎麼選",
+      "path": "/works/sdmu-970/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "WO-009",
+      "title": "從拜師到家人面前的預演，這部怎麼選",
+      "path": "/works/wo-009/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-31"
+  }
+}
