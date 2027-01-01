@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "SONE-855",
+  "review_sha256": "8801396b07f679e247c6894bfd257d9fa42236cc7a7acaac314f6730bd56be0a",
+  "selected_thesis": "本作的公開設定維持主人下令、女僕同意的主從位置；SNOS-301 則讓女僕主動改變這個位置。想按人物關係選片，這項差異比共同的女僕題材更有用。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "以女僕是否改變主從位置為比較軸，說明本作與淺野心站內其他作品的選片差異。",
+    "source_keywords": [
+      "淺野心",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介維持主人下令、女僕服從的設定。",
+      "supports": "本作適合偏好固定主從位置的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源簡介寫女僕決定改變原本的主從位置。",
+      "supports": "兩部同演員女僕題材可依關係走向區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料記錄了不同版本的日期及片長。",
+      "supports": "發售、配信與來源檔日期應分列；實體版與配信版片長應按版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳設定寫成實際畫面、台詞或演出評價。",
+    "未從片長差異推論刪增了哪些內容。",
+    "未把同演員或相近題材推定為官方系列或前後作。",
+    "未引用未開啟的 DVD 商品頁欄位，也未編造 FANZA 評價或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
