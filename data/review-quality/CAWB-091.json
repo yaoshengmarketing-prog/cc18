@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-091",
+  "review_sha256": "48b06f70d3d8072f5ede9e3f7c88af81ef509572132c7325218d303c8ab269c0",
+  "selected_thesis": "本作公開簡介以完成劍道目標後主動尋找新生活為起點；相關作品 CAWB-088 則以受傷改變舞蹈道路為轉折。讀者可依偏好的出道動機選片，不能由文案推論成片表現。",
+  "title_basis": {
+    "performer": "天音うる",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "天音うる",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "kawaii*新人デビュ",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "kawaii*新人デビュ→",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "天音うる",
+    "presentation_feature": "kawaii*新人デビュ",
+    "editorial_judgment": "用劍道目標完成與舞蹈道路因傷改變的差別，幫讀者辨認兩種新人出道敘事。",
+    "source_keywords": [
+      "天音うる",
+      "kawaii*新人デビュ",
+      "kawaii*新人デビュ→",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述劍道目標完成後，人物決定轉向新的生活經驗。",
+      "supports": "本作的選片線索是主動轉換方向的出道設定，不宜把宣傳敘事當成已核實的人生經歷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-088 的已提供來源快照描述舞蹈道路受傷中斷，之後成為主題樂園表演者。",
+      "supports": "兩部作品雖都使用專長背景與新人出道敘事，轉折原因不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁與 FANZA 已核對資料分別記錄發售及配信資料。",
+      "supports": "日期與片長應按類型和版本分列，不能互相覆蓋。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作核准的中文主名。",
+    "未把公開簡介描述的經歷當成已獨立核實的人物傳記。",
+    "未推定兩部作品在官方系列中的前後順序，也未推論影片內容、表現或口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
