@@ -1,20 +1,32 @@
 {
   "schema_version": 2,
   "id": "PPPE-447",
-  "checked_at": "2026-12-03T10:06:49.141Z",
-  "review_sha256": "71fd353ed630c5b42f67895d6dbd9e5c3b5d98b15d710c5a41b6ad73e6320569",
+  "checked_at": "2027-01-01T02:23:02.026Z",
+  "review_sha256": "5032cc4c2a30f2b01b2ce22c286386926d1a9f49eec01aef2fbccdf0e3ccfdbb",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_machine_voice",
     "title_lacks_source_core_concept",
     "sitewide_reused_sentences",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals"
   ],
   "findings": [
+    {
+      "code": "formulaic_machine_voice",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 2,
+      "locations": [
+        {
+          "paragraph": 4,
+          "excerpt": "這裡的關鍵不是單看婚姻或債務標籤，而是丈夫的借款決定讓妻子承擔後果：故事起點已包含權力失衡，並非雙方平等協商的關係。適合想從三人之間的責任與控制關係判斷題材界線，且能接受非自願設定的讀者；若希望人物互動以自主選擇為前提，或想避開債主介入婚姻的情節，這部作品便不合適。官方章節表尚無"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
