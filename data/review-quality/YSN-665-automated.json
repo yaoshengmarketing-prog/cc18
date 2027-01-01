@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "id": "YSN-665",
+  "checked_at": "2026-12-29T18:02:51.858Z",
+  "review_sha256": "00eed17d89622cf9736b3c6f4737684180b210e86c3a678b7ffe17d443429295",
+  "status": "PASS_WITH_NOTES",
+  "passed": true,
+  "publishable": true,
+  "issues": [],
+  "repair_issues": [],
+  "notes": [
+    "missing_creative_reconstruction_audit"
+  ],
+  "findings": [
+    {
+      "code": "missing_creative_reconstruction_audit",
+      "scope": "PASS_WITH_NOTES"
+    }
+  ],
+  "metrics": {
+    "sections": 8,
+    "evidence_items": 3,
+    "distinct_video_windows": 0,
+    "repeated_sentence_groups": 0,
+    "search_questions": 3,
+    "recommendations": 1
+  }
+}

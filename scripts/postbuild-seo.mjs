@@ -54,13 +54,15 @@ const sameOrderedValues = (actual, expected) => (
 );
 
 function validateVisiblePerformerAliases($, person, performer, expected) {
-  const line = $('.performer-pilot-aliases');
+  const supplement = performer.encyclopedia?.preserve_profile === true;
+  const heading = supplement ? $('article.encyclopedia header h2').first() : $('h1');
+  const line = supplement ? $('article.encyclopedia .performer-pilot-aliases') : $('.performer-pilot-aliases');
   const matches = expected.length
-    ? line.length === 1 && $('h1').nextAll().not('[data-performer-name-intro]').first().is(line) && line.text() === `又譯／常見寫法：${expected.join('、')}`
+    ? line.length === 1 && heading.nextAll().not('[data-performer-name-intro]').first().is(line) && line.text() === `又譯／常見寫法：${expected.join('、')}`
     : line.length === 0 && !Object.hasOwn(person, 'alternateName');
   if (!matches || (expected.length && !Array.isArray(person.alternateName))
     || !sameOrderedValues(asNameArray(person.alternateName), expected)) {
-    throw new Error(`${performer.stable_performer_id}: Person alternateName must match the visible alias line after H1`);
+    throw new Error(`${performer.stable_performer_id}: Person alternateName must match the visible alias line after the profile or encyclopedia heading`);
   }
 }
 
@@ -154,7 +156,7 @@ export function validatePerformerPageHtml({performer, html, file = performer.hre
 
   const titleName = performerPageTitleName(performer, japaneseName);
   const expectedAliases = performerPageAliases(performer, titleName, romaji);
-  const title = performer.encyclopedia
+  const title = performer.encyclopedia && !performer.encyclopedia.preserve_profile
     ? `${titleName ?? performer.primary_display_name}作品年表與人物資料`
     : `${titleName ?? performer.metadata_identity_label}作品與人物資料`;
   const expectedTitle = formatPageTitle(title);

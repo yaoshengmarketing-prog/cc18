@@ -84,8 +84,9 @@ export async function getStaticPaths() {
       performer: leadId ? peopleById.get(leadId) : undefined,
       japaneseName: leadId ? namesById.get(leadId)?.name_ja?.value : undefined,
     });
-    const overlappingNames = titlePerformer ? [...knownPerformerNames]
-      .filter((name) => name !== titlePerformer.name && name.includes(titlePerformer.name)) : [];
+    const titleNames = [titlePerformer?.name, titlePerformer?.fallback?.name].filter((name) => name !== undefined);
+    const overlappingNames = titleNames.length > 0 ? [...knownPerformerNames]
+      .filter((name) => titleNames.some((candidate) => name !== candidate && name.includes(candidate))) : [];
     return {
       params: {id: review.data.id.toLowerCase()},
       props: {

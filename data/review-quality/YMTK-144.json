@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "YMTK-144",
+  "review_sha256": "16e016635a8e0f5a4b4cd02e01314adecdcfacba3a6feb4de9a48bc30cb0c16b",
+  "selected_thesis": "「02」目前不能作為官方系列順序的證據；選片時更可靠的線索，是來源簡介寫明的人妻關係、男方的感情與第三者安排。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "description"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "比較標題、標籤與簡介各能回答什麼：制服角色扮演說明一項設定，人物關係才是這部作品較具體的選片線索。",
+    "source_keywords": [
+      "獨家",
+      "角色扮演",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫明人妻角色、男方的感情與第三者安排",
+      "supports": "可據此說明故事前提及適合的人物關係題材讀者",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標題含「02」，官方系列欄未列",
+      "supports": "不能僅憑標題數字指定官方系列順序或前後作",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開資料列配信開始日為 2026 年 9 月 27 日，配信版片長為 52 分鐘",
+      "supports": "可分別標示配信日期與配信版本資料",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的「多惠」或 FANZA 商品名「たえ」認定為演員姓名。",
+    "未將「02」認定為官方系列集數，也未指定前作或後作。",
+    "未推論第三者安排如何發展，或宣傳設定在影片中的呈現品質。",
+    "未補寫導演、官方發售日、評價、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}

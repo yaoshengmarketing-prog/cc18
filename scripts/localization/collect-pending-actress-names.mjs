@@ -1,7 +1,7 @@
 import {readFile, rename, rm, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
-import {isChineseName} from '../../src/lib/performer-title-name.mjs';
+import {buildApprovedPerformerTitleNames, isChineseName} from '../../src/lib/performer-title-name.mjs';
 
 const root = new URL('../../', import.meta.url);
 const readJson = async (rootDir, path) => JSON.parse(await readFile(new URL(path, rootDir), 'utf8'));
@@ -18,6 +18,7 @@ function yearsBefore(date, years) {
 
 export function collectPendingActressNames(localization, index, pending) {
   const known = new Map(localization.performers.map((person) => [person.source_actor_id, person]));
+  const approvedNames = buildApprovedPerformerTitleNames(localization);
   const pendingIds = new Set(pending.stable_actor_ids);
   const latestLeadDate = new Map();
   let asOf = '';
@@ -35,13 +36,14 @@ export function collectPendingActressNames(localization, index, pending) {
     const id = person.stable_actor_id;
     const primary = cleanName(person.display_name);
     const entry = known.get(id);
-    const japanese = cleanName(person.names?.name_ja?.value) ?? cleanName(entry?.name_ja);
-    const chinese = cleanName(entry?.display_name_zh_tw) ?? cleanName(person.names?.display_name_zh_tw?.value);
+    const approved = approvedNames.get(id);
+    const japanese = cleanName(approved?.name_ja) ?? cleanName(person.names?.name_ja?.value) ?? cleanName(entry?.name_ja);
+    const chinese = cleanName(approved?.display_name_zh_tw) ?? cleanName(entry?.display_name_zh_tw) ?? cleanName(person.names?.display_name_zh_tw?.value);
     const chinesePrimary = Boolean(primary && isChineseName(primary));
     const reasons = [
-      !entry && 'missing_localization_record',
+      !entry && !approved && 'missing_localization_record',
       !japanese && 'missing_japanese_name',
-      !chinesePrimary && 'primary_name_not_chinese',
+      !chinesePrimary && !cleanName(approved?.display_name_zh_tw) && 'primary_name_not_chinese',
       pendingIds.has(id) && 'pending_title_name_review',
     ].filter(Boolean);
     if (!reasons.length) continue;
@@ -85,9 +87,10 @@ export async function writePendingActressNames(rootDir = root) {
       await rm(temporary, {force: true});
     }
   }
-  console.log(`待補女優姓名：${result.performers.length} 筆（${next === current ? '內容相同' : '已更新'}）`);
+  return {count: result.performers.length, changed: next !== current};
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  await writePendingActressNames();
+  const {count, changed} = await writePendingActressNames();
+  console.log(`待補女優姓名：${count} 筆（${changed ? '已更新' : '內容相同'}）`);
 }

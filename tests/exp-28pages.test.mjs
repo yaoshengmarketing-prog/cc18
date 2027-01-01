@@ -4,6 +4,7 @@ import {existsSync, readFileSync} from 'node:fs';
 import test from 'node:test';
 import {performerExperimentTimeline, preferredReleaseDate, workExperimentStats} from '../src/lib/exp-28pages.mjs';
 import {controlWorkIds} from '../src/lib/control-group.mjs';
+import {isProtectedEncyclopediaSupplement, validatePerformerEncyclopedia} from '../src/lib/performer-encyclopedia.mjs';
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
 
 const experiment = JSON.parse(readFileSync(new URL('../data/experiments/exp-28pages-20261213.json', import.meta.url), 'utf8'));
@@ -36,6 +37,12 @@ test('experiment controls keep their page data and never receive treatment', () 
   for (const [route, files] of Object.entries(experiment.controls)) {
     for (const [path, expected] of Object.entries(files)) {
       const url = new URL(path, root);
+      if (expected === null && path.startsWith('data/performer-encyclopedia/') && existsSync(url)) {
+        const record = validatePerformerEncyclopedia(JSON.parse(readFileSync(url, 'utf8')));
+        assert.equal(route, `/actresses/${record.route_segment}/`);
+        assert.ok(isProtectedEncyclopediaSupplement(record), route + ' control received a visible encyclopedia');
+        continue;
+      }
       const hash = existsSync(url) ? createHash('sha256').update(readFileSync(url, 'utf8').replace(/\r\n/gu, '\n')).digest('hex') : null;
       assert.equal(hash, expected, route + ' control content changed at ' + path);
     }

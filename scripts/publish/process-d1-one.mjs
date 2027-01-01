@@ -12,6 +12,7 @@ import {createCleanWorktree, removeCleanWorktree} from '../canary/isolation.mjs'
 import {classifyValidationFailure, publishFailureDisposition, PUBLISH_FAILURE_RESULT, WORK_FAILURE_PREFIX} from './lib/work-failure.mjs';
 import {holdPublishForRepair} from './lib/hold-publish-for-repair.mjs';
 import {publishCommitDate, writePublishLastmod, WORK_LASTMOD_PATH} from './lib/publish-lastmod.mjs';
+import {syncVerifiedCoverRatings, VERIFIED_COVER_PATH} from './lib/verified-cover-ratings.mjs';
 
 const requestedMovieId = process.argv[2]?.trim().toUpperCase() ?? null;
 if (requestedMovieId && !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/.test(requestedMovieId)) throw new Error('Usage: npm run publish:d1:process-one -- [MOVIE-ID]');
@@ -93,11 +94,12 @@ const run = async (command, args, env = {}) => {
   }
   throw error;
 };
-const capture = (args) => {
+const captureGitOutput = (args) => {
   const result = spawnSync('git', args, {cwd: root, encoding: 'utf8'});
   if (result.status !== 0) throw Object.assign(new Error(result.stderr || `git ${args.join(' ')} failed`), {code: 'PUBLISH_GIT_FAILED'});
-  return result.stdout.trim();
+  return result.stdout;
 };
+const capture = (args) => captureGitOutput(args).trim();
 const changedPaths = () => ({
   trackedPaths: [...new Set([
     ...capture(['diff', '--name-only']).split(/\r?\n/),
@@ -123,6 +125,12 @@ try {
   }
   if (!quality.approved_for_publish || quality.review_sha256 !== sha256(review)) {
     throw Object.assign(new Error(`${movieId}: quality approval or content hash is stale`), {code: 'PUBLISH_VALIDATION_FAILED', workFailure: {code: 'STALE_APPROVAL', message: 'Quality approval or content hash is stale'}});
+  }
+  const addedCoverIds = syncVerifiedCoverRatings({
+    root, baseline: captureGitOutput(['show', 'HEAD:' + VERIFIED_COVER_PATH]), records: registry.records,
+  });
+  if (addedCoverIds.length > 0) {
+    console.log(JSON.stringify({event: 'cover_ratings_appended', movie_ids: addedCoverIds}));
   }
   await run(process.execPath, [resolve(root, 'scripts/validate-registry.mjs')]);
   await run(process.execPath, [resolve(root, 'scripts/validate-content.mjs')]);
@@ -150,7 +158,7 @@ try {
 
   let publicationChanges;
   try {
-    publicationChanges = selectPublishChanges({...changedPaths(), movieId});
+    publicationChanges = selectPublishChanges({...changedPaths(), movieId, syncedCoverRatings: addedCoverIds.length > 0});
   } catch (error) {
     throw Object.assign(error, {code: 'PUBLISH_DIRTY_WORKTREE'});
   }

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DSAM-007",
+  "review_sha256": "357478e95dafa1526f69b804b4eae9ef6f15c59c9b1ffe184ebd3529c5fa5613",
+  "selected_thesis": "本作可確認的選片線索是新人角色扮演者參與首次個人拍攝；來源標籤的範圍比簡介更廣，不能據此確認每種多人安排。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "素人AVコスプレイヤー",
+        "source_field": "series"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人AVコスプレイヤー",
+    "presentation_feature": "角色扮演",
+    "editorial_judgment": "把首次個人拍攝的公開設定，與範圍較廣的多人標籤分開閱讀。",
+    "source_keywords": [
+      "素人AVコスプレイヤー",
+      "角色扮演",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與簡介記錄新人角色扮演者的首次個人拍攝。",
+      "supports": "支持以拍攝會設定作為本作的主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介提到三人互動，來源標籤另含四人分類；官方章節表尚無紀錄。",
+      "supports": "支持提醒讀者不要由標籤推定具體安排或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料分別記錄官方發售日、配信開始日與配信版片長。",
+      "supports": "支持將日期類型及片長版本分開說明。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、經歷及官方社群帳號尚無紀錄，未從來源標題補寫人物身分。",
+    "未把來源的四人標籤寫成已確認的影片段落。",
+    "未推定前後作、影片品質、觀眾口碑或觀看細節。",
+    "官方封面與同版本樣品圖的對照資料尚無紀錄，未評斷封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

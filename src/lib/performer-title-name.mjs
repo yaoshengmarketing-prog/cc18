@@ -1,6 +1,19 @@
 import evidence from '../../data/localization/performer-name-evidence.json' with {type: 'json'};
+import localization from '../../data/localization/performers-zh-tw.json' with {type: 'json'};
 import pending from '../../data/localization/performer-title-name-pending.json' with {type: 'json'};
 import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
+
+export function buildApprovedPerformerTitleNames(records) {
+  // The protected experiment snapshots track the original performer records.
+  const names = new Map(Object.entries(records.approved_names_for_protected_performers ?? {}));
+  for (const {source_actor_id: id, approved_names: approved} of records.performers) {
+    if (approved) names.set(id, approved);
+  }
+  return names;
+}
+
+const approvedNamesById = buildApprovedPerformerTitleNames(localization);
+export const approvedPerformerTitleNames = (id) => approvedNamesById.get(id);
 
 const pendingIds = new Set(pending.stable_actor_ids);
 const withoutSpace = (name) => name.replace(/\s/gu, '');
@@ -16,8 +29,8 @@ export function formatPerformerTitleName(primaryName, japaneseName = null, appro
     : primaryName;
 }
 
-export function canFormatPerformerTitleName(performer) {
-  const {stable_performer_id: id, index_decision: index, primary_display_name: name} = performer;
+export function canFormatPerformerTitleName(performer, name = performer.primary_display_name) {
+  const {stable_performer_id: id, index_decision: index} = performer;
   return index === 'INDEX_READY' && !pendingIds.has(id) && isChineseName(name);
 }
 
@@ -33,8 +46,10 @@ export function performerPageTitleName(performer, japaneseName = null) {
   const decision = performerTitleDecision(id);
   if (decision?.preserve_title || pendingIds.has(id)) return undefined;
   if (decision?.primary) return formatPerformerTitleName(decision.primary, decision.japanese, true);
-  if (!isChineseName(name)) return undefined;
-  const titleName = formatPerformerTitleName(name, japaneseName);
+  const approved = approvedPerformerTitleNames(id);
+  const primary = approved?.display_name_zh_tw ?? name;
+  if (!isChineseName(primary)) return undefined;
+  const titleName = formatPerformerTitleName(primary, approved?.name_ja ?? japaneseName);
   // The existing metadata label disambiguates names shared by multiple actor IDs.
   return titleName === name && performer.metadata_identity_label !== undefined && performer.metadata_identity_label !== name
     ? undefined
@@ -50,15 +65,23 @@ export function performerTitleDecision(id) {
 /** @param {string | null} [romaji] */
 export function performerPageAliases(performer, titleName, romaji = null) {
   const existing = performer.schema_alternate_names;
-  const decision = titleName && performerTitleDecision(performer.stable_performer_id);
-  if (!decision?.primary) return existing;
+  const id = performer.stable_performer_id;
+  const decision = titleName && performerTitleDecision(id);
+  const approved = titleName && approvedPerformerTitleNames(id);
+  if (!decision?.primary && !approved) return existing;
   const normalize = (name) => withoutSpace(name.normalize('NFKC')).toLowerCase();
-  const seen = new Set([normalize(performer.primary_display_name), ...(decision.excluded_aliases ?? []).map(normalize)]);
-  return [...(decision.aliases ?? []), decision.japanese, romaji, ...existing].filter((name) => {
+  const seen = new Set([normalize(performer.primary_display_name), ...(decision?.excluded_aliases ?? []).map(normalize)]);
+  if (!decision?.primary) existing.forEach((name) => seen.add(normalize(name)));
+  const aliases = decision?.primary
+    ? [...(decision.aliases ?? []), decision.japanese, romaji, ...existing]
+    : [approved.display_name_zh_tw, approved.name_ja, romaji,
+      ...approved.aliases.filter(({search_only}) => !search_only).map(({name}) => name)];
+  const unique = aliases.filter((name) => {
     if (!name) return false;
     const key = normalize(name);
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
   });
+  return decision?.primary ? unique : [...existing, ...unique];
 }

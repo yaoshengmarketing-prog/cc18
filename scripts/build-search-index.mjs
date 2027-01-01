@@ -8,7 +8,7 @@ import {searchableAliasNames} from '../src/lib/catalog-search.mjs';
 import {parsePerformerStableId, performerRouteSegment} from '../src/lib/performer-url.mjs';
 import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerformerDisplayRecord} from '../src/lib/performer-localization-policy.mjs';
 import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
-import {additionalPerformerSearchNames, approvedPerformerNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
+import {additionalPerformerSearchNames, approvedPerformerNames, mergeApprovedProfileNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
 import {
   validateCanonicalMovieIdentity,
@@ -185,7 +185,8 @@ export async function buildSearchIndex() {
 
   const officialFacts = await Promise.all(authorityBindings.map(({entry}) =>
     readOptionalJson(`data/official-facts/${entry.catalog_code}.json`)));
-  const encyclopediaById = new Map(encyclopedias.map((record) => [record.stable_performer_id, record]));
+  const encyclopediaById = new Map(encyclopedias.filter((record) => !record.preserve_profile)
+    .map((record) => [record.stable_performer_id, record]));
   const namesByActor = new Map([...localizedById].map(([id, localized]) => [
     id, [localized.name_ja, ...(localized.aliases ?? []).filter(({type}) => type === 'OFFICIAL_JA_NAME').map(({name}) => name)],
   ]));
@@ -239,6 +240,10 @@ export async function buildSearchIndex() {
         if (legacyNames.length) current.sourced_search_names = legacyNames;
         const decision = nameEvidence[stableActorId]?.title_decision;
         if (decision?.primary) current.profile_names = approvedPerformerNames(current.names, decision, stableActorId);
+        const approvedProfile = nameEvidence[stableActorId]?.approved_profile_names;
+        if (approvedProfile && !decision?.preserve_title) {
+          current.profile_names = mergeApprovedProfileNames(current.profile_names ?? current.names, approvedProfile, decision);
+        }
         const additional = [
           ...additionalPerformerSearchNames(current.names),
           ...(current.profile_names ? additionalPerformerSearchNames(current.profile_names) : []),

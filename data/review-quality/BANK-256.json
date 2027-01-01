@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "BANK-256",
+  "review_sha256": "01f8bebad15aca77a4ee3a03d8ccc3380e2b74b23c1943bc7f1780dda7172e35",
+  "selected_thesis": "本作來源簡介以親屬探訪溫泉旅館及不對等的服從關係為核心；BANK-249 的來源設定則是交易關係。兩者的選片差別在人物關係，而非共同的溫泉場景。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "惡作劇溫泉旅行",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "惡作劇溫泉旅行",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "比較同系列來源快照中的人物關係，並分清官方版本資料與本站來源紀錄。",
+    "source_keywords": [
+      "惡作劇溫泉旅行",
+      "美少女設定",
+      "學生設定",
+      "溫泉場景"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介設定",
+      "supports": "本作以隨母親探訪叔叔經營的溫泉旅館為起點，文案描述姪女難以拒絕叔叔的要求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同系列對照",
+      "supports": "提供的 BANK-249 來源快照以溫泉旅行中的交易關係為設定，與本作的親屬探訪關係不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方版本與日期",
+      "supports": "已核對的 FANZA 資料列官方發售日及配信開始日均為 2026 年 12 月 25 日，配信版片長為 185 分鐘。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方署名",
+      "supports": "已核對資料列導演竹ちゃん、官方系列イタズラ温泉旅行及片商ま○こ銀行；演員署名尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源文案中的服從敘述寫成已觀看的演出情況。",
+    "未憑番號或共同系列分類指定前作、後作。",
+    "未推測演員姓名、年齡、影片章節、評價或實體版本片長。",
+    "未將 BANK-249 寫成本站已發布評析。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-28T16:00:00.000Z"
+}

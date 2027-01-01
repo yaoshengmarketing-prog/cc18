@@ -1,6 +1,7 @@
 import experiment from '../../data/experiments/exp-28pages-20261213.json' with {type: 'json'};
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
 import {hiddenReasonForWork} from './work-public-profile.mjs';
 
@@ -17,14 +18,16 @@ export const editorialPanelPerformerEligible = (performer) =>
 
 export function quickCastInfo({cast, peopleById, publicProfiles, code, maker, factsFor}) {
   if (!editorialPanelWorkEligible(code)) return [];
+  const protectedWork = batchThreeProtectedPaths.has('/works/' + code.toLowerCase() + '/');
   return cast.flatMap(({stable_performer_id: id}) => {
     const person = peopleById.get(id);
     if (!person) return [];
     const profile = person.profile;
+    const encyclopedia = protectedWork && person.encyclopedia?.preserve_profile ? null : person.encyclopedia;
     const publicRows = publicProfiles.get(person.route_segment)?.rows ?? [];
     const publicName = (field) => publicRows.find(({key}) => key === field)?.items[0]?.text;
-    const japanese = person.name_ja ?? profile?.name_ja ?? person.encyclopedia?.identity.name_ja ?? publicName('name_ja');
-    const romaji = profile?.name_romaji ?? person.encyclopedia?.identity.romaji ?? publicName('name_romaji');
+    const japanese = person.name_ja ?? profile?.name_ja ?? encyclopedia?.identity.name_ja ?? publicName('name_ja');
+    const romaji = profile?.name_romaji ?? encyclopedia?.identity.romaji ?? publicName('name_romaji');
     const aliases = (person.searchable_aliases ?? [])
       .filter(({type, verification_status}) => type === 'VERIFIED_TW_MARKET_NAME' && verification_status === 'VERIFIED_TW_MARKET')
       .map(({name}) => name);

@@ -77,6 +77,34 @@ export function approvedPerformerNames(names, decision, actorId) {
     name_romaji: decidedRomaji, aliases: [...aliases.values()], former_spellings: formerSpellings};
 }
 
+export function mergeApprovedProfileNames(names, evidence, decision) {
+  const profile = {...names, former_spellings: [...(names.former_spellings ?? [])]};
+  const excluded = new Set([...(decision?.excluded_aliases ?? []), ...(decision?.search_only ?? [])].map(normalize));
+  for (const key of ['display_name_zh_tw', 'name_ja']) {
+    const fact = sourcedName(evidence[key]);
+    const existing = names[key];
+    if (!fact || normalize(existing?.value) === normalize(fact.value)) continue;
+    if (existing) profile.former_spellings.push(existing);
+    profile[key] = fact;
+  }
+  for (const key of ['name_kana', 'name_romaji']) {
+    profile[key] ??= sourcedName(evidence[key]);
+  }
+  const represented = new Set([
+    profile.display_name_zh_tw, profile.name_ja, profile.name_kana, profile.name_romaji,
+    ...profile.former_spellings, ...names.aliases,
+  ].filter(Boolean).map(({value}) => normalize(value)));
+  const newAliases = (evidence.aliases ?? []).map(sourcedName).filter((fact) => {
+    if (!fact) return false;
+    const name = normalize(fact.value);
+    if (excluded.has(name) || represented.has(name)) return false;
+    represented.add(name);
+    return true;
+  });
+  profile.aliases = [...names.aliases, ...newAliases];
+  return profile;
+}
+
 export function additionalPerformerSearchNames(names) {
   const reverseName = (name) => {
     const parts = name.split(/\s+/u);
