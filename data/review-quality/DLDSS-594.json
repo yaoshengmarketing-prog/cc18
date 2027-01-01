@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-594",
+  "review_sha256": "3eab299acdd19725403f06cd8e9bfa27d852328afd1b29984d3c730bf7eaca18",
+  "selected_thesis": "本作的辨識點是以在職藥劑師、婚育後重返職場及夫妻關係冷淡串起出道動機；同系列關聯作品 DLDSS-528 則從前秘書的職涯與母親身分切入。兩者可按想讀的背景設定選擇，不能由文案推論成片品質。",
+  "title_basis": {
+    "performer": "芳野ゆづき",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "芳野ゆづき",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "dahlia出道",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "紀錄片形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "芳野ゆづき",
+    "presentation_feature": "dahlia出道",
+    "editorial_judgment": "用職業與家庭設定比較兩部出道作，並釐清不同來源的日期及版本片長。",
+    "source_keywords": [
+      "芳野ゆづき",
+      "dahlia出道",
+      "紀錄片形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介以藥劑師工作、婚育及夫妻關係作為出道動機的背景。",
+      "supports": "本作適合想先辨認人物背景與動機設定的讀者；文案中的經歷不延伸為未核實的私人傳記。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-528 的來源快照以曾任秘書、婚育後的自我探索為設定，並與本作有同系列關係。",
+      "supports": "兩作可比較職業背景與出道動機的寫法，但不能據此指定前後作或判斷影片品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料列出不同的配信開始日期和版本片長。",
+      "supports": "日期須依來源分列，片長須依版本標示；差額不能解讀成已核實的內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源標題中的「芳野柚月」升為人物主要名稱；本次沒有核准繁中顯示名紀錄。",
+    "未把公開簡介中的居住地、職涯或家庭敘述當作另行核實的人物傳記。",
+    "未推定兩部同系列關聯作品的前後順序、影片章節或實際呈現。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未推測 DVD 版片長。",
+    "未評斷封面還原度或 FANZA 口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
