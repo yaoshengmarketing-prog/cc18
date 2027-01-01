@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-824",
+  "generated_at": "2026-12-31T11:47:01.665Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SKMJ-824.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "太色情了",
+    "premise": "作品以「太色情了」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「太色情了」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "太色情了",
+      "內射",
+      "對吧",
+      "SP"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "本作適合按單一演員或連續劇情挑選，還是按多人精選企劃挑選？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=psTrfz_NYec&cat=19",
+      "supports": "來源標題與描述標榜多位素人女性及精選剪輯；來源檔未列出演者。此頁供核對來源檔，並非片商官網，本次未另行開啟。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對官方發售日、官方配信開始日、配信版片長、品番與廠牌。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_1324skmj00824",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "多人精選企劃與單一演員選片的差別",
+    "來源標題的剪輯宣傳與可核實版本資料如何分開讀",
+    "巨乳的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "來源文案將本作定位為多人精選，適合先按合輯形式挑選；未列出演者與章節，無法進一步按特定演員或段落篩選。",
+  "title_signals": [
+    {
+      "type": "theme",
+      "value": "太色情了",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "body_type",
+      "value": "巨乳",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "act_or_position",
+      "value": "中出",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "赤面女子多人精選企劃選片評析",
+  "display_short_title": "赤面女子多人精選",
+  "title": "多人精選的選片線索與資料界線",
+  "seo_title": "SKMJ-824 赤面女子多人精選｜選片評析",
+  "social_title": "赤面女子多人精選：先看企劃形式，再核對配信資料",
+  "short_review": "來源文案標榜多位素人女性的精選合輯，企劃形式明確；出演者與官方章節表尚無紀錄，想按人名或段落選片的讀者仍缺少依據。",
+  "editorial_angle": "分清多人精選的宣傳主張、配信版的官方紀錄，以及目前無法核對的出演與剪輯細節。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題與描述標榜多人精選及刪減冗餘內容。",
+      "supports": "可將多人合輯視為選片線索；刪減幅度與成片效果仍屬文案主張。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔未列出演者，官方資料摘要也沒有演員署名。",
+      "supports": "目前無法按已核對的人名比較同演員作品。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長與兩種官方日期。",
+      "supports": "可按配信版本核對商品資料，並將官方日期與來源檔日期分開保留。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將文案宣稱的參與人數、刪減幅度或觀看便利性當成已獨立核實的成片結果。",
+    "未補寫出演者姓名、人物經歷、導演、前後作或影片段落。",
+    "未依宣傳文案推論畫面、聲音、節奏、演出表現或口碑。"
+  ],
+  "decision_guide": {
+    "thesis": "想按多人精選形式挑片，可從本作的來源設定入手；想追特定演員或查指定章節，目前資料不足。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源文案將本作定位為多位素人女性的精選合輯。",
+      "來源標籤包含合輯、精選與較長篇幅，未提供出演名單。",
+      "官方章節表尚無紀錄，無法按段落預先篩選。"
+    ],
+    "audience_for": [
+      "想先按多人精選企劃，而非單一演員姓名挑片的讀者。",
+      "會先核對配信版商品資料，再決定是否選擇長篇合輯的讀者。"
+    ],
+    "audience_not_for": [
+      "需要確認特定演員是否參與才會選片的讀者；出演者署名尚無紀錄。",
+      "需要官方章節表或已記錄評價作為篩選依據的讀者。"
+    ],
+    "questions_answered": [
+      "這是單一演員作品還是多人精選企劃？",
+      "三個相同日期各代表什麼？",
+      "能否依出演者、章節或評價進一步挑選？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "先看企劃形式",
+      "body": "SKMJ-824 是赤面女子作品。來源標題與描述將多位素人女性、精選輯及刪減冗餘內容放在選片主軸；其中的人數和刪減幅度是文案宣稱，不能據此判定實際內容或觀看效果。來源檔與本次官方資料均未列出演者，人物主要名稱及可並列的官方日文名因此尚無紀錄。這部目前較能回答「是否想選多人合輯」，無法回答「想看哪位演員」。來源標籤中的「合輯、精選」呼應企劃形式，外觀與畫質標籤則沒有補足出演名單或段落資訊。"
+    },
+    {
+      "heading": "設定差異怎麼影響選片",
+      "body": "若讀者原本沿著單一演員的作品頁挑選，本作的資料條件不同：來源文案談的是多人精選，沒有建立某位演員的連續人物關係；目前本站沒有其他已發布的同演員評析頁可供對照。這是可核對資料與選片方式的差異，並非對成片品質的比較。官方系列欄未列；導演尚無紀錄。官方資料與本站已發布頁也尚無足夠依據指定前作或後作，不能按番號推算。官方章節表尚無紀錄，因此來源文案即使強調精選，也不足以讓讀者預先定位某一段內容。"
+    },
+    {
+      "heading": "日期、版本與品番",
+      "body": "FANZA 公開前端資料列官方發售日為 2026 年 12 月 25 日，官方配信開始日也為 2026 年 12 月 25 日。本站來源檔日期原值為 2026 年 12 月 25 日；雖與前兩項同日，來源檔日期類型尚未核實，三項仍須各按原有類型閱讀。\nFANZA 公開前端資料記錄配信版片長為 301 分鐘，FANZA 品番為 h_1324skmj00824。DVD 版片長尚無紀錄；Blu-ray 版片長尚無紀錄。來源標題中的時間說法屬宣傳文案，不用來改寫配信版紀錄，也不能據此判斷是否存在不同剪輯版本。"
+    },
+    {
+      "heading": "適合誰，哪些問題仍答不了",
+      "body": "想從合輯形式與多位參與者的文案設定入手，並以官方配信商品資料核對版本的讀者，可以將本作列入候選。若選片前必須知道特定演員、各段參與者或章節位置，現有資料無法支持這種篩選；演員署名與官方章節表均尚無紀錄。來源對剪輯的形容也不能代替實際段落資訊。FANZA 評價分數與評論尚無紀錄，現階段沒有可引用的官方評價來判斷口碑。"
+    },
+    {
+      "heading": "正版連結與資料出處",
+      "body": "本次提供的正版外連只有 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_1324skmj00824)。片商獨立作品頁與 FANZA DVD 商品連結尚無紀錄；[本站來源頁](https://cc18.tv/player.php?uuid=psTrfz_NYec&cat=19)僅供核對來源檔，並非片商官網或本次提供的正版觀看入口。\n官方發售日、配信開始日、配信版片長、品番及廠牌資料取自 [FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；企劃說法與來源檔日期依本站來源紀錄保留。本次資料核對日為 2026 年 12 月 31 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 三個相同日期能合併成一個發行日嗎？\n不能。官方發售日與官方配信開始日各有自己的類型；本站來源檔日期類型尚未核實，即使日期相同也須分開保留。\n\n### 能按演員或官方章節挑選嗎？\n出演者署名與官方章節表尚無紀錄，目前本站也沒有其他已發布的同演員評析頁可供比較。現有材料只能支持按多人精選的企劃形式初步挑選。\n\n### 有讀者評價，或能確認宣傳所說的剪輯效果嗎？\nFANZA 評價分數與評論尚無紀錄。刪減冗餘內容是來源文案的說法，現有資料不能驗證實際剪輯效果。"
+    }
+  ],
+  "cover_skip_reason": "缺少可核對的同版本官方非露骨封面與二至三張獨立劇照；出演者名單及發行時已成年的公開證據也尚無紀錄，因此不進行封面還原度評分。",
+  "local_codex_handoff": {
+    "source_sha256": "771e04fef45889935a340373c4cc1225c470aeaa5a1828e2d8dd0bded607091e",
+    "response_sha256": "84c61f990012bba5b0420ec73da3b57e5923b38064f510864fc056b7329d9f6f",
+    "research_input_sha256": "7254f4d0c9c174b49ea263aeb1a49a954f59df92a5042d3e978cf8d601faf1f5",
+    "official_facts_sha256": "a78b3f7658d725dd9365d7ce60f44d8a7d6d27d0116fe918c2ec11d411ce6bfa",
+    "official_listings_sha256": "d9c7ec3af47d2f351c6f9b194074812b3d5555b470708fe9fb1b601ed6f27967",
+    "related_source_ids": []
+  }
+}

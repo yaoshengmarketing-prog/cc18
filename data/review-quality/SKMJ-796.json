@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "SKMJ-796",
+  "review_sha256": "853c638509133d31ae62515a77da855bbd24896faeb6042ececa54385ff3cdac",
+  "selected_thesis": "本作的公開設定以保持不動換取賞金、失敗則承擔文案所述後果為核心；這比單看「搭訕」或「企劃片」標籤更能幫讀者判斷是否符合偏好。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "滿臉羞澀的素人女大生挑戰",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "なりきりダッチワイフゲーム！",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "企劃片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "滿臉羞澀的素人女大生挑戰",
+    "presentation_feature": "なりきりダッチワイフゲーム！",
+    "editorial_judgment": "從勝負規則辨認企劃設定，並說明來源標籤無法交代的選片差異。",
+    "source_keywords": [
+      "滿臉羞澀的素人女大生挑戰",
+      "なりきりダッチワイフゲーム！",
+      "素人企劃",
+      "企劃片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與來源簡介都以扮演遊戲、保持不動及賞金條件描述本作。",
+      "supports": "以遊戲規則作為主要選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤列有「搭訕」「企劃片」，但沒有交代勝負條件。",
+      "supports": "不能只憑題材標籤理解本作設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出官方日期、配信版片長、導演與系列；評價及章節尚無紀錄。",
+      "supports": "分開呈現已核對的版本資料與資料缺口。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未從標題中的人物描述推定演員姓名、年齡或經歷。",
+    "未推定影片的實際段落、演出表現或前後作。",
+    "未以宣傳文案推論成片品質或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}

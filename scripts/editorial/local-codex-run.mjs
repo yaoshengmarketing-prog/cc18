@@ -13,6 +13,7 @@ import {approveAfterAutomatedQa, assertFreshAutomatedQa} from './lib/approval.mj
 import {gateClaimedEditorial} from './lib/auto-gate.mjs';
 import {approvedExampleIds, loadEditorialKnowledge} from './lib/editorial-knowledge.mjs';
 import {repairRuntimeLines} from './lib/runtime-line-repair.mjs';
+import {recordCoverRating} from './record-cover-rating.mjs';
 import {
   checkpointArtifactPaths, createCleanWorktree, createRestoredCheckpointAuthorization,
   removeCleanWorktree, restoreWorkCheckpoint, saveWorkCheckpoint,
@@ -108,6 +109,7 @@ const relatedResearch = async ({workspaceRoot, source, registry}) => {
   return related;
 };
 const runCodex = async ({workspaceRoot, source, examples, related, researchNotes, knowledge, responsePath, refreshBrief, officialFacts, officialListings}) => {
+  const coverRules = await readFile(resolve(workspaceRoot, 'docs/ops/cover-rating-rules.md'), 'utf8');
   const prompt = `你是 JAV 影格繁中編輯。本次只輸出一個 JSON 物件，供既有 Editorial 正規化與 QA 使用。
 寫作前先提出一個能由資料回答的背景問題，再用本作、同演員、同系列或片商的可核對材料回答它。優先查找官方作品、人物、系列或訪談頁；若執行環境無法開啟外部頁面，只使用下方已核對的研究資料與來源快照，不得把搜尋片段冒充已讀全文。比較必須指出具體設定差異及其選片意義，不由宣傳文案推論成片品質。材料不足就寫精簡文章，材料範圍集中在文末，不要每節重複未觀影提醒。不得捏造來源、人物經歷或已觀看的畫面、聲音與台詞。範例只供學習判斷方式，不得照抄句子，也不得把無關範例當成本作背景。
 做法同已合併的示範頁 MIDA-857／PR #250。主程式已在寫稿前用台灣 IP 打開片商官網，並呼叫 FANZA 公開前端 GraphQL 核對事實；同女優本站作品是程式掃描已發布評析的結果。只准寫下方已核對資料與來源快照裡的事實，不要用記憶或印象補官方數字。缺的項目在該段明寫「尚無紀錄」，不要省略成好像查過卻沒寫，也不要編造。
@@ -138,7 +140,8 @@ official-listings JSON（含程式掃描的同女優本站作品）：\n${JSON.s
       '-o', responsePath, '-'], {cwd: workspaceRoot, windowsHide: true, stdio: ['pipe', 'ignore', 'inherit']});
     child.once('error', rejectRun);
     child.once('close', resolveRun);
-    child.stdin.end(prompt, 'utf8');
+    child.stdin.end(`${prompt}\n\n${coverRules}\n
+在同一份輸出 JSON 的頂層填 cover_comparison（通過核對的資料）或 cover_skip_reason（缺項原因）。既有 research notes 若有 cover_comparison，可核對後沿用。不要改檔。工具無法核對時回報缺項。`, 'utf8');
   });
   if (code !== 0) throw Object.assign(new Error(`Codex writer exited with ${code}`), {code: 'EDITORIAL_GENERATION_FAILED'});
   const text = await readFile(responsePath, 'utf8');
@@ -310,9 +313,22 @@ try {
       ? await readFile(responsePath, 'utf8')
       : await runCodex({workspaceRoot: isolated.workspaceRoot, source, examples, related, researchNotes, knowledge, responsePath, refreshBrief, officialFacts, officialListings});
     if (approvedResponse && sha(raw) !== approvedResponseHash) throw new Error(`${movieId}: approved response hash changed`);
-    JSON.parse(raw); // malformed output never reaches D1 completion
+    const response = JSON.parse(raw); // malformed output never reaches D1 completion
     if (leaseError) throw leaseError;
     await runNode(isolated.workspaceRoot, 'scripts/editorial/build-from-analysis.mjs', [movieId, '--source-only', `--codex-response=${responsePath}`]);
+    let coverStatus = 'not_rated';
+    let coverReason = typeof response.cover_skip_reason === 'string' ? response.cover_skip_reason : 'missing_verified_evidence';
+    if (response.cover_comparison != null) {
+      try {
+        coverStatus = recordCoverRating({root: isolated.workspaceRoot, movieId, entry: response.cover_comparison});
+        coverReason = null;
+      } catch (error) {
+        if (error.code !== 'INVALID_COVER_RATING') throw error;
+        coverStatus = 'rejected';
+        coverReason = error.message;
+      }
+    }
+    console.log(JSON.stringify({event: 'cover_rating', movie_id: movieId, status: coverStatus, reason: coverReason}));
     const reviewPath = resolve(isolated.workspaceRoot, `content/reviews/${movieId}.md`);
     const drafted = await readFile(reviewPath, 'utf8');
     const repaired = officialFacts ? repairRuntimeLines(drafted, officialFacts) : drafted;

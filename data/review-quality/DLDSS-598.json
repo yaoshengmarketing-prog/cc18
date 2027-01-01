@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "DLDSS-598",
+  "review_sha256": "fe8648bb86812c390c240ba76230670aab946e2ccc8ed43d364d26112191a00c",
+  "selected_thesis": "本作的可辨識之處，是下屬因主管通報失誤而策劃報復；同演員站內其他作品則從婚姻、鄰里或返鄉的家庭關係展開。選片應依人物關係及對非自願情境的接受程度判斷。",
+  "title_basis": {
+    "performer": "春日々音",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "春日々音",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "これでも私は上司ですー",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "「これでも私は上司ですー。」",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "春日々音",
+    "presentation_feature": "これでも私は上司ですー",
+    "editorial_judgment": "以主管與下屬之間的失誤通報和報復動機，對照同演員站內作品的婚姻、鄰里與返鄉設定。",
+    "source_keywords": [
+      "春日々音",
+      "これでも私は上司ですー",
+      "「これでも私は上司ですー。」",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介記述主管發現下屬掩蓋失誤並通報社長，下屬因此策劃報復。",
+      "supports": "職場權力關係與報復是本作的選片核心；情節涉及非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-583 的來源簡介以婚後同住及姻親關係展開。",
+      "supports": "同演員作品可依職場衝突與家庭同住關係作具體區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DLDSS-564 的來源簡介以鄰里聚會及丈夫察覺鄰居過度熟悉妻子為起點。",
+      "supports": "偏好丈夫視角與鄰里疑雲的讀者，有不同於本作的選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DAHLIA 官方作品頁與 FANZA 公開前端資料記錄不同配信開始日及不同版本片長。",
+      "supports": "日期須保留各平台的標示；片長須按來源所指版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "沒有把來源標題中的「春日日音」升為人物主名；本次使用已核對的官方署名春日々音。",
+    "沒有把官方頁版本片長指稱為 DVD 版片長，也沒有由片長差推論內容差異。",
+    "沒有推定系列前後作、官方章節、演出表現、FANZA 口碑或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
