@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "id": "SONE-411",
+  "generated_at": "2027-01-01T23:12:04.456Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-411.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "不開口說出任何話的乖乖女",
+    "premise": "作品以「不開口說出任何話的乖乖女」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「不開口說出任何話的乖乖女」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "不開口說出任何話的乖乖女",
+      "淺野心"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出的作品，人物在權力關係中的位置有何不同，會怎樣影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE411",
+      "supports": "S1 官方作品頁核對發售日、DVD 版片長、導演、演員署名與系列欄；核對日為 2027-01-02。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 公開前端資料核對配信開始日、配信版片長及標籤／レーベル；核對日為 2027-01-02。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "S1 官方女優頁列出浅野こころ及其官方 X 帳號位置。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=naC36La0X9z&cat=19",
+      "supports": "提供本作的來源標題、簡介與來源檔日期；本次依已提供的來源快照寫作，未另開啟此頁。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=514dVB39waC&cat=19",
+      "supports": "已提供的 SNOS-301 來源快照描述女僕改變主從位置的設定；本站另有已發布評析。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eG5vgExAGT&cat=19",
+      "supports": "已提供的 SONE-855 來源快照描述主人支配女僕的設定；本站另有已發布評析。"
+    }
+  ],
+  "angle_candidates": [
+    "以圖書館中的師生權力失衡，對照同演員女僕題材的主從位置。",
+    "分清官方發售、配信開始與來源檔三種日期，以及 DVD 與配信版片長。",
+    "不開口說出任何話的乖乖女的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作來源簡介以圖書館獨處及老師侵犯作為關係轉折；同演員的女僕作品則分別以主人支配和主從逆轉為前提。選片差別在人物如何取得或失去主導權，而非宣傳文案能證明的成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "不開口說出任何話的乖乖女",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心（浅野こころ）｜圖書館裡的師生權力劇",
+  "display_short_title": "淺野心的圖書館師生設定",
+  "title": "從圖書館設定看師生權力失衡",
+  "seo_title": "SONE-411 淺野心（浅野こころ）｜圖書館師生設定選片評析",
+  "social_title": "淺野心的圖書館師生設定，與女僕作品怎麼選",
+  "short_review": "本作以圖書館獨處和師生權力失衡為選片線索，公開簡介涉及侵犯情境。若偏好人物主動改變主從關係，可對照淺野心的女僕題材作品。",
+  "editorial_angle": "比較同演員作品裡由誰掌握關係主導權，並交代本作的非自願情境及版本資料。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到圖書館獨處、老師襲擊及侵犯。",
+      "supports": "本作的選片前提是校園風格的師生權力失衡，含非自願情境。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源簡介寫到女僕改變原先的主從位置。",
+      "supports": "可與本作比較人物是否主動改變權力關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-855 的來源簡介以主人支配女僕為前提。",
+      "supports": "可與本作比較不同場景中的權力關係，但不能視為同系列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別記錄 DVD、配信版資料。",
+      "supports": "日期須按類型分列，片長須按版本分列。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不推論演員的真實經歷或年齡。",
+    "不從文案推論實際畫面、聲音、節奏或演出品質。",
+    "不把同演員或相近題材作品稱為官方前後作。",
+    "不推測兩種版本片長不同的原因。"
+  ],
+  "decision_guide": {
+    "thesis": "想看圖書館裡的師生權力衝突，可查本作；想看女僕主動改變主從位置，可查 SNOS-301。兩者的非自願情境與主導權安排不同。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以圖書館獨處和老師侵犯，建立本作的師生權力衝突。",
+      "SNOS-301 的來源簡介則寫女僕主動改變原先的主從位置。",
+      "公開資料沒有官方章節表，無法預先按段落挑選。"
+    ],
+    "audience_for": [
+      "想依圖書館場景與師生權力關係挑選淺野心作品的讀者。",
+      "想比較同演員在不同作品中由誰掌握關係主導權的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸侵犯或非自願情境的讀者；本作來源簡介明確涉及這類設定。",
+      "必須先有官方章節表或 FANZA 評價才選片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與淺野心的女僕題材作品有何設定差異？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長、評價及章節資料有哪些紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "圖書館設定的選片關鍵",
+      "body": "SONE-411 是 S1 Style 收錄淺野心（官方日文署名：浅野こころ）的作品。來源簡介把她置於校園風格的圖書館情境：獨處時老師襲擊她，並發生侵犯。後續關係的描述仍出自宣傳文案，不能用來淡化最初的非自願情境。對選片而言，這部可辨識的重點是老師與圖書委員之間的權力失衡，以及公開簡介如何安排關係轉折。想避開侵犯設定的讀者，從這項前提就能排除本作；想比較淺野心不同角色的主導權，則有具體的對照起點。官方章節表尚無紀錄，因此不能把簡介的事件順序寫成影片分段。"
+    },
+    {
+      "heading": "和淺野心其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[SNOS-301](/works/snos-301/)的來源設定是女僕察覺新主人另有偏好，決定改變原先的主從位置；[SONE-855](/works/sone-855/)則以主人支配女僕為前提。本作不在女僕與主人關係裡展開，而是從圖書館裡老師侵犯圖書委員開始。若想看角色主動改變主從關係，SNOS-301 的設定較貼近；若要比較主人持續掌握主導權的女僕題材，可查 SONE-855；若關注校園風格場景中的師生權力問題，才查本作。這些差別來自各作公開簡介，不能據此評斷哪部演出較好，也不能把三部當成同一官方系列。本站另有[SNOS-506](/works/snos-506/)與[SSIS-992](/works/ssis-992/)等淺野心評析，可從主管與部下、出差同行的職場關係繼續比較。"
+    },
+    {
+      "heading": "官方資料與三種日期",
+      "body": "[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE411)列官方發售日為 2024 年 10 月 22 日、導演為朝霧浄；官方系列欄未列，前作與後作尚無紀錄。S1 作品頁的演員署名為浅野こころ，本站使用已核准的繁中顯示名淺野心。片商官方資料記作エスワン ナンバーワンスタイル；FANZA 公開前端資料的標籤／レーベル為 S1 NO.1 STYLE。DVD 品番為 SONE411，FANZA 品番為 sone00411。\nFANZA 公開前端資料列官方配信開始日為 2024 年 10 月 18 日。本站來源檔日期原值也是 2024 年 10 月 18 日，但來源檔日期類型尚未核實；同日不代表兩欄可以合併或互相改稱。DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00411)對應的配信版片長為 121 分鐘。DVD 版與配信版片長相差 1 分鐘；現有資料沒有說明差異原因，選購時應按版本核對。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE411)、[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00411)及[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone411/)的網址取自 S1 官方作品頁的購買連結，本次未開啟該 DVD 頁，因此不引用其其他欄位。S1 女優頁另列[官方 X 帳號](https://x.com/korokorococoroo)的位置；本文未引用貼文。[本站來源頁](https://cc18.tv/player.php?uuid=naC36La0X9z&cat=19)供核對來源檔，並非片商官網。\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。本次官方資料核對日為 2027 年 1 月 2 日：發售、DVD 版本與導演資料來自 S1 官方作品頁，配信資料來自 FANZA 公開前端資料；情境說明依已提供的來源檔快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何有不同日期？\nS1 官方發售日是 2024 年 10 月 22 日，FANZA 官方配信開始日是 2024 年 10 月 18 日。本站來源檔也記 2024 年 10 月 18 日，但來源檔日期類型尚未核實，須獨立保留。\n\n### 兩種片長代表內容不同嗎？\nDVD 版 120 分鐘。\n配信版 121 分鐘。兩版片長相差 1 分鐘；資料不足以判定差異來自哪些內容。\n\n### 有評價或章節可先參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表尚無紀錄。目前可據公開簡介及版本資料判斷題材是否符合需求。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面、2 至 3 張獨立劇照，以及演出者在該版本發行時已成年的公開證據，故無法進行封面還原度評分。",
+  "local_codex_handoff": {
+    "source_sha256": "7b90f8a76a7250b069013d6ca0810c82d785e5ce8eccd4861304026a16ddd2e9",
+    "response_sha256": "26a1f656705a75128fedf3140e3997eb24a10c98169e685cf8b65f79ca276feb",
+    "research_input_sha256": "e4da60b059f6a1c3f742671f57b9589b0900eeb00c312268f3dcbb7da6f09d10",
+    "official_facts_sha256": "5cf19fadbf795357eb14084657205bbddac7a8e28f697449774cc88238a7898f",
+    "official_listings_sha256": "6e10dce26ba2affd6060d5519947eebed99f98f773f4b866008a9d30b0acbdef",
+    "related_source_ids": [
+      "SONE-855",
+      "SNOS-301",
+      "SONE-943",
+      "SSIS-992",
+      "SONE-460",
+      "SNOS-506"
+    ]
+  }
+}
