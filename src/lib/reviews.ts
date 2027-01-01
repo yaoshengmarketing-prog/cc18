@@ -1,8 +1,15 @@
 import type {CollectionEntry} from 'astro:content';
 import {buildTagChannels, editorialTagItems, tagItems, type TagItem} from './taxonomy';
 import {workPath} from './work-url.mjs';
+import {sourceRecordFor} from './source-records';
+import {creditedNameChanges, projectWorkDisplayNames, useApprovedCreditedNames} from './credited-performer-names.mjs';
 
 export type Review = CollectionEntry<'reviews'>;
+const workRelations = (id: string) => sourceRecordFor(id)?.source_relations?.performers ?? [];
+export const publicReviewData = (data: Review['data']): Review['data'] =>
+  projectWorkDisplayNames(data, workRelations(data.id));
+export const publicWorkCopy = (id: string, text: string, options?: Parameters<typeof useApprovedCreditedNames>[2]) =>
+  useApprovedCreditedNames(text, creditedNameChanges(workRelations(id)), options);
 
 export const byNewest = (a: Review, b: Review) =>
   b.data.releaseDate.getTime() - a.data.releaseDate.getTime();

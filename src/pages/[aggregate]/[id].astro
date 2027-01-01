@@ -10,7 +10,7 @@ interface Card {catalog_code: string; href: string; release_date: string; title:
 interface Group {type: 'prefixes' | 'studios' | 'months'; key: string; href: string; label: string; summary: string; index_decision: string; public_work_count: number; public_works: Card[];}
 const labels = {prefixes: '番號前綴', studios: '片商', months: '作品月份'};
 export async function getStaticPaths() {
-  const [catalog, people, releases] = await Promise.all([loadAggregateCatalog(), loadPerformerCatalog(), loadPublicReleaseData()]);
+  const [catalog, people, releases] = await Promise.all([loadAggregateCatalog(), loadPerformerCatalog({preservePerformerNames: true}), loadPublicReleaseData()]);
   const peopleById = new Map(people.performers.map((person: {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string}) =>
     [person.stable_performer_id, person]));
   return (['prefixes', 'studios', 'months'] as const).flatMap((type) => catalog[type].map((group: Group) => ({

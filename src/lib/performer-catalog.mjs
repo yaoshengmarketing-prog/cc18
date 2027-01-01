@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
-import {loadPublishedMovieCardCatalog} from './movie-master.mjs';
+import {loadLegacyMovieCardCatalog, loadPublishedMovieCardCatalog} from './movie-master.mjs';
 import {
   parsePerformerSourceUrl,
   parsePerformerStableId,
@@ -18,6 +18,7 @@ import {
   validateMovieMasterAgainstIndexEntry,
 } from './movie-master-identity.mjs';
 import {batchThreeProtectedPaths} from './batch-three-protection.mjs';
+import {buildApprovedPerformerTitleNames} from './performer-title-name.mjs';
 import {resolveProjectRoot} from './project-root.mjs';
 import {allowsWorkSeoNames} from './work-display-titles.mjs';
 import {encyclopediaIndexDecision, loadPerformerEncyclopedias, validatePerformerEncyclopedia} from './performer-encyclopedia.mjs';
@@ -119,7 +120,7 @@ export const validatePublicPerformerIndexEntry = (card, entry, master) => {
   return true;
 };
 
-export function buildPerformerCatalog({cards, masters, localization, searchIndex, profiles = {profiles: []}, encyclopedias = []}) {
+export function buildPerformerCatalog({cards, masters, localization, searchIndex, profiles = {profiles: []}, encyclopedias = [], preservePerformerNames = false}) {
   if (!Array.isArray(cards) || !Array.isArray(masters)
     || !Array.isArray(localization?.performers) || !Array.isArray(searchIndex?.performers)) {
     throw new Error('Performer catalog inputs are incomplete');
@@ -170,6 +171,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
   }
 
   const localizationById = buildPerformerLocalizationMap(localization);
+  const approvedNames = buildApprovedPerformerTitleNames(localization);
+  const approvedChinese = (id) => approvedNames.get(id)?.display_name_zh_tw ?? localizationById.get(id)?.display_name_zh_tw;
   const encyclopediaById = new Map();
   const publishedCodes = new Set(cards.map((card) => card.catalog_code.toUpperCase()));
   for (const raw of encyclopedias) {
@@ -234,6 +237,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
   }
 
   const performers = [];
+  const legacyPageNames = new Map();
+  const legacyAliasNames = new Map();
   for (const id of relationIds) {
     const relations = publicMasters
       .flatMap((master) => master.source.performer_relations)
@@ -247,9 +252,9 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       sourceName: search.source_name,
       localizations: localizationById,
     });
-    const primaryDisplayName = localized.primary_display_name;
+    const primaryDisplayName = approvedChinese(id) ?? localized.primary_display_name;
     if (search.display_name !== primaryDisplayName
-      || search.display_name_zh_tw !== localized.display_name_zh_tw
+      || search.display_name_zh_tw !== (approvedChinese(id) ?? localized.display_name_zh_tw)
       || search.name_ja !== localized.name_ja
       || search.source_name !== localized.source_name) {
       throw new Error(`${id}: Search performer names differ from approved localization`);
@@ -268,10 +273,15 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
     const sourceTitleAliases = searchableAliases.filter(({type}) => type === 'SOURCE_TITLE_ALIAS');
     const encyclopedia = encyclopediaById.get(id) ?? null;
     // The frozen page name may differ from the catalog's main display name.
-    const pageName = encyclopedia?.preserve_profile ? primaryDisplayName
-      : encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? primaryDisplayName;
+    const legacyPageName = encyclopedia?.preserve_profile ? localized.primary_display_name
+      : encyclopedia?.identity.frozen_page_name ?? encyclopedia?.identity.zh_main ?? localized.primary_display_name;
+    legacyPageNames.set(id, legacyPageName);
+    const pageName = preservePerformerNames || batchThreeProtectedPaths.has(performerHref(id))
+      ? legacyPageName : approvedChinese(id) ?? legacyPageName;
     const profile = profileById.get(id) ?? null;
     const publicAliases = publicPerformerAliases(pageName, localized.aliases, profile, encyclopedia?.identity.aliases);
+    legacyAliasNames.set(id, pageName === legacyPageName ? publicAliases.map(({name}) => name)
+      : publicPerformerAliases(legacyPageName, localized.aliases, profile, encyclopedia?.identity.aliases).map(({name}) => name));
     const index = encyclopedia ? encyclopediaIndexDecision(encyclopedia) : performerIndexDecision(publicWorks.length);
     performers.push({
       stable_performer_id: id,
@@ -279,7 +289,9 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       href: performerHref(id),
       // frozen_page_name keeps an existing page's frozen title/H1 when the encyclopedia main name differs
       primary_display_name: pageName,
-      display_name_zh_tw: localized.display_name_zh_tw,
+      legacy_display_name: pageName === legacyPageName ? undefined : legacyPageName,
+      display_name_zh_tw: preservePerformerNames ? localized.display_name_zh_tw
+        : approvedChinese(id) ?? localized.display_name_zh_tw,
       name_ja: localized.name_ja,
       source_name: localized.source_name,
       searchable_aliases: searchableAliases,
@@ -306,8 +318,10 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       stable_performer_id: id,
       route_segment: performerRouteSegment(id),
       href: performerHref(id),
-      primary_display_name: encyclopedia.identity.zh_main,
-      display_name_zh_tw: encyclopedia.identity.zh_main,
+      primary_display_name: (preservePerformerNames || batchThreeProtectedPaths.has(performerHref(id))
+        ? null : approvedChinese(id)) ?? encyclopedia.identity.zh_main,
+      display_name_zh_tw: preservePerformerNames ? encyclopedia.identity.zh_main
+        : approvedChinese(id) ?? encyclopedia.identity.zh_main,
       name_ja: encyclopedia.identity.name_ja,
       source_name: encyclopedia.identity.name_ja,
       searchable_aliases: [], source_title_aliases: [],
@@ -366,15 +380,25 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
       // Keep the pre-supplement credits on protected work pages.
       const aliases = protectedWork && performer.profile_alternate_names
         ? performer.profile_alternate_names : performer.schema_alternate_names;
+      const legacyName = legacyPageNames.get(id);
+      const name = protectedWork ? legacyName : approvedChinese(id) ?? performer.primary_display_name;
+      const previousAliases = legacyAliasNames.get(id) ?? [];
+      // Promoting an alias to the main name must not drop the work's Person and URL.
+      const workAliases = legacyName !== name && (aliases.length || previousAliases.length)
+        ? [...new Set([...aliases, ...previousAliases, approvedNames.get(id)?.name_ja ?? performer.name_ja, legacyName])]
+          .filter((alias) => alias && alias.normalize('NFKC') !== name.normalize('NFKC'))
+        : aliases;
       return {
         stable_performer_id: performer.stable_performer_id,
-        primary_display_name: performer.primary_display_name,
+        primary_display_name: name,
         href: performer.href,
+        ...(legacyPageNames.get(id) && legacyPageNames.get(id) !== (approvedChinese(id) ?? performer.primary_display_name)
+          ? {legacy_display_name: legacyPageNames.get(id)} : {}),
         // Preserve the existing credit reconciliation driven by the original trial data.
         ...(legacyCreditAliasIds.has(id) ? {
           pilot_alias_names: performer.searchable_aliases.filter(({alias_seo_trial}) => alias_seo_trial).map(({name}) => name),
         } : {}),
-        public_alias_names: allowsWorkSeoNames(code) ? aliases : [],
+        public_alias_names: allowsWorkSeoNames(code) ? workAliases : [],
       };
     }),
   }));
@@ -393,7 +417,8 @@ export function buildPerformerCatalog({cards, masters, localization, searchIndex
 }
 
 export async function loadPerformerCatalog({
-  loadCardCatalog = loadPublishedMovieCardCatalog,
+  preservePerformerNames = false,
+  loadCardCatalog = preservePerformerNames ? loadLegacyMovieCardCatalog : loadPublishedMovieCardCatalog,
   loadIndex = () => readJson('data/movie-master/index.json'),
   loadLocalization = () => readJson('data/localization/performers-zh-tw.json'),
   loadSearchIndex = () => readJson('data/search-index-v1.json'),
@@ -424,5 +449,5 @@ export async function loadPerformerCatalog({
     validatePublicPerformerIndexEntry(card, entry, master);
     return master;
   }));
-  return buildPerformerCatalog({cards, masters, localization, searchIndex, profiles, encyclopedias});
+  return buildPerformerCatalog({cards, masters, localization, searchIndex, profiles, encyclopedias, preservePerformerNames});
 }

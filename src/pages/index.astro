@@ -10,7 +10,7 @@ import PromoVideoCard from '../components/PromoVideoCard.astro';
 import TagList from '../components/TagList.astro';
 import {officialFactsFor} from '../lib/official-facts';
 import {publicWorkDataHref, publicWorkDataLabel, sourceSiteDisplayName} from '../lib/public-outbound.mjs';
-import {reviewHref, visibleTags} from '../lib/reviews';
+import {publicReviewData, reviewHref, visibleTags} from '../lib/reviews';
 import {loadLatestAddedMovieCardCatalog, loadLatestAddedPromoCatalog} from '../lib/movie-master.mjs';
 import {loadPublishedTopicCatalog} from '../lib/topic-catalog.mjs';
 import {loadPerformerCatalog} from '../lib/performer-catalog.mjs';
@@ -20,8 +20,9 @@ import {SITE_NAME} from '../lib/site-brand.mjs';
 
 const catalog = await loadLatestAddedMovieCardCatalog();
 const reviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
-const featured = reviews.find(({data}) => data.id === catalog.cards[0]?.catalog_code);
-if (!featured) throw new Error('Homepage latest published work has no published review');
+const featuredReview = reviews.find(({data}) => data.id === catalog.cards[0]?.catalog_code);
+if (!featuredReview) throw new Error('Homepage latest published work has no published review');
+const featured = {...featuredReview, data: publicReviewData(featuredReview.data)};
 const featuredHeading = featured.data.displayShortTitle
   ?? (featured.data.socialTitle.replace(new RegExp(`^${featured.data.id}\\s*[｜|:：—-]*\\s*`, 'i'), '').trim() || featured.data.title);
 const featuredLead = featured.data.shortReview;

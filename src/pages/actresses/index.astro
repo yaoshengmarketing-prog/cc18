@@ -11,7 +11,8 @@ interface PerformerIndexRecord {
   public_work_count: number;
 }
 const catalog = await loadPerformerCatalog();
-const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) =>
+  [stable_actor_id, profile_names ?? names]));
 ---
 
 <BaseLayout title="演員索引" description="依演員整理 CC18 最新作品、題材方向與原創影評。" adult={true}>

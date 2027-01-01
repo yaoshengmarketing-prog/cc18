@@ -61,6 +61,20 @@ test('work templates link the review’s source and retain a text-only H1, inclu
   assert.deepEqual([...listedCards.keys()], []);
 });
 
+test('promoting the only former alias to the main name retains the linked Person', () => {
+  for (const [code, count] of [['apak-342', 1], ['waaa-704', 2]]) {
+    const $ = readPage('works/' + code + '/index.html');
+    const schemas = JSON.parse($('script[type="application/ld+json"]').first().text());
+    const people = schemas.find((record) => record['@type'] === 'Article').about
+      .filter((record) => record['@type'] === 'Person');
+    assert.equal(people.length, count, code);
+    const person = people.find(({url}) => url === 'https://jav.com.tw/actresses/cc18-tv-actor-34984/');
+    assert.equal(person?.name, '釋愛麗絲', code);
+    assert.ok(person.alternateName.includes('釈アリス'), code);
+    assert.equal($('.fact-sheet a[href="/actresses/cc18-tv-actor-34984/"]').text(), person.name, code);
+  }
+});
+
 test('header promotion and visible link styles apply outside the works template', () => {
   const $ = readPage('works/dsod-165/index.html');
   for (const page of [$, readPage('works/waaa-699/index.html'), readPage('actresses/index.html'), readPage('index.html')]) {
@@ -79,9 +93,9 @@ test('header promotion and visible link styles apply outside the works template'
   assert.ok(!/\.(?:site-header|site-footer)\s+nav\s+a\s*\{[^}]*text-decoration:\s*underline/u.test(css));
 });
 
-test('the two representative published works show the approved lead in title, og:title and H1', () => {
+test('representative published works show each credited name in title, og:title and H1', () => {
   for (const [code, name, supporting] of [
-    ['dsod-165', '大槻響（大槻ひびき）', '依本詩織'],
+    ['dsod-165', '大槻響（大槻ひびき）', '依本詩織（依本しおり）'],
     ['ipzz-917', '長濱蜜璃（長浜みつり）', null],
   ]) {
     const $ = readPage('works/' + code + '/index.html');
@@ -89,10 +103,7 @@ test('the two representative published works show the approved lead in title, og
     for (const [i, title] of titles.entries()) {
       assert.ok(title.includes(name), code + ' ' + i + ' ' + title);
       assert.ok([...title].length <= (i === 0 ? 60 : 70));
-      if (supporting) {
-        assert.ok(title.includes(supporting));
-        assert.ok(!title.includes(supporting + '（'));
-      }
+      if (supporting) assert.ok(title.includes(supporting), code + ' ' + i + ' ' + title);
     }
   }
 });

@@ -1,12 +1,14 @@
 ---
 import type {Review} from '../lib/reviews';
-import {reviewHref} from '../lib/reviews';
+import {reviewHref, publicWorkCopy} from '../lib/reviews';
 import type {SearchContent} from '../lib/search-content';
 import {decisionLevelLabel, paceLabel} from '../lib/search-content';
 import {decisionGuideViewModel} from '../lib/decision-guide.mjs';
 import {officialFactsFor} from '../lib/official-facts';
 import {sharesOfficialSeries} from '../lib/official-comparison-series.mjs';
 import {allowsWorkSeoNames} from '../lib/work-display-titles.mjs';
+import {batchThreeWorkEligible} from '../lib/batch-three-protection.mjs';
+import protectedTitles from '../../data/localization/protected-work-recommendation-titles.json';
 
 interface TimelineItem {
   phase: 'opening' | 'middle' | 'late';
@@ -19,6 +21,10 @@ const {content, related, timeline = [], showEvidenceMetrics = true} = Astro.prop
 const phaseLabel = {opening: '開端', middle: '中段', late: '後段'};
 const view = decisionGuideViewModel(content, timeline);
 const allowSeriesLabels = allowsWorkSeoNames(content.movie_id);
+const originalTitles = (protectedTitles as Record<string, Record<string, string>>)[content.movie_id];
+const localize = batchThreeWorkEligible(content.movie_id);
+const labelOptions = {keepShorterAliases: true};
+const currentCopy = (text: string) => localize ? publicWorkCopy(content.movie_id, text, labelOptions) : text;
 const currentFacts = allowSeriesLabels ? officialFactsFor(content.movie_id) : undefined;
 const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recommendations, hasMetrics, hasContent} = view;
 ---
@@ -32,11 +38,11 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
   </header>
 
   <div class="decision-summary">
-    {thesis && <p class="decision-thesis">{thesis}</p>}
+    {thesis && <p class="decision-thesis">{currentCopy(thesis)}</p>}
     {hasMetrics && <dl class="decision-metrics">
       {showEvidenceMetrics && quickDecision?.story_density && quickDecision.story_density !== 'unknown' && <div><dt>故事密度</dt><dd>{decisionLevelLabel(quickDecision.story_density)}</dd></div>}
       {showEvidenceMetrics && quickDecision?.pace && quickDecision.pace !== 'unknown' && <div><dt>節奏傾向</dt><dd>{paceLabel(quickDecision.pace)}</dd></div>}
-      {presentation.length > 0 && <div><dt>呈現方式</dt><dd>{presentation.join(' · ')}</dd></div>}
+      {presentation.length > 0 && <div><dt>呈現方式</dt><dd>{presentation.map(currentCopy).join(' · ')}</dd></div>}
     </dl>}
   </div>
 
@@ -45,7 +51,7 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
       {view.timeline.map((item: TimelineItem) => (
         <article class={`timeline-stop ${item.phase}`}>
           <div class="timeline-index"><span>{phaseLabel[item.phase]}</span><b>{item.label}</b></div>
-          <p>{item.summary}</p>
+          <p>{currentCopy(item.summary)}</p>
           <small>抽樣窗 {item.evidence_windows.map((index) => index + 1).join('、')}</small>
         </article>
       ))}
@@ -55,11 +61,11 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
   {(audienceFor.length > 0 || audienceNotFor.length > 0) && <div class="fit-grid">
     {audienceFor.length > 0 && <section>
       <h3>比較適合</h3>
-      <ul>{audienceFor.map((item) => <li>{item}</li>)}</ul>
+      <ul>{audienceFor.map((item) => <li>{currentCopy(item)}</li>)}</ul>
     </section>}
     {audienceNotFor.length > 0 && <section class="not-for">
       <h3>可能不適合</h3>
-      <ul>{audienceNotFor.map((item) => <li>{item}</li>)}</ul>
+      <ul>{audienceNotFor.map((item) => <li>{currentCopy(item)}</li>)}</ul>
     </section>}
   </div>}
 
@@ -72,9 +78,9 @@ const {quickDecision, thesis, presentation, audienceFor, audienceNotFor, recomme
           return review && (
             <a href={reviewHref(review)}>
               <span class="mono-value">{item.movie_id}</span>
-              <b>{review.data.displayShortTitle ?? review.data.title}</b>
+              <b>{originalTitles?.[item.movie_id] ?? (localize ? publicWorkCopy(item.movie_id, review.data.displayShortTitle ?? review.data.title, labelOptions) : review.data.displayShortTitle ?? review.data.title)}</b>
               {currentFacts && sharesOfficialSeries(currentFacts, officialFactsFor(item.movie_id)) && <small>同官方系列</small>}
-              <p>{item.reason}</p>
+              <p>{currentCopy(item.reason)}</p>
               <small>共同：{item.shared_signals.join('、')}　／　差異：{item.contrast_signals.join('、')}</small>
             </a>
           );

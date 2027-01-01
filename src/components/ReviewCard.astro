@@ -1,9 +1,10 @@
 ---
 import type {Review} from '../lib/reviews';
-import {formatDate, reviewHref, visibleTags} from '../lib/reviews';
+import {formatDate, publicWorkCopy, reviewHref, visibleTags} from '../lib/reviews';
 import TagList from './TagList.astro';
 interface Props {review: Review; priority?: boolean;}
 const {review, priority = false} = Astro.props;
+const labelOptions = {keepShorterAliases: true};
 ---
 <article class="review-card">
   <a class="cover-frame" href={reviewHref(review)} aria-label={`閱讀 ${review.data.id} 影評`}>
@@ -12,8 +13,8 @@ const {review, priority = false} = Astro.props;
   </a>
   <div class="card-copy">
     <p class="number">{review.data.id}</p>
-    <h3><a href={reviewHref(review)}>{review.data.title}</a></h3>
-    <p class="talent">{review.data.actress.join('、') || '演員資料待補'}</p>
+    <h3><a href={reviewHref(review)}>{publicWorkCopy(review.data.id, review.data.title, labelOptions)}</a></h3>
+    <p class="talent">{publicWorkCopy(review.data.id, review.data.actress.join('、'), labelOptions) || '演員資料待補'}</p>
     <TagList tags={visibleTags(review).slice(0, 3)} />
   </div>
 </article>
