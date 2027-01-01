@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "DJCY-010",
+  "review_sha256": "115f1bede9d6ebd98b9b5241038a3d44358d5d24dc35a3ff6129a8d1ddd1cc99",
+  "selected_thesis": "來源簡介比「素人」標籤更具辨識力：它以四位女性角色和反覆催吐為企劃重點；但官方資料不足，不能確認系列順序、版本或成片表現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "強●エンドレス嘔吐",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "強●エンドレス嘔吐",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較來源標籤與簡介所能回答的選片問題，並釐清宣傳中的集數說法尚未獲官方系列資料確認。",
+    "source_keywords": [
+      "強●エンドレス嘔吐",
+      "素人企劃",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源檔簡介以四位女性角色、反覆催吐及嘔吐題材作為企劃重點。",
+      "supports": "本作的具體題材判斷與適合讀者的取捨。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源標籤含「素人」，簡介另稱本作為「第三彈」。",
+      "supports": "標籤不足以說明本作設定；第三彈僅能作為來源文案說法。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期為 2026-12-25；官方日期、片長、導演及系列均尚無紀錄。",
+      "supports": "日期類型須分列，且不能推定官方版本或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源簡介中的四個暱稱當成已核實的演員署名。",
+    "未把來源文案的「第三彈」當成已核實的官方系列集數或前後作關係。",
+    "未推測官方日期、各版本片長、導演、評價、章節或影片呈現方式。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

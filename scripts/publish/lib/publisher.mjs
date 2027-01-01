@@ -1,4 +1,5 @@
 import {isExcluded} from '../../../src/lib/exclusions.mjs';
+import {VERIFIED_COVER_PATH} from './verified-cover-ratings.mjs';
 
 const normalizePath = (value) => value.replaceAll('\\', '/');
 
@@ -33,9 +34,10 @@ export const unexpectedPublishPaths = (paths, movieId) => {
   return [...new Set(paths.map(normalizePath))].filter((path) => !allowed.has(path)).sort();
 };
 
-export const selectPublishChanges = ({trackedPaths = [], untrackedPaths = [], movieId}) => {
+export const selectPublishChanges = ({trackedPaths = [], untrackedPaths = [], movieId, syncedCoverRatings = false}) => {
   if (isExcluded(movieId)) throw new Error(`${movieId}: excluded work cannot be committed`);
   const allowed = allowedPublishPaths(movieId);
+  if (syncedCoverRatings) allowed.add(VERIFIED_COVER_PATH);
   const normalizedTracked = [...new Set(trackedPaths.map(normalizePath).filter(Boolean))];
   const unexpectedTracked = normalizedTracked.filter((path) => !allowed.has(path)).sort();
   if (unexpectedTracked.length) {

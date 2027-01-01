@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "FTHTD-248",
+  "checked_at": "2026-12-31",
+  "note": "寫稿前刷新（每小時新稿與 OldFix 共用）：只收官方頁或既有公開 API 可核對的項目；不取代來源檔日期。",
+  "label": {
+    "value": "FALENO TUBE",
+    "source_url": "https://api.video.dmm.co.jp/graphql",
+    "also_confirmed_via": "https://video.dmm.co.jp/av/content/?id=1fthtd00248",
+    "checked_at": "2026-12-31"
+  },
+  "links": [
+    {
+      "label": "FANZA 配信版商品頁",
+      "url": "https://video.dmm.co.jp/av/content/?id=1fthtd00248",
+      "checked_at": "2026-12-31",
+      "opened": true,
+      "via": "公開前端 GraphQL"
+    },
+    {
+      "label": "本站來源頁",
+      "url": "https://cc18.tv/player.php?uuid=oEasQg9RH9z&cat=19",
+      "checked_at": "2026-12-31",
+      "opened": false,
+      "note": "供核對來源檔，不是片商官網"
+    }
+  ],
+  "actress_official_x": null,
+  "fanza_review": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含評分欄位；未另開日本 IP。",
+    "checked_at": "2026-12-31"
+  },
+  "fanza_chapters": {
+    "status": "unrecorded",
+    "reason": "既有台灣 IP GraphQL 流程不含章節欄位；片商官網若無章節表則不編造。",
+    "checked_at": "2026-12-31"
+  },
+  "same_actress_on_site": [
+    {
+      "id": "FTHTD-225",
+      "title": "從天使降臨到天界變局：多人奇幻設定怎麼選",
+      "path": "/works/fthtd-225/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "KNMB-131",
+      "title": "KNMB-131｜天羽梨梨花的紀錄片式包裝",
+      "path": "/works/knmb-131/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MILK-306",
+      "title": "MILK-306 天羽梨梨花｜師生保密劇選片評析",
+      "path": "/works/milk-306/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MIMK-305",
+      "title": "世界規則先於人物關係：這部改編作怎麼選",
+      "path": "/works/mimk-305/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MUFR-013",
+      "title": "受邀加入，還是既有伴侶？從關係起點選片",
+      "path": "/works/mufr-013/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "MXGS-1447",
+      "title": "MXGS-1447｜天羽梨梨花的接吻主題企劃",
+      "path": "/works/mxgs-1447/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "QBD-104",
+      "title": "從造型變化到人物關係：小日向芽瑠作品的選片差異",
+      "path": "/works/qbd-104/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "SUJI-318",
+      "title": "SUJI-318 咲月ひな｜搭訕後轉向跟蹤的危險設定",
+      "path": "/works/suji-318/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "SUJI-319",
+      "title": "SUJI-319 小日向芽瑠｜パイパン田舎美少女",
+      "path": "/works/suji-319/",
+      "found_by": "repo search content/reviews for same actress name",
+      "checked_at": "2026-12-31"
+    }
+  ],
+  "japan_ip": {
+    "queued": false,
+    "reason": "necessary_fields_present",
+    "checked_at": "2026-12-31"
+  }
+}
