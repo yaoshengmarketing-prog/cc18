@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-917",
+  "generated_at": "2027-01-01T11:55:34.135Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-917.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "平野楓",
+    "premise": "作品以「平野楓」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「平野楓」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "平野楓",
+      "口交"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女",
+      "學生妹"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交",
+      "騎乘位",
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "MIDA-917 應按繼親家庭關係選片，還是按來源標籤中的校園風格選片？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA917",
+      "supports": "官方日文題名以妻子外出期間的繼女關係為前提；作品頁列發售日、DVD 版資料、導演與廠牌標籤，系列欄未列。核對日為 2027 年 1 月 1 日。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已提供的 FANZA 公開前端核對結果列配信開始日與配信版片長。核對日為 2027 年 1 月 1 日。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2gHsfP4Xcfg&cat=19",
+      "supports": "已提供的本站來源檔快照記錄人物關係、校園相關標籤與日期；本次未開啟來源頁。"
+    }
+  ],
+  "angle_candidates": [
+    "繼親家庭關係與校園風格標籤，哪一項更能說明本作設定",
+    "DVD 與配信版的日期、片長如何分開核對",
+    "學生設定的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "公開題名與來源簡介都以妻子外出時的繼親家庭越界情境為核心；單一校園相關標籤不足以證明故事發生在校園。選片時也須留意簡介涉及非自願情境。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "平野楓",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "setting",
+      "value": "學生設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "平野楓｜妻子外出時的繼親家庭設定",
+  "display_short_title": "平野楓的繼親家庭設定",
+  "title": "家庭角色界線比校園風格標籤更能辨識本作",
+  "seo_title": "MIDA-917 平野楓｜繼親家庭設定與版本資料",
+  "social_title": "平野楓的繼親家庭設定：題材與版本怎麼選",
+  "short_review": "MIDA-917 由平野楓演出。片商日文題名與本站來源簡介都以妻子外出時的繼親家庭關係為前提；來源雖有校園相關標籤，現有簡介未建立校園場景。簡介亦涉及非自願情境，對此題材有界線的讀者可據此避開。DVD 與配信版各有獨立片長紀錄，不宜用其中一版代稱另一版。",
+  "editorial_angle": "用公開設定釐清家庭關係主軸、校園相關標籤的限制，以及兩種商品版本的資料差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商日文題名與本站來源簡介都以妻子外出期間的繼親家庭關係為前提。",
+      "supports": "家庭角色界線是比單一校園相關標籤更具體的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介涉及非自願情境。",
+      "supports": "適合與不適合的建議須明示這項題材界線，不推論成片呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 DVD 版 120 分鐘；FANZA 公開前端資料列配信版 118 分鐘。",
+      "supports": "兩版片長相差兩分鐘，選購時應按版本核對；差異本身不證明內容如何不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列，程式掃描亦未找到本站其他已發布的同演員評析頁。",
+      "supports": "目前無從建立同系列或站內同演員作品的具體對照，也不能指定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源標籤推論成已核實的校園場景或角色年齡。",
+    "未由兩版片長差異推論刪減內容或成片品質。",
+    "未補寫同演員作品、官方系列、前後作、觀眾評價或影片章節。",
+    "未描述未觀看的畫面、聲音、台詞或演出。"
+  ],
+  "decision_guide": {
+    "thesis": "想按公開資料挑選繼親家庭越界題材，可先看本作的故事前提；若排斥非自願情境，來源簡介已提供避開的理由。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "片商題名與來源簡介均以妻子外出時的繼親家庭關係為前提。",
+      "來源有校園相關標籤，但現有簡介沒有建立校園場景。",
+      "來源簡介涉及非自願情境，適合先確認自己的題材界線。"
+    ],
+    "audience_for": [
+      "想以明確的家庭角色關係，而非單靠標籤挑選作品的讀者。",
+      "選購前會分別核對 DVD 與配信版商品資料的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸繼親家庭越界或非自願情境的讀者。",
+      "只想找已由公開簡介確認有校園場景的讀者。"
+    ],
+    "questions_answered": [
+      "本作的主要公開設定是什麼？",
+      "三種日期紀錄及兩版片長有何差別？",
+      "目前能否依同演員作品、官方章節或評價比較？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定認識本作",
+      "body": "MIDA-917 由 MOODYZ 推出，演員主要名稱沿用來源人物關係中的「平野楓」，片商官方日文署名也是平野楓。片商日文題名與本站來源簡介都把妻子外出期間的繼親家庭關係放在故事前提。來源另列一項校園相關標籤，但現有題名與簡介未建立校園場景；若以那個標籤選片，可能會誤認故事重心。簡介還涉及非自願情境，這是需要先留意的題材界線。這些資料只說明公開設定，不能據此評斷成片品質。"
+    },
+    {
+      "heading": "版本與日期要分開看",
+      "body": "[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA917)列官方發售日為 2027 年 1 月 5 日，DVD 品番為 MIDA917。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 30 日，FANZA 品番為 mida00917。本站來源檔日期原值為 2026 年 12 月 30 日；即使與官方配信開始日同日，來源檔日期類型尚未核實，仍須作為第三項紀錄保留。\nMOODYZ 官方作品頁記錄 DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00917)對應的配信版片長為 118 分鐘。\n兩個版本的紀錄相差兩分鐘。這項數字差異有助於核對商品版本，現有資料尚不能回答內容差異是什麼。"
+    },
+    {
+      "heading": "人物、系列與站內比較",
+      "body": "官方作品頁列導演為大崎広浩治、標籤／レーベル為 MOODYZ DIVA；官方系列欄未列。官方資料與本站已發布頁都尚無足以確認本作前後作的紀錄，不能憑番號推定順序。程式掃描結果顯示，目前本站沒有其他已發布的同演員評析頁，因此此處沒有可核對的站內同演員作品可供比較。若想在繼親家庭關係與校園風格之間作選擇，本作的公開前提明確指向前者；若必須確認校園場景，現有資料尚不足以支持選它。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "本次官方資料核對日為 2027 年 1 月 1 日。發售日、DVD 資料、導演及系列欄狀態取自 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA917)；演員署名可對照 [MOODYZ 官方女優頁](https://moodyz.com/actress/detail/871610)。配信日期與版本資料取自 FANZA 公開前端核對結果。官方女優 X 帳號尚無紀錄。\n正版入口包括上方的 MOODYZ 官方作品頁與 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida917/)網址取自片商官方作品頁的購買連結，本次未開啟該商品頁，因此不引用該頁其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=2gHsfP4Xcfg&cat=19)僅供對照來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄；官方章節表也尚無紀錄。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何同時有三項日期？\n2027 年 1 月 5 日是官方發售日，2026 年 12 月 30 日是官方配信開始日；本站來源檔也記 2026 年 12 月 30 日，但來源檔日期類型尚未核實，不能因同日就替它更名。\n\n### DVD 與配信版該怎麼選？\nDVD 版片長為 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00917)對應的配信版片長為 118 分鐘。\n先按要購買的版本核對品番與商品資料；目前沒有可核對的內容差異說明。\n\n### 能參考同演員評析、章節或評價嗎？\n目前本站沒有其他已發布的同演員評析頁；官方章節表、FANZA 評價分數與評論均尚無紀錄。現階段只能依公開的家庭關係設定及題材界線作初步取捨。"
+    }
+  ],
+  "cover_skip_reason": "本次提供的資料沒有同一商品版本的官方非露骨封面與 2 至 3 張可逐張核對的獨立劇照，也沒有足以確認演出者在該版本發行時已成年的公開來源，因此不作封面還原度評分。",
+  "local_codex_handoff": {
+    "source_sha256": "812adcda6df3dcbe41196dfb16ddead1864d6102d5686ab83f7e3507dfe60e10",
+    "response_sha256": "6e1038472cd69256ab665c154443754e449760ae360772f12a5a403b556c5ef9",
+    "research_input_sha256": "a5cd7a4c7e8913c77452dd08c44019369c4032eab13827abd8d4da5bdb6f4741",
+    "official_facts_sha256": "e100ccf91a1d877c6d2fe1c69661a5779b2897c135dde8a24c225944de2847ef",
+    "official_listings_sha256": "24e52e1b1670dacbdcdf7bc2c21de2630cdae628637b9a39ff10576d03edae0e",
+    "related_source_ids": []
+  }
+}

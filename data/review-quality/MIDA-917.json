@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-917",
+  "review_sha256": "2b63c6896a84bb081be455b9edb88f2e31125a87d993218da9d2a8fe224c6237",
+  "selected_thesis": "公開題名與來源簡介都以妻子外出時的繼親家庭越界情境為核心；單一校園相關標籤不足以證明故事發生在校園。選片時也須留意簡介涉及非自願情境。",
+  "title_basis": {
+    "performer": "平野楓",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "平野楓",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "平野楓",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "用公開設定釐清家庭關係主軸、校園相關標籤的限制，以及兩種商品版本的資料差異。",
+    "source_keywords": [
+      "平野楓",
+      "美少女設定",
+      "學生設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商日文題名與本站來源簡介都以妻子外出期間的繼親家庭關係為前提。",
+      "supports": "家庭角色界線是比單一校園相關標籤更具體的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源簡介涉及非自願情境。",
+      "supports": "適合與不適合的建議須明示這項題材界線，不推論成片呈現方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品頁列 DVD 版 120 分鐘；FANZA 公開前端資料列配信版 118 分鐘。",
+      "supports": "兩版片長相差兩分鐘，選購時應按版本核對；差異本身不證明內容如何不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列，程式掃描亦未找到本站其他已發布的同演員評析頁。",
+      "supports": "目前無從建立同系列或站內同演員作品的具體對照，也不能指定前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標籤推論成已核實的校園場景或角色年齡。",
+    "未由兩版片長差異推論刪減內容或成片品質。",
+    "未補寫同演員作品、官方系列、前後作、觀眾評價或影片章節。",
+    "未描述未觀看的畫面、聲音、台詞或演出。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-31T16:00:00.000Z"
+}
