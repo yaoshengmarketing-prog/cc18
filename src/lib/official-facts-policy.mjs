@@ -1,6 +1,8 @@
 // Official facts (title_ja, Japanese performer names, per-version dates, runtime,
 // director, official series) are stored per work in data/official-facts/<ID>.json.
 // They never replace source-record dates: the page shows both and labels each.
+import {validateCoverRating} from './cover-rating-policy.mjs';
+
 export const OFFICIAL_FACTS_SCHEMA_VERSION = 1;
 export const OFFICIAL_DATE_TYPES = ['dvd_release', 'distribution_start', 'official_release'];
 export const OFFICIAL_PENDING_FIELDS = ['title_ja', 'performers_ja', 'dates', 'runtimes', 'director', 'series'];
@@ -161,6 +163,7 @@ export function validateOfficialFacts(facts, id) {
   if (facts.fetch_status === 'unreadable' && !(typeof facts.unreadable_reason === 'string' && facts.unreadable_reason.trim())) {
     fail('unreadable facts need unreadable_reason');
   }
+  if (facts.cover_comparison !== undefined) validateCoverRating(facts.cover_comparison, facts);
 
   return facts;
 }

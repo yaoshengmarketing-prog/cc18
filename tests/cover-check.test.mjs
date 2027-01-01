@@ -1,12 +1,15 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import legacy from '../data/cover-comparison-pilot.json' with {type: 'json'};
+import supplements from '../data/cover-comparison-supplements.json' with {type: 'json'};
 import verified from '../data/cover-comparison-verified.json' with {type: 'json'};
 import searchIndex from '../data/search-index-v1.json' with {type: 'json'};
 import {batchThreeProtectedPaths} from '../src/lib/batch-three-protection.mjs';
 import {excludedIds} from '../src/lib/exclusions.mjs';
 import {normalizeCatalogCode} from '../src/lib/catalog-search.mjs';
 import {coverGrade, coverSearchValues, getCoverComparison} from '../src/lib/cover-check.mjs';
+import {performerCoverRatingsById} from '../src/lib/performer-cover-ratings.mjs';
+import {readScheduledCoverRating} from '../src/lib/scheduled-cover-ratings.mjs';
 import {cc18WorkPromoHref} from '../src/lib/cc18-promo-link.mjs';
 
 test('cover check uses the exact CC18 work URL and falls back to the CC18 homepage', () => {
@@ -49,6 +52,11 @@ test('verified comparisons use distinct same-product stills and keep legacy cont
     assert(entry.conclusion.trim() && !/依據樣品圖比對|僅供參考|未觀看正片/u.test(entry.conclusion), code);
     assert(!notes.has(entry.conclusion), code);
     notes.add(entry.conclusion);
+    if (entry.scores) {
+      const {sample, note, ...published} = readScheduledCoverRating(code);
+      assert.deepEqual(entry, JSON.parse(JSON.stringify(published)), code);
+      continue;
+    }
     for (const image of [comparison.cover, ...entry.samples]) assert.match(image, officialImage, code);
     if (legacy[code]) {
       for (const key of ['note', 'sample']) assert.equal(comparison[key], legacy[code][key], code);
@@ -63,6 +71,32 @@ test('verified comparisons use distinct same-product stills and keep legacy cont
       for (const sample of entry.samples) assert.equal(sample.match(fanzaImage)?.[1], cid, code);
     }
   }
+});
+
+test('every visible pilot note has a reviewed supplement or a documented missing review', () => {
+  const awaitingReview = new Set(['ADN-810', 'SNOS-422']);
+  const hanCount = (value) => (value.match(/\p{Script=Han}/gu) ?? []).length;
+  const supplemented = [];
+
+  for (const [code, original] of Object.entries(legacy)) {
+    const comparison = getCoverComparison(code);
+    if (!comparison || comparison.note !== original.note) continue;
+    if (awaitingReview.has(code)) {
+      assert.equal(comparison.conclusion, undefined, code);
+      assert.equal(comparison.score, undefined, code);
+      continue;
+    }
+
+    const supplement = supplements[code];
+    assert(comparison.conclusion && supplement, code);
+    assert(hanCount(supplement) >= hanCount(original.note), code);
+    assert(!supplement.includes(comparison.conclusion) && supplement !== original.note, code);
+    assert.doesNotMatch(supplement, /服裝|衣料|配件|髮型|瀏海|打光|色調|背景|布景|道具/u, code);
+    assert.deepEqual(supplement.match(/\d+/gu), original.note.match(/\d+/gu), code);
+    supplemented.push(code);
+  }
+
+  assert.deepEqual(Object.keys(supplements).sort(), supplemented.sort());
 });
 
 test('cover search includes every indexed cast name and preserves catalog and display matches', () => {
@@ -124,4 +158,21 @@ test('cover search keeps cast display values and deduplicates normalized string 
     names: {aliases: [' Ａｌｉａｓ ', {value: 'alias'}, {value: '另一個別名'}, {}, null, ' ']},
   }]);
   assert.deepEqual(values, ['ab001', '主演姓名', '卡片姓名', 'alias', '另一個別名']);
+});
+
+test('performer ratings credit the sole cast member or the explicitly assessed performer', () => {
+  const ratings = performerCoverRatingsById(searchIndex.movies);
+  const includes = (actor, code) => ratings.get(actor)?.some((rating) => rating.code === code) ?? false;
+  assert(includes('cc18.tv:actor:72', 'DSOD-165'));
+  assert(!includes('cc18.tv:actor:39679', 'DSOD-165'));
+  assert(includes('cc18.tv:actor:25900', 'DSOD-125'));
+  for (const [actor, rows] of ratings) {
+    assert.equal(new Set(rows.map(({code}) => code)).size, rows.length, actor);
+    for (const {code, score, conclusion, grade} of rows) {
+      assert.equal(score, verified[code].score, code);
+      assert.equal(conclusion, verified[code].conclusion, code);
+      assert.equal(grade, coverGrade(score), code);
+    }
+  }
+  assert(![...ratings.values()].flat().some(({code}) => code === 'DSJH-020'));
 });

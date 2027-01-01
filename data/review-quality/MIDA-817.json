@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-817",
+  "review_sha256": "d99447d2ada25199e7bc1e3f78b766ec5cf2ad6e6b8affa3b6c0fec3a9970a79",
+  "selected_thesis": "本作的公開文案以風見渚月的出道介紹為中心；本站收錄的 MIDA-851 則以高強度身體開發企劃為中心。讀者可依想看的企劃方向選擇，不能據此推論成片品質。",
+  "title_basis": {
+    "performer": "風見渚月",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "風見渚月",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "新人",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "風見渚月",
+    "presentation_feature": "新人",
+    "editorial_judgment": "用兩部作品公開簡介的企劃差異回答同演員選片問題，並分清三種日期及兩個版本的片長。",
+    "source_keywords": [
+      "風見渚月",
+      "新人",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方作品資料",
+      "supports": "風見渚月的日文署名、出道原題、官方發售日、DVD 版片長、導演及系列欄狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料",
+      "supports": "官方配信開始日、配信版片長與 FANZA 品番。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源檔簡介",
+      "supports": "文案以來自東北、文靜靦腆的出道形象作介紹；這些宣傳描述不作為人物經歷或演出品質的證明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-851 來源簡介及本站已發布評析",
+      "supports": "該作被稱為第二部專屬作品，公開設定轉向高強度身體開發與拘束元素，可與本作的出道介紹作選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不將來源文案中的出身地與性格描述當作已核實的人物經歷。",
+    "不依「第二部」宣傳說法指定兩作的官方前後作關係。",
+    "不推論兩個版本的內容差異、影片章節、演出表現或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
