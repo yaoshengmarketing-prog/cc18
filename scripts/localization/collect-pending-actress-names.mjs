@@ -87,9 +87,10 @@ export async function writePendingActressNames(rootDir = root) {
       await rm(temporary, {force: true});
     }
   }
-  console.log(`待補女優姓名：${result.performers.length} 筆（${next === current ? '內容相同' : '已更新'}）`);
+  return {count: result.performers.length, changed: next !== current};
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  await writePendingActressNames();
+  const {count, changed} = await writePendingActressNames();
+  console.log(`待補女優姓名：${count} 筆（${changed ? '已更新' : '內容相同'}）`);
 }

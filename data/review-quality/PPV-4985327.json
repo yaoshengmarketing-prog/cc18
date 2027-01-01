@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "PPV-4985327",
+  "review_sha256": "9d26f512973500ac2b20a271303a30872c8d689b3ad7c8c176e12d5afba59853",
+  "selected_thesis": "來源標題給出了比分類標籤更具體的選片線索，但缺少官方簡介與版本資料，不能據此推論實際呈現。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "獨家",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "自拍形式",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "獨家",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "比較來源標題的具體情境與分類標籤的資訊範圍，說明現階段能如何選片。",
+    "source_keywords": [
+      "獨家",
+      "素人企劃",
+      "自拍形式",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題提到工作壓力及兩名男性參與。",
+      "supports": "可辨認宣傳情境，但不能推論影片中的具體互動或呈現品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源快照列有素人、自拍及個人拍攝等標籤。",
+      "supports": "標籤可供分類搜尋，不能單獨證實人物身分或實際拍攝方式。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "提供的官方資料摘要未取得日期、片長、導演、系列、章節及評價。",
+      "supports": "相關欄位應保留尚無紀錄的狀態，不由來源檔日期推定官方日期。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、經歷及官方日文署名",
+    "官方發售日、配信開始日與各版本片長",
+    "實際拍攝方式、影片段落與演出品質",
+    "導演、系列、前後作及觀眾口碑"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}

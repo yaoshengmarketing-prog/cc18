@@ -1,20 +1,33 @@
 {
   "schema_version": 2,
   "id": "FNS-268",
-  "checked_at": "2026-11-27T11:14:33.195Z",
-  "review_sha256": "027b15993d10b9dd81e937f509335dbe1c5c76144ba8072535796730ac987798",
+  "checked_at": "2026-12-29T16:18:07.263Z",
+  "review_sha256": "ca885fd7cac13e1b09f8b9224bc8d2b3e8d81cf289493d3d75f81a94e17785d5",
   "status": "PASS_WITH_NOTES",
   "passed": true,
   "publishable": true,
   "issues": [],
   "repair_issues": [],
   "notes": [
+    "formulaic_pivot_observed",
     "title_lacks_source_core_concept",
     "missing_creative_reconstruction_audit",
     "insufficient_presentation_signals",
+    "insufficient_audience_fit",
     "insufficient_search_intents"
   ],
   "findings": [
+    {
+      "code": "formulaic_pivot_observed",
+      "scope": "PASS_WITH_NOTES",
+      "matches": 1,
+      "locations": [
+        {
+          "paragraph": 6,
+          "excerpt": "這部作品的差異不在運動本身，而在「經常到友人家」與「瞞著友人」兩層關係。公開簡介先交代反覆見面的背景，再把姊姊的日常健身放進同一個空間；讀者若偏好生活場景帶出的熟人關係，可以據此選片。想看網路事件、住處曝光等外部衝突者，則可先看 FNS-261。官方章節表尚無紀錄，不能據文案推定"
+        }
+      ]
+    },
     {
       "code": "title_lacks_source_core_concept",
       "scope": "PASS_WITH_NOTES",
@@ -29,16 +42,20 @@
       "scope": "PASS_WITH_NOTES"
     },
     {
+      "code": "insufficient_audience_fit",
+      "scope": "PASS_WITH_NOTES"
+    },
+    {
       "code": "insufficient_search_intents",
       "scope": "PASS_WITH_NOTES"
     }
   ],
   "metrics": {
-    "sections": 3,
+    "sections": 6,
     "evidence_items": 2,
     "distinct_video_windows": 0,
     "repeated_sentence_groups": 0,
     "search_questions": 2,
-    "recommendations": 2
+    "recommendations": 1
   }
 }

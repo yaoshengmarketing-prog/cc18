@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "id": "REBD-884",
+  "generated_at": "2026-12-29T20:18:23.674Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/REBD-884.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "Asuna7",
+    "premise": "作品以「Asuna7」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「Asuna7」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "Asuna7",
+      "夏日池畔",
+      "河合明日菜"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由河合明日菜演出，本作的池畔企劃與本站其他已發布作品，在公開設定上有什麼差別？",
+  "research_sources": [
+    {
+      "url": "https://cc18.tv/player.php?uuid=uDaHaIvam6A&cat=19",
+      "supports": "來源檔記錄本作的度假村、泳池與淋浴等企劃設定，以及日期原值；本次未另開啟此頁。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對的 FANZA 公開前端資料記錄官方發售日、配信開始日、配信版片長、演員日文署名、導演與系列。"
+    },
+    {
+      "url": "https://video.dmm.co.jp/av/content/?id=h_346rebd00884",
+      "supports": "已提供並核對的 FANZA 配信版商品連結。"
+    }
+  ],
+  "angle_candidates": [
+    "以度假村與池畔場景，對照同演員的挑戰及角色設定企劃。",
+    "說清三種日期紀錄與配信版片長，協助讀者核對商品。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作適合想按夏日戶外場景挑選河合明日菜作品的讀者；若更在意明確的任務規則或人物處境，本站其他已發布作品有更直接的設定。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "河合明日菜",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "Asuna7",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "Asuna（河合あすな）",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "REBD-884 河合明日菜｜夏日池畔選片評析",
+  "display_short_title": "河合明日菜的夏日池畔企劃",
+  "title": "池畔場景與挑戰企劃，怎麼選河合明日菜的作品",
+  "seo_title": "REBD-884 河合明日菜｜夏日池畔企劃怎麼選",
+  "social_title": "河合明日菜的夏日池畔企劃｜公開設定與選片差異",
+  "short_review": "REBD-884 以度假村、泳池及夏日戶外場景為公開簡介的重點。相較本站收錄的十分鐘挑戰或電影院情境，本作更適合先按場景挑片；公開資料不足以判斷實際呈現或口碑。",
+  "editorial_angle": "從公開簡介的場景安排出發，對照同演員作品中可核實的任務規則與人物處境。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以度假村、泳池、淋浴及夏日戶外場景介紹企劃。",
+      "supports": "以場景作為本作的選片切入點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ABF-401 的已提供簡介設定十分鐘挑戰；ABF-409 設定在工作地點的電影院，並強調不能出聲的處境。",
+      "supports": "比較同演員作品的具體設定及選片差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料列出兩種官方日期及配信版片長。",
+      "supports": "分別標明日期類型與片長版本。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源文案的讚語當成成片品質或演員表現的結論。",
+    "未依系列名稱或番號推定官方前後作。",
+    "未推寫影片章節、實際畫面、聲音或觀眾評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想按夏日池畔與度假村場景挑片，可先看本作；想要有明確挑戰規則或人物處境的企劃，可比較本站其他河合明日菜作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "本作來源簡介以度假村、泳池與夏日戶外場景為重點。",
+      "ABF-401 的公開設定是十分鐘挑戰，ABF-409 則是電影院裡不能出聲的處境。"
+    ],
+    "audience_for": [
+      "想依池畔與夏日戶外場景挑選河合明日菜作品的讀者。",
+      "想先核對官方配信資料，再與同演員其他企劃比較的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好十分鐘挑戰這類明確任務規則的讀者。",
+      "必須先有官方章節表或評價分數才能決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與本站其他河合明日菜作品的公開設定有何差異？",
+      "三筆同日日期分別代表什麼？",
+      "目前能核對哪個版本的片長、章節與評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從池畔場景認識本作",
+      "body": "REBD-884 由河合明日菜演出，官方日文署名為河合あすな，片商為 REbecca。來源簡介把綠樹環繞的度假村、盛夏戶外、泳池與淋浴列為企劃場景。這些公開設定讓本作的選片線索落在地點與夏日氣氛，而非一項需要完成的挑戰，或一段有明確職業衝突的人物關係。簡介中的外貌讚語屬於宣傳文案，不能據此判斷成片品質；官方章節表尚無紀錄，也無法按簡介所列場景推定影片分段。"
+    },
+    {
+      "heading": "和河合明日菜其他作品怎麼選",
+      "body": "本站已發布的同演員評析提供了具體對照：[ABF-401](/works/abf-401/)的來源設定是素人男性與河合明日菜之間的十分鐘挑戰，讀者可以先依規則明確的企劃來選；[ABF-409](/works/abf-409/)則把工作地點的電影院與不能出聲的處境放在中心，適合在意人物所處限制的讀者。本作公開簡介著重池畔與度假村，適合優先按場景挑片的人。這是三部作品宣傳設定的差別，不能用來推論哪部的實際演出更好。\n\n本站另有[ABF-393](/works/abf-393/)的潤滑液企劃，以及[ABF-385](/works/abf-385/)的按摩服務設定評析，可依各自題材繼續比較。這些連結都是本站已發布的同演員作品；目前沒有資料足以將它們列為本作同系列作品。"
+    },
+    {
+      "heading": "適合誰，以及資料能回答到哪裡",
+      "body": "想找河合明日菜的夏日戶外與泳池題材，本作的來源簡介提供了直接的場景線索。若你希望選片依據是十分鐘挑戰的規則，ABF-401 更貼近這項需求；若想看電影院工作地點所帶來的人物處境，可先查 ABF-409。若必須先知道各段內容或參考讀者評分，這次資料還不足以支持那種挑法：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。"
+    },
+    {
+      "heading": "官方資料、版本與正版連結",
+      "body": "已核對資料列本作官方日文原題為「Asuna7 夏の日のプールサイド・河合あすな」，導演為ザック荒井，官方系列為「Asuna（河合あすな）」，標籤／レーベル為 REbecca，FANZA 品番為 h_346rebd00884。官方資料與本站已發布頁尚無足夠依據指定本作的前作或後作；女優官方 X 尚無紀錄。\n\nFANZA 公開前端資料記錄的官方發售日為 2024 年 11 月 7 日，官方配信開始日也是 2024 年 11 月 7 日。本站來源檔日期原值為 2024 年 11 月 7 日；雖然三者同日，仍是三筆不同紀錄，來源檔日期類型尚未核實。\n\n配信版片長為 70 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=h_346rebd00884)可供核對正版配信商品。DVD 版片長尚無紀錄，Blu-ray 版片長尚無紀錄；本次提供的正版外連也沒有片商作品頁或 FANZA DVD 商品頁，故不另列網址。[本站來源頁](https://cc18.tv/player.php?uuid=uDaHaIvam6A&cat=19)供核對來源檔，並非片商官網。\n\n官方日期、配信版片長、導演及系列取自已核對的[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；企劃簡介與來源檔日期另按本站來源紀錄保留。本次核對日為 2026 年 12 月 30 日。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼三筆日期相同，還要分開寫？\n官方發售日與官方配信開始日各有自己的日期類型；本站來源檔也記同一天，但來源檔日期類型尚未核實，不能替它改名。\n\n### 配信版和實體版片長能比較嗎？\n目前只有配信版片長有已核對紀錄。DVD 與 Blu-ray 版片長尚無紀錄，因此無法比較版本差距。\n\n### 有官方章節表或 FANZA 評價可參考嗎？\n官方章節表、FANZA 評價分數與評論均尚無紀錄。目前可依公開簡介的場景設定，與本站同演員作品的不同企劃方向選片。"
+    }
+  ],
+  "local_codex_handoff": {
+    "source_sha256": "0a744cae42cf527604a9671a5b3b0f3fba17ddecd7ced4a5ec5c4bb02b922569",
+    "response_sha256": "1d3363b4ab4e32ef5f42f4c34962525cf397c426f4f8bcbc12fd472b6121278e",
+    "research_input_sha256": "29ee657be49c3eee4166653deea8ac6fd9a2654c3430aa4e5419df31462628bf",
+    "official_facts_sha256": "4d26f591b3df73cc42271849984113250edae62c2c46ca88840b0c910208fee4",
+    "official_listings_sha256": "1bb868ab9943b0ebbaf4492d76d8a32d00bfed8af0eef710e26858381ff16dde",
+    "related_source_ids": [
+      "ABF-409",
+      "ABF-401",
+      "ABF-393",
+      "ABF-385"
+    ]
+  }
+}

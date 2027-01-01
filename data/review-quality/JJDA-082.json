@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "JJDA-082",
+  "review_sha256": "32df90c36e6de2a6d1c4f37d9f28300d1f663d7765b4277a71a91f8e705f95dd",
+  "selected_thesis": "本作的辨識點是員工受傷後，負責文書與會計的專務之妻前來探訪；想看從職場照顧關係展開的公開設定，可選本作。SDDE-771 則以架空控制流程及非自願情境為前提，兩者的選片取向不同。",
+  "title_basis": {
+    "performer": "小早川怜子",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "小早川怜子",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "中小企業的妻子",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "小早川怜子",
+    "presentation_feature": "中小企業的妻子",
+    "editorial_judgment": "以受傷員工與負責會計的專務之妻之間的探訪關係，區分本作和同演員的架空控制題材。",
+    "source_keywords": [
+      "小早川怜子",
+      "中小企業的妻子",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄柏木受傷後，專務夫婦前來探訪，怜子平常負責文書與會計。",
+      "supports": "本作以町工廠職場身分和工傷探訪作為人物關係起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的 FANZA 公開前端資料分別記錄官方發售日、配信開始日與配信版片長。",
+      "supports": "日期須按類型分列，片長須標明配信版本。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 SDDE-771 評析及其來源簡介記錄架空道具、綁架與抹除記憶的非自願設定。",
+      "supports": "兩部同演員作品可依日常職場關係與架空控制前提做選片比較。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源檔日期改稱官方配信開始日。",
+    "未推定導演、前後作、影片章節或實際演出效果。",
+    "未把來源標題中的譯名當作演員主名，也未推論宣傳設定代表成片品質。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-29T16:00:00.000Z"
+}
