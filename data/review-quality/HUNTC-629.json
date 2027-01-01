@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "HUNTC-629",
+  "review_sha256": "342345aff35f4ec0663619e6c6efff735fd5c10ffe0708c80259f294e93bf015",
+  "selected_thesis": "「健身教練」標籤只指出角色職業；來源簡介更具體地把追加訓練與獎勵條件連成互動設定。讀者可據此判斷自己要的是教練帶領的情境，還是僅有健身房背景的作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "ゼロ距離密着指導",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "ゼロ距離密着指導",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "比較「健身教練」標籤與來源簡介：前者只交代職業，後者才說明追加次數和獎勵條件如何構成本作的選片線索。",
+    "source_keywords": [
+      "ゼロ距離密着指導",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介寫出私人教練要求再做五次，並以完成訓練後的獎勵鼓勵參與者。",
+      "supports": "本作比單純的健身教練標籤多了明確的互動條件。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Hunter 官方作品頁列發售日、DVD 版片長、導演與系列。",
+      "supports": "作品身分與實體版本資料可分別標明。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "配信資料應與 DVD 資料分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不推定未署名演員的姓名、經歷或同演員作品。",
+    "不由宣傳簡介推論實際畫面、演出或影片品質。",
+    "不由系列名稱或品番推定前作、後作及影片章節。",
+    "不以兩種版本的片長差異推論內容差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

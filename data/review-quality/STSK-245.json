@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "STSK-245",
+  "review_sha256": "9e97a3637090c20d8d633278863bd6a9687576d7e6f5f4ef5c509a2c4dc1c426",
+  "selected_thesis": "標題提出四名孕婦遭盯上的群像設定，但簡介沒有交代各人的身分或事件經過；目前適合按題材前提挑選，不宜當成可比較特定演員或系列劇情的作品。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "孕婦教室",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "素人企劃",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "character",
+        "value": "孕婦設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "孕婦教室",
+    "presentation_feature": "素人企劃",
+    "editorial_judgment": "以標題和簡介之間的資訊落差，幫讀者判斷這部作品目前能否按人物、系列或具體情節挑選。",
+    "source_keywords": [
+      "孕婦教室",
+      "素人企劃",
+      "孕婦設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源標題指向孕婦教室與四名孕婦，簡介沒有分別介紹人物。",
+      "supports": "可辨識群像前提，但不能推寫四人的身分、關係或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出配信版片長、發售日與配信開始日。",
+      "supports": "可分別說明日期類型與配信版本，不能把來源檔日期改稱官方日期。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "出演者名單、官方系列、導演、章節與評價均沒有足夠紀錄。",
+      "supports": "不能指定同演員比較作品、系列前後作或觀眾口碑。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源文案的銷售預測當成已發生的事實。",
+    "未推寫四名出演者的姓名、經歷、人物關係或影片內容。",
+    "未憑番號指定前後作，也未推論配信版與其他版本的內容差異。",
+    "未評斷封面還原度；目前缺少同版本官方封面與片內樣品圖的核對資料。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

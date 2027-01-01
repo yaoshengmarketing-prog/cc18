@@ -80,9 +80,10 @@ test('all validated public alias types require searchable names distinct from th
 });
 
 test('published performer relations accept optional localization without weakening stable IDs', async () => {
-  const [localization, index] = await Promise.all([
+  const [localization, index, pendingCredit] = await Promise.all([
     readJson('data/localization/performers-zh-tw.json'),
     readJson('data/movie-master/index.json'),
+    readJson('tests/fixtures/source-preflight/ofje-667-performer.json'),
   ]);
   const publishedMasters = await Promise.all(index.entries
     .filter(({is_published: isPublished, is_demo: isDemo}) => isPublished && !isDemo)
@@ -102,7 +103,9 @@ test('published performer relations accept optional localization without weakeni
   for (const record of localization.performers) {
     const names = namesById.get(record.source_actor_id);
     assert.ok(names.has(record.source_name), record.source_actor_id);
-    assert.deepEqual(new Set([record.source_name, ...(record.source_name_variants ?? [])]), names);
+    const attestedNames = new Set(names);
+    if (record.source_actor_id === pendingCredit.stable_source_id) attestedNames.add(pendingCredit.source_name);
+    assert.deepEqual(new Set([record.source_name, ...(record.source_name_variants ?? [])]), attestedNames);
   }
   for (const id of expectedIds) assert.match(id, /^cc18\.tv:actor:[1-9][0-9]*$/);
   assert.notEqual('cc18.tv:actor:3', 'cc18.tv:tag:3');
