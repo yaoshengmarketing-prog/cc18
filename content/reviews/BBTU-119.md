@@ -3,7 +3,7 @@ id: BBTU-119
 sourceTitle: "乳噴！阿嘿顏巨乳濃精顏射 九井珠奈緒"
 title: "BBTU-119｜九井珠奈緒為何被放在一群人面前？"
 seoTitle: "BBTU-119｜九井珠奈緒《ぱいシャ！》的群體展示設定"
-socialTitle: "BBTU-119｜BBTU-119｜九井珠奈緒如何進入群體目光？"
+socialTitle: "BBTU-119｜九井珠奈緒如何進入群體目光？"
 titleSignals:
   - "九井珠奈緒"
   - "ぱいシャ"

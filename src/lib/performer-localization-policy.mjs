@@ -271,7 +271,14 @@ export const resolvePerformerDisplayRecord = ({stablePerformerId, sourceName, lo
   const localized = localizations.get(stablePerformerId);
   if (localized) {
     if (localized.source_name === canonicalSourceName) return localized;
-    if (localized.source_name_variants?.includes(canonicalSourceName)) {
+    const recordedVariant = localized.source_name_variants?.includes(canonicalSourceName)
+      || localized.approved_names?.display_name_zh_tw === canonicalSourceName
+      || localized.display_name_zh_tw === canonicalSourceName
+      || (localized.approved_names?.aliases ?? []).some((alias) =>
+        alias.name === canonicalSourceName && alias.search_only !== true
+        && alias.source_references?.length > 0
+        && ['SOURCE_ATTESTED', 'VERIFIED_ORTHOGRAPHIC', 'VERIFIED_TW_MARKET'].includes(alias.verification_status));
+    if (recordedVariant) {
       return {
         ...localized,
         source_name: canonicalSourceName,

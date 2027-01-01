@@ -32,7 +32,7 @@ interface SeriesPageRecord {
 }
 
 export async function getStaticPaths() {
-  const [catalog, performerCatalog, releases] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog(), loadPublicReleaseData()]);
+  const [catalog, performerCatalog, releases] = await Promise.all([loadSeriesCatalog(), loadPerformerCatalog({preservePerformerNames: true}), loadPublicReleaseData()]);
   type Person = {stable_performer_id: string; href: string; index_decision: string; primary_display_name: string};
   const peopleById = new Map<string, Person>(performerCatalog.performers.map((person: Person) => [person.stable_performer_id, person]));
   const peopleByWork = new Map(performerCatalog.ordered_performers_by_work.map(record => [record.stable_movie_id, record.performers]));

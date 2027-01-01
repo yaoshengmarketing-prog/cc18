@@ -14,6 +14,10 @@ export function buildApprovedPerformerTitleNames(records) {
 
 const approvedNamesById = buildApprovedPerformerTitleNames(localization);
 export const approvedPerformerTitleNames = (id) => approvedNamesById.get(id);
+const localizedChineseById = new Map(localization.performers.map(({source_actor_id, display_name_zh_tw}) =>
+  [source_actor_id, display_name_zh_tw]));
+export const approvedPerformerChineseName = (id) =>
+  approvedPerformerTitleNames(id)?.display_name_zh_tw ?? localizedChineseById.get(id);
 
 const pendingIds = new Set(pending.stable_actor_ids);
 const withoutSpace = (name) => name.replace(/\s/gu, '');
@@ -29,9 +33,9 @@ export function formatPerformerTitleName(primaryName, japaneseName = null, appro
     : primaryName;
 }
 
-export function canFormatPerformerTitleName(performer, name = performer.primary_display_name) {
+export function canFormatPerformerTitleName(performer, name = performer.primary_display_name, approved = false) {
   const {stable_performer_id: id, index_decision: index} = performer;
-  return index === 'INDEX_READY' && !pendingIds.has(id) && isChineseName(name);
+  return index === 'INDEX_READY' && !pendingIds.has(id) && (approved || isChineseName(name));
 }
 
 /**
@@ -45,11 +49,11 @@ export function performerPageTitleName(performer, japaneseName = null) {
   }
   const decision = performerTitleDecision(id);
   if (decision?.preserve_title || pendingIds.has(id)) return undefined;
-  if (decision?.primary) return formatPerformerTitleName(decision.primary, decision.japanese, true);
   const approved = approvedPerformerTitleNames(id);
+  if (!approved && decision?.primary) return formatPerformerTitleName(decision.primary, decision.japanese, true);
   const primary = approved?.display_name_zh_tw ?? name;
-  if (!isChineseName(primary)) return undefined;
-  const titleName = formatPerformerTitleName(primary, approved?.name_ja ?? japaneseName);
+  if (!approved && !isChineseName(primary)) return undefined;
+  const titleName = formatPerformerTitleName(primary, approved?.name_ja ?? decision?.japanese ?? japaneseName, Boolean(approved));
   // The existing metadata label disambiguates names shared by multiple actor IDs.
   return titleName === name && performer.metadata_identity_label !== undefined && performer.metadata_identity_label !== name
     ? undefined
@@ -64,7 +68,9 @@ export function performerTitleDecision(id) {
 
 /** @param {string | null} [romaji] */
 export function performerPageAliases(performer, titleName, romaji = null) {
-  const existing = performer.schema_alternate_names;
+  const existing = performer.legacy_display_name
+    ? [...new Set([...performer.schema_alternate_names, performer.legacy_display_name])]
+    : performer.schema_alternate_names;
   const id = performer.stable_performer_id;
   const decision = titleName && performerTitleDecision(id);
   const approved = titleName && approvedPerformerTitleNames(id);

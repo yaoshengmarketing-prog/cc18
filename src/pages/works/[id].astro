@@ -25,6 +25,8 @@ import {isControlWork} from '../../lib/control-group.mjs';
 import {publicWorkDataHref, publicWorkDataLabel} from '../../lib/public-outbound.mjs';
 import {CC18_PROMO_REL, cc18WorkPromoHref} from '../../lib/cc18-promo-link.mjs';
 import {expandWorkTitle, workTitlePerformerName} from '../../lib/work-title-performer-name.mjs';
+import {publicReviewData, publicWorkCopy} from '../../lib/reviews';
+import {approvedPerformerChineseName} from '../../lib/performer-title-name.mjs';
 import {namesMatch} from '../../lib/official-facts-match.mjs';
 import EvidenceNotice from '../../components/EvidenceNotice.astro';
 import DecisionGuide from '../../components/DecisionGuide.astro';
@@ -37,7 +39,7 @@ import {reviewQualityFor} from '../../lib/review-quality';
 import {loadPerformerCatalog} from '../../lib/performer-catalog.mjs';
 import {loadSeriesCatalog} from '../../lib/series-catalog.mjs';
 import {loadAggregateCatalog} from '../../lib/aggregate-catalog.mjs';
-import {loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
+import {loadLegacyMovieCardCatalog, loadPublishedWorkEvidenceCatalog} from '../../lib/movie-master.mjs';
 import {buildWorkReadingLinks} from '../../lib/work-reading-links.mjs';
 import {SITE_NAME} from '../../lib/site-brand.mjs';
 import {cleanWorkSourceTitle, workDisplayTitles} from '../../lib/work-display-titles.mjs';
@@ -47,6 +49,7 @@ import {attachWorkCatalogLinks, attachWorkPerformerLinks, loadPublicWorkProfiles
 interface OrderedPerformerRecord {
   stable_performer_id: string;
   primary_display_name: string;
+  legacy_display_name?: string;
   href: string;
   pilot_alias_names?: string[];
   public_alias_names: string[];
@@ -57,9 +60,14 @@ interface OrderedSeriesRecord {
   display_name: string;
   href: string;
 }
+interface ReadingCard {
+  href: string;
+  catalog_code: string;
+  title: string;
+}
 
 export async function getStaticPaths() {
-  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases] = await Promise.all([
+  const [reviews, performerCatalog, seriesCatalog, evidenceCatalog, aggregateCatalog, workPublicProfiles, publicProfiles, releases, legacyCardCatalog] = await Promise.all([
     getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id)),
     loadPerformerCatalog(),
     loadSeriesCatalog(),
@@ -68,30 +76,37 @@ export async function getStaticPaths() {
     loadPublicWorkProfiles(),
     loadPublicProfiles(),
     loadPublicReleaseData(),
+    loadLegacyMovieCardCatalog(),
   ]);
+  const legacyTitles = new Map(legacyCardCatalog.cards.map((card) => [card.catalog_code, card.title]));
   const readingLinks = buildWorkReadingLinks({reviews, aggregateCatalog, performerCatalog, seriesCatalog});
   const peopleById = new Map(performerCatalog.performers.map((person: OrderedPerformerRecord) => [person.stable_performer_id, person]));
   const castByWork = new Map<string, OrderedPerformerRecord[]>(performerCatalog.ordered_performers_by_work.map((work) => [work.stable_movie_id, work.performers]));
-  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names}) => [stable_actor_id, names]));
+  const namesById = new Map(searchIndex.performers.map(({stable_actor_id, names, profile_names}) => [stable_actor_id, profile_names ?? names]));
   const knownPerformerNames = new Set(searchIndex.performers.flatMap((person) => [
     person.display_name, person.name_ja, ...person.searchable_aliases,
   ].filter((name): name is string => Boolean(name))));
   return reviews.map((review) => {
     const cast = castByWork.get(`cc18:${review.data.id}`) ?? [];
-    const leadId = cast[0]?.stable_performer_id;
-    const titlePerformer = workTitlePerformerName({
-      code: review.data.id,
-      performer: leadId ? peopleById.get(leadId) : undefined,
-      japaneseName: leadId ? namesById.get(leadId)?.name_ja?.value : undefined,
+    const titlePerformers = cast.flatMap(({stable_performer_id: id}, index) => {
+      if (index > 0 && !approvedPerformerChineseName(id)) return [];
+      const performer = peopleById.get(id);
+      const candidate = workTitlePerformerName({
+        code: review.data.id,
+        performer,
+        japaneseName: namesById.get(id)?.name_ja?.value,
+      });
+      return candidate && cast.filter(({primary_display_name: name}) => name === candidate.name).length === 1
+        ? [candidate] : [];
     });
-    const titleNames = [titlePerformer?.name, titlePerformer?.fallback?.name].filter((name) => name !== undefined);
+    const titleNames = titlePerformers.flatMap(({name, fallback}) => fallback ? [name, fallback.name] : [name]);
     const overlappingNames = titleNames.length > 0 ? [...knownPerformerNames]
       .filter((name) => titleNames.some((candidate) => name !== candidate && name.includes(candidate))) : [];
     return {
       params: {id: review.data.id.toLowerCase()},
       props: {
         review,
-        titlePerformer,
+        titlePerformers,
         overlappingNames,
         castNames: batchThreeWorkEligible(review.data.id) ? cast.map((person) => ({
           href: person.href, names: namesById.get(person.stable_performer_id),
@@ -109,7 +124,8 @@ export async function getStaticPaths() {
         experimentStats: Object.hasOwn(experiment.workTitles, review.data.id) ? workExperimentStats(
           review, reviews, cast.map((person: OrderedPerformerRecord) => peopleById.get(person.stable_performer_id)).filter(Boolean), officialFactsFor,
         ) : undefined,
-        reading: readingLinks.get(review.data.id) ?? [],
+        reading: (readingLinks.get(review.data.id) ?? []).map((card: ReadingCard) => batchThreeWorkEligible(review.data.id)
+          ? card : {...card, title: legacyTitles.get(card.catalog_code) ?? card.title}),
         performers: cast,
         series: (seriesCatalog.ordered_series_by_work as Array<{
           stable_movie_id: string;
@@ -125,8 +141,9 @@ export async function getStaticPaths() {
     };
   });
 }
-const {review, titlePerformer, overlappingNames, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
-const {Content} = await render(review);
+const {review: originalReview, titlePerformers, overlappingNames, castNames, performers, series, evidence, aggregates, reading, workPublicProfile, experimentTitle, experimentStats, quickCast, releaseData} = Astro.props;
+const {Content} = await render(originalReview);
+const review = {...originalReview, data: publicReviewData(originalReview.data)};
 const allReviews = await getCollection('reviews', ({data}) => data.status === 'published' && !isExcluded(data.id));
 const isSelectionAnalysis = review.data.editorialFormat === 'selection-analysis-v1';
 const related = new Map(allReviews.map((item) => [item.data.id, item]));
@@ -155,19 +172,20 @@ const titleJa = review.data.originalTitleJa || review.data.officialTitleJa || of
 const metaDescription = isSelectionAnalysis ? lead : `${review.data.id}｜${lead}`;
 const displayOverride = displayOverrideFor(review.data.id);
 const visibleSourceTitle = displayOverride?.source_title ?? review.data.sourceTitle;
+const projectedSourceTitle = (value: string) => batchThreeWorkEligible(review.data.id) ? publicWorkCopy(review.data.id, value) : value;
 const sourceTitleIsReadableZh = /[\u3400-\u9fff]/u.test(visibleSourceTitle)
   && !/[\u3041-\u3096\u30a1-\u30fa]/u.test(visibleSourceTitle)
   && visibleSourceTitle.length <= 36;
 const heading = (isLayoutPilot ? review.data.workTitle : displayOverride?.heading) ?? (isSelectionAnalysis ? review.data.workTitle ?? review.data.title : undefined) ?? review.data.workTitle ?? review.data.displayShortTitle
-  ?? (sourceTitleIsReadableZh ? visibleSourceTitle : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
+  ?? (sourceTitleIsReadableZh ? projectedSourceTitle(visibleSourceTitle) : review.data.title.replace(new RegExp(`^${review.data.id}\\s*[｜|:：-]?\\s*`, 'i'), '').trim());
 const titleSubject = review.data.seoTitle;
 const socialTitleSubject = review.data.socialTitle;
-const displayTitle = expandWorkTitle(titleSubject, titlePerformer, {overlappingNames, branded: true, maxLength: 60});
-const displaySocialTitle = expandWorkTitle(socialTitleSubject, titlePerformer, {overlappingNames, branded: true, maxLength: 70});
-const displayHeading = expandWorkTitle(heading, titlePerformer, {overlappingNames, maxLength: 70});
+const displayTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 60}), titleSubject);
+const displaySocialTitle = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, branded: true, maxLength: 70}), socialTitleSubject);
+const displayHeading = titlePerformers.reduce((text: string, performer: Parameters<typeof expandWorkTitle>[1]) => expandWorkTitle(text, performer, {overlappingNames, maxLength: 70}), (batchThreeWorkEligible(review.data.id) ? publicWorkCopy(review.data.id, displayOverride?.h1 ?? heading) : displayOverride?.h1 ?? heading));
 const {zhTitle, alternateNames} = workDisplayTitles({
   id: review.data.id,
-  sourceTitle: displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle,
+  sourceTitle: projectedSourceTitle(displayOverride?.source_title ?? source?.title ?? review.data.sourceTitle),
   heading,
   title: review.data.title,
   seoTitle: titleSubject,
@@ -175,7 +193,7 @@ const {zhTitle, alternateNames} = workDisplayTitles({
   translatedTitleZhTw: review.data.translatedTitleZhTw,
 });
 const repeatsZhTitle = (value?: string | null) => Boolean(zhTitle && cleanWorkSourceTitle(review.data.id, value) === zhTitle);
-const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(visibleSourceTitle);
+const showSourceName = visibleSourceTitle !== heading && !repeatsZhTitle(projectedSourceTitle(visibleSourceTitle));
 const hasPublishedVideo = review.data.videoStatus === 'rendered' && Boolean(review.data.videoUrl);
 const officialFacts = officialFactsFor(review.data.id);
 const coverComparison = getCoverComparison(review.data.id);
@@ -192,7 +210,22 @@ const hasPilotAlias = (name: string) => pilotNames.has(name.normalize('NFKC'));
 const unmatchedSource = sourceCast.filter((name) => !hasPilotAlias(name) && !officialCast.some((item) => namesMatch(name, item)));
 const officialCastText = officialCast.join('、');
 const sourceCastText = sourceCast.join('、');
-const performerByName = (name: string) => performers.find((item: OrderedPerformerRecord) => namesMatch(item.primary_display_name, name) || namesMatch(name, item.primary_display_name));
+const performerByName = (name: string) => {
+  if (!batchThreeWorkEligible(review.data.id)) {
+    return (performers as OrderedPerformerRecord[]).find(({primary_display_name: label}) =>
+      namesMatch(label, name) || namesMatch(name, label));
+  }
+  const matches = (performers as OrderedPerformerRecord[]).filter((item) =>
+    [item.primary_display_name, item.legacy_display_name].some((label) =>
+      label && (namesMatch(label, name) || namesMatch(name, label))));
+  return matches.length === 1 ? matches[0] : undefined;
+};
+const legacyCastAliases = batchThreeWorkEligible(review.data.id)
+  ? (performers as OrderedPerformerRecord[]).flatMap((item) => {
+    const match = item.legacy_display_name?.match(/^(.+?)[（(]([^（）()]+)[）)]$/u);
+    if (match?.[1] !== item.primary_display_name) return [];
+    return item.public_alias_names.includes(match[2]) ? [{...item, formerName: match[2]}] : [];
+  }) : [];
 const officialCastItems = officialCast.filter((name) => !hasPilotAlias(name))
   .map((name) => ({name, person: performerByName(name)}));
 const pageUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
@@ -242,7 +275,10 @@ const structuredData: Array<Record<string, unknown>> = [
     ...(isSelectionAnalysis ? {author: {'@type': 'Organization', name: SITE_NAME, url: new URL('/', pageUrl).href}} : {}),
     about: [
       review.data.id,
-      ...review.data.actress,
+      ...(batchThreeWorkEligible(review.data.id) && performers.length
+        ? performers.map((item: OrderedPerformerRecord, index: number) =>
+          approvedPerformerChineseName(item.stable_performer_id) ?? review.data.actress[index] ?? item.primary_display_name)
+        : review.data.actress),
       ...performers.filter((item: OrderedPerformerRecord) => item.public_alias_names.length)
         .map((item: OrderedPerformerRecord) => ({
           '@type': 'Person',
@@ -369,7 +405,7 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
     {showReading && reading.length > 0 && <nav class="selection-analysis" aria-labelledby="work-reading-title">
       <div class="selection-panel">
         <h2 id="work-reading-title">接續閱讀</h2>
-        <ul>{reading.map((card: {href: string; catalog_code: string; title: string}) =>
+        <ul>{reading.map((card: ReadingCard) =>
           <li><a href={card.href}>{card.title.startsWith(card.catalog_code) ? card.title : `${card.catalog_code}　${card.title}`}</a></li>
         )}</ul>
       </div>
@@ -384,6 +420,9 @@ if (hasPublishedVideo && review.data.videoUrl) structuredData.push({
 
     <details class="work-details" id="work-facts" open={pilotNames.size > 0 || isBestAnswerTrial || performers.some((item: OrderedPerformerRecord) => item.public_alias_names.length > 0)}>
       <summary>名稱與完整作品資料</summary>
+      {legacyCastAliases.map((item) => <p>
+        {item.primary_display_name}的名稱資料也收錄「{item.formerName}」這個寫法。用這個別名可查詢同一位演員的站內作品。
+      </p>)}
       <WorkFacts review={review} source={source} search={search} performers={performers} series={series} hideTranslatedTitle={repeatsZhTitle(review.data.translatedTitleZhTw)} showExperimentTable={Boolean(experimentTitle)} />
     </details>
     <EvidenceNotice evidence={evidence} />

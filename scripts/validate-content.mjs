@@ -7,6 +7,8 @@ import {validatePerformerIdentity} from '../src/lib/performer-identity.mjs';
 import {autoExclusionDecision, jaccard, selectionIssues, selectionStart, shingles} from './editorial/lib/selection-gate.mjs';
 import {validateOfficialFacts} from '../src/lib/official-facts-policy.mjs';
 import {layoutPilotIds} from '../src/lib/layout-pilot.mjs';
+import {batchThreeWorkEligible} from '../src/lib/batch-three-protection.mjs';
+import {creditedNameChanges, projectWorkDisplayNames, useApprovedCreditedNames} from '../src/lib/credited-performer-names.mjs';
 import {bodyAfterFrontmatter, findSourceDateTypeInferences} from './editorial/lib/source-date-type-inference.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -75,6 +77,20 @@ for (const record of published) {
   const seoTitle = scalar(yaml, 'seoTitle') ?? '';
   const displayTitle = scalar(yaml, 'title') ?? '';
   const socialTitle = scalar(yaml, 'socialTitle') ?? '';
+  if (batchThreeWorkEligible(record.id)) {
+    const fields = ['title', 'seoTitle', 'socialTitle', 'workTitle', 'displayShortTitle'];
+    const relations = source.source_relations?.performers ?? [];
+    const changes = creditedNameChanges(relations);
+    const display = projectWorkDisplayNames({
+      id: record.id,
+      ...Object.fromEntries(fields.map((field) => [field, scalar(yaml, field)])),
+    }, relations);
+    for (const field of fields) {
+      if (useApprovedCreditedNames(display[field], changes) !== display[field]) {
+        blockers.push({id: record.id, code: 'PERFORMER_PRIMARY_NAME', detail: field});
+      }
+    }
+  }
   const titleSignals = list(yaml, 'titleSignals').map((value) => value.replace(/^['"]|['"]$/g, ''));
   if (!displayTitle.includes(record.id)) warn(record.id, 'display_title_missing_catalog_number');
   if (!seoTitle.includes(record.id)) warn(record.id, 'seo_title_missing_catalog_number');

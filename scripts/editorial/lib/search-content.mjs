@@ -97,12 +97,12 @@ async function buildRecommendations({root, movieId, source, result, registry}) {
   return candidates.sort((a, b) => b.score - a.score).slice(0, 3).map(({score, ...item}) => item);
 }
 
-export async function writeSearchContent({root, source, sourceRecordText, safeVideoAnalysis, result, analysis, registry}) {
+export async function writeSearchContent({root, source, sourceRecordText, safeVideoAnalysis, result, analysis, registry, publicCopy = (value) => value}) {
   const guide = result.decision_guide ?? {};
   const signalValues = (result.title_signals ?? []).map(({value}) => value);
-  const presentation = (guide.presentation ?? signalValues).map(completePresentation).filter(Boolean);
+  const presentation = (guide.presentation ?? signalValues).map(publicCopy).map(completePresentation).filter(Boolean);
   if (!presentation.length && guide.presentation?.length) {
-    presentation.push(...signalValues.map(completePresentation).filter(Boolean));
+    presentation.push(...signalValues.map(publicCopy).map(completePresentation).filter(Boolean));
   }
   const recommendations = await buildRecommendations({root, movieId: source.id, source, result, registry});
   const output = {
@@ -115,20 +115,25 @@ export async function writeSearchContent({root, source, sourceRecordText, safeVi
     sample_windows: safeVideoAnalysis.sample_windows ?? null,
     average_confidence: safeVideoAnalysis.average_confidence ?? null,
     quick_decision: {
-      thesis: clip(guide.thesis ?? result.selected_thesis, 260),
+      thesis: clip(publicCopy(guide.thesis ?? result.selected_thesis), 260),
       story_density: guide.story_density ?? 'unknown',
       pace: guide.pace ?? 'unknown',
       presentation: presentation.slice(0, 4),
     },
     timeline_summary: timelineSummary(safeVideoAnalysis),
     audience_fit: {
-      for: (guide.audience_for ?? []).map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
-      not_for: (guide.audience_not_for ?? []).map((value) => clip(value, 120)).filter(Boolean).slice(0, 4),
+      for: (guide.audience_for ?? []).map((value) => clip(publicCopy(value), 120)).filter(Boolean).slice(0, 4),
+      not_for: (guide.audience_not_for ?? []).map((value) => clip(publicCopy(value), 120)).filter(Boolean).slice(0, 4),
     },
-    recommendations,
+    recommendations: recommendations.map((item) => ({
+      ...item,
+      reason: publicCopy(item.reason),
+      shared_signals: item.shared_signals.map(publicCopy),
+      contrast_signals: item.contrast_signals.map(publicCopy),
+    })),
     questions_answered: (guide.questions_answered ?? [])
       .filter((value) => typeof value === 'string' && !value.includes('[object Object]'))
-      .map((value) => clip(value, 120)).filter(Boolean).slice(0, 6),
+      .map((value) => clip(publicCopy(value), 120)).filter(Boolean).slice(0, 6),
   };
   await mkdir(resolve(root, 'data/search-content'), {recursive: true});
   const outputPath = resolve(root, `data/search-content/${source.id}.json`);

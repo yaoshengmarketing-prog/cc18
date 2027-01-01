@@ -5,7 +5,7 @@ workTitle: "木下日葵的時間停止復仇"
 displayShortTitle: "時間停止的離婚復仇"
 title: "DSOD-118｜離婚半年後，時間停止為何才登場？"
 seoTitle: "DSOD-118｜木下日葵的時間停止復仇設定"
-socialTitle: "DSOD-118｜木下日葵這次演前妻：復仇從離婚半年後開始"
+socialTitle: "DSOD-118 木下日葵｜前妻在離婚半年後展開復仇"
 titleSignals:
   - "木下日葵（花澤日葵）"
   - "木下日葵"

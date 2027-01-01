@@ -28,7 +28,7 @@ const nameParts = [japaneseName, data.identity.ruby, data.identity.romaji].filte
     {data.headshot?.src && <figure><img src={data.headshot.src} alt={headshotAlt} width={data.headshot.width} height={data.headshot.height} /><figcaption>{data.headshot.credit}</figcaption></figure>}
     <div>
       {supplement ? <h2>{data.identity.zh_main}的演藝百科</h2>
-        : <><p class="eyebrow">ACTRESS PROFILE</p><h1>{titleName ?? data.identity.frozen_page_name ?? data.identity.zh_main}</h1></>}
+        : <><p class="eyebrow">ACTRESS PROFILE</p><h1>{titleName ?? performer.primary_display_name}</h1></>}
       {nameIntro && <p data-performer-name-intro>{nameIntro}</p>}
       {alternateNames.length > 0 && <p class="performer-pilot-aliases">又譯／常見寫法：{alternateNames.map((name, index) => <>{index > 0 && '、'}<span data-alias={name}>{name}</span></>)}</p>}
       <slot name="names" /><slot name="follow" />

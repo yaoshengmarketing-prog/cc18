@@ -19,7 +19,7 @@ export const editorialPanelPerformerEligible = (performer) =>
 export function quickCastInfo({cast, peopleById, publicProfiles, code, maker, factsFor}) {
   if (!editorialPanelWorkEligible(code)) return [];
   const protectedWork = batchThreeProtectedPaths.has('/works/' + code.toLowerCase() + '/');
-  return cast.flatMap(({stable_performer_id: id}) => {
+  return cast.flatMap(({stable_performer_id: id, primary_display_name: name}) => {
     const person = peopleById.get(id);
     if (!person) return [];
     const profile = person.profile;
@@ -42,11 +42,11 @@ export function quickCastInfo({cast, peopleById, publicProfiles, code, maker, fa
     const later = release?.date_source === 'official_release'
       ? datedWorks.find(({release_date}) => release_date > release.release_date) : null;
     return [{
-      name: person.primary_display_name,
+      name,
       href: person.href,
-      japanese: japanese === person.primary_display_name ? null : japanese,
+      japanese: japanese === name ? null : japanese,
       romaji,
-      aliases: [...new Set(aliases)].filter((name) => name !== person.primary_display_name),
+      aliases: [...new Set(aliases)].filter((alias) => alias !== name),
       count: person.public_work_count,
       studioCount,
       earlier,
@@ -93,6 +93,7 @@ export function performerReleaseSummary(performer, publicProfile, today, officia
     .sort((left, right) => right.release_date.localeCompare(left.release_date));
   const names = [
     {label: '繁體中文藝名', values: [performer.primary_display_name]},
+    {label: '本站資料原有寫法', values: [performer.legacy_display_name]},
     {label: '日文藝名', values: [identity.name_ja]},
     {label: '假名', values: [identity.ruby]},
     {label: '羅馬拼音', values: [identity.romaji]},

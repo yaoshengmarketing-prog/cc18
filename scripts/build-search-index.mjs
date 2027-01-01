@@ -10,6 +10,8 @@ import {buildPerformerLocalizationMap, buildPerformerProfileMap, resolvePerforme
 import {loadPerformerEncyclopedias} from '../src/lib/performer-encyclopedia.mjs';
 import {additionalPerformerSearchNames, approvedPerformerNames, mergeApprovedProfileNames, officialPerformerCredits, performerNames} from '../src/lib/performer-multilingual.mjs';
 import {loadPublicProfiles} from '../src/lib/performer-public-profile.mjs';
+import {buildApprovedPerformerTitleNames} from '../src/lib/performer-title-name.mjs';
+import {creditedNameChanges, useApprovedCreditedNames} from '../src/lib/credited-performer-names.mjs';
 import {
   validateCanonicalMovieIdentity,
   validateCanonicalMovieMasterIndexEntries,
@@ -172,6 +174,7 @@ export async function buildSearchIndex() {
   validateSearchIndexEntries(movieIndex.entries);
   const cardCatalog = await loadPublishedMovieCardCatalog();
   const localization = JSON.parse(localizationText);
+  const approvedNames = buildApprovedPerformerTitleNames(localization);
   const taxonomy = JSON.parse(taxonomyText);
   const authorityBindings = await loadSearchAuthorityBindings(movieIndex, cardCatalog);
   const localizedById = buildSearchLocalizationMap(localization);
@@ -206,10 +209,11 @@ export async function buildSearchIndex() {
       if (!expectedDisplayName || performer.display_name !== expectedDisplayName) {
         throw new Error(`${entry.catalog_code}: performer display projection mismatch for ${stableActorId}`);
       }
+      const approved = approvedNames.get(stableActorId);
       const current = performerMap.get(stableActorId) ?? {
         stable_actor_id: stableActorId,
-        display_name: clean(performer.display_name),
-        display_name_zh_tw: clean(localized.display_name_zh_tw),
+        display_name: clean(approved?.display_name_zh_tw) ?? clean(performer.display_name),
+        display_name_zh_tw: clean(approved?.display_name_zh_tw) ?? clean(localized.display_name_zh_tw),
         name_ja: clean(localized.name_ja),
         source_name: clean(localized.source_name),
         searchable_aliases: searchableAliasNames(localized.aliases),
@@ -233,7 +237,8 @@ export async function buildSearchIndex() {
             .filter(({source}) => source?.url).map(({text}) => text)),
         ].map(clean).filter((name) => name && !existing.has(name));
         const exactAliases = correctionsById.get(stableActorId) ?? [];
-        current.names = performerNames({person: current, profile, rows, officialCast, exactAliases,
+        current.names = performerNames({person: {...current, display_name_zh_tw: clean(localized.display_name_zh_tw)},
+          profile, rows, officialCast, exactAliases,
           encyclopedia: encyclopediaById.get(stableActorId), evidence: nameEvidence[stableActorId]});
         const exactNames = exactAliases.map(({name}) => clean(name)).filter(Boolean);
         const legacyNames = [...new Set([...sourcedNames, ...exactNames])];
@@ -243,6 +248,19 @@ export async function buildSearchIndex() {
         const approvedProfile = nameEvidence[stableActorId]?.approved_profile_names;
         if (approvedProfile && !decision?.preserve_title) {
           current.profile_names = mergeApprovedProfileNames(current.profile_names ?? current.names, approvedProfile, decision);
+        }
+        if (approved?.display_name_zh_tw) {
+          const names = current.profile_names ?? current.names;
+          const normalized = approvedPerformerNames(names, {
+            primary: approved.display_name_zh_tw,
+            japanese: approved.name_ja ?? names.name_ja?.value,
+            excluded_aliases: decision?.excluded_aliases,
+          }, stableActorId);
+          const prior = names.former_spellings ?? [];
+          const represented = new Set([normalized.display_name_zh_tw, normalized.name_ja, normalized.name_kana,
+            normalized.name_romaji, ...normalized.aliases, ...normalized.former_spellings].filter(Boolean).map(({value}) => value));
+          normalized.former_spellings.push(...prior.filter(({value}) => !represented.has(value)));
+          current.profile_names = normalized;
         }
         const additional = [
           ...additionalPerformerSearchNames(current.names),
@@ -258,6 +276,7 @@ export async function buildSearchIndex() {
     }
 
     const topicIds = (master.derived?.canonical_topic_tag_ids ?? []).filter((id) => taxonomyLabels.has(id));
+    const names = creditedNameChanges(master.source.performer_relations);
     const facts = officialFacts[movieIndex];
     const catalogCodes = facts?.id === entry.catalog_code && facts.fetch_status !== 'unreadable'
       ? [...new Set((facts.catalog_codes ?? []).map(({code}) => clean(code)).filter((code) =>
@@ -272,8 +291,8 @@ export async function buildSearchIndex() {
         series: [...new Set([facts?.series, ...(master.source?.series_relations ?? []).map(({source_name}) => source_name)].filter(Boolean))],
         source_title: clean(displayOverrides[master.catalog_code ?? '']?.source_title ?? displayOverrides[String(master.stable_movie_id ?? '').replace(/^cc18:/, '')]?.source_title ?? master.source?.source_title),
         source_tags: (master.source?.source_tags ?? []).map(clean).filter(Boolean),
-        article_title: clean(master.titles?.article_title),
-        display_short_title: clean(master.titles?.display_short_title),
+        article_title: clean(useApprovedCreditedNames(master.titles?.article_title, names)),
+        display_short_title: clean(useApprovedCreditedNames(master.titles?.display_short_title, names)),
         slug: clean(master.slug),
       },
     });
