@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-088",
+  "review_sha256": "da5298a3a8265b56cca7c14c3c4b6f9ca7577d54eb22c3f9bb33c89ed3c35065",
+  "selected_thesis": "本作的公開簡介以舞蹈表演者轉換舞台的敘事引導選片；CAWB-078 的來源簡介則以片商週年紀念與特典版為重點。這是宣傳設定的差異，不能據此判斷成片品質。",
+  "title_basis": {
+    "performer": "一ノ瀬百花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "一ノ瀬百花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "kawaii*新人デビュ",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "series",
+        "value": "kawaii*新人デビュ→",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "一ノ瀬百花",
+    "presentation_feature": "kawaii*新人デビュ",
+    "editorial_judgment": "比較兩部來源資料同列新人出道分類的作品，指出本作側重人物轉換舞台的宣傳設定，CAWB-078 側重片商週年紀念。",
+    "source_keywords": [
+      "一ノ瀬百花",
+      "kawaii*新人デビュ",
+      "kawaii*新人デビュ→",
+      "美少女設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介描述舞蹈訓練、受傷、主題樂園表演及轉向成人作品的動機。",
+      "supports": "可將「轉換舞台」作為本作的公開設定與選片線索，不將相關經歷當成已核實的人物傳記。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-078 的來源簡介強調 kawaii* 週年紀念、新人身分及特典版。",
+      "supports": "可比較兩部公開文案的企劃重點，但不能推論兩部影片的實際呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁列發售日、DVD 版片長、導演與官方系列；FANZA 公開前端資料列配信開始日與配信版片長。",
+      "supports": "日期須依類型分列，片長須依版本標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳簡介中的舞蹈經歷、受傷或社群關注寫成已核實的本人經歷。",
+    "未將 CAWB-078 指定為本作的官方前作或後作。",
+    "未推測影片章節、觀看感受、評價分數或兩個版本的內容差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}

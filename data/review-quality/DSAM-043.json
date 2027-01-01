@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "DSAM-043",
+  "review_sha256": "e072ae03a710ae4c16fd95a625d5dadb84099123f32ad23d3b2574318f438354",
+  "selected_thesis": "DSAM-043 的辨識點是經常參加活動的角色扮演愛好者首次參與影片拍攝；同系列 DSAM-007 則從社群媒體上的角色扮演創作切入。兩者可按人物背景設定選擇，不能據宣傳文字判斷成片品質。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "series",
+        "value": "素人AVコスプレイヤー",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "theme",
+        "value": "角色扮演",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "素人AVコスプレイヤー",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "比較同系列兩部作品如何交代角色扮演愛好者的背景，並釐清本作的日期與配信版本資料。",
+    "source_keywords": [
+      "素人AVコスプレイヤー",
+      "美少女設定",
+      "角色扮演",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "FANZA 公開前端資料列出本作的片商、系列、兩種官方日期及配信版片長。",
+      "supports": "作品身分、版本資料與正版配信入口。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以經常參加活動的角色扮演愛好者首次參與影片拍攝為起點。",
+      "supports": "本作的設定與適合按活動參與背景選片的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "DSAM-007 的來源簡介以在社群媒體上發表角色扮演內容的新人首次拍攝為起點，來源關係將兩作列於同一系列。",
+      "supports": "兩部作品的人物背景比較；不支持推論實際拍攝效果或官方前後作順序。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "演員姓名、日文署名、個人經歷與官方社群帳號尚無紀錄，未由標題中的稱呼補寫。",
+    "導演、官方章節表、前後作對應、FANZA 評價分數與評論尚無紀錄。",
+    "未推論拍攝畫面、聲音、表演、影片節奏或兩部作品的品質差異。",
+    "未將來源檔日期改稱為官方配信開始日，亦未補寫 DVD 或 Blu-ray 版片長。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2026-12-30T16:00:00.000Z"
+}
