@@ -11,6 +11,7 @@ import {
 import {workPath} from '../src/lib/work-url.mjs';
 import {isExcluded} from '../src/lib/exclusions.mjs';
 import {resolvePublicWorkDate} from '../src/lib/public-work-date.mjs';
+import {visibleRelationLinkDiagnostics} from './lib/visible-relation-link-diagnostics.mjs';
 
 export const LEGACY_PERFORMER_REDIRECTS = [
   ['一ノ瀬ラム', 'cc18-tv-actor-27185'],
@@ -340,7 +341,8 @@ for (const {stableMovieId, html: cardHtml} of renderedCards) {
   const actualPerformerLinks = [...officialWorkHtml.matchAll(/<a href="(\/actresses\/cc18-tv-actor-[1-9][0-9]*\/)" data-performer-id="([^"]+)">/g)]
     .map((match) => ({href: match[1], stablePerformerId: match[2]}));
   if (!visiblePerformerLinksMatch(actualPerformerLinks, expectedPerformers)) {
-    throw new Error(`Visible performer links disagree with typed relations for ${stableMovieId}`);
+    const diagnostics = visibleRelationLinkDiagnostics(actualPerformerLinks, expectedPerformers);
+    throw new Error(`Visible performer links disagree with typed relations for ${stableMovieId}; counts=${JSON.stringify(diagnostics)}`);
   }
   const canonical = workHtml.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
   if (canonical !== master.publishing.canonical_url) throw new Error(`Rendered canonical disagrees with Movie Master for ${stableMovieId}`);
