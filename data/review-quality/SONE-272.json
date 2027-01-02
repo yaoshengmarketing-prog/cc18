@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SONE-272",
+  "review_sha256": "c741e4ef18ecc50cec5f72c27bcd44a6cf3026265efd5739d1fb994e886fd5d9",
+  "selected_thesis": "本作的辨識點是年末宿舍清空後，留宿請求使淺野心飾演的角色與管理員獨處，公開簡介隨後寫到侵犯；SONE-411 則由老師在圖書館襲擊圖書委員。兩部都涉及權力失衡，選片差別在場所、掌握權力的人及事件如何開始。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "年末年初",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "學生設定",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "年末年初",
+    "editorial_judgment": "以年末宿舍的留宿請求和管理員身分為比較軸，對照同演員已發布作品中的圖書館師生設定，並清楚分列三種日期與兩種版本片長。",
+    "source_keywords": [
+      "淺野心",
+      "年末年初",
+      "美少女設定",
+      "學生設定"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁及所附本作來源簡介",
+      "supports": "官方日文原題指出年末學生宿舍與管理員獨處；來源簡介補充因票務弄錯而留宿，以及管理員侵犯的情節設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "所附 SONE-411 來源快照與本站已發布評析",
+      "supports": "SONE-411 以老師和圖書委員在圖書館的關係為起點，可與本作的宿舍管理員及留宿者設定比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁、FANZA 公開前端資料及本站來源檔",
+      "supports": "三種日期各有類型；DVD 版與配信版各有獨立片長紀錄，來源檔日期類型尚未核實。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本次提供的本站同演員已發布評析清單",
+      "supports": "SONE-411、SONE-317 與 SNOS-237 均有可用的站內評析連結，但不能因此視為本作的官方系列或前後作。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳文案中侵犯後的感情說法當成同意的證據，亦不美化侵犯。",
+    "不依番號或共同演員推定官方系列、前作或後作。",
+    "不依兩種片長推定剪輯內容差異。",
+    "不推測影片畫面、聲音、表演、章節或觀眾口碑。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
