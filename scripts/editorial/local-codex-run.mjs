@@ -40,7 +40,7 @@ const git = (args) => {
   if (result.status !== 0) throw new Error(result.stderr?.trim() || `git ${args.join(' ')} failed`);
   return result.stdout.trim();
 };
-const runNode = async (workspaceRoot, script, args = []) => {
+const runNode = async (workspaceRoot, script, args = [], workFailureExit) => {
   const code = await new Promise((resolveRun, rejectRun) => {
     const child = spawn(process.execPath, [resolve(workspaceRoot, script), ...args], {
       cwd: workspaceRoot, env: process.env, windowsHide: true, stdio: 'inherit',
@@ -49,7 +49,7 @@ const runNode = async (workspaceRoot, script, args = []) => {
     child.once('close', resolveRun);
   });
   if (code !== 0) throw Object.assign(new Error(`${script} exited with ${code}`), {
-    code: code === EDITORIAL_WORK_ERROR_EXIT && args.includes('--editorial-work-exit')
+    code: code === workFailureExit
       ? 'EDITORIAL_WORK_FAILURE' : 'EDITORIAL_QA_FAILED',
   });
 };
@@ -150,7 +150,9 @@ official-listings JSON（含程式掃描的同女優本站作品）：\n${JSON.s
   });
   if (code !== 0) throw Object.assign(new Error(`Codex writer exited with ${code}`), {code: 'EDITORIAL_GENERATION_FAILED'});
   const text = await readFile(responsePath, 'utf8');
-  if (!text.trim()) throw Object.assign(new Error('Codex writer returned an empty response'), {code: 'EDITORIAL_GENERATION_FAILED'});
+  if (!text.trim()) throw Object.assign(new Error('Codex writer returned an empty response'), {
+    code: selectedId ? 'EDITORIAL_GENERATION_FAILED' : 'EDITORIAL_WORK_FAILURE',
+  });
   return text;
 };
 const approve = async (workspaceRoot, movieId) => {
@@ -245,7 +247,8 @@ try {
     if (existing && existing.review_status !== 'draft') throw new Error(`${movieId}: already published on main`);
     await writeFile(resolve(isolated.workspaceRoot, `data/source-records/${movieId}.json`), `${JSON.stringify(source, null, 2)}\n`);
     try {
-    await runNode(isolated.workspaceRoot, 'scripts/publish/source-preflight.mjs', [movieId, ...hourlyWorkExit]);
+    await runNode(isolated.workspaceRoot, 'scripts/publish/source-preflight.mjs',
+      [movieId, ...hourlyWorkExit], EDITORIAL_WORK_ERROR_EXIT);
     const oldfixRoot = 'C:/Users/User/cc18-ops/oldfix';
     const repoRefresh = resolve(isolated.workspaceRoot, 'scripts/editorial/refresh-page-facts.mjs');
     const oldfixRefresh = resolve(oldfixRoot, 'refresh-page-facts.mjs');
@@ -331,7 +334,8 @@ try {
       throw Object.assign(error, {code: 'EDITORIAL_WORK_FAILURE'});
     }
     if (leaseError) throw leaseError;
-    await runNode(isolated.workspaceRoot, 'scripts/editorial/build-from-analysis.mjs', [movieId, '--source-only', `--codex-response=${responsePath}`]);
+    await runNode(isolated.workspaceRoot, 'scripts/editorial/build-from-analysis.mjs',
+      [movieId, '--source-only', `--codex-response=${responsePath}`], selectedId ? undefined : 42);
     let coverStatus = 'not_rated';
     let coverReason = typeof response.cover_skip_reason === 'string' ? response.cover_skip_reason : 'missing_verified_evidence';
     if (response.cover_comparison != null) {
@@ -362,7 +366,8 @@ try {
         research_sources: researchNotes.sources, research_notes_sha256: sha(JSON.stringify(researchNotes))} : {}),
     };
     await writeFile(briefPath, `${JSON.stringify(brief, null, 2)}\n`);
-    await runNode(isolated.workspaceRoot, 'scripts/editorial/qa-draft.mjs', [movieId, ...hourlyWorkExit]);
+    await runNode(isolated.workspaceRoot, 'scripts/editorial/qa-draft.mjs',
+      [movieId, ...hourlyWorkExit], EDITORIAL_WORK_ERROR_EXIT);
     await approve(isolated.workspaceRoot, movieId);
     const expected = await snapshot(isolated.workspaceRoot, movieId);
     let actual;
