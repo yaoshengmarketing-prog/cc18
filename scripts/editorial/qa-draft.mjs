@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {readdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
+import {EDITORIAL_WORK_ERROR_EXIT} from './lib/hourly-work-review.mjs';
 import {buildSafeTitleSignals} from './lib/safe-editorial-payload.mjs';
 import {editorialContentAssessment, hasReaderFacingProductionMeta, hasUnsupportedPerformerIdentity, sitewideOriginalityAssessment, sourceOnlyGroundingIssues} from './lib/qa-rules.mjs';
 import {chineseCount, internalCopy, requiredTradeoffPattern, riskTerms, softShortBodyCharacters} from './lib/selection-gate.mjs';
@@ -186,4 +187,4 @@ const report = {
 };
 await writeFile(reportArgument ? resolve(reportArgument) : resolve(root, `data/review-quality/${movieId}-automated.json`), `${JSON.stringify(report, null, 2)}\n`);
 console.log(JSON.stringify(report, null, 2));
-if (!report.passed) process.exitCode = 1;
+if (!report.passed) process.exitCode = process.argv.includes('--editorial-work-exit') ? EDITORIAL_WORK_ERROR_EXIT : 1;
