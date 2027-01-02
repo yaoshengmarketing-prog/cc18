@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MANX-038",
+  "review_sha256": "3fe6ea1319ddd453266c22447486e6923ecc7441af5c3ffff9206d5d428fd29f",
+  "selected_thesis": "本作以監禁與固定攝影機作為公開文案的設定；同系列作品有相近前提，已能確認的主要選片差異是演員，而同演員的站內作品則提供不同的人物關係與作品形式。",
+  "title_basis": {
+    "performer": "月雲夜",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "月雲夜",
+        "source_field": "actress"
+      },
+      {
+        "type": "series",
+        "value": "監禁絶叫部屋",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "月雲夜",
+    "presentation_feature": "監禁絶叫部屋",
+    "editorial_judgment": "從公開簡介比較同系列的共同設定，以及同演員作品在人物關係與作品形式上的差異；不依宣傳措辭推論成片品質。",
+    "source_keywords": [
+      "月雲夜",
+      "監禁絶叫部屋",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以監禁、持續施壓及固定攝影機拍攝作為設定。",
+      "supports": "支持以公開設定辨識本作題材，但不支持推定實際畫面或影片分段。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MANX-035 的來源簡介同樣提及持續施壓與固定攝影機，署名演員則不同。",
+      "supports": "支持同系列設定相近、選片時可先按演員區分；不足以指定前後作或推論情節細節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "HMN-930 的來源簡介以秘密交往、保密要求與伴侶交換推動人物關係；MIZD-553 的來源簡介標示多人精選。",
+      "supports": "支持將本作與同演員作品按故事前提及作品形式比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "Fitch 官方作品頁列 DVD 版 120 分鐘；FANZA 公開前端資料列配信版 121 分鐘。",
+      "supports": "支持按版本分列片長，不能由一分鐘差距推論內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳文案描述當成已觀看的畫面、聲音、台詞或演出評價。",
+    "未按番號推定同系列前作、後作或官方集數。",
+    "未由不同版本片長推定增刪內容。",
+    "未補寫尚無紀錄的 FANZA 評價、評論或官方章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
