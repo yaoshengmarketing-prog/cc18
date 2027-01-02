@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "ADN-820",
+  "review_sha256": "ea78a73936f1a198dd09b8c6bea19dbf683dd560fdb7282d801cd25008b66af6",
+  "selected_thesis": "ADN-820 以兒子因身體不適缺席後的雙人溫泉旅行為起點；ADN-818 則從兩對夫妻的婚姻落差與妹夫求助展開。兩者適合依人物關係選擇，不能僅憑同演員或家庭題材視為相同故事。",
+  "title_basis": {
+    "performer": "夏目彩春",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "夏目彩春",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "直到早晨都沒睡",
+        "source_field": "title"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "夏目彩春",
+    "presentation_feature": "直到早晨都沒睡",
+    "editorial_judgment": "以旅行同行者的變化，比較夏目彩春兩部作品的人物關係與選片取捨。",
+    "source_keywords": [
+      "夏目彩春",
+      "直到早晨都沒睡",
+      "溫泉場景",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄兒子因身體不適未同行，彩春與拓真單獨前往溫泉。",
+      "supports": "本作的故事起點是原訂同行安排發生變化。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ADN-818 的來源簡介記錄兩對夫妻的婚姻落差，以及妹夫向彩春求助。",
+      "supports": "同演員比較可落在旅行同行關係與婚姻困境的具體差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 作品頁與已提供的 FANZA 公開前端核對結果分別記錄發售、配信及不同版本片長。",
+      "supports": "日期與片長須按來源類型及商品版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將宣傳標題對內容呈現的形容當成觀影結論。",
+    "未由兩種版本片長推測增減了哪些內容。",
+    "未由番號或同演員關係推定官方前作、後作或系列。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未補寫評價、章節、女優社群帳號或未核對的人物經歷。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

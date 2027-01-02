@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "id": "ADN-820",
+  "generated_at": "2027-01-02T10:47:51.782Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/ADN-820.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "直到早晨都沒睡",
+    "premise": "作品以「直到早晨都沒睡」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「直到早晨都沒睡」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "直到早晨都沒睡",
+      "連續性交到瘋狂高潮的母親",
+      "夏目彩春",
+      "溫泉"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由夏目彩春演出的 ADN-820 與 ADN-818，都從家庭關係引出衝突；兩部的故事起點有何不同，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://attackers.net/works/detail/ADN820",
+      "supports": "核對夏目彩春的官方署名、發售日、DVD 版片長、廠牌資料，以及導演與系列欄位狀態。"
+    },
+    {
+      "url": "https://attackers.net/actress/detail/347922",
+      "supports": "核對官方女優頁與夏目彩春的身分對應。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已提供的台灣 IP 核對結果記錄配信開始日、配信版片長與 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=ekK5dUebkd2&cat=19",
+      "supports": "本站來源檔保留溫泉旅行的故事簡介及原始日期；此連結不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=AkGCp0pGG8f&cat=19",
+      "supports": "已提供的 ADN-818 來源簡介記錄兩對夫妻、妹夫向大嫂求助的設定，用於同演員比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部夏目彩春作品如何由不同家庭關係引出衝突。",
+    "釐清溫泉旅行設定與三種日期、兩種版本片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "ADN-820 以兒子因身體不適缺席後的雙人溫泉旅行為起點；ADN-818 則從兩對夫妻的婚姻落差與妹夫求助展開。兩者適合依人物關係選擇，不能僅憑同演員或家庭題材視為相同故事。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "夏目彩春",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "直到早晨都沒睡",
+      "source_field": "title"
+    },
+    {
+      "type": "setting",
+      "value": "溫泉場景",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "夏目彩春｜意外成行的雙人溫泉旅行",
+  "display_short_title": "夏目彩春的雙人溫泉旅行",
+  "title": "從缺席的同行者，看雙人溫泉旅行的關係起點",
+  "seo_title": "ADN-820 夏目彩春｜雙人溫泉旅行設定與版本資料",
+  "social_title": "夏目彩春的雙人溫泉旅行：與另一部家庭題材作品怎麼選",
+  "short_review": "兒子臨時缺席，使原訂三人同行的溫泉旅行變成母親彩春與拓真兩人出行。這部適合想從意外改變的同行關係切入故事的讀者；若偏好婚姻困境引出的家庭衝突，可比較 ADN-818。",
+  "editorial_angle": "以旅行同行者的變化，比較夏目彩春兩部作品的人物關係與選片取捨。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介記錄兒子因身體不適未同行，彩春與拓真單獨前往溫泉。",
+      "supports": "本作的故事起點是原訂同行安排發生變化。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ADN-818 的來源簡介記錄兩對夫妻的婚姻落差，以及妹夫向彩春求助。",
+      "supports": "同演員比較可落在旅行同行關係與婚姻困境的具體差別。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 作品頁與已提供的 FANZA 公開前端核對結果分別記錄發售、配信及不同版本片長。",
+      "supports": "日期與片長須按來源類型及商品版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將宣傳標題對內容呈現的形容當成觀影結論。",
+    "未由兩種版本片長推測增減了哪些內容。",
+    "未由番號或同演員關係推定官方前作、後作或系列。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未補寫評價、章節、女優社群帳號或未核對的人物經歷。"
+  ],
+  "decision_guide": {
+    "thesis": "想看原訂同行安排臨時改變後的雙人旅行設定，可選本作；想看兩對夫妻的婚姻落差如何引出大嫂與妹夫的衝突，可比較 ADN-818。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以兒子缺席、彩春與拓真單獨赴溫泉作為故事起點。",
+      "ADN-818 的來源簡介以兩對夫妻的婚姻落差引出衝突。",
+      "官方章節表尚無紀錄，無法依章節預先定位情境。"
+    ],
+    "audience_for": [
+      "想依溫泉旅行與同行者臨時改變的設定挑片，並在意彩春與拓真原有關係的讀者。",
+      "想比較夏目彩春在兩種家庭題材中，故事由何種事件開始的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以婚姻失衡及妹夫求助為故事起點的讀者；ADN-818 的公開設定更貼近這項需求。",
+      "必須先有官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 ADN-818 的人物關係和事件起點有何不同？",
+      "官方發售日、配信開始日與本站來源檔日期如何區分？",
+      "DVD 版與配信版片長為何要分開看？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "同行安排改變後，故事從哪裡開始",
+      "body": "ADN-820 由アタッカーズ推出，官方演員署名為夏目彩春，本站也沿用夏目彩春作為主要名稱。來源簡介記錄，彩春原訂帶兒子及兒子的同班同學拓真去溫泉；兒子當天身體不適，旅行因而變成彩春與拓真兩人同行。簡介另寫拓真一直對彩春抱有感情，並把這段不被允許的關係作為衝突。選片時最有用的線索，是原訂同行者缺席造成的人物安排變化，而非標題對後續內容的宣傳形容。官方標籤／レーベル為「大人のドラマ」；它指出廠牌分類，仍需搭配簡介才能辨識本作的旅行前提。"
+    },
+    {
+      "heading": "與夏目彩春另一部作品怎麼選",
+      "body": "本站已發布的同演員評析有 [ADN-818](/works/adn-818/)。該作來源簡介從兩對夫妻的婚姻狀態寫起：彩春夫婦與妹妹夫婦的處境不同，妹夫正人因婚姻困境向彩春求助。本作則由原訂三人出遊、其中一人臨時缺席，帶出彩春與拓真的雙人旅行。兩部都以家庭關係推動事件，但前者的壓力來自婚姻與親屬關係，這部的關鍵是同行安排突然改變。想從旅途中兩人原有關係的變化挑片，可查本作；想看兩對夫妻的落差如何引出衝突，可先讀 ADN-818。這是公開簡介的設定比較，不代表兩部內容品質或演出方式的比較。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "[ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN820)列官方發售日為 2027 年 1 月 5 日；已提供的 FANZA 公開前端核對結果列官方配信開始日為 2026 年 12 月 30 日。本站來源檔日期原值也是 2026 年 12 月 30 日，但來源檔日期類型尚未核實，因此三筆資料各按原有類型保留，不能因兩筆同日便視為同一紀錄。\nATTACKERS 官方作品頁列 DVD 版 120 分鐘，DVD 品番 ADN820。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=adn00820)對應的配信版為 123 分鐘，FANZA 品番 adn00820。兩個版本的片長紀錄相差 3 分鐘；現有資料不能說明差異來自哪些內容。導演與系列在官方頁未列，官方資料或本站已發布頁也尚無足夠依據指定本作的前作、後作。官方章節表尚無紀錄，本文不按想像安排影片段落。"
+    },
+    {
+      "heading": "適合誰，以及哪些資料仍缺",
+      "body": "若你想依「原訂多人出行，最後成為兩人同行」這個明確前提選片，本作的來源簡介足以提供判斷；若你更在意兩對夫妻之間的婚姻衝突，ADN-818 的設定更貼近。只靠「溫泉」或「媽媽系」標籤，無法看出兒子缺席與拓真原有感情這兩個推動故事的條件。FANZA 評價分數與評論尚無紀錄，不能據此概括口碑；官方章節表也尚無紀錄，無法用章節位置篩選。女優官方 X 帳號尚無紀錄。"
+    },
+    {
+      "heading": "正版資料與本次核對範圍",
+      "body": "正版資料可查 [ATTACKERS 官方作品頁](https://attackers.net/works/detail/ADN820)、[ATTACKERS 官方女優頁](https://attackers.net/actress/detail/347922)及上方 FANZA 配信版商品頁。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=adn820/)的網址取自片商官方作品頁購買連結，本次未開啟該商品頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=ekK5dUebkd2&cat=19)僅供核對來源檔日期與簡介，不是片商官網。本次核對日為 2027 年 1 月 2 日：發售日、DVD 資料與官方欄位狀態依 ATTACKERS 作品頁；配信開始日、配信版資料依已提供的 FANZA 公開前端核對結果；故事前提依本站來源簡介。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有兩個日期？\n官方發售日為 2027 年 1 月 5 日，官方配信開始日為 2026 年 12 月 30 日。本站來源檔另記 2026 年 12 月 30 日；來源檔日期類型尚未核實，應與官方配信紀錄分開看。\n\n### 兩個片長該看哪一個？\nDVD 版為 120 分鐘；配信版為 123 分鐘。兩筆資料分屬不同版本，現有紀錄未說明內容差異。\n\n### 有評價或章節可參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。現階段可先依公開故事前提與版本資料選擇。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面與 2 至 3 張獨立劇照，也缺少每位演出者在該版本發行時已成年的公開證據，因此無法據實評分。",
+  "local_codex_handoff": {
+    "source_sha256": "5be82fbd4bd7139d97351c2d0443da62ff966232ca994bd688009f66e2008d43",
+    "response_sha256": "30cf4630db8e0550e8a7685c22c119f6e40e988d92df3239113496f63387e619",
+    "research_input_sha256": "7b039c83c4a40ae78a4828c144096d91eef9a95a3990a2cc9d12cb2d6591911f",
+    "official_facts_sha256": "af55f7b46baa9351f25ed1245add298f5fbc10a7ea9076b57307eed040aaa2cb",
+    "official_listings_sha256": "95094348fb7e8ebd0dbeb97de94c48d7b7bdcc7532a54724ba4ca9086867cf9c",
+    "related_source_ids": [
+      "ADN-818"
+    ]
+  }
+}
