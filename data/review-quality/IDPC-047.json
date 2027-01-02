@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-047",
+  "review_sha256": "85de4bff643d6d843a076bf51667df06479430dd1b2c272fd25c8d1a38c98491",
+  "selected_thesis": "本作以父母再婚後成為家人的繼姊、繼弟關係作為公開設定；想按人物關係選片，可與偏重身形主題的 IDPC-019、偏重形象介紹的 OAE-324 分開看。",
+  "title_basis": {
+    "performer": "希月あまね",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "希月あまね",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "用她的歐派和母性寵溺我",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "希月あまね",
+    "presentation_feature": "用她的歐派和母性寵溺我",
+    "editorial_judgment": "以繼姊想建立新家庭關係、繼弟藉此施壓的設定，區分本作與同演員其他作品的選片方向。",
+    "source_keywords": [
+      "希月あまね",
+      "用她的歐派和母性寵溺我",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品原題與本作來源簡介",
+      "supports": "官方原題指出父母再婚後成為家人的繼姊設定；來源簡介進一步描述繼弟利用繼姊想搞好關係的心態提出要求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 作品頁與 FANZA 公開前端資料",
+      "supports": "官方發售日、配信開始日與兩個版本的片長分別有紀錄，不能合併成單一日期或片長。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析及其來源簡介",
+      "supports": "IDPC-019 的選片線索集中在身形主題；OAE-324 的公開簡介偏向形象介紹，兩者與本作的家庭關係前提不同。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名當作人物主要名稱。",
+    "未由宣傳讚語推論成片品質、實際演出或觀看感受。",
+    "未依番號或相似題材指定官方前後作。",
+    "未推測兩個版本片長不同的原因。",
+    "未補寫官方章節、FANZA 評價、女優 X 帳號或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
