@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-301",
+  "review_sha256": "b567a3ddcd0ecfafdcac4e53a6b5b0aa89a7ae196a895ff07cdb664975b0785c",
+  "selected_thesis": "本作的選片線索是雇主原本期待女僕服從，女僕卻主動改變兩人的主從位置；這與讓粉絲提出需求的款待合宿、由出差與住宿安排推動的職場關係不同。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "主從逆轉】光是服侍還不夠",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "主從逆轉】光是服侍還不夠",
+    "editorial_judgment": "以公開文字中的關係起點比較同演員作品：本作是女僕與雇主的主從逆轉，SONE-943 是粉絲款待，SNOS-506 則從職場出差與住宿安排展開。",
+    "source_keywords": [
+      "淺野心",
+      "主從逆轉】光是服侍還不夠",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 日文原題明示主從逆轉；本站來源簡介寫女僕宣稱改變與雇主的關係。",
+      "supports": "本作以雇主原先的服從期待和女僕後來的主動立場作為選片主軸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-943 的來源簡介寫粉絲參加款待合宿，想休息的人可以休息。",
+      "supports": "與本作比較時，可區分粉絲提出需求的企劃和女僕改變主從位置的劇情前提。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-506 的來源簡介寫主管與部下出差，原訂住宿安排發生變化。",
+      "supports": "兩作都有身分上的上下級關係，但推動關係變化的設定不同。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料各列對應版本的日期及片長。",
+      "supports": "官方發售日、官方配信開始日與本站來源檔日期分列；DVD 與配信版片長各按版本標示。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未由宣傳文案推論實際畫面、聲音、演出或成片品質。",
+    "未把同演員、相近番號或相似題材稱為官方系列或前後作。",
+    "未推論兩個版本的內容差異，也未補寫章節或評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

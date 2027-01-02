@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-913",
+  "generated_at": "2027-01-02T02:20:40.899Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-913.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "井上桃",
+    "premise": "作品以「井上桃」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「井上桃」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "井上桃",
+      "溫泉"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "騎乘位",
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由井上桃演出，這部溫泉住宿旅行與本站已收錄的按摩店、造型企劃，選片時最關鍵的設定差異是什麼？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA913",
+      "supports": "作品原題、井上もも署名、官方發售日、DVD 與 Blu-ray 片長、導演、廠牌標籤及官方系列欄狀態；核對日為 2027-01-02。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "FANZA 配信開始日、配信版片長與品番；已由既有流程於 2027-01-02 核對。"
+    },
+    {
+      "url": "https://moodyz.com/actress/detail/861595",
+      "supports": "片商官方女優頁；已於 2027-01-02 開啟。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=313otOqT15a&cat=19",
+      "supports": "本站來源檔快照中的日期、溫泉住宿旅行設定與標籤；本次未開啟來源頁，日期類型尚未核實。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=7tt7MneuFda&cat=19",
+      "supports": "已提供的 MIDA-805 來源快照記載按摩店設定；本次未開啟頁面。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=a0wexTT66A&cat=19",
+      "supports": "已提供的 MIDA-844 來源快照記載多套造型與主觀視角企劃；本次未開啟頁面。"
+    }
+  ],
+  "angle_candidates": [
+    "以一泊二日溫泉旅行中的既有戀人關係，對照同演員其他作品的人物起點。",
+    "分清官方發售、配信開始與來源檔日期，以及三種版本的片長。",
+    "溫泉場景的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的可辨識之處是以已成為戀人的兩人共同住宿旅行為前提；想按人物關係選片，可與按摩店設定或多套造型企劃分開看。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "井上桃",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "setting",
+      "value": "溫泉場景",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "井上桃（井上もも）｜溫泉住宿純愛旅行",
+  "display_short_title": "井上桃的溫泉住宿旅行",
+  "title": "從戀人關係選片：溫泉旅行與按摩、造型企劃差在哪",
+  "seo_title": "MIDA-913 井上桃溫泉住宿旅行選片評析",
+  "social_title": "井上桃的溫泉住宿旅行｜從戀人關係選片",
+  "short_review": "公開簡介以首次擁有女友、兩人一泊二日的溫泉旅行為主軸。若想找已有戀人關係的旅行設定，本作比同演員的按摩店或多套造型企劃更貼近需求。",
+  "editorial_angle": "比較井上桃三部本站已發布評析的人物關係與企劃起點，說明溫泉住宿旅行適合哪一種選片需求。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以首次擁有女友及一泊二日溫泉旅行建立設定。",
+      "supports": "以既有戀人關係和旅行場景作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-805 的來源快照以就職活動疲憊後造訪按摩店為起點；MIDA-844 的來源快照主打五套服裝與主觀視角企劃。",
+      "supports": "三部同演員作品有可具體比較的人物起點與企劃重心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁列官方發售日、DVD 與 Blu-ray 版本資料及導演；FANZA 公開前端資料另列配信開始日與配信版資料。",
+      "supports": "日期與片長須按來源及版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；已提供資料沒有章節表、FANZA 評分、評論或可核對的前後作。",
+      "supports": "不指定系列順序，也不以評價或章節推論內容。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片畫面、聲音、演出表現或內容分段。",
+    "未把同演員、相近番號或題材當成官方系列與前後作。",
+    "未以宣傳文案判斷成片品質或觀眾口碑。",
+    "未引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "decision_guide": {
+    "thesis": "想看已成為戀人的兩人共同出遊，可優先查本作；偏好按摩店人物起點或多套造型企劃，則可查本站另兩篇同演員評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以首次擁有女友與一泊二日溫泉旅行建立人物關係。",
+      "來源標籤列有溫泉及浴衣，可輔助辨識旅行場景。"
+    ],
+    "audience_for": [
+      "想從既有戀人關係與共同旅行的設定挑選井上桃作品的讀者。",
+      "想先比較同演員作品的人物起點，再決定查看哪部的讀者。"
+    ],
+    "audience_not_for": [
+      "主要想找按摩店情境的讀者；本站 MIDA-805 的公開設定更直接。",
+      "主要按多套服裝及主觀視角企劃選片的讀者；本站 MIDA-844 的公開設定更接近。"
+    ],
+    "questions_answered": [
+      "本作與井上桃另外兩部本站作品的設定差在哪？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "各版本片長、官方章節與 FANZA 評價目前有哪些紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從哪個設定開始選",
+      "body": "MIDA-913 是 MOODYZ 收錄井上桃的作品；片商官方日文署名為井上もも。來源簡介以敘事者首次擁有女友為起點，安排兩人一泊二日的溫泉旅行，並提到浴衣、接吻與不受打擾的相處。這些是公開文案描述的關係與場景，足以讓讀者辨認題材；文案對感情的讚語不能當成影片品質的證據。若選片時最在意兩人是否已是戀人，本作的前提比單看「溫泉」標籤更有用。來源標籤另列浴衣與溫泉，但沒有官方章節表可供定位特定段落。"
+    },
+    {
+      "heading": "和井上桃的站內作品怎麼選",
+      "body": "本站另有兩篇已發布的同演員評析。[MIDA-805](/works/mida-805/)的來源設定，是因就職活動疲憊而造訪按摩店；人物關係從店內服務情境開始。[MIDA-844](/works/mida-844/)的來源介紹則以五套服裝、不同情境及主觀視角企劃作為賣點。相較之下，本作先確立戀人關係，再把一泊二日旅行當成共同情境。想按按摩店情境挑片，可先查 MIDA-805；重視造型變化與視角設定，可查 MIDA-844；偏好戀人一起出遊的前提，則查本作。比較只涉及各篇公開設定，無法據此評斷哪部的實際呈現較好。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA913)列官方發售日為 2027 年 1 月 5 日，導演為ドラゴン西川，標籤／レーベル為 MOODYZ DIVA；官方系列欄未列。官方資料與本站已發布頁尚無足夠依據確認前作或後作，不能按番號推算。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 30 日。本站來源檔日期原值也是 2026 年 12 月 30 日；來源檔日期類型尚未核實，即使與配信開始日同日，仍須分開看。MOODYZ 官方作品頁記錄 DVD 版 120 分鐘。\n同頁記錄 Blu-ray 版 120 分鐘。\nFANZA 公開前端資料記錄配信版 120 分鐘。三種版本的片長紀錄沒有分鐘差距，但這不足以證明各版本內容完全相同。DVD 品番為 MIDA913，Blu-ray 品番為 9MIDA913，FANZA 品番為 mida00913。"
+    },
+    {
+      "heading": "適合誰，以及目前答不了什麼",
+      "body": "想從井上桃作品中挑一部以既有戀人關係和住宿旅行為主軸的讀者，可把本作列為候選。若更想看陌生店內情境如何展開，MIDA-805 的公開設定較貼近；若主要按服裝與視角企劃選片，MIDA-844 的資料較明確。本作官方章節表尚無紀錄，因此無法按章節預先篩選。FANZA 評價分數與評論也尚無紀錄，不能拿未取得的口碑替這部下判斷。女優官方 X、英文羅馬拼音與已查證別名，本次資料尚無紀錄。"
+    },
+    {
+      "heading": "正版連結與資料範圍",
+      "body": "正版資料可查 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA913)、[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/861595)及 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00913)。[FANZA DVD 商品頁（MIDA913）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida913/)與 [FANZA 商品頁（9MIDA913）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9mida913/)的網址取自 MOODYZ 官方作品頁購買連結；本次未開啟這兩頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=313otOqT15a&cat=19)供對照來源檔，並非片商官網。本次核對日為 2027 年 1 月 2 日：發售、實體版本、導演及系列欄依 MOODYZ 作品頁；配信日期與片長依 FANZA 公開前端資料；旅行設定及來源檔日期依已提供的來源快照。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有兩個相同的日期？\n2026 年 12 月 30 日分別是 FANZA 資料列出的官方配信開始日，以及本站來源檔保留的日期原值。來源檔日期類型尚未核實；MOODYZ 列出的官方發售日則是 2027 年 1 月 5 日。\n\n### 實體版和配信版片長不同嗎？\nDVD 版 120 分鐘。\nBlu-ray 版 120 分鐘。\n配信版 120 分鐘。已核對的分鐘數相同，不能據此推定內容或規格完全相同。\n\n### 有評價或官方章節可以參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。現階段可用公開設定、同演員作品差異與版本資料選片。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面與 2 至 3 張獨立劇照，也沒有演出者在該版本發行時已成年的公開證據；因此不作封面還原度評分。",
+  "local_codex_handoff": {
+    "source_sha256": "aade4b0359e2963c6b0929befb5624501c82f4dd13b4049df5b5b202c25941f0",
+    "response_sha256": "60cef5e8ce160a63bcc700671461833b380ab8b744882c2fea120a37ef17043a",
+    "research_input_sha256": "6298e62e606dbc30901ac2feaecffe3b1ff55cbc70d0548c5f2d9c047b42d3a2",
+    "official_facts_sha256": "e22097865166790caab85370be9b3abd5ab83b2167ae8d953822f0e69dca8406",
+    "official_listings_sha256": "4ff19f5a25b1787441680f6ee4ae8f6b105dbb64e910d089524cf580823de89c",
+    "related_source_ids": [
+      "MIDA-805",
+      "MIDA-844"
+    ]
+  }
+}

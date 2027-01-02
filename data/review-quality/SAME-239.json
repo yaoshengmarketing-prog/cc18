@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "SAME-239",
+  "review_sha256": "0083b78acd8a55a8f4626d868037c3a21cfc2c0494a3ecf662bfb68f30f36836",
+  "selected_thesis": "本作的選片線索是公司急需融資時，合作方利用決策權向秘書施壓；與同演員的家庭關係作品相比，衝突來自職場與資金談判。",
+  "title_basis": {
+    "performer": "美咲佳奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "美咲佳奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "精英秘書崩壞",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "美咲佳奈",
+    "presentation_feature": "精英秘書崩壞",
+    "editorial_judgment": "以融資決策權造成的職場脅迫為核心，比較同演員作品的人物關係起點；判斷限於公開設定。",
+    "source_keywords": [
+      "美咲佳奈",
+      "精英秘書崩壞",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本站來源簡介記錄公司經營危機、秘書凜尋找融資，以及合作方社長杉浦藉融資施壓。",
+      "supports": "本作可依職場權力與融資談判設定選片，並須中性描述其中的脅迫。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品 DLDSS-572 的已提供來源快照以婚後同住的家庭關係為起點。",
+      "supports": "兩作的具體差別是職場融資壓力與家庭同住關係，適合不同的題材需求。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "ATTACKERS 官方作品資料列發售日、DVD 版片長與導演；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期須分別標明類型，片長須按版本對照。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的同演員評析掃描結果列出 DLDSS-572、MKMP-758 與 SYKH-200。",
+      "supports": "站內延伸閱讀只連至這三篇已發布評析。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未把來源檔日期改稱官方配信開始日。",
+    "未依公開簡介推論實際畫面、聲音、表演或成片品質。",
+    "未將同演員作品稱為官方系列、前作或後作。",
+    "未推定 DVD 版與配信版片長差異對應的影片內容。",
+    "未補寫評價分數、評論、章節或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

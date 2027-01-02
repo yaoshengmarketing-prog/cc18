@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "SONE-855",
+  "generated_at": "2027-01-01T22:10:23.595Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-855.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "淺野心",
+    "premise": "作品以「淺野心」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「淺野心」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "淺野心",
+      "淺野心"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出的女僕題材，本作與 SNOS-301 的主從關係有什麼差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE855",
+      "supports": "核對本作官方發售日、DVD 與 Blu-ray 版片長、導演、系列欄及官方購買連結；本次核對日為 2027 年 1 月 2 日。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對本作官方配信開始日、配信版片長與標籤／レーベル；本次核對日為 2027 年 1 月 2 日。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "核對官方演員署名浅野こころ，以及官方人物頁所列的 X 帳號位置。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eG5vgExAGT&cat=19",
+      "supports": "本站來源檔保留的日期、標題與女僕服從命令的公開設定；來源頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=514dVB39waC&cat=19",
+      "supports": "SNOS-301 的來源簡介以女僕改變主從位置為設定，用於比較人物關係。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tHPNEvAsya2&cat=19",
+      "supports": "SONE-943 的來源簡介以粉絲參與兩天一夜款待合宿為設定，用於比較選片方向。"
+    }
+  ],
+  "angle_candidates": [
+    "比較兩部女僕題材中，服從命令與主從逆轉的設定差異。",
+    "比較女僕命令設定與粉絲款待合宿的關係起點。",
+    "淺野心的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的公開設定維持主人下令、女僕同意的主從位置；SNOS-301 則讓女僕主動改變這個位置。想按人物關係選片，這項差異比共同的女僕題材更有用。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心（浅野こころ）｜服從命令的女僕設定",
+  "display_short_title": "淺野心的女僕服從設定",
+  "title": "同是女僕題材，主從位置決定怎麼選",
+  "seo_title": "SONE-855 淺野心｜女僕主從設定選片評析",
+  "social_title": "淺野心女僕題材怎麼選？從主從位置看 SONE-855",
+  "short_review": "公開簡介把女僕同意命令、主人決定如何對待她放在核心。與淺野心另一部主從逆轉作品相比，本作適合想先確認固定主從設定的讀者；這是題材判讀，並非觀看品質評價。",
+  "editorial_angle": "以女僕是否改變主從位置為比較軸，說明本作與淺野心站內其他作品的選片差異。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介維持主人下令、女僕服從的設定。",
+      "supports": "本作適合偏好固定主從位置的讀者。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源簡介寫女僕決定改變原本的主從位置。",
+      "supports": "兩部同演員女僕題材可依關係走向區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料記錄了不同版本的日期及片長。",
+      "supports": "發售、配信與來源檔日期應分列；實體版與配信版片長應按版本閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未將來源宣傳設定寫成實際畫面、台詞或演出評價。",
+    "未從片長差異推論刪增了哪些內容。",
+    "未把同演員或相近題材推定為官方系列或前後作。",
+    "未引用未開啟的 DVD 商品頁欄位，也未編造 FANZA 評價或官方章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想看主人下令、女僕同意的固定主從設定，可先查本作；想看女僕主動改變關係位置，可比較 SNOS-301。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女僕同意命令及主人安排相處方式為設定。",
+      "SNOS-301 的來源簡介把女僕改變主從位置放在轉折處。",
+      "SONE-943 的來源簡介以粉絲參與款待合宿為起點。"
+    ],
+    "audience_for": [
+      "想依固定的主人與女僕關係挑選淺野心作品的讀者。",
+      "想先比較同演員女僕題材中主從位置差異的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好女僕主動改變主從位置的讀者，可先查 SNOS-301。",
+      "想依官方章節或 FANZA 讀者評價篩選的讀者；這兩類資料目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 SNOS-301 的女僕設定差在哪裡？",
+      "發售日、配信開始日與來源檔日期如何區分？",
+      "各版本片長、評價與章節資料有哪些紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從主從位置認識本作",
+      "body": "SONE-855 是 S1 Style 收錄淺野心的作品，片商官方演員署名為浅野こころ。來源簡介設定一位接受主人命令的女僕，敘述重心放在主人如何安排兩人的主從相處。這裡能核對的是公開文案的關係前提，不能據此判斷實際演出或成片品質。片商官方名稱為エスワン ナンバーワンスタイル；FANZA 公開前端資料所列標籤／レーベル為 S1 NO.1 STYLE。"
+    },
+    {
+      "heading": "同樣是女僕，關係往哪個方向走",
+      "body": "寫作前要回答的問題是：同樣由淺野心演出的女僕題材，哪一部維持原有主從位置，哪一部以改變位置作為轉折？本作來源簡介始終從主人下令、女僕同意的設定出發。[SNOS-301](/works/snos-301/)的來源簡介則寫女僕察覺主人另有偏好，決定不再維持原本的服從角色。想看固定主從關係，可先查本作；想看關係位置逆轉，SNOS-301 的公開設定更貼近需求。兩者是同演員題材比較，並非官方前後作。\n\n若不想以主從關係挑片，[SONE-943](/works/sone-943/)的來源簡介改從粉絲參與兩天一夜款待合宿開始，選片線索是粉絲與演員的款待企劃。本站另有已發布的同演員評析：[SNOS-029](/works/snos-029/)、[SNOS-360](/works/snos-360/)、[SNOS-399](/works/snos-399/)、[SNOS-471](/works/snos-471/)、[SNOS-506](/works/snos-506/)、[SONE-460](/works/sone-460/)及[SSIS-992](/works/ssis-992/)。這些連結供按各頁設定繼續比較，不將共同演員視為共同系列。"
+    },
+    {
+      "heading": "日期、片長與作品身分",
+      "body": "[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE855)列官方發售日為 2025 年 8 月 26 日；FANZA 公開前端資料列官方配信開始日為 2025 年 8 月 22 日。本站來源檔日期原值為 2025 年 8 月 22 日，雖與官方配信開始日同一天，來源檔日期類型尚未核實，兩項仍須分開保留。\n\nS1 官方作品頁記錄 DVD 版 140 分鐘。\nBlu-ray 版 140 分鐘。\nFANZA 公開前端資料記錄配信版 145 分鐘。配信版與兩種實體版本各相差 5 分鐘；目前沒有資料可說明差異來自哪些內容。DVD 品番為 SONE855，Blu-ray 品番為 9SONE855，FANZA 品番為 sone00855。S1 官方頁列導演イナバール；官方系列欄未列。可核對的官方前作、後作尚無紀錄，不能依品番或女僕題材推定。官方章節表尚無紀錄，因此不按簡介編排影片段落。"
+    },
+    {
+      "heading": "適合誰，哪些問題仍答不了",
+      "body": "如果選片時重視主人下令、女僕同意的固定關係，本作的公開設定足以提供方向。若想看女僕主動改變主從位置，先讀 SNOS-301 的評析會更容易區分兩種題材。若偏好粉絲參與的款待企劃，則可比較 SONE-943。本作的官方章節表尚無紀錄，無法預先定位特定情境；FANZA 評價分數與評論也尚無紀錄，不能以讀者口碑替它下結論。"
+    },
+    {
+      "heading": "官方資料與正版連結",
+      "body": "可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE855)核對發售、實體版本、導演與作品署名；[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)列有浅野こころ及其[官方 X 帳號](https://x.com/korokorococoroo)，本文不轉述帳號貼文。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00855)：配信版 145 分鐘；配信開始日與片長由本次 FANZA 公開前端資料核對。\n[FANZA DVD 商品頁（SONE855）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone855/)與[FANZA 商品頁（9SONE855）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9sone855/)的網址取自 S1 官方作品頁購買連結；本次未開啟這兩頁，不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=eG5vgExAGT&cat=19)僅供核對來源檔，並非片商官網。\n\n本次官方資料核對日為 2027 年 1 月 2 日。發售日、實體版片長、導演及系列欄取自 S1 官方作品頁；配信日期、片長及標籤／レーベル取自 FANZA 公開前端資料。設定與來源檔日期另按本站來源紀錄保留。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2025 年 8 月 26 日是 S1 官方發售日；2025 年 8 月 22 日是 FANZA 官方配信開始日。本站來源檔也記 2025 年 8 月 22 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### 為什麼版本片長不同？\nDVD 版 140 分鐘。\nBlu-ray 版 140 分鐘。\n配信版 145 分鐘。配信版比兩種實體版本各多 5 分鐘；目前尚無資料可核對具體內容差異。\n\n### 和淺野心其他作品怎麼選？有評價或章節嗎？\n想看固定的主人與女僕關係，可先查本作；想看女僕改變主從位置，可比較[SNOS-301](/works/snos-301/)；偏好粉絲款待企劃，可查[SONE-943](/works/sone-943/)。FANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。"
+    }
+  ],
+  "cover_skip_reason": "缺少可逐張核對的同版本官方非露骨封面與 2 至 3 張獨立劇照，也缺少能確認演出者在該版本發行時已成年的公開證據，因此本次不評封面還原度。",
+  "local_codex_handoff": {
+    "source_sha256": "13155c8f485b40144fbda564ca1df6df6233935c7110c7555354e8c0e289f370",
+    "response_sha256": "0f8f6f49079f3a2a2ecabbd36a6726e7446b6c1e38e5a5c11681fc719a0d8e7f",
+    "research_input_sha256": "e866521a238a50b38f16d677f11ddb324732644556034506080ef47095afbf44",
+    "official_facts_sha256": "6e1d830dd03b71e06c01da605818bf5bc4480016db0542088d61197ee50c0220",
+    "official_listings_sha256": "26fa7f24b49d8a8d341b59f7c07af12439d9ea466fbd783d08ff28c86bf991ba",
+    "related_source_ids": [
+      "SNOS-301",
+      "SONE-943",
+      "SSIS-992",
+      "SONE-460",
+      "SNOS-506",
+      "SNOS-029"
+    ]
+  }
+}
