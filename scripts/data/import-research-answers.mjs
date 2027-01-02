@@ -24,6 +24,7 @@ export const PERFORMER_FIELD_LABELS = {
   '胸圍': 'bust_cm',
   '腰圍': 'waist_cm',
   '臀圍': 'hip_cm',
+  '罩杯': 'cup',
   '活動狀態': 'status',
   '引退／復出': 'status',
   '狀態日期': 'status_date',
@@ -33,7 +34,7 @@ export const PERFORMER_FIELD_LABELS = {
 };
 
 export const MEASUREMENT_FIELDS = new Set(['height_cm', 'bust_cm', 'waist_cm', 'hip_cm']);
-export const PRIVATE_FACT_FIELDS = new Set(['birth_date', 'height_cm', 'bust_cm', 'waist_cm', 'hip_cm']);
+export const PRIVATE_FACT_FIELDS = new Set(['birth_date', 'height_cm', 'bust_cm', 'waist_cm', 'hip_cm', 'cup']);
 export const DATE_FIELDS = new Set(['birth_date', 'debut', 'status_date']);
 const SINGLE_VALUE_FIELDS = new Set(['name_ja', 'name_romaji', 'name_official_zh', 'name_tw_market', 'agency', 'official_x', 'official_ig', 'official_blog']);
 const VAGUE_DEBUT_WORK = /^[\w\s*＊]*(?:新人)?出道作(?:品)?$/u;
