@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-099",
+  "review_sha256": "70f2bbbdbcaafeda54a170a52c6dfe8bb221355a274e39fc038060d38561e6d6",
+  "selected_thesis": "本作公開設定的辨識點，是前教師與昔日學生重逢後的借宿安排；同演員另兩部已發布評析分別指向多人情境與女僕命令關係，三者適合不同的選片需求。",
+  "title_basis": {
+    "performer": "白間兎花",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "白間兎花",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "那對奶子",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "白間兎花",
+    "presentation_feature": "那對奶子",
+    "editorial_judgment": "用人物關係而非單一外觀標籤挑片：本作從重逢與借宿開始，站內另外兩部同演員作品各有不同前提。",
+    "source_keywords": [
+      "白間兎花",
+      "那對奶子",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介寫到前教師與昔日學生重逢，後者提出暫時借宿。",
+      "supports": "本作的故事起點與選片角度。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-050 的來源快照描述多人情境；CAWB-082 的來源快照描述女僕與命令關係。",
+      "supports": "同演員作品之間的具體設定差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁與 FANZA 公開前端資料分別記錄不同日期類型及 DVD、配信版片長。",
+      "supports": "按日期類型與商品版本分開閱讀資料。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "已核對的官方資料列導演大崎広浩治；官方作品頁未列系列。",
+      "supports": "導演署名與系列狀態。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的翻譯別名作為人物主要名稱。",
+    "未由公開簡介推論影片品質、實際演出或章節安排。",
+    "未用品番推定官方前後作。",
+    "未引用未開啟的 FANZA DVD 商品頁欄位，也未推定其評價。",
+    "未依未核對的封面、劇照或成年證據評分。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
