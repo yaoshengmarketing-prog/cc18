@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-074",
+  "review_sha256": "8b676f1d58701651a6a95af184a3806b8b98dd5bbdf56c0182d6fb841e580470",
+  "selected_thesis": "本作以兩位女僕進入男主角生活、接手家務的幻想設定為起點；CAWB-061 則從同事加班後借宿展開。兩者適合尋找不同人物關係的讀者，公開文案不足以比較成片品質。",
+  "title_basis": {
+    "performer": "椿莉香、本間あさ美",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "椿莉香",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "本間亞紗美",
+        "source_field": "title"
+      },
+      {
+        "type": "performer",
+        "value": "本間あさ美",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "椿莉香",
+    "presentation_feature": "本間亞紗美",
+    "editorial_judgment": "以人物進入男主角生活的原因，比較雙女僕幻想與職場借宿兩種設定。",
+    "source_keywords": [
+      "椿莉香",
+      "本間亞紗美",
+      "本間あさ美",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介寫男主角因生活懶散而找女僕，兩位女僕接手打掃、洗衣與備餐。",
+      "supports": "本作以雙人女僕及家務服務建立人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-061 的來源簡介以加班、錯過末班車及後輩女同事邀請借宿展開。",
+      "supports": "兩作同有本間あさ美演出，但一作是幻想式家務安排，一作是既有職場關係的延伸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁列發售日、DVD 版片長及導演；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依來源及版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁未列系列；現有資料未確認前後作、章節表或 FANZA 評價。",
+      "supports": "不建立系列順序，也不以章節或口碑作為選片依據。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未從宣傳文字推論表演、畫面、聲音或成片品質。",
+    "未依番號推定官方系列或前後作。",
+    "未把來源標題中的「本間亞紗美」升為人物主名。",
+    "未把兩種版本的片長差異解讀為已確認的內容差異。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

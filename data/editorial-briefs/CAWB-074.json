@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "id": "CAWB-074",
+  "generated_at": "2027-01-02T11:46:59.818Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/CAWB-074.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "本間亞紗美",
+    "premise": "作品以「本間亞紗美」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「本間亞紗美」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "本間亞紗美",
+      "椿莉香",
+      "女僕"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [
+      "窈窕"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "中出",
+      "3p・4p"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD"
+    ]
+  },
+  "research_question": "同樣由本間あさ美演出，本作與 CAWB-061 的人物關係有什麼差別，會影響誰的選片？",
+  "research_sources": [
+    {
+      "url": "https://kawaiikawaii.jp/works/detail/CAWB074",
+      "supports": "核對本作的片商、演員署名、官方發售日、DVD 版片長、導演與系列欄。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日與配信版片長。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=hxAKGQZlObA&cat=19",
+      "supports": "本作來源檔的日期、雙女僕與家務安排的公開簡介；此頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=faT6yb5nadj&cat=19",
+      "supports": "CAWB-061 來源簡介中的職場同事與借宿設定，供同演員比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較雙女僕的幻想服務設定與單一職場同事的借宿關係。",
+    "按 DVD 與配信版的日期、片長紀錄選購。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作以兩位女僕進入男主角生活、接手家務的幻想設定為起點；CAWB-061 則從同事加班後借宿展開。兩者適合尋找不同人物關係的讀者，公開文案不足以比較成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "椿莉香",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "本間亞紗美",
+      "source_field": "title"
+    },
+    {
+      "type": "performer",
+      "value": "本間あさ美",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "本間あさ美與椿莉香的異世界雙女僕企劃",
+  "display_short_title": "異世界雙女僕企劃",
+  "title": "雙女僕與借宿同事，人物關係怎麼選",
+  "seo_title": "CAWB-074｜雙女僕幻想設定選片評析",
+  "social_title": "異世界雙女僕的家務設定，與借宿題材怎麼選",
+  "short_review": "公開簡介以兩位女僕接手懶散男主角的家務作為起點。想看雙人幻想設定可先查本作；偏好職場同事借宿的關係變化，可比較 CAWB-061。",
+  "editorial_angle": "以人物進入男主角生活的原因，比較雙女僕幻想與職場借宿兩種設定。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作公開簡介寫男主角因生活懶散而找女僕，兩位女僕接手打掃、洗衣與備餐。",
+      "supports": "本作以雙人女僕及家務服務建立人物關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "CAWB-061 的來源簡介以加班、錯過末班車及後輩女同事邀請借宿展開。",
+      "supports": "兩作同有本間あさ美演出，但一作是幻想式家務安排，一作是既有職場關係的延伸。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁列發售日、DVD 版片長及導演；FANZA 公開前端資料另列配信開始日與配信版片長。",
+      "supports": "日期與片長須依來源及版本分別呈現。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "kawaii 官方作品頁未列系列；現有資料未確認前後作、章節表或 FANZA 評價。",
+      "supports": "不建立系列順序，也不以章節或口碑作為選片依據。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未從宣傳文字推論表演、畫面、聲音或成片品質。",
+    "未依番號推定官方系列或前後作。",
+    "未把來源標題中的「本間亞紗美」升為人物主名。",
+    "未把兩種版本的片長差異解讀為已確認的內容差異。"
+  ],
+  "decision_guide": {
+    "thesis": "若想看兩位女僕共同進入男主角生活的幻想設定，可先查本作；若想看原有職場關係如何轉成借宿情境，可比較 CAWB-061。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "公開簡介以懶散男主角找來兩位女僕、由她們接手家務作為起點。",
+      "CAWB-061 從同事加班與借宿邀請展開，人物原先已有職場關係。"
+    ],
+    "audience_for": [
+      "想按雙人女僕、家務服務與異世界式幻想前提挑片的讀者。",
+      "想比較本間あさ美在雙人幻想設定與職場借宿設定中不同人物關係的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好從同事間既有關係逐步展開的讀者，可先查 CAWB-061。",
+      "必須先取得官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與 CAWB-061 的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版片長為何不同？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從家務請託開始的雙女僕設定",
+      "body": "CAWB-074 由 kawaii 推出，演員是本間あさ美與椿莉香；片商核對到的日文署名分別為本間あさ美、椿りか。椿莉香沿用本站已核准的繁中顯示名。本間あさ美目前沒有已核准的繁中顯示名，因此沿用來源人物關係中的原名，不採用來源標題的翻譯別名作主名。\n\n本作公開簡介先寫男主角面對凌亂房間，因為不想再拖延家務而決定找女僕；接著以兩位彷彿來自異世界的女僕，安排打掃、洗衣及備餐等服務。這些是文案提供的故事前提。女僕標籤能指出角色類型，卻無法單獨說明「懶散生活需要有人接手」這個起點。想找雙人女僕共同圍繞同一位男主角的幻想設定，這部比只看標籤更容易辨認；若期待寫實職場關係，公開前提則指向另一種選擇。"
+    },
+    {
+      "heading": "同演員作品怎麼比較",
+      "body": "同樣由本間あさ美演出的 [CAWB-061](/works/cawb-061/)，來源簡介從加班、錯過末班車與後輩女同事邀請借宿展開。那部原先已有上下級職場關係，本作則讓兩位女僕因男主角的生活需求登場。想看既有同事關係改變，可先查 CAWB-061；想看雙人服務角色與幻想生活前提，本作更貼近。這項比較只涉及公開設定，不能據此判斷哪部拍得較好。\n\n本站另有已發布的同演員評析：[CAWB-046](/works/cawb-046/)、[DOKS-688](/works/doks-688/)、[DSJH-020](/works/dsjh-020/)、[DSJH-021](/works/dsjh-021/)、[FTHTD-225](/works/fthtd-225/)、[HMN-931](/works/hmn-931/)、[MILK-320](/works/milk-320/)與 [MKMP-758](/works/mkmp-758/)。這些連結供按演員延伸查找，不表示它們屬於本作的官方系列。"
+    },
+    {
+      "heading": "官方日期、版本與資料界線",
+      "body": "[kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB074)列官方發售日為 2027 年 1 月 5 日，DVD 品番為 CAWB074，導演為トレンディ山口，標籤／レーベル為 kawaii*；系列欄官方頁未列。FANZA 公開前端資料列官方配信開始日為 2026 年 12 月 30 日，FANZA 品番為 cawb00074。本站來源檔日期也是 2026 年 12 月 30 日，但來源檔日期類型尚未核實；即使與官方配信開始日同日，仍須分別保留。官方資料與本站已發布頁尚無可核實的前作、後作對應；官方章節表尚無紀錄，不能按文案自行劃分影片段落。\n\nDVD 版 140 分鐘。\n配信版 137 分鐘。兩個版本的紀錄相差 3 分鐘；現有資料沒有說明差異出自哪些內容，不宜將其中一個數字改稱另一版本。"
+    },
+    {
+      "heading": "適合的選片方向與正版資訊",
+      "body": "若偏好兩位女僕共同接手日常事務、並帶有異世界想像的角色設定，本作的公開簡介提供了明確入口。若更想從加班、同事身分及借宿邀請看人物關係，可改查 [CAWB-061](/works/cawb-061/)。需要官方章節定位特定情境，或先參考 FANZA 口碑再選片的讀者，目前缺少對應資料：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。女優官方 X 帳號尚無紀錄。\n\n正版資料入口包括 [kawaii 官方作品頁](https://kawaiikawaii.jp/works/detail/CAWB074)及 [kawaii 官方女優頁](https://kawaiikawaii.jp/actress/detail/868377)。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=cawb00074)：配信版 137 分鐘。\n[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=cawb074/)的網址取自片商官方作品頁的購買連結，本次未開啟該商品頁，故不引用其其他欄位。以上官方資料於 2027 年 1 月 2 日核對；作品設定另依[本站來源頁](https://cc18.tv/player.php?uuid=hxAKGQZlObA&cat=19)所存簡介整理。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n\n2027 年 1 月 5 日是 kawaii 官方發售日；2026 年 12 月 30 日是 FANZA 官方配信開始日。本站來源檔另記 2026 年 12 月 30 日，來源檔日期類型尚未核實，不能因同日就替它改名。\n\n### 兩種片長該看哪一個？\n\nDVD 版 140 分鐘。\n配信版 137 分鐘。兩者是各自版本的資料，差距本身不能證明內容增刪。\n\n### 有系列續作、章節或讀者評價可參考嗎？\n\n本作系列欄官方頁未列，前後作對應尚無紀錄；官方章節表、FANZA 評價分數與評論均尚無紀錄。現階段較可靠的取捨，是比較公開簡介中的人物關係與所選版本。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面及 2 至 3 張獨立劇照，也沒有兩位演員在該版本發行時已成年的公開證據網址，因此無法評分。",
+  "local_codex_handoff": {
+    "source_sha256": "cc63e6be38fdc21953740dd4eec251a30bc7bf4641543739bc628da76f6e239f",
+    "response_sha256": "b5e99e697b343d6a5baed3b842fc438482b041e3218368faa3f8f777e59e052c",
+    "research_input_sha256": "71355c0da629d5fe6287b4995928301d53c606119a60dbcef49233130fc2c693",
+    "official_facts_sha256": "ed6cb71a37f9fc5e580286c4c9a38ae500a032ddc5b361d3867f3aca2eec8107",
+    "official_listings_sha256": "7c62db6398d9afaad3ba8011f27c7e4104a49dfd286e77a728cb0e8f6dab1099",
+    "related_source_ids": [
+      "MILK-320",
+      "CAWB-061",
+      "CAWB-046",
+      "FTHTD-225",
+      "HMN-931",
+      "DSJH-021"
+    ]
+  }
+}
