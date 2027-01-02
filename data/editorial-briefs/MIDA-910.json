@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-910",
+  "generated_at": "2027-01-02T14:50:09.297Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-910.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "純白彩永",
+    "premise": "作品以「純白彩永」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「純白彩永」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "純白彩永",
+      "純白彩永"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片",
+      "美少女"
+    ],
+    "body": [
+      "巨乳"
+    ],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "口交",
+      "親吻"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "同樣由純白彩永演出，本作與本站已發布的三人共演作品，在人物關係上有什麼可核對的差別？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA910",
+      "supports": "核對演員署名、官方發售日、DVD 與 Blu-ray 版本資料、導演、廠牌標籤及未列系列的狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及 FANZA 品番。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=jTS_f827sds&cat=19",
+      "supports": "來源檔提供戀人、考試與家教介入的公開故事設定；來源檔日期類型尚未核實。"
+    },
+    {
+      "url": "/works/snos-525/",
+      "supports": "本站已發布的同演員評析記錄三人共演與競爭企劃，可與本作的人物關係比較。"
+    }
+  ],
+  "angle_candidates": [
+    "從戀人與家教的三角關係，辨別本作和三人競爭企劃的選片差異。",
+    "分清官方發售、配信開始與來源檔日期，以及實體版和配信版片長。",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作公開設定以既有戀情受到家教介入為核心；本站另一部純白彩永評析則是三人共演的競爭企劃。想看哪種人物關係，比宣傳形容詞更能幫助選片。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "純白彩永",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "美少女設定",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "純白彩永與家教介入戀情的三角設定",
+  "display_short_title": "純白彩永的戀情三角設定",
+  "title": "既有戀情遇上家教介入，怎麼和三人共演企劃選",
+  "seo_title": "MIDA-910｜純白彩永與家教介入戀情的選片評析",
+  "social_title": "純白彩永的戀情三角設定｜MIDA-910 選片評析",
+  "short_review": "來源簡介從一對準備考試的戀人寫起，讓家教成為關係變化的關鍵人物。若想看既有戀情遭第三人介入，可先查本作；偏好三位演員互相競爭的企劃，則可對照本站的 SNOS-525。",
+  "editorial_angle": "以人物原本是否交往、第三人如何進入關係，對照同演員的三人競爭企劃；版本與日期另按官方紀錄分開核對。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "戀人與家教構成三角關係",
+      "supports": "來源簡介寫兩位戀人準備考試，女方與家教一起讀書，家教隨後介入兩人的關係。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的人物關係不同",
+      "supports": "本站已發布的 SNOS-525 評析記錄純白彩永與另外兩位演員參與三人競爭企劃；本作官方演員署名為純白彩永，來源設定聚焦既有戀情。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "日期與版本需分別閱讀",
+      "supports": "MOODYZ 官方作品頁、FANZA 公開前端資料及本站來源檔各自記錄不同類型的日期；實體版與配信版亦有各自的片長。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源文案對家教或人物心理的形容當成已觀看的演出事實。",
+    "不推定本作與 SNOS-525 同系列，或指定任何前作、後作。",
+    "不以不同版本片長推論影片內容增刪。",
+    "不補寫官方章節、FANZA 評價、女優社群帳號或封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "本作適合想從既有戀情受家教介入的公開設定挑片的讀者；若要看多位演員彼此競爭，可對照 SNOS-525。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以準備考試的戀人和家教介入，建立本作的人物關係。",
+      "本站的 SNOS-525 以三位演員共演及競爭企劃作為公開設定。",
+      "官方章節表尚無紀錄，無法預先按章節挑選。"
+    ],
+    "audience_for": [
+      "想看既有戀情受到第三人介入，並以人物關係作為選片依據的讀者。",
+      "想比較純白彩永在本作與三人共演企劃中不同故事前提的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好三位演員同場競爭企劃的讀者；本站的 SNOS-525 更符合這項需求。",
+      "必須先有官方章節表或 FANZA 評價才能挑片的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作和純白彩永另一篇站內評析的設定差在哪裡？",
+      "三種日期各代表什麼？",
+      "實體版與配信版片長為何不同？",
+      "目前有沒有章節表或 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從人物關係辨認本作",
+      "body": "MIDA-910 是 MOODYZ 收錄純白彩永的作品，片商官方日文署名同為「純白彩永」。來源簡介從一對準備考試、想進同一所學校的戀人寫起：兩人暫緩約會，女方則與家教一起讀書。文案接著把家教介入戀情作為轉折。這些是公開故事設定，足以說明選片時要注意的是原有伴侶關係如何受到第三人影響，不能據此判定人物實際演出或影片品質。來源標籤中的關係題材可輔助辨識，卻沒有交代戀人、考試與家教之間的具體前提。"
+    },
+    {
+      "heading": "和純白彩永的另一部站內作品怎麼選",
+      "body": "本站已發布的同演員評析有 [SNOS-525](/works/snos-525/)。那部的來源設定是純白彩永與另外兩位演員參與三人共演、互相競爭的企劃；本作則從一對原本就在交往的戀人出發，家教是介入既有關係的人物。共同點是純白彩永演出，差別在讀者要看的關係起點：偏好戀情受到外人介入的故事前提，可查本作；想看三位演員被放進競爭企劃，可查 SNOS-525。比較僅依兩部公開簡介與本站已發布資料，不將題材差異說成觀看品質高低。"
+    },
+    {
+      "heading": "發售、配信與片長資料",
+      "body": "[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA910)列官方發售日為 2027 年 1 月 5 日。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00910)的公開前端資料列官方配信開始日為 2026 年 12 月 30 日。本站來源檔日期原值也是 2026 年 12 月 30 日；雖與官方配信開始日同日，來源檔日期類型尚未核實，兩筆紀錄須分開看。\nMOODYZ 官方作品頁列 DVD 版 120 分鐘、Blu-ray 版 120 分鐘。\nFANZA 公開前端資料列配信版 119 分鐘。[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00910)對應配信版 119 分鐘。配信版比 DVD 版與 Blu-ray 版各少一分鐘；現有資料只證明版本紀錄不同，尚無紀錄可解釋內容差異。DVD 品番為 MIDA910，Blu-ray 品番為 9MIDA910，FANZA 品番為 mida00910。"
+    },
+    {
+      "heading": "官方欄位與選片限制",
+      "body": "MOODYZ 官方資料列片商為ムーディーズ、標籤／レーベル為 MOODYZ DIVA，導演署名キョウセイ；官方系列欄未列。官方資料與本站已發布頁尚無紀錄可確認本作的前作或後作，不能用品番推定順序。官方章節表尚無紀錄，因此無法依章節定位情境。FANZA 評價分數與評論尚無紀錄，也無從按評價判斷口碑。女優官方 X、英文羅馬拼音及已查證別名尚無紀錄，不自行補寫。"
+    },
+    {
+      "heading": "適合誰與正版資料入口",
+      "body": "若你偏好公開簡介先建立既有戀情，再由家教帶出關係衝突，本作的故事前提可供挑選；若偏好多人共演與競爭企劃，[SNOS-525](/works/snos-525/)的設定更直接。需要先看官方章節表或讀者評價才決定的人，目前缺少這兩項資料。\n正版資料可查 [MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA910)、[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/855540)與 [FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00910)。另有 [FANZA DVD 商品頁（MIDA910）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida910/)及 [FANZA 商品頁（9MIDA910）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9mida910/)；這兩個網址取自 MOODYZ 官方作品頁的購買連結，本次未開啟商品頁，不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=jTS_f827sds&cat=19)供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "常見問題與資料出處",
+      "body": "### 為什麼同時看到三筆日期？\n2027 年 1 月 5 日是 MOODYZ 官方發售日；2026 年 12 月 30 日是 FANZA 官方配信開始日。本站來源檔也記 2026 年 12 月 30 日，但來源檔日期類型尚未核實，不能因同日就替它改名。\n### 不同片長該怎麼讀？\nDVD 版與 Blu-ray 版各有官方片長紀錄，配信版另有 FANZA 的版本紀錄。選購時按版本對照；造成差異的內容原因尚無紀錄。\n### 有評價或章節表嗎？\nFANZA 評價分數、評論及官方章節表均尚無紀錄，目前只能依公開設定與版本資料篩選。\n上述官方欄位取自 MOODYZ 官方作品頁及 FANZA 公開前端資料，本次核對日為 2027 年 1 月 2 日。戀人與家教的設定取自本站來源檔，SNOS-525 的對照取自本站已發布評析。本次沒有觀看影片內容。"
+    }
+  ],
+  "cover_skip_reason": "尚無可逐張核對的同版本官方非露骨封面與兩至三張獨立劇照，也缺少足以確認演出者在該版本發行時已成年的公開證據；本次不評封面還原度。",
+  "local_codex_handoff": {
+    "source_sha256": "ff82e82396583f219bb19161623127abda74aae68638e8a379131b1714e89bdc",
+    "response_sha256": "2267869c5df1382f0824d1a1c2900fbc4280e4eeb12a9821cea05d2d1518a20f",
+    "research_input_sha256": "d178ac3924fe2ad300258e928cf96c84ba4b45abca5623fa25fb3b1f1b3ea718",
+    "official_facts_sha256": "458fdb19e9b26176b0f012907d1373eb19db48a26bd8c56ec37664133a67f5ea",
+    "official_listings_sha256": "8a838713332073c31c20a4ebc1db43f6985ae23aff92b00d45af5da0579da7f8",
+    "related_source_ids": [
+      "SNOS-525"
+    ]
+  }
+}
