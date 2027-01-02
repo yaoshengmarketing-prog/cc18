@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-915",
+  "generated_at": "2027-01-02T08:48:15.689Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/MIDA-915.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "八木奈奈",
+    "premise": "作品以「八木奈奈」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「八木奈奈」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "八木奈奈",
+      "女教師",
+      "羞恥",
+      "按摩棒"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "アクメ・オーガズム"
+    ],
+    "presentation": [
+      "720p",
+      "独占配信",
+      "HD",
+      "4k"
+    ]
+  },
+  "research_question": "八木奈奈的這部女教師題材，與本站已發布的同演員作品相比，設定上的選片差異是什麼？",
+  "research_sources": [
+    {
+      "url": "https://moodyz.com/works/detail/MIDA915",
+      "supports": "已核對摘要記錄官方發售日、DVD 與 Blu-ray 版片長、導演、演員署名及未列系列；官方日文原題指出女教師與遠端控制設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "已核對摘要記錄官方配信開始日、配信版片長與 FANZA 品番；評價及章節資料尚無紀錄。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=Pwxi0mFWeC&cat=19",
+      "supports": "提供來源檔日期、片商、人物關係與企劃簡介；該頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=2qa8Y9YO73b&cat=19",
+      "supports": "提供 MIDA-846 的同居與聲音企劃設定，用於同演員比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=6fIbsOuzy8x&cat=19",
+      "supports": "提供 MIDA-883 的師生角色設定，用於同演員比較。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tY7hOaP8u3c&cat=19",
+      "supports": "提供 MIZD-559 的多人精選設定，用於同演員比較。"
+    }
+  ],
+  "angle_candidates": [
+    "比較女教師遭遠端控制與其他師生角色設定的差別",
+    "比較強迫情境、同居關係企劃與多人精選的選片需求",
+    "獨家配信的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作的辨識點是女教師在校園風格場景中遭遠端控制、騷擾與強迫的設定；它與 MIDA-883 的師生角色關係、MIDA-846 的同居聲音企劃及 MIZD-559 的多人精選，提供不同的選片方向。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "八木奈奈",
+      "source_field": "actress"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "獨家配信",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "八木奈奈｜女教師遠端控制題材選片評析",
+  "display_short_title": "女教師遠端控制題材",
+  "title": "從女教師設定比較八木奈奈的站內作品",
+  "seo_title": "MIDA-915 八木奈奈｜女教師遠端控制題材選片評析",
+  "social_title": "八木奈奈女教師題材：與同演員作品怎麼選？",
+  "short_review": "來源簡介以女教師在校園風格場景中遭遠端控制及強迫為主軸。想找這類權力失衡設定，可先核對本作；偏好同居關係或多人精選，站內另有不同選擇。",
+  "editorial_angle": "用公開設定區分同演員的女教師受控情境、師生角色關係、同居聲音企劃與多人精選。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方資料列八木奈々出演，導演為キャプテン江原，系列欄未列。",
+      "supports": "人物署名、導演與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與來源簡介均以女教師、遠端控制及強迫情境為題材線索。",
+      "supports": "本作的設定及適合與不適合的選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 記錄 DVD、Blu-ray 版各 120 分鐘；FANZA 公開前端資料記錄配信版 120 分鐘。",
+      "supports": "各版本片長相同，現有資料不足以比較內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MIDA-846、MIDA-883、MIZD-559 分別提供同居聲音企劃、師生角色設定與多人精選的對照。",
+      "supports": "同演員作品之間的具體選片差異。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "未推論影片的實際畫面、聲音、台詞、節奏或演出品質。",
+    "未把相近番號或題材當成官方系列或前後作。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推論各版本有內容差異，亦未編造評分、評論或章節。"
+  ],
+  "decision_guide": {
+    "thesis": "想找女教師在校園風格場景中遭遠端控制與強迫的公開設定，可查本作；想看同居關係、另一種師生角色設定或多人精選，則可比較站內同演員評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以女教師遭遠端控制及騷擾的校園風格情境為起點。",
+      "公開文案包含強迫與群體性暴力設定，選片時應先留意。",
+      "官方章節表尚無紀錄，無法依章節預先篩選。"
+    ],
+    "audience_for": [
+      "想比較八木奈奈不同作品中的教師角色設定，且能接受強迫題材的讀者。",
+      "想先按公開簡介與版本資料選片的讀者。"
+    ],
+    "audience_not_for": [
+      "不想接觸性騷擾、強迫或群體性暴力設定的讀者。",
+      "必須先看到官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同演員其他已發布評析的設定差在哪裡？",
+      "官方發售日、配信開始日和來源檔日期如何區分？",
+      "各版本片長、官方章節與 FANZA 評價有何紀錄？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從設定辨認本作",
+      "body": "MIDA-915 是 MOODYZ 收錄八木奈奈的作品，片商官方日文署名為八木奈々。官方日文原題與本站來源簡介都指出女教師、遠端控制及強迫情境；來源簡介進一步把騷擾發生的場合放在校園風格場景，並描述情境逐步升級。這些是公開文案所列的企劃設定，不能據此判斷實際呈現或作品品質。若選片時在意題材界線，應先知道文案包含性騷擾、強迫及群體性暴力。本作的辨識點在於女教師受到遠端控制，而非單憑「女教師」標籤就能概括的所有師生題材。"
+    },
+    {
+      "heading": "與八木奈奈其他作品怎麼選",
+      "body": "本站已發布的同演員評析中，[MIDA-883](/works/mida-883/)也採師生角色設定，但提供的簡介著重另一方主動提出的角色關係；本作的公開文案則以女教師遭遠端騷擾和強迫為起點。想依師生關係挑片，兩者的權力情境不可混為一談。[MIDA-846](/works/mida-846/)把關係設定轉為同居伴侶，宣傳重點是聲音企劃；偏好同居關係的讀者可先查那篇。[MIZD-559](/works/mizd-559/)是多人精選，適合想比較合集與本作單一情境企劃的讀者。這些連結是本站已發布的同演員評析，並非本作的官方系列。官方系列欄未列；可核對的前作或後作尚無紀錄。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA915)記錄官方發售日為 2027 年 1 月 5 日；FANZA 公開前端資料記錄官方配信開始日為 2026 年 12 月 30 日。本站來源檔日期原值也是 2026 年 12 月 30 日，但來源檔日期類型尚未核實；即使與官方配信開始日同日，仍是分開保存的紀錄。MOODYZ 記錄 DVD 版 120 分鐘、Blu-ray 版 120 分鐘。\nFANZA 公開前端資料記錄配信版 120 分鐘。三個版本的數字相同，相差 0 分鐘；這不足以判斷內容是否完全相同。DVD 品番為 MIDA915、Blu-ray 品番為 9MIDA915，FANZA 品番為 mida00915。片商官方資料列導演キャプテン江原，標籤／レーベル為 MOODYZ DIVA；官方系列欄未列。官方章節表尚無紀錄，因此不按文案推寫影片分段。"
+    },
+    {
+      "heading": "適合與不適合的取捨",
+      "body": "想找女教師角色與遠端控制構成的明確情境，且能接受文案所列強迫題材的讀者，可以把本作列入候選。若主要想看八木奈奈的同居關係企劃，[MIDA-846](/works/mida-846/)的公開設定更貼近需求；想找多人精選，則可查[MIZD-559](/works/mizd-559/)。不想接觸性騷擾、強迫或群體性暴力設定的讀者，這部不適合。若選片必須先依官方章節定位內容，或先讀 FANZA 評價分數與評論，本次這些資料均尚無紀錄。"
+    },
+    {
+      "heading": "官方資料、正版連結與核對範圍",
+      "body": "可查[MOODYZ 官方作品頁](https://moodyz.com/works/detail/MIDA915)與[MOODYZ 官方女優頁](https://moodyz.com/actress/detail/713324)核對作品及人物署名；官方女優 X 帳號尚無紀錄。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=mida00915)：配信版 120 分鐘，配信開始日與品番依已核對的公開前端資料記錄。\n[FANZA DVD 商品頁（MIDA915）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=mida915/)及[FANZA 商品頁（9MIDA915）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9mida915/)的網址取自 MOODYZ 官方作品頁購買連結；本次未打開這兩個商品頁，不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=Pwxi0mFWeC&cat=19)僅供核對來源檔，不是片商官網。FANZA 評價分數與評論尚無紀錄。本次資料核對日為 2027 年 1 月 2 日；官方發售與實體版本資料依 MOODYZ 作品頁，配信資料依 FANZA 公開前端資料，情境細節依本站來源檔。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三筆日期？\n2027 年 1 月 5 日是官方發售日，2026 年 12 月 30 日是官方配信開始日；本站來源檔也記 2026 年 12 月 30 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### DVD、Blu-ray 和配信版片長不同嗎？\nDVD 版 120 分鐘、Blu-ray 版 120 分鐘。\n配信版 120 分鐘。已核對的版本數字相同；版本內容是否有差異尚無紀錄。\n\n### 有評價或官方章節可參考嗎？\nFANZA 評價分數與評論尚無紀錄，官方章節表也尚無紀錄。目前可依公開設定，並對照本站同演員作品的題材差異選片。"
+    }
+  ],
+  "cover_skip_reason": "提供的資料缺少同版本官方非露骨封面、2 至 3 張各自獨立的官方非露骨劇照，以及演員在發行時已成年的公開證據，無法核對封面還原度。",
+  "local_codex_handoff": {
+    "source_sha256": "78b585782bbacb815beb982d55ff75579a15966afd4af652fd6a8e9bf0812a24",
+    "response_sha256": "37ad9427046878d7217f4616188c880d3fb3bec455ed98ba794138a85372b5e6",
+    "research_input_sha256": "3e35fc40ff11381a1949a49f0406d5591a61866e58aec060b95f7ab3ca1a8ba5",
+    "official_facts_sha256": "18bef6f7e6cf5af7f841e3750697491f9b1615d5fd372ec65c9c5753dad3a1dd",
+    "official_listings_sha256": "129569ccd4bb3734f310ba4a6229782169cf708c91d21b52a017d137a821413c",
+    "related_source_ids": [
+      "MIDA-883",
+      "MIZD-559",
+      "MIDA-846"
+    ]
+  }
+}
