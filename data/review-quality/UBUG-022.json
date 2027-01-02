@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "UBUG-022",
+  "review_sha256": "ade77a05bdb13930ae41d230edcee016f93dda28a559855f42a2c1e9db447dbf",
+  "selected_thesis": "來源簡介同時強調角色的強勢姿態與服務行為；這種反差比尚無紀錄的演員、系列或版本資訊更能說明本作目前可供選片的方向。",
+  "title_basis": {
+    "performer": null,
+    "signals": [
+      {
+        "type": "theme",
+        "value": "潮吹",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "辣妹風格",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "癡女",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "潮吹",
+    "presentation_feature": "辣妹風格",
+    "editorial_judgment": "從來源宣傳設定辨認角色反差，同時交代目前無法用演員、系列、片長或評價進一步比較。",
+    "source_keywords": [
+      "潮吹",
+      "辣妹風格",
+      "高畫質",
+      "癡女"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介並列強勢姿態與服務行為",
+      "supports": "支持以角色反差作為選片切入點，不支持推論成片呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源關係未列演員與系列",
+      "supports": "無法建立同演員或同系列作品的具體對照。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "來源檔日期原值為 2026 年 12 月 27 日",
+      "supports": "只能標示來源檔日期；官方發售與配信日期另列為尚無紀錄。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的誇張數字或形容詞當成實際表現。",
+    "未推定演員姓名、官方系列、導演、前後作或影片章節。",
+    "未將來源檔日期改稱官方發售日或配信開始日。",
+    "未推定影片片長、口碑或封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
