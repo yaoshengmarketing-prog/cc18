@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "id": "SSIS-848",
+  "review_sha256": "3e2aaa4c2ce73dd0f6a67d60df1c8744c933a454f3c554b5e2c911443c4552c7",
+  "selected_thesis": "本作的公開文案集中在淺野心的感官探索與形象反差；若讀者更在意人物關係如何轉折，本站另有設定更明確的同演員作品可比較。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "人生初次的巨根子宮口開發",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "人生初次的巨根子宮口開發",
+    "editorial_judgment": "以公開設定比較本作的感官探索企劃與同演員的關係劇，並釐清三種日期及兩種版本片長。",
+    "source_keywords": [
+      "淺野心",
+      "人生初次的巨根子宮口開發",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作的官方日文原題與本站來源簡介都以感官探索、形象反差為宣傳重點。",
+      "supports": "可將本作作為偏好明確感官企劃的候選，但不能由文案推論實際呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-992 的來源簡介以出差安排、上司與部下的職場壓力作為故事起點。",
+      "supports": "偏好職場關係轉折的讀者，有不同於本作感官企劃的選擇。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源簡介明寫女僕改變原有主從位置。",
+      "supports": "偏好主從關係逆轉的讀者，可按具體人物設定與本作比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別記錄 DVD 版和配信版片長。",
+      "supports": "兩個版本的分鐘數須分開標示，不能據差額推論內容差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源標題中的太太形象當作演員的真實婚姻資料。",
+    "不推論影片章節、實際演出、版本內容差異或觀眾口碑。",
+    "不用品番順序指定前作或後作。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
