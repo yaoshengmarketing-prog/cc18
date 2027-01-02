@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-237",
+  "generated_at": "2027-01-02T06:11:55.842Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SNOS-237.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "被社團男們隨意地睡走後",
+    "premise": "作品以「被社團男們隨意地睡走後」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「被社團男們隨意地睡走後」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "被社團男們隨意地睡走後",
+      "竟然還在那邊比耶",
+      "我最珍視的年下女友",
+      "淺野心"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出，本作的社團聚會設定，與 SSIS-992 的出差同房設定有什麼選片差異？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SNOS237",
+      "supports": "核對官方發售日、DVD 與 Blu-ray 版片長、導演、系列及實體品番。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長、FANZA 品番與標籤。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "核對官方日文演員名及官方頁所列的 X 帳號位置。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=vqxq176qh4M&cat=19",
+      "supports": "來源檔的日期、人物關係與簡介設定；該頁不是片商官網。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=8x4NnWkHx6O&cat=19",
+      "supports": "SSIS-992 來源簡介中的出差與上司設定，供同演員作品比較。"
+    }
+  ],
+  "angle_candidates": [
+    "社團聚會與伴侶認知落差",
+    "社團聚會和出差同房的關係壓力差異",
+    "高畫質的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作從伴侶對社團聚會的認知落差切入；想看職場上下級與出差安排如何形成壓力，則可比較同演員的 SSIS-992。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "被社團男們隨意地睡走後",
+      "source_field": "title"
+    },
+    {
+      "type": "series",
+      "value": "ヤリサーで雑に寝取られていた彼女",
+      "source_field": "series"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心｜社團聚會與戀人視角的落差",
+  "display_short_title": "社團聚會與戀人視角",
+  "title": "從社團聚會的認知落差，選這部淺野心作品",
+  "seo_title": "SNOS-237 淺野心｜社團聚會與戀人視角選片評析",
+  "social_title": "淺野心｜社團聚會與戀人視角的選片差異",
+  "short_review": "公開設定的重點是女友參加社團聚會，伴侶卻從另一份紀錄得知不同情況。選片時可先判斷自己想看戀人間的認知落差，還是職場出差造成的關係壓力。",
+  "editorial_angle": "以公開簡介中的人物關係比較同演員作品，不由宣傳文字推論成片品質。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以女友參加大學社團聚會及伴侶事後得知不同情況為起點。",
+      "supports": "戀人之間的認知落差是本作可供事前辨識的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-992 的來源簡介以遠距離交往、上司要求共同出差及原先拒絕的安排為起點。",
+      "supports": "兩部同演員作品可按社團聚會與職場出差的不同關係前提挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別列出發售、配信日期及各版本片長。",
+      "supports": "日期應按類型、片長應按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "片商官方簡介的具體段落尚無紀錄，不把來源檔簡介冒稱為片商原文。",
+    "不由宣傳設定推論實際演出、畫面安排或影片品質。",
+    "不用品番或系列名稱推定前作、後作及章節順序。",
+    "沒有足夠的官方圖片與成年證據，不評定封面還原度。"
+  ],
+  "decision_guide": {
+    "thesis": "想看戀人對社團聚會的認知落差，可先查本作；想看上司與部下在出差安排中的壓力，可比較 SSIS-992。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介從女友參加社團聚會，以及伴侶得知不同情況開始。",
+      "SSIS-992 的來源簡介則從遠距離交往與上司安排出差開始。"
+    ],
+    "audience_for": [
+      "想以戀人對同一場社團聚會的不同認知挑選關係劇的讀者。",
+      "想比較淺野心作品中社團與職場兩種關係前提的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以職場上下級及出差安排作為故事起點的讀者，可先查 SSIS-992。",
+      "必須先有官方章節表或讀者評價才能挑片的讀者；這兩項尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與同演員的出差題材有何設定差異？",
+      "三項日期及各版本片長應如何對照？",
+      "目前有沒有官方章節表及 FANZA 評價？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "社團聚會如何成為選片線索",
+      "body": "SNOS-237 由淺野心演出，S1 官方作品頁的日文署名為浅野こころ。本站來源簡介把女友參加大學社團聚會、伴侶原本以為她只是去見社團成員，設為關係衝突的起點。可核對的選片線索是兩人對這場聚會的認知不同，而非宣傳文案對人物的評語。片商官方簡介的具體段落尚無紀錄，因此這裡只依來源檔描述設定，不推定影片如何呈現。"
+    },
+    {
+      "heading": "和淺野心其他作品怎麼選",
+      "body": "同樣由淺野心演出的 [SSIS-992](/works/ssis-992/)，來源簡介寫她與男友遠距離交往，並在原先拒絕後同意上司的出差要求。本作的衝突起點是戀人對社團聚會的認知落差；SSIS-992 則有職場上下級及出差安排。想從伴侶間的資訊落差挑片，可先看本作資料；想看工作關係帶來的壓力，可先查 SSIS-992。另一部 [SONE-943](/works/sone-943/)的公開設定是粉絲參加款待合宿，人物關係又不同。這些比較只涉及公開設定，不代表哪一部的成片品質較好。\n\n本站另有已發布的同演員評析：[SNOS-029](/works/snos-029/)、[SNOS-301](/works/snos-301/)、[SNOS-360](/works/snos-360/)、[SNOS-399](/works/snos-399/)、[SNOS-471](/works/snos-471/)、[SNOS-506](/works/snos-506/)、[SONE-411](/works/sone-411/)、[SONE-460](/works/sone-460/)、[SONE-855](/works/sone-855/)、[SSIS-848](/works/ssis-848/)，以及上述兩篇。本站已發布頁與官方資料尚無足夠依據指定本作的前作或後作。"
+    },
+    {
+      "heading": "日期、版本與官方欄位",
+      "body": "S1 官方作品頁列官方發售日為 2026 年 5 月 26 日；FANZA 公開前端資料列官方配信開始日為 2026 年 5 月 22 日。本站來源檔日期為 2026 年 5 月 22 日，雖與配信開始日同日，仍是另一筆紀錄；來源檔日期類型尚未核實。S1 官方作品頁列 DVD 版 120 分鐘、Blu-ray 版 120 分鐘；FANZA 公開前端資料列配信版 120 分鐘。三種版本的紀錄數字相同，不據此推論內容完全相同。\n\n官方片商為エスワン ナンバーワンスタイル，標籤／レーベル為 S1 NO.1 STYLE；導演列ゆる子，系列列「ヤリサーで雑に寝取られていた彼女」。系列名稱是官方欄位，不等於已核實系列的前後作。DVD 品番為 SNOS237、Blu-ray 品番為 9SNOS237、FANZA 品番為 snos00237。官方章節表尚無紀錄，不能依簡介推寫影片分段。"
+    },
+    {
+      "heading": "適合誰，以及正版資料從哪裡核對",
+      "body": "偏好從戀人如何理解同一場社團聚會切入關係劇的讀者，可把本作列入候選。若更想看上司、部下與出差安排，SSIS-992 的前提較貼近需求。需要先按官方章節挑選特定段落，或依讀者評價作決定的人，目前缺少所需資料：官方章節表尚無紀錄，FANZA 評價分數與評論也尚無紀錄。\n\n[S1 官方作品頁](https://s1s1s1.com/works/detail/SNOS237)可核對作品與實體版本資料；[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)可核對日文署名，並列有[官方 X 帳號](https://x.com/korokorococoroo)，本文未引用帳號貼文。DVD 版 120 分鐘。Blu-ray 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=snos00237)：配信版 120 分鐘。\n[FANZA DVD 商品頁（SNOS237）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=snos237/)與[FANZA DVD 商品頁（9SNOS237）](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=9snos237/)的網址取自 S1 官方作品頁購買連結，本次未打開這兩個商品頁，因此不引用其其他欄位。[本站來源頁](https://cc18.tv/player.php?uuid=vqxq176qh4M&cat=19)只供核對來源檔，並非片商官網。\n\n上述官方資料與來源檔本次核對日為 2027 年 1 月 2 日。發售、實體版片長、導演及系列依 S1 官方作品頁；配信日期、配信版片長及標籤依 FANZA 公開前端資料；社團設定及來源檔日期依本站來源檔。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為何發售日與配信開始日不同？\n\nS1 列的官方發售日是 2026 年 5 月 26 日，FANZA 列的官方配信開始日是 2026 年 5 月 22 日。本站來源檔也記 5 月 22 日，但來源檔日期類型尚未核實，不能因同日就改稱配信開始日。\n\n### 三種版本的片長有差嗎？\n\nDVD 版 120 分鐘，Blu-ray 版 120 分鐘，配信版 120 分鐘。這是各版本分別記錄的數字；目前沒有可據以判斷內容差異的資料。\n\n### 有評價或官方章節表可參考嗎？\n\nFANZA 評價分數、評論與官方章節表均尚無紀錄。若要先比較同演員作品，可按本作的社團聚會設定與 [SSIS-992](/works/ssis-992/)的職場出差設定取捨。"
+    }
+  ],
+  "cover_skip_reason": "尚無同版本官方非露骨封面及 2 至 3 張獨立官方非露骨劇照的逐張核對，也沒有足以確認演出者在該版本發行時已成年的公開年齡證據，因此略過封面還原度評分。",
+  "local_codex_handoff": {
+    "source_sha256": "1f9e0972bf6a4e246653bc05945a8e14edd30cf5cd0e13be7c3e6ac93640327f",
+    "response_sha256": "4c128eb7b79032818af2692463bd7383e7fb1042b4ef4f503fa4568ef31cc77d",
+    "research_input_sha256": "c4bd8888e0d10094bff0a3baa9f84b85481a27e920ceff7912b755852406f941",
+    "official_facts_sha256": "ea0997d26c79716bad5540705d3d3befe3822716b3e2b17fcb18c182dbbfb531",
+    "official_listings_sha256": "84e387574cfe700f330e29729dd631bd6a5176289f7dd9e5ce068b4c55ab0fa6",
+    "related_source_ids": [
+      "SSIS-848",
+      "SONE-411",
+      "SONE-855",
+      "SNOS-301",
+      "SONE-943",
+      "SSIS-992"
+    ]
+  }
+}

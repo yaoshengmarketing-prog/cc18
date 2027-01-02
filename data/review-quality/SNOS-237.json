@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SNOS-237",
+  "review_sha256": "90934cc54afcaac9ebf5221196c5519bd14fb368eb7191bdb6745bc7ff0fdfe5",
+  "selected_thesis": "本作從伴侶對社團聚會的認知落差切入；想看職場上下級與出差安排如何形成壓力，則可比較同演員的 SSIS-992。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "被社團男們隨意地睡走後",
+        "source_field": "title"
+      },
+      {
+        "type": "series",
+        "value": "ヤリサーで雑に寝取られていた彼女",
+        "source_field": "series"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "被社團男們隨意地睡走後",
+    "editorial_judgment": "以公開簡介中的人物關係比較同演員作品，不由宣傳文字推論成片品質。",
+    "source_keywords": [
+      "淺野心",
+      "被社團男們隨意地睡走後",
+      "ヤリサーで雑に寝取られていた彼女",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以女友參加大學社團聚會及伴侶事後得知不同情況為起點。",
+      "supports": "戀人之間的認知落差是本作可供事前辨識的設定。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SSIS-992 的來源簡介以遠距離交往、上司要求共同出差及原先拒絕的安排為起點。",
+      "supports": "兩部同演員作品可按社團聚會與職場出差的不同關係前提挑選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 官方作品頁與 FANZA 公開前端資料分別列出發售、配信日期及各版本片長。",
+      "supports": "日期應按類型、片長應按版本分開閱讀。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "片商官方簡介的具體段落尚無紀錄，不把來源檔簡介冒稱為片商原文。",
+    "不由宣傳設定推論實際演出、畫面安排或影片品質。",
+    "不用品番或系列名稱推定前作、後作及章節順序。",
+    "沒有足夠的官方圖片與成年證據，不評定封面還原度。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
