@@ -1977,8 +1977,9 @@
     {
       "source_actor_id": "cc18.tv:actor:53477",
       "source_name": "井上もも",
-      "name_ja": null,
-      "display_name_zh_tw": null,
+      "source_name_variants": ["井上桃"],
+      "name_ja": "井上もも",
+      "display_name_zh_tw": "井上桃",
       "aliases": [
         {
           "name": "井上もも",
@@ -1993,11 +1994,15 @@
           "alias_seo_trial": true
         }
       ],
-      "verification_status": "SOURCE_NAME_FALLBACK",
+      "verification_status": "VERIFIED_TW_MARKET",
       "source_references": [
         {
           "type": "CC18_ACTOR_RELATION",
           "url": "https://cc18.tv/search.php?s_type=actor&s_tid=53477"
+        },
+        {
+          "type": "CC18_ACTOR_RELATION",
+          "url": "https://cc18.tv/player.php?uuid=313otOqT15a&cat=19"
         }
       ]
     },

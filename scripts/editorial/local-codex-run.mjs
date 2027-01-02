@@ -6,6 +6,7 @@ import {hostname, tmpdir} from 'node:os';
 import {isAbsolute, join, relative, resolve} from 'node:path';
 import {WranglerQueueStore} from './lib/wrangler-queue-store.mjs';
 import {isRefreshRejected} from './lib/refresh-facts-decision.mjs';
+import {EDITORIAL_WORK_ERROR_EXIT, hourlyWorkFailure} from './lib/hourly-work-review.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
 import {completeEditorialAfterCheckpoint} from './lib/handoff-order.mjs';
 import {isAdmittedCanaryWork} from '../canary/selection.mjs';
@@ -21,6 +22,7 @@ import {
 
 const root = resolve(import.meta.dirname, '../..');
 const selectedId = process.argv.find((arg) => arg.startsWith('--id='))?.slice(5).toUpperCase() ?? null;
+const hourlyWorkExit = selectedId ? [] : ['--editorial-work-exit'];
 if (selectedId && !/^[A-Z0-9]+(?:-[A-Z0-9]+)+$/u.test(selectedId)) throw new Error('Invalid movie ID');
 if (selectedId && isExcluded(selectedId)) throw new Error(`${selectedId}: excluded work cannot enter Editorial`);
 const researchNotesPath = process.argv.find((arg) => arg.startsWith('--research-notes='))?.slice('--research-notes='.length) ?? null;
@@ -46,7 +48,10 @@ const runNode = async (workspaceRoot, script, args = []) => {
     child.once('error', rejectRun);
     child.once('close', resolveRun);
   });
-  if (code !== 0) throw Object.assign(new Error(`${script} exited with ${code}`), {code: 'EDITORIAL_QA_FAILED'});
+  if (code !== 0) throw Object.assign(new Error(`${script} exited with ${code}`), {
+    code: code === EDITORIAL_WORK_ERROR_EXIT && args.includes('--editorial-work-exit')
+      ? 'EDITORIAL_WORK_FAILURE' : 'EDITORIAL_QA_FAILED',
+  });
 };
 const runNodeFile = async (workspaceRoot, script, args = []) => {
   const code = await new Promise((resolveRun, rejectRun) => {
@@ -239,7 +244,8 @@ try {
     const existing = registry.records.find((item) => item.id === movieId);
     if (existing && existing.review_status !== 'draft') throw new Error(`${movieId}: already published on main`);
     await writeFile(resolve(isolated.workspaceRoot, `data/source-records/${movieId}.json`), `${JSON.stringify(source, null, 2)}\n`);
-    await runNode(isolated.workspaceRoot, 'scripts/publish/source-preflight.mjs', [movieId]);
+    try {
+    await runNode(isolated.workspaceRoot, 'scripts/publish/source-preflight.mjs', [movieId, ...hourlyWorkExit]);
     const oldfixRoot = 'C:/Users/User/cc18-ops/oldfix';
     const repoRefresh = resolve(isolated.workspaceRoot, 'scripts/editorial/refresh-page-facts.mjs');
     const oldfixRefresh = resolve(oldfixRoot, 'refresh-page-facts.mjs');
@@ -270,6 +276,10 @@ try {
       }
     }
     if (isRefreshRejected(refreshBrief)) {
+      if (!selectedId) {
+        throw Object.assign(new Error(refreshBrief.reason ?? 'Official facts identity mismatch'),
+          {code: 'EDITORIAL_WORK_FAILURE'});
+      }
       // 抓到的是別部作品的資料：不交給寫手、這輪跳過；不排除、不下架，作品留在佇列稍後重試。
       clearInterval(leaseTimer);
       leaseTimer = null;
@@ -313,7 +323,13 @@ try {
       ? await readFile(responsePath, 'utf8')
       : await runCodex({workspaceRoot: isolated.workspaceRoot, source, examples, related, researchNotes, knowledge, responsePath, refreshBrief, officialFacts, officialListings});
     if (approvedResponse && sha(raw) !== approvedResponseHash) throw new Error(`${movieId}: approved response hash changed`);
-    const response = JSON.parse(raw); // malformed output never reaches D1 completion
+    let response;
+    try {
+      response = JSON.parse(raw);
+    } catch (error) {
+      if (selectedId) throw error;
+      throw Object.assign(error, {code: 'EDITORIAL_WORK_FAILURE'});
+    }
     if (leaseError) throw leaseError;
     await runNode(isolated.workspaceRoot, 'scripts/editorial/build-from-analysis.mjs', [movieId, '--source-only', `--codex-response=${responsePath}`]);
     let coverStatus = 'not_rated';
@@ -346,7 +362,7 @@ try {
         research_sources: researchNotes.sources, research_notes_sha256: sha(JSON.stringify(researchNotes))} : {}),
     };
     await writeFile(briefPath, `${JSON.stringify(brief, null, 2)}\n`);
-    await runNode(isolated.workspaceRoot, 'scripts/editorial/qa-draft.mjs', [movieId]);
+    await runNode(isolated.workspaceRoot, 'scripts/editorial/qa-draft.mjs', [movieId, ...hourlyWorkExit]);
     await approve(isolated.workspaceRoot, movieId);
     const expected = await snapshot(isolated.workspaceRoot, movieId);
     let actual;
@@ -381,6 +397,26 @@ try {
       editorial_job_id: finished.id, checkpoint_ref: checkpoint.ref, checkpoint_commit: checkpoint.commit,
       source_sha256: sha(movie.source_json), response_sha256: sha(raw), artifact_hashes: actual}));
     break;
+    } catch (error) {
+      if (selectedId || error.code !== 'EDITORIAL_WORK_FAILURE') throw error;
+      clearInterval(leaseTimer);
+      leaseTimer = null;
+      await leasePending;
+      if (leaseError) throw leaseError;
+      const {consecutiveFailures, ...result} = hourlyWorkFailure(claimed);
+      await store.finishJob({jobId: claimed.id, workerId, ...result});
+      claimed = null;
+      const pendingReview = result.outcome === 'blocked';
+      console.log(JSON.stringify({event: pendingReview ? 'local_codex_editorial_pending_review' : 'local_codex_editorial_failed',
+        run_id: runId, movie_id: movieId, consecutive_failures: consecutiveFailures, message: error.message}));
+      if (!pendingReview) {
+        process.exitCode = 1;
+        break;
+      }
+      await removeCleanWorktree({repositoryRoot: root, ...isolated});
+      isolated = null;
+      continue;
+    }
   }
   }
 } catch (error) {

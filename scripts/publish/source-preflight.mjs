@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {performerDictionary, validatePerformerRelations, validateSeriesRelations} from '../build-movie-master.mjs';
 import {assertCc18Url, parseWorkPage} from '../source/cc18-parser.mjs';
 import {isExcluded} from '../../src/lib/exclusions.mjs';
+import {EDITORIAL_WORK_ERROR_EXIT} from '../editorial/lib/hourly-work-review.mjs';
 
 export const SOURCE_WORK_ERROR_EXIT = 43;
 
@@ -21,10 +22,14 @@ export function restoreSourceRelations({source, fresh, localization}) {
 
 // Use the publisher's identity rules before any paid content or media generation.
 export function validateSourceForPublication({movieId, source, localization}) {
+  validateWorkSource({movieId, source, localizations: performerDictionary(localization)});
+}
+
+function validateWorkSource({movieId, source, localizations}) {
   if (isExcluded(movieId)) throw new Error(`${movieId}: excluded work cannot be published`);
   if (source?.id !== movieId) throw new Error(`${movieId}: source identity mismatch`);
   validatePerformerRelations({catalogCode: movieId, source, isPublished: true,
-    localizations: performerDictionary(localization), usedPerformerIds: new Set()});
+    localizations, usedPerformerIds: new Set()});
   validateSeriesRelations({catalogCode: movieId, source, isPublished: true, seriesNamesByStableId: new Map()});
 }
 
@@ -37,9 +42,13 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       readFile(resolve(root, `data/source-records/${movieId}.json`), 'utf8').then(JSON.parse),
       readFile(resolve(root, 'data/localization/performers-zh-tw.json'), 'utf8').then(JSON.parse),
     ]);
+    const localizations = performerDictionary(localization);
     try {
-      validateSourceForPublication({movieId, source, localization});
+      validateWorkSource({movieId, source, localizations});
     } catch (error) {
+      if (process.argv.includes('--editorial-work-exit')) {
+        throw Object.assign(error, {code: 'EDITORIAL_WORK_FAILURE'});
+      }
       if (!process.argv.includes('--repair-source')) throw error;
       const url = assertCc18Url(source.source_url);
       const response = await fetch(url, {signal: AbortSignal.timeout(30_000)});
@@ -66,6 +75,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     console.log(JSON.stringify({event: 'source_publish_preflight_passed', movie_id: movieId}));
   } catch (error) {
     console.error(JSON.stringify({event: 'source_publish_preflight_failed', movie_id: movieId, reason: error.message}));
-    process.exitCode = error.code === 'SOURCE_FACTS_MISMATCH' ? SOURCE_WORK_ERROR_EXIT : 42;
+    const workExit = {SOURCE_FACTS_MISMATCH: SOURCE_WORK_ERROR_EXIT, EDITORIAL_WORK_FAILURE: EDITORIAL_WORK_ERROR_EXIT};
+    process.exitCode = workExit[error.code] ?? 42;
   }
 }
