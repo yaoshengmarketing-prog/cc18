@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "source_revision": "sha256:664e7b4d33fa5f3db4b644454a8ddaf690e50f39d7f75231f5fa0c7dce35d9a1",
+  "source_revision": "sha256:6ec774a03a8160b723425866002853a3a74ef4289c2965da884ca3663fa02033",
   "source_generated_at": "2027-01-02T09:26:51.127Z",
   "counts": {
     "movies": 1548,
@@ -22032,30 +22032,60 @@
         },
         "name_ja": {
           "value": "浅野こころ",
-          "source": "https://s1s1s1.com/works/detail/SNOS029",
+          "source": "https://s1s1s1.com/actress/detail/834192",
           "kind": "official",
-          "checked_at": "2026-12-26"
+          "checked_at": "2027-01-02",
+          "scope": "profile_and_search"
         },
         "name_kana": {
           "value": "あさのこころ",
           "source": "https://www.minnano-av.com/actress687516.html",
+          "also_sources": [
+            "https://www.wikidata.org/wiki/Q121748092"
+          ],
           "kind": "public",
-          "checked_at": "2026-12-23",
+          "checked_at": "2027-01-02",
           "scope": "profile_and_search"
         },
         "name_romaji": {
           "value": "Asano Kokoro",
-          "source": "https://www.minnano-av.com/actress687516.html",
+          "source": "https://www.wikidata.org/wiki/Q121748092",
+          "also_sources": [
+            "https://www.minnano-av.com/actress687516.html"
+          ],
           "kind": "public",
-          "checked_at": "2026-12-23",
-          "scope": "profile_and_search"
+          "checked_at": "2027-01-02",
+          "scope": "profile_and_search",
+          "method": "hepburn_from_sourced_kana",
+          "reading_source": "https://www.wikidata.org/wiki/Q121748092"
         },
-        "aliases": []
+        "aliases": [
+          {
+            "value": "歌野こころ",
+            "source": "https://db.avjoho.com/%E6%B5%85%E9%87%8E%E3%81%93%E3%81%93%E3%82%8D",
+            "also_sources": [
+              "https://www.wikidata.org/wiki/Q121748092"
+            ],
+            "kind": "public",
+            "checked_at": "2027-01-02",
+            "scope": "profile_and_search"
+          },
+          {
+            "value": "Utano Kokoro",
+            "source": "https://www.wikidata.org/wiki/Q121748092",
+            "kind": "public",
+            "checked_at": "2027-01-02",
+            "scope": "profile_and_search"
+          }
+        ]
       },
       "partial_search_names": [
         "あさのこころ",
         "Asano Kokoro",
-        "Kokoro Asano"
+        "Kokoro Asano",
+        "歌野こころ",
+        "Utano Kokoro",
+        "Kokoro Utano"
       ]
     },
     {
