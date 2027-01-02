@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-913",
+  "review_sha256": "8edacc4a8b2a77dfa39dc4b6ab400f273b74f4993f4929acfa99388c85e7117a",
+  "selected_thesis": "本作的可辨識之處是以已成為戀人的兩人共同住宿旅行為前提；想按人物關係選片，可與按摩店設定或多套造型企劃分開看。",
+  "title_basis": {
+    "performer": "井上桃",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "井上桃",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "setting",
+        "value": "溫泉場景",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "井上桃",
+    "presentation_feature": "美少女設定",
+    "editorial_judgment": "比較井上桃三部本站已發布評析的人物關係與企劃起點，說明溫泉住宿旅行適合哪一種選片需求。",
+    "source_keywords": [
+      "井上桃",
+      "美少女設定",
+      "溫泉場景",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "本作來源簡介以首次擁有女友及一泊二日溫泉旅行建立設定。",
+      "supports": "以既有戀人關係和旅行場景作為本作的選片線索。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MIDA-805 的來源快照以就職活動疲憊後造訪按摩店為起點；MIDA-844 的來源快照主打五套服裝與主觀視角企劃。",
+      "supports": "三部同演員作品有可具體比較的人物起點與企劃重心。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 作品頁列官方發售日、DVD 與 Blu-ray 版本資料及導演；FANZA 公開前端資料另列配信開始日與配信版資料。",
+      "supports": "日期與片長須按來源及版本分列。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方系列欄未列；已提供資料沒有章節表、FANZA 評分、評論或可核對的前後作。",
+      "supports": "不指定系列順序，也不以評價或章節推論內容。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片畫面、聲音、演出表現或內容分段。",
+    "未把同演員、相近番號或題材當成官方系列與前後作。",
+    "未以宣傳文案判斷成片品質或觀眾口碑。",
+    "未引用本次未開啟的 FANZA DVD 商品頁欄位。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
