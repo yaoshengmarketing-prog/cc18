@@ -7,6 +7,7 @@ import {performerDictionary, validatePerformerRelations} from '../scripts/build-
 const source = JSON.parse(await readFile(new URL('../data/source-records/DSOD-067.json', import.meta.url), 'utf8'));
 const localization = JSON.parse(await readFile(new URL('../data/localization/performers-zh-tw.json', import.meta.url), 'utf8'));
 const ofjeCredit = JSON.parse(await readFile(new URL('./fixtures/source-preflight/ofje-667-performer.json', import.meta.url), 'utf8'));
+const midaCredit = JSON.parse(await readFile(new URL('./fixtures/source-preflight/mida-913-performer.json', import.meta.url), 'utf8'));
 const check = (record) => validateSourceForPublication({movieId: source.id, source: record, localization});
 test('excluded source fails publication preflight', () => {
   assert.throws(() => validateSourceForPublication({movieId: 'DSOD-093', source: {id: 'DSOD-093'}, localization}), /excluded work/);
@@ -39,8 +40,9 @@ test('MIDA-913 and the older credits for actor 53477 preserve source text and us
   const existing = JSON.parse(await readFile(new URL('../data/source-records/MIDA-844.json', import.meta.url), 'utf8'));
   const incoming = structuredClone(existing);
   incoming.id = 'MIDA-913';
-  incoming.actress = ['井上桃'];
-  incoming.source_relations.performers[0].source_name = '井上桃';
+  incoming.fetched_at = midaCredit.observed_at;
+  incoming.actress = [midaCredit.source_name];
+  incoming.source_relations.performers = [{...midaCredit}];
   for (const record of [existing, incoming]) {
     validateSourceForPublication({movieId: record.id, source: record, localization});
     const {sourceProjection, displayProjection} = validatePerformerRelations({

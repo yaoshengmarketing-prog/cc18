@@ -80,10 +80,11 @@ test('all validated public alias types require searchable names distinct from th
 });
 
 test('published performer relations accept optional localization without weakening stable IDs', async () => {
-  const [localization, index, pendingCredit] = await Promise.all([
+  const [localization, index, ...pendingCredits] = await Promise.all([
     readJson('data/localization/performers-zh-tw.json'),
     readJson('data/movie-master/index.json'),
     readJson('tests/fixtures/source-preflight/ofje-667-performer.json'),
+    readJson('tests/fixtures/source-preflight/mida-913-performer.json'),
   ]);
   const publishedMasters = await Promise.all(index.entries
     .filter(({is_published: isPublished, is_demo: isDemo}) => isPublished && !isDemo)
@@ -104,7 +105,9 @@ test('published performer relations accept optional localization without weakeni
     const names = namesById.get(record.source_actor_id);
     assert.ok(names.has(record.source_name), record.source_actor_id);
     const attestedNames = new Set(names);
-    if (record.source_actor_id === pendingCredit.stable_source_id) attestedNames.add(pendingCredit.source_name);
+    for (const credit of pendingCredits) {
+      if (record.source_actor_id === credit.stable_source_id) attestedNames.add(credit.source_name);
+    }
     assert.deepEqual(new Set([record.source_name, ...(record.source_name_variants ?? [])]), attestedNames);
   }
   for (const id of expectedIds) assert.match(id, /^cc18\.tv:actor:[1-9][0-9]*$/);
@@ -118,11 +121,14 @@ test('localized display names preserve legacy approvals and require evidence for
   ]);
   const legacy = new Map([...approvedDisplays, ...[...pilotAliases].map(([id, [name]]) => [id, name])]);
   const localized = buildPerformerLocalizationMap(localization);
+  const approvedNames = buildApprovedPerformerTitleNames(localization);
   for (const [id, name] of legacy) assert.equal(localized.get(id)?.display_name_zh_tw, name, id);
   for (const [id, record] of localized) {
-    if (!legacy.has(id)) assert.equal(record.display_name_zh_tw, null, id);
+    if (!legacy.has(id) && record.display_name_zh_tw !== null) {
+      assert.equal(record.display_name_zh_tw, approvedNames.get(id)?.display_name_zh_tw, id);
+    }
   }
-  for (const [id, approved] of buildApprovedPerformerTitleNames(localization)) {
+  for (const [id, approved] of approvedNames) {
     for (const key of ['display_name_zh_tw', 'name_ja']) {
       const proof = evidence[id]?.approved_profile_names?.[key] ?? evidence[id]?.[key];
       assert.ok(proof, id + ' missing ' + key + ' evidence');

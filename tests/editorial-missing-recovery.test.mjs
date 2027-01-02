@@ -152,6 +152,7 @@ for (const movieId of movieIds) {
 
     for (const path of [
       'scripts/editorial/qa-draft.mjs',
+      'scripts/editorial/lib/hourly-work-review.mjs',
       'scripts/editorial/lib/qa-rules.mjs',
       'scripts/editorial/lib/safe-editorial-payload.mjs',
       'scripts/editorial/lib/source-context.mjs',
