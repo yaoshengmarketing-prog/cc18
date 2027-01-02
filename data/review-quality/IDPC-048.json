@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-048",
+  "review_sha256": "1f2cf21253204e6a875c697ccf80eb09dc32f61978c868c079d2e2ad98abc5d0",
+  "selected_thesis": "公開簡介以電視台公關局宣傳部的工作設定建立出道企劃；「出道作」標籤本身沒有交代這個職業背景。讀者可據此選擇題材，但不能把宣傳設定當成演員經歷或成片品質的證據。",
+  "title_basis": {
+    "performer": "柚晴あかり",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "柚晴あかり",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "大企業公關凜然且美麗",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "柚晴あかり",
+    "presentation_feature": "大企業公關凜然且美麗",
+    "editorial_judgment": "從公開文案能確認的職業設定切入，說明它比單看出道標籤多提供了哪些選片資訊，並分開核對日期與商品版本。",
+    "source_keywords": [
+      "柚晴あかり",
+      "大企業公關凜然且美麗",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出節目宣傳、社群經營、活動與記者會安排、媒體採訪應對。",
+      "supports": "公關宣傳工作是本作公開文案中具體的角色設定，可供偏好職業題材的讀者篩選。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁列官方發售日為 2027-01-05、DVD 版為 150 分鐘；FANZA 公開前端資料列配信開始日為 2026-12-30、配信版為 155 分鐘。",
+      "supports": "三種日期紀錄與兩種商品版本須分別標示；片長差異不能用來推斷內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "片商作品頁的導演與系列未列；本站掃描沒有找到其他已發布的同演員評析。",
+      "supports": "目前沒有根據指定導演、官方系列、前後作或站內同演員比較作品。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將來源標題中的中文翻譯別名升為演員主要名稱。",
+    "未將宣傳文案中的任職經歷當成已核實的演員生平。",
+    "未由不同版本的片長推論增刪內容，也未推論實際畫面或表現。",
+    "未憑番號、出道標籤或印象補寫系列、前後作、站內連結及評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
