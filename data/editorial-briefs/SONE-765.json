@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "SONE-765",
+  "generated_at": "2027-01-02T11:15:41.164Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-765.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "漂亮臉蛋",
+    "premise": "作品以「漂亮臉蛋」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「漂亮臉蛋」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "漂亮臉蛋",
+      "可愛臉蛋",
+      "您想射在哪張臉上"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出的女僕題材，本作與本站另兩部已發布評析，在角色安排上有什麼差異，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE765",
+      "supports": "核對官方發售日、DVD 版片長、導演、演員日文署名與未列系列的狀態。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長及標籤／レーベル。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=k0DC10qzC23&cat=19",
+      "supports": "來源簡介列出漂亮與可愛兩種形象，以及家教、女僕、制服造型與職場造型四種設定；來源檔日期另行保留。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=eG5vgExAGT&cat=19",
+      "supports": "SONE-855 的來源設定集中於主人與女僕的主從關係。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=514dVB39waC&cat=19",
+      "supports": "SNOS-301 的來源設定以女僕改變主從位置為核心。"
+    }
+  ],
+  "angle_candidates": [
+    "以漂亮與可愛兩種形象及四種角色設定，辨認本作的選片線索。",
+    "比較三部淺野心女僕題材作品中，女僕設定各自占據的中心位置。",
+    "漂亮臉蛋的企劃呈現與觀看取向"
+  ],
+  "selected_thesis": "本作把女僕放在四種角色設定之中，選片重點是同一演員的形象與造型變化；若想看主從關係本身推動故事，另兩部已發布的同演員評析更對題。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "漂亮臉蛋",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "presentation",
+      "value": "720p",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心的漂亮與可愛雙面造型",
+  "display_short_title": "淺野心的雙面造型",
+  "title": "女僕只是四種設定之一，這部淺野心作品怎麼選？",
+  "seo_title": "SONE-765 淺野心｜漂亮與可愛雙面造型選片評析",
+  "social_title": "淺野心的雙面造型：女僕設定與另外兩部作品差在哪？",
+  "short_review": "來源簡介以漂亮、可愛兩種形象串起四種角色設定。想看多種造型可先查本作；想看女僕主從關係成為故事核心，可比較本站另兩部淺野心評析。",
+  "editorial_angle": "比較同演員女僕題材中，角色造型與主從關係各自如何影響選片。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出兩種形象與四種角色設定。",
+      "supports": "本作可按多種造型與角色設定選片，但不能把文案列項當成官方影片章節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-855 的來源設定集中於主人與女僕的主從關係。",
+      "supports": "偏好單一女僕主從設定的讀者，可與本作的多角色安排區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源設定是女僕改變原有的主從位置。",
+      "supports": "想看權力位置轉換的讀者，可優先查該作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版。",
+      "supports": "兩種版本的日期與片長須分別標示，不能互相覆蓋。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把來源簡介列出的四種設定寫成已核實的官方章節或實際影片分段。",
+    "不由宣傳用語推論演出、畫面或成片品質。",
+    "不依番號或共同演員推定官方前作、後作或系列關係。",
+    "不推測兩種版本片長不同的內容原因，也不補寫未核對的評價。"
+  ],
+  "decision_guide": {
+    "thesis": "想按淺野心的漂亮與可愛兩種形象、四種角色設定選片，可先查本作；若女僕主從關係才是主要需求，另有更集中的同演員作品。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "來源簡介以漂亮與可愛兩種形象串起四種角色設定。",
+      "女僕是本作列出的角色設定之一。",
+      "官方章節表尚無紀錄，不能按文案列項預設影片分段。"
+    ],
+    "audience_for": [
+      "想從同一演員的家教、女僕、制服與職場造型等公開設定挑片的讀者。",
+      "想比較淺野心的多角色企劃與單一女僕關係題材的讀者。"
+    ],
+    "audience_not_for": [
+      "只想找女僕主從關係貫穿作品設定的讀者；本站另有更集中的同演員作品可比較。",
+      "必須先取得官方章節表或 FANZA 評價才決定的讀者；這兩項目前尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與淺野心另兩部女僕題材作品如何選？",
+      "官方發售日、配信開始日與來源檔日期有何區別？",
+      "DVD 與配信版片長為何要分開看？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從四種角色設定認識本作",
+      "body": "SONE-765 是 S1 Style 收錄淺野心的作品；S1 官方日文署名為浅野こころ。來源簡介以「漂亮」與「可愛」兩種形象作為選擇線索，列出家教、女僕、制服造型與職場造型四種設定。這些是公開文案提供的角色與造型資訊，足以讓讀者先判斷自己是否偏好多種情境輪替；它們不能用來推論實際呈現方式。來源標籤只有畫質資訊，無法替讀者分辨這四種設定。官方章節表尚無紀錄，因此本文不把簡介列項寫成影片分段。"
+    },
+    {
+      "heading": "和淺野心的女僕作品怎麼選",
+      "body": "本站已發布的同演員評析中，[SONE-855](/works/sone-855/)的來源設定集中於主人與女僕的主從關係；[SNOS-301](/works/snos-301/)則把女僕改變原有主從位置當成關鍵轉折。本作雖也列出女僕，卻同時列出其他三種角色設定。若想按多種造型選片，本作的公開簡介更直接；若想先選定一種女僕關係，[SONE-855](/works/sone-855/)與[SNOS-301](/works/snos-301/)分別提供原有主從關係與位置轉換的設定。這是公開前提的差異，不能據此評斷哪部成片較好。本站另有藥物設定的[SONE-317](/works/sone-317/)與感官探索題材的[SSIS-848](/works/ssis-848/)等已發布同演員評析，可依題材再縮小選擇；這些作品均不因此成為本作的官方系列。"
+    },
+    {
+      "heading": "適合的選法與資料界線",
+      "body": "偏好先看角色造型、再從同演員作品中挑選的讀者，可以從本作的四種公開設定開始。若只想找單一主從關係推動的女僕題材，本作的簡介沒有把女僕列為唯一主軸，先查上述兩部會更合需求。需要官方章節定位特定設定的讀者，目前也缺少可核對的章節表。S1 官方作品頁列導演為イナバール；官方系列欄未列。官方資料與本站已發布頁尚無可對上的本作前作、後作紀錄，不能用品番順序補定。"
+    },
+    {
+      "heading": "日期、版本與正版資料",
+      "body": "[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE765)列官方發售日為 2025 年 6 月 24 日，DVD 品番 SONE765。DVD 版 170 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00765)對應品番 sone00765；FANZA 公開前端資料列官方配信開始日為 2025 年 6 月 20 日，配信版 171 分鐘。\n兩種版本的片長相差 1 分鐘；現有資料不能回答差異來自哪些內容。本站來源檔日期原值為 2025 年 6 月 20 日，雖與官方配信開始日同日，仍須另列；來源檔日期類型尚未核實。官方片商署名為エスワン ナンバーワンスタイル，FANZA 標籤／レーベル為 S1 NO.1 STYLE。[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)可核對人物，並列有其[官方 X 帳號](https://x.com/korokorococoroo)；本文不轉述帳號貼文。[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone765/)的網址取自 S1 官方作品頁購買連結，本次未開啟該商品頁，也不引用其其他欄位。"
+    },
+    {
+      "heading": "來源與常見問題",
+      "body": "本次核對日為 2027 年 1 月 2 日。發售日、DVD 資料、導演與系列欄取自 S1 官方作品頁；配信日期、配信版資料與標籤／レーベル取自[FANZA 公開前端資料](https://api.video.dmm.co.jp/graphql)；四種角色設定及未核實日期另依[本站來源頁](https://cc18.tv/player.php?uuid=k0DC10qzC23&cat=19)保留。本站來源頁供核對來源檔，並非片商官網。FANZA 評價分數與評論尚無紀錄；本次沒有觀看影片內容。\n\n**為何有三筆日期？** S1 的官方發售日、FANZA 的官方配信開始日各有明確類型；本站來源檔另記同一天，來源檔日期類型尚未核實，不能因日期相同就改名。\n\n**兩種片長該看哪一筆？** 購買或查資料時依所選版本核對。DVD 版與配信版各有獨立紀錄，現有資料未說明差異原因。\n\n**有評價或章節可參考嗎？** FANZA 評價分數、評論與官方章節表均尚無紀錄；目前可用來選片的是公開設定、版本資料及同演員作品的具體題材差異。"
+    }
+  ],
+  "cover_skip_reason": "本次資料未提供可逐張核對的同版本官方非露骨封面、2 至 3 張獨立劇照，以及演出者在該版本發行時已成年的公開證據，故不評分。",
+  "local_codex_handoff": {
+    "source_sha256": "78957adff208bc9f9057f013322b92de1aa4a25c66adf38a5da69f80046157bc",
+    "response_sha256": "297917f78a210121e9d80bb6b4a79ed835ef4aed4720294ce1cdd6184f37638d",
+    "research_input_sha256": "d262d371f57260005b013a8bc8d44a55517c992a7a60fe9a5a5060496c7a263d",
+    "official_facts_sha256": "f64268fd3cbf24eefc42654bf1afc2110b33817482419260c33102ac206442fe",
+    "official_listings_sha256": "ee3ce0a32b1cce005c89e108e32c5aaaafab06ae24271b177e99fd32c17cb1de",
+    "related_source_ids": [
+      "SONE-317",
+      "SNOS-237",
+      "SSIS-848",
+      "SONE-411",
+      "SONE-855",
+      "SNOS-301"
+    ]
+  }
+}

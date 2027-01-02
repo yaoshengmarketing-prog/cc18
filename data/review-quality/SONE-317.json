@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "SONE-317",
+  "review_sha256": "9ed15dd6eb93769b5982d16b7978cb9aac5e87b5247e80a8c5730c631258574a",
+  "selected_thesis": "本作公開設定以藥物介入為事件起點；若讀者更在意人物關係如何推動故事，本站另有設定更明確的同演員作品可比較。這是文案層次的選片差異，不能據此判斷成片品質。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "淺野心要被幹壞",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "identity",
+        "value": "AV女優片",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "淺野心要被幹壞",
+    "editorial_judgment": "用事件起點與人物關係的差異協助選片，並分開呈現三種日期紀錄和兩種版本片長。",
+    "source_keywords": [
+      "淺野心",
+      "淺野心要被幹壞",
+      "高畫質",
+      "AV女優片"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文原題與本站保存的公開簡介都以藥物介入為設定重點。",
+      "supports": "本作可按事件起點辨認，但不能從宣傳文字推論實際呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-411 的來源快照以圖書館中的師生權力關係為起點；SONE-943 以粉絲參加款待合宿為起點。",
+      "supports": "同演員作品可依人物關係與事件設定作具體選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料分別列出發售、配信及各版本片長。",
+      "supports": "日期類型與片長版本必須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把宣傳文字中的感官形容當作已觀看的畫面或演出評價。",
+    "不推定藥物情境中的角色同意、影片章節或實際敘事順序。",
+    "不將同演員或相近番號作品稱為官方前後作。",
+    "不評斷封面還原度；缺少可核對的同版本官方圖片與發行時成年證據。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

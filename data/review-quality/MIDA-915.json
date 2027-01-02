@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "MIDA-915",
+  "review_sha256": "bcadb1b38c24b0afa3815223cc33a5c0057e74ce05dc1b9f31a929613bd8d904",
+  "selected_thesis": "本作的辨識點是女教師在校園風格場景中遭遠端控制、騷擾與強迫的設定；它與 MIDA-883 的師生角色關係、MIDA-846 的同居聲音企劃及 MIZD-559 的多人精選，提供不同的選片方向。",
+  "title_basis": {
+    "performer": "八木奈奈",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "八木奈奈",
+        "source_field": "actress"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "獨家配信",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "八木奈奈",
+    "presentation_feature": "高畫質",
+    "editorial_judgment": "用公開設定區分同演員的女教師受控情境、師生角色關係、同居聲音企劃與多人精選。",
+    "source_keywords": [
+      "八木奈奈",
+      "高畫質",
+      "獨家配信"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 官方資料列八木奈々出演，導演為キャプテン江原，系列欄未列。",
+      "supports": "人物署名、導演與系列狀態。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "官方日文原題與來源簡介均以女教師、遠端控制及強迫情境為題材線索。",
+      "supports": "本作的設定及適合與不適合的選片判斷。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "MOODYZ 記錄 DVD、Blu-ray 版各 120 分鐘；FANZA 公開前端資料記錄配信版 120 分鐘。",
+      "supports": "各版本片長相同，現有資料不足以比較內容差異。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "本站已發布的 MIDA-846、MIDA-883、MIZD-559 分別提供同居聲音企劃、師生角色設定與多人精選的對照。",
+      "supports": "同演員作品之間的具體選片差異。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未推論影片的實際畫面、聲音、台詞、節奏或演出品質。",
+    "未把相近番號或題材當成官方系列或前後作。",
+    "未把來源檔日期改稱官方配信開始日。",
+    "未推論各版本有內容差異，亦未編造評分、評論或章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

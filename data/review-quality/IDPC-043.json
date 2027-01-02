@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "IDPC-043",
+  "review_sha256": "ccc910922e9f570ed4e5f91ba9fcc0f3dfbb93f1a1777397f489d4c183b062f4",
+  "selected_thesis": "本作的公開設定以再婚後的兄妹角色與持續逗弄為中心；IPZZ-967 則從既有戀人關係出發，以每日換裝作為安排。選片差異在人物關係的起點，而非可由文案判斷的成片品質。",
+  "title_basis": {
+    "performer": "堀北桃愛",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "堀北桃愛",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "發出像女孩子一樣的聲音",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "美少女設定",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "堀北桃愛",
+    "presentation_feature": "發出像女孩子一樣的聲音",
+    "editorial_judgment": "以可核對的人物關係回答同演員作品怎麼選，並分列日期類型與版本片長。",
+    "source_keywords": [
+      "堀北桃愛",
+      "發出像女孩子一樣的聲音",
+      "美少女設定",
+      "高畫質"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "片商官方作品頁與本作來源簡介",
+      "supports": "官方原題以兄妹角色和逗弄為主軸；來源簡介交代父母再婚的關係起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "同演員作品的已提供來源快照與本站已發布評析",
+      "supports": "IPZZ-967 從戀人關係出發，公開簡介以每日換裝安排為重點，可與本作比較人物關係的起點。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "IDEA POCKET 官方作品頁與 FANZA 公開前端資料",
+      "supports": "官方發售日、配信開始日、DVD 與配信版片長各有明確來源及類型。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "未將兄妹角色設定推論為演員的真實親屬關係。",
+    "未推論影片段落、表演、聲音或觀看品質。",
+    "未用品番推定前作、後作或官方系列。",
+    "未填寫尚無紀錄的評價分數、評論與章節。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}

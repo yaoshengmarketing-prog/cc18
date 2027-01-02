@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "SONE-765",
+  "review_sha256": "77c2a4e061d7a19172812640038e62a15e516f9bd2dcfc853fcfe06bb96fe579",
+  "selected_thesis": "本作把女僕放在四種角色設定之中，選片重點是同一演員的形象與造型變化；若想看主從關係本身推動故事，另兩部已發布的同演員評析更對題。",
+  "title_basis": {
+    "performer": "淺野心",
+    "signals": [
+      {
+        "type": "performer",
+        "value": "淺野心",
+        "source_field": "actress"
+      },
+      {
+        "type": "theme",
+        "value": "漂亮臉蛋",
+        "source_field": "title"
+      },
+      {
+        "type": "presentation",
+        "value": "高畫質",
+        "source_field": "safe_signals"
+      },
+      {
+        "type": "presentation",
+        "value": "720p",
+        "source_field": "safe_signals"
+      }
+    ],
+    "primary_theme": "淺野心",
+    "presentation_feature": "漂亮臉蛋",
+    "editorial_judgment": "比較同演員女僕題材中，角色造型與主從關係各自如何影響選片。",
+    "source_keywords": [
+      "淺野心",
+      "漂亮臉蛋",
+      "高畫質",
+      "720p"
+    ]
+  },
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "來源簡介列出兩種形象與四種角色設定。",
+      "supports": "本作可按多種造型與角色設定選片，但不能把文案列項當成官方影片章節。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-855 的來源設定集中於主人與女僕的主從關係。",
+      "supports": "偏好單一女僕主從設定的讀者，可與本作的多角色安排區分。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SNOS-301 的來源設定是女僕改變原有的主從位置。",
+      "supports": "想看權力位置轉換的讀者，可優先查該作。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料分別記錄 DVD 版及配信版。",
+      "supports": "兩種版本的日期與片長須分別標示，不能互相覆蓋。",
+      "observation_refs": []
+    }
+  ],
+  "unsupported_claims_excluded": [
+    "不把來源簡介列出的四種設定寫成已核實的官方章節或實際影片分段。",
+    "不由宣傳用語推論演出、畫面或成片品質。",
+    "不依番號或共同演員推定官方前作、後作或系列關係。",
+    "不推測兩種版本片長不同的內容原因，也不補寫未核對的評價。"
+  ],
+  "scores": null,
+  "rewrite_attempts": 0,
+  "approved_for_publish": true,
+  "approved_at": "2027-01-01T16:00:00.000Z"
+}
