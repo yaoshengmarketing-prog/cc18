@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "id": "SONE-317",
+  "generated_at": "2027-01-02T09:12:32.380Z",
+  "generation_mode": "creative_first_source_only",
+  "generation_model": "local-codex",
+  "rewrite_attempt": 0,
+  "source_record": "data/source-records/SONE-317.json",
+  "video_analysis_job_id": null,
+  "local_creative_brief": {
+    "core_source_concept": "淺野心要被幹壞",
+    "premise": "作品以「淺野心要被幹壞」作為企劃起點，透過分段安排呈現角色面對新規則時的變化。",
+    "relationship": "主角與企劃參與者之間的互動關係",
+    "role_dynamic": "主角在不同階段逐步理解企劃規則，並形成可辨識的回應方式。",
+    "central_tension": "企劃如何讓「淺野心要被幹壞」不只停留在片名，而成為前後段落的推進邏輯。",
+    "setting": "一般室內場景",
+    "themes": [
+      "企劃設定",
+      "角色變化",
+      "互動節奏"
+    ],
+    "creative_seeds": [
+      "以初段理解規則與後段形成回應製造對照",
+      "讓每個段落回答不同的選片問題",
+      "用角色心態與互動方式的變化串連全篇"
+    ],
+    "search_concepts": [
+      "淺野心要被幹壞",
+      "潮吹"
+    ]
+  },
+  "locally_repaired_at": null,
+  "video_coverage": {
+    "strategy": "source_only_fallback",
+    "sample_windows": 0,
+    "average_confidence": null
+  },
+  "topic_elements": {
+    "identity": [
+      "AV女優片"
+    ],
+    "body": [],
+    "clothing": [],
+    "relationship": [],
+    "setting": [],
+    "action": [
+      "顏射",
+      "騎乘位",
+      "アクメ・オーガズム"
+    ],
+    "presentation": [
+      "720p"
+    ]
+  },
+  "research_question": "同樣由淺野心演出，本作的藥物設定與其他作品的人物關係設定有何差別，會如何影響選片？",
+  "research_sources": [
+    {
+      "url": "https://s1s1s1.com/works/detail/SONE317",
+      "supports": "核對日文原題、演員、官方發售日、DVD 版片長、導演及官方系列欄。日文原題明示藥物設定。"
+    },
+    {
+      "url": "https://api.video.dmm.co.jp/graphql",
+      "supports": "核對官方配信開始日、配信版片長、FANZA 品番及標籤／レーベル。"
+    },
+    {
+      "url": "https://s1s1s1.com/actress/detail/834192",
+      "supports": "核對演員日文名及官方頁所列 X 帳號位置。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=n5Gs6m4U09M&cat=19",
+      "supports": "以提供的來源快照核對中文標題、公開簡介、片商名稱及來源檔日期；未開啟此頁全文。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=naC36La0X9z&cat=19",
+      "supports": "以提供的來源快照比較同演員作品 SONE-411 的師生權力關係設定。"
+    },
+    {
+      "url": "https://cc18.tv/player.php?uuid=tHPNEvAsya2&cat=19",
+      "supports": "以提供的來源快照比較同演員作品 SONE-943 的粉絲合宿設定。"
+    }
+  ],
+  "angle_candidates": [
+    "從藥物介入的公開設定，辨認本作與關係劇的選片差異",
+    "分清官方發售日、配信開始日與來源檔日期",
+    "按 DVD 與配信版資料核對正版入口"
+  ],
+  "selected_thesis": "本作公開設定以藥物介入為事件起點；若讀者更在意人物關係如何推動故事，本站另有設定更明確的同演員作品可比較。這是文案層次的選片差異，不能據此判斷成片品質。",
+  "title_signals": [
+    {
+      "type": "performer",
+      "value": "淺野心",
+      "source_field": "actress"
+    },
+    {
+      "type": "theme",
+      "value": "淺野心要被幹壞",
+      "source_field": "title"
+    },
+    {
+      "type": "presentation",
+      "value": "高畫質",
+      "source_field": "safe_signals"
+    },
+    {
+      "type": "identity",
+      "value": "AV女優片",
+      "source_field": "safe_signals"
+    }
+  ],
+  "work_title": "淺野心｜藥物設定與關係劇怎麼選",
+  "display_short_title": "淺野心的藥物設定",
+  "title": "藥物設定與人物關係，哪一項更影響選片？",
+  "seo_title": "SONE-317 淺野心｜藥物設定與同演員作品選片評析",
+  "social_title": "SONE-317 淺野心｜從公開設定比較同演員作品",
+  "short_review": "本作把藥物介入放在公開文案的中心；想看清楚的人物關係起點，可與淺野心的圖書館或粉絲合宿題材對照。片長、日期各有明確版本與類型，觀影評價尚無紀錄。",
+  "editorial_angle": "用事件起點與人物關係的差異協助選片，並分開呈現三種日期紀錄和兩種版本片長。",
+  "editorial_tag_ids": [
+    "story"
+  ],
+  "evidence": [
+    {
+      "basis": "public_source",
+      "signal": "S1 官方日文原題與本站保存的公開簡介都以藥物介入為設定重點。",
+      "supports": "本作可按事件起點辨認，但不能從宣傳文字推論實際呈現或品質。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "SONE-411 的來源快照以圖書館中的師生權力關係為起點；SONE-943 以粉絲參加款待合宿為起點。",
+      "supports": "同演員作品可依人物關係與事件設定作具體選片比較。",
+      "observation_refs": []
+    },
+    {
+      "basis": "public_source",
+      "signal": "S1 作品頁與 FANZA 公開前端資料分別列出發售、配信及各版本片長。",
+      "supports": "日期類型與片長版本必須分開呈現。",
+      "observation_refs": []
+    }
+  ],
+  "creative_reconstruction_notes": [],
+  "unsupported_claims_excluded": [
+    "不把宣傳文字中的感官形容當作已觀看的畫面或演出評價。",
+    "不推定藥物情境中的角色同意、影片章節或實際敘事順序。",
+    "不將同演員或相近番號作品稱為官方前後作。",
+    "不評斷封面還原度；缺少可核對的同版本官方圖片與發行時成年證據。"
+  ],
+  "decision_guide": {
+    "thesis": "想按藥物介入這一事件設定選片，可先查本作；想按師生權力關係或粉絲款待關係選片，可比較本站同演員評析。",
+    "story_density": "unknown",
+    "pace": "unknown",
+    "presentation": [
+      "S1 日文原題與本站保存的公開簡介都將藥物介入放在設定中心。",
+      "本站保存的 SONE-411 簡介以圖書館中的師生權力關係為起點。",
+      "本站保存的 SONE-943 簡介以粉絲參加款待合宿為起點。"
+    ],
+    "audience_for": [
+      "想先確認淺野心作品是否以藥物事件作為主要選片線索的讀者。",
+      "想把本作與同演員的關係劇分開挑選的讀者。"
+    ],
+    "audience_not_for": [
+      "偏好以人物之間的既定關係推動設定、且不想選藥物題材的讀者。",
+      "需要先查官方章節或讀者評分才決定的讀者；這兩類資料尚無紀錄。"
+    ],
+    "questions_answered": [
+      "本作與淺野心其他已發布評析的設定差在哪裡？",
+      "官方發售日、配信開始日與來源檔日期如何區分？",
+      "DVD 與配信版的片長及正版入口是什麼？"
+    ]
+  },
+  "sections": [
+    {
+      "heading": "從設定起點選這部",
+      "body": "SONE-317 是 S1 Style 收錄淺野心的作品，S1 官方署名為浅野こころ，本站沿用已核准的繁中主名「淺野心」。S1 日文原題明示藥物題材；本站保存的公開簡介則說明，拍攝現場加入含藥物的精油，並以感官變化作為宣傳重點。簡介沒有提供足以核實角色同意情況的細節，本文不替它補寫。官方作品頁的簡介內文在本次提供的資料中尚無紀錄，因此這裡的情境解讀以日文原題和來源檔簡介為限。宣傳形容不能用來判斷影片實際如何呈現。"
+    },
+    {
+      "heading": "和同演員作品差在哪裡",
+      "body": "本作較明確的選片線索是藥物介入這件事；本站已發布的[SONE-411](/works/sone-411/)則以圖書館中的師生權力失衡為設定，涉及侵犯情境。想看人物身分與權力關係如何構成故事前提，可先查後者；不想選這類情境的讀者，也能據此避開。[SONE-943](/works/sone-943/)的來源設定是粉絲參加款待合宿，關係起點又不同。若想比較淺野心的感官探索題材，本站另有[SSIS-848](/works/ssis-848/)；其公開簡介談的是開發未探索的敏感部位，沒有把本作的藥物事件放在中心。這些比較只指出公開設定的差異，不代表哪一部的成片品質較好。"
+    },
+    {
+      "heading": "作品身分、日期與版本",
+      "body": "S1 官方資料列片商為エスワン ナンバーワンスタイル，導演為苺原，DVD 品番為 SONE317；FANZA 品番為 sone00317，標籤／レーベル為 S1 NO.1 STYLE。官方系列欄未列；可核對的官方前作與後作尚無紀錄，不能由番號推定。官方章節表尚無紀錄，因此不推寫影片分段。\n\n[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE317)列官方發售日為 2024 年 8 月 27 日；FANZA 公開前端資料列官方配信開始日為 2024 年 8 月 23 日。本站來源檔日期原值為 2024 年 8 月 27 日；即使與官方發售日相同，來源檔日期類型尚未核實，仍須分開保留。DVD 版 120 分鐘。\n[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00317)對應的配信版片長為 120 分鐘。兩種版本記錄的片長相同；這不足以判斷內容是否完全相同。"
+    },
+    {
+      "heading": "適合誰，以及正版資料",
+      "body": "若想沿著淺野心與藥物事件這兩個公開線索找片，本作的主題容易辨認。若不想選藥物題材，或更想先知道明確的人物關係，可從上述同演員評析挑選。本站還有[SNOS-237](/works/snos-237/)的社團聚會設定、[SNOS-301](/works/snos-301/)的女僕主從逆轉設定及[SONE-855](/works/sone-855/)的女僕題材評析，均屬已發布頁面，不是本作的官方續作。\n\n正版資料可查[S1 官方作品頁](https://s1s1s1.com/works/detail/SONE317)、[FANZA 配信版商品頁](https://video.dmm.co.jp/av/content/?id=sone00317)及[FANZA DVD 商品頁](https://www.dmm.co.jp/mono/dvd/-/detail/=/cid=sone317/)。DVD 商品頁網址取自 S1 官網購買連結，本次未打開該頁，因此不引用其其他欄位。[S1 官方女優頁](https://s1s1s1.com/actress/detail/834192)可核對日文署名，並列有官方 X 帳號位置；本文不轉述貼文。[本站來源頁](https://cc18.tv/player.php?uuid=n5Gs6m4U09M&cat=19)供核對來源檔，並非片商官網。"
+    },
+    {
+      "heading": "出處與資料界線",
+      "body": "上述官方資料核對日為 2027 年 1 月 2 日：發售日、DVD 版本、導演及系列欄取自 S1 官方作品頁；配信日期、配信版片長、品番與標籤／レーベル取自 FANZA 公開前端資料；人物日文署名另見 S1 官方女優頁。中文公開簡介和來源檔日期依本站保存的來源快照記錄。FANZA 評價分數與評論尚無紀錄，無法據此描述口碑。本次沒有觀看影片內容。"
+    },
+    {
+      "heading": "常見問題",
+      "body": "### 為什麼有三個日期紀錄？\n2024 年 8 月 27 日是 S1 官方發售日，2024 年 8 月 23 日是 FANZA 官方配信開始日。本站來源檔也記 2024 年 8 月 27 日，但來源檔日期類型尚未核實，不能直接替它指定官方日期類型。\n\n### DVD 與配信版片長有差嗎？\nDVD 版 120 分鐘，配信版 120 分鐘。兩筆數字分屬不同版本，現有資料沒有提供可據以比較的內容差異。\n\n### 有官方章節或讀者評價可參考嗎？\n官方章節表、FANZA 評價分數與評論都尚無紀錄。現階段可依公開設定、同演員作品差異和版本資料選片。"
+    }
+  ],
+  "cover_skip_reason": "本次提供的材料沒有可逐張核對的同版本官方非露骨封面與兩至三張獨立劇照，也沒有足以確認演出者在該版本發行時已成年的公開證據，因此不評分。",
+  "local_codex_handoff": {
+    "source_sha256": "fc9f54e0c4be685e6f80d93a6c8dd9115a8b96e47dae34e606d346eabf4b1d01",
+    "response_sha256": "2a7670f706879e6d6d7fb4a02e855f0eec18ba3fbe037de3c5dde0b8760a2d81",
+    "research_input_sha256": "288cc45df281d43a3b84e67d8640ea891c585f7fffa78cca7c07df1e7fb3dbd3",
+    "official_facts_sha256": "53376eb8948b944ea7d3dfcd7b66a43667182a56d1ac98197487a9162afb0ea6",
+    "official_listings_sha256": "57a90869fe429f8efb691bc01fcb2531f01010011b61fcbcb364c69b49218c10",
+    "related_source_ids": [
+      "SNOS-237",
+      "SSIS-848",
+      "SONE-411",
+      "SONE-855",
+      "SNOS-301",
+      "SONE-943"
+    ]
+  }
+}
